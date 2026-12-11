@@ -1,6 +1,6 @@
 {
   "schema": "open-design.od-next-stock-credits/v1",
-  "note": "Crédits des photos utilisées dans index.html (périmètre V1 : enregistrement des trouvailles & carte, sans galerie — les photos se consultent depuis Mes trouvailles). Les photos jouent le rôle des photos personnelles de l'utilisateur. Trois fichiers restent présents dans assets/stock/ mais ne sont plus utilisés par la planche actuelle (conservés pour d'éventuelles itérations) : lepiote.jpg, girolles-mousse.jpg, panier-cueillette.jpg.",
+  "note": "Crédits des photos utilisées dans index.html (périmètre V1 : enregistrement des trouvailles & carte). Les photos jouent le rôle des photos personnelles de l'utilisateur. Trois photos servent uniquement la démo interactive, comme photos ajoutables à l'étape Photo : cepe-mousse2.jpg, girolles-mousse.jpg, lepiote.jpg. Un fichier reste présent dans assets/stock/ sans être utilisé (conservé pour d'éventuelles itérations) : panier-cueillette.jpg.",
   "images": [
     {
       "file": "assets/stock/cepe-bordeaux.jpg",
@@ -9,7 +9,10 @@
       "author": "selena1965",
       "license": "Pexels License",
       "alt": "Detailed photograph of a Boletus mushroom growing among moss and leaves in a forest",
-      "used_in": ["06 Carte des spots"]
+      "used_in": [
+        "02–03 Mes champignons",
+        "04 Page espèce"
+      ]
     },
     {
       "file": "assets/stock/girolle.jpg",
@@ -18,7 +21,9 @@
       "author": "Stepan Vrany",
       "license": "Pexels License",
       "alt": "Close-up of a chanterelle mushroom (Cantharellus cibarius) in a dark green forest setting",
-      "used_in": ["02 Mes trouvailles"]
+      "used_in": [
+        "02–03 Mes champignons"
+      ]
     },
     {
       "file": "assets/stock/lepiote.jpg",
@@ -27,7 +32,9 @@
       "author": "ganajp",
       "license": "Pexels License",
       "alt": "A detailed close-up of a parasol mushroom (Macrolepiota procera) growing in forest foliage",
-      "used_in": []
+      "used_in": [
+        "Démo interactive — photo ajoutable (étape Photo)"
+      ]
     },
     {
       "file": "assets/stock/bolet-satan.jpg",
@@ -36,7 +43,9 @@
       "author": "adege",
       "license": "Pixabay Content License",
       "alt": "Poisonous Satan's bolete on a leafy forest floor in warm autumn light",
-      "used_in": ["02 Mes trouvailles"]
+      "used_in": [
+        "02–03 Mes champignons"
+      ]
     },
     {
       "file": "assets/stock/amanite-tue-mouches.jpg",
@@ -45,7 +54,9 @@
       "author": "Natalia Sevruk",
       "license": "Pexels License",
       "alt": "A detailed look at a Fly Agaric mushroom (Amanita muscaria) in a forest setting, showcasing its iconic red cap with white spots",
-      "used_in": ["02 Mes trouvailles"]
+      "used_in": [
+        "02–03 Mes champignons"
+      ]
     },
     {
       "file": "assets/stock/amanite-phalloide.jpg",
@@ -54,7 +65,9 @@
       "author": "nikiemmert",
       "license": "Pexels License",
       "alt": "Detailed close-up of an Amanita phalloides mushroom on the forest floor showcasing its poisonous characteristics",
-      "used_in": ["02 Mes trouvailles"]
+      "used_in": [
+        "02–03 Mes champignons"
+      ]
     },
     {
       "file": "assets/stock/cepe-foret.jpg",
@@ -63,7 +76,12 @@
       "author": "hejpetrpepa-pepa",
       "license": "Pexels License",
       "alt": "Two porcini mushrooms growing on moss in a lush green forest setting",
-      "used_in": ["02 Mes trouvailles", "04 Trouvaille — Identification (photo de contexte)"]
+      "used_in": [
+        "02–03 Mes champignons",
+        "04 Page espèce",
+        "06 Trouvaille — Photos",
+        "07 Trouvaille — Identification (photo de contexte)"
+      ]
     },
     {
       "file": "assets/stock/girolles-mousse.jpg",
@@ -72,7 +90,9 @@
       "author": "Malcolm Stirling",
       "license": "Pexels License",
       "alt": "Close-up of chanterelle mushrooms on forest floor in autumn leaves",
-      "used_in": []
+      "used_in": [
+        "Démo interactive — photo ajoutable (étape Photo)"
+      ]
     },
     {
       "file": "assets/stock/panier-cueillette.jpg",
@@ -82,6 +102,29 @@
       "license": "Pexels License",
       "alt": "Baskets brimming with freshly picked mushrooms in a French forest setting",
       "used_in": []
+    },
+    {
+      "file": "assets/stock/cepe-mousse2.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/porcini-mushrooms-in-russian-forest-floor-28939391/",
+      "author": "1384610",
+      "license": "Pexels License",
+      "alt": "Close-up of two porcini mushrooms in a leafy forest setting in Russia",
+      "used_in": [
+        "Démo interactive — photo ajoutable (étape Photo)"
+      ]
+    },
+    {
+      "file": "assets/stock/cepe-feuilles.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/boletus-mushrooms-on-ground-20547638/",
+      "author": "scrob-andreea",
+      "license": "Pexels License",
+      "alt": "A close-up of boletus mushrooms growing amidst moss and greenery in the forest",
+      "used_in": [
+        "04 Page espèce",
+        "06 Trouvaille — Photos"
+      ]
     }
   ]
 }
