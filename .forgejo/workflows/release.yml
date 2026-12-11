@@ -1,0 +1,38 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  android:
+    name: Android APK → Forgejo release
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/cirruslabs/flutter:3.50.1
+    permissions:
+      contents: write
+    steps:
+      - name: Clone
+        run: git clone --depth 1 --branch "${{ github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" .
+      - name: Build release APK
+        working-directory: app
+        run: |
+          flutter pub get
+          flutter build apk --release
+      - name: Create draft release with APK
+        env:
+          SERVER: ${{ github.server_url }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RELEASE_JSON=$(curl -sf -X POST "$SERVER/api/v1/repos/$REPO/releases" \
+            -H "Authorization: token $TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "{\"tag_name\":\"$TAG\",\"name\":\"Shrooom $TAG\",\"draft\":true,\"body\":\"Android APK built from tag $TAG.\\n\\niOS: build locally from a Mac (\\`flutter build ipa\\`) — no macOS runner available.\"}")
+          RELEASE_ID=$(echo "$RELEASE_JSON" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
+          curl -sf -X POST "$SERVER/api/v1/repos/$REPO/releases/$RELEASE_ID/assets?name=shrooom-$TAG.apk" \
+            -H "Authorization: token $TOKEN" \
+            -F "attachment=@app/build/app/outputs/flutter-apk/app-release.apk"
+          echo "Draft release created for $TAG — review and publish it."

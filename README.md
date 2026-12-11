@@ -1,5 +1,7 @@
 # 🍄 Shrooom
 
+[![CI](https://git.greil.fr/mat/shrooom/actions/workflows/ci.yml/badge.svg?branch=main)](https://git.greil.fr/mat/shrooom/actions?workflow=ci)
+
 A mushroom-foraging companion app: record your finds, map your spots, keep your photos — and eventually learn to recognize species.
 
 Built with Flutter, **fully offline** in its first milestone: all data (finds, spots, photos) lives on the device. A progressive path to online is planned (local backup export → auto-sync via Nextcloud → cloud backend). See [`ROADMAP.md`](ROADMAP.md) *(in French — the living product document)*.
@@ -38,7 +40,7 @@ flutter pub get
 flutter run          # on a connected device or emulator
 ```
 
-Quality gates used during development:
+## Quality gates
 
 ```bash
 flutter analyze      # must report no issues
@@ -50,6 +52,17 @@ Codegen (Drift database classes, localization) is triggered automatically by `fl
 ```bash
 dart run build_runner build --delete-conflicting-outputs
 flutter gen-l10n
+```
+
+## CI / CD
+
+Forgejo Actions run on this repository ([workflows](.forgejo/workflows/)):
+
+- **CI** — on every push/PR to `main`: `flutter analyze --fatal-infos` + `flutter test` ([workflow](.forgejo/workflows/ci.yml))
+- **Release** — pushing a tag `v*` builds the release Android APK and attaches it to a **draft Forgejo release** for review ([workflow](.forgejo/workflows/release.yml)). iOS builds need a Mac (`flutter build ipa`) — no macOS runner
+
+```bash
+git tag v0.1.0 && git push origin v0.1.0   # → draft release with APK
 ```
 
 ## Project structure

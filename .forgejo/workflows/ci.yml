@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  flutter:
+    name: analyze + test
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/cirruslabs/flutter:3.50.1
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Clone (JS actions need Node, absent from the Flutter image)
+        run: git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" .
+      - name: sqlite3 for Drift tests
+        run: apt-get update && apt-get install -y --no-install-recommends libsqlite3-0
+      - run: flutter pub get
+      - run: flutter gen-l10n
+      - run: flutter analyze --fatal-infos
+      - run: flutter test
