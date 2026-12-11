@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Shrooom — icône choisie — 01 × 12</title>
+  <desc id="description">Champignon-pin compact en deux dimensions, vert forêt sur fond crème, avec un aplat vert profond sous le chapeau. Version claire retenue.</desc>
+  <style>
+    .background { fill: #F6F1E4; }
+    .silhouette { fill: #2C5134; }
+    .fold { fill: #22402A; }
+  </style>
+  <rect class="background" width="512" height="512"/>
+  <path class="silhouette" d="M104 244 C112 166 176 112 252 112 C328 112 392 160 408 232 C412 248 400 264 382 266 L330 270 C314 272 304 282 300 298 C292 336 278 374 262 404 Q256 416 250 404 C234 374 220 336 212 298 C208 282 198 272 182 270 L130 266 C112 264 102 256 104 244 Z"/>
+  <path class="fold" d="M130 266 C198 278 314 278 382 266 L330 270 C314 272 304 282 300 298 C296 316 290 334 282 350 C284 326 280 306 272 292 C264 280 248 276 226 274 L182 270 Z"/>
+  <circle class="background" cx="280" cy="196" r="40"/>
+</svg>
