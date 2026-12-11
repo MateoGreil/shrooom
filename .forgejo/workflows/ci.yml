@@ -35,8 +35,16 @@ jobs:
           fi
           flutter --version
       - name: Clone repository
+        env:
+          CI_TOKEN: ${{ github.token || secrets.GITHUB_TOKEN }}
         run: |
-          git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" app
+          URL="${{ github.server_url }}/${{ github.repository }}"
+          case "$URL" in
+            https://*) CLONE_URL="https://x-access-token:${CI_TOKEN}@${URL#https://}" ;;
+            http://*)  CLONE_URL="http://x-access-token:${CI_TOKEN}@${URL#http://}" ;;
+            *)         CLONE_URL="$URL" ;;
+          esac
+          git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "$CLONE_URL" app
       - name: pub get
         working-directory: app
         run: flutter pub get
