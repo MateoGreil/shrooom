@@ -46,14 +46,10 @@ jobs:
           esac
           git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "$CLONE_URL" app
       - name: pub get
-        working-directory: app
-        run: flutter pub get
+        run: cd app && flutter pub get
       - name: gen-l10n
-        working-directory: app
-        run: flutter gen-l10n
+        run: cd app && flutter gen-l10n
       - name: analyze
-        working-directory: app
-        run: flutter analyze --fatal-infos
+        run: cd app && flutter analyze --fatal-infos
       - name: test
-        working-directory: app
-        run: flutter test
+        run: cd app && flutter test

@@ -51,8 +51,8 @@ jobs:
           esac
           git clone --depth 1 --branch "${{ github.ref_name }}" "$CLONE_URL" app
       - name: Build release APK
-        working-directory: app
         run: |
+          cd app
           flutter pub get
           flutter build apk --release
       - name: Create draft release with APK
