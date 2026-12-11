@@ -22,6 +22,11 @@ Shrooom is distributed through a self-hosted F-Droid repository served by GitHub
 2. Enter `https://mateogreil.github.io/shrooom/fdroid/repo?fingerprint=6ABC5D93E93F54416BA4FB9041E65C60A7191BFBCB74F4B74A2CA19C1392F878`
 3. Confirm, refresh, search for **Shrooom** and install — updates then arrive like any other F-Droid app
 
+<p align="center">
+  <img src="docs/fdroid-repo-qr.svg" alt="QR code adding the Shrooom F-Droid repository" width="220">
+</p>
+<p align="center"><em>Scan from the F-Droid client (menu ⋮ → "Scan QR code") to add the repository directly.</em></p>
+
 The client also accepts the short form `https://mateogreil.github.io/shrooom/?fingerprint=6ABC5D93E93F54416BA4FB9041E65C60A7191BFBCB74F4B74A2CA19C1392F878` (it appends `/fdroid/repo` itself). Repository fingerprint (SHA-256): `6ABC5D93E93F54416BA4FB9041E65C60A7191BFBCB74F4B74A2CA19C1392F878`.
 
 ## Design
