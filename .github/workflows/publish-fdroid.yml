@@ -95,6 +95,33 @@ jobs:
             Record your finds with photo, species and location, map your spots as points,
             circles or areas, and browse your photo gallery. All data stays on the device.
           EOF
+      - name: Extract app icon from the APK
+        run: |
+          set -euo pipefail
+          cd fdroid
+          python3 - <<'EOF'
+          import glob, os
+          from loguru import logger
+          logger.remove()
+          from androguard.core.apk import APK
+          apks = sorted(glob.glob('repo/*.apk'))
+          if not apks:
+              raise SystemExit('no APK to extract the icon from')
+          apk = APK(apks[-1])
+          app_id = apk.get_package()
+          icon_path = apk.get_app_icon()
+          if not icon_path:
+              raise SystemExit('no launcher icon found in the APK')
+          data = apk.get_file(icon_path)
+          os.makedirs(f'metadata/{app_id}', exist_ok=True)
+          with open(f'metadata/{app_id}/icon.png', 'wb') as f:
+              f.write(data)
+          print(f'icon extracted: {len(data)} bytes from {icon_path} for {app_id}')
+          EOF
+          APP_ID=$(python3 -c "import glob; from loguru import logger; logger.remove(); from androguard.core.apk import APK; print(APK(sorted(glob.glob('repo/*.apk'))[-1]).get_package())")
+          mkdir -p repo/icons
+          cp "metadata/$APP_ID/icon.png" repo/icons/icon.png
+          file repo/icons/icon.png
       - name: Build signed index
         run: |
           set -euo pipefail
