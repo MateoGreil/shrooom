@@ -55,7 +55,7 @@ jobs:
               f.write(release.get("body") or "")
           print(f"Release {tag} is published, APK asset: {chosen['name']}")
           EOF
-          curl -sfL -H "Authorization: token $TOKEN" "$(cat asset_url)" -o "shrooom-$TAG.apk"
+          curl -sfL -H "Authorization: Bearer $TOKEN" "$(cat asset_url)" -o "shrooom-$TAG.apk"
           ls -l "shrooom-$TAG.apk"
       - name: Push tag to GitHub mirror
         env:
