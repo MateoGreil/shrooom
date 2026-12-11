@@ -38,7 +38,7 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 1. **Photo** *(optionnelle)* — prise depuis l'app ou choisie dans la galerie
 2. **Identification** — manuelle, en cherchant nous-mêmes ; possibilité de marquer « Peut-être » quand on n'est pas sûr
-3. **Lieu** — par défaut : le lieu de prise de vue de la photo (si photo de galerie avec GPS), sinon le lieu actuel (photo prise depuis l'app ou sans photo)
+3. **Lieu** — un pin est pré-rempli sur la carte : lieu de prise de vue de la photo (si photo de galerie avec GPS), sinon le lieu actuel (photo prise depuis l'app ou sans photo) ; le lieu reste modifiable en sélectionnant/déplaçant le pin sur la carte
 
 - Idées d'extension plus tard : reconnaissance IA, champs complémentaires (quantité, notes, météo…)
 
