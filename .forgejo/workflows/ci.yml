@@ -11,21 +11,41 @@ concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
+env:
+  FLUTTER_VERSION: 3.50.1
+  PATH: /opt/flutter/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
 jobs:
   flutter:
     name: analyze + test
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/cirruslabs/flutter:3.50.1
-    defaults:
-      run:
-        working-directory: app
+      image: ubuntu:24.04
     steps:
-      - name: Clone (JS actions need Node, absent from the Flutter image)
-        run: git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" .
-      - name: sqlite3 for Drift tests
-        run: apt-get update && apt-get install -y --no-install-recommends libsqlite3-0
-      - run: flutter pub get
-      - run: flutter gen-l10n
-      - run: flutter analyze --fatal-infos
-      - run: flutter test
+      - name: Install tools + Flutter SDK
+        run: |
+          set -euo pipefail
+          apt-get update
+          apt-get install -y --no-install-recommends git curl xz-utils ca-certificates python3 libsqlite3-0
+          if ! git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git /opt/flutter; then
+            echo "GitHub clone failed — falling back to Google storage archive"
+            URL=$(curl -sf https://storage.googleapis.com/flutter_infra_release/releases/releases_linux.json | \
+              python3 -c "import json,sys; d=json.load(sys.stdin); r=[x for x in d['releases'] if x['version']=='$FLUTTER_VERSION' and x['channel']=='stable'][0]; print(d['base_url']+'/'+r['archive'])")
+            curl -sf "$URL" | tar -xJ -C /opt
+          fi
+          flutter --version
+      - name: Clone repository
+        run: |
+          git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" app
+      - name: pub get
+        working-directory: app
+        run: flutter pub get
+      - name: gen-l10n
+        working-directory: app
+        run: flutter gen-l10n
+      - name: analyze
+        working-directory: app
+        run: flutter analyze --fatal-infos
+      - name: test
+        working-directory: app
+        run: flutter test

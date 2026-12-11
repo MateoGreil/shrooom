@@ -4,17 +4,42 @@ on:
   push:
     tags: ["v*"]
 
+env:
+  FLUTTER_VERSION: 3.50.1
+  ANDROID_HOME: /opt/android-sdk
+  PATH: /opt/flutter/bin:/opt/android-sdk/cmdline-tools/latest/bin:/opt/android-sdk/platform-tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
 jobs:
   android:
     name: Android APK → Forgejo release
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/cirruslabs/flutter:3.50.1
+      image: ubuntu:24.04
     permissions:
       contents: write
     steps:
-      - name: Clone
-        run: git clone --depth 1 --branch "${{ github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" .
+      - name: Install tools + JDK + Android SDK + Flutter SDK
+        run: |
+          set -euo pipefail
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            git curl xz-utils unzip ca-certificates python3 libsqlite3-0 openjdk-17-jdk-headless
+          mkdir -p "$ANDROID_HOME/cmdline-tools"
+          curl -sf -o /tmp/cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+          unzip -q /tmp/cmdtools.zip -d "$ANDROID_HOME/cmdline-tools"
+          mv "$ANDROID_HOME/cmdline-tools/cmdline-tools" "$ANDROID_HOME/cmdline-tools/latest"
+          yes | sdkmanager --licenses >/dev/null
+          sdkmanager "platform-tools" >/dev/null
+          if ! git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git /opt/flutter; then
+            echo "GitHub clone failed — falling back to Google storage archive"
+            URL=$(curl -sf https://storage.googleapis.com/flutter_infra_release/releases/releases_linux.json | \
+              python3 -c "import json,sys; d=json.load(sys.stdin); r=[x for x in d['releases'] if x['version']=='$FLUTTER_VERSION' and x['channel']=='stable'][0]; print(d['base_url']+'/'+r['archive'])")
+            curl -sf "$URL" | tar -xJ -C /opt
+          fi
+          flutter --version
+      - name: Clone repository
+        run: |
+          git clone --depth 1 --branch "${{ github.ref_name }}" "${{ github.server_url }}/${{ github.repository }}" app
       - name: Build release APK
         working-directory: app
         run: |
@@ -27,10 +52,11 @@ jobs:
           TAG: ${{ github.ref_name }}
           TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
           RELEASE_JSON=$(curl -sf -X POST "$SERVER/api/v1/repos/$REPO/releases" \
             -H "Authorization: token $TOKEN" \
             -H "Content-Type: application/json" \
-            -d "{\"tag_name\":\"$TAG\",\"name\":\"Shrooom $TAG\",\"draft\":true,\"body\":\"Android APK built from tag $TAG.\\n\\niOS: build locally from a Mac (\\`flutter build ipa\\`) — no macOS runner available.\"}")
+            -d "{\"tag_name\":\"$TAG\",\"name\":\"Shrooom $TAG\",\"draft\":true,\"body\":\"Android APK built from tag $TAG.\\n\\niOS: build locally from a Mac (flutter build ipa) — no macOS runner available.\"}")
           RELEASE_ID=$(echo "$RELEASE_JSON" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
           curl -sf -X POST "$SERVER/api/v1/repos/$REPO/releases/$RELEASE_ID/assets?name=shrooom-$TAG.apk" \
             -H "Authorization: token $TOKEN" \
