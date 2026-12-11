@@ -4,6 +4,7 @@ import 'package:path_provider/path_provider.dart';
 
 import 'core/theme/app_theme.dart';
 import 'data/providers.dart';
+import 'app/home_shell.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -25,9 +26,7 @@ class ShrooomApp extends StatelessWidget {
       title: 'Shrooom',
       debugShowCheckedModeBanner: false,
       theme: AppTheme.light(),
-      home: const Scaffold(
-        body: Center(child: Text('Shrooom')),
-      ),
+      home: const HomeShell(),
     );
   }
 }

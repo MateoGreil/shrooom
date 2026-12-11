@@ -22,9 +22,33 @@ class SpeciesTable extends Table {
 class SpotsTable extends Table {
   TextColumn get id => text()();
   TextColumn get name => text().nullable()();
+  DateTimeColumn get createdAt => dateTime().withDefault(currentDateAndTime)();
+
+  @override
+  Set<Column> get primaryKey => {id};
+}
+
+@DataClassName('SpotPartEntry')
+class SpotPartsTable extends Table {
+  TextColumn get id => text()();
+  TextColumn get spotId => text().references(SpotsTable, #id, onDelete: KeyAction.cascade)();
+  TextColumn get kind => text()();
+  RealColumn get centerLatitude => real().nullable()();
+  RealColumn get centerLongitude => real().nullable()();
+  RealColumn get radiusMeters => real().nullable()();
+  DateTimeColumn get createdAt => dateTime().withDefault(currentDateAndTime)();
+
+  @override
+  Set<Column> get primaryKey => {id};
+}
+
+@DataClassName('SpotPartVertexEntry')
+class SpotPartVerticesTable extends Table {
+  TextColumn get id => text()();
+  TextColumn get partId => text().references(SpotPartsTable, #id, onDelete: KeyAction.cascade)();
+  IntColumn get position => integer()();
   RealColumn get latitude => real()();
   RealColumn get longitude => real()();
-  DateTimeColumn get createdAt => dateTime().withDefault(currentDateAndTime)();
 
   @override
   Set<Column> get primaryKey => {id};
@@ -60,7 +84,7 @@ class FindPhotosTable extends Table {
   Set<Column> get primaryKey => {id};
 }
 
-@DriftDatabase(tables: [SpeciesTable, SpotsTable, FindsTable, FindPhotosTable])
+@DriftDatabase(tables: [SpeciesTable, SpotsTable, SpotPartsTable, SpotPartVerticesTable, FindsTable, FindPhotosTable])
 class AppDatabase extends _$AppDatabase {
   AppDatabase() : super(_openConnection());
 

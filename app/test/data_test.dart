@@ -2,15 +2,18 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:shrooom/core/geometry/geometry_ops.dart';
+import 'package:shrooom/core/geometry/spot_geometry.dart';
+import 'package:shrooom/core/utils/geo_utils.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/photo_store.dart';
 import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/data/repositories/spot_repository.dart';
-import 'package:shrooom/core/utils/geo_utils.dart';
 
 AppDatabase newDb() => AppDatabase.forTesting(NativeDatabase.memory());
 
@@ -18,7 +21,85 @@ final Uint8List tinyPng = base64Decode(
   'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==',
 );
 
+// ~1 degré de latitude ≈ 111 km : 0.001° ≈ 111 m
 void main() {
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+
+  group('géométrie pure', () {
+    test('point-in-polygon : dedans, dehors, cas de la croix', () {
+      final square = [
+        const GeoPoint(48.400, 2.350),
+        const GeoPoint(48.400, 2.360),
+        const GeoPoint(48.410, 2.360),
+        const GeoPoint(48.410, 2.350),
+      ];
+      expect(pointInPolygon(const GeoPoint(48.405, 2.355), square), isTrue);
+      expect(pointInPolygon(const GeoPoint(48.420, 2.355), square), isFalse);
+      expect(pointInPolygon(const GeoPoint(48.395, 2.345), square), isFalse);
+    });
+
+    test('geometryContains : point, cercle, zone', () {
+      const point = SpotPoint(GeoPoint(48.400, 2.350));
+      const circle = SpotCircle(GeoPoint(48.400, 2.350), 200);
+      final area = SpotArea([
+        const GeoPoint(48.400, 2.350),
+        const GeoPoint(48.400, 2.360),
+        const GeoPoint(48.410, 2.360),
+        const GeoPoint(48.410, 2.350),
+      ]);
+
+      // point : tolérance ~50 m
+      expect(geometryContains(point, const GeoPoint(48.4002, 2.3502)), isTrue);
+      expect(geometryContains(point, const GeoPoint(48.410, 2.350)), isFalse);
+      // cercle
+      expect(geometryContains(circle, const GeoPoint(48.4005, 2.3505)), isTrue);
+      expect(geometryContains(circle, const GeoPoint(48.410, 2.350)), isFalse);
+      // zone
+      expect(geometryContains(area, const GeoPoint(48.405, 2.355)), isTrue);
+      expect(geometryContains(area, const GeoPoint(48.400, 2.345)), isFalse);
+    });
+
+    test('chevauchements : cercle-cercle, cercle-zone, zone-zone', () {
+      const c1 = SpotCircle(GeoPoint(48.400, 2.350), 300);
+      const c2 = SpotCircle(GeoPoint(48.401, 2.350), 300);
+      const c3 = SpotCircle(GeoPoint(48.410, 2.350), 100);
+      expect(geometriesOverlap(c1, c2), isTrue);
+      expect(geometriesOverlap(c1, c3), isFalse);
+
+      final area = SpotArea([
+        const GeoPoint(48.400, 2.350),
+        const GeoPoint(48.400, 2.352),
+        const GeoPoint(48.402, 2.352),
+        const GeoPoint(48.402, 2.350),
+      ]);
+      expect(geometriesOverlap(c1, area), isTrue);
+      expect(geometriesOverlap(c3, area), isFalse);
+
+      final areaFar = SpotArea([
+        const GeoPoint(48.410, 2.350),
+        const GeoPoint(48.410, 2.352),
+        const GeoPoint(48.412, 2.352),
+        const GeoPoint(48.412, 2.350),
+      ]);
+      expect(geometriesOverlap(area, areaFar), isFalse);
+    });
+
+    test('recouvrement : zone ⊃ cercle, cercle ⊃ cercle, zone ⊄ cercle', () {
+      final bigArea = SpotArea([
+        const GeoPoint(48.395, 2.345),
+        const GeoPoint(48.395, 2.365),
+        const GeoPoint(48.415, 2.365),
+        const GeoPoint(48.415, 2.345),
+      ]);
+      const smallCircle = SpotCircle(GeoPoint(48.400, 2.350), 200);
+      const midCircle = SpotCircle(GeoPoint(48.400, 2.350), 500);
+      expect(geometryCovers(bigArea, smallCircle), isTrue);
+      expect(geometryCovers(bigArea, midCircle), isFalse);
+      expect(geometryCovers(midCircle, smallCircle), isTrue);
+      expect(geometryCovers(smallCircle, bigArea), isFalse);
+    });
+  });
+
   test('espèces : création libre et déduplication insensible à la casse', () async {
     final db = newDb();
     final repo = SpeciesRepository(db);
@@ -35,6 +116,89 @@ void main() {
     await db.close();
   });
 
+  test('spots : création disjointe, fusion au chevauchement, simplification', () async {
+    final db = newDb();
+    final repo = SpotRepository(db);
+
+    // 1. géométrie isolée → nouveau spot
+    final spot1 = await repo.upsert(
+      const SpotCircle(GeoPoint(48.400, 2.350), 300),
+      name: 'Zone cèpes',
+    );
+    expect(spot1.spot.name, 'Zone cèpes');
+    expect(spot1.parts, hasLength(1));
+
+    // 2. trouvaille dans le cercle → même spot
+    final containing = await repo.spotContainingPoint(48.4005, 2.3505);
+    expect(containing?.spot.id, spot1.spot.id);
+    expect(await repo.spotContainingPoint(48.410, 2.350), isNull);
+
+    // 3. cercle chevauchant → fusion dans le même spot, 2 parties
+    final merged = await repo.upsert(
+      const SpotCircle(GeoPoint(48.401, 2.350), 300),
+    );
+    expect(merged.spot.id, spot1.spot.id, reason: 'chevauchement → fusion');
+    expect(merged.spot.name, 'Zone cèpes', reason: 'le nom est conservé');
+    expect(merged.parts, hasLength(2), reason: 'le cercle ajouté devient une partie');
+
+    // 4. zone qui recouvre tout → les 2 cercles sont simplifiés
+    final areaCovering = SpotArea([
+      const GeoPoint(48.390, 2.340),
+      const GeoPoint(48.390, 2.360),
+      const GeoPoint(48.415, 2.360),
+      const GeoPoint(48.415, 2.340),
+    ]);
+    final simplified = await repo.upsert(areaCovering);
+    expect(simplified.spot.id, spot1.spot.id);
+    expect(simplified.parts, hasLength(1), reason: 'les cercles recouverts par la zone disparaissent');
+    expect(simplified.parts.first.geometry, isA<SpotArea>());
+
+    // 5. géométrie loin de tout → nouveau spot distinct
+    final spot2 = await repo.upsert(
+      const SpotPoint(GeoPoint(47.100, 1.500)),
+    );
+    expect(spot2.spot.id, isNot(spot1.spot.id));
+
+    final all = await repo.watchAll().first;
+    expect(all, hasLength(2));
+    await db.close();
+  });
+
+  test('spots : le point d\'une trouvaille rattache au bon spot', () async {
+    final db = newDb();
+    final spotRepo = SpotRepository(db);
+    final speciesRepo = SpeciesRepository(db);
+    final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
+    addTearDown(() async => tmpDir.delete(recursive: true));
+    final findRepo = FindRepository(db, PhotoStore(tmpDir));
+
+    final spot = await spotRepo.upsert(
+      const SpotCircle(GeoPoint(48.400, 2.350), 300),
+      name: 'Zone cèpes',
+    );
+    final species = await speciesRepo.getOrCreateByName('Cèpe de Bordeaux');
+
+    final containing = await spotRepo.spotContainingPoint(48.4005, 2.3505);
+    final findId = (await findRepo.save(
+      FindDraft(
+        speciesId: species.id,
+        spotId: containing?.spot.id,
+        latitude: 48.4005,
+        longitude: 2.3505,
+        foundAt: DateTime(2026, 10, 14),
+      ),
+    )).id;
+
+    final bySpot = await findRepo.watchBySpot(spot.spot.id).first;
+    expect(bySpot, hasLength(1));
+    expect(bySpot.first.find.id, findId);
+
+    await findRepo.attachToSpot(findId, null);
+    final detached = await findRepo.watchBySpot(spot.spot.id).first;
+    expect(detached, isEmpty);
+    await db.close();
+  });
+
   test('trouvailles : save avec photos, puis watchAll expose espèce + photos', () async {
     final db = newDb();
     final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
@@ -44,10 +208,7 @@ void main() {
     final repo = FindRepository(db, store);
 
     final species = await speciesRepo.getOrCreateByName('Girolle');
-    final file = await store.saveTemporary(
-      tinyPng,
-      fileExtension: 'png',
-    );
+    final file = await store.saveTemporary(tinyPng, fileExtension: 'png');
     final fileName = file.uri.pathSegments.last;
     expect(store.temporaryFile(fileName), isNotNull);
 
@@ -59,9 +220,7 @@ void main() {
         quantity: 3,
         uncertain: true,
         foundAt: DateTime(2026, 10, 14, 9, 30),
-        photos: [
-          DraftPhoto(fileName: fileName, latitude: 48.401, longitude: 2.351),
-        ],
+        photos: [DraftPhoto(fileName: fileName, latitude: 48.401, longitude: 2.351)],
       ),
     );
 
@@ -79,47 +238,6 @@ void main() {
     expect(after, isEmpty);
     expect(store.permanentFile(all.first.photos.first.fileName), isNull,
         reason: 'le fichier photo doit être supprimé avec la trouvaille');
-    await db.close();
-  });
-
-  test('spots : création, nearest dans un rayon, rattachement de trouvailles', () async {
-    final db = newDb();
-    final spotRepo = SpotRepository(db);
-    final speciesRepo = SpeciesRepository(db);
-    final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
-    addTearDown(() async => tmpDir.delete(recursive: true));
-    final findRepo = FindRepository(db, PhotoStore(tmpDir));
-
-    final spot = await spotRepo.create(
-      name: 'Zone cèpes',
-      latitude: 48.400,
-      longitude: 2.350,
-    );
-
-    final near = await spotRepo.nearest(48.4001, 2.3501);
-    expect(near?.id, spot.id, reason: 'quelques mètres → trouvé');
-
-    final far = await spotRepo.nearest(48.42, 2.35);
-    expect(far, isNull, reason: 'hors du rayon par défaut → aucun');
-
-    final species = await speciesRepo.getOrCreateByName('Cèpe de Bordeaux');
-    final findId = (await findRepo.save(
-      FindDraft(
-        speciesId: species.id,
-        spotId: spot.id,
-        latitude: 48.400,
-        longitude: 2.350,
-        foundAt: DateTime(2026, 10, 14),
-      ),
-    )).id;
-
-    final bySpot = await findRepo.watchBySpot(spot.id).first;
-    expect(bySpot, hasLength(1));
-    expect(bySpot.first.find.id, findId);
-
-    await findRepo.attachToSpot(findId, null);
-    final detached = await findRepo.watchBySpot(spot.id).first;
-    expect(detached, isEmpty);
     await db.close();
   });
 
