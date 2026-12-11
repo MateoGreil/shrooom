@@ -52,5 +52,6 @@
   "mapFilterSpots": "Filtrer les spots",
   "mapRemoveFilter": "Retirer le filtre",
   "mapFilterBySpecies": "Filtrer par espèce",
+  "mapFilterAll": "Toutes",
   "mapMarkZone": "Marquer une zone de cueillette"
 }

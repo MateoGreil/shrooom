@@ -18,6 +18,10 @@ abstract final class AppColors {
 
   static const earth = Color(0xFF6D5136);
 
+  static const ocre = Color(0xFFC08A2D);
+  static const ocreInk = Color(0xFF8F6420);
+  static const forestHover = Color(0xFF31613B);
+
   static const line = Color(0xFFE4DCC6);
   static const lineStrong = Color(0xFFD2C7A8);
 
@@ -30,6 +34,19 @@ abstract final class AppColors {
   static const deadlyBg = Color(0xFFB3261E);
   static const deadlyTint = Color(0xFFF8DED7);
   static const deadlyInk = Color(0xFF8F1D16);
+
+  static const spotPalette = [
+    forest,
+    ocre,
+    terra,
+    earth,
+    muted,
+    ocreInk,
+    forestHover,
+    toxicBg,
+    toxicInk,
+    okBg,
+  ];
 
   static List<BoxShadow> get cardShadow => [
         BoxShadow(

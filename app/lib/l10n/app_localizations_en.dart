@@ -191,5 +191,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get mapFilterBySpecies => 'Filter by species';
 
   @override
+  String get mapFilterAll => 'All';
+
+  @override
   String get mapMarkZone => 'Mark a foraging zone';
 }

@@ -192,5 +192,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get mapFilterBySpecies => 'Filtrer par espèce';
 
   @override
+  String get mapFilterAll => 'Toutes';
+
+  @override
   String get mapMarkZone => 'Marquer une zone de cueillette';
 }
