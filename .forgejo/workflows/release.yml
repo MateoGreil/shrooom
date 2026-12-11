@@ -49,10 +49,10 @@ jobs:
             http://*)  CLONE_URL="http://x-access-token:${CI_TOKEN}@${URL#http://}" ;;
             *)         CLONE_URL="$URL" ;;
           esac
-          git clone --depth 1 --branch "${{ github.ref_name }}" "$CLONE_URL" app
+          git clone --depth 1 --branch "${{ github.ref_name }}" "$CLONE_URL" repo
       - name: Build release APK
         run: |
-          cd app
+          cd repo/app
           flutter pub get
           flutter build apk --release
       - name: Create draft release with APK
@@ -70,5 +70,5 @@ jobs:
           RELEASE_ID=$(echo "$RELEASE_JSON" | python3 -c 'import json,sys; print(json.load(sys.stdin)["id"])')
           curl -sf -X POST "$SERVER/api/v1/repos/$REPO/releases/$RELEASE_ID/assets?name=shrooom-$TAG.apk" \
             -H "Authorization: token $TOKEN" \
-            -F "attachment=@app/build/app/outputs/flutter-apk/app-release.apk"
+            -F "attachment=@repo/app/build/app/outputs/flutter-apk/app-release.apk"
           echo "Draft release created for $TAG — review and publish it."

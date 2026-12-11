@@ -44,12 +44,12 @@ jobs:
             http://*)  CLONE_URL="http://x-access-token:${CI_TOKEN}@${URL#http://}" ;;
             *)         CLONE_URL="$URL" ;;
           esac
-          git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "$CLONE_URL" app
+          git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "$CLONE_URL" repo
       - name: pub get
-        run: cd app && flutter pub get
+        run: cd repo/app && flutter pub get
       - name: gen-l10n
-        run: cd app && flutter gen-l10n
+        run: cd repo/app && flutter gen-l10n
       - name: analyze
-        run: cd app && flutter analyze --fatal-infos
+        run: cd repo/app && flutter analyze --fatal-infos
       - name: test
-        run: cd app && flutter test
+        run: cd repo/app && flutter test
