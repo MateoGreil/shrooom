@@ -1,0 +1,153 @@
+name: Mirror release to GitHub
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Published release tag to mirror (vX.Y.Z)"
+        required: true
+
+env:
+  GH_REPO: MateoGreil/shrooom
+
+jobs:
+  mirror:
+    name: Forgejo release → GitHub release → F-Droid publish
+    runs-on: ubuntu-latest
+    container:
+      image: ubuntu:24.04
+    steps:
+      - name: Install tools
+        run: |
+          set -euo pipefail
+          apt-get update
+          apt-get install -y --no-install-recommends git curl ca-certificates python3
+      - name: Fetch published Forgejo release and APK
+        env:
+          SERVER: ${{ github.server_url }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.inputs.tag }}
+          TOKEN: ${{ github.token || secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          case "$TAG" in
+            v*) ;;
+            *) echo "::error::Tag must look like vX.Y.Z, got '$TAG'"; exit 1 ;;
+          esac
+          curl -sf -H "Authorization: token $TOKEN" "$SERVER/api/v1/repos/$REPO/releases/tags/$TAG" -o release.json \
+            || { echo "::error::No Forgejo release found for tag $TAG (a draft must be published first)"; exit 1; }
+          python3 - <<'EOF'
+          import json, os, sys
+          release = json.load(open("release.json"))
+          tag = os.environ["TAG"]
+          if release.get("draft"):
+              sys.exit(f"::error::Release {tag} is still a draft — review and publish it on Forgejo first")
+          apks = [a for a in release.get("assets", []) if a["name"].endswith(".apk")]
+          preferred = [a for a in apks if a["name"] == f"shrooom-{tag}.apk"]
+          chosen = (preferred or apks or [None])[0]
+          if chosen is None:
+              sys.exit(f"::error::Release {tag} has no APK asset")
+          with open("asset_url", "w") as f:
+              f.write(chosen["browser_download_url"])
+          with open("release_name", "w") as f:
+              f.write(release.get("name") or f"Shrooom {tag}")
+          with open("release_body", "w") as f:
+              f.write(release.get("body") or "")
+          print(f"Release {tag} is published, APK asset: {chosen['name']}")
+          EOF
+          curl -sfL -H "Authorization: token $TOKEN" "$(cat asset_url)" -o "shrooom-$TAG.apk"
+          ls -l "shrooom-$TAG.apk"
+      - name: Push tag to GitHub mirror
+        env:
+          SERVER: ${{ github.server_url }}
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.event.inputs.tag }}
+          TOKEN: ${{ github.token || secrets.GITHUB_TOKEN }}
+          GH_MIRROR_TOKEN: ${{ secrets.GH_MIRROR_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$GH_MIRROR_TOKEN" ]; then
+            echo "::error::Missing GH_MIRROR_TOKEN secret"
+            exit 1
+          fi
+          STATUS=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH_MIRROR_TOKEN" \
+            "https://api.github.com/repos/$GH_REPO/git/ref/tags/$TAG")
+          if [ "$STATUS" = "200" ]; then
+            echo "Tag $TAG already on GitHub"
+            exit 0
+          fi
+          git init -q mirror
+          cd mirror
+          git fetch -q --depth 1 "https://x-access-token:${TOKEN}@${SERVER#https://}/$REPO.git" "refs/tags/$TAG:refs/tags/$TAG"
+          git push -q "https://x-access-token:${GH_MIRROR_TOKEN}@github.com/$GH_REPO.git" "refs/tags/$TAG:refs/tags/$TAG"
+          echo "Tag $TAG pushed to GitHub"
+      - name: Create or update GitHub release with APK
+        env:
+          TAG: ${{ github.event.inputs.tag }}
+          GH_MIRROR_TOKEN: ${{ secrets.GH_MIRROR_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 - <<'EOF'
+          import json, os, sys, urllib.error, urllib.parse, urllib.request
+          tag = os.environ["TAG"]
+          repo = os.environ["GH_REPO"]
+          token = os.environ["GH_MIRROR_TOKEN"]
+          asset_name = f"shrooom-{tag}.apk"
+
+          def call(method, url, data=None, content_type="application/json"):
+              headers = {
+                  "Authorization": f"Bearer {token}",
+                  "Accept": "application/vnd.github+json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+              }
+              if data is not None:
+                  headers["Content-Type"] = content_type
+              req = urllib.request.Request(url, data=data, method=method, headers=headers)
+              try:
+                  with urllib.request.urlopen(req) as resp:
+                      body = resp.read()
+                      return resp.status, json.loads(body) if body else None
+              except urllib.error.HTTPError as err:
+                  return err.code, err.read().decode(errors="replace")
+
+          api = f"https://api.github.com/repos/{repo}"
+          payload = {
+              "tag_name": tag,
+              "name": open("release_name").read(),
+              "body": open("release_body").read(),
+              "draft": False,
+              "prerelease": False,
+          }
+          status, release = call("GET", f"{api}/releases/tags/{tag}")
+          if status == 404:
+              status, release = call("POST", f"{api}/releases", json.dumps(payload).encode())
+              if status == 422:
+                  status, release = call("GET", f"{api}/releases/tags/{tag}")
+          if status not in (200, 201):
+              sys.exit(f"::error::Cannot get or create GitHub release {tag}: HTTP {status} {release}")
+          status, release = call("PATCH", f"{api}/releases/{release['id']}", json.dumps(payload).encode())
+          if status != 200:
+              sys.exit(f"::error::Cannot update GitHub release {tag}: HTTP {status} {release}")
+          for asset in release.get("assets", []):
+              if asset["name"] == asset_name:
+                  status, _ = call("DELETE", f"{api}/releases/assets/{asset['id']}")
+                  if status != 204:
+                      sys.exit(f"::error::Cannot delete previous asset {asset_name}: HTTP {status}")
+          upload_url = release["upload_url"].split("{")[0] + "?" + urllib.parse.urlencode({"name": asset_name})
+          with open(asset_name, "rb") as f:
+              status, asset = call("POST", upload_url, f.read(), "application/vnd.android.package-archive")
+          if status != 201:
+              sys.exit(f"::error::Cannot upload {asset_name}: HTTP {status} {asset}")
+          print(f"GitHub release {tag}: {release['html_url']} (asset {asset_name})")
+          EOF
+      - name: Trigger F-Droid publish on GitHub
+        env:
+          TAG: ${{ github.event.inputs.tag }}
+          GH_MIRROR_TOKEN: ${{ secrets.GH_MIRROR_TOKEN }}
+        run: |
+          set -euo pipefail
+          curl -sf -X POST "https://api.github.com/repos/$GH_REPO/dispatches" \
+            -H "Authorization: Bearer $GH_MIRROR_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -d "{\"event_type\":\"fdroid-publish\",\"client_payload\":{\"tag\":\"$TAG\"}}"
+          echo "fdroid-publish dispatched — see https://github.com/$GH_REPO/actions"
