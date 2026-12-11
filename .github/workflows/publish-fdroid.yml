@@ -100,7 +100,7 @@ jobs:
           set -euo pipefail
           cd fdroid
           python3 - <<'EOF'
-          import glob, os
+          import glob, os, struct, zipfile
           from loguru import logger
           logger.remove()
           from androguard.core.apk import APK
@@ -109,17 +109,45 @@ jobs:
               raise SystemExit('no APK to extract the icon from')
           apk = APK(apks[-1])
           app_id = apk.get_package()
-          icon_path = apk.get_app_icon()
-          if not icon_path:
-              raise SystemExit('no launcher icon found in the APK')
-          data = apk.get_file(icon_path)
-          os.makedirs(f'metadata/{app_id}', exist_ok=True)
-          with open(f'metadata/{app_id}/icon.png', 'wb') as f:
-              f.write(data)
-          print(f'icon extracted: {len(data)} bytes from {icon_path} for {app_id}')
+          best = None
+          with zipfile.ZipFile(apks[-1]) as z:
+              for name in z.namelist():
+                  if not name.startswith('res/'):
+                      continue
+                  with z.open(name) as f:
+                      header = f.read(24)
+                  if header[:8] != b'\x89PNG\r\n\x1a\n':
+                      continue
+                  width, height = struct.unpack('>II', header[16:24])
+                  if width != height or not 128 <= width <= 512:
+                      continue
+                  size = z.getinfo(name).file_size
+                  if best is None or size > best[1]:
+                      best = (name, size, width)
+              if best:
+                  name, _, width = best
+                  data = z.read(name)
+                  print(f'selected {name}: square {width}x{width}px PNG, {len(data)} bytes')
+              else:
+                  icon_path = apk.get_app_icon()
+                  if not icon_path:
+                      raise SystemExit('no launcher icon found in the APK')
+                  data = apk.get_file(icon_path)
+                  print(f'no square PNG 128-512px found in res/, falling back to {icon_path} ({len(data)} bytes)')
+          destinations = [
+              'icon.png',
+              f'metadata/{app_id}/icon.png',
+              f'metadata/{app_id}/icon-640.png',
+              f'metadata/{app_id}/en-US/icon.png',
+          ]
+          for dest in destinations:
+              parent = os.path.dirname(dest)
+              if parent:
+                  os.makedirs(parent, exist_ok=True)
+              with open(dest, 'wb') as f:
+                  f.write(data)
+          print(f'icon for {app_id} written to {", ".join(destinations)}')
           EOF
-          APP_ID=$(python3 -c "import glob; from loguru import logger; logger.remove(); from androguard.core.apk import APK; print(APK(sorted(glob.glob('repo/*.apk'))[-1]).get_package())")
-          cp "metadata/$APP_ID/icon.png" icon.png
           file icon.png
       - name: Build signed index
         run: |
