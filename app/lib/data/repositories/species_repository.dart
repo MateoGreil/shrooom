@@ -1,0 +1,46 @@
+import 'package:drift/drift.dart';
+
+import '../../core/utils/new_id.dart';
+import '../db/database.dart';
+
+class SpeciesRepository {
+  SpeciesRepository(this._db);
+
+  final AppDatabase _db;
+
+  String _keyFor(String name) => name.trim().toLowerCase();
+
+  Stream<List<SpeciesEntry>> watchAll() {
+    return (_db.select(_db.speciesTable)
+          ..orderBy([(t) => OrderingTerm(expression: t.name)]))
+        .watch();
+  }
+
+  Stream<List<SpeciesEntry>> suggest(String query, {int limit = 8}) {
+    final key = _keyFor(query);
+    if (key.isEmpty) return watchAll().map((list) => list.take(limit).toList());
+    return (_db.select(_db.speciesTable)
+          ..where((t) => t.nameKey.like('$key%'))
+          ..orderBy([(t) => OrderingTerm(expression: t.name)])
+          ..limit(limit))
+        .watch();
+  }
+
+  Future<SpeciesEntry> getOrCreateByName(String name) async {
+    final trimmed = name.trim();
+    assert(trimmed.isNotEmpty, 'Le nom d\'espèce ne peut pas être vide');
+    final key = _keyFor(trimmed);
+
+    final existing = await (_db.select(_db.speciesTable)
+          ..where((t) => t.nameKey.equals(key))
+          ..limit(1))
+        .getSingleOrNull();
+    if (existing != null) return existing;
+
+    final id = newId();
+    await _db
+        .into(_db.speciesTable)
+        .insert(SpeciesTableCompanion.insert(id: id, name: trimmed, nameKey: key));
+    return SpeciesEntry(id: id, name: trimmed, nameKey: key);
+  }
+}

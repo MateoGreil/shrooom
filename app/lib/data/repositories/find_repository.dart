@@ -1,0 +1,161 @@
+import 'package:drift/drift.dart';
+
+import '../../core/utils/new_id.dart';
+import '../db/database.dart';
+import '../photo_store.dart';
+
+class DraftPhoto {
+  DraftPhoto({
+    required this.fileName,
+    this.latitude,
+    this.longitude,
+    this.takenAt,
+  });
+
+  final String fileName;
+  final double? latitude;
+  final double? longitude;
+  final DateTime? takenAt;
+}
+
+class FindDraft {
+  FindDraft({
+    required this.speciesId,
+    this.spotId,
+    this.latitude,
+    this.longitude,
+    this.quantity,
+    this.uncertain = false,
+    required this.foundAt,
+    List<DraftPhoto> photos = const [],
+  }) : photos = List.of(photos);
+
+  final String speciesId;
+  final String? spotId;
+  final double? latitude;
+  final double? longitude;
+  final int? quantity;
+  final bool uncertain;
+  final DateTime foundAt;
+  final List<DraftPhoto> photos;
+}
+
+class FindWithDetails {
+  FindWithDetails({
+    required this.find,
+    required this.species,
+    required this.photos,
+  });
+
+  final FindEntry find;
+  final SpeciesEntry species;
+  final List<FindPhotoEntry> photos;
+}
+
+class FindRepository {
+  FindRepository(this._db, this._photoStore);
+
+  final AppDatabase _db;
+  final PhotoStore _photoStore;
+
+  Stream<List<FindWithDetails>> watchAll() {
+    final query = _db.select(_db.findsTable).join([
+      innerJoin(_db.speciesTable,
+          _db.speciesTable.id.equalsExp(_db.findsTable.speciesId)),
+      leftOuterJoin(_db.findPhotosTable,
+          _db.findPhotosTable.findId.equalsExp(_db.findsTable.id)),
+    ]);
+    query.orderBy([
+      OrderingTerm.desc(_db.findsTable.foundAt),
+      OrderingTerm.asc(_db.findPhotosTable.createdAt),
+    ]);
+    return query.watch().map(_groupRows);
+  }
+
+  Stream<List<FindWithDetails>> watchBySpot(String spotId) {
+    final query = _db.select(_db.findsTable).join([
+      innerJoin(_db.speciesTable,
+          _db.speciesTable.id.equalsExp(_db.findsTable.speciesId)),
+      leftOuterJoin(_db.findPhotosTable,
+          _db.findPhotosTable.findId.equalsExp(_db.findsTable.id)),
+    ])
+      ..where(_db.findsTable.spotId.equals(spotId));
+    query.orderBy([
+      OrderingTerm.desc(_db.findsTable.foundAt),
+      OrderingTerm.asc(_db.findPhotosTable.createdAt),
+    ]);
+    return query.watch().map(_groupRows);
+  }
+
+  List<FindWithDetails> _groupRows(List<TypedResult> rows) {
+    final finds = <String, FindWithDetails>{};
+    for (final row in rows) {
+      final find = row.readTable(_db.findsTable);
+      final species = row.readTable(_db.speciesTable);
+      final entry =
+          finds.putIfAbsent(find.id, () => FindWithDetails(find: find, species: species, photos: []));
+      final photo = row.readTableOrNull(_db.findPhotosTable);
+      if (photo != null) entry.photos.add(photo);
+    }
+    return finds.values.toList();
+  }
+
+  Future<FindEntry> save(FindDraft draft) async {
+    final findId = newId();
+    final photosPromoted = <DraftPhoto>[];
+    for (final photo in draft.photos) {
+      final promoted = await _photoStore.promoteToPermanent(photo.fileName);
+      photosPromoted.add(DraftPhoto(
+        fileName: promoted,
+        latitude: photo.latitude,
+        longitude: photo.longitude,
+        takenAt: photo.takenAt,
+      ));
+    }
+
+    await _db.batch((batch) {
+      batch.insert(
+        _db.findsTable,
+        FindsTableCompanion.insert(
+          id: findId,
+          speciesId: draft.speciesId,
+          spotId: Value(draft.spotId),
+          latitude: Value(draft.latitude),
+          longitude: Value(draft.longitude),
+          quantity: Value(draft.quantity),
+          uncertain: Value(draft.uncertain),
+          foundAt: draft.foundAt,
+        ),
+      );
+      for (final photo in photosPromoted) {
+        batch.insert(
+          _db.findPhotosTable,
+          FindPhotosTableCompanion.insert(
+            id: newId(),
+            findId: findId,
+            fileName: photo.fileName,
+            latitude: Value(photo.latitude),
+            longitude: Value(photo.longitude),
+            takenAt: Value(photo.takenAt),
+          ),
+        );
+      }
+    });
+    return (_db.select(_db.findsTable)..where((t) => t.id.equals(findId)))
+        .getSingle();
+  }
+
+  Future<void> delete(String findId) async {
+    final photos =
+        await (_db.select(_db.findPhotosTable)..where((t) => t.findId.equals(findId))).get();
+    for (final photo in photos) {
+      await _photoStore.deletePermanent(photo.fileName);
+    }
+    await (_db.delete(_db.findsTable)..where((t) => t.id.equals(findId))).go();
+  }
+
+  Future<void> attachToSpot(String findId, String? spotId) async {
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
+        .write(FindsTableCompanion(spotId: Value(spotId)));
+  }
+}
