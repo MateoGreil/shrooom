@@ -36,8 +36,10 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 ### 💡 Carte des spots
 
 - Une carte qui montre tous les spots de champignons autour de soi
-- Affichage précis à définir (marqueurs, regroupement, par espèce…)
-- Comment un spot est créé (manuellement, ou émerge des trouvailles regroupées par proximité) : à définir
+- **Un spot est une forme géométrique** : un point, un cercle, ou une zone — et il peut cumuler plusieurs parties (ex. cercle + zone)
+- **Fusion automatique** : à la sauvegarde d'une géométrie, si elle chevauche un spot existant (en partie ou en totalité) elle fusionne dedans (nouvelle partie du même spot) ; si elle chevauche plusieurs spots, ils fusionnent en un seul ; sinon un nouveau spot est créé
+- **Simplification à chaque sauvegarde** : toute partie intégralement recouverte par une autre est supprimée (ex. un cercle recouvert par une zone disparaît)
+- Affichage précis des spots sur la carte : à définir
 
 ### 💡 Galerie photos
 
