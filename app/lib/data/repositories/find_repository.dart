@@ -72,6 +72,21 @@ class FindRepository {
     return query.watch().map(_groupRows);
   }
 
+  Stream<List<FindWithDetails>> watchBySpecies(String speciesId) {
+    final query = _db.select(_db.findsTable).join([
+      innerJoin(_db.speciesTable,
+          _db.speciesTable.id.equalsExp(_db.findsTable.speciesId)),
+      leftOuterJoin(_db.findPhotosTable,
+          _db.findPhotosTable.findId.equalsExp(_db.findsTable.id)),
+    ])
+      ..where(_db.findsTable.speciesId.equals(speciesId));
+    query.orderBy([
+      OrderingTerm.desc(_db.findsTable.foundAt),
+      OrderingTerm.asc(_db.findPhotosTable.createdAt),
+    ]);
+    return query.watch().map(_groupRows);
+  }
+
   Stream<List<FindWithDetails>> watchBySpot(String spotId) {
     final query = _db.select(_db.findsTable).join([
       innerJoin(_db.speciesTable,
@@ -157,5 +172,32 @@ class FindRepository {
   Future<void> attachToSpot(String findId, String? spotId) async {
     await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
         .write(FindsTableCompanion(spotId: Value(spotId)));
+  }
+
+  /// Incrémente la quantité (bouton +1 de l'accueil), minimum 1.
+  Future<void> incrementQuantity(String findId, {int delta = 1}) async {
+    final find =
+        await (_db.select(_db.findsTable)..where((t) => t.id.equals(findId)))
+            .getSingle();
+    final next = (find.quantity ?? 1) + delta;
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
+        .write(FindsTableCompanion(
+          quantity: Value(next < 1 ? 1 : next),
+        ));
+  }
+
+  /// Ajoute une photo à une trouvaille existante (bouton appareil photo de l'accueil).
+  Future<void> addPhoto(String findId, DraftPhoto photo) async {
+    final promoted = await _photoStore.promoteToPermanent(photo.fileName);
+    await _db.into(_db.findPhotosTable).insert(
+          FindPhotosTableCompanion.insert(
+            id: newId(),
+            findId: findId,
+            fileName: promoted,
+            latitude: Value(photo.latitude),
+            longitude: Value(photo.longitude),
+            takenAt: Value(photo.takenAt),
+          ),
+        );
   }
 }

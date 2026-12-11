@@ -121,6 +121,300 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Map'**
   String get tabMap;
+
+  /// No description provided for @mushroomCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1 {1 mushroom} other {{count} mushrooms}}'**
+  String mushroomCount(num count);
+
+  /// No description provided for @speciesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1 {1 species} other {{count} species}}'**
+  String speciesCount(num count);
+
+  /// No description provided for @actionCancel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel'**
+  String get actionCancel;
+
+  /// No description provided for @actionContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue'**
+  String get actionContinue;
+
+  /// No description provided for @semanticsRecenter.
+  ///
+  /// In en, this message translates to:
+  /// **'Recenter on my position'**
+  String get semanticsRecenter;
+
+  /// No description provided for @semanticsAddPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a photo'**
+  String get semanticsAddPhoto;
+
+  /// No description provided for @semanticsRemovePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove this photo'**
+  String get semanticsRemovePhoto;
+
+  /// No description provided for @semanticsAddPhotoToFind.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a photo to this find'**
+  String get semanticsAddPhotoToFind;
+
+  /// No description provided for @semanticsPlusOne.
+  ///
+  /// In en, this message translates to:
+  /// **'One more mushroom'**
+  String get semanticsPlusOne;
+
+  /// No description provided for @semanticsSeeFindOnMap.
+  ///
+  /// In en, this message translates to:
+  /// **'View this find on the map'**
+  String get semanticsSeeFindOnMap;
+
+  /// No description provided for @homeGreeting.
+  ///
+  /// In en, this message translates to:
+  /// **'Hello'**
+  String get homeGreeting;
+
+  /// No description provided for @homeTodaySection.
+  ///
+  /// In en, this message translates to:
+  /// **'Today'**
+  String get homeTodaySection;
+
+  /// No description provided for @homeRecord.
+  ///
+  /// In en, this message translates to:
+  /// **'Record a mushroom'**
+  String get homeRecord;
+
+  /// No description provided for @homeEmptyToday.
+  ///
+  /// In en, this message translates to:
+  /// **'No finds today — go for a walk!'**
+  String get homeEmptyToday;
+
+  /// No description provided for @findsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'My mushrooms'**
+  String get findsTitle;
+
+  /// No description provided for @findsBySpecies.
+  ///
+  /// In en, this message translates to:
+  /// **'By species'**
+  String get findsBySpecies;
+
+  /// No description provided for @findsByDate.
+  ///
+  /// In en, this message translates to:
+  /// **'By date'**
+  String get findsByDate;
+
+  /// No description provided for @findsUncertainChip.
+  ///
+  /// In en, this message translates to:
+  /// **'Maybe?'**
+  String get findsUncertainChip;
+
+  /// No description provided for @speciesSeeAllFinds.
+  ///
+  /// In en, this message translates to:
+  /// **'See all finds'**
+  String get speciesSeeAllFinds;
+
+  /// No description provided for @recordStepPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Photo'**
+  String get recordStepPhoto;
+
+  /// No description provided for @recordStepSpecies.
+  ///
+  /// In en, this message translates to:
+  /// **'Species'**
+  String get recordStepSpecies;
+
+  /// No description provided for @recordStepLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get recordStepLocation;
+
+  /// No description provided for @recordStep1Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Add photos'**
+  String get recordStep1Title;
+
+  /// No description provided for @recordStep1Subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional — take as many as you like: one per mushroom, or several angles.'**
+  String get recordStep1Subtitle;
+
+  /// No description provided for @recordTakePhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Take a photo'**
+  String get recordTakePhoto;
+
+  /// No description provided for @recordPickFromGallery.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose from gallery'**
+  String get recordPickFromGallery;
+
+  /// No description provided for @recordStep2Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Which species did you find?'**
+  String get recordStep2Title;
+
+  /// No description provided for @recordStep2Subtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Type the name freely — your past entries are suggested.'**
+  String get recordStep2Subtitle;
+
+  /// No description provided for @recordSpeciesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Type a name…'**
+  String get recordSpeciesHint;
+
+  /// No description provided for @recordAlreadyRegistered.
+  ///
+  /// In en, this message translates to:
+  /// **'Already registered'**
+  String get recordAlreadyRegistered;
+
+  /// No description provided for @recordCreateSpecies.
+  ///
+  /// In en, this message translates to:
+  /// **'Create “{name}”'**
+  String recordCreateSpecies(Object name);
+
+  /// No description provided for @recordNotSure.
+  ///
+  /// In en, this message translates to:
+  /// **'I\'m not sure'**
+  String get recordNotSure;
+
+  /// No description provided for @recordNotSureHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'The mushroom will be marked “to verify” in your journal.'**
+  String get recordNotSureHelp;
+
+  /// No description provided for @recordQuantity.
+  ///
+  /// In en, this message translates to:
+  /// **'How many mushrooms?'**
+  String get recordQuantity;
+
+  /// No description provided for @recordStep3Title.
+  ///
+  /// In en, this message translates to:
+  /// **'Where did you find it?'**
+  String get recordStep3Title;
+
+  /// No description provided for @recordStep3PinSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional — the pin is prefilled: the photo\'s location, or your current position. Drag it to adjust, or skip this step to record without a location.'**
+  String get recordStep3PinSubtitle;
+
+  /// No description provided for @recordStep3CircleSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'A circle around the point, as big as you want — drag the handle to adjust the radius.'**
+  String get recordStep3CircleSubtitle;
+
+  /// No description provided for @recordStep3PolygonSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Place points on the map — they are connected automatically to outline the zone.'**
+  String get recordStep3PolygonSubtitle;
+
+  /// No description provided for @locationModePin.
+  ///
+  /// In en, this message translates to:
+  /// **'Pin'**
+  String get locationModePin;
+
+  /// No description provided for @locationModeCircle.
+  ///
+  /// In en, this message translates to:
+  /// **'Round zone'**
+  String get locationModeCircle;
+
+  /// No description provided for @locationModePolygon.
+  ///
+  /// In en, this message translates to:
+  /// **'Point zone'**
+  String get locationModePolygon;
+
+  /// No description provided for @recordSkipLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip this step'**
+  String get recordSkipLocation;
+
+  /// No description provided for @recordNoLocationNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Without a location, the mushroom is recorded in your journal but won\'t appear on the map.'**
+  String get recordNoLocationNote;
+
+  /// No description provided for @recordSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save the mushroom'**
+  String get recordSave;
+
+  /// No description provided for @mapSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search a place, a species…'**
+  String get mapSearchHint;
+
+  /// No description provided for @mapFilterSpots.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter spots'**
+  String get mapFilterSpots;
+
+  /// No description provided for @mapRemoveFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove filter'**
+  String get mapRemoveFilter;
+
+  /// No description provided for @mapFilterBySpecies.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter by species'**
+  String get mapFilterBySpecies;
+
+  /// No description provided for @mapMarkZone.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark a foraging zone'**
+  String get mapMarkZone;
 }
 
 class _AppLocalizationsDelegate

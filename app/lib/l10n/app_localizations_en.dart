@@ -20,4 +20,176 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get tabMap => 'Map';
+
+  @override
+  String mushroomCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mushrooms',
+      one: '1 mushroom',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String speciesCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count species',
+      one: '1 species',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get actionCancel => 'Cancel';
+
+  @override
+  String get actionContinue => 'Continue';
+
+  @override
+  String get semanticsRecenter => 'Recenter on my position';
+
+  @override
+  String get semanticsAddPhoto => 'Add a photo';
+
+  @override
+  String get semanticsRemovePhoto => 'Remove this photo';
+
+  @override
+  String get semanticsAddPhotoToFind => 'Add a photo to this find';
+
+  @override
+  String get semanticsPlusOne => 'One more mushroom';
+
+  @override
+  String get semanticsSeeFindOnMap => 'View this find on the map';
+
+  @override
+  String get homeGreeting => 'Hello';
+
+  @override
+  String get homeTodaySection => 'Today';
+
+  @override
+  String get homeRecord => 'Record a mushroom';
+
+  @override
+  String get homeEmptyToday => 'No finds today — go for a walk!';
+
+  @override
+  String get findsTitle => 'My mushrooms';
+
+  @override
+  String get findsBySpecies => 'By species';
+
+  @override
+  String get findsByDate => 'By date';
+
+  @override
+  String get findsUncertainChip => 'Maybe?';
+
+  @override
+  String get speciesSeeAllFinds => 'See all finds';
+
+  @override
+  String get recordStepPhoto => 'Photo';
+
+  @override
+  String get recordStepSpecies => 'Species';
+
+  @override
+  String get recordStepLocation => 'Location';
+
+  @override
+  String get recordStep1Title => 'Add photos';
+
+  @override
+  String get recordStep1Subtitle =>
+      'Optional — take as many as you like: one per mushroom, or several angles.';
+
+  @override
+  String get recordTakePhoto => 'Take a photo';
+
+  @override
+  String get recordPickFromGallery => 'Choose from gallery';
+
+  @override
+  String get recordStep2Title => 'Which species did you find?';
+
+  @override
+  String get recordStep2Subtitle =>
+      'Type the name freely — your past entries are suggested.';
+
+  @override
+  String get recordSpeciesHint => 'Type a name…';
+
+  @override
+  String get recordAlreadyRegistered => 'Already registered';
+
+  @override
+  String recordCreateSpecies(Object name) {
+    return 'Create “$name”';
+  }
+
+  @override
+  String get recordNotSure => 'I\'m not sure';
+
+  @override
+  String get recordNotSureHelp =>
+      'The mushroom will be marked “to verify” in your journal.';
+
+  @override
+  String get recordQuantity => 'How many mushrooms?';
+
+  @override
+  String get recordStep3Title => 'Where did you find it?';
+
+  @override
+  String get recordStep3PinSubtitle =>
+      'Optional — the pin is prefilled: the photo\'s location, or your current position. Drag it to adjust, or skip this step to record without a location.';
+
+  @override
+  String get recordStep3CircleSubtitle =>
+      'A circle around the point, as big as you want — drag the handle to adjust the radius.';
+
+  @override
+  String get recordStep3PolygonSubtitle =>
+      'Place points on the map — they are connected automatically to outline the zone.';
+
+  @override
+  String get locationModePin => 'Pin';
+
+  @override
+  String get locationModeCircle => 'Round zone';
+
+  @override
+  String get locationModePolygon => 'Point zone';
+
+  @override
+  String get recordSkipLocation => 'Skip this step';
+
+  @override
+  String get recordNoLocationNote =>
+      'Without a location, the mushroom is recorded in your journal but won\'t appear on the map.';
+
+  @override
+  String get recordSave => 'Save the mushroom';
+
+  @override
+  String get mapSearchHint => 'Search a place, a species…';
+
+  @override
+  String get mapFilterSpots => 'Filter spots';
+
+  @override
+  String get mapRemoveFilter => 'Remove filter';
+
+  @override
+  String get mapFilterBySpecies => 'Filter by species';
+
+  @override
+  String get mapMarkZone => 'Mark a foraging zone';
 }

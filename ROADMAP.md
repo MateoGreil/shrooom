@@ -31,7 +31,7 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 1. **Photo** *(optionnelle)* — prise depuis l'app ou choisie dans la galerie
 2. **Identification** — l'utilisateur tape librement le nom ; en commençant à taper, on lui propose les noms qu'il a déjà saisis ; si le nom est inconnu, on le crée. Aucune info sur le champignon à ce stade (pas de fiche, pas de comestibilité). Possibilité de marquer « Peut-être » quand on n'est pas sûr
-3. **Lieu** — un pin est pré-rempli sur la carte : lieu de prise de vue de la photo (si photo de galerie avec GPS), sinon le lieu actuel (photo prise depuis l'app ou sans photo) ; le lieu reste modifiable en sélectionnant/déplaçant le pin sur la carte
+3. **Lieu** — optionnel, avec **3 modes** : *Pin* (pré-rempli : lieu de la photo ou position actuelle, déplaçable, cercle de précision), *Zone ronde* (poignée pour ajuster le rayon), *Zone à points* (sommets reliés automatiquement) ; possibilité de passer l'étape (trouvaille sans lieu, absente de la carte)
 
 ### 💡 Carte des spots
 
@@ -41,10 +41,15 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 - **Simplification à chaque sauvegarde** : toute partie intégralement recouverte par une autre est supprimée (ex. un cercle recouvert par une zone disparaît)
 - Affichage précis des spots sur la carte : à définir
 
-### 💡 Galerie photos
+### 💡 Journal — Mes champignons
 
-- Toutes les photos sont liées aux trouvailles
-- Consultation par spot ou par espèce
+- Liste des trouvailles avec bascule **Par espèces** (une ligne par espèce) / **Par date** (sections par jour avec compteurs)
+- Mention « Peut-être ? » sur les trouvailles incertaines
+- Page espèce : photos des trouvailles groupées par date, accès à la carte filtrée sur l'espèce
+
+### 💡 Accueil
+
+- Trouvailles du jour avec **+1** et ajout photo rapide, bouton « Enregistrer un champignon »
 
 ---
 

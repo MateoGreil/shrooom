@@ -20,4 +20,177 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get tabMap => 'Carte';
+
+  @override
+  String mushroomCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count champignons',
+      one: '1 champignon',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String speciesCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count espèces',
+      one: '1 espèce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get actionCancel => 'Annuler';
+
+  @override
+  String get actionContinue => 'Continuer';
+
+  @override
+  String get semanticsRecenter => 'Recentrer sur ma position';
+
+  @override
+  String get semanticsAddPhoto => 'Ajouter une photo';
+
+  @override
+  String get semanticsRemovePhoto => 'Retirer cette photo';
+
+  @override
+  String get semanticsAddPhotoToFind => 'Ajouter une photo à cette trouvaille';
+
+  @override
+  String get semanticsPlusOne => 'Un champignon de plus';
+
+  @override
+  String get semanticsSeeFindOnMap => 'Voir cette trouvaille sur la carte';
+
+  @override
+  String get homeGreeting => 'Bonjour';
+
+  @override
+  String get homeTodaySection => 'Aujourd\'hui';
+
+  @override
+  String get homeRecord => 'Enregistrer un champignon';
+
+  @override
+  String get homeEmptyToday =>
+      'Aucune trouvaille aujourd\'hui — partez vous promener !';
+
+  @override
+  String get findsTitle => 'Mes champignons';
+
+  @override
+  String get findsBySpecies => 'Par espèces';
+
+  @override
+  String get findsByDate => 'Par date';
+
+  @override
+  String get findsUncertainChip => 'Peut-être ?';
+
+  @override
+  String get speciesSeeAllFinds => 'Voir toutes les trouvailles';
+
+  @override
+  String get recordStepPhoto => 'Photo';
+
+  @override
+  String get recordStepSpecies => 'Espèce';
+
+  @override
+  String get recordStepLocation => 'Lieu';
+
+  @override
+  String get recordStep1Title => 'Ajoutez des photos';
+
+  @override
+  String get recordStep1Subtitle =>
+      'Optionnelles — prenez-en autant que vous voulez : un par champignon, ou plusieurs angles.';
+
+  @override
+  String get recordTakePhoto => 'Prendre une photo';
+
+  @override
+  String get recordPickFromGallery => 'Choisir dans la galerie';
+
+  @override
+  String get recordStep2Title => 'Quelle espèce avez-vous trouvée ?';
+
+  @override
+  String get recordStep2Subtitle =>
+      'Tapez librement le nom — vos saisies passées vous sont proposées.';
+
+  @override
+  String get recordSpeciesHint => 'Tapez un nom…';
+
+  @override
+  String get recordAlreadyRegistered => 'Déjà enregistré';
+
+  @override
+  String recordCreateSpecies(Object name) {
+    return 'Créer « $name »';
+  }
+
+  @override
+  String get recordNotSure => 'Je ne suis pas sûr';
+
+  @override
+  String get recordNotSureHelp =>
+      'Le champignon sera marqué « à vérifier » dans votre journal.';
+
+  @override
+  String get recordQuantity => 'Combien de champignons ?';
+
+  @override
+  String get recordStep3Title => 'Où l\'avez-vous trouvée ?';
+
+  @override
+  String get recordStep3PinSubtitle =>
+      'Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.';
+
+  @override
+  String get recordStep3CircleSubtitle =>
+      'Un cercle autour du point, de la taille que vous voulez — glissez la poignée pour ajuster le rayon.';
+
+  @override
+  String get recordStep3PolygonSubtitle =>
+      'Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.';
+
+  @override
+  String get locationModePin => 'Pin';
+
+  @override
+  String get locationModeCircle => 'Zone ronde';
+
+  @override
+  String get locationModePolygon => 'Zone à points';
+
+  @override
+  String get recordSkipLocation => 'Passer cette étape';
+
+  @override
+  String get recordNoLocationNote =>
+      'Sans lieu, le champignon sera enregistré dans votre journal, mais n\'apparaîtra pas sur la carte.';
+
+  @override
+  String get recordSave => 'Enregistrer le champignon';
+
+  @override
+  String get mapSearchHint => 'Rechercher un lieu, une espèce…';
+
+  @override
+  String get mapFilterSpots => 'Filtrer les spots';
+
+  @override
+  String get mapRemoveFilter => 'Retirer le filtre';
+
+  @override
+  String get mapFilterBySpecies => 'Filtrer par espèce';
+
+  @override
+  String get mapMarkZone => 'Marquer une zone de cueillette';
 }
