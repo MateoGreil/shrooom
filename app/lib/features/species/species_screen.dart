@@ -1,11 +1,64 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
 
+import '../../core/theme/app_colors.dart';
+import '../../data/providers.dart';
+import '../../data/repositories/find_repository.dart';
+import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../map/map_screen.dart';
 
-/// Placeholder — remplacé par la page espèce finale (photos des trouvailles
-/// d'une espèce groupées par date). Contrat : `SpeciesScreen(speciesId: ...,
-/// speciesName: ...)`.
-class SpeciesScreen extends StatelessWidget {
+final speciesFindsProvider =
+    StreamProvider.autoDispose.family<List<FindWithDetails>, String>(
+  (ref, speciesId) =>
+      ref.watch(findRepositoryProvider).watchBySpecies(speciesId),
+);
+
+class _SpeciesTile {
+  const _SpeciesTile({required this.createdAt, this.fileName});
+
+  final DateTime createdAt;
+  final String? fileName;
+}
+
+class _DayPhotos {
+  _DayPhotos(this.day);
+
+  final DateTime day;
+  final List<_SpeciesTile> tiles = [];
+  int total = 0;
+}
+
+List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
+  final days = <_DayPhotos>[];
+  for (final entry in finds) {
+    final foundAt = entry.find.foundAt;
+    final day = DateTime(foundAt.year, foundAt.month, foundAt.day);
+    if (days.isEmpty || days.last.day != day) {
+      days.add(_DayPhotos(day));
+    }
+    final current = days.last;
+    current.total += entry.find.quantity ?? 1;
+    if (entry.photos.isEmpty) {
+      current.tiles.add(_SpeciesTile(createdAt: entry.find.createdAt));
+    } else {
+      for (final photo in entry.photos) {
+        current.tiles.add(
+          _SpeciesTile(createdAt: photo.createdAt, fileName: photo.fileName),
+        );
+      }
+    }
+  }
+  for (final day in days) {
+    day.tiles.sort((a, b) => a.createdAt.compareTo(b.createdAt));
+  }
+  return days;
+}
+
+class SpeciesScreen extends ConsumerWidget {
   const SpeciesScreen({
     super.key,
     required this.speciesId,
@@ -15,11 +68,205 @@ class SpeciesScreen extends StatelessWidget {
   final String speciesId;
   final String speciesName;
 
+  void _openMap(BuildContext context) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => MapScreen(speciesFilter: speciesId)),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final finds = ref.watch(speciesFindsProvider(speciesId)).value ??
+        const <FindWithDetails>[];
+    final days = _groupedByDay(finds);
+
+    return Scaffold(
+      body: SafeArea(
+        bottom: false,
+        child: ListView(
+          padding: const EdgeInsets.fromLTRB(20, 8, 20, 30),
+          children: [
+            const _BackButton(),
+            const SizedBox(height: 15),
+            Text(
+              speciesName,
+              style: Theme.of(context).textTheme.headlineSmall,
+            ),
+            const SizedBox(height: 15),
+            FindCard(
+              leading: const _LocationIcon(),
+              speciesName: l10n.speciesSeeAllFinds,
+              onTap: () => _openMap(context),
+              trailing: const ShroomIcon(
+                'chevron-right',
+                size: 20,
+                color: AppColors.muted,
+              ),
+            ),
+            for (var i = 0; i < days.length; i++) ...[
+              SizedBox(height: i == 0 ? 15 : 14),
+              FindSectionTitle(
+                label: DateFormat('d MMMM', l10n.localeName)
+                    .format(days[i].day),
+                count: days[i].total,
+              ),
+              const SizedBox(height: 9),
+              GridView.builder(
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                padding: EdgeInsets.zero,
+                itemCount: days[i].tiles.length,
+                gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: 2,
+                  mainAxisSpacing: 4,
+                  crossAxisSpacing: 4,
+                ),
+                itemBuilder: (context, index) => _PhotoTile(
+                  tile: days[i].tiles[index],
+                  onSeeOnMap: () => _openMap(context),
+                ),
+              ),
+            ],
+          ],
+        ),
+      ),
+      bottomNavigationBar: const ShroomTabBar(),
+    );
+  }
+}
+
+class _BackButton extends StatelessWidget {
+  const _BackButton();
+
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: Center(child: Text('Species placeholder — $speciesName')),
-      bottomNavigationBar: const ShroomTabBar(),
+    final l10n = AppLocalizations.of(context);
+    return SizedBox(
+      height: 44,
+      child: InkWell(
+        onTap: () => Navigator.maybePop(context),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(4, 8, 12, 8),
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            spacing: 4,
+            children: [
+              const ShroomIcon(
+                'chevron-left',
+                size: 19,
+                color: AppColors.forest,
+              ),
+              Text(
+                l10n.findsTitle,
+                style: const TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.forest,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _LocationIcon extends StatelessWidget {
+  const _LocationIcon();
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: 38,
+      height: 38,
+      decoration: const BoxDecoration(
+        color: AppColors.terraTint,
+        borderRadius: BorderRadius.all(Radius.circular(12)),
+      ),
+      child: const Center(
+        child: ShroomIcon('pin', size: 20, color: AppColors.terraInk),
+      ),
+    );
+  }
+}
+
+class _PhotoTile extends ConsumerWidget {
+  const _PhotoTile({required this.tile, required this.onSeeOnMap});
+
+  final _SpeciesTile tile;
+  final VoidCallback onSeeOnMap;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final photoStore = ref.watch(photoStoreProvider);
+    final photo =
+        tile.fileName == null ? null : photoStore.permanentFile(tile.fileName!);
+
+    return Stack(
+      children: [
+        Positioned.fill(
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(10),
+            child: photo == null
+                ? Container(
+                    color: AppColors.surfaceAlt,
+                    alignment: Alignment.center,
+                    child: const ShroomIcon(
+                      'mushroom',
+                      size: 32,
+                      color: AppColors.muted,
+                    ),
+                  )
+                : Image.file(photo, fit: BoxFit.cover),
+          ),
+        ),
+        Positioned(
+          top: 8,
+          right: 8,
+          child: _MapPinButton(
+            label: l10n.semanticsSeeFindOnMap,
+            onTap: onSeeOnMap,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _MapPinButton extends StatelessWidget {
+  const _MapPinButton({required this.label, required this.onTap});
+
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        color: AppColors.surface,
+        boxShadow: AppColors.liftShadow,
+      ),
+      child: Semantics(
+        button: true,
+        label: label,
+        excludeSemantics: true,
+        child: InkWell(
+          onTap: onTap,
+          customBorder: const CircleBorder(),
+          child: const SizedBox(
+            width: 44,
+            height: 44,
+            child: Center(
+              child: ShroomIcon('pin', size: 20, color: AppColors.forest),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
