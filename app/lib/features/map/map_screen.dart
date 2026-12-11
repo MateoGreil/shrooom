@@ -12,7 +12,7 @@ class MapScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          const Center(child: Text('Placeholder Carte des spots')),
+          const Center(child: Text('Map placeholder')),
           const Positioned(left: 0, right: 0, bottom: 0, child: ShroomTabBar()),
         ],
       ),

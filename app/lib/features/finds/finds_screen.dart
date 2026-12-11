@@ -9,7 +9,7 @@ class FindsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: const Center(child: Text('Placeholder Mes champignons')),
+      body: const Center(child: Text('Mushrooms placeholder')),
       bottomNavigationBar: const ShroomTabBar(),
     );
   }

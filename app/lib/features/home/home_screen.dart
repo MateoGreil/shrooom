@@ -9,7 +9,7 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: const Center(child: Text('Placeholder Accueil')),
+      body: const Center(child: Text('Home placeholder')),
       bottomNavigationBar: const ShroomTabBar(),
     );
   }

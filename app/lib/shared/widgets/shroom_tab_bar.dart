@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../l10n/app_localizations.dart';
 import 'shroom_icon.dart';
 
 class TabIndex extends Notifier<int> {
@@ -20,11 +21,11 @@ class _TabSpec {
   final String label;
 }
 
-const _tabs = [
-  _TabSpec('house', 'Accueil'),
-  _TabSpec('mushroom', 'Champignons'),
-  _TabSpec('map', 'Carte'),
-];
+List<_TabSpec> _tabs(AppLocalizations l10n) => [
+      _TabSpec('house', l10n.tabHome),
+      _TabSpec('mushroom', l10n.tabMushrooms),
+      _TabSpec('map', l10n.tabMap),
+    ];
 
 /// Barre d'onglets basse de la planche : surface pleine largeur,
 /// filet supérieur, icône + libellé, sélection verte.
@@ -35,6 +36,8 @@ class ShroomTabBar extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final tabs = _tabs(l10n);
     final current = ref.watch(tabIndexProvider);
     return Container(
       decoration: const BoxDecoration(
@@ -46,10 +49,10 @@ class ShroomTabBar extends ConsumerWidget {
         top: false,
         child: Row(
           children: [
-            for (var i = 0; i < _tabs.length; i++)
+            for (var i = 0; i < tabs.length; i++)
               Expanded(
                 child: _TabButton(
-                  spec: _tabs[i],
+                  spec: tabs[i],
                   selected: current == i,
                   onTap: () => ref.read(tabIndexProvider.notifier).select(i),
                 ),

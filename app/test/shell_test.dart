@@ -10,17 +10,17 @@ void main() {
       const ProviderScope(child: ShrooomApp()),
     );
 
-    expect(find.text('Accueil'), findsOneWidget);
-    expect(find.text('Champignons'), findsOneWidget);
-    expect(find.text('Carte'), findsOneWidget);
+    expect(find.text('Home'), findsOneWidget);
+    expect(find.text('Mushrooms'), findsOneWidget);
+    expect(find.text('Map'), findsOneWidget);
 
-    await tester.tap(find.text('Champignons'));
+    await tester.tap(find.text('Mushrooms'));
     await tester.pumpAndSettle();
-    expect(find.text('Placeholder Mes champignons'), findsOneWidget);
+    expect(find.text('Mushrooms placeholder'), findsOneWidget);
 
-    await tester.tap(find.text('Carte'));
+    await tester.tap(find.text('Map'));
     await tester.pumpAndSettle();
-    expect(find.text('Placeholder Carte des spots'), findsOneWidget);
+    expect(find.text('Map placeholder'), findsOneWidget);
 
     expect(find.byType(ShroomTabBar), findsOneWidget,
         reason: 'la carte utilise la barre flottante, une seule instance visible');
