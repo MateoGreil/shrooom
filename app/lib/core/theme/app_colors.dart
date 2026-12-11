@@ -22,6 +22,7 @@ abstract final class AppColors {
   static const lineStrong = Color(0xFFD2C7A8);
 
   static const onForest = Color(0xFFFDFAF1);
+  static const onPrimaryButton = Color(0xFFFDFBF2);
 
   static const okBg = Color(0xFF2F6B41);
   static const toxicBg = Color(0xFFA35706);
@@ -59,6 +60,7 @@ abstract final class AppColors {
 abstract final class AppRadius {
   static const sm = 10.0;
   static const md = 14.0;
+  static const card = 16.0;
   static const lg = 18.0;
   static const xl = 22.0;
 }
