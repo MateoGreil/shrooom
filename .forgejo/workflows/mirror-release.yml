@@ -31,6 +31,7 @@ jobs:
           REPO: ${{ github.repository }}
           TAG: ${{ github.event.inputs.tag }}
           TOKEN: ${{ github.token || secrets.GITHUB_TOKEN }}
+          FORGEJO_TOKEN: ${{ secrets.FORGEJOAPITOKEN }}
         run: |
           set -euo pipefail
           case "$TAG" in
@@ -58,12 +59,20 @@ jobs:
               f.write(release.get("body") or "")
           print(f"Release {tag} is published, APK asset: {chosen['name']}")
           EOF
-          curl -sL -H "Authorization: Bearer $TOKEN" "$(cat asset_url)" -o "shrooom-$TAG.apk" -w "APK download: HTTP %{http_code}, %{size_download} bytes\n"
-          if [ "$(stat -c %s "shrooom-$TAG.apk")" -lt 1000000 ]; then
-            echo "Direct download failed, retrying through the API asset endpoint"
-            ASSET_ID=$(python3 -c "import json; r=json.load(open('release.json')); print([a['id'] for a in r['assets'] if a['name'].endswith('.apk')][0])")
-            curl -sfL -H "Authorization: token $TOKEN" "$SERVER/api/v1/repos/$REPO/releases/$(python3 -c "import json; print(json.load(open('release.json'))['id'])")/assets/$ASSET_ID" -o "shrooom-$TAG.apk"
+          APK_SIZE=$(python3 -c "import json; r=json.load(open('release.json')); print([a['size'] for a in r['assets'] if a['name'].endswith('.apk')][0])")
+          DOWNLOADED=0
+          for AUTH in "token $FORGEJO_TOKEN" "Bearer $FORGEJO_TOKEN" "token $TOKEN" "Bearer $TOKEN"; do
+            curl -sL -H "Authorization: $AUTH" "$(cat asset_url)" -o "shrooom-$TAG.apk"
+            if [ "$(stat -c %s "shrooom-$TAG.apk" 2>/dev/null || echo 0)" -ge "$APK_SIZE" ]; then
+              DOWNLOADED=1
+              break
+            fi
+          done
+          if [ "$DOWNLOADED" != "1" ]; then
+            echo "::error::Could not download the APK asset with any available token"
+            exit 1
           fi
+          echo "APK downloaded: $(stat -c %s "shrooom-$TAG.apk") bytes"
           ls -l "shrooom-$TAG.apk"
       - name: Push tag to GitHub mirror
         env:
