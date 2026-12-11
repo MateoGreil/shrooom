@@ -1,0 +1,87 @@
+{
+  "schema": "open-design.od-next-stock-credits/v1",
+  "note": "Crédits des photos utilisées dans index.html. Sources et licences conservées pour toute itération du premier jet.",
+  "images": [
+    {
+      "file": "assets/stock/cepe-bordeaux.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/close-up-of-wild-boletus-mushroom-in-forest-39890518/",
+      "author": "selena1965",
+      "license": "Pexels License",
+      "alt": "Detailed photograph of a Boletus mushroom growing among moss and leaves in a forest",
+      "used_in": ["02 Liste des espèces", "03 Fiche — Cèpe de Bordeaux", "06 Trouvaille — Identification", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/girolle.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/chanterelle-mushroom-in-lush-green-forest-28903203/",
+      "author": "Stepan Vrany",
+      "license": "Pexels License",
+      "alt": "Close-up of a chanterelle mushroom (Cantharellus cibarius) in a dark green forest setting",
+      "used_in": ["02 Liste des espèces", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/lepiote.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/close-up-of-a-parasol-mushroom-6637990/",
+      "author": "ganajp",
+      "license": "Pexels License",
+      "alt": "A detailed close-up of a parasol mushroom (Macrolepiota procera) growing in forest foliage",
+      "used_in": ["02 Liste des espèces", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/bolet-satan.jpg",
+      "source": "Pixabay",
+      "page": "https://pixabay.com/photos/satan-boletus-toadstool-mushroom-3654861/",
+      "author": "adege",
+      "license": "Pixabay Content License",
+      "alt": "Poisonous Satan's bolete on a leafy forest floor in warm autumn light",
+      "used_in": ["02 Liste des espèces", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/amanite-tue-mouches.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/close-up-of-fly-agaric-mushroom-in-forest-39193569/",
+      "author": "Natalia Sevruk",
+      "license": "Pexels License",
+      "alt": "A detailed look at a Fly Agaric mushroom (Amanita muscaria) in a forest setting, showcasing its iconic red cap with white spots",
+      "used_in": ["02 Liste des espèces", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/amanite-phalloide.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/close-up-photo-of-a-mushroom-on-dirt-ground-14826652/",
+      "author": "nikiemmert",
+      "license": "Pexels License",
+      "alt": "Detailed close-up of an Amanita phalloides mushroom on the forest floor showcasing its poisonous characteristics",
+      "used_in": ["02 Liste des espèces", "04 Fiche — Amanite phalloïde", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/cepe-foret.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/close-up-of-two-wild-porcini-mushrooms-in-forest-28657389/",
+      "author": "hejpetrpepa-pepa",
+      "license": "Pexels License",
+      "alt": "Two porcini mushrooms growing on moss in a lush green forest setting",
+      "used_in": ["06 Trouvaille — Identification", "08 Carte des spots", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/girolles-mousse.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/autumn-chanterelle-mushrooms-in-woodland-40888685/",
+      "author": "Malcolm Stirling",
+      "license": "Pexels License",
+      "alt": "Close-up of chanterelle mushrooms on forest floor in autumn leaves",
+      "used_in": ["06 Trouvaille — Identification", "09 Galerie"]
+    },
+    {
+      "file": "assets/stock/panier-cueillette.jpg",
+      "source": "Pexels",
+      "page": "https://www.pexels.com/photo/wicker-basket-and-bucket-full-of-edible-mushrooms-12566601/",
+      "author": "lora-rikky",
+      "license": "Pexels License",
+      "alt": "Baskets brimming with freshly picked mushrooms in a French forest setting",
+      "used_in": ["09 Galerie"]
+    }
+  ]
+}
