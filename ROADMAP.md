@@ -18,7 +18,7 @@ App mobile d'apprentissage et de suivi des champignons.
 - **V1 100 % hors ligne** : toutes les données (fiches, trouvailles, spots, photos) stockées localement sur l'appareil, rien en ligne
 - **Prévoir le futur backend** : l'architecture doit rendre facile le passage ultérieur à une version en ligne (backend + synchronisation) — anticipé dès la V1, mais sans rien implémenter
 - **Carte** : tuiles chargées à la demande au moment de la consultation (réseau requis à ce moment-là) — le plus simple possible ; la donnée des spots, elle, reste locale
-- **Reconnaissance IA** : pas en V1, à voir plus tard
+- **Reconnaissance IA** : pas en V1 — prévue en V3
 
 ---
 
@@ -34,7 +34,7 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 2. **Identification** — manuelle, depuis un catalogue d'espèces minimal (noms, comestibilité — sans fiches détaillées, prévues en V2) ; possibilité de marquer « Peut-être » quand on n'est pas sûr
 3. **Lieu** — un pin est pré-rempli sur la carte : lieu de prise de vue de la photo (si photo de galerie avec GPS), sinon le lieu actuel (photo prise depuis l'app ou sans photo) ; le lieu reste modifiable en sélectionnant/déplaçant le pin sur la carte
 
-- Idées d'extension plus tard : reconnaissance IA, champs complémentaires (quantité, notes, météo…)
+- Idées d'extension plus tard : champs complémentaires (quantité, notes, météo…) ; l'identification pourra s'appuyer sur la reconnaissance IA prévue en V3
 
 ### 💡 Carte des spots
 
@@ -62,6 +62,15 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 ---
 
+## V3 — Reconnaissance IA
+
+### 💡 Reconnaissance IA
+
+- À partir d'une photo, proposer des espèces candidates au moment d'identifier une trouvaille
+- L'IA suggère, l'identification reste manuelle : on accepte la suggestion, on la corrige, ou on marque « Peut-être »
+
+---
+
 ## 💡 Idées pour plus tard
 
-- **Reconnaissance IA** — à partir d'une photo, proposer des espèces candidates au moment d'identifier une trouvaille
+_Rien pour l'instant — à remplir au fil des idées._
