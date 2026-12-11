@@ -1,16 +1,347 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:intl/intl.dart' show DateFormat;
+import 'package:path/path.dart' as p;
 
+import '../../core/theme/app_colors.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/utils/exif_photo.dart';
+import '../../data/providers.dart';
+import '../../data/repositories/find_repository.dart';
+import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/count_chip.dart';
+import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/plus_one_button.dart';
+import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../record/record_flow_screen.dart';
+import '../species/species_screen.dart';
 
-/// Placeholder — remplacé par l'écran Accueil final.
-class HomeScreen extends StatelessWidget {
+final todayFindsProvider = StreamProvider.autoDispose<List<FindWithDetails>>((
+  ref,
+) {
+  final now = DateTime.now();
+  return ref
+      .watch(findRepositoryProvider)
+      .watchAll()
+      .map(
+        (entries) => entries
+            .where((entry) => DateUtils.isSameDay(entry.find.foundAt, now))
+            .toList(),
+      );
+});
+
+class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final today = ref.watch(todayFindsProvider);
+
     return Scaffold(
-      body: const Center(child: Text('Home placeholder')),
+      body: SafeArea(
+        child: LayoutBuilder(
+          builder: (context, constraints) => SingleChildScrollView(
+            child: ConstrainedBox(
+              constraints: BoxConstraints(minHeight: constraints.maxHeight),
+              child: IntrinsicHeight(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _BrandRow(title: l10n.appTitle),
+                    const SizedBox(height: 16),
+                    _GreetingHeader(
+                      eyebrow: _todayEyebrow(context),
+                      title: l10n.homeGreeting,
+                    ),
+                    const SizedBox(height: 16),
+                    today.when(
+                      data: (entries) => _TodaySection(entries: entries),
+                      loading: () => const SizedBox.shrink(),
+                      error: (_, _) => const SizedBox.shrink(),
+                    ),
+                    const SizedBox(height: 16),
+                    const Spacer(),
+                    _RecordCta(label: l10n.homeRecord),
+                    const Spacer(),
+                    const SizedBox(height: 16),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
       bottomNavigationBar: const ShroomTabBar(),
+    );
+  }
+
+  String _todayEyebrow(BuildContext context) {
+    final locale = Localizations.localeOf(context).toString();
+    return DateFormat(
+      'EEEE d MMMM',
+      locale,
+    ).format(DateTime.now()).toUpperCase();
+  }
+}
+
+class _BrandRow extends StatelessWidget {
+  const _BrandRow({required this.title});
+
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: [
+        const ShroomIcon('mushroom-large', size: 22),
+        const SizedBox(width: 9),
+        Text(
+          title,
+          style: const TextStyle(
+            fontFamily: AppTheme.displayFont,
+            fontSize: 18,
+            fontWeight: FontWeight.w700,
+            color: AppColors.forestDeep,
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _GreetingHeader extends StatelessWidget {
+  const _GreetingHeader({required this.eyebrow, required this.title});
+
+  final String eyebrow;
+  final String title;
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          eyebrow,
+          style: const TextStyle(
+            fontSize: 13.5,
+            fontWeight: FontWeight.w800,
+            letterSpacing: 1.08,
+            color: AppColors.muted,
+          ),
+        ),
+        const SizedBox(height: 2),
+        Text(title, style: Theme.of(context).textTheme.displaySmall),
+      ],
+    );
+  }
+}
+
+class _TodaySection extends ConsumerWidget {
+  const _TodaySection({required this.entries});
+
+  final List<FindWithDetails> entries;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+
+    if (entries.isEmpty) {
+      return Text(
+        l10n.homeEmptyToday,
+        style: const TextStyle(
+          fontSize: 15,
+          fontWeight: FontWeight.w400,
+          color: AppColors.muted,
+        ),
+      );
+    }
+
+    final total = entries.fold(
+      0,
+      (sum, entry) => sum + (entry.find.quantity ?? 1),
+    );
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.baseline,
+          textBaseline: TextBaseline.alphabetic,
+          children: [
+            Text(
+              l10n.homeTodaySection,
+              style: const TextStyle(
+                fontSize: 16.5,
+                fontWeight: FontWeight.w800,
+                color: AppColors.ink,
+              ),
+            ),
+            const SizedBox(width: 8),
+            Text(
+              l10n.mushroomCount(total),
+              style: const TextStyle(
+                fontSize: 14,
+                fontWeight: FontWeight.w400,
+                color: AppColors.muted,
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 9),
+        for (var i = 0; i < entries.length; i++) ...[
+          if (i > 0) const SizedBox(height: 10),
+          _TodayFindCard(entry: entries[i]),
+        ],
+      ],
+    );
+  }
+}
+
+class _TodayFindCard extends ConsumerWidget {
+  const _TodayFindCard({required this.entry});
+
+  final FindWithDetails entry;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final photoStore = ref.watch(photoStoreProvider);
+    final photo = entry.photos.isEmpty
+        ? null
+        : photoStore.permanentFile(entry.photos.first.fileName);
+
+    return FindCard(
+      speciesName: entry.species.name,
+      photo: photo,
+      gap: 10,
+      nameChips: [CountChip(count: entry.find.quantity ?? 1)],
+      trailing: [
+        _CameraIconButton(onPressed: () => _addPhotoToFind(ref)),
+        PlusOneButton(
+          onPressed: () =>
+              ref.read(findRepositoryProvider).incrementQuantity(entry.find.id),
+        ),
+      ],
+      onTap: () => _openSpecies(context),
+    );
+  }
+
+  void _openSpecies(BuildContext context) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => SpeciesScreen(
+          speciesId: entry.species.id,
+          speciesName: entry.species.name,
+        ),
+      ),
+    );
+  }
+
+  Future<void> _addPhotoToFind(WidgetRef ref) async {
+    try {
+      final picked = await ImagePicker().pickImage(source: ImageSource.camera);
+      if (picked == null) return;
+      final bytes = await picked.readAsBytes();
+      final extension = p
+          .extension(picked.name)
+          .replaceFirst('.', '')
+          .toLowerCase();
+      final store = ref.read(photoStoreProvider);
+      final file = await store.saveTemporary(
+        bytes,
+        fileExtension: extension.isEmpty ? 'jpg' : extension,
+      );
+      final exif = await readExifPhotoData(bytes);
+      await ref
+          .read(findRepositoryProvider)
+          .addPhoto(
+            entry.find.id,
+            DraftPhoto(
+              fileName: p.basename(file.path),
+              latitude: exif.latitude,
+              longitude: exif.longitude,
+              takenAt: exif.takenAt,
+            ),
+          );
+    } catch (_) {
+      return;
+    }
+  }
+}
+
+class _CameraIconButton extends StatelessWidget {
+  const _CameraIconButton({required this.onPressed});
+
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: AppLocalizations.of(context).semanticsAddPhotoToFind,
+      child: Material(
+        color: AppColors.surface,
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.md),
+          side: const BorderSide(color: AppColors.line),
+        ),
+        child: InkWell(
+          onTap: onPressed,
+          child: const SizedBox(
+            width: 46,
+            height: 46,
+            child: Center(
+              child: ShroomIcon('camera', size: 20, color: AppColors.ink),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _RecordCta extends StatelessWidget {
+  const _RecordCta({required this.label});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(AppRadius.card),
+        boxShadow: [
+          BoxShadow(
+            color: AppColors.forest.withValues(alpha: 0.28),
+            blurRadius: 18,
+            offset: const Offset(0, 8),
+          ),
+        ],
+      ),
+      child: FilledButton.icon(
+        onPressed: () => Navigator.of(context).push(
+          MaterialPageRoute<void>(builder: (_) => const RecordFlowScreen()),
+        ),
+        style: FilledButton.styleFrom(
+          elevation: 0,
+          backgroundColor: AppColors.forest,
+          foregroundColor: AppColors.onPrimaryButton,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(AppRadius.card),
+          ),
+          minimumSize: const Size.fromHeight(56),
+          textStyle: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+        ),
+        icon: const ShroomIcon(
+          'camera',
+          size: 20,
+          color: AppColors.onPrimaryButton,
+        ),
+        label: Text(label),
+      ),
     );
   }
 }
