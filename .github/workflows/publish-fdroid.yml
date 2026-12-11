@@ -122,6 +122,7 @@ jobs:
           mkdir -p repo/icons
           cp "metadata/$APP_ID/icon.png" repo/icons/icon.png
           file repo/icons/icon.png
+          echo "repo icon in place before fdroid update (otherwise it generates a QR code placeholder)"
       - name: Build signed index
         run: |
           set -euo pipefail
