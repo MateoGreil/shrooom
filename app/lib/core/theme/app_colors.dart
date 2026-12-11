@@ -46,6 +46,14 @@ abstract final class AppColors {
           offset: const Offset(0, 12),
         ),
       ];
+
+  static List<BoxShadow> get segmentShadow => [
+        BoxShadow(
+          color: const Color(0xFF262E1E).withValues(alpha: 0.14),
+          blurRadius: 4,
+          offset: const Offset(0, 1),
+        ),
+      ];
 }
 
 abstract final class AppRadius {
