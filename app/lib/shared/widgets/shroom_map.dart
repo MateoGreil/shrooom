@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart' hide Path;
@@ -76,10 +78,10 @@ class _ShroomMapState extends State<ShroomMap> {
   }
 
   int _handleAt(Offset localPosition) {
-    if (_camera == null) return -1;
+    final camera = _camera ?? _controller.camera;
     for (var i = widget.handles.length - 1; i >= 0; i--) {
       final handle = widget.handles[i];
-      final handlePixel = _camera!.latLngToScreenOffset(handle.point);
+      final handlePixel = camera.latLngToScreenOffset(handle.point);
       final distance = (handlePixel - localPosition).distance;
       if (distance <= 28) return i;
     }
@@ -135,10 +137,7 @@ class _ShroomMapState extends State<ShroomMap> {
         onPointerCancel: (_, _) {
           if (_draggingHandle >= 0) setState(() => _draggingHandle = -1);
         },
-        onMapEvent: (_) {
-          final camera = MapCamera.maybeOf(context);
-          if (camera != null) _camera = camera;
-        },
+        onMapEvent: (event) => _camera = event.camera,
       ),
       children: [
         TileLayer(urlTemplate: _tileUrl, userAgentPackageName: _userAgent),
@@ -356,11 +355,19 @@ class _PinPainter extends CustomPainter {
       shadow,
     );
 
-    final path = Path();
-    final head = Rect.fromCircle(center: Offset(w / 2, w / 2), radius: w / 2 - 2);
-    path.addArc(head, 0, 3.14159);
-    path.lineTo(w / 2, h - 2);
-    path.close();
+    final radius = w * 0.34;
+    final headCenter = Offset(w / 2, radius + 2.5);
+    final tip = Offset(w / 2, h - 5);
+    final tangent = math.acos(radius / (tip.dy - headCenter.dy));
+    final path = Path()
+      ..moveTo(tip.dx, tip.dy)
+      ..arcTo(
+        Rect.fromCircle(center: headCenter, radius: radius),
+        math.pi / 2 + tangent,
+        2 * math.pi - 2 * tangent,
+        false,
+      )
+      ..close();
     canvas.drawPath(
       path,
       Paint()
@@ -375,8 +382,8 @@ class _PinPainter extends CustomPainter {
         ..strokeWidth = 2.5,
     );
     canvas.drawCircle(
-      Offset(w / 2, w / 2),
-      w * 0.14,
+      headCenter,
+      radius * 0.38,
       Paint()..color = AppColors.surface,
     );
   }

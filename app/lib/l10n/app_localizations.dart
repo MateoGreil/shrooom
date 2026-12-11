@@ -386,6 +386,95 @@ abstract class AppLocalizations {
   /// **'Save the mushroom'**
   String get recordSave;
 
+  /// No description provided for @recordSaveError.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t save the mushroom. Please try again.'**
+  String get recordSaveError;
+
+  /// No description provided for @recordNoLocationYet.
+  ///
+  /// In en, this message translates to:
+  /// **'No location yet'**
+  String get recordNoLocationYet;
+
+  /// No description provided for @recordLocationUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Position unavailable — tap the map to place the pin.'**
+  String get recordLocationUnavailable;
+
+  /// No description provided for @recordPolygonHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the map to add points'**
+  String get recordPolygonHint;
+
+  /// No description provided for @recordCoordinates.
+  ///
+  /// In en, this message translates to:
+  /// **'{lat}° {latRef} · {lng}° {lngRef}'**
+  String recordCoordinates(
+    Object lat,
+    Object latRef,
+    Object lng,
+    Object lngRef,
+  );
+
+  /// No description provided for @recordCoordinatesDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Lat {lat} · Lng {lng}'**
+  String recordCoordinatesDetail(Object lat, Object lng);
+
+  /// No description provided for @compassNorth.
+  ///
+  /// In en, this message translates to:
+  /// **'N'**
+  String get compassNorth;
+
+  /// No description provided for @compassSouth.
+  ///
+  /// In en, this message translates to:
+  /// **'S'**
+  String get compassSouth;
+
+  /// No description provided for @compassEast.
+  ///
+  /// In en, this message translates to:
+  /// **'E'**
+  String get compassEast;
+
+  /// No description provided for @compassWest.
+  ///
+  /// In en, this message translates to:
+  /// **'W'**
+  String get compassWest;
+
+  /// No description provided for @semanticsClearSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear the search'**
+  String get semanticsClearSearch;
+
+  /// No description provided for @semanticsUndoPoint.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the last point'**
+  String get semanticsUndoPoint;
+
+  /// No description provided for @semanticsQuantityDecrease.
+  ///
+  /// In en, this message translates to:
+  /// **'One less'**
+  String get semanticsQuantityDecrease;
+
+  /// No description provided for @semanticsQuantityIncrease.
+  ///
+  /// In en, this message translates to:
+  /// **'One more'**
+  String get semanticsQuantityIncrease;
+
   /// No description provided for @mapSearchHint.
   ///
   /// In en, this message translates to:
