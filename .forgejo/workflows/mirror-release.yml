@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ubuntu:24.04
+    permissions:
+      contents: read
+      packages: read
     steps:
       - name: Install tools
         run: |
@@ -55,7 +58,12 @@ jobs:
               f.write(release.get("body") or "")
           print(f"Release {tag} is published, APK asset: {chosen['name']}")
           EOF
-          curl -sfL -H "Authorization: Bearer $TOKEN" "$(cat asset_url)" -o "shrooom-$TAG.apk"
+          curl -sL -H "Authorization: Bearer $TOKEN" "$(cat asset_url)" -o "shrooom-$TAG.apk" -w "APK download: HTTP %{http_code}, %{size_download} bytes\n"
+          if [ "$(stat -c %s "shrooom-$TAG.apk")" -lt 1000000 ]; then
+            echo "Direct download failed, retrying through the API asset endpoint"
+            ASSET_ID=$(python3 -c "import json; r=json.load(open('release.json')); print([a['id'] for a in r['assets'] if a['name'].endswith('.apk')][0])")
+            curl -sfL -H "Authorization: token $TOKEN" "$SERVER/api/v1/repos/$REPO/releases/$(python3 -c "import json; print(json.load(open('release.json'))['id'])")/assets/$ASSET_ID" -o "shrooom-$TAG.apk"
+          fi
           ls -l "shrooom-$TAG.apk"
       - name: Push tag to GitHub mirror
         env:
