@@ -174,7 +174,7 @@ class RecordController extends Notifier<RecordDraft> {
     for (final photo in state.photos) {
       await store.deleteTemporary(photo.fileName);
     }
-    ref.invalidate(recordControllerProvider);
+    ref.invalidateSelf();
   }
 
   /// Enregistre la trouvaille : crée/fusionne le spot si un lieu est fourni,
@@ -207,7 +207,7 @@ class RecordController extends Notifier<RecordDraft> {
         ],
       ),
     );
-    ref.invalidate(recordControllerProvider);
+    ref.invalidateSelf();
   }
 }
 
