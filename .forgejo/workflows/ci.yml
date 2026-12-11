@@ -26,7 +26,7 @@ jobs:
         run: |
           set -euo pipefail
           apt-get update
-          apt-get install -y --no-install-recommends git curl xz-utils ca-certificates python3 libsqlite3-0
+          apt-get install -y --no-install-recommends git curl xz-utils unzip zip ca-certificates python3 libsqlite3-0
           if ! git clone --depth 1 -b "$FLUTTER_VERSION" https://github.com/flutter/flutter.git /opt/flutter; then
             echo "GitHub clone failed — falling back to Google storage archive"
             URL=$(curl -sf https://storage.googleapis.com/flutter_infra_release/releases/releases_linux.json | \
