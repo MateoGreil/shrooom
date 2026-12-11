@@ -24,20 +24,14 @@ App mobile d'apprentissage et de suivi des champignons.
 
 ## V1 — Socle de l'app
 
-### 💡 Apprendre les champignons
-
-- Fiches détaillées par espèce : photo, description, habitat, saison
-- Comestible / toxique / mortel : mise en avant claire et sans ambiguïté
-- Recherche et filtres (nom, comestibilité, saison, habitat…)
-- Fiches disponibles hors ligne (livrées avec l'app)
-- Idées d'extension plus tard : quiz d'entraînement
+> Priorité V1 : **enregistrer ses trouvailles** et **visualiser ses spots sur la carte**. La partie apprentissage (fiches détaillées) est reportée en V2.
 
 ### 💡 Enregistrer une trouvaille
 
 Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet ordre :
 
 1. **Photo** *(optionnelle)* — prise depuis l'app ou choisie dans la galerie
-2. **Identification** — manuelle, en cherchant nous-mêmes ; possibilité de marquer « Peut-être » quand on n'est pas sûr
+2. **Identification** — manuelle, depuis un catalogue d'espèces minimal (noms, comestibilité — sans fiches détaillées, prévues en V2) ; possibilité de marquer « Peut-être » quand on n'est pas sûr
 3. **Lieu** — un pin est pré-rempli sur la carte : lieu de prise de vue de la photo (si photo de galerie avec GPS), sinon le lieu actuel (photo prise depuis l'app ou sans photo) ; le lieu reste modifiable en sélectionnant/déplaçant le pin sur la carte
 
 - Idées d'extension plus tard : reconnaissance IA, champs complémentaires (quantité, notes, météo…)
@@ -53,6 +47,18 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 - Toutes les photos sont liées aux trouvailles
 - Consultation par spot ou par espèce
+
+---
+
+## V2 — Apprendre les champignons
+
+### 💡 Fiches d'espèces
+
+- Fiches détaillées par espèce : photo, description, habitat, saison
+- Comestible / toxique / mortel : mise en avant claire et sans ambiguïté
+- Recherche et filtres (nom, comestibilité, saison, habitat…)
+- Fiches disponibles hors ligne (livrées avec l'app)
+- Idées d'extension plus tard : quiz d'entraînement
 
 ---
 
