@@ -179,6 +179,59 @@ class AppLocalizationsEn extends AppLocalizations {
   String get recordSave => 'Save the mushroom';
 
   @override
+  String get recordSaveError =>
+      'Couldn\'t save the mushroom. Please try again.';
+
+  @override
+  String get recordNoLocationYet => 'No location yet';
+
+  @override
+  String get recordLocationUnavailable =>
+      'Position unavailable — tap the map to place the pin.';
+
+  @override
+  String get recordPolygonHint => 'Tap the map to add points';
+
+  @override
+  String recordCoordinates(
+    Object lat,
+    Object latRef,
+    Object lng,
+    Object lngRef,
+  ) {
+    return '$lat° $latRef · $lng° $lngRef';
+  }
+
+  @override
+  String recordCoordinatesDetail(Object lat, Object lng) {
+    return 'Lat $lat · Lng $lng';
+  }
+
+  @override
+  String get compassNorth => 'N';
+
+  @override
+  String get compassSouth => 'S';
+
+  @override
+  String get compassEast => 'E';
+
+  @override
+  String get compassWest => 'W';
+
+  @override
+  String get semanticsClearSearch => 'Clear the search';
+
+  @override
+  String get semanticsUndoPoint => 'Remove the last point';
+
+  @override
+  String get semanticsQuantityDecrease => 'One less';
+
+  @override
+  String get semanticsQuantityIncrease => 'One more';
+
+  @override
   String get mapSearchHint => 'Search a place, a species…';
 
   @override

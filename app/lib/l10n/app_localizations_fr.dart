@@ -180,6 +180,59 @@ class AppLocalizationsFr extends AppLocalizations {
   String get recordSave => 'Enregistrer le champignon';
 
   @override
+  String get recordSaveError =>
+      'Impossible d\'enregistrer le champignon. Réessayez.';
+
+  @override
+  String get recordNoLocationYet => 'Pas encore de lieu';
+
+  @override
+  String get recordLocationUnavailable =>
+      'Position indisponible — touchez la carte pour placer le pin.';
+
+  @override
+  String get recordPolygonHint => 'Touchez la carte pour ajouter des points';
+
+  @override
+  String recordCoordinates(
+    Object lat,
+    Object latRef,
+    Object lng,
+    Object lngRef,
+  ) {
+    return '$lat° $latRef · $lng° $lngRef';
+  }
+
+  @override
+  String recordCoordinatesDetail(Object lat, Object lng) {
+    return 'Lat $lat · Lng $lng';
+  }
+
+  @override
+  String get compassNorth => 'N';
+
+  @override
+  String get compassSouth => 'S';
+
+  @override
+  String get compassEast => 'E';
+
+  @override
+  String get compassWest => 'O';
+
+  @override
+  String get semanticsClearSearch => 'Effacer la recherche';
+
+  @override
+  String get semanticsUndoPoint => 'Retirer le dernier point';
+
+  @override
+  String get semanticsQuantityDecrease => 'Un de moins';
+
+  @override
+  String get semanticsQuantityIncrease => 'Un de plus';
+
+  @override
   String get mapSearchHint => 'Rechercher un lieu, une espèce…';
 
   @override
