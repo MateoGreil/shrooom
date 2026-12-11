@@ -12,6 +12,14 @@ App mobile d'apprentissage et de suivi des champignons.
 - ✅ Fait
 - ❌ Abandonnée
 
+## 🏗️ Contraintes & décisions techniques
+
+- **Android + iOS** : une seule base de code, app compatible avec les deux plateformes (framework cross-platform à choisir)
+- **V1 100 % hors ligne** : toutes les données (fiches, trouvailles, spots, photos) stockées localement sur l'appareil, rien en ligne
+- **Prévoir le futur backend** : l'architecture doit rendre facile le passage ultérieur à une version en ligne (backend + synchronisation) — anticipé dès la V1, mais sans rien implémenter
+- **Question ouverte** : la reconnaissance IA en V1 hors ligne — modèle embarqué sur l'appareil, ou fonctionnalité reportée à la version en ligne ?
+- **Question ouverte** : la carte en V1 hors ligne — tuiles embarquées / téléchargeables, ou carte dégradée sans réseau ?
+
 ---
 
 ## V1 — Socle de l'app
@@ -21,7 +29,8 @@ App mobile d'apprentissage et de suivi des champignons.
 - Fiches détaillées par espèce : photo, description, habitat, saison
 - Comestible / toxique / mortel : mise en avant claire et sans ambiguïté
 - Recherche et filtres (nom, comestibilité, saison, habitat…)
-- Idées d'extension plus tard : quiz d'entraînement, fiches hors-ligne
+- Fiches disponibles hors ligne (livrées avec l'app)
+- Idées d'extension plus tard : quiz d'entraînement
 
 ### 💡 Enregistrer une trouvaille
 
