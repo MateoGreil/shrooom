@@ -264,9 +264,9 @@ body {
 }
 
 .app { font-family: var(--font-ui); color: var(--ink); background: var(--bg); font-size: 17px; line-height: 1.55; min-height: 100%; }
-.pad { padding: 6px 20px 22px; display: flex; flex-direction: column; gap: 16px; }
+.pad { padding: 6px 20px 22px; min-height: 100%; display: flex; flex-direction: column; gap: 16px; }
 
-.brand-row strong { font-family: var(--font-display); font-weight: 640; font-size: 18px; color: var(--forest-deep); }
+.brand-row { font-family: var(--font-display); font-weight: 640; font-size: 18px; color: var(--forest-deep); }
 .brand-row .od-icon { --od-icon-size: 22px; color: var(--terra); }
 .eyebrow { margin: 0; font-size: 13.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .hello { margin: 2px 0 0; font-family: var(--font-display); font-weight: 640; font-size: 32px; line-height: 1.1; color: var(--ink); }
@@ -290,6 +290,13 @@ body {
 .find-name { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .find-meta { display: block; font-size: 14px; font-weight: 600; color: var(--muted); }
 .find-date { font-size: 14.5px; font-weight: 800; color: var(--ink); flex: none; }
+.step-thumb { width: 48px; height: 48px; flex: none; border-radius: 12px; object-fit: cover; }
+.sugg-card { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; cursor: pointer; font: inherit; color: inherit; transition: border-color .18s ease-out, box-shadow .18s ease-out, transform .18s ease-out; }
+.sugg-card .od-icon { --od-icon-size: 20px; color: var(--muted); flex: none; }
+.sugg-card--on { border: 1.5px solid var(--forest); }
+.sugg-card--on .od-icon { color: var(--forest); }
+.sugg-card--create { border-style: dashed; border-color: var(--line-strong); color: var(--terra-ink); font-size: 16px; font-weight: 700; }
+.sugg-card--create .od-icon { color: var(--terra-ink); }
 
 .home-foot { background: var(--surface); border-top: 1px solid var(--line); }
 .home-cta { padding: 14px 16px 10px; }
@@ -432,7 +439,7 @@ body {
 :focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
 
 @media (hover: hover) {
-  .hub-card:hover, .find-card:hover, .spec-card:hover, .result-card:hover, .spot-card:hover { border-color: var(--forest-line); box-shadow: var(--shadow-lift); transform: translateY(-1px); }
+  .hub-card:hover, .find-card:hover, .sugg-card:hover, .spec-card:hover, .result-card:hover, .spot-card:hover { border-color: var(--forest-line); box-shadow: var(--shadow-lift); transform: translateY(-1px); }
   .btn--primary:hover { background: #31613B; }
   .btn--secondary:hover { border-color: var(--forest-line); }
   .chip:hover, .icon-btn:hover { border-color: var(--line-strong); }
@@ -457,23 +464,18 @@ body {
     </svg>
     <div class="od-stack" style="--od-gap:2px">
       <h1>Shrooom</h1>
-      <p class="board-tagline">V1 — trouvailles & carte · 7 écrans · application 100 % hors ligne</p>
+      <p class="board-tagline">V1 — trouvailles & carte · 6 écrans · application 100 % hors ligne</p>
     </div>
   </div>
   <div class="board-legend">
-    <div class="board-badges">
-      <span class="badge badge--ok">Comestible</span>
-      <span class="badge badge--toxic">Toxique</span>
-      <span class="badge badge--deadly"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.3 3.9-5.7 11.4A2 2 0 0 0 6.4 18h11.2a2 2 0 0 0 1.8-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 16.5h.01"/></svg>Mortel</span>
-    </div>
-    <p class="board-note">Maquettes statiques destinées à la revue — parcourez les 7 écrans, ligne par ligne.</p>
+    <p class="board-note">Maquettes statiques destinées à la revue — parcourez les 6 écrans, ligne par ligne.</p>
   </div>
 </header>
 
 <main class="board-row">
 
   <figure class="board-cell">
-    <figcaption><span class="cell-no">01</span><strong>Accueil</strong><span class="cell-sub">Hub · bouton d'action central</span></figcaption>
+    <figcaption><span class="cell-no">01</span><strong>Accueil</strong><span class="cell-sub">Bouton d'action central</span></figcaption>
     <div class="phone-frame">
       <span class="hardware-button volume" aria-hidden="true"></span>
       <span class="hardware-button power" aria-hidden="true"></span>
@@ -499,46 +501,19 @@ body {
                     <p>Les cèpes et les girolles sortent après les pluies.</p>
                   </span>
                 </div>
-                <div class="hub-list">
-                  <button type="button" class="hub-card hub-card--row">
-                    <span class="hub-ic"><svg class="od-icon" style="--od-icon-size:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg></span>
-                    <span class="od-stack od-fill" style="--od-gap:1px">
-                      <strong>Carte des spots</strong>
-                      <span class="hub-sub">6 spots et zones</span>
-                    </span>
-                    <svg class="od-icon hub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                  </button>
-                  <button type="button" class="hub-card hub-card--row">
-                    <span class="hub-ic"><svg class="od-icon" style="--od-icon-size:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m9 11 3-7"/></svg></span>
-                    <span class="od-stack od-fill" style="--od-gap:1px">
-                      <strong>Mes trouvailles</strong>
-                      <span class="hub-sub">18 trouvailles</span>
-                    </span>
-                    <svg class="od-icon hub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                  </button>
-                  <button type="button" class="hub-card hub-card--row">
-                    <span class="hub-ic"><svg class="od-icon" style="--od-icon-size:20px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m21 15-4.5-4.5L6 21"/></svg></span>
-                    <span class="od-stack od-fill" style="--od-gap:1px">
-                      <strong>Galerie</strong>
-                      <span class="hub-sub">46 photos</span>
-                    </span>
-                    <svg class="od-icon hub-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-            <footer class="home-foot">
-              <div class="home-cta">
+                <span class="od-fill"></span>
                 <button type="button" class="btn btn--primary btn--big">
                   <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3.2"/></svg>
                   Enregistrer une trouvaille
                 </button>
+                <span class="od-fill"></span>
               </div>
+            </div>
+            <footer>
               <nav class="tabbar" aria-label="Navigation principale">
                 <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"/><path d="M9 21.5V14h6v7.5"/></svg><span>Accueil</span></button>
                 <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m9 11 3-7"/></svg><span>Trouvailles</span></button>
                 <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg><span>Carte</span></button>
-                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m21 15-4.5-4.5L6 21"/></svg><span>Galerie</span></button>
               </nav>
             </footer>
           </div>
@@ -560,7 +535,7 @@ body {
   </figure>
 
   <figure class="board-cell">
-    <figcaption><span class="cell-no">02</span><strong>Mes trouvailles</strong><span class="cell-sub">Journal · photo, espèce, date, spot</span></figcaption>
+    <figcaption><span class="cell-no">02</span><strong>Mes trouvailles</strong><span class="cell-sub">Journal · photo, nom saisi, date, lieu</span></figcaption>
     <div class="phone-frame">
       <span class="hardware-button volume" aria-hidden="true"></span>
       <span class="hardware-button power" aria-hidden="true"></span>
@@ -578,10 +553,7 @@ body {
                   <button type="button" class="find-card">
                     <img class="thumb" src="assets/stock/cepe-foret.jpg" width="1200" height="801" alt="Trouvaille : cèpe de Bordeaux">
                     <span class="od-stack od-fill" style="--od-gap:3px">
-                      <span class="find-name">
-                        <strong class="spec-name">Cèpe de Bordeaux</strong>
-                        <span class="badge badge--ok">Comestible</span>
-                      </span>
+                      <strong class="spec-name">Cèpe de Bordeaux</strong>
                       <span class="find-meta">Zone cèpes</span>
                     </span>
                     <span class="find-date od-nowrap">14 oct.</span>
@@ -593,7 +565,6 @@ body {
                     <span class="od-stack od-fill" style="--od-gap:3px">
                       <span class="find-name">
                         <strong class="spec-name">Girolle</strong>
-                        <span class="badge badge--ok">Comestible</span>
                         <span class="q-chip">Peut-être ?</span>
                       </span>
                       <span class="find-meta">Zone girolles</span>
@@ -605,10 +576,7 @@ body {
                   <button type="button" class="find-card">
                     <img class="thumb" src="assets/stock/amanite-phalloide.jpg" width="1200" height="1800" alt="Trouvaille : amanite phalloïde">
                     <span class="od-stack od-fill" style="--od-gap:3px">
-                      <span class="find-name">
-                        <strong class="spec-name">Amanite phalloïde</strong>
-                        <span class="badge badge--deadly"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.3 3.9-5.7 11.4A2 2 0 0 0 6.4 18h11.2a2 2 0 0 0 1.8-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 16.5h.01"/></svg>Mortel</span>
-                      </span>
+                      <strong class="spec-name">Amanite phalloïde</strong>
                       <span class="find-meta">Forêt de Fontainebleau</span>
                     </span>
                     <span class="find-date od-nowrap">12 oct.</span>
@@ -618,10 +586,7 @@ body {
                   <button type="button" class="find-card">
                     <img class="thumb" src="assets/stock/amanite-tue-mouches.jpg" width="1200" height="1800" alt="Trouvaille : amanite tue-mouches">
                     <span class="od-stack od-fill" style="--od-gap:3px">
-                      <span class="find-name">
-                        <strong class="spec-name">Amanite tue-mouches</strong>
-                        <span class="badge badge--toxic">Toxique</span>
-                      </span>
+                      <strong class="spec-name">Amanite tue-mouches</strong>
                       <span class="find-meta">Forêt de Fontainebleau</span>
                     </span>
                     <span class="find-date od-nowrap">21 sept.</span>
@@ -631,10 +596,7 @@ body {
                   <button type="button" class="find-card">
                     <img class="thumb" src="assets/stock/bolet-satan.jpg" width="1280" height="853" alt="Trouvaille : bolet satan">
                     <span class="od-stack od-fill" style="--od-gap:3px">
-                      <span class="find-name">
-                        <strong class="spec-name">Bolet satan</strong>
-                        <span class="badge badge--toxic">Toxique</span>
-                      </span>
+                      <strong class="spec-name">Bolet satan</strong>
                       <span class="find-meta">Forêt de Fontainebleau</span>
                     </span>
                     <span class="find-date od-nowrap">21 sept.</span>
@@ -647,7 +609,6 @@ body {
                 <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"/><path d="M9 21.5V14h6v7.5"/></svg><span>Accueil</span></button>
                 <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m9 11 3-7"/></svg><span>Trouvailles</span></button>
                 <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg><span>Carte</span></button>
-                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m21 15-4.5-4.5L6 21"/></svg><span>Galerie</span></button>
               </nav>
             </footer>
           </div>
@@ -681,8 +642,6 @@ body {
               <div class="flow-scroll">
                 <div class="flow-nav">
                   <button type="button" class="link-btn">Annuler</button>
-                  <span class="od-fill"></span>
-                  <span class="flow-count">Étape 1 sur 3</span>
                 </div>
                 <div class="od-stack" style="--od-gap:7px">
                   <div class="step-segs"><span class="on"></span><span></span><span></span></div>
@@ -735,7 +694,7 @@ body {
   </figure>
 
   <figure class="board-cell">
-    <figcaption><span class="cell-no">04</span><strong>Trouvaille — 2/3</strong><span class="cell-sub">Sélecteur d'espèce · « Peut-être »</span></figcaption>
+    <figcaption><span class="cell-no">04</span><strong>Trouvaille — 2/3</strong><span class="cell-sub">Saisie libre · autocomplétion</span></figcaption>
     <div class="phone-frame">
       <span class="hardware-button volume" aria-hidden="true"></span>
       <span class="hardware-button power" aria-hidden="true"></span>
@@ -747,60 +706,39 @@ body {
               <div class="flow-scroll">
                 <div class="flow-nav">
                   <button type="button" class="link-btn">Annuler</button>
-                  <span class="od-fill"></span>
-                  <span class="flow-count">Étape 2 sur 3</span>
                 </div>
                 <div class="od-stack" style="--od-gap:7px">
                   <div class="step-segs"><span class="on"></span><span class="on"></span><span></span></div>
                   <div class="step-labels"><span>Photo</span><span class="on">Espèce</span><span>Lieu</span></div>
                 </div>
-                <h2 class="flow-title">Quelle espèce avez-vous trouvée ?</h2>
-                <p class="flow-sub">Cherchez l'espèce par son nom, puis sélectionnez-la.</p>
+                <div class="od-row" style="--od-gap:12px">
+                  <h2 class="flow-title od-fill">Quelle espèce avez-vous trouvée ?</h2>
+                  <img class="step-thumb" src="assets/stock/cepe-foret.jpg" width="1200" height="801" alt="Photo prise à l'étape 1">
+                </div>
+                <p class="flow-sub">Tapez librement le nom — vos saisies passées vous sont proposées.</p>
                 <div class="searchbar od-row" style="--od-gap:9px">
                   <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
-                  <span class="search-val od-fill">cèpe</span>
+                  <span class="search-val od-fill">cèpe de borde</span>
                   <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
                 </div>
-                <p class="results-count">3 résultats pour « cèpe »</p>
                 <ul class="result-list">
                   <li>
-                    <button type="button" class="result-card result-card--on od-row" style="--od-gap:12px">
-                      <span class="result-thumb">
-                        <img class="thumb" src="assets/stock/cepe-bordeaux.jpg" width="1200" height="799" alt="Cèpe de Bordeaux poussant dans la litière forestière">
-                        <span class="check-disc"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
-                      </span>
+                    <button type="button" class="sugg-card sugg-card--on">
+                      <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
                       <span class="od-stack od-fill" style="--od-gap:1px">
-                        <strong class="spec-name">Cèpe de Bordeaux</strong>
-                        <em class="spec-latin">Boletus edulis</em>
+                        <span class="find-name">
+                          <strong class="spec-name">Cèpe de Bordeaux</strong>
+                          <span class="q-chip">Peut-être ?</span>
+                        </span>
+                        <span class="find-meta">Déjà enregistré</span>
                       </span>
-                      <span class="od-cluster" style="--od-gap:6px">
-                        <span class="badge badge--ok">Comestible</span>
-                        <span class="q-chip">Peut-être ?</span>
-                      </span>
+                      <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
                     </button>
                   </li>
                   <li>
-                    <button type="button" class="result-card od-row" style="--od-gap:12px">
-                      <img class="thumb" src="assets/stock/cepe-foret.jpg" width="1200" height="801" alt="Cèpe d'été dans les feuilles mortes">
-                      <span class="od-stack od-fill" style="--od-gap:1px">
-                        <strong class="spec-name">Cèpe d'été</strong>
-                        <em class="spec-latin">Boletus reticulatus</em>
-                      </span>
-                      <span class="od-cluster" style="--od-gap:6px">
-                        <span class="badge badge--ok">Comestible</span>
-                      </span>
-                    </button>
-                  </li>
-                  <li>
-                    <button type="button" class="result-card od-row" style="--od-gap:12px">
-                      <img class="thumb" src="assets/stock/girolles-mousse.jpg" width="1200" height="1005" alt="Cèpe des pins sur sol de forêt">
-                      <span class="od-stack od-fill" style="--od-gap:1px">
-                        <strong class="spec-name">Cèpe des pins</strong>
-                        <em class="spec-latin">Boletus pinophilus</em>
-                      </span>
-                      <span class="od-cluster" style="--od-gap:6px">
-                        <span class="badge badge--ok">Comestible</span>
-                      </span>
+                    <button type="button" class="sugg-card sugg-card--create">
+                      <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                      <span>Créer « cèpe de borde »</span>
                     </button>
                   </li>
                 </ul>
@@ -847,8 +785,6 @@ body {
               <div class="flow-scroll">
                 <div class="flow-nav">
                   <button type="button" class="link-btn">Annuler</button>
-                  <span class="od-fill"></span>
-                  <span class="flow-count">Étape 3 sur 3</span>
                 </div>
                 <div class="od-stack" style="--od-gap:7px">
                   <div class="step-segs"><span class="on"></span><span class="on"></span><span class="on"></span></div>
@@ -1027,77 +963,7 @@ body {
               <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"/><path d="M9 21.5V14h6v7.5"/></svg><span>Accueil</span></button>
               <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m9 11 3-7"/></svg><span>Trouvailles</span></button>
               <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg><span>Carte</span></button>
-              <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m21 15-4.5-4.5L6 21"/></svg><span>Galerie</span></button>
             </nav>
-          </div>
-          <!-- APP CONTENT END -->
-        </main>
-        <div class="status-bar" aria-hidden="true">
-          <span class="status-time">9:41</span>
-          <span class="status-cutout-zone"></span>
-          <span class="status-icons">
-            <svg class="connectivity" viewBox="0 0 15 12"><path d="M1.5 10.5v-2m4 2v-4.5m4 4.5v-7m4 7v-9"/></svg>
-            <svg class="wifi" viewBox="0 0 16 12"><path d="M1.5 4.7a9.2 9.2 0 0 1 13 0M4.2 7.3a5.4 5.4 0 0 1 7.6 0M6.9 10a1.55 1.55 0 0 1 2.2 0"/></svg>
-            <svg class="battery" viewBox="0 0 20 11"><rect x=".75" y="1.25" width="16.5" height="8.5" rx="2"/><path d="M18.5 4v3M3.2 3.4h10.4v4.2H3.2z" fill="currentColor" stroke="none"/></svg>
-          </span>
-        </div>
-        <div class="camera-dot" aria-hidden="true"></div>
-        <div class="gesture-indicator" aria-hidden="true"></div>
-      </section>
-    </div>
-  </figure>
-
-  <figure class="board-cell">
-    <figcaption><span class="cell-no">07</span><strong>Galerie</strong><span class="cell-sub">Par espèce ou par date</span></figcaption>
-    <div class="phone-frame">
-      <span class="hardware-button volume" aria-hidden="true"></span>
-      <span class="hardware-button power" aria-hidden="true"></span>
-      <section class="phone-screen">
-        <main class="phone-content">
-          <!-- APP CONTENT START -->
-          <div class="app od-screen">
-            <header class="screen-head">
-              <h2 class="screen-title">Galerie</h2>
-              <p class="screen-sub">46 photos · hors ligne</p>
-              <div class="segmented">
-                <button type="button" class="seg">Par espèce</button>
-                <button type="button" class="seg seg--on" aria-pressed="true">Par date</button>
-              </div>
-            </header>
-            <div class="od-scroll">
-              <section class="gsec">
-                <h3 class="gsec-title"><span>Sortie du 14 octobre</span><span class="gsec-date">4 trouvailles</span></h3>
-                <div class="ggrid od-grid" style="--od-cols:3; --od-gap:4px">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/cepe-foret.jpg" width="1200" height="801" alt="Deux cèpes dans la mousse">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/cepe-bordeaux.jpg" width="1200" height="799" alt="Cèpe de Bordeaux dans la litière forestière">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/girolle.jpg" width="1200" height="1800" alt="Girolle au cœur d'une forêt sombre">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/panier-cueillette.jpg" width="900" height="1203" alt="Panier de cueillette en forêt">
-                </div>
-              </section>
-              <section class="gsec">
-                <h3 class="gsec-title"><span>Sortie du 12 octobre</span><span class="gsec-date">2 trouvailles</span></h3>
-                <div class="ggrid od-grid" style="--od-cols:3; --od-gap:4px">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/amanite-phalloide.jpg" width="1200" height="1800" alt="Amanite phalloïde au chapeau vert olive">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/girolles-mousse.jpg" width="1200" height="1005" alt="Girolles sur le sol de forêt">
-                </div>
-              </section>
-              <section class="gsec">
-                <h3 class="gsec-title"><span>Sortie du 21 septembre</span><span class="gsec-date">3 trouvailles</span></h3>
-                <div class="ggrid od-grid" style="--od-cols:3; --od-gap:4px">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/lepiote.jpg" width="1200" height="1548" alt="Lépiote élevée en sous-bois">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/bolet-satan.jpg" width="1280" height="853" alt="Bolet satan sur un tapis de feuilles">
-                  <img class="gthumb od-media od-media-cover" style="--od-ratio:1" src="assets/stock/amanite-tue-mouches.jpg" width="1200" height="1800" alt="Amanite tue-mouches au chapeau rouge ponctué de blanc">
-                </div>
-              </section>
-            </div>
-            <footer>
-              <nav class="tabbar" aria-label="Navigation principale">
-                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"/><path d="M9 21.5V14h6v7.5"/></svg><span>Accueil</span></button>
-                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="m9 11 3-7"/></svg><span>Trouvailles</span></button>
-                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"/><path d="M9 3v15M15 6v15"/></svg><span>Carte</span></button>
-                <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.7"/><path d="m21 15-4.5-4.5L6 21"/></svg><span>Galerie</span></button>
-              </nav>
-            </footer>
           </div>
           <!-- APP CONTENT END -->
         </main>
