@@ -16,6 +16,31 @@ env:
   PATH: /opt/flutter/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
 jobs:
+  workflows-yaml:
+    name: validate workflow YAML
+    runs-on: ubuntu-latest
+    container:
+      image: ubuntu:24.04
+    steps:
+      - name: Install tools
+        run: |
+          set -euo pipefail
+          apt-get update
+          apt-get install -y --no-install-recommends git ca-certificates python3-yaml
+      - name: Clone repository
+        env:
+          CI_TOKEN: ${{ github.token || secrets.GITHUB_TOKEN }}
+        run: |
+          URL="${{ github.server_url }}/${{ github.repository }}"
+          case "$URL" in
+            https://*) CLONE_URL="https://x-access-token:${CI_TOKEN}@${URL#https://}" ;;
+            http://*)  CLONE_URL="http://x-access-token:${CI_TOKEN}@${URL#http://}" ;;
+            *)         CLONE_URL="$URL" ;;
+          esac
+          git clone --depth 1 --branch "${{ github.head_ref || github.ref_name }}" "$CLONE_URL" repo
+      - name: Validate YAML
+        run: |
+          python3 -c "import yaml, glob; [yaml.safe_load(open(p)) for p in glob.glob('repo/.forgejo/workflows/*.yml') + glob.glob('repo/.github/workflows/*.yml')]"
   flutter:
     name: analyze + test
     runs-on: ubuntu-latest
