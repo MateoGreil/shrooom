@@ -23,7 +23,7 @@ jobs:
           set -euo pipefail
           apt-get update
           apt-get install -y --no-install-recommends \
-            git curl xz-utils unzip ca-certificates python3 libsqlite3-0 openjdk-17-jdk-headless
+            git curl xz-utils unzip zip ca-certificates python3 libsqlite3-0 openjdk-21-jdk-headless
           mkdir -p "$ANDROID_HOME/cmdline-tools"
           curl -sf -o /tmp/cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
           unzip -q /tmp/cmdtools.zip -d "$ANDROID_HOME/cmdline-tools"
