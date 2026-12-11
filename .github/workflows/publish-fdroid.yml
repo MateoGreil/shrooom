@@ -119,10 +119,8 @@ jobs:
           print(f'icon extracted: {len(data)} bytes from {icon_path} for {app_id}')
           EOF
           APP_ID=$(python3 -c "import glob; from loguru import logger; logger.remove(); from androguard.core.apk import APK; print(APK(sorted(glob.glob('repo/*.apk'))[-1]).get_package())")
-          mkdir -p repo/icons
-          cp "metadata/$APP_ID/icon.png" repo/icons/icon.png
-          file repo/icons/icon.png
-          echo "repo icon in place before fdroid update (otherwise it generates a QR code placeholder)"
+          cp "metadata/$APP_ID/icon.png" icon.png
+          file icon.png
       - name: Build signed index
         run: |
           set -euo pipefail
