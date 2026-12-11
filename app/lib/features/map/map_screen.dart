@@ -1,30 +1,397 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_map/flutter_map.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:latlong2/latlong.dart';
 
+import '../../core/geometry/spot_geometry.dart';
+import '../../core/theme/app_colors.dart';
+import '../../data/db/database.dart';
+import '../../data/providers.dart';
+import '../../data/repositories/find_repository.dart';
+import '../../data/repositories/spot_repository.dart';
+import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../record/record_controller.dart';
+import '../record/record_flow_screen.dart';
+import 'map_overlays.dart';
+import 'spot_palette.dart';
 
-/// Placeholder — remplacé par l'écran Carte des spots final.
-/// Contrat : `MapScreen({String? speciesFilter})` — speciesFilter non null =
-/// carte filtrée sur une espèce (variante planche 05), sinon carte globale (11).
-/// La barre d'onglets y est flottante sur la carte.
-class MapScreen extends StatelessWidget {
+final spotsProvider = StreamProvider<List<SpotWithParts>>(
+  (ref) => ref.watch(spotRepositoryProvider).watchAll(),
+);
+
+final findsProvider = StreamProvider<List<FindWithDetails>>(
+  (ref) => ref.watch(findRepositoryProvider).watchAll(),
+);
+
+final speciesProvider = StreamProvider<List<SpeciesEntry>>(
+  (ref) => ref.watch(speciesRepositoryProvider).watchAll(),
+);
+
+class MapScreen extends ConsumerStatefulWidget {
   const MapScreen({super.key, this.speciesFilter});
 
   final String? speciesFilter;
 
   @override
+  ConsumerState<MapScreen> createState() => _MapScreenState();
+}
+
+class _MapScreenState extends ConsumerState<MapScreen> {
+  static const _defaultCenter = LatLng(48.405, 2.701);
+  static const _initialZoom = 14.0;
+  static const _recenterZoom = 16.0;
+
+  static const _gestureSources = {
+    MapEventSource.dragStart,
+    MapEventSource.onDrag,
+    MapEventSource.dragEnd,
+    MapEventSource.multiFingerGestureStart,
+    MapEventSource.onMultiFinger,
+    MapEventSource.multiFingerEnd,
+    MapEventSource.flingAnimationController,
+    MapEventSource.doubleTapZoomAnimationController,
+    MapEventSource.doubleTapHold,
+    MapEventSource.scrollWheel,
+    MapEventSource.keyboard,
+    MapEventSource.cursorKeyboardRotation,
+  };
+
+  final MapController _mapController = MapController();
+  bool _userMoved = false;
+  bool _didFitCamera = false;
+  String? _filter;
+
+  @override
+  void initState() {
+    super.initState();
+    _mapController.mapEventStream.listen((event) {
+      if (_gestureSources.contains(event.source)) _userMoved = true;
+    });
+    WidgetsBinding.instance.addPostFrameCallback((_) => _maybeFitCamera());
+  }
+
+  @override
+  void dispose() {
+    _mapController.dispose();
+    super.dispose();
+  }
+
+  void _maybeFitCamera() {
+    if (!mounted || _didFitCamera) return;
+    final spots = ref.read(spotsProvider).value;
+    final finds = ref.read(findsProvider).value;
+    final location = ref.read(currentLocationProvider);
+    if (spots == null || finds == null || location.isLoading) return;
+    _didFitCamera = true;
+    if (_userMoved) return;
+
+    final visiblePoints = _visiblePoints(
+      spots: spots,
+      finds: finds,
+      filter: widget.speciesFilter ?? _filter,
+    );
+    if (visiblePoints.isNotEmpty) {
+      _mapController.fitCamera(
+        CameraFit.coordinates(
+          coordinates: visiblePoints,
+          padding: const EdgeInsets.all(80),
+        ),
+      );
+    } else if (location.value != null) {
+      _mapController.move(location.value!, _initialZoom);
+    }
+  }
+
+  void _recenter() {
+    final location = ref.read(currentLocationProvider).value;
+    _mapController.move(location ?? _defaultCenter, _recenterZoom);
+  }
+
+  void _openRecordFlow() {
+    Navigator.of(
+      context,
+    ).push(MaterialPageRoute<void>(builder: (_) => const RecordFlowScreen()));
+  }
+
+  void _removeFilter() {
+    if (widget.speciesFilter != null) {
+      final navigator = Navigator.of(context);
+      if (navigator.canPop()) navigator.pop();
+      return;
+    }
+    setState(() => _filter = null);
+  }
+
+  Future<void> _openFilterSheet() async {
+    final species = ref.read(speciesProvider).value ?? const <SpeciesEntry>[];
+    final l10n = AppLocalizations.of(context);
+    await showModalBottomSheet<void>(
+      context: context,
+      builder: (sheetContext) {
+        return SafeArea(
+          top: false,
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
+                child: Text(
+                  l10n.mapFilterBySpecies,
+                  style: const TextStyle(
+                    fontSize: 16.5,
+                    fontWeight: FontWeight.w800,
+                    color: AppColors.ink,
+                  ),
+                ),
+              ),
+              Flexible(
+                child: ListView(
+                  shrinkWrap: true,
+                  children: [
+                    _SpeciesSheetOption(
+                      label: l10n.mapFilterAll,
+                      color: null,
+                      onTap: () {
+                        Navigator.pop(sheetContext);
+                        if (widget.speciesFilter == null) {
+                          setState(() => _filter = null);
+                        }
+                      },
+                    ),
+                    for (final entry in species)
+                      _SpeciesSheetOption(
+                        label: entry.name,
+                        color: SpotPalette.colorFor(entry.id, species),
+                        onTap: () {
+                          Navigator.pop(sheetContext);
+                          if (widget.speciesFilter == null) {
+                            setState(() => _filter = entry.id);
+                          }
+                        },
+                      ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        );
+      },
+    );
+  }
+
+  Map<String, String> _dominantSpeciesBySpot(List<FindWithDetails> finds) {
+    final countsBySpot = <String, Map<String, int>>{};
+    for (final item in finds) {
+      final spotId = item.find.spotId;
+      if (spotId == null) continue;
+      final counts = countsBySpot.putIfAbsent(spotId, () => <String, int>{});
+      counts[item.find.speciesId] = (counts[item.find.speciesId] ?? 0) + 1;
+    }
+    final dominant = <String, String>{};
+    countsBySpot.forEach((spotId, counts) {
+      var bestId = '';
+      var bestCount = 0;
+      for (final entry in counts.entries) {
+        if (entry.value > bestCount) {
+          bestId = entry.key;
+          bestCount = entry.value;
+        }
+      }
+      dominant[spotId] = bestId;
+    });
+    return dominant;
+  }
+
+  SpeciesEntry? _speciesById(List<SpeciesEntry> species, String id) {
+    for (final entry in species) {
+      if (entry.id == id) return entry;
+    }
+    return null;
+  }
+
+  List<SpotShape> _spotShapes({
+    required List<SpotWithParts> spots,
+    required Map<String, String> dominantBySpot,
+    required List<SpeciesEntry> species,
+    required String? filter,
+  }) {
+    final shapes = <SpotShape>[];
+    for (final spot in spots) {
+      final speciesId = dominantBySpot[spot.spot.id];
+      if (filter != null && speciesId != filter) continue;
+      final speciesEntry = speciesId == null
+          ? null
+          : _speciesById(species, speciesId);
+      final color = speciesId == null
+          ? AppColors.muted
+          : SpotPalette.colorFor(speciesId, species);
+      final label = speciesEntry?.label ?? spot.spot.name;
+      for (var i = 0; i < spot.parts.length; i++) {
+        shapes.add(
+          SpotShape(
+            geometry: spot.parts[i].geometry,
+            color: color,
+            label: i == 0 ? label : null,
+          ),
+        );
+      }
+    }
+    return shapes;
+  }
+
+  List<Marker> _isolatedFindMarkers({
+    required List<FindWithDetails> finds,
+    required String? filter,
+  }) {
+    return [
+      for (final item in finds)
+        if (item.find.spotId == null &&
+            item.find.latitude != null &&
+            item.find.longitude != null &&
+            (filter == null || item.find.speciesId == filter))
+          Marker(
+            point: LatLng(item.find.latitude!, item.find.longitude!),
+            width: 36,
+            height: 36,
+            child: const ShroomPin(color: AppColors.terra, size: 32),
+          ),
+    ];
+  }
+
+  List<LatLng> _visiblePoints({
+    required List<SpotWithParts> spots,
+    required List<FindWithDetails> finds,
+    required String? filter,
+  }) {
+    final dominantBySpot = _dominantSpeciesBySpot(finds);
+    final points = <LatLng>[];
+    for (final spot in spots) {
+      final speciesId = dominantBySpot[spot.spot.id];
+      if (filter != null && speciesId != filter) continue;
+      for (final part in spot.parts) {
+        switch (part.geometry) {
+          case SpotPoint(:final center):
+            points.add(LatLng(center.latitude, center.longitude));
+          case SpotCircle(:final center):
+            points.add(LatLng(center.latitude, center.longitude));
+          case SpotArea(points: final vertices):
+            points.addAll([
+              for (final vertex in vertices)
+                LatLng(vertex.latitude, vertex.longitude),
+            ]);
+        }
+      }
+    }
+    for (final item in finds) {
+      if (item.find.spotId == null &&
+          item.find.latitude != null &&
+          item.find.longitude != null &&
+          (filter == null || item.find.speciesId == filter)) {
+        points.add(LatLng(item.find.latitude!, item.find.longitude!));
+      }
+    }
+    return points;
+  }
+
+  @override
   Widget build(BuildContext context) {
+    ref.listen(spotsProvider, (_, _) => _maybeFitCamera());
+    ref.listen(findsProvider, (_, _) => _maybeFitCamera());
+    ref.listen(currentLocationProvider, (_, _) => _maybeFitCamera());
+
+    final spots = ref.watch(spotsProvider).value ?? const <SpotWithParts>[];
+    final finds = ref.watch(findsProvider).value ?? const <FindWithDetails>[];
+    final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
+    final userLocation = ref.watch(currentLocationProvider).value;
+
+    final effectiveFilter = widget.speciesFilter ?? _filter;
+    final dominantBySpot = _dominantSpeciesBySpot(finds);
+    final filterSpecies = effectiveFilter == null
+        ? null
+        : _speciesById(species, effectiveFilter);
+
     return Scaffold(
       body: Stack(
         children: [
-          Center(
-            child: Text(
-              speciesFilter == null
-                  ? 'Map placeholder'
-                  : 'Map placeholder — $speciesFilter',
+          ShroomMap(
+            controller: _mapController,
+            center: userLocation ?? _defaultCenter,
+            zoom: _initialZoom,
+            spotShapes: _spotShapes(
+              spots: spots,
+              dominantBySpot: dominantBySpot,
+              species: species,
+              filter: effectiveFilter,
             ),
+            markers: _isolatedFindMarkers(
+              finds: finds,
+              filter: effectiveFilter,
+            ),
+            userLocation: userLocation,
+          ),
+          MapOverlays(
+            activeFilterLabel: filterSpecies?.name,
+            onOpenFilters: _openFilterSheet,
+            onRemoveFilter: _removeFilter,
+            onMarkZone: _openRecordFlow,
+            onRecenter: _recenter,
           ),
           const Positioned(left: 0, right: 0, bottom: 0, child: ShroomTabBar()),
         ],
+      ),
+    );
+  }
+}
+
+class _SpeciesSheetOption extends StatelessWidget {
+  const _SpeciesSheetOption({
+    required this.label,
+    required this.color,
+    required this.onTap,
+  });
+
+  final String label;
+  final Color? color;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: onTap,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 14),
+        child: Row(
+          spacing: 12,
+          children: [
+            SizedBox(
+              width: 24,
+              height: 24,
+              child: Center(
+                child: Container(
+                  width: 14,
+                  height: 14,
+                  decoration: BoxDecoration(
+                    color: color,
+                    shape: BoxShape.circle,
+                  ),
+                ),
+              ),
+            ),
+            Expanded(
+              child: Text(
+                label,
+                style: const TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w700,
+                  color: AppColors.ink,
+                ),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

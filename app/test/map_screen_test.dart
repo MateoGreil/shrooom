@@ -1,0 +1,305 @@
+import 'dart:io';
+
+import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/native.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:geolocator/geolocator.dart';
+import 'package:latlong2/latlong.dart';
+
+import 'package:shrooom/core/geometry/spot_geometry.dart';
+import 'package:shrooom/core/theme/app_colors.dart';
+import 'package:shrooom/core/theme/app_theme.dart';
+import 'package:shrooom/data/db/database.dart';
+import 'package:shrooom/data/geolocation.dart';
+import 'package:shrooom/data/photo_store.dart';
+import 'package:shrooom/data/providers.dart';
+import 'package:shrooom/data/repositories/find_repository.dart';
+import 'package:shrooom/data/repositories/species_repository.dart';
+import 'package:shrooom/data/repositories/spot_repository.dart';
+import 'package:shrooom/features/map/map_screen.dart';
+import 'package:shrooom/features/map/spot_palette.dart';
+import 'package:shrooom/features/record/record_controller.dart';
+import 'package:shrooom/l10n/app_localizations.dart';
+import 'package:shrooom/shared/widgets/shroom_map.dart';
+
+class _NoNetworkHttpOverrides extends HttpOverrides {
+  @override
+  HttpClient createHttpClient(SecurityContext? context) =>
+      _NoNetworkHttpClient();
+}
+
+class _NoNetworkHttpClient implements HttpClient {
+  @override
+  dynamic noSuchMethod(Invocation invocation) =>
+      throw UnsupportedError('network disabled in widget tests');
+}
+
+class _FakeGeolocation implements Geolocation {
+  const _FakeGeolocation();
+
+  @override
+  Future<bool> isLocationServiceEnabled() async => true;
+
+  @override
+  Future<LocationPermission> checkPermission() async =>
+      LocationPermission.whileInUse;
+
+  @override
+  Future<LocationPermission> requestPermission() async =>
+      LocationPermission.whileInUse;
+
+  @override
+  Future<Position> getCurrentPosition({
+    required LocationSettings locationSettings,
+  }) async => Position(
+    longitude: 2.701,
+    latitude: 48.405,
+    timestamp: DateTime(2026, 10, 14, 9, 41),
+    accuracy: 5,
+    altitude: 120,
+    altitudeAccuracy: 5,
+    heading: 0,
+    headingAccuracy: 5,
+    speed: 0,
+    speedAccuracy: 0,
+  );
+}
+
+typedef MapTestEnv = ({AppDatabase db, String speciesId});
+
+Future<MapTestEnv> _seededEnv() async {
+  final db = AppDatabase.forTesting(NativeDatabase.memory());
+
+  final speciesRepo = SpeciesRepository(db);
+  final spotRepo = SpotRepository(db);
+  final findRepo = FindRepository(
+    db,
+    PhotoStore(Directory('shrooom-map-test-photos')),
+  );
+
+  final species = await speciesRepo.getOrCreateByName('Girolle');
+  final spot = await spotRepo.upsert(
+    const SpotCircle(GeoPoint(48.405, 2.701), 300),
+    name: 'Zone test',
+  );
+  await findRepo.save(
+    FindDraft(
+      speciesId: species.id,
+      spotId: spot.spot.id,
+      latitude: 48.405,
+      longitude: 2.701,
+      foundAt: DateTime(2026, 10, 14),
+    ),
+  );
+  await findRepo.save(
+    FindDraft(
+      speciesId: species.id,
+      latitude: 48.408,
+      longitude: 2.706,
+      foundAt: DateTime(2026, 10, 13),
+    ),
+  );
+
+  return (db: db, speciesId: species.id);
+}
+
+Future<void> _disposeApp(WidgetTester tester, AppDatabase db) async {
+  await tester.pumpWidget(const SizedBox());
+  await tester.pumpAndSettle();
+  await db.close();
+}
+
+Widget _mapApp(MapTestEnv env, {Widget? home}) {
+  return ProviderScope(
+    overrides: [
+      databaseProvider.overrideWithValue(env.db),
+      photoStoreDirProvider.overrideWithValue(
+        Directory('shrooom-map-test-photos'),
+      ),
+      geolocatorProvider.overrideWithValue(const _FakeGeolocation()),
+      currentLocationProvider.overrideWith(
+        (ref) async => const LatLng(48.405, 2.701),
+      ),
+    ],
+    child: MaterialApp(
+      localizationsDelegates: const [
+        ...AppLocalizations.localizationsDelegates,
+        ...GlobalMaterialLocalizations.delegates,
+      ],
+      supportedLocales: AppLocalizations.supportedLocales,
+      theme: AppTheme.light(),
+      home: home ?? const MapScreen(),
+    ),
+  );
+}
+
+void main() {
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+  HttpOverrides.global = _NoNetworkHttpOverrides();
+
+  test('SpotPalette : couleur stable par espèce, inconnue en muted', () {
+    const amanite = SpeciesEntry(id: 'a', name: 'Amanite', nameKey: 'amanite');
+    const cepe = SpeciesEntry(
+      id: 'c',
+      name: 'Cèpe de Bordeaux',
+      nameKey: 'cèpe de bordeaux',
+    );
+    const girolle = SpeciesEntry(id: 'g', name: 'Girolle', nameKey: 'girolle');
+    const ordered = [amanite, cepe, girolle];
+
+    expect(SpotPalette.colorFor(amanite.id, ordered), AppColors.forest);
+    expect(SpotPalette.colorFor(cepe.id, ordered), AppColors.ocre);
+    expect(SpotPalette.colorFor(girolle.id, ordered), AppColors.terra);
+    expect(SpotPalette.colorFor('unknown', ordered), AppColors.muted);
+
+    final longOrder = List.generate(
+      12,
+      (i) => SpeciesEntry(id: 's$i', name: 'Espèce $i', nameKey: 'espèce $i'),
+    );
+    expect(SpotPalette.colorFor('s0', longOrder), AppColors.forest);
+    expect(
+      SpotPalette.colorFor('s10', longOrder),
+      AppColors.forest,
+      reason: 'la palette boucle via modulo',
+    );
+  });
+
+  test('labels pluriels courts : +s, terminaisons eau/ou/s/x inchangées', () {
+    expect(
+      const SpeciesEntry(id: 'g', name: 'Girolle', nameKey: 'girolle').label,
+      'Girolles',
+    );
+    expect(
+      const SpeciesEntry(
+        id: 'c',
+        name: 'Cèpe de Bordeaux',
+        nameKey: 'cèpe de bordeaux',
+      ).label,
+      'Cèpe de Bordeaux',
+      reason: 'terminaison en « x » → inchangé',
+    );
+    expect(
+      const SpeciesEntry(
+        id: 'm',
+        name: 'Amanite tue-mouches',
+        nameKey: 'amanite tue-mouches',
+      ).label,
+      'Amanite tue-mouches',
+      reason: 'terminaison en « s » → inchangé',
+    );
+    expect(
+      const SpeciesEntry(id: 'p', name: 'Pied de mouton', nameKey: 'p').label,
+      'Pied de moutons',
+    );
+    expect(
+      const SpeciesEntry(id: 'j', name: 'Pleurote', nameKey: 'j').label,
+      'Pleurotes',
+    );
+  });
+
+  testWidgets('carte globale : overlays, label de zone, pin isolé', (
+    tester,
+  ) async {
+    final semanticsHandle = tester.ensureSemantics();
+    final env = await _seededEnv();
+
+    await tester.pumpWidget(_mapApp(env));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Search a place, a species…'), findsOneWidget);
+    expect(find.bySemanticsLabel('Filter spots'), findsOneWidget);
+    expect(find.bySemanticsLabel('Mark a foraging zone'), findsOneWidget);
+    expect(find.bySemanticsLabel('Recenter on my position'), findsOneWidget);
+    expect(find.bySemanticsLabel('Remove filter'), findsNothing);
+
+    expect(
+      find.text('Girolles'),
+      findsOneWidget,
+      reason: 'le spot porte le label pluriel de son espèce dominante',
+    );
+    expect(
+      find.byType(ShroomPin),
+      findsOneWidget,
+      reason: 'la trouvaille sans spot devient un pin terra',
+    );
+
+    await _disposeApp(tester, env.db);
+    semanticsHandle.dispose();
+  });
+
+  testWidgets(
+    'variante filtrée : puce espèce, retrait → pop vers la carte globale',
+    (tester) async {
+      final semanticsHandle = tester.ensureSemantics();
+      final env = await _seededEnv();
+
+      await tester.pumpWidget(
+        _mapApp(
+          env,
+          home: const Scaffold(body: Center(child: Text('Underlying route'))),
+        ),
+      );
+      tester
+          .state<NavigatorState>(find.byType(Navigator))
+          .push(
+            MaterialPageRoute<void>(
+              builder: (_) => MapScreen(speciesFilter: env.speciesId),
+            ),
+          );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text('Girolle'),
+        findsOneWidget,
+        reason: 'la puce filtre porte le nom de l’espèce filtrée',
+      );
+      expect(find.bySemanticsLabel('Remove filter'), findsOneWidget);
+
+      await tester.tap(find.bySemanticsLabel('Remove filter'));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Underlying route'),
+        findsOneWidget,
+        reason: 'retirer le filtre revient à la carte globale (pop)',
+      );
+
+      await _disposeApp(tester, env.db);
+      semanticsHandle.dispose();
+    },
+  );
+
+  testWidgets('sheet de filtre : sélection et retrait du filtre local', (
+    tester,
+  ) async {
+    final semanticsHandle = tester.ensureSemantics();
+    final env = await _seededEnv();
+
+    await tester.pumpWidget(_mapApp(env));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.bySemanticsLabel('Filter spots'));
+    await tester.pumpAndSettle();
+    expect(find.text('Filter by species'), findsOneWidget);
+    expect(find.text('All'), findsOneWidget);
+    expect(find.text('Girolle'), findsOneWidget);
+
+    await tester.tap(find.text('Girolle'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Girolle'),
+      findsOneWidget,
+      reason: 'la puce filtre locale remplace le sheet',
+    );
+    expect(find.bySemanticsLabel('Remove filter'), findsOneWidget);
+
+    await tester.tap(find.bySemanticsLabel('Remove filter'));
+    await tester.pumpAndSettle();
+    expect(find.bySemanticsLabel('Remove filter'), findsNothing);
+
+    await _disposeApp(tester, env.db);
+    semanticsHandle.dispose();
+  });
+}

@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:drift/drift.dart' show DatabaseConnection;
+import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter/widgets.dart' show SizedBox;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -11,8 +11,25 @@ import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/main.dart';
 import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
 
+class _NoNetworkHttpOverrides extends HttpOverrides {
+  @override
+  HttpClient createHttpClient(SecurityContext? context) =>
+      _NoNetworkHttpClient();
+}
+
+class _NoNetworkHttpClient implements HttpClient {
+  @override
+  dynamic noSuchMethod(Invocation invocation) =>
+      throw UnsupportedError('network disabled in widget tests');
+}
+
 void main() {
-  testWidgets('le shell affiche 3 onglets et bascule entre eux', (tester) async {
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+  HttpOverrides.global = _NoNetworkHttpOverrides();
+
+  testWidgets('the shell shows 3 tabs and switches between them', (
+    tester,
+  ) async {
     final db = AppDatabase.forTesting(
       DatabaseConnection(
         NativeDatabase.memory(),
@@ -31,7 +48,6 @@ void main() {
         child: const ShrooomApp(),
       ),
     );
-    await tester.pumpAndSettle();
 
     expect(find.text('Home'), findsOneWidget);
     expect(find.text('Mushrooms'), findsOneWidget);
@@ -43,13 +59,20 @@ void main() {
 
     await tester.tap(find.text('Map'));
     await tester.pumpAndSettle();
-    expect(find.text('Map placeholder'), findsOneWidget);
+    expect(
+      find.text('Search a place, a species…'),
+      findsOneWidget,
+      reason: 'the Map tab shows the spots map',
+    );
 
-    expect(find.byType(ShroomTabBar), findsOneWidget,
-        reason: 'la carte utilise la barre flottante, une seule instance visible');
+    expect(
+      find.byType(ShroomTabBar),
+      findsOneWidget,
+      reason: 'the map uses the floating bar, only one instance is visible',
+    );
 
-    await tester.pumpWidget(const SizedBox.shrink());
-    await tester.pump();
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpAndSettle();
     await db.close();
   });
 }

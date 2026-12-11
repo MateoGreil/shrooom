@@ -499,6 +499,12 @@ abstract class AppLocalizations {
   /// **'Filter by species'**
   String get mapFilterBySpecies;
 
+  /// No description provided for @mapFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get mapFilterAll;
+
   /// No description provided for @mapMarkZone.
   ///
   /// In en, this message translates to:
