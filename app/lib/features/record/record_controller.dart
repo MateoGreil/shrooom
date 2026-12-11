@@ -1,0 +1,242 @@
+import 'dart:typed_data';
+
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:latlong2/latlong.dart';
+import 'package:geolocator/geolocator.dart';
+
+import '../../data/geolocation.dart';
+
+import '../../core/geometry/spot_geometry.dart';
+import '../../data/providers.dart';
+import '../../data/repositories/find_repository.dart';
+
+enum LocationMode { pin, circle, polygon }
+
+class DraftPhotoState {
+  DraftPhotoState({required this.fileName, required this.thumbnail});
+
+  final String fileName;
+  final Uint8List thumbnail;
+}
+
+enum RecordStep { photo, species, location }
+
+/// Brouillon d'une trouvaille pendant le parcours d'enregistrement.
+/// Les photos sont stockées en zone temporaire et promues au save.
+class RecordDraft {
+  RecordDraft({
+    this.photos = const [],
+    this.speciesQuery = '',
+    this.selectedSpeciesId,
+    this.selectedSpeciesName,
+    this.uncertain = false,
+    this.quantity = 1,
+    this.locationMode = LocationMode.pin,
+    this.pin,
+    this.circleRadiusMeters = 80,
+    this.polygonPoints = const [],
+    this.locationSkipped = false,
+  });
+
+  final List<DraftPhotoState> photos;
+  final String speciesQuery;
+  final String? selectedSpeciesId;
+  final String? selectedSpeciesName;
+  final bool uncertain;
+  final int quantity;
+  final LocationMode locationMode;
+  final LatLng? pin;
+  final double circleRadiusMeters;
+  final List<LatLng> polygonPoints;
+  final bool locationSkipped;
+
+  bool get hasSpecies => selectedSpeciesName != null && selectedSpeciesName!.trim().isNotEmpty;
+
+  bool get hasLocation =>
+      !locationSkipped &&
+      switch (locationMode) {
+        LocationMode.pin => pin != null,
+        LocationMode.circle => pin != null,
+        LocationMode.polygon => polygonPoints.length >= 3,
+      };
+
+  SpotGeometry? get locationGeometry {
+    if (!hasLocation) return null;
+    switch (locationMode) {
+      case LocationMode.pin:
+        final p = pin!;
+        return SpotPoint(GeoPoint(p.latitude, p.longitude));
+      case LocationMode.circle:
+        final p = pin!;
+        return SpotCircle(GeoPoint(p.latitude, p.longitude), circleRadiusMeters);
+      case LocationMode.polygon:
+        return SpotArea([
+          for (final p in polygonPoints) GeoPoint(p.latitude, p.longitude),
+        ]);
+    }
+  }
+
+  RecordDraft copyWith({
+    List<DraftPhotoState>? photos,
+    String? speciesQuery,
+    String? selectedSpeciesId,
+    String? selectedSpeciesName,
+    bool? uncertain,
+    int? quantity,
+    LocationMode? locationMode,
+    LatLng? pin,
+    double? circleRadiusMeters,
+    List<LatLng>? polygonPoints,
+    bool? locationSkipped,
+  }) {
+    return RecordDraft(
+      photos: photos ?? this.photos,
+      speciesQuery: speciesQuery ?? this.speciesQuery,
+      selectedSpeciesId: selectedSpeciesId ?? this.selectedSpeciesId,
+      selectedSpeciesName: selectedSpeciesName ?? this.selectedSpeciesName,
+      uncertain: uncertain ?? this.uncertain,
+      quantity: quantity ?? this.quantity,
+      locationMode: locationMode ?? this.locationMode,
+      pin: pin ?? this.pin,
+      circleRadiusMeters: circleRadiusMeters ?? this.circleRadiusMeters,
+      polygonPoints: polygonPoints ?? this.polygonPoints,
+      locationSkipped: locationSkipped ?? this.locationSkipped,
+    );
+  }
+}
+
+class RecordController extends Notifier<RecordDraft> {
+  @override
+  RecordDraft build() => RecordDraft();
+
+  Future<void> addPhoto(Uint8List bytes, {String fileExtension = 'jpg'}) async {
+    final store = ref.read(photoStoreProvider);
+    final file = await store.saveTemporary(bytes, fileExtension: fileExtension);
+    final fileName = file.uri.pathSegments.last;
+    state = state.copyWith(
+      photos: [
+        ...state.photos,
+        DraftPhotoState(fileName: fileName, thumbnail: bytes),
+      ],
+    );
+  }
+
+  Future<void> removePhoto(int index) async {
+    if (index < 0 || index >= state.photos.length) return;
+    final store = ref.read(photoStoreProvider);
+    await store.deleteTemporary(state.photos[index].fileName);
+    state = state.copyWith(
+      photos: [
+        ...state.photos.sublist(0, index),
+        ...state.photos.sublist(index + 1),
+      ],
+    );
+  }
+
+  void setSpeciesQuery(String query) => state = state.copyWith(speciesQuery: query);
+
+  void selectSpecies({required String id, required String name}) {
+    state = state.copyWith(selectedSpeciesId: id, selectedSpeciesName: name);
+  }
+
+  Future<void> createSpeciesFromQuery() async {
+    final query = state.speciesQuery.trim();
+    if (query.isEmpty) return;
+    final repo = ref.read(speciesRepositoryProvider);
+    final entry = await repo.getOrCreateByName(query);
+    state = state.copyWith(selectedSpeciesId: entry.id, selectedSpeciesName: entry.name);
+  }
+
+  void setUncertain(bool value) => state = state.copyWith(uncertain: value);
+  void setQuantity(int value) => state = state.copyWith(quantity: value < 1 ? 1 : value);
+  void setLocationMode(LocationMode mode) => state = state.copyWith(locationMode: mode);
+  void setPin(LatLng pin) => state = state.copyWith(pin: pin);
+  void setCircleRadius(double meters) =>
+      state = state.copyWith(circleRadiusMeters: meters < 10 ? 10 : meters);
+
+  void addPolygonPoint(LatLng point) =>
+      state = state.copyWith(polygonPoints: [...state.polygonPoints, point]);
+
+  void undoLastPolygonPoint() {
+    if (state.polygonPoints.isEmpty) return;
+    state = state.copyWith(
+      polygonPoints: state.polygonPoints.sublist(0, state.polygonPoints.length - 1),
+    );
+  }
+
+  void clearPolygon() => state = state.copyWith(polygonPoints: const []);
+
+  void skipLocation() => state = state.copyWith(locationSkipped: true);
+  void unskipLocation() => state = state.copyWith(locationSkipped: false);
+
+  Future<void> discard() async {
+    final store = ref.read(photoStoreProvider);
+    for (final photo in state.photos) {
+      await store.deleteTemporary(photo.fileName);
+    }
+    ref.invalidate(recordControllerProvider);
+  }
+
+  /// Enregistre la trouvaille : crée/fusionne le spot si un lieu est fourni,
+  /// sauvegarde la trouvaille rattachée, nettoie le brouillon.
+  Future<void> save() async {
+    final draft = state;
+    if (!draft.hasSpecies) throw StateError('Cannot save without a species');
+
+    String? spotId;
+    final geometry = draft.locationGeometry;
+    if (geometry != null) {
+      final spotRepo = ref.read(spotRepositoryProvider);
+      final spot = await spotRepo.upsert(geometry);
+      spotId = spot.spot.id;
+    }
+
+    final findRepo = ref.read(findRepositoryProvider);
+    await findRepo.save(
+      FindDraft(
+        speciesId: draft.selectedSpeciesId!,
+        spotId: spotId,
+        latitude: draft.pin?.latitude,
+        longitude: draft.pin?.longitude,
+        quantity: draft.quantity,
+        uncertain: draft.uncertain,
+        foundAt: DateTime.now(),
+        photos: [
+          for (final p in draft.photos)
+            DraftPhoto(fileName: p.fileName, takenAt: DateTime.now()),
+        ],
+      ),
+    );
+    ref.invalidate(recordControllerProvider);
+  }
+}
+
+final recordControllerProvider =
+    NotifierProvider.autoDispose<RecordController, RecordDraft>(RecordController.new);
+
+/// Fournit la position actuelle au démarrage du parcours (pré-remplissage du pin).
+final initialPinProvider = FutureProvider<LatLng?>((ref) async {
+  final draft = ref.watch(recordControllerProvider);
+  if (draft.pin != null) return draft.pin;
+  final location = await ref.watch(currentLocationProvider.future);
+  return location;
+});
+
+final currentLocationProvider = FutureProvider<LatLng?>((ref) async {
+  final geo = ref.watch(geolocatorProvider);
+  try {
+    if (!await geo.isLocationServiceEnabled()) return null;
+    var permission = await geo.checkPermission();
+    if (permission == LocationPermission.denied) {
+      permission = await geo.requestPermission();
+    }
+    if (permission == LocationPermission.denied ||
+        permission == LocationPermission.deniedForever) {
+      return null;
+    }
+    final pos = await geo.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.high));
+    return LatLng(pos.latitude, pos.longitude);
+  } catch (_) {
+    return null;
+  }
+});
