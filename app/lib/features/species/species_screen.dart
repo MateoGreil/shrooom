@@ -148,18 +148,19 @@ class SpeciesScreen extends ConsumerWidget {
             30,
           ),
           children: [
-            const _BackButton(),
+            Row(
+              children: [
+                const _BackButton(),
+                const Spacer(),
+                TextButton(
+                  onPressed: () => _openRenameDialog(context, ref),
+                  child: Text(l10n.harvestEdit),
+                ),
+              ],
+            ),
             const SizedBox(height: 15),
             Text(speciesName, style: Theme.of(context).textTheme.headlineSmall),
-            const SizedBox(height: 4),
-            Align(
-              alignment: Alignment.centerLeft,
-              child: TextButton(
-                onPressed: () => _openRenameDialog(context, ref),
-                child: Text(l10n.harvestEdit),
-              ),
-            ),
-            const SizedBox(height: 11),
+            const SizedBox(height: 15),
             FindCard(
               leading: const _LocationIcon(),
               speciesName: l10n.speciesSeeAllFinds,
