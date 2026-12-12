@@ -204,11 +204,6 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String recordCoordinatesDetail(Object lat, Object lng) {
-    return 'Lat $lat · Lng $lng';
-  }
-
-  @override
   String get compassNorth => 'N';
 
   @override

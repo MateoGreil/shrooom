@@ -436,7 +436,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
           : l10n.recordLocationUnavailable;
     } else {
       title = _formatCoordinates(l10n, point);
-      subtitle = _formatDetail(l10n, point);
+      subtitle = null;
     }
     return LocationCard(
       title: title,
@@ -468,17 +468,6 @@ String _formatCoordinates(AppLocalizations l10n, LatLng point) {
     point.latitude >= 0 ? l10n.compassNorth : l10n.compassSouth,
     format.format(point.longitude.abs()),
     point.longitude >= 0 ? l10n.compassEast : l10n.compassWest,
-  );
-}
-
-String _formatDetail(AppLocalizations l10n, LatLng point) {
-  final format = NumberFormat.decimalPatternDigits(
-    locale: l10n.localeName,
-    decimalDigits: 5,
-  );
-  return l10n.recordCoordinatesDetail(
-    format.format(point.latitude),
-    format.format(point.longitude),
   );
 }
 

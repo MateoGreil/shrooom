@@ -421,12 +421,6 @@ abstract class AppLocalizations {
     Object lngRef,
   );
 
-  /// No description provided for @recordCoordinatesDetail.
-  ///
-  /// In en, this message translates to:
-  /// **'Lat {lat} · Lng {lng}'**
-  String recordCoordinatesDetail(Object lat, Object lng);
-
   /// No description provided for @compassNorth.
   ///
   /// In en, this message translates to:
