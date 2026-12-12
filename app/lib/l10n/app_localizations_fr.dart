@@ -241,4 +241,47 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get mapFilterAll => 'Toutes';
+
+  @override
+  String get harvestEdit => 'Modifier';
+
+  @override
+  String get harvestEditTitle => 'Modifier la récolte';
+
+  @override
+  String get harvestSave => 'Enregistrer';
+
+  @override
+  String get harvestDelete => 'Supprimer la récolte';
+
+  @override
+  String get harvestDeleteConfirm =>
+      'Supprimer cette récolte ? Cette action est définitive.';
+
+  @override
+  String get harvestQuantity => 'Quantité';
+
+  @override
+  String get harvestSpeciesLabel => 'Espèce';
+
+  @override
+  String get harvestUncertainLabel => 'Identification incertaine';
+
+  @override
+  String get harvestNoLocation => 'Aucune localisation';
+
+  @override
+  String get harvestAddPhoto => 'Ajouter une photo';
+
+  @override
+  String get speciesEditTitle => 'Modifier l\'espèce';
+
+  @override
+  String get semanticsEditHarvest => 'Modifier cette récolte';
+
+  @override
+  String get semanticsEditSpecies => 'Modifier cette espèce';
+
+  @override
+  String get semanticsOpenHarvest => 'Ouvrir cette récolte';
 }

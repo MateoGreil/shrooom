@@ -65,5 +65,19 @@
   "mapFilterSpots": "Filtrer les spots",
   "mapRemoveFilter": "Retirer le filtre",
   "mapFilterBySpecies": "Filtrer par espèce",
-  "mapFilterAll": "Toutes"
+  "mapFilterAll": "Toutes",
+  "harvestEdit": "Modifier",
+  "harvestEditTitle": "Modifier la récolte",
+  "harvestSave": "Enregistrer",
+  "harvestDelete": "Supprimer la récolte",
+  "harvestDeleteConfirm": "Supprimer cette récolte ? Cette action est définitive.",
+  "harvestQuantity": "Quantité",
+  "harvestSpeciesLabel": "Espèce",
+  "harvestUncertainLabel": "Identification incertaine",
+  "harvestNoLocation": "Aucune localisation",
+  "harvestAddPhoto": "Ajouter une photo",
+  "speciesEditTitle": "Modifier l'espèce",
+  "semanticsEditHarvest": "Modifier cette récolte",
+  "semanticsEditSpecies": "Modifier cette espèce",
+  "semanticsOpenHarvest": "Ouvrir cette récolte"
 }

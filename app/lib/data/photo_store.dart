@@ -33,7 +33,11 @@ class PhotoStore {
     return _write(_permanentDir, bytes, fileExtension);
   }
 
-  Future<File> _write(Directory dir, Uint8List bytes, String fileExtension) async {
+  Future<File> _write(
+    Directory dir,
+    Uint8List bytes,
+    String fileExtension,
+  ) async {
     final name = '${newId()}.$fileExtension';
     final file = File(p.join(dir.path, name));
     await file.writeAsBytes(bytes, flush: true);

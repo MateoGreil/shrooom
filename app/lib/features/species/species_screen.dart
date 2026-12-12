@@ -10,6 +10,7 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../harvest/harvest_screen.dart';
 import '../map/map_screen.dart';
 
 final speciesFindsProvider = StreamProvider.autoDispose
@@ -21,11 +22,13 @@ final speciesFindsProvider = StreamProvider.autoDispose
 class _SpeciesTile {
   const _SpeciesTile({
     required this.createdAt,
+    required this.findId,
     this.fileName,
     this.uncertain = false,
   });
 
   final DateTime createdAt;
+  final String findId;
   final String? fileName;
   final bool uncertain;
 }
@@ -52,6 +55,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
       current.tiles.add(
         _SpeciesTile(
           createdAt: entry.find.createdAt,
+          findId: entry.find.id,
           uncertain: entry.find.uncertain,
         ),
       );
@@ -60,6 +64,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
         current.tiles.add(
           _SpeciesTile(
             createdAt: photo.createdAt,
+            findId: entry.find.id,
             fileName: photo.fileName,
             uncertain: entry.find.uncertain,
           ),
@@ -89,6 +94,41 @@ class SpeciesScreen extends ConsumerWidget {
     Navigator.of(context).pop();
   }
 
+  Future<void> _openRenameDialog(BuildContext context, WidgetRef ref) async {
+    final l10n = AppLocalizations.of(context);
+    final controller = TextEditingController(text: speciesName);
+    final newName = await showDialog<String>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(l10n.speciesEditTitle),
+        content: TextField(
+          controller: controller,
+          autofocus: true,
+          onSubmitted: (value) => Navigator.pop(dialogContext, value),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext),
+            child: Text(l10n.actionCancel),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, controller.text),
+            child: Text(l10n.harvestSave),
+          ),
+        ],
+      ),
+    );
+    final trimmed = newName?.trim();
+    if (trimmed == null || trimmed.isEmpty || trimmed == speciesName) return;
+    final effectiveId = await ref
+        .read(speciesRepositoryProvider)
+        .rename(speciesId, trimmed);
+    if (!context.mounted) return;
+    if (effectiveId != speciesId) {
+      Navigator.of(context).maybePop();
+    }
+  }
+
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
@@ -111,7 +151,15 @@ class SpeciesScreen extends ConsumerWidget {
             const _BackButton(),
             const SizedBox(height: 15),
             Text(speciesName, style: Theme.of(context).textTheme.headlineSmall),
-            const SizedBox(height: 15),
+            const SizedBox(height: 4),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                onPressed: () => _openRenameDialog(context, ref),
+                child: Text(l10n.harvestEdit),
+              ),
+            ),
+            const SizedBox(height: 11),
             FindCard(
               leading: const _LocationIcon(),
               speciesName: l10n.speciesSeeAllFinds,
@@ -231,19 +279,25 @@ class _PhotoTile extends ConsumerWidget {
     return Stack(
       children: [
         Positioned.fill(
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(10),
-            child: photo == null
-                ? Container(
-                    color: AppColors.surfaceAlt,
-                    alignment: Alignment.center,
-                    child: const ShroomIcon(
-                      'mushroom',
-                      size: 32,
-                      color: AppColors.muted,
-                    ),
-                  )
-                : Image.file(photo, fit: BoxFit.cover),
+          child: Material(
+            clipBehavior: Clip.antiAlias,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(10),
+            ),
+            child: InkWell(
+              onTap: () => _openHarvest(context),
+              child: photo == null
+                  ? Container(
+                      color: AppColors.surfaceAlt,
+                      alignment: Alignment.center,
+                      child: const ShroomIcon(
+                        'mushroom',
+                        size: 32,
+                        color: AppColors.muted,
+                      ),
+                    )
+                  : Image.file(photo, fit: BoxFit.cover),
+            ),
           ),
         ),
         Positioned(
@@ -261,6 +315,14 @@ class _PhotoTile extends ConsumerWidget {
             child: _UncertainBadge(label: l10n.findsUncertainChip),
           ),
       ],
+    );
+  }
+
+  void _openHarvest(BuildContext context) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => HarvestScreen(findId: tile.findId),
+      ),
     );
   }
 }

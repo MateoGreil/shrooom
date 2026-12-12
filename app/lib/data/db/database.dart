@@ -31,7 +31,8 @@ class SpotsTable extends Table {
 @DataClassName('SpotPartEntry')
 class SpotPartsTable extends Table {
   TextColumn get id => text()();
-  TextColumn get spotId => text().references(SpotsTable, #id, onDelete: KeyAction.cascade)();
+  TextColumn get spotId =>
+      text().references(SpotsTable, #id, onDelete: KeyAction.cascade)();
   TextColumn get kind => text()();
   RealColumn get centerLatitude => real().nullable()();
   RealColumn get centerLongitude => real().nullable()();
@@ -45,7 +46,8 @@ class SpotPartsTable extends Table {
 @DataClassName('SpotPartVertexEntry')
 class SpotPartVerticesTable extends Table {
   TextColumn get id => text()();
-  TextColumn get partId => text().references(SpotPartsTable, #id, onDelete: KeyAction.cascade)();
+  TextColumn get partId =>
+      text().references(SpotPartsTable, #id, onDelete: KeyAction.cascade)();
   IntColumn get position => integer()();
   RealColumn get latitude => real()();
   RealColumn get longitude => real()();
@@ -73,7 +75,8 @@ class FindsTable extends Table {
 @DataClassName('FindPhotoEntry')
 class FindPhotosTable extends Table {
   TextColumn get id => text()();
-  TextColumn get findId => text().references(FindsTable, #id, onDelete: KeyAction.cascade)();
+  TextColumn get findId =>
+      text().references(FindsTable, #id, onDelete: KeyAction.cascade)();
   TextColumn get fileName => text()();
   RealColumn get latitude => real().nullable()();
   RealColumn get longitude => real().nullable()();
@@ -84,7 +87,16 @@ class FindPhotosTable extends Table {
   Set<Column> get primaryKey => {id};
 }
 
-@DriftDatabase(tables: [SpeciesTable, SpotsTable, SpotPartsTable, SpotPartVerticesTable, FindsTable, FindPhotosTable])
+@DriftDatabase(
+  tables: [
+    SpeciesTable,
+    SpotsTable,
+    SpotPartsTable,
+    SpotPartVerticesTable,
+    FindsTable,
+    FindPhotosTable,
+  ],
+)
 class AppDatabase extends _$AppDatabase {
   AppDatabase() : super(_openConnection());
 
@@ -96,14 +108,14 @@ class AppDatabase extends _$AppDatabase {
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
-        beforeOpen: (details) async {
-          await customStatement('PRAGMA foreign_keys = ON');
-        },
-      );
+    beforeOpen: (details) async {
+      await customStatement('PRAGMA foreign_keys = ON');
+    },
+  );
 
   static LazyDatabase _openConnection() => LazyDatabase(() async {
-        final dir = await getApplicationDocumentsDirectory();
-        final file = File(p.join(dir.path, 'shrooom.sqlite'));
-        return NativeDatabase(file);
-      });
+    final dir = await getApplicationDocumentsDirectory();
+    final file = File(p.join(dir.path, 'shrooom.sqlite'));
+    return NativeDatabase(file);
+  });
 }

@@ -9,6 +9,7 @@ import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../harvest/harvest_screen.dart';
 import '../species/species_screen.dart';
 
 class FindsListMode extends Notifier<int> {
@@ -305,6 +306,10 @@ Widget _findCard(BuildContext context, FindWithDetails entry) {
     count: entry.find.quantity ?? 1,
     countChip: true,
     uncertain: entry.find.uncertain,
-    onTap: () => _openSpecies(context, entry.species),
+    onTap: () => Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => HarvestScreen(findId: entry.find.id),
+      ),
+    ),
   );
 }

@@ -60,10 +60,14 @@ class FindRepository {
 
   Stream<List<FindWithDetails>> watchAll() {
     final query = _db.select(_db.findsTable).join([
-      innerJoin(_db.speciesTable,
-          _db.speciesTable.id.equalsExp(_db.findsTable.speciesId)),
-      leftOuterJoin(_db.findPhotosTable,
-          _db.findPhotosTable.findId.equalsExp(_db.findsTable.id)),
+      innerJoin(
+        _db.speciesTable,
+        _db.speciesTable.id.equalsExp(_db.findsTable.speciesId),
+      ),
+      leftOuterJoin(
+        _db.findPhotosTable,
+        _db.findPhotosTable.findId.equalsExp(_db.findsTable.id),
+      ),
     ]);
     query.orderBy([
       OrderingTerm.desc(_db.findsTable.foundAt),
@@ -72,14 +76,33 @@ class FindRepository {
     return query.watch().map(_groupRows);
   }
 
+  Stream<FindWithDetails?> watchById(String findId) {
+    final query = _db.select(_db.findsTable).join([
+      innerJoin(
+        _db.speciesTable,
+        _db.speciesTable.id.equalsExp(_db.findsTable.speciesId),
+      ),
+      leftOuterJoin(
+        _db.findPhotosTable,
+        _db.findPhotosTable.findId.equalsExp(_db.findsTable.id),
+      ),
+    ])..where(_db.findsTable.id.equals(findId));
+    return query.watch().map(
+      (rows) => _groupRows(rows).cast<FindWithDetails?>().firstOrNull,
+    );
+  }
+
   Stream<List<FindWithDetails>> watchBySpecies(String speciesId) {
     final query = _db.select(_db.findsTable).join([
-      innerJoin(_db.speciesTable,
-          _db.speciesTable.id.equalsExp(_db.findsTable.speciesId)),
-      leftOuterJoin(_db.findPhotosTable,
-          _db.findPhotosTable.findId.equalsExp(_db.findsTable.id)),
-    ])
-      ..where(_db.findsTable.speciesId.equals(speciesId));
+      innerJoin(
+        _db.speciesTable,
+        _db.speciesTable.id.equalsExp(_db.findsTable.speciesId),
+      ),
+      leftOuterJoin(
+        _db.findPhotosTable,
+        _db.findPhotosTable.findId.equalsExp(_db.findsTable.id),
+      ),
+    ])..where(_db.findsTable.speciesId.equals(speciesId));
     query.orderBy([
       OrderingTerm.desc(_db.findsTable.foundAt),
       OrderingTerm.asc(_db.findPhotosTable.createdAt),
@@ -89,12 +112,15 @@ class FindRepository {
 
   Stream<List<FindWithDetails>> watchBySpot(String spotId) {
     final query = _db.select(_db.findsTable).join([
-      innerJoin(_db.speciesTable,
-          _db.speciesTable.id.equalsExp(_db.findsTable.speciesId)),
-      leftOuterJoin(_db.findPhotosTable,
-          _db.findPhotosTable.findId.equalsExp(_db.findsTable.id)),
-    ])
-      ..where(_db.findsTable.spotId.equals(spotId));
+      innerJoin(
+        _db.speciesTable,
+        _db.speciesTable.id.equalsExp(_db.findsTable.speciesId),
+      ),
+      leftOuterJoin(
+        _db.findPhotosTable,
+        _db.findPhotosTable.findId.equalsExp(_db.findsTable.id),
+      ),
+    ])..where(_db.findsTable.spotId.equals(spotId));
     query.orderBy([
       OrderingTerm.desc(_db.findsTable.foundAt),
       OrderingTerm.asc(_db.findPhotosTable.createdAt),
@@ -107,8 +133,10 @@ class FindRepository {
     for (final row in rows) {
       final find = row.readTable(_db.findsTable);
       final species = row.readTable(_db.speciesTable);
-      final entry =
-          finds.putIfAbsent(find.id, () => FindWithDetails(find: find, species: species, photos: []));
+      final entry = finds.putIfAbsent(
+        find.id,
+        () => FindWithDetails(find: find, species: species, photos: []),
+      );
       final photo = row.readTableOrNull(_db.findPhotosTable);
       if (photo != null) entry.photos.add(photo);
     }
@@ -120,12 +148,14 @@ class FindRepository {
     final photosPromoted = <DraftPhoto>[];
     for (final photo in draft.photos) {
       final promoted = await _photoStore.promoteToPermanent(photo.fileName);
-      photosPromoted.add(DraftPhoto(
-        fileName: promoted,
-        latitude: photo.latitude,
-        longitude: photo.longitude,
-        takenAt: photo.takenAt,
-      ));
+      photosPromoted.add(
+        DraftPhoto(
+          fileName: promoted,
+          latitude: photo.latitude,
+          longitude: photo.longitude,
+          takenAt: photo.takenAt,
+        ),
+      );
     }
 
     await _db.batch((batch) {
@@ -156,13 +186,15 @@ class FindRepository {
         );
       }
     });
-    return (_db.select(_db.findsTable)..where((t) => t.id.equals(findId)))
-        .getSingle();
+    return (_db.select(
+      _db.findsTable,
+    )..where((t) => t.id.equals(findId))).getSingle();
   }
 
   Future<void> delete(String findId) async {
-    final photos =
-        await (_db.select(_db.findPhotosTable)..where((t) => t.findId.equals(findId))).get();
+    final photos = await (_db.select(
+      _db.findPhotosTable,
+    )..where((t) => t.findId.equals(findId))).get();
     for (final photo in photos) {
       await _photoStore.deletePermanent(photo.fileName);
     }
@@ -170,26 +202,37 @@ class FindRepository {
   }
 
   Future<void> attachToSpot(String findId, String? spotId) async {
-    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
-        .write(FindsTableCompanion(spotId: Value(spotId)));
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
+      FindsTableCompanion(spotId: Value(spotId)),
+    );
   }
 
   /// Incrémente la quantité (bouton +1 de l'accueil), minimum 1.
+  Future<void> update(String findId, {int? quantity, bool? uncertain}) async {
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
+      FindsTableCompanion(
+        quantity: quantity == null ? const Value.absent() : Value(quantity),
+        uncertain: uncertain == null ? const Value.absent() : Value(uncertain),
+      ),
+    );
+  }
+
   Future<void> incrementQuantity(String findId, {int delta = 1}) async {
-    final find =
-        await (_db.select(_db.findsTable)..where((t) => t.id.equals(findId)))
-            .getSingle();
+    final find = await (_db.select(
+      _db.findsTable,
+    )..where((t) => t.id.equals(findId))).getSingle();
     final next = (find.quantity ?? 1) + delta;
-    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
-        .write(FindsTableCompanion(
-          quantity: Value(next < 1 ? 1 : next),
-        ));
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
+      FindsTableCompanion(quantity: Value(next < 1 ? 1 : next)),
+    );
   }
 
   /// Ajoute une photo à une trouvaille existante (bouton appareil photo de l'accueil).
   Future<void> addPhoto(String findId, DraftPhoto photo) async {
     final promoted = await _photoStore.promoteToPermanent(photo.fileName);
-    await _db.into(_db.findPhotosTable).insert(
+    await _db
+        .into(_db.findPhotosTable)
+        .insert(
           FindPhotosTableCompanion.insert(
             id: newId(),
             findId: findId,

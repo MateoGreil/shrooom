@@ -100,69 +100,137 @@ void main() {
     });
   });
 
-  test('espèces : création libre et déduplication insensible à la casse', () async {
-    final db = newDb();
-    final repo = SpeciesRepository(db);
+  test(
+    'espèces : création libre et déduplication insensible à la casse',
+    () async {
+      final db = newDb();
+      final repo = SpeciesRepository(db);
 
-    final a = await repo.getOrCreateByName('Cèpe de Bordeaux');
-    final b = await repo.getOrCreateByName('  cèpe de bordeaux ');
-    expect(b.id, a.id, reason: 'même nom normalisé → même espèce');
+      final a = await repo.getOrCreateByName('Cèpe de Bordeaux');
+      final b = await repo.getOrCreateByName('  cèpe de bordeaux ');
+      expect(b.id, a.id, reason: 'même nom normalisé → même espèce');
 
-    final c = await repo.getOrCreateByName('Girolle');
-    expect(c.id, isNot(a.id));
+      final c = await repo.getOrCreateByName('Girolle');
+      expect(c.id, isNot(a.id));
 
-    final suggestions = await repo.suggest('cèpe').first;
-    expect(suggestions.map((s) => s.name), ['Cèpe de Bordeaux']);
-    await db.close();
-  });
+      final suggestions = await repo.suggest('cèpe').first;
+      expect(suggestions.map((s) => s.name), ['Cèpe de Bordeaux']);
+      await db.close();
+    },
+  );
 
-  test('spots : création disjointe, fusion au chevauchement, simplification', () async {
-    final db = newDb();
-    final repo = SpotRepository(db);
+  test(
+    'espèces : renommage simple, fusion si le nouveau nom existe déjà',
+    () async {
+      final db = newDb();
+      final speciesRepo = SpeciesRepository(db);
+      final tmpDir = await Directory.systemTemp.createTemp('shrooom-rename');
+      addTearDown(() async => tmpDir.delete(recursive: true));
+      final store = PhotoStore(tmpDir);
+      final findRepo = FindRepository(db, store);
 
-    // 1. géométrie isolée → nouveau spot
-    final spot1 = await repo.upsert(
-      const SpotCircle(GeoPoint(48.400, 2.350), 300),
-      name: 'Zone cèpes',
-    );
-    expect(spot1.spot.name, 'Zone cèpes');
-    expect(spot1.parts, hasLength(1));
+      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+      final bolet = await speciesRepo.getOrCreateByName('Bolet');
+      await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          quantity: 1,
+          foundAt: DateTime(2026, 10, 1),
+        ),
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: bolet.id,
+          quantity: 2,
+          foundAt: DateTime(2026, 10, 2),
+        ),
+      );
 
-    // 2. trouvaille dans le cercle → même spot
-    final containing = await repo.spotContainingPoint(48.4005, 2.3505);
-    expect(containing?.spot.id, spot1.spot.id);
-    expect(await repo.spotContainingPoint(48.410, 2.350), isNull);
+      final sameId = await speciesRepo.rename(cepe.id, 'Cèpe de Bordeaux');
+      expect(
+        sameId,
+        cepe.id,
+        reason: 'nouveau nom libre → même espèce renommée',
+      );
+      final renamed = await speciesRepo.suggest('Cèpe de Bordeaux').first;
+      expect(renamed, hasLength(1));
+      expect(renamed.first.name, 'Cèpe de Bordeaux');
 
-    // 3. cercle chevauchant → fusion dans le même spot, 2 parties
-    final merged = await repo.upsert(
-      const SpotCircle(GeoPoint(48.401, 2.350), 300),
-    );
-    expect(merged.spot.id, spot1.spot.id, reason: 'chevauchement → fusion');
-    expect(merged.spot.name, 'Zone cèpes', reason: 'le nom est conservé');
-    expect(merged.parts, hasLength(2), reason: 'le cercle ajouté devient une partie');
+      final mergedId = await speciesRepo.rename(cepe.id, 'bolet');
+      expect(
+        mergedId,
+        bolet.id,
+        reason: 'cible existante → fusion dans l’espèce existante',
+      );
+      final all = await findRepo.watchAll().first;
+      expect(all, hasLength(2));
+      expect(
+        all.every((e) => e.species.id == bolet.id),
+        isTrue,
+        reason: 'les trouvailles suivent la fusion',
+      );
+      final remaining = await speciesRepo.suggest('Cèpe').first;
+      expect(remaining, isEmpty, reason: 'l’ancienne espèce est supprimée');
+      await db.close();
+    },
+  );
 
-    // 4. zone qui recouvre tout → les 2 cercles sont simplifiés
-    final areaCovering = SpotArea([
-      const GeoPoint(48.390, 2.340),
-      const GeoPoint(48.390, 2.360),
-      const GeoPoint(48.415, 2.360),
-      const GeoPoint(48.415, 2.340),
-    ]);
-    final simplified = await repo.upsert(areaCovering);
-    expect(simplified.spot.id, spot1.spot.id);
-    expect(simplified.parts, hasLength(1), reason: 'les cercles recouverts par la zone disparaissent');
-    expect(simplified.parts.first.geometry, isA<SpotArea>());
+  test(
+    'spots : création disjointe, fusion au chevauchement, simplification',
+    () async {
+      final db = newDb();
+      final repo = SpotRepository(db);
 
-    // 5. géométrie loin de tout → nouveau spot distinct
-    final spot2 = await repo.upsert(
-      const SpotPoint(GeoPoint(47.100, 1.500)),
-    );
-    expect(spot2.spot.id, isNot(spot1.spot.id));
+      // 1. géométrie isolée → nouveau spot
+      final spot1 = await repo.upsert(
+        const SpotCircle(GeoPoint(48.400, 2.350), 300),
+        name: 'Zone cèpes',
+      );
+      expect(spot1.spot.name, 'Zone cèpes');
+      expect(spot1.parts, hasLength(1));
 
-    final all = await repo.watchAll().first;
-    expect(all, hasLength(2));
-    await db.close();
-  });
+      // 2. trouvaille dans le cercle → même spot
+      final containing = await repo.spotContainingPoint(48.4005, 2.3505);
+      expect(containing?.spot.id, spot1.spot.id);
+      expect(await repo.spotContainingPoint(48.410, 2.350), isNull);
+
+      // 3. cercle chevauchant → fusion dans le même spot, 2 parties
+      final merged = await repo.upsert(
+        const SpotCircle(GeoPoint(48.401, 2.350), 300),
+      );
+      expect(merged.spot.id, spot1.spot.id, reason: 'chevauchement → fusion');
+      expect(merged.spot.name, 'Zone cèpes', reason: 'le nom est conservé');
+      expect(
+        merged.parts,
+        hasLength(2),
+        reason: 'le cercle ajouté devient une partie',
+      );
+
+      // 4. zone qui recouvre tout → les 2 cercles sont simplifiés
+      final areaCovering = SpotArea([
+        const GeoPoint(48.390, 2.340),
+        const GeoPoint(48.390, 2.360),
+        const GeoPoint(48.415, 2.360),
+        const GeoPoint(48.415, 2.340),
+      ]);
+      final simplified = await repo.upsert(areaCovering);
+      expect(simplified.spot.id, spot1.spot.id);
+      expect(
+        simplified.parts,
+        hasLength(1),
+        reason: 'les cercles recouverts par la zone disparaissent',
+      );
+      expect(simplified.parts.first.geometry, isA<SpotArea>());
+
+      // 5. géométrie loin de tout → nouveau spot distinct
+      final spot2 = await repo.upsert(const SpotPoint(GeoPoint(47.100, 1.500)));
+      expect(spot2.spot.id, isNot(spot1.spot.id));
+
+      final all = await repo.watchAll().first;
+      expect(all, hasLength(2));
+      await db.close();
+    },
+  );
 
   test('spots : le point d\'une trouvaille rattache au bon spot', () async {
     final db = newDb();
@@ -199,47 +267,58 @@ void main() {
     await db.close();
   });
 
-  test('trouvailles : save avec photos, puis watchAll expose espèce + photos', () async {
-    final db = newDb();
-    final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
-    addTearDown(() async => tmpDir.delete(recursive: true));
-    final store = PhotoStore(tmpDir);
-    final speciesRepo = SpeciesRepository(db);
-    final repo = FindRepository(db, store);
+  test(
+    'trouvailles : save avec photos, puis watchAll expose espèce + photos',
+    () async {
+      final db = newDb();
+      final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
+      addTearDown(() async => tmpDir.delete(recursive: true));
+      final store = PhotoStore(tmpDir);
+      final speciesRepo = SpeciesRepository(db);
+      final repo = FindRepository(db, store);
 
-    final species = await speciesRepo.getOrCreateByName('Girolle');
-    final file = await store.saveTemporary(tinyPng, fileExtension: 'png');
-    final fileName = file.uri.pathSegments.last;
-    expect(store.temporaryFile(fileName), isNotNull);
+      final species = await speciesRepo.getOrCreateByName('Girolle');
+      final file = await store.saveTemporary(tinyPng, fileExtension: 'png');
+      final fileName = file.uri.pathSegments.last;
+      expect(store.temporaryFile(fileName), isNotNull);
 
-    await repo.save(
-      FindDraft(
-        speciesId: species.id,
-        latitude: 48.40,
-        longitude: 2.35,
-        quantity: 3,
-        uncertain: true,
-        foundAt: DateTime(2026, 10, 14, 9, 30),
-        photos: [DraftPhoto(fileName: fileName, latitude: 48.401, longitude: 2.351)],
-      ),
-    );
+      await repo.save(
+        FindDraft(
+          speciesId: species.id,
+          latitude: 48.40,
+          longitude: 2.35,
+          quantity: 3,
+          uncertain: true,
+          foundAt: DateTime(2026, 10, 14, 9, 30),
+          photos: [
+            DraftPhoto(fileName: fileName, latitude: 48.401, longitude: 2.351),
+          ],
+        ),
+      );
 
-    final all = await repo.watchAll().first;
-    expect(all, hasLength(1));
-    expect(all.first.species.name, 'Girolle');
-    expect(all.first.find.uncertain, isTrue);
-    expect(all.first.find.quantity, 3);
-    expect(all.first.photos, hasLength(1));
-    expect(store.permanentFile(all.first.photos.first.fileName), isNotNull,
-        reason: 'la photo doit être promue du tmp vers le stockage permanent');
+      final all = await repo.watchAll().first;
+      expect(all, hasLength(1));
+      expect(all.first.species.name, 'Girolle');
+      expect(all.first.find.uncertain, isTrue);
+      expect(all.first.find.quantity, 3);
+      expect(all.first.photos, hasLength(1));
+      expect(
+        store.permanentFile(all.first.photos.first.fileName),
+        isNotNull,
+        reason: 'la photo doit être promue du tmp vers le stockage permanent',
+      );
 
-    await repo.delete(all.first.find.id);
-    final after = await repo.watchAll().first;
-    expect(after, isEmpty);
-    expect(store.permanentFile(all.first.photos.first.fileName), isNull,
-        reason: 'le fichier photo doit être supprimé avec la trouvaille');
-    await db.close();
-  });
+      await repo.delete(all.first.find.id);
+      final after = await repo.watchAll().first;
+      expect(after, isEmpty);
+      expect(
+        store.permanentFile(all.first.photos.first.fileName),
+        isNull,
+        reason: 'le fichier photo doit être supprimé avec la trouvaille',
+      );
+      await db.close();
+    },
+  );
 
   test('distance haversine : ordre de grandeur contrôlé', () {
     final d = distanceMeters(48.40, 2.35, 48.401, 2.351);

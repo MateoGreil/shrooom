@@ -6,24 +6,31 @@ abstract class Geolocation {
   Future<bool> isLocationServiceEnabled();
   Future<LocationPermission> checkPermission();
   Future<LocationPermission> requestPermission();
-  Future<Position> getCurrentPosition({required LocationSettings locationSettings});
+  Future<Position> getCurrentPosition({
+    required LocationSettings locationSettings,
+  });
 }
 
 class DeviceGeolocation implements Geolocation {
   const DeviceGeolocation();
 
   @override
-  Future<bool> isLocationServiceEnabled() => Geolocator.isLocationServiceEnabled();
+  Future<bool> isLocationServiceEnabled() =>
+      Geolocator.isLocationServiceEnabled();
 
   @override
   Future<LocationPermission> checkPermission() => Geolocator.checkPermission();
 
   @override
-  Future<LocationPermission> requestPermission() => Geolocator.requestPermission();
+  Future<LocationPermission> requestPermission() =>
+      Geolocator.requestPermission();
 
   @override
-  Future<Position> getCurrentPosition({required LocationSettings locationSettings}) =>
-      Geolocator.getCurrentPosition(locationSettings: locationSettings);
+  Future<Position> getCurrentPosition({
+    required LocationSettings locationSettings,
+  }) => Geolocator.getCurrentPosition(locationSettings: locationSettings);
 }
 
-final geolocatorProvider = Provider<Geolocation>((ref) => const DeviceGeolocation());
+final geolocatorProvider = Provider<Geolocation>(
+  (ref) => const DeviceGeolocation(),
+);

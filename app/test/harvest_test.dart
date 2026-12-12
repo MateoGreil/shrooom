@@ -1,0 +1,91 @@
+import 'dart:io';
+
+import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
+import 'package:drift/native.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:shrooom/core/theme/app_theme.dart';
+import 'package:shrooom/data/db/database.dart';
+import 'package:shrooom/data/photo_store.dart';
+import 'package:shrooom/data/providers.dart';
+import 'package:shrooom/data/repositories/find_repository.dart';
+import 'package:shrooom/data/repositories/species_repository.dart';
+import 'package:shrooom/features/harvest/harvest_screen.dart';
+import 'package:shrooom/l10n/app_localizations.dart';
+import 'package:shrooom/shared/widgets/find_card.dart';
+
+void main() {
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+
+  testWidgets(
+    'page récolte : affiche espèce et date, édition change la quantité',
+    (tester) async {
+      final db = AppDatabase.forTesting(
+        DatabaseConnection(
+          NativeDatabase.memory(),
+          closeStreamsSynchronously: true,
+        ),
+      );
+      final tmpDir = Directory.systemTemp.createTempSync('shrooom-harvest');
+      addTearDown(() => tmpDir.deleteSync(recursive: true));
+
+      late String findId;
+      await tester.runAsync(() async {
+        final store = PhotoStore(tmpDir);
+        final speciesRepo = SpeciesRepository(db);
+        final findRepo = FindRepository(db, store);
+        final girolle = await speciesRepo.getOrCreateByName('Girolle');
+        final saved = await findRepo.save(
+          FindDraft(
+            speciesId: girolle.id,
+            quantity: 1,
+            foundAt: DateTime(2026, 10, 14, 9, 30),
+          ),
+        );
+        findId = saved.id;
+      });
+
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            databaseProvider.overrideWithValue(db),
+            photoStoreDirProvider.overrideWithValue(tmpDir),
+          ],
+          child: MaterialApp(
+            localizationsDelegates: const [
+              ...AppLocalizations.localizationsDelegates,
+              ...GlobalMaterialLocalizations.delegates,
+            ],
+            supportedLocales: AppLocalizations.supportedLocales,
+            theme: AppTheme.light(),
+            home: HarvestScreen(findId: findId),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(find.text('Girolle'), findsOneWidget);
+      expect(find.bySemanticsLabel('Uncertain identification'), findsNothing);
+
+      await tester.tap(find.text('Edit'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byIcon(Icons.add));
+      await tester.pump();
+      await tester.tap(find.text('Save'));
+      await tester.pumpAndSettle();
+
+      expect(
+        find.widgetWithText(CountChip, '×2'),
+        findsOneWidget,
+        reason: 'la quantité éditée s’applique à chaud',
+      );
+
+      await tester.pumpWidget(const SizedBox());
+      await tester.pumpAndSettle();
+      await db.close();
+    },
+  );
+}

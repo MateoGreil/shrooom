@@ -11,9 +11,9 @@ class SpeciesRepository {
   String _keyFor(String name) => name.trim().toLowerCase();
 
   Stream<List<SpeciesEntry>> watchAll() {
-    return (_db.select(_db.speciesTable)
-          ..orderBy([(t) => OrderingTerm(expression: t.name)]))
-        .watch();
+    return (_db.select(
+      _db.speciesTable,
+    )..orderBy([(t) => OrderingTerm(expression: t.name)])).watch();
   }
 
   Stream<List<SpeciesEntry>> suggest(String query, {int limit = 8}) {
@@ -31,16 +31,58 @@ class SpeciesRepository {
     assert(trimmed.isNotEmpty, 'Le nom d\'espèce ne peut pas être vide');
     final key = _keyFor(trimmed);
 
-    final existing = await (_db.select(_db.speciesTable)
-          ..where((t) => t.nameKey.equals(key))
-          ..limit(1))
-        .getSingleOrNull();
+    final existing =
+        await (_db.select(_db.speciesTable)
+              ..where((t) => t.nameKey.equals(key))
+              ..limit(1))
+            .getSingleOrNull();
     if (existing != null) return existing;
 
     final id = newId();
     await _db
         .into(_db.speciesTable)
-        .insert(SpeciesTableCompanion.insert(id: id, name: trimmed, nameKey: key));
+        .insert(
+          SpeciesTableCompanion.insert(id: id, name: trimmed, nameKey: key),
+        );
     return SpeciesEntry(id: id, name: trimmed, nameKey: key);
+  }
+
+  Future<String> rename(String speciesId, String newName) async {
+    final trimmed = newName.trim();
+    assert(trimmed.isNotEmpty, 'Le nom d\'espèce ne peut pas être vide');
+    final key = _keyFor(trimmed);
+
+    final current = await (_db.select(
+      _db.speciesTable,
+    )..where((t) => t.id.equals(speciesId))).getSingle();
+    if (current.nameKey == key) {
+      await (_db.update(_db.speciesTable)..where((t) => t.id.equals(speciesId)))
+          .write(SpeciesTableCompanion(name: Value(trimmed)));
+      return speciesId;
+    }
+
+    final existing =
+        await (_db.select(_db.speciesTable)
+              ..where((t) => t.nameKey.equals(key))
+              ..limit(1))
+            .getSingleOrNull();
+    if (existing == null) {
+      await (_db.update(
+        _db.speciesTable,
+      )..where((t) => t.id.equals(speciesId))).write(
+        SpeciesTableCompanion(name: Value(trimmed), nameKey: Value(key)),
+      );
+      return speciesId;
+    }
+
+    await _db.batch((batch) {
+      batch.update(
+        _db.findsTable,
+        FindsTableCompanion(speciesId: Value(existing.id)),
+        where: (t) => t.speciesId.equals(speciesId),
+      );
+      batch.deleteWhere(_db.speciesTable, (t) => t.id.equals(speciesId));
+    });
+    return existing.id;
   }
 }

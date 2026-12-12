@@ -498,6 +498,90 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All'**
   String get mapFilterAll;
+
+  /// No description provided for @harvestEdit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get harvestEdit;
+
+  /// No description provided for @harvestEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit harvest'**
+  String get harvestEditTitle;
+
+  /// No description provided for @harvestSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get harvestSave;
+
+  /// No description provided for @harvestDelete.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete harvest'**
+  String get harvestDelete;
+
+  /// No description provided for @harvestDeleteConfirm.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete this harvest? This cannot be undone.'**
+  String get harvestDeleteConfirm;
+
+  /// No description provided for @harvestQuantity.
+  ///
+  /// In en, this message translates to:
+  /// **'Quantity'**
+  String get harvestQuantity;
+
+  /// No description provided for @harvestSpeciesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Species'**
+  String get harvestSpeciesLabel;
+
+  /// No description provided for @harvestUncertainLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Uncertain identification'**
+  String get harvestUncertainLabel;
+
+  /// No description provided for @harvestNoLocation.
+  ///
+  /// In en, this message translates to:
+  /// **'No location'**
+  String get harvestNoLocation;
+
+  /// No description provided for @harvestAddPhoto.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a photo'**
+  String get harvestAddPhoto;
+
+  /// No description provided for @speciesEditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit species'**
+  String get speciesEditTitle;
+
+  /// No description provided for @semanticsEditHarvest.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit this harvest'**
+  String get semanticsEditHarvest;
+
+  /// No description provided for @semanticsEditSpecies.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit this species'**
+  String get semanticsEditSpecies;
+
+  /// No description provided for @semanticsOpenHarvest.
+  ///
+  /// In en, this message translates to:
+  /// **'Open this harvest'**
+  String get semanticsOpenHarvest;
 }
 
 class _AppLocalizationsDelegate

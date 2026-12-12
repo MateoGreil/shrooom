@@ -240,4 +240,47 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mapFilterAll => 'All';
+
+  @override
+  String get harvestEdit => 'Edit';
+
+  @override
+  String get harvestEditTitle => 'Edit harvest';
+
+  @override
+  String get harvestSave => 'Save';
+
+  @override
+  String get harvestDelete => 'Delete harvest';
+
+  @override
+  String get harvestDeleteConfirm =>
+      'Delete this harvest? This cannot be undone.';
+
+  @override
+  String get harvestQuantity => 'Quantity';
+
+  @override
+  String get harvestSpeciesLabel => 'Species';
+
+  @override
+  String get harvestUncertainLabel => 'Uncertain identification';
+
+  @override
+  String get harvestNoLocation => 'No location';
+
+  @override
+  String get harvestAddPhoto => 'Add a photo';
+
+  @override
+  String get speciesEditTitle => 'Edit species';
+
+  @override
+  String get semanticsEditHarvest => 'Edit this harvest';
+
+  @override
+  String get semanticsEditSpecies => 'Edit this species';
+
+  @override
+  String get semanticsOpenHarvest => 'Open this harvest';
 }
