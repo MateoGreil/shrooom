@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(DC.) Donk",
  "family": null,
  "name": {
-  "fr": "Guépinie en helvelle",
-  "en": "Apricot Jelly"
+  "fr": "Guépinie en helvelle"
  },
  "aliases": [
   "Guepinia helvelloides",
@@ -23,7 +22,7 @@
   "Guepinia helvelloides (DC.) Fr."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -63,18 +62,17 @@
  },
  "text": {
   "fr": {
-   "intro": "La Guépinie en helvelle (Guepinia helvelloides) est une espèce de champignonsbasidiomycètes de la famille des Exidiaceae. C'est un champignon gélatineux et tenace de couleur rose orangé, en forme d'entonnoir fendu. Elle est associée aux conifères et apparaît en été et en automne dans tout l'hémisphère nord. Elle est comestible, même crue, mais n'a pas beaucoup de goût. On l'apprête parfois en salade.",
+   "intro": "La Guépinie en helvelle (Guepinia helvelloides) est une espèce de champignons basidiomycètes de la famille des Exidiaceae. C'est un champignon gélatineux et tenace de couleur rose orangé, en forme d'entonnoir fendu. Elle est associée aux conifères et apparaît en été et en automne dans tout l'hémisphère nord. Elle est comestible, même crue, mais n'a pas beaucoup de goût. On l'apprête parfois en salade.",
    "description": "Le champignon forme un basidiome dressé, de 3 à 12 cm de diamètre. Il a une forme d'oreille, de spatule ou d'entonnoir, fendu sur un côté. Le bord supérieur est en éventail, avec une marge ondulée. Il est cartilagineux, translucide et un peu visqueux, de couleur rose orange à roux-incarnat. La face interne est lisse et mate, parfois pruineuse, et la face externe, qui constitue l'hyménium, est souvent ridulée ou veinée avec l'âge. Le stipe est court et excentré, blanchâtre vers la base. La chair est gélatineuse et élastique, à saveur et odeur indistinctes. La sporée est blanche.\nLa Guépinie en helvelle est assez facile à reconnaître. Certaines espèces du genre Otidea sont morphologiquement identiques, mais se distinguent par leurs colorations et certains caractères microscopiques.",
    "habitat": "C'est une espèce saprotrophe qui pousse sur sols calcaires, surtout en zones montagneuses, souvent en relation avec du bois pourrissant ou enfoui de conifères. Elle apparaît en milieux humides et ombragés, dans l'humus, les mousses ou l'herbe des bords de sentiers, des buissons et des coupes de bois. Elle croît isolée ou en groupes, parfois cespiteux ou fasciculés.\nEn Grande-Bretagne, où il était enregistrée comme relativement rare, le champignon est réapparu loin de son habitat naturel d'altitude. Si on a cru d'abord à une introduction, il semblerait qu'il soit simplement descendu en plaine en relation avec la perturbation des sols, comme cela avait été observé pour l'Épilobe en épi (Chamerion angustifolium) au XIX siècle.\nLa Guépinie en helvelle est largement distribuée dans tout l'hémisphère nord : en Amérique du Nord, en Europe jusqu'en Turquie et en Iran, et dans certaines régions de Chine. Elle a également été rapportée au Brésil et à Porto Rico. Le champignon fructifie de juillet à octobre, parfois jusqu'en hiver sous les climats plus doux.",
    "edibility": "C'est un champignon comestible, mais jugé sans valeur. Un auteur français l'aurait décrit comme « un morceau de fruit confit, mais sans l'enrobage de sucre glace ». Il est parfois consommé cru en salade, par exemple avec des œufs durs, de la ciboulette et des câpres. Il peut aussi être conservé au vinaigre. Sa chair en elle-même est insipide."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/tremiscus-helvelloides.webp",
-  "author": "Gerizo; modified by Ak ccm",
+  "author": "Gerizo ; modifiée par Ak ccm",
   "license": "CC BY-SA 3.0 de",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.fr",
   "source": "https://commons.wikimedia.org/wiki/File:2010-10-09_Tremiscus_helvelloides_crop.jpg",
   "selectedBy": "wikidata:P18",
   "modified": true
@@ -89,8 +87,7 @@
   "frenchWikipedia": {
    "title": "Guepinia helvelloides",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241908041"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

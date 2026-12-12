@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Malençon",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Clitocybe à bonne odeur",
-  "en": "paralysis funnel"
+  "fr": "Clitocybe à bonne odeur"
  },
  "aliases": [
   "Clitocybe amoenolens (Malençon) Vizzini",
@@ -21,24 +20,10 @@
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "poisonous"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -68,14 +53,9 @@
  },
  "text": {
   "fr": {
-   "intro": "Le Clitocybe à bonne odeur, Clitocybe (Paralepistopsis) amoenolens est une espèce de champignonsbasidiomycètes de la famille des Tricholomataceae. Il s'agit d'une espèce très toxique provoquant le syndrome acromélalgien caractérisé par des sensations de brûlures très douloureuses des extrémités des quatre membres (acrosyndrome) notamment les doigts et les orteils pendant 2 à 3 mois, voire des séquelles jusqu'à 6 mois.\nDécrite en 1975 comme espèce nouvelle par Georges Malençon, mycologue français établi au Maroc, à partir de récoltes de la station d'Azrou, dans le Moyen Atlasmarocain, placée dans le vaste genre Clitocybe sous le nom de Clitocybe amoenolens. Elle tombe ensuite dans l'oubli jusqu'à sa récolte en France par Marcel Bon en 1987, sa toxicité étant alors encore inconnue. Elle est recombinée par Alfredo Vizzini en 2012 dans le nouveau genre Paralepistopsis aux côtés du célèbre « Clitocybe tortionnaire japonais », avec lequel il partage certains caractères morphologiques, mycotoxicologiques et phylogénétiques : Paralepistopsis acromelalga.\nC. amoenolens est un champignon peu répandu, mais localement abondant, qui a intrigué Malençon pendant vingt ans et dont les notes inédites sont nombreuses et remarquablement détaillées. D'abord cité comme Clitocybe fallaciosa, il est publié et décrit en détail dans la Flore du Maroc sous le nom de C. amoenolens.\nIl présente des basidiomes à port de Chanterelle (jeune), puis de Lepista inversa pour les grands spécimens plus âgés, à marge piléique enroulée. Le chapeau finit par être déprimé, mais non franchement infundibuliforme (en entonnoir), avec des couleurs tirant sur le roux foncé ou le brun rougeâtre. Sa chair blanche, de saveur douce, légèrement farineuse, dégage une forte odeur aromatique, évoquant celle d'Inocybe corydalina, ou la fleur d'oranger. Le Clitocybe à bonne odeur est morphologiquement très semblable au comestible Lepista inversa ou Clitocybe inversé, à odeur faible. La récolte de ce dernier à des fins culinaires devra donc être effectuée avec toute la prudence qui s'impose.\nP. amoenolens est une espèce rare qui se rencontre essentiellement sous les conifères surtout sur sol calcaire, sur le pourtour méditerranéen de l'Espagne à la Turquie. En Europe, il a été récolté pour la première fois au Maroc, puis en France, en Maurienne (Savoie) et dans les Alpes-Maritimes. Sa toxicité était inconnue jusqu'aux intoxications françaises de 1996, élucidées en 1998 par les mycologues marseillais Pierre Neville et Georges Poumarat. En Suisse, cette espèce est considérée comme pouvant être possiblement un néomycète. Elle n'a été découverte qu'en 2008 et n'est connue que du Valais. Elle semble en expansion en raison du changement climatique.",
+   "intro": "Le Clitocybe à bonne odeur, Clitocybe (Paralepistopsis) amoenolens est une espèce de champignons basidiomycètes de la famille des Tricholomataceae. Il s'agit d'une espèce très toxique provoquant le syndrome acromélalgien caractérisé par des sensations de brûlures très douloureuses des extrémités des quatre membres (acrosyndrome) notamment les doigts et les orteils pendant 2 à 3 mois, voire des séquelles jusqu'à 6 mois.\nDécrite en 1975 comme espèce nouvelle par Georges Malençon, mycologue français établi au Maroc, à partir de récoltes de la station d'Azrou, dans le Moyen Atlas marocain, placée dans le vaste genre Clitocybe sous le nom de Clitocybe amoenolens. Elle tombe ensuite dans l'oubli jusqu'à sa récolte en France par Marcel Bon en 1987, sa toxicité étant alors encore inconnue. Elle est recombinée par Alfredo Vizzini en 2012 dans le nouveau genre Paralepistopsis aux côtés du célèbre « Clitocybe tortionnaire japonais », avec lequel il partage certains caractères morphologiques, mycotoxicologiques et phylogénétiques : Paralepistopsis acromelalga.\nC. amoenolens est un champignon peu répandu, mais localement abondant, qui a intrigué Malençon pendant vingt ans et dont les notes inédites sont nombreuses et remarquablement détaillées. D'abord cité comme Clitocybe fallaciosa, il est publié et décrit en détail dans la Flore du Maroc sous le nom de C. amoenolens.\nIl présente des basidiomes à port de Chanterelle (jeune), puis de Lepista inversa pour les grands spécimens plus âgés, à marge piléique enroulée. Le chapeau finit par être déprimé, mais non franchement infundibuliforme (en entonnoir), avec des couleurs tirant sur le roux foncé ou le brun rougeâtre. Sa chair blanche, de saveur douce, légèrement farineuse, dégage une forte odeur aromatique, évoquant celle d'Inocybe corydalina, ou la fleur d'oranger. Le Clitocybe à bonne odeur est morphologiquement très semblable au comestible Lepista inversa ou Clitocybe inversé, à odeur faible. La récolte de ce dernier à des fins culinaires devra donc être effectuée avec toute la prudence qui s'impose.\nP. amoenolens est une espèce rare qui se rencontre essentiellement sous les conifères surtout sur sol calcaire, sur le pourtour méditerranéen de l'Espagne à la Turquie. En Europe, il a été récolté pour la première fois au Maroc, puis en France, en Maurienne (Savoie) et dans les Alpes-Maritimes. Sa toxicité était inconnue jusqu'aux intoxications françaises de 1996, élucidées en 1998 par les mycologues marseillais Pierre Neville et Georges Poumarat. En Suisse, cette espèce est considérée comme pouvant être possiblement un néomycète. Elle n'a été découverte qu'en 2008 et n'est connue que du Valais. Elle semble en expansion en raison du changement climatique.",
    "description": "Description macroscopique des récoltes savoyardes (d'après Charignon & Garcin, 1998)\nChapeau : 4-7 cm, convexe, bombé chez les jeunes, puis largement déprimé, mais jamais franchement en entonnoir. Sa marge est longtemps enroulée, courtement cannelée par l'empreinte des lames, non hygrophane. Revêtement légèrement visqueux par temps humide, mat-givré chez les jeunes puis finement rompu en écailles plus ou moins redressées, à l'extrémité jaune-ocre clair à brun jaunâtre, puis roussissant fortement à partir du centre, avec des guttules plus sombres vers le centre, la marge conservant longtemps un aspect givré-pruineux.\nLames : moyennement serrées, 40-55, 1 à 3 lamellules, larges de 2-3 mm, décurrentes, nettement limitées en haut du pied, séparables quelques heures après la récolte, crème blanchâtre puis ochracé pâle, concolores au chapeau chez les jeunes ; arête entière, concolore.\nSporée (herbier Malençon) : crème blanchâtre, estimée à Ha (code Romagnesi, 1967), 4 (code Dagron, inédit). Malençon précise : « sporée blanc pur », mais celle observée par Pierre-Arthur Moreau est nettement crème, ce qui concorde avec les observations de Champon (in Charignon & Garcin, 1997).\nLe pied est plutôt robuste et court, de 2,5 à 4 cm de haut pour 5 à 10 mm d'épaisseur. Il est droit, cylindrique, fibreux et plein. Le revêtement piléique est mat, blanc à crème rosé en haut, fauve roux sur sa base, profondément enfouie dans la litière, à mycélium blanc cotonneux dense agglomérant les aiguilles ;\nChair : assez épaisse dans le chapeau, un peu élastique, fibreuse dans le pied, crème jaunâtre pâle à isabelle, à roux très pâle. Saveur fongique-subfarineuse, aprescente sur le tard. Odeur forte, aromatique, agréable, irinée, de seringat, de jasmin, de fleur d'oranger, ou encore rappelant Tricholoma caligatum ou Inocybe bongardi, écœurante à la fin. Réaction chimique : jaunâtre à KOH sur le revêtement piléique (intracellulaire).\nSon mycélium est blanc et poudreux. Les lames, étroites, serrées et rarement fourchues, sont particulièrement décurrentes et colorées de crème rosé tirant un peu sur le fauve-orangé.\nLes spores hyalines lisses et non amyloïdes sont en forme de pépins, mesurent de 5 à 6 μm par 3 à 4 μm et sont portées par 4 basides en forme de massue. Les lames, comme le chapeau, sont à hyphes bouclées et ne présentent pas de cystides.",
    "lookalikes": "Le Clitocybe à bonne odeur est caractérisé par ses chapeaux jaune roussâtre et son pied brun-roux, ses lames progressivement colorées d'orangé et surtout par sa bonne odeur parfumée. La confusion principale est celle concernant les comestibles Clitocybe inversé et Clitocybe gibba, qui s'en distinguent essentiellement la cuticule squamuleuse, leur odeur faible et une répartition plus continentale."
-  },
-  "en": {
-   "intro": "Paralepistopsis amoenolens is an agaricfungus in the Tricholomataceae family. It is commonly known as the paralysis funnel.",
-   "edibility": "It was discovered to be poisonous after several people had consumed specimens all found in the alpine Maurienne valley in the Savoiedepartment over three years. They had mistaken it for the edible common funnel cap (Infundibulicybe sp.) or Paralepista flaccida (formerly Lepista inversa).\nThe resulting syndrome of fungus-induced erythromelalgia lasted from 8 days to 5 months, although one person exhibited symptoms for three years.\nThis species contains acromelic acids including Acromelic acid A which is a potent neurotoxin with a chemical formula of C13H14N2O7 and is associated with causing paralysis and seizures",
-   "lookalikes": "Paralepistopsis acromelalga is a poisonous species known from Japan, commonly called the poison dwarf bamboo mushroom. It had been discovered to be poisonous in 1918."
   }
  },
  "photo": {
@@ -97,10 +77,6 @@
   "frenchWikipedia": {
    "title": "Clitocybe à bonne odeur",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240692084"
-  },
-  "englishWikipedia": {
-   "title": "Paralepistopsis amoenolens",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1313107171"
   }
  },
  "quality": {

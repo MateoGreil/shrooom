@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(G.Mey.) Massee",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Lépiote de Morgan",
-  "en": "False Parasol"
+  "fr": "Lépiote de Morgan"
  },
  "aliases": [
   "Fausse coulemelle",
@@ -32,24 +31,10 @@
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "poisonous"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    6,
@@ -80,16 +65,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Chlorophyllum molybdites, la Lépiote de Morgan, fausse coulemelle, coulemelle à spores vertes ou Lépiote à lames vertes est un champignon basidiomycètesaprophyte de l'ordre des agaricales assez commun localement hors d'Europe, notamment en région tropicale. Sa consommation provoque de sévères syndromes gastro-intestinaux. Il s'agit du champignon vénéneux le plus couramment consommé en Amérique du Nord et du principal responsable d'intoxication chez les Européens d'Outremer ou vivant en région tropicale. Cela semble dû à son aspect charnu et engageant, à sa présence commune à proximité des habitations, et surtout à sa ressemblance avec certains champignons réputés bons comestibles comme la coulemelle (lépiote élevée), la lépiote déguenillée (coulemelle rougissante) ou le coprin chevelu. Il est cependant facile de l'identifier à ses lames vertes à maturité, à condition d'avoir des exemplaires âgés de 2 ou 3 jours, temps nécessaire à la maturation des spores vertes.",
-   "description": "La lépiote de Morgan est un champignon de belle stature dont le chapeau, de 3 à 15 (et jusqu'à 40) cm de diamètre, d'abord hémisphérique puis convexe, aplati au sommet ou à mamelon calotté, à la fin s'étalant, de couleur blanchâtre dans la jeunesse où il est encore recouvert de la quasi-totalité du voile général apprimé, plus tard rompu en grosses écailles brunâtre sombre sur fond beige, qui lui donnent cet aspect plus ou moins velouté.\nLes lameslibres et serrées sont longtemps d'un blanc crème, parfois avec un reflet plus ou moins grisâtre, et peuvent le rester plusieurs jours (d'où le danger de confusion avec la coulemelle), ne devenant olivâtre puis vert sombre qu'à la maturité avant de passer à vert-de-gris puis de pâlir en vieillissant. Cette couleur est due à sa sporée verte caractéristique, à l'origine du nom de genre Chloro (=vert) + phyllum (=lames), créé à l'origine pour cette seule espèce.\nSon pied, long et solide de 5 à 22 (et jusqu'à 25) cm de hauteur, sur 0,5 à 2 cm d'épaisseur, se termine en bulbe brutal de 1 à 3 cm de projection. Il est muni d'un anneau concolore, complexe (blanc à la face supérieure, brunâtre sur la face inférieure), mobile et coulissant. Sa surface est presque glabre et ne montre pas de chinures particulières, contrairement au pied de la coulemelle (lépiote élevée) qui présente généralement un motif en \"peau de serpent\".\nEnfin, sa chair est blanche à plus ou moins rougeâtre. Saveur douce. Odeur imperceptible.",
+   "intro": "Chlorophyllum molybdites, la Lépiote de Morgan, fausse coulemelle, coulemelle à spores vertes ou Lépiote à lames vertes est un champignon basidiomycète saprophyte de l'ordre des agaricales assez commun localement hors d'Europe, notamment en région tropicale. Sa consommation provoque de sévères syndromes gastro-intestinaux. Il s'agit du champignon vénéneux le plus couramment consommé en Amérique du Nord et du principal responsable d'intoxication chez les Européens d'Outremer ou vivant en région tropicale. Cela semble dû à son aspect charnu et engageant, à sa présence commune à proximité des habitations, et surtout à sa ressemblance avec certains champignons réputés bons comestibles comme la coulemelle (lépiote élevée), la lépiote déguenillée (coulemelle rougissante) ou le coprin chevelu. Il est cependant facile de l'identifier à ses lames vertes à maturité, à condition d'avoir des exemplaires âgés de 2 ou 3 jours, temps nécessaire à la maturation des spores vertes.",
+   "description": "La lépiote de Morgan est un champignon de belle stature dont le chapeau, de 3 à 15 (et jusqu'à 40) cm de diamètre, d'abord hémisphérique puis convexe, aplati au sommet ou à mamelon calotté, à la fin s'étalant, de couleur blanchâtre dans la jeunesse où il est encore recouvert de la quasi-totalité du voile général apprimé, plus tard rompu en grosses écailles brunâtre sombre sur fond beige, qui lui donnent cet aspect plus ou moins velouté.\nLes lames libres et serrées sont longtemps d'un blanc crème, parfois avec un reflet plus ou moins grisâtre, et peuvent le rester plusieurs jours (d'où le danger de confusion avec la coulemelle), ne devenant olivâtre puis vert sombre qu'à la maturité avant de passer à vert-de-gris puis de pâlir en vieillissant. Cette couleur est due à sa sporée verte caractéristique, à l'origine du nom de genre Chloro (=vert) + phyllum (=lames), créé à l'origine pour cette seule espèce.\nSon pied, long et solide de 5 à 22 (et jusqu'à 25) cm de hauteur, sur 0,5 à 2 cm d'épaisseur, se termine en bulbe brutal de 1 à 3 cm de projection. Il est muni d'un anneau concolore, complexe (blanc à la face supérieure, brunâtre sur la face inférieure), mobile et coulissant. Sa surface est presque glabre et ne montre pas de chinures particulières, contrairement au pied de la coulemelle (lépiote élevée) qui présente généralement un motif en \"peau de serpent\".\nEnfin, sa chair est blanche à plus ou moins rougeâtre. Saveur douce. Odeur imperceptible.",
    "habitat": "Chlorophyllum molybdites pousse en troupes ou en ronds de sorcière, hors d'Europe dans toute la zone tempérée, tropicale et subtropicale, surtout dans les parcs et jardins de l'est de l'Amérique du Nord et de Californie, sur les pelouses en Guyane, Antilles, Amérique, Océanie, Afrique, Asie, etc.), rarement en Europe et uniquement en serre en jardins botaniques ou en pots de fleurs dans de nombreuses régions tempérées. Les carpophores apparaissent généralement après l'été et les pluies d'automne ou la mousson de juin au Japon. Sa répartition semble s'être étendue à d'autres pays, comme l’Écosse, l'Australie ou Chypre, et même au Japon où il n'apparait que certaines années (hypothèse de spores amenées par les typhons depuis les Philippines).\nD'abord uniquement signalée dans les climats tempérés dans les serres de jardins, la lépiote de Morgan est désormais, à la faveur du réchauffement climatique et des flux migratoires, largement distribuée dans les zones côtières, les prairies et les jardins urbains de la Sicile orientale. Elle est par ailleurs signalée depuis quelques années dans les espaces verts de zones urbaines de la côte sud de l'Espagne et de la plaine du Pô en Italie.",
    "edibility": "La toxicité est variable ou inconstante. Les symptômes sont principalement de nature gastro-intestinale, débutent 1 à 3 heures après l'ingestion: nausées, irritation du tractus digestif, suivie d'une phase de violents vomissements, parfois sanglants, et diarrhées souvent sanglantes, accompagnées de douleurs abdominales de type colique. Bien que ces intoxications puissent être graves, notamment à cause de la déshydratation et d'un possible choc hypovolémique, aucune n'a causé de décès à ce jour.\nDans son livre Common Florida Mushrooms (p. 325), le professeur James W. Kimbrough en dit ceci : « la lépiote de Morgan à spores vertes, est responsable du plus grand nombre de cas d'intoxication par les champignons en Amérique du Nord et en Floride. Cela est probablement dû au fait qu'il est facilement confondu avec des espèces comestibles réputées telles que Macrolepiota procera et L. rhacodes, et que c'est l'un des champignons les plus communs trouvés sur les pelouses et les pâturages à travers le pays, à l'exception du nord-ouest du Pacifique. Lorsqu'il est consommé cru, C. molybdites produit quelques heures après ingestion, des symptômes graves, y compris des selles sanglantes. Lorsqu'ils sont bien cuits, ou passés à l'eau bouillante et égouttés avant la cuisson, ils sont consommés impunément et appréciés. Eilers et Nelson (1974) ont isolé une protéine thermolabile de haut poids moléculaire qui provoque des effets néfastes si administrée par injection intrapéritonéale aux animaux de laboratoire. »"
-  },
-  "en": {
-   "intro": "Chlorophyllum molybdites, commonly known as the green-spored parasol,green-gill parasol,false parasol, green-spored lepiota and vomiter, is a common species of mushroom found in temperate and subtropical meadows and lawns.\nThe species is poisonous and causes potentially serious vomiting and diarrhea. It is the most commonly consumed poisonous mushroom in North America, often being misidentified as edible species like Chlorophyllum rhacodes (the shaggy parasol) and Macrolepiota procera (parasol mushroom).",
-   "description": "The pileus (cap) ranges from 8 to 30 cm (3.1 to 12 in) in diameter, hemispherical and with a flattened top. The cap is whitish in colour with coarse brownish scales. The gills are free and white, usually turning dark and green with maturity. It is the only large mushroom that has a green spore print. The stipe ranges from 5 to 30 cm (2.0 to 12 in) tall and bears a double-edged ring. Its stem lacks the snakeskin pattern that is generally present on the parasol mushroom. The flesh is thick, and though firm at first, softens with age. It is white, though the base of the foot can sporadically become reddish-brown to pale reddish-pink or almost orange when cut or crushed.",
-   "habitat": "Chlorophyllum molybdites grows in meadows, lawns and parks across eastern North America, as well as temperate and subtropical regions around the world. Fruiting bodies generally appear after summer and autumn rains. It appears to have spread to other countries, with reports from Scotland, Australia, and Cyprus.\nChlorophyllum molybdites is sometimes called fairy ring mushroom since it often forms fairy rings.",
-   "edibility": "Chlorophyllum molybdites is the most frequently eaten poisonous mushroom in North America. The symptoms, likely caused by the chemical compound molybdophyllysin, are predominantly gastrointestinal in nature, with vomiting, diarrhea and abdominal pains, often severe, occurring 1–3 hours after consumption. Although these poisonings can be severe, particularly in children, deaths from these mushrooms have been incredibly rare (and have mainly occurred in small children and dogs). Professor James Kimbrough writes:\nChlorophyllum molybdites, the green-spored Morgan's Lepiota, is responsible for the greatest number of cases of mushroom poisonings in North America, and in Florida. This is probably due to the fact that it is easily confused with choice edible species such as Lepiota procera and L. rhacodes, and it is one of the most common mushrooms found on lawns and pastures throughout the country, with the exception of the Pacific Northwest. When eaten raw C. molybdites produce severe symptoms, including bloody stools, within a couple of hours. When cooked well, or parboiled and decanting the liquid before cooking, others eat and enjoy it. Eilers and Nelso (1974) found a heat-labile, high molecular weight protein which showed an adverse effect when given by intraperitoneal injection into laboratory animals.\nCases of poisoning from these mushrooms are also reported in Malaysia, where they are often mistaken for Termitomyces mushrooms that are found locally. It also might be confused for Coprinus comatus (shaggy mane)."
   }
  },
  "photo": {
@@ -111,10 +90,6 @@
   "frenchWikipedia": {
    "title": "Chlorophyllum molybdites",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=242034909"
-  },
-  "englishWikipedia": {
-   "title": "Chlorophyllum molybdites",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390216842"
   }
  },
  "quality": {

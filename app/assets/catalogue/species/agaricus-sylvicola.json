@@ -4,14 +4,12 @@
  "scientificNameAuthorship": "(Vittad.) Peck",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Agaric anisé",
-  "en": "Wood Mushroom"
+  "fr": "Agaric anisé"
  },
  "aliases": [
   "Agaric anisé des bois",
   "Psalliote anisé des bois",
   "Agaric des bois",
-  "Agaricus sylvicola",
   "Agaricus silvicola",
   "Agaricus arvensis subsp. silvicolus (Vittad.) Pilát",
   "Agaricus campestris subsp. sylvicola (Vittad.) Fr.",
@@ -40,35 +38,26 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "allergenic"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "allergenic"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "5e886f2cc31bbb7e8a8a758e83321d9ba2899bea",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q384480$D42E2C7E-07F6-43DE-BE8D-1E934A10ECC8",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    7,
@@ -98,23 +87,16 @@
  },
  "text": {
   "fr": {
-   "intro": "Agaricus silvicola (parfois orthographié A. sylvicola), l'agaric des bois, encore appelé boule de neige des bois ou rosé des bois, est un champignonbasidiomycète de la famille des Agaricaceae.",
-   "description": "• Chapeau 6 à 9 (parfois 12) cm, d'abord globuleux et fermé par un voile puis étalé, blanc crème, maculé de jaune avec l'âge ou au contact ;\n• Lames serrées, crème clair puis rosées et enfin graduellement brun chocolat. Sporée brun foncé ;\n• Pied 6 à 10-12 cm, élancé, blanc-gris, portant un bulbe à la base et un anneau fragile, pendant, blanc-jaune ;\n• Chair mince, blanchâtre, jaunissant dans le pied. Saveur douce et odeurforte d'anis ou d'amande ;\n• Anneau très ample, descendant, floconneux en dessous, de même couleur que le chapeau puis devenant également jaunâtre.",
+   "intro": "Agaricus silvicola (parfois orthographié A. sylvicola), l'agaric des bois, encore appelé boule de neige des bois ou rosé des bois, est un champignon basidiomycète de la famille des Agaricaceae.",
+   "description": "• Chapeau 6 à 9 (parfois 12) cm, d'abord globuleux et fermé par un voile puis étalé, blanc crème, maculé de jaune avec l'âge ou au contact ;\n• Lames serrées, crème clair puis rosées et enfin graduellement brun chocolat. Sporée brun foncé ;\n• Pied 6 à 10-12 cm, élancé, blanc-gris, portant un bulbe à la base et un anneau fragile, pendant, blanc-jaune ;\n• Chair mince, blanchâtre, jaunissant dans le pied. Saveur douce et odeur forte d'anis ou d'amande ;\n• Anneau très ample, descendant, floconneux en dessous, de même couleur que le chapeau puis devenant également jaunâtre.",
    "habitat": "Cet agaric pousse en petits groupes dans les bois de l'été à l'automne. Il est commun.",
    "edibility": "Il s'agit d'un bon comestible à condition de laisser les exemplaires âgés ou imbus et de le rapporter dans des conditions optimales, du fait de sa fragilité.\nIl est à déconseiller toutefois aux novices du fait des confusions possibles.",
    "lookalikes": "L'agaric des bois présente pour les débutants de vrais risques de confusion avec les amanites mortelles et notamment l'amanite phalloïde dans ses formes blanches. On peut rappeler que ces amanites présentent une volve à la base du pied, des lames immuablement blanches et ne sentent pas l'anis."
-  },
-  "en": {
-   "intro": "Agaricus silvicola, also known as the wood mushroom or woodland agaricus, is a species of Agaricus mushroom related to the button mushroom.",
-   "description": "The cap is light cream, and bruises yellow ochre when damaged. It is 5–15 cm (2–6 in) in diameter, which makes it slightly smaller than its close relative A. arvensis. The stem is 5–15 cm (2–6 in) long and usually bulbous at the base. It is much the same color as the cap, and has a fragile drooping ring. The flesh is thin, white, and smells of almond or anise.\nA. silvicola, like other species in Agaricus section Arvenses, exhibits a positive Schäffer's reaction and potassium hydroxide (KOH) reaction. The spores are brown, elliptical, and smooth.",
-   "habitat": "Agaricus silvicola grows in both deciduous and coniferous woodland in Europe (including Britain) and North America. It has also been reported in South Asia, namely Bangladesh and Pakistan. Appearing in the autumn, it is rarely seen in huge numbers, usually just a few, or solitary.",
-   "edibility": "It is edible and popular in Europe. It is suspected to have caused occasional adverse reactions in North America.",
-   "lookalikes": "It looks fairly similar to a young death cap (Amanita phalloides). There are also numerous similar Agaricus species:\n• Agaricus abruptibulbus\n• Agaricus albolutescens\n• Agaricus arvensis – the horse mushroom\n• Agaricus campestris – the field mushroom\n• Agaricus hondensis\n• Agaricus osecanus\n• Agaricus semotus\n• Agaricus subrutilescens\n• Agaricus xanthodermus – the yellow stainer"
   }
  },
  "photo": {
   "file": "photos/agaricus-sylvicola.webp",
-  "author": "Luridiformis at English Wikipedia",
+  "author": "Luridiformis",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_silvicola_father_and_son.jpg",
@@ -131,10 +113,6 @@
   "frenchWikipedia": {
    "title": "Agaric des bois",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=232276307"
-  },
-  "englishWikipedia": {
-   "title": "Agaricus silvicola",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1300998146"
   }
  },
  "quality": {

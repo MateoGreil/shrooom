@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Pers.) Harmaja",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Clitocybe en entonnoir",
-  "en": "Common Funnel"
+  "fr": "Clitocybe en entonnoir"
  },
  "aliases": [
   "Agaricus flaccidus var. membranaceus (Vahl) Fr.",
@@ -48,8 +47,8 @@
   "Omphalia gibba (Pers.) Gray"
  ],
  "edibility": {
-  "value": "disputed",
-  "conflict": true,
+  "value": "unknown",
+  "conflict": false,
   "flags": [
    "caution"
   ],
@@ -59,38 +58,27 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "fffd70864957e5d23ab15d8073a03add2e8a8406"
+    ],
+    "statement": "Q765631$e23082e7-44b4-080c-0f9c-1803e87b47e7",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q19888537"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1169875"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "Q19888537",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q765631$C892EB36-3488-4C3A-AD8E-B4FDB5F8809A",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    6,
@@ -121,16 +109,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Infundibulicybe gibba (autrefois Clitocybe gibba), le Clitocybe en entonnoir ou Coupe bocagère, est une espèce de champignonsbasidiomycètes en forme d'entonnoir et lamellé du genre Infundibulicybe (genre proche du clade Marasmioïde et probablement MRCA du clade Tricholomatoïde).",
+   "intro": "Infundibulicybe gibba (autrefois Clitocybe gibba), le Clitocybe en entonnoir ou Coupe bocagère, est une espèce de champignons basidiomycètes en forme d'entonnoir et lamellé du genre Infundibulicybe (genre proche du clade Marasmioïde et probablement MRCA du clade Tricholomatoïde).",
    "description": "Hyménophore : chapeau de 4 à 10 cm, grégaire, convexe devenant rapidement plat à marge enroulée puis infundibuliforme, le plus souvent orné au centre d'un petit mamelon, à marge lisse, hygrophane,\nCuticule : cuticule mate ou finement veloutée, de couleur crème à beige ochracé ou beige à brun clair\nLames : lames blanches, moyennement espacées, de couleur blanchâtre et décurrentes\nStipe : le pied ne porte pas d'anneau, creux, cylindrique et fibrilleux, d'abord blanchâtre puis devenant beige à roussâtre pâle en prenant de l'âge, abondamment orné de feutrage blanchâtre à la base\nSporée : spores blanches\nOdeur : exhalaison de foin ou cyanique (amandes amères).",
    "habitat": "Il pousse sur le sol dans les forêts caducifoliées jusqu'aux premières gelées.",
    "edibility": "S'il est considéré comme un comestible moyen, de saveur douce, il est toutefois préférable d'en rejeter le pied qui est trop fibreux."
-  },
-  "en": {
-   "intro": "Infundibulicybe gibba (also known as Clitocybe gibba), and commonly known as the common funnel or funnel cap, is a species of gilled mushroom which is common in European woods.",
-   "description": "The matt slightly felted cap grows from about 3 to 9 centimetres (1+1⁄4 to 3+1⁄2 in), and is beige to tan, also sometimes with a pink tinge. It may have a small depression in the centre and soon becomes funnel-shaped.\nThere is no ring or other veil remnant. The stem is white or whitish and about 2–8 cm long and 1 cm in diameter.\nThe white gills are crowded and very decurrent (running down the stem).\nIt has a faint \"cyanic\" smell, like new-mown hay, and the flavour is mild, but the central European variety adstringens has an unpleasant taste.\nThe tear-shaped spores are white and around 5.5–8 μm by 4–5 μm. The spore print is white.",
-   "habitat": "This gregarious saprobic mushroom grows on soil in deciduous or (less commonly) coniferous woods and may be found from summer to autumn. It sometimes forms fairy rings.\nIt is very common throughout Europe, and occurs in North America and Japan.",
-   "lookalikes": "The species resembles Infundibulicybe squamulosa, Pseudoclitocybe cyathiformis,Bonomyces sinopicus, and Singerocybe adirondackensis."
   }
  },
  "photo": {
@@ -152,10 +134,6 @@
   "frenchWikipedia": {
    "title": "Infundibulicybe gibba",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=233593848"
-  },
-  "englishWikipedia": {
-   "title": "Infundibulicybe gibba",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1299371622"
   }
  },
  "quality": {

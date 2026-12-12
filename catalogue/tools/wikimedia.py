@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import re
 import urllib.parse
 
 from http_cache import Fetcher, NotFoundError
@@ -12,19 +11,13 @@ TAXON_RANK = "P105"
 IMAGE = "P18"
 EDIBILITY = "P789"
 COMMON_NAME = "P1843"
-INSTANCE_OF = "P31"
 SPECIES_RANKS = {"Q7432", "Q68947"}
-TAXON = "Q16521"
 
-WIKIPEDIA_HOSTS = {"fr": "fr.wikipedia.org", "en": "en.wikipedia.org"}
+FRENCH_WIKIPEDIA_HOST = "fr.wikipedia.org"
 WIKIDATA_HOST = "www.wikidata.org"
 COMMONS_HOST = "commons.wikimedia.org"
 COMMONS_URL = "https://commons.wikimedia.org/wiki/"
 MAX_TITLES_PER_QUERY = 50
-
-MYCOMORPHBOX = re.compile(r"\{\{\s*mycomorphbox\b", re.IGNORECASE)
-MYCOMORPHBOX_FIELD = re.compile(r"\|\s*(\w+)\s*=\s*([^\n|]*)")
-
 
 def chunks(items: list, size: int) -> list[list]:
     return [items[start : start + size] for start in range(0, len(items), size)]
@@ -50,16 +43,16 @@ def list_all(fetcher: Fetcher, host: str, list_name: str, **params) -> list[dict
         continuation = data["continue"]
 
 
-def category_pages(fetcher: Fetcher, host: str, category: str) -> list[str]:
-    members = list_all(fetcher, host, "categorymembers", action="query", list="categorymembers",
+def category_pages(fetcher: Fetcher, category: str) -> list[str]:
+    members = list_all(fetcher, FRENCH_WIKIPEDIA_HOST, "categorymembers", action="query", list="categorymembers",
                        cmtitle=category, cmlimit="500", cmtype="page")
     return [member["title"] for member in members if member.get("ns") == 0]
 
 
-def page_ids(fetcher: Fetcher, host: str, titles: list[str]) -> list[str]:
+def page_ids(fetcher: Fetcher, titles: list[str]) -> list[str]:
     ids: list[str] = []
     for batch in chunks(titles, MAX_TITLES_PER_QUERY):
-        data = get(fetcher, host, action="query", titles="|".join(batch), prop="pageprops",
+        data = get(fetcher, FRENCH_WIKIPEDIA_HOST, action="query", titles="|".join(batch), prop="pageprops",
                    ppprop="wikibase_item", redirects=1)
         for page in data.get("query", {}).get("pages", []):
             qid = page.get("pageprops", {}).get("wikibase_item")
@@ -68,10 +61,10 @@ def page_ids(fetcher: Fetcher, host: str, titles: list[str]) -> list[str]:
     return ids
 
 
-def parse_page(fetcher: Fetcher, language: str, title: str, props: tuple[str, ...] = ("text", "revid")) -> dict | None:
+def parse_page(fetcher: Fetcher, title: str) -> dict | None:
     try:
-        data = get(fetcher, WIKIPEDIA_HOSTS[language], action="parse", page=title,
-                   prop="|".join(props), redirects=1, disabletoc=1, disableeditsection=1)
+        data = get(fetcher, FRENCH_WIKIPEDIA_HOST, action="parse", page=title,
+                   prop="text|revid", redirects=1, disabletoc=1, disableeditsection=1)
     except NotFoundError:
         return None
     if "error" in data:
@@ -81,7 +74,6 @@ def parse_page(fetcher: Fetcher, language: str, title: str, props: tuple[str, ..
         "title": parsed["title"],
         "revisionId": parsed["revid"],
         "text": parsed.get("text"),
-        "wikitext": parsed.get("wikitext"),
     }
 
 
@@ -89,16 +81,25 @@ def entities(fetcher: Fetcher, qids: list[str]) -> dict[str, dict]:
     result: dict[str, dict] = {}
     for batch in chunks(qids, MAX_TITLES_PER_QUERY):
         data = get(fetcher, WIKIDATA_HOST, action="wbgetentities", ids="|".join(batch),
-                   props="labels|aliases|claims|sitelinks", languages="fr|en")
+                   props="labels|aliases|claims|sitelinks", languages="fr", sitefilter="frwiki")
         for qid, entity in data.get("entities", {}).items():
             if "missing" not in entity:
                 result[qid] = entity
     return result
 
 
+def active_statements(entity: dict, property_id: str) -> list[dict]:
+    return [claim for claim in entity.get("claims", {}).get(property_id, []) if claim.get("rank") != "deprecated"]
+
+
+def statement_value(statement: dict):
+    return statement["mainsnak"].get("datavalue", {}).get("value")
+
+
 def claim_values(entity: dict, property_id: str) -> list:
-    return [claim["mainsnak"].get("datavalue", {}).get("value")
-            for claim in entity.get("claims", {}).get(property_id, [])]
+    statements = active_statements(entity, property_id)
+    preferred = [statement for statement in statements if statement.get("rank") == "preferred"]
+    return [statement_value(statement) for statement in preferred or statements]
 
 
 def claim_ids(entity: dict, property_id: str) -> list[str]:
@@ -129,49 +130,31 @@ def sitelink(entity: dict, site: str) -> str | None:
 
 
 def scientific_name(entity: dict) -> str | None:
-    names = claim_texts(entity, TAXON_NAME)
-    if names:
-        return names[0].strip()
-    title = sitelink(entity, "enwiki")
-    return title.split(" (")[0].strip() if title else None
+    names = [name.strip() for name in claim_texts(entity, TAXON_NAME) if name.strip()]
+    return names[0] if names else None
 
 
 def is_species(entity: dict) -> bool:
     ranks = set(claim_ids(entity, TAXON_RANK))
-    if ranks:
-        return bool(ranks & SPECIES_RANKS)
-    return TAXON in claim_ids(entity, INSTANCE_OF)
+    return bool(ranks) and ranks <= SPECIES_RANKS
 
 
-def mycomorphbox(wikitext: str | None) -> dict[str, list[str]]:
-    text = wikitext or ""
-    match = MYCOMORPHBOX.search(text)
-    if not match:
-        return {}
-    fields: dict[str, list[str]] = {}
-    for key, value in MYCOMORPHBOX_FIELD.findall(_template_body(text, match.end())):
-        value = value.strip()
-        if value:
-            fields.setdefault(key.lower().rstrip("2"), []).append(value.lower())
-    return fields
+def reference_hashes(statement: dict) -> tuple[str, ...]:
+    return tuple(dict.fromkeys(
+        ref["hash"] for ref in statement.get("references", [])
+        if ref.get("hash") and _has_independent_source(ref.get("snaks", {}))
+    ))
 
 
-def _template_body(text: str, start: int) -> str:
-    depth = 2
-    position = start
-    while position < len(text) - 1:
-        pair = text[position : position + 2]
-        if pair == "{{":
-            depth += 2
-            position += 2
-        elif pair == "}}":
-            depth -= 2
-            if depth == 0:
-                return text[start:position]
-            position += 2
-        else:
-            position += 1
-    return text[start:]
+def _has_independent_source(snaks: dict) -> bool:
+    if snaks.get("P248") and not snaks.get("P143"):
+        return True
+    for snak in snaks.get("P854", []):
+        url = snak.get("datavalue", {}).get("value")
+        host = urllib.parse.urlsplit(url).hostname if isinstance(url, str) else None
+        if host and host != "wikipedia.org" and not host.endswith(".wikipedia.org"):
+            return True
+    return False
 
 
 def image_info(fetcher: Fetcher, title: str, thumb_width: int) -> dict | None:
@@ -215,6 +198,6 @@ def _image_summary(page: dict) -> dict:
         "mime": info.get("mime"),
         "license": metadata_text("LicenseShortName"),
         "licenseUrl": metadata_text("LicenseUrl"),
-        "author": clean_author(metadata_text("Artist") or metadata_text("Credit")),
+        "author": clean_author(metadata_text("Attribution") or metadata_text("Artist") or metadata_text("Credit")),
         "pageUrl": info.get("descriptionurl") or COMMONS_URL + page["title"].replace(" ", "_"),
     }

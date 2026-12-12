@@ -9,16 +9,18 @@ POISONOUS = "poisonous"
 DEADLY = "deadly"
 DISPUTED = "disputed"
 UNKNOWN = "unknown"
-SEVERITY = {UNKNOWN: 0, EDIBLE: 1, POISONOUS: 2, DEADLY: 3}
+EDIBILITY_PRECAUTIONS = {"requiresCooking", "caution", "allergenic"}
 
 LICENSE_PATTERN = re.compile(r"^(cc[ -]by(?:[ -]sa)?( \d\.\d)?|cc0( \d\.\d)?|public domain)( [a-z]+)?$", re.IGNORECASE)
 AUTHOR_RULES = [
     (re.compile(r"^no machine-readable (?:author|source) provided\. (.+?) assumed \(based on copyright claims\)", re.IGNORECASE), r"\1"),
-    (re.compile(r"^[^:]{3,80} : (.+?) derivative work: (.+)$"), r"\1; modified by \2"),
+    (re.compile(r"^[^:]{3,80} : (.+?) derivative work: (.+)$"), r"\1 ; modifiée par \2"),
     (re.compile(r"^this image was created by user (.+?) at mushroom observer.*$", re.IGNORECASE | re.DOTALL), r"\1 (Mushroom Observer)"),
-    (re.compile(r"^the original uploader was (.+?) at (.+? wikipedia)\s*\.?(?:\s*\( original text: [^)]*\))?", re.IGNORECASE), r"\1 (\2)"),
+    (re.compile(r"^the original uploader was (.+?) at (?:the )?(?:\w+ wikipedia|[a-z-]+\.wikipedia)\b.*$", re.IGNORECASE), r"\1"),
     (re.compile(r"^photo by (.+?)\.(?:\s.*)?$", re.IGNORECASE), r"\1"),
 ]
+AUTHOR_WIKIPEDIA_ORIGIN = re.compile(r"\s+at (?:the )?(?:\w+ wikipedia|[a-z-]+\.wikipedia)\b.*$", re.IGNORECASE)
+AUTHOR_USER_PREFIX = re.compile(r"^(?:[a-z-]+:)?(?:user|utilisateur):\s*", re.IGNORECASE)
 AUTHOR_TALK_LINK = re.compile(r"\s*\(\s*talk\s*\)", re.IGNORECASE)
 AUTHOR_TRAILING_LICENSE = re.compile(r"\s*(?:cc[ -]?by.*|public domain.*|copyright.*)$", re.IGNORECASE)
 MAX_AUTHOR_LENGTH = 150
@@ -32,22 +34,38 @@ class Vote:
     verdict: str | None
     flag: str | None
     raw: str
+    affirmative: bool = True
+    references: tuple[str, ...] = ()
+    statement: str | None = None
+    rank: str | None = None
+
+    def as_record(self) -> dict:
+        record = {"source": self.source, "value": self.verdict or self.raw}
+        if self.references:
+            record["references"] = list(self.references)
+        if self.statement:
+            record["statement"] = self.statement
+        if self.rank:
+            record["rank"] = self.rank
+        return record
 
 
 def merge_edibility(votes: list[Vote]) -> dict:
-    verdicts = sorted({vote.verdict for vote in votes if vote.verdict}, key=SEVERITY.get)
+    verdicts = {vote.verdict for vote in votes if vote.verdict}
+    flags = {vote.flag for vote in votes if vote.flag}
+    edible = any(vote.verdict == EDIBLE and vote.affirmative for vote in votes) and not flags & EDIBILITY_PRECAUTIONS
     harmful = POISONOUS in verdicts or DEADLY in verdicts
     if DEADLY in verdicts:
         value = DEADLY
-    elif EDIBLE in verdicts and harmful:
-        value = DISPUTED
+    elif POISONOUS in verdicts:
+        value = DISPUTED if edible else POISONOUS
     else:
-        value = verdicts[-1] if verdicts else UNKNOWN
+        value = EDIBLE if edible else UNKNOWN
     return {
         "value": value,
         "conflict": EDIBLE in verdicts and harmful,
-        "flags": sorted({vote.flag for vote in votes if vote.flag}),
-        "votes": [{"source": vote.source, "value": vote.verdict or vote.raw} for vote in votes],
+        "flags": sorted(flags),
+        "votes": [vote.as_record() for vote in votes],
     }
 
 
@@ -86,9 +104,10 @@ def clean_author(value: str) -> str:
         if pattern.search(author):
             author = pattern.sub(replacement, author, count=1)
             break
+    author = AUTHOR_USER_PREFIX.sub("", AUTHOR_WIKIPEDIA_ORIGIN.sub("", author))
     author = AUTHOR_TRAILING_LICENSE.sub("", AUTHOR_TALK_LINK.sub("", author))
-    author = re.sub(r"\{\{\{\d+\}\}\}", "Unnamed contributor", author)
-    author = re.sub(r"\s+([.;,])", r"\1", re.sub(r"\s{2,}", " ", author)).strip(" .;,")
+    author = re.sub(r"\{\{\{\d+\}\}\}", "Contributeur anonyme", author)
+    author = re.sub(r"\s+([.,])", r"\1", re.sub(r"\s{2,}", " ", author)).strip(" .;,")
     if len(author) > MAX_AUTHOR_LENGTH:
         author = author[:MAX_AUTHOR_LENGTH].rstrip(" .;,") + "…"
     return author

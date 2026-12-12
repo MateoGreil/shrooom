@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(L.) P.Kumm.",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Tricholome équestre",
-  "en": "Man-on-Horseback"
+  "fr": "Tricholome équestre"
  },
  "aliases": [
   "Chevalier",
@@ -44,7 +43,7 @@
   "Trocholoma equestre (L. ex Fr.) Kummer"
  ],
  "edibility": {
-  "value": "poisonous",
+  "value": "deadly",
   "conflict": false,
   "flags": [
    "caution"
@@ -55,26 +54,22 @@
     "value": "poisonous"
    },
    {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
+    "source": "mnhn",
+    "value": "deadly",
+    "references": [
+     "https://www.mnhn.fr/fr/attention-aux-champignons-dangereux"
+    ]
    },
    {
-    "source": "wikidata:P789",
-    "value": "Q19888537"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "poisonous"
+    "source": "fr.wikipedia:article",
+    "value": "caution",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=228838079"
+    ]
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -103,26 +98,20 @@
  },
  "text": {
   "fr": {
-   "intro": "Tricholoma equestre, le tricholome équestre, Chevalier, également nommé tricholome chevalier, tricholome des chevaliers, Bidaou (du gasconbidau, appellation régionale dans les Landes de Gascogne), Canari ou encore Jaunet, est une espèce de champignonsbasidiomycètes, non comestibles, du genre Tricholoma, de la famille des Tricholomataceae.\nSon qualificatif viendrait de ce qu'il était servi à la table des chevaliers, contrairement au bolet des bouviers par exemple. Ses autres noms vernaculaires se réfèrent à sa couleur jaune. Il s'est aussi appelé auratum (doré) et flavovirens (jaune-vert) mais on considère aujourd'hui qu'il s'agit d'espèces distinctes.",
+   "intro": "Tricholoma equestre, le tricholome équestre, Chevalier, également nommé tricholome chevalier, tricholome des chevaliers, Bidaou (du gascon bidau, appellation régionale dans les Landes de Gascogne), Canari ou encore Jaunet, est une espèce de champignons basidiomycètes, non comestibles, du genre Tricholoma, de la famille des Tricholomataceae.\nSon qualificatif viendrait de ce qu'il était servi à la table des chevaliers, contrairement au bolet des bouviers par exemple. Ses autres noms vernaculaires se réfèrent à sa couleur jaune. Il s'est aussi appelé auratum (doré) et flavovirens (jaune-vert) mais on considère aujourd'hui qu'il s'agit d'espèces distinctes.",
    "description": "Le chapeau, de 5 à 10 cm de diamètre, est hémisphérique, convexe, puis s'étale se creusant parfois.\nLes individus sont grégaires.\nLa marge est ondulée et parfois striée.\nLa cuticule, légèrement visqueuse sous la pluie, retient de la terre et des débris végétaux. Elle est de couleur jaune vif à jaune olivacé, jaune olivâtre à jaune vif, mouchetée de noir vers le centre, se couvrant ensuite de squamules ochracées donnant un aspect fibrilleux au centre ou sur l'ensemble de la surface.\nLes lames sont assez serrées, inégales, jaune citrin puis sulphurin.\nLe pied est robuste, 7 à 10 cm, concolore au chapeau, ferme et trapu, fibrilleux, s'épaississant souvent vers la base.\nLa chair est assez épaisse, blanche, teintée de jaune sous la cuticule et dans le pied.\nL'odeur est faible, nulle à faiblement fongique ; chez les sujets plus vieux, elle est parfois terreuse à moisie sous les lames.\nLa saveur est douce.\nLa sporée est blanchâtre à jaunâtre",
    "habitat": "Il vient sous les feuillus comme sous les conifères, appréciant la couverture des pins et épicéas, plutôt en terrain siliceux, acides et sableux, de l'automne à l'hiver. Plus rarement sous les feuillus.\nIl est facilement repérable car il forme une petite motte de terre sableuse lorsque son « chapeau » perce le sol, bien qu'il arrive à pratiquer le mimétisme en empruntant toutes les nuances du sable et du brunissement des mousses.",
    "edibility": "Ce champignon avait par le passé une réputation de très bon comestible mais des repas copieux et répétés de champignons peuvent déclencher soudainement des réactions allergiques et ont été à l'origine de plusieurs intoxications mortelles dans les années 1990, ce qui lui a valu d'être classé dans les espèces toxiques. Comestible apprécié (consommé en grande quantité dans les Landes de Gascogne, notamment dans la préparation des salmis), il est, comme le Tricholome doré (Tricholoma auratum), depuis 2001 classé dans la catégorie des champignons toxiques à cause de cas d'empoisonnements (rhabdomyolyse), parfois mortels, intervenus après une consommation excessive ou répétée (supérieure à 300 grammes, même répartis sur plusieurs jours) (voir la liste des champignons toxiques). Ces notions de volume supportable par l'humain étant sujettes à variations en fonction de sa morphologie et de son état de santé, il est plus prudent de s'abstenir.\nL'espèce a également une forte capacité de bioaccumulation du césium 137.",
    "lookalikes": "Comme il s'agit d'une espèce recherchée, les mycologues indiquent parfois des risques de confusion avec des amanites plus ou moins jaunes, Amanite citrine voire Amanite phalloïde, ou bien avec des cortinaires tels que Cortinarius splendens.\nLe Tricholome chevalier ne possède ni volve ni anneau ni cortine, pas plus d'ailleurs par exemple que la chair cassante des Russules jaunes. Il ne peut guère être confondu qu'avec d'autres Tricholomes, et notamment :\n• Tricholoma auratum qui lui est très semblable, plus gros, plus trapu et poussant dans les pinèdes sablonneuses du littoral atlantique, notamment en France dans les landes ;\n• Tricholoma sulphureum, plus grêle, à la cuticule sèche et dégageant une odeur de gaz ;\n• Tricholoma sejunctum, plus verdâtre mêlé de brun."
-  },
-  "en": {
-   "intro": "Tricholoma equestre or Tricholoma flavovirens, commonly known as the man on horseback,canary trich, yellow-gilled trich,yellow knight, or saddle-shaped tricholoma, is a species of fungus of the genus Tricholoma that forms ectomycorrhiza with pine trees.\nIt has been treasured as an edible mushroom worldwide and is especially abundant in France and Central Portugal. Although it is regarded as quite tasty, cases of poisoning from eating the species have been reported from Europe.",
-   "description": "The cap ranges from 5–15 centimetres (2–6 in) in width and is usually yellow with brownish areas, particularly at the centre. The skin layer covering the cap is sticky and can be peeled off. The yellow stem is 4–10 cm long and 1–2 cm wide, and brownish at the base. The gills are also yellow and the spores are white, producing a white spore print.",
-   "edibility": "This species was for a long time highly regarded as one of the tastier edible species (and by some authors still is) and was sold in European markets. Medieval French knights allegedly reserved this species for themselves, leaving the lowly bovine bolete (Suillus bovinus) for the peasants.\nConcern was first raised in southwestern France. People who have been poisoned have all had three or more meals containing T. equestre within the last two weeks prior to treatment. One to four days after their last meal containing the fungus, patients reported muscle weakness, sometimes accompanied by pain. This weakness progressed for another three to four days, accompanied by a feeling of stiffness and darkening of the urine. Periods of nausea, sweating and reddening of the face were also reported, with no fever present.\nThere have been no reported cases of poisoning in North America, and there is speculation that the respective mushrooms may in fact be different species that are very similar in appearance. Molecular research shows that multiple species may have been identified as the synonym T. flavovirens on the West Coast.\nThere are reports of deaths of patients being treated for T. equestre poisoning. The poison in this mushroom remains unknown. The mechanism of poisoning is suspected to be rhabdomyolysis, damaging of the cell membrane of skeletal muscle fibres. In this disorder, the oxygen-carrying muscular protein myoglobin is released and appears in urine, resulting in symptoms such as muscle pain and brownish coloration of the urine.\nA 2018 research study conducted in Poland with the recruitment of ten healthy volunteers who ate 300 grams per head (about twice the normal dose) of fried T. equestre in a single meal reported no consequences or alterations. However, a 2020 systematic review highlighted several studies indicating elevated plasma creatine kinase (CK) pro-inflammatory activities, in addition to its effect on other liver function biomarkers, underlining a cause for concern and suggests \"not to harvest and consume this species\". The same 2020 study registered the same level of plasma CK using different edible mushrooms. For example the same level obtained by T. equestre was also obtained by Boletus edulis.",
-   "lookalikes": "It can easily be mistaken for a variety of other members of the genus Tricholoma, such as T. auratum, T. aestuans,T. intermedium, T. sejunctum, and T. sulphureum. Other similar species include Floccularia albolanaripes and F. luteovirens."
   }
  },
  "photo": {
   "file": "photos/tricholoma-equestre.webp",
-  "author": "Unknown author",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_equestre.jpg",
-  "selectedBy": "wikidata:P18",
+  "author": "Aorg1961",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:G%C4%85ska_zielonka_3148095286_71aaf31eab_o.jpg",
+  "selectedBy": "commons:category",
   "modified": true
  },
  "taxon": {
@@ -135,10 +124,6 @@
   "frenchWikipedia": {
    "title": "Tricholoma equestre",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=228838079"
-  },
-  "englishWikipedia": {
-   "title": "Tricholoma equestre",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1385083754"
   }
  },
  "quality": {

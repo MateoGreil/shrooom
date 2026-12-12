@@ -1,0 +1,64 @@
+import hashlib
+import json
+import unittest
+from pathlib import Path
+
+ASSETS = Path(__file__).resolve().parents[2] / "app" / "assets" / "catalogue"
+
+
+class BundleTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.index = json.loads((ASSETS / "catalogue.json").read_text(encoding="utf-8"))
+        cls.entries = {entry["id"]: entry for entry in cls.index["species"]}
+
+    def test_all_bundled_sheets_and_credits_follow_the_french_contract(self):
+        self.assertEqual(self.index["license"]["notice"].keys(), {"fr"})
+        self.assertEqual(len(self.entries), len(self.index["species"]))
+        self.assertEqual({path.name for path in (ASSETS / "species").glob("*.json")},
+                         {f"{species}.json" for species in self.entries})
+        photos = {entry["photo"] for entry in self.entries.values() if entry["photo"]}
+        self.assertEqual({path.relative_to(ASSETS).as_posix() for path in (ASSETS / "photos").glob("*.webp")}, photos)
+        digest = hashlib.sha256()
+        for entry in self.entries.values():
+            with self.subTest(species=entry["id"]):
+                contents = (ASSETS / entry["sheet"]).read_bytes()
+                digest.update(contents)
+                sheet = json.loads(contents)
+                self.assertEqual(entry["name"].keys(), {"fr"})
+                self.assertEqual(entry["name"], sheet["name"])
+                self.assertEqual(entry["edibility"], sheet["edibility"]["value"])
+                self.assertEqual(entry["ecology"], sheet["ecology"])
+                self.assertEqual(sheet["text"].keys(), {"fr"})
+                self.assertEqual(sheet["sources"].keys(), {"frenchWikipedia"})
+                self.assertTrue(sheet["sources"]["frenchWikipedia"]["url"].startswith("https://fr.wikipedia.org/"))
+                if sheet["photo"]:
+                    self.assertTrue(sheet["photo"]["source"].startswith("https://commons.wikimedia.org/"))
+                    self.assertTrue(sheet["photo"]["author"])
+                    self.assertTrue(sheet["photo"]["license"])
+                    self.assertNotIn("English Wikipedia", sheet["photo"]["author"])
+                for vote in sheet["edibility"]["votes"]:
+                    if vote["source"] == "wikidata:P789":
+                        self.assertIn(vote["rank"], {"normal", "preferred"})
+                        self.assertTrue(vote["statement"].startswith(sheet["taxon"]["wikidataId"] + "$"))
+                        self.assertTrue(vote["references"])
+        self.assertEqual(digest.hexdigest()[:12], self.index["contentHash"])
+
+    def test_lepiota_castanea_keeps_the_lethal_ars_warning(self):
+        entry = self.entries["lepiota-castanea"]
+        sheet = json.loads((ASSETS / entry["sheet"]).read_text(encoding="utf-8"))
+        self.assertEqual(entry["edibility"], "deadly")
+        self.assertTrue(any(vote["source"] == "ars-normandie" and vote["value"] == "deadly"
+                            for vote in sheet["edibility"]["votes"]))
+
+    def test_gyromitra_keeps_the_lethal_french_warning(self):
+        entry = self.entries["gyromitra-esculenta"]
+        sheet = json.loads((ASSETS / entry["sheet"]).read_text(encoding="utf-8"))
+        self.assertEqual(entry["edibility"], "deadly")
+        self.assertTrue(any(vote["source"] == "mnhn" and vote["value"] == "deadly"
+                            for vote in sheet["edibility"]["votes"]))
+        self.assertNotEqual(self.entries["morchella-esculenta"]["edibility"], "edible")
+
+
+if __name__ == "__main__":
+    unittest.main()

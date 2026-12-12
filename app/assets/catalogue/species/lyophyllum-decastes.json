@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Fr.) Singer",
  "family": "Lyophyllaceae",
  "name": {
-  "fr": "Tricholome agrégé",
-  "en": "Clustered Domecap"
+  "fr": "Tricholome agrégé"
  },
  "aliases": [
   "Lyophylle en touffes",
@@ -99,29 +98,22 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "c11b1f8de633b511c2e8e00a38209cd61177974d",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q138112$81B966C2-62E2-4887-95B3-2879C5CAEDCE",
+    "rank": "normal"
    }
   ]
  },
@@ -154,17 +146,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Le Tricholome agrégé ou Lyophylle en touffe (Lyophyllum decastes, autrefois L. aggregatum, de son nom latin) est une espèce de champignonsbasidiomycètes du genre Lyophyllum dans la famille des Lyophyllaceae.",
+   "intro": "Le Tricholome agrégé ou Lyophylle en touffe (Lyophyllum decastes, autrefois L. aggregatum, de son nom latin) est une espèce de champignons basidiomycètes du genre Lyophyllum dans la famille des Lyophyllaceae.",
    "description": "Chapeau :\nde 6 à 15 cm, parfois jusqu'à 20 cm, hémisphérique s'étalant de manière irrégulière, à marge enroulée et ondulée\nCuticule :\nde couleur fauve à brun clair, parfois grisâtre ou gris jaunâtre\nLames :\nadnées, minces et serrées, de couleur blanchâtre à crème\nStipe :\nblanc et trapu, sur lequel viennent se souder d'autres individus pour former des touffes. Anneau absent\nOdeur :\nExhalaison agréablement farineuse à fongique ou légèrement acidulée, de haricots verts, parfois nulle.",
    "habitat": "Récolte depuis la fin de l'été à l'automne ; lisières, clairières et bords de chemins de feuillus, surtout de peupliers, mais aussi sous les conifères.",
    "edibility": "Il est généralement considéré comme un bon comestible en Europe et dans la gastronomie japonaise, sous le nom traditionnel de shimeji, à présent « Hataké-shimédji » (ハタケシメジ : « Shimeji des champs ».\nIl est à noter que les auteurs ainsi que les différentes sources ne sont pas unanimes quant à la comestibilité de ce champignon.\nIl est parfois décrit comme étant à ne pas consommer ou encore comme étant un bon comestible mais mal supporté par certaines personnes. En cas de doute, il est donc recommandé de s'abstenir de l'ingérer ou de consulter un professionnel sur le sujet.",
    "lookalikes": "Peu probable, surtout lorsque les gros spécimens abritent les petits sous leur chapeau. Il est cependant recommandé de faire attention à ne pas le confondre avec des espèces à l'aspect similaires comme certaines Entoloma."
-  },
-  "en": {
-   "intro": "Lyophyllum decastes is a species of fungus in the family Lyophyllaceae. It is known as the clustered domecap in the United Kingdom and the fried chicken mushroom in North America. The basidiocarps (fruit bodies) are agaricoid (gilled mushrooms). It forms large clusters on the ground. Considered edible, it is cultivated in Asia.",
-   "description": "The caps are smooth, varied in color, and range from 4–12 cm (1+1⁄2–4+3⁄4 in) wide. The whitish-grayish stalks are 5–10 cm (2–4 in) long and 1–3 cm (3⁄8–1+1⁄8 in) wide. The gills are white but may yellow slightly with age. The firm flesh remains white on exposure. The spores are white.",
-   "habitat": "The species was originally described from Sweden and is widespread throughout Europe and north temperate regions. It is prolific in summer and fall until spring on the West Coast of the United States and is widely distributed in North America. It also occurs in eastern temperate Asia.\nGrowing in dense, often huge clusters on the ground, the mushrooms are usually found where the ground has been disturbed such as roadbeds, gravel, paths, landscaping areas, and sometimes in woods. It is variously considered saprotrophic or ectomycorrhizal.",
-   "lookalikes": "Lyophyllum semitale and Pluteus petasatus are similar in appearance, as is L. fumosum; it and L. loricatum are sometimes grouped with L. decastes as a species complex, lacking distinct differentiating features.L. shimeji is also similar but has a darker colored cap."
   }
  },
  "photo": {
@@ -186,10 +172,6 @@
   "frenchWikipedia": {
    "title": "Lyophyllum decastes",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241324851"
-  },
-  "englishWikipedia": {
-   "title": "Lyophyllum decastes",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1386693185"
   }
  },
  "quality": {

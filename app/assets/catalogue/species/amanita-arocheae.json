@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Tulloss, Ovrebo & Halling",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Amanita arochea",
-  "en": "Latin American Death Cap"
+  "fr": "Amanita arochea"
  },
  "aliases": [],
  "edibility": {
@@ -18,26 +17,15 @@
     "value": "poisonous"
    },
    {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Category:Deadly fungi",
-    "value": "deadly"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "deadly"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "deadly"
+    "source": "fr.wikipedia:article",
+    "value": "deadly",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=232909687"
+    ]
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -71,12 +59,6 @@
  "text": {
   "fr": {
    "intro": "Amanita arocheae est une espèce de champignons du genre Amanita que l'on trouve en Amérique centrale et du Sud. Proche de l'amanite phalloïde, il provoque lui aussi des empoisonnements mortels. Il doit son nom au mycologue mexicain, Regla Maria Aroche.\nOn l'appelle hongo gris au Mexique, on le trouve sous les chênes. Contrairement à l'amanite phalloïde, son chapeau est de couleur brunâtre à grisâtre."
-  },
-  "en": {
-   "intro": "Amanita arocheae, also known as the Latin American death cap, is a mushroom of the large genus Amanita, which occurs in Colombia, Central America and South America. Deadly poisonous, it is a member of Amanita sect. Phalloideae and related to the death cap, A. phalloides.",
-   "description": "The cap is convex to plano-convex, reaching dimensions of 3–11 centimetres (1+1⁄4–4+1⁄4 inches). The cap surface is sticky or tacky. The center of the cap is gray to brown with a gray edge. The white gills are closely crowded together and free from attachment to the stipe. In young mushrooms, the gills exude drops of clear fluid. The dry, white to pale grey stipe measures 8–20 cm (3–8 in) long by 0.5–1.7 cm (1⁄4–3⁄4 in) thick. It has a bulbous base, a white to grey, membranous volva at the stipe base, and white mycelium at the base. The stipe has a white ring. The odor of the flesh is mild to unpleasant.\nThe spore print is white. Spores are smooth, amyloid, spherical or roughly so, and measure 7–10 by 6.8–9.5 μm. Clamp connections are absent from the hyphae.",
-   "habitat": "A. arocheae is found in Mexico, Costa Rica, and Colombia. It is a mycorrhizal species that associates with oak as a host.",
-   "lookalikes": "Amanita vaginata is similar, however A. vaginata has non-amyloid spores and lacks a ring on the stipe.\nIt differs from A. phalloides (the death cap) in the colour of its cap."
   }
  },
  "photo": {
@@ -98,10 +80,6 @@
   "frenchWikipedia": {
    "title": "Amanita arocheae",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=232909687"
-  },
-  "englishWikipedia": {
-   "title": "Amanita arocheae",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389944948"
   }
  },
  "quality": {

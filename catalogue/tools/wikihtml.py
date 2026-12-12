@@ -74,18 +74,10 @@ BLOCK_TAGS = {
 }
 
 ROLE_PATTERNS = {
-    "fr": {
-        "lookalikes": re.compile(r"confusion|ressemblance|similair", re.IGNORECASE),
-        "edibility": re.compile(r"comestib|toxicit|poison|intoxication|syndr", re.IGNORECASE),
-        "habitat": re.compile(r"habitat|distribution|écologi", re.IGNORECASE),
-        "description": re.compile(r"description", re.IGNORECASE),
-    },
-    "en": {
-        "lookalikes": re.compile(r"similar|look-?alike|confus", re.IGNORECASE),
-        "edibility": re.compile(r"edib|toxicit|poison", re.IGNORECASE),
-        "habitat": re.compile(r"habitat|distribution|ecolog", re.IGNORECASE),
-        "description": re.compile(r"description|morpholog|characteristic", re.IGNORECASE),
-    },
+    "lookalikes": re.compile(r"confusion|ressemblance|similair", re.IGNORECASE),
+    "edibility": re.compile(r"comestib|toxicit|poison|intoxication|syndr", re.IGNORECASE),
+    "habitat": re.compile(r"habitat|distribution|écologi", re.IGNORECASE),
+    "description": re.compile(r"description", re.IGNORECASE),
 }
 
 
@@ -102,14 +94,15 @@ def split_sections(html_text: str) -> list[dict]:
             {
                 "level": int(heading.group(1)),
                 "title": strip_tags(heading.group(2)),
+                "titleHtml": heading.group(2),
                 "html": html_text[heading.end() : end],
             }
         )
     return sections
 
 
-def claim_role(title: str, language: str) -> str | None:
-    for role, pattern in ROLE_PATTERNS[language].items():
+def claim_role(title: str) -> str | None:
+    for role, pattern in ROLE_PATTERNS.items():
         if pattern.search(title):
             return role
     return None
@@ -121,20 +114,33 @@ def lead_text(html_text: str) -> str | None:
     return text or None
 
 
-def section_text(html_text: str, language: str, role: str) -> str | None:
+def role_sections(html_text: str, role: str) -> list[str]:
     sections = split_sections(html_text)
+    matches = []
     for index, section in enumerate(sections):
-        if claim_role(section["title"], language) != role:
+        if claim_role(section["title"]) != role:
             continue
         chunks = [section["html"]]
+        skip_level = None
         for subsection in sections[index + 1 :]:
-            if subsection["level"] <= section["level"]:
+            level = subsection["level"]
+            if level <= section["level"]:
                 break
-            if claim_role(subsection["title"], language) in (None, role):
+            if skip_level is not None and level > skip_level:
+                continue
+            if claim_role(subsection["title"]) is None:
                 chunks.append(subsection["html"])
+                skip_level = None
+            else:
+                skip_level = level
         text = html_to_text("".join(chunks))
-        return text or None
-    return None
+        if text:
+            matches.append(text)
+    return matches
+
+
+def section_text(html_text: str, role: str) -> str | None:
+    return next(iter(role_sections(html_text, role)), None)
 
 
 class TextExtractor(HTMLParser):
@@ -150,7 +156,7 @@ class TextExtractor(HTMLParser):
             if tag == "br" and not self.drop_depth:
                 self.parts.append("\n")
             return
-        if tag in DROPPED_TAGS or self._has_dropped_class(attrs):
+        if tag in DROPPED_TAGS or self._is_excluded(attrs):
             self.stack.append(True)
             self.drop_depth += 1
             return
@@ -188,12 +194,14 @@ class TextExtractor(HTMLParser):
         if text.strip():
             self.parts.append(text)
             self.after_term = False
+        elif self.parts and not self.parts[-1].endswith((" ", "\n")):
+            self.parts.append(" ")
 
-    def _has_dropped_class(self, attrs: list[tuple[str, str | None]]) -> bool:
-        for name, value in attrs:
-            if name == "class" and value:
-                return bool(DROPPED_CLASSES.intersection(value.split()))
-        return False
+    def _is_excluded(self, attrs: list[tuple[str, str | None]]) -> bool:
+        attributes = dict(attrs)
+        classes = (attributes.get("class") or "").split()
+        language = (attributes.get("lang") or "fr").lower().split("-", 1)[0]
+        return bool(DROPPED_CLASSES.intersection(classes)) or language not in {"fr", "la"}
 
 
 def html_to_text(html_text: str) -> str:

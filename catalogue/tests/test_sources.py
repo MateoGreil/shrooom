@@ -1,92 +1,224 @@
 import sys
-from pathlib import Path
 import unittest
+from pathlib import Path
+from unittest.mock import Mock, patch
+from urllib.parse import parse_qs, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import sync_catalogue
+import toxicity
 import wikimedia
-from rules import Vote
-from sync_catalogue import Candidate, add_synonyms, authorship, build_names, edibility_votes, is_acceptable_photo
+from http_cache import FetchError
+from sync_catalogue import Candidate, add_synonyms, authorship, build_names, is_acceptable_photo
+
+
+def statement(value, rank="normal", **details):
+    if isinstance(value, str) and value.startswith("Q"):
+        value = {"id": value}
+    return {"mainsnak": {"datavalue": {"value": value}}, "rank": rank, **details}
+
 
 ENTITY = {
     "id": "Q1",
     "claims": {
-        "P225": [{"mainsnak": {"datavalue": {"value": "Amanita phalloides"}}}],
-        "P105": [{"mainsnak": {"datavalue": {"value": {"id": "Q7432"}}}}],
-        "P789": [{"mainsnak": {"datavalue": {"value": {"id": "Q19888591"}}}}],
-        "P1843": [
-            {"mainsnak": {"datavalue": {"value": {"text": "amanite phalloïde", "language": "fr"}}}},
-            {"mainsnak": {"datavalue": {"value": {"text": "death cap", "language": "en"}}}},
-        ],
+        "P225": [statement("Amanita phalloides")],
+        "P105": [statement("Q7432")],
+        "P1843": [statement({"text": "amanite phalloïde", "language": "fr"}),
+                  statement({"text": "death cap", "language": "en"})],
     },
     "labels": {"fr": {"value": "amanite phalloïde"}},
     "aliases": {"fr": [{"value": "oronge verte"}]},
-    "sitelinks": {"frwiki": {"title": "Amanite phalloïde"}, "enwiki": {"title": "Amanita phalloides"}},
+    "sitelinks": {"frwiki": {"title": "Amanite phalloïde"}},
 }
+REFERENCE = {"hash": "ref1", "snaks": {"P248": [{"datavalue": {"value": {"id": "Q42"}}}]}}
+IMPORT = {"hash": "ref2", "snaks": {"P143": [{"datavalue": {"value": {"id": "Q328"}}}]}}
+EDIBLE_CATEGORY = ("fr.wikipedia:Catégorie:Champignon comestible", "edible")
+POISONOUS_CATEGORY = ("fr.wikipedia:Catégorie:Champignon toxique", "poisonous")
+
+
+def entity_with_edibility(*statements):
+    return {**ENTITY, "claims": {**ENTITY["claims"], "P789": statements}}
+
+
+def verdict(entity, categories=(), article="<p>Une espèce de champignon.</p>", **details):
+    candidate = Candidate("Q1", entity, "Amanita phalloides", "Amanite phalloïde", list(categories), **details)
+    page = {"text": article, "revisionId": 123, "title": candidate.fr_title} if article else None
+    return sync_catalogue.rules.merge_edibility(sync_catalogue.edibility_votes(candidate, page, sync_catalogue.Report()))
 
 
 class EntityTest(unittest.TestCase):
-    def test_scientific_name_comes_from_the_taxon_name_claim(self):
+    def test_scientific_name_requires_a_taxon_name_claim(self):
         self.assertEqual(wikimedia.scientific_name(ENTITY), "Amanita phalloides")
+        self.assertIsNone(wikimedia.scientific_name({"sitelinks": {"frwiki": {"title": "Boletus edulis"}}}))
 
-    def test_scientific_name_falls_back_to_the_english_title(self):
-        entity = {"sitelinks": {"enwiki": {"title": "Boletus edulis (species)"}}}
-        self.assertEqual(wikimedia.scientific_name(entity), "Boletus edulis")
-
-    def test_species_rank_or_taxon_type_marks_a_species(self):
+    def test_species_rank_must_be_explicit_and_active(self):
         self.assertTrue(wikimedia.is_species(ENTITY))
-        self.assertTrue(wikimedia.is_species({"claims": {"P31": [{"mainsnak": {"datavalue": {"value": {"id": "Q16521"}}}}]}}))
-        self.assertFalse(wikimedia.is_species({"claims": {"P105": [{"mainsnak": {"datavalue": {"value": {"id": "Q34740"}}}}]}}))
+        self.assertTrue(wikimedia.is_species({"claims": {"P105": [statement("Q68947")]}}))
+        self.assertFalse(wikimedia.is_species({"claims": {"P31": [statement("Q16521")]}}))
+        self.assertFalse(wikimedia.is_species({"claims": {"P105": [statement("Q7432", "deprecated")]}}))
+        self.assertFalse(wikimedia.is_species({"claims": {"P105": [statement("Q7432"), statement("Q34740", "preferred")]}}))
 
     def test_common_names_and_sitelinks(self):
         self.assertEqual(wikimedia.common_names(ENTITY, "fr"), ["amanite phalloïde"])
         self.assertEqual(wikimedia.aliases(ENTITY, "fr"), ["oronge verte"])
         self.assertEqual(wikimedia.sitelink(ENTITY, "frwiki"), "Amanite phalloïde")
 
+    def test_wikidata_request_asks_for_french_metadata_and_claims(self):
+        fetcher = Mock()
+        fetcher.get_json.return_value = {"entities": {"Q1": ENTITY}}
+        self.assertEqual(wikimedia.entities(fetcher, ["Q1"]), {"Q1": ENTITY})
+        url = urlsplit(fetcher.get_json.call_args.args[0])
+        query = parse_qs(url.query)
+        self.assertEqual(url.hostname, "www.wikidata.org")
+        self.assertEqual(query["languages"], ["fr"])
+        self.assertEqual(query["sitefilter"], ["frwiki"])
+        self.assertIn("claims", query["props"][0].split("|"))
 
-class MycomorphboxTest(unittest.TestCase):
-    WIKITEXT = (
-        "Lead paragraph.\n"
-        "{{mycomorphbox | name = ''Amanita muscaria'' | whichGills = free | capShape = convex | capShape2 = flat\n"
-        "| ecologicalType = mycorrhizal | howEdible = poisonous | howEdible2 = psychoactive }}\n"
-        "'''''Amanita muscaria''''' is a mushroom."
-    )
+    def test_categories_and_explicit_includes_use_french_wikipedia(self):
+        fetcher = Mock()
 
-    def test_fields_are_lowercased_and_second_values_merged(self):
-        box = wikimedia.mycomorphbox(self.WIKITEXT)
-        self.assertEqual(box["howedible"], ["poisonous", "psychoactive"])
-        self.assertEqual(box["capshape"], ["convex", "flat"])
-        self.assertEqual(box["ecologicaltype"], ["mycorrhizal"])
+        def fetch(url):
+            request = urlsplit(url)
+            action = parse_qs(request.query)["action"]
+            if action == ["wbgetentities"]:
+                return {"entities": {"Q1": ENTITY}}
+            self.assertEqual(request.hostname, "fr.wikipedia.org")
+            query = parse_qs(request.query)
+            if "list" in query:
+                return {"query": {"categorymembers": []}}
+            return {"query": {"pages": [{"pageprops": {"wikibase_item": "Q1"}}]}}
 
-    def test_missing_box_gives_no_fields(self):
-        self.assertEqual(wikimedia.mycomorphbox("Just text."), {})
-        self.assertEqual(wikimedia.mycomorphbox(None), {})
+        fetcher.get_json.side_effect = fetch
+        with (patch.object(toxicity, "mnhn_lethal_names", return_value=["Amanita phalloides"]),
+              patch.object(toxicity, "ars_lethal_names", return_value={"amanita phalloides"})):
+            selected = sync_catalogue.select_species(fetcher, ["Amanita phalloides"], set(), sync_catalogue.Report().selection)
+            excluded = sync_catalogue.select_species(fetcher, ["Amanita phalloides"], {"amanita phalloides"}, sync_catalogue.Report().selection)
+        self.assertEqual(len(selected), 1)
+        self.assertTrue(selected[0].mnhn_lethal)
+        self.assertTrue(selected[0].ars_lethal)
+        self.assertEqual(excluded, [])
+
+
+class EdibilitySourceTest(unittest.TestCase):
+    def test_edible_category_is_only_a_cross_check(self):
+        self.assertEqual(verdict(ENTITY, [EDIBLE_CATEGORY])["value"], "unknown")
+        self.assertEqual(verdict(ENTITY, [POISONOUS_CATEGORY])["value"], "poisonous")
+        referenced = entity_with_edibility(statement("Q654236", id="Q1$statement", references=[REFERENCE]))
+        self.assertEqual(verdict(referenced)["value"], "unknown")
+        self.assertEqual(verdict(referenced, [EDIBLE_CATEGORY], article=None)["value"], "unknown")
+        result = verdict(referenced, [EDIBLE_CATEGORY])
+        self.assertEqual(result["value"], "edible")
+        self.assertEqual(result["votes"][-1], {"source": "wikidata:P789", "value": "edible", "rank": "normal",
+                                               "statement": "Q1$statement", "references": ["ref1"]})
+
+    def test_unreferenced_deprecated_and_imported_claims_do_not_confirm_edibility(self):
+        for claim in (statement("Q654236"), statement("Q654236", references=[IMPORT]),
+                      statement("Q654236", "deprecated", references=[REFERENCE])):
+            with self.subTest(claim=claim):
+                self.assertEqual(verdict(entity_with_edibility(claim), [EDIBLE_CATEGORY])["value"], "unknown")
+
+    def test_qualified_and_cooked_only_claims_cannot_show_as_edible(self):
+        plain = statement("Q654236", references=[REFERENCE])
+        cooked = statement("Q62102033", references=[REFERENCE])
+        qualified = statement("Q19888517", "preferred", references=[REFERENCE], qualifiers={"P518": [{}]})
+        self.assertEqual(verdict(entity_with_edibility(cooked), [EDIBLE_CATEGORY])["value"], "unknown")
+        self.assertEqual(verdict(entity_with_edibility(plain, cooked), [EDIBLE_CATEGORY])["value"], "unknown")
+        result = verdict(entity_with_edibility(plain, qualified), [EDIBLE_CATEGORY])
+        self.assertEqual(result["value"], "unknown")
+        self.assertEqual(result["flags"], ["caution"])
+
+    def test_french_cooking_warning_blocks_an_affirmative_p789_claim(self):
+        plain = statement("Q654236", references=[REFERENCE])
+        article = "<p>Un champignon.</p><h2>Comestibilité</h2><p>C'est un comestible mais il est toxique cru.</p>"
+        result = verdict(entity_with_edibility(plain), [EDIBLE_CATEGORY], article=article)
+        self.assertEqual(result["value"], "unknown")
+        self.assertIn("requiresCooking", result["flags"])
+
+    def test_preferred_rank_does_not_erase_a_referenced_lethal_statement(self):
+        edible = statement("Q654236", "preferred", references=[REFERENCE])
+        deadly = statement("Q19888591", references=[REFERENCE])
+        self.assertEqual(verdict(entity_with_edibility(edible, deadly), [EDIBLE_CATEGORY])["value"], "deadly")
+
+    def test_mnhn_warning_beats_conditional_claim_even_without_an_article(self):
+        cooked = statement("Q62102033", references=[REFERENCE])
+        result = verdict(entity_with_edibility(cooked), [POISONOUS_CATEGORY], article=None, mnhn_lethal=True)
+        self.assertEqual(result["value"], "deadly")
+        self.assertEqual(result["votes"][1], {"source": "mnhn", "value": "deadly", "references": [toxicity.MNHN_URL]})
+
+    def test_french_article_death_warning_is_attributed_to_its_revision(self):
+        text = "<h2>Toxicité</h2><p>Ce champignon est considéré comme potentiellement mortel.</p>"
+        result = verdict(ENTITY, [POISONOUS_CATEGORY], article=text)
+        self.assertEqual(result["value"], "deadly")
+        self.assertEqual(result["votes"][-1], {"source": "fr.wikipedia:article", "value": "deadly",
+                                               "references": ["https://fr.wikipedia.org/w/index.php?oldid=123"]})
+
+    def test_article_mentions_of_other_taxa_or_negative_statements_are_not_lethal_votes(self):
+        for article in ("<p>Ce champignon est toxique, mais non mortel.</p>",
+                        "<p>Ce champignon est confondu avec un champignon mortel.</p>",
+                        "<p>Ne pas confondre avec la Galère marginée qui est mortelle.</p>"):
+            with self.subTest(article=article):
+                self.assertEqual(verdict(ENTITY, [POISONOUS_CATEGORY], article=article)["value"], "poisonous")
+
+    def test_ars_parser_keeps_confirmed_species_from_the_lethal_table_only(self):
+        text = """
+        Liste d'espèces avec intoxications
+        • Amanita muscaria
+        CHAMPIGNONS MORTELS avec un syndrome phalloïdien :
+        • Amanita phalloïdes
+        • Lepiota josserandii = Lepiota subincarnata
+        • Lepiota castanea
+        • Lepiota cristata (suspecte)
+        • Galerina marginata
+Par prudence toutes les petites lépiotes ne sont pas à consommer.
+        • Amanita fulva
+        """
+        self.assertEqual(toxicity.phalloid_table_names(text), {
+            "amanita phalloides", "lepiota josserandii", "lepiota subincarnata", "lepiota castanea", "galerina marginata",
+        })
+        self.assertEqual(toxicity.phalloid_table_names("• Amanita phalloides"), set())
+
+    def test_mnhn_parser_reads_only_the_named_lethal_section(self):
+        fetcher = Mock()
+        fetcher.get.return_value = f"""
+        <h2>{toxicity.MNHN_LETHAL_HEADING}</h2>
+        <h3>Gyromitre (<em>Gyromitra esculenta</em>)</h3><p>Comparée à <em>Morchella esculenta</em>.</p>
+        <h3>{toxicity.MNHN_LEPIOTA_HEADING}</h3><p>La Galère marginée (<em>Galerina marginata</em>).</p>
+        <h2>Les champignons toxiques</h2><h3><em>Amanita pantherina</em></h3>
+        """.encode()
+        self.assertEqual(toxicity.mnhn_lethal_names(fetcher), ["Gyromitra esculenta", "Galerina marginata"])
+        fetcher.get.assert_called_once_with(toxicity.MNHN_URL)
+        fetcher.get.return_value = b"<h2>Un autre article</h2>"
+        with self.assertRaises(FetchError):
+            toxicity.mnhn_lethal_names(fetcher)
 
 
 class SheetPartsTest(unittest.TestCase):
-    def test_edibility_votes_follow_the_most_severe_source(self):
-        candidate = Candidate("Q1", ENTITY, "Amanita phalloides", "Amanite phalloïde", "Amanita phalloides", [("source", "edible")])
-        report = sync_catalogue.Report()
-        result = sync_catalogue.rules.merge_edibility(edibility_votes(candidate, {}, report))
-        self.assertEqual(result["value"], "deadly")
-        self.assertTrue(result["conflict"])
-
     def test_french_name_prefers_taxref_then_keeps_the_others_as_aliases(self):
-        candidate = Candidate("Q2", {"labels": {}, "aliases": {}}, "Boletus edulis", "Boletus edulis", "Boletus edulis", [])
+        candidate = Candidate("Q2", {}, "Boletus edulis", "Boletus edulis", [])
         vernacular = [
             {"language": "fra", "name": "Cèpe de Bordeaux, Cèpe du Périgord", "source": "TAXREF"},
-            {"language": "fra", "name": "Cèpe", "source": "Catalogue of Life"},
-            {"language": "eng", "name": "Cep", "source": "Catalogue of Life"},
+            {"language": "fr", "name": "Cèpe", "source": "Catalogue of Life"},
+            {"language": "eng", "name": "Penny bun", "source": "Catalogue of Life"},
         ]
         names, aliases = build_names(candidate, vernacular)
-        self.assertEqual(names, {"fr": "Cèpe de Bordeaux", "en": "Cep"})
+        self.assertEqual(names, {"fr": "Cèpe de Bordeaux"})
         self.assertEqual(aliases, ["Cèpe du Périgord", "Cèpe"])
 
     def test_french_title_is_used_when_no_database_has_a_name(self):
-        candidate = Candidate("Q3", {"labels": {}, "aliases": {}}, "Sparassis crispa", "Sparassis crépu", None, [])
+        candidate = Candidate("Q3", {}, "Sparassis crispa", "Sparassis crépu", [])
         names, aliases = build_names(candidate, [])
-        self.assertEqual(names, {"fr": "Sparassis crépu", "en": None})
+        self.assertEqual(names, {"fr": "Sparassis crépu"})
+        self.assertEqual(aliases, [])
+
+    def test_a_name_equal_to_the_scientific_name_is_not_a_common_name(self):
+        candidate = Candidate("Q4", {}, "Agaricus urinascens", "Agaricus urinascens", [])
+        vernacular = [
+            {"language": "fra", "name": "Agaricus urinascens", "source": "TAXREF"},
+            {"language": "eng", "name": "almost bluing king bolete", "source": "Catalogue of Life"},
+        ]
+        names, aliases = build_names(candidate, vernacular)
+        self.assertEqual(names, {"fr": None})
         self.assertEqual(aliases, [])
 
     def test_synonyms_are_added_without_duplicates(self):
@@ -98,8 +230,10 @@ class SheetPartsTest(unittest.TestCase):
         self.assertIsNone(authorship(None))
 
     def test_photo_needs_an_open_licence_a_jpeg_and_a_reasonable_shape(self):
-        photo = {"license": "CC BY-SA 4.0", "mime": "image/jpeg", "width": 1200, "height": 900}
+        photo = {"license": "CC BY-SA 4.0", "author": "Nicolas", "mime": "image/jpeg", "width": 1200, "height": 900}
         self.assertTrue(is_acceptable_photo(photo))
+        self.assertFalse(is_acceptable_photo({**photo, "author": ""}))
+        self.assertTrue(is_acceptable_photo({**photo, "author": "", "license": "CC0"}))
         self.assertFalse(is_acceptable_photo({**photo, "license": "CC BY-NC 4.0"}))
         self.assertFalse(is_acceptable_photo({**photo, "mime": "image/png"}))
         self.assertFalse(is_acceptable_photo({**photo, "width": 300}))

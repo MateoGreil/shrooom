@@ -4,20 +4,28 @@
  "scientificNameAuthorship": "Peck",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [
   "Suillus vermiculosus (Peck) Kuntze"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
+   },
+   {
+    "source": "fr.wikipedia:article",
+    "value": "caution",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=219926220"
+    ]
    }
   ]
  },
@@ -56,12 +64,6 @@
    "description": "Le chapeau a de 4-15 cm de diamètre, convexe puis largement convexe.\nCuticule : sèche, finement veloutée, tomenteuse, puis glabre avec l'âge, brun foncé ou brun olivacé au début, pâlissant rapidement à jaune brunâtre, bleuissant au froissement.\nHymenium : la face des tubes est brun-rouge foncé, bleuissant instantanément au froissement ; tubes jaunes, 0,6-2 cm de longueur. Les pores sont circulaires et petits, 2-3 par mm.\nStipe : le pied de 5-12 x 1,5-4 cm, est égal, légèrement élargi vers la base, plein, sec, glabre ou presque, jaune pâle, brunâtre vers la base avec l'âge, bleuissant au froissement.\nChair : chair jaune, bleuissant instantanément à la coupe.\nOdeur et saveur : odeur et saveur indistinctes.\nSporée : brun olive.\nSpores suboblongues à subfusiformes, lisses, brun pâle, 9-12,5 x 3-4 µm.",
    "habitat": "Dispersé ou grégaire ; sous chênes et hêtres ; très rare.",
    "edibility": "Non recommandé"
-  },
-  "en": {
-   "intro": "Boletus vermiculosus is a species of bolete fungus in the family Boletaceae. Found in North America, it was described as new to science in 1872 by mycologist Charles Horton Peck.",
-   "description": "The cap is convex to plano-convex, measuring 7–18 cm (2.8–7.1 in) in diameter. The cap surface is dry, tomentose, or even somewhat felt-like, and the colour is brownish to yellowish-brown. The flesh turns bluish-green when injured. It has a mild odor and taste. On the cap underside are dark brown to maroon pores that age to brownish yellow. The stipe measures 9–14 cm (3.5–5.5 in) long by 1–3 cm (0.4–1.2 in) thick and is either roughly equal in width throughout its length, or somewhat club-shaped. The spore print is olive brown. Spores are smooth, fusoid (fuse-shaped), inamyloid, and measure 12.6–14 μm long by 4.9–5.6 μm broad. Clamp connections are absent from the hyphae.",
-   "habitat": "Boletus vermiculosus fruits on the ground in association with oak trees. Its distribution extends from the eastern United States south to Costa Rica. In the Talamanca Mountains of Costa Rica, where it can be locally common, it associates with Quercus copyensis, Quercus seemannii, and Quercus rapurahuensis.",
-   "lookalikes": "Boletus vermiculosoides, a lookalike species named for its resemblance to B. vermiculosus, has smaller spores measuring 9–12 by 3–4 μm, and has yellow tones in the cap."
   }
  },
  "photo": {
@@ -83,10 +85,6 @@
   "frenchWikipedia": {
    "title": "Boletus vermiculosus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=219926220"
-  },
-  "englishWikipedia": {
-   "title": "Boletus vermiculosus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1194763918"
   }
  },
  "quality": {

@@ -4,32 +4,21 @@
  "scientificNameAuthorship": "Thiers",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": "Fib King"
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    9,
@@ -59,11 +48,8 @@
   "fr": {
    "intro": "Boletus fibrillosus, le Cèpe fibrilleux, est une espèce de cèpes comestibles spécifique de la Californie de la famille des Boletaceae. Proche de la morphologie de Boletus edulis mais avec un hyménophore bosselé, il a la particularité d'être en mycorhise avec le Pin Douglas. Il est intégré dans l'un des clades des edulis sensu lato, proche de Boletus rex-veris et Boletus pinophilus. Longtemps considéré comme une variété, les nouvelles recherches phylogénétiques considère ce champignon comme une espèce à part entière.",
    "description": "Hyménophore :\nMorphologie boletoïde, chapeau convexe. Chair blanche ferme, plissé à la texture finement fibreuse.\nCuticule :\nChamois à brun à brun foncé.\nHymenium :\nTubes blanc fermes, aucune modification de couleur lors d'une cassure.\nStipe :\nStipe jaune au sommet, brun autre part, et a une texture réticulée sous l'hymenium.",
-   "habitat": "Ce taxon se rencontre dans les pays suivantsUICN(ref) : Canada, États-Unis. Mycorhize avec pin de Douglas, colline et moyenne montagne, Californie.",
+   "habitat": "Ce taxon se rencontre dans les pays suivantsUICN (ref) : Canada, États-Unis. Mycorhize avec pin de Douglas, colline et moyenne montagne, Californie.",
    "edibility": "Excellent comestible."
-  },
-  "en": {
-   "intro": "Boletus fibrillosus, commonly known as the fib king, is a basidiomycete fungus of the genus Boletus. The holotype was collected in Mendocino County, California.Phylogenetic analysis has shown it to be a member of a clade (closely related group) with B. pinophilus, B. regineus, B. rex-veris, B. subcaerulescens, and Gastroboletus subalpinus.\nThe cap is up to 17 centimetres (6+1⁄2 in) wide and buff to brown to dark brown, with a wrinkled to finely fibrous texture. The tubes are yellow, while the flesh is white to buff and does not stain when cut. The stem is up to 16 cm long, yellowish at the top, brown otherwise, with a reticulate texture, and mycelium enshrouding the bottom.\nThe species has only been found in western North America. The fruiting bodies are found in mixed coastal forests in the fall, usually singly or in small groups. It is edible, but considered to have inferior taste to other edible boletes such as B. edulis, which it is often confused with."
   }
  },
  "photo": {
@@ -85,10 +71,6 @@
   "frenchWikipedia": {
    "title": "Boletus fibrillosus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=201051806"
-  },
-  "englishWikipedia": {
-   "title": "Boletus fibrillosus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1295995486"
   }
  },
  "quality": {

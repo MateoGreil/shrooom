@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Fr.) Fr.",
  "family": "Cortinariaceae",
  "name": {
-  "fr": "Cortinaire citron",
-  "en": "sunset webcap"
+  "fr": "Cortinaire citron"
  },
  "aliases": [
   "Agaricus limonius Fr.",
@@ -19,13 +18,20 @@
   "Aureonarius limonius (Fr.) Niskanen & Liimat."
  ],
  "edibility": {
-  "value": "poisonous",
+  "value": "deadly",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
+   },
+   {
+    "source": "fr.wikipedia:article",
+    "value": "deadly",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=238855678"
+    ]
    }
   ]
  },
@@ -58,13 +64,12 @@
  },
  "text": {
   "fr": {
-   "intro": "Cortinarius limonius, connu sous le nom vernaculaire de cortinaire citron est une espèce toxique de champignonsbasidiomycètes du genre Cortinarius dans la famille des cortinariacées.",
+   "intro": "Cortinarius limonius, connu sous le nom vernaculaire de cortinaire citron est une espèce toxique de champignons basidiomycètes du genre Cortinarius dans la famille des cortinariacées.",
    "description": "Le chapeau du sporophore mesure généralement entre 2 et 8 cm de diamètre. Il s'agit d'un champignon hygrophane; il présente ainsi une couleur orange, fauve voir brune lorsqu'il est humide et jaune lorsqu'il est sec. Il est de forme hémisphérique avant de passer de convexe à étalé.\nLe stipe, de forme cylindrique mesure en moyenne entre 2 et 8 cm de haut. Il présente de la cortine jaune orangée ainsi qu'une absence d'anneau.\nLes lames du cortinaire citron sont annexées au stipe. Elles sont subcloses et non marginées. Elles sont initialement jaune-orangé avant de prendre une couleur brun rouille avec l'âge.\nCe champignon présente une chair dense de couleur jaune pâle à légèrement orange, sans odeur distincte.\nIl fructifie entre septembre et octobre.",
    "habitat": "Le cortinaire citron est un champignon grégaire dont l'observation est plutôt rare. Il se développe sous les conifères, comme les sapins, les épinettes noires ou les épicéas et parfois sous quelques feuillus. On le retrouve également dans la mousse humide, la sphaignes ou les pessières à myrtilles. Ce champignon apprécie les sols acides.\nCortinarius limonius est présent dans l'Hémisphère Nord, plus précisément en Europe, ainsi qu'au Canada et aux États-Unis.\nLe cortinaire citron est classé comme étant une espèce presque menacée en Grande-Bretagne. Il est classé comme vulnérable en République Tchèque.",
    "edibility": "Ce champignon à la toxicité importante est considéré comme potentiellement mortel. La toxicité est variable selon les sujets et les situations, l'apparition de symptômes d'intoxication et le décès n'étant pas systématiques. Il est cependant impératif de s'abstenir de consommer le cortinaire citron, quelle que soit la situation.\nLes symptômes, que ce champignon provoque, occasionnent le syndrome orellanien. Ils débutent environ 24 heures après l'ingestion, et évoluent après une à trois semaines en une insuffisance rénale aiguë. Sans traitement, ce type d'intoxication peut occasionner la mort.",
    "lookalikes": "Cortinarius limonius peut être difficile à distinguer de Cortinarius rubellus, un champignon pouvant être mortel.\nIl est également similaire à Cortinarius neocallisteus. Ce dernier présente cependant un pied plus bulbeux et une abondance moindre de cortine."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/cortinarius-limonius.webp",
@@ -85,8 +90,7 @@
   "frenchWikipedia": {
    "title": "Cortinaire citron",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238855678"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

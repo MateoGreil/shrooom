@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Bon",
  "family": "Boletaceae",
  "name": {
-  "fr": "Cèpe de Bordeaux",
-  "en": "Cep"
+  "fr": "Cèpe de Bordeaux"
  },
  "aliases": [
   "Cèpe du Périgord",
@@ -81,7 +80,7 @@
   "Boletus edulis Bull."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -121,13 +120,12 @@
  },
  "text": {
   "fr": {
-   "intro": "Boletus edulisf. albus, auparavant Boletus persoonii, le Cèpe blanc, est la formealbinique entièrement blanche du Cèpe de Bordeaux (Boletus edulis) appartenant au genre Boletus dans la famille des Boletaceae. Érigée auparavant en tant qu'espèce indépendante, cette forme très rare se distingue du B. edulis type par son chapeau et son pied totalement blancs.",
+   "intro": "Boletus edulis f. albus, auparavant Boletus persoonii, le Cèpe blanc, est la forme albinique entièrement blanche du Cèpe de Bordeaux (Boletus edulis) appartenant au genre Boletus dans la famille des Boletaceae. Érigée auparavant en tant qu'espèce indépendante, cette forme très rare se distingue du B. edulis type par son chapeau et son pied totalement blancs.",
    "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de Boletus edulis f. albus, le Cèpe blanc, sont les suivantes :\nSon chapeau est blanc de neige à blanchâtre jusqu'à la fin ou devenant parfois plus ou moins beige ou avec quelques zones légèrement brunâtres (l'ensoleillement n'ayant que peu ou pas d'influence sur la teinte) ; revêtement piléique lisse, glabre, un peu visqueux par temps humide.\nL'hyménophore présente des pores et des tubes d'abord blancs.\nSon stipe est blanc, généralement orné par un fin réseau en relief, concolore, brunissant légèrement au toucher ou par vétusté.\nLa chair est blanche, immuable. Sa saveur et son odeur sont identiques au Cèpe de Bordeaux.\nSes spores mesurent 14,5 à 17,5 μm x 5 à 6,5 μm.",
    "habitat": "Le Cèpe blanc pousse sous feuillus et résineux. Il est très rare.",
    "edibility": "Étant de facto un Cèpe de Bordeaux, le Cèpe blanc est au même titre un bon comestible. Cependant, sa grande rareté devrait inciter à ne pas le consommer.",
    "lookalikes": "• Attention à ne pas le confondre avec un Cèpe parasité par Hypomyces chrysospermus, qui rend le sporophore blanc et surtout impropre à la consommation. Cependant, le sporophore infecté prend assez rapidement une silhouette déformée ou torturée, les taches blanches peuvent être localisées et H. chrysospermus devient jaune à maturité.\n• Le Cèpe d'été (Boletus reticulatus), possède lui aussi une très rare forme blanche, non décrite.\n• D'autres espèces de bolets entièrement blancs pourraient rappeler le Cèpe blanc, mais leur silhouette et d'autres caractéristiques sont souvent assez évidentes pour faire la différence, tels que Leccinum holopus, Leccinum cyaneobasileucum ou Suillus placidus."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/boletus-persoonii.webp",
@@ -148,8 +146,7 @@
   "frenchWikipedia": {
    "title": "Cèpe blanc",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=242024994"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

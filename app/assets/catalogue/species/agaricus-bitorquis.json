@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "(Quél.) Sacc.",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Psalliote des trottoirs",
-  "en": "Pavement Mushroom"
+  "fr": "Psalliote des trottoirs"
  },
  "aliases": [
   "Agaric des trottoirs",
-  "Agaricus bitorquis",
   "Agaricus bitorquis var. validus (F.H.Møller) Bon & Cappelli",
   "Agaricus campestris subsp. bitorquis (Quél.) Konrad & Maubl.",
   "Agaricus campestris subsp. edulis Vittad.",
@@ -41,39 +39,34 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "ee275d217aa44bb19b3570883ba4827aefb7d404",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1423834$1FB5B58D-2EAB-49BA-B537-C490FC46A59B",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1423834$F2CA2670-F623-4DB1-B668-B008A26117F9",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    5,
@@ -105,17 +98,10 @@
  },
  "text": {
   "fr": {
-   "intro": "L'agaric des trottoirs (Agaricus bitorquis) est une espèce de champignonsbasidiomycètes comestibles, de la famille des Agaricaceae.",
+   "intro": "L'agaric des trottoirs (Agaricus bitorquis) est une espèce de champignons basidiomycètes comestibles, de la famille des Agaricaceae.",
    "description": "Ce champignon est facile à reconnaître en raison de son anneau caractéristique et de son habitat bien particulier.\nL'anneau sur son pied est en effet à double bord: à la fois ascendant - comme une chaussette - et descendant - comme une jupe -, rappelant, chez l'adulte, la jante d'une roue de voiture.\nLa chair très ferme de cet agaric, qui parvient à percer les revêtements les plus résistants, n'est pas du goût de tout le monde.\nEn outre, elle tend à accumuler les polluants, plus abondants en ville et sur les bords de route qu'en rase campagne.",
    "habitat": "Ce champignon pousse sur les sols très durs et piétinés, aux abords des chemins, voire au milieu d'un trottoir ou d'une allée goudronnée dont il perce le bitume.\nOn le rencontre surtout en automne mais aussi lors de printemps pluvieux.\nDans son milieu typique, cette espèce a souvent des difficultés à soulever la terre ou à faire éclater le goudron qui la recouvre.",
    "lookalikes": "L'habitat de l'agaric des trottoirs limite beaucoup les risques de confusion.\nSeul l'agaric champêtre, ou rosé-des-près (Agaricus campestris), se trouve parfois sur la terre nue lui aussi.\nCependant, sa chair est beaucoup moins ferme, son anneau bien moins développé, et son pied en fuseau à la base."
-  },
-  "en": {
-   "intro": "Agaricus bitorquis, commonly known as torq, banded agaric, spring agaric, banded agaricus, urban agaricus, or pavement mushroom, is an edible white mushroom of the genus Agaricus, similar to the common button mushroom that is sold commercially.",
-   "description": "The cap is dry, smooth, and white (but stains yellowish in age), and measures 4 to 18 centimetres (1+1⁄2 to 7 in) in diameter, convex to flat, often with dirt on the cap. The gills are free, very narrow and close. They are a light pink color when young, becoming dark reddish-brown as the spores mature. The spore print is chocolate brown.\nThe stipe is 3–11 cm long, 1–4 cm thick, cylindrical to clavate (club-shaped), stout, white, smooth, with a membranous veil and thick white mycelial sheathing near the base. Distinctively it has both a thick upper ring which is shaped like a funnel and a thinner skirt-like lower ring, giving rise to the species name bitorquis. The flesh is solid and firm, with a mild odor.\nThe basidiospores are elliptical in shape, smooth, and with dimensions of 5–7 x 4–5.5 μm. Basidia are 20–25 x 6.5–8.5 μm, usually four-spored, but often with two-spored basidia present. Cystidia are present and numerous.",
-   "habitat": "Agaricus bitorquis may be found growing solitary or in small groups in gardens (noted as growing in a gregarious manner), and at roadsides, usually on the pavement, often where salt is applied to combat ice in winter. Pushing through asphalt and slabs, it is subterranean, and often matures underground. Occurs in throughout North America, Europe, and Asia, as well as in New Zealand, South Africa, and Australia.",
-   "edibility": "Agaricus bitorquis is a choice edible species, with a typical 'mushroomy' taste. Specimens collected in the wild may be gritty due to its often subterranean habitat. As with all specimens picked from the wild, care should be taken to consider the suitability of the collection site, as this species can bioaccumulate toxic heavy metals, especially lead, from polluted areas. Nutritional analysis has shown this species to contain 18 amino acids, including all of the essential ones.",
-   "lookalikes": "The species is often confused with the briny-smelling Agaricus bernardii. It also resembles Agaricus campestris somewhat, but that species only has a single fragile ring."
   }
  },
  "photo": {
@@ -137,10 +123,6 @@
   "frenchWikipedia": {
    "title": "Agaric des trottoirs",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=228096125"
-  },
-  "englishWikipedia": {
-   "title": "Agaricus bitorquis",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1383230938"
   }
  },
  "quality": {

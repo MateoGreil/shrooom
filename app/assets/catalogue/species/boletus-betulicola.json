@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Vassilkov) Pilát & Dermek",
  "family": "Boletaceae",
  "name": {
-  "fr": "Cèpe de Bordeaux",
-  "en": "Cep"
+  "fr": "Cèpe de Bordeaux"
  },
  "aliases": [
   "Cèpe du Périgord",
@@ -82,7 +81,7 @@
   "Boletus edulis Bull."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -122,17 +121,16 @@
  },
  "text": {
   "fr": {
-   "intro": "Boletus edulisf. betulicola, auparavant Boletus betulicola, le Cèpe des bouleaux, est la forme rarissime à chapeau gris-beige strictement liée aux bouleaux du Cèpe de Bordeaux (Boletus edulis) appartenant au genre Boletus dans la famille des Boletaceae. Érigée auparavant en tant qu'espèce indépendante, cette forme rarissime se distingue du B. edulis type par son chapeau gris à grisâtre beige, son réseau limité au haut du stipe et son association stricte aux bouleaux.",
+   "intro": "Boletus edulis f. betulicola, auparavant Boletus betulicola, le Cèpe des bouleaux, est la forme rarissime à chapeau gris-beige strictement liée aux bouleaux du Cèpe de Bordeaux (Boletus edulis) appartenant au genre Boletus dans la famille des Boletaceae. Érigée auparavant en tant qu'espèce indépendante, cette forme rarissime se distingue du B. edulis type par son chapeau gris à grisâtre beige, son réseau limité au haut du stipe et son association stricte aux bouleaux.",
    "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de Boletus edulis f. betulicola, le Cèpe des bouleaux, sont les suivantes :\nSon chapeau mesure de 10 à 15 cm de diamètre. Il est pâle, le plus souvent unicolore, blanc gris, café au lait, beige, ochracé terne, mais toujours unicolore; revêtement plutôt lisse.\nL'hyménophore présente des tubes et pores devenant jaunâtre sale, jaune verdâtre.\nSon stipe mesure de 5 à 12 cm de haut pour une épaisseur de 2 à 4 cm. Il est blanchâtre, orné d'un réseau peu développé souvent limité vers le haut.\nLa chair est blanche, immuable parfois avec un peu de rougeâtre vers les tubes sur le tard ou vers le haut du stipe. Sa saveur et son odeur sont identiques au Cèpe de Bordeaux.\nSes spores mesurent 13 à 16 μm x 4 à 5,5 μm.",
    "habitat": "Boletus edulis f. betulicola présente de fortes tendances montagnardes où il pousse de la fin de l'été au début de l'automne. Il est strictement inféodé aux bouleaux (Betula). Il est présent Russie asiatique et en Europe en Russie, dans les pays scandinaves et baltes et en Pologne. Rare en France, il a été récolté en Ille-et-Vilaine et dans le Morbihan.",
    "edibility": "Étant de facto un Cèpe de Bordeaux, le Cèpe des bouleaux est au même titre un bon comestible. Cependant, sa grande rareté devrait inciter à ne pas le consommer.",
    "lookalikes": "Ses teintes pourraient rappeler une autre forme du Cèpe de Bordeaux ; le Cèpe blanc (Boletus edulis var. albus). Néanmoins, le chapeau de Boletus edulis f. betulicola est plutôt beige grisâtre et non pas entièrement blanc.\nIl peut aussi rappeler Boletus reticulatus ou un Boletus edulis pâle."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/boletus-betulicola.webp",
-  "author": "alexntor. The original uploader was Alexntor at Russian Wikipedia",
+  "author": "Alexntor",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D1%8B%D0%B9_%D0%B3%D1%80%D0%B8%D0%B1_%D0%B1%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9.jpg",
@@ -149,8 +147,7 @@
   "frenchWikipedia": {
    "title": "Boletus edulis f. betulicola",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=239981473"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Maire) P.D.Orton",
  "family": "Hydnangiaceae",
  "name": {
-  "fr": "Laccaire bicolore",
-  "en": "Bicoloured Deceiver"
+  "fr": "Laccaire bicolore"
  },
  "aliases": [
   "Laccaria bicolor var. pseudobicolor (Bon) Pázmány",
@@ -15,31 +14,17 @@
   "Laccaria proxima var. bicolor (Maire) Kühner & Romagn."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    7,
@@ -69,14 +54,9 @@
  },
  "text": {
   "fr": {
-   "intro": "Le laccaire bicolore (Laccaria bicolor) est une espèce de champignonsbasidiomycètes de la famille des hydnangiacées.\nC'est un champignonectomycorhizien, vivant en symbiose avec la plupart des arbres de nos forêts (notamment le sapin de Douglas, première espèce de reboisement en France) ; le champignon assure l'essentiel de la nutrition minérale de l'arbre en lui fournissant de l’azote, l’arbre, lui, alimente le champignon en carbone.",
+   "intro": "Le laccaire bicolore (Laccaria bicolor) est une espèce de champignons basidiomycètes de la famille des hydnangiacées.\nC'est un champignon ectomycorhizien, vivant en symbiose avec la plupart des arbres de nos forêts (notamment le sapin de Douglas, première espèce de reboisement en France) ; le champignon assure l'essentiel de la nutrition minérale de l'arbre en lui fournissant de l’azote, l’arbre, lui, alimente le champignon en carbone.",
    "description": "Le chapeau de 3 à 7 cm, hémisphérique devient vite convexe puis étalé et mamelonné, à cuticule glabre ou finement duveteuse, à marge très ondulée et irrégulière en vieillissant, de couleur brun-rose à ocre.\nLes lames adnées à échancrées sont espacées, doublées de lamelles et de lamellules, de couleur lilas clair ou rose lilacin mais parfois plus foncées.\nPas d'anneau.\nLe pied est long, souvent flexueux ou tordu, de même couleur ou un peu plus foncé que le chapeau, de couleur lilas à violet à la base.\nL'odeur est faiblement fruitée.\nPériode de cueillette : à partir de la fin du printemps et jusqu'à la fin de l'automne.\nBiotopes : lisières, clairières et bords des chemins des bois de conifères mais aussi des bois de feuillus, bois de feuillus où il apprécie la présence des chênes et des hêtres.\nCe champignon se développe le plus souvent en groupes de quelques individus disséminés. Quoique moins apprécié que son cousin, le « laqué », il est parfaitement comestible.",
    "lookalikes": "On peut le confondre avec le laccaire laqué (Laccaria laccata) et le laccaire farineux ou encore avec Laccaria laccata var.pseudobicolor dont la base du pied n'est pas violette."
-  },
-  "en": {
-   "intro": "Laccaria bicolor is a small tan-colored mushroom with lilac gills. It is edible but not choice, and grows in mixed birch and pine woods. It is found in the temperate zones of the globe, in late summer and autumn.L. bicolor is an ectomycorrhizal fungus used as a soil inoculant in agriculture and horticulture.",
-   "description": "The cap is 2–4.5 cm (0.8–1.8 in) across, convex to flat, and with a central navel. It is often incurved at the margin, and is various shades of ochraceous-buff, and tan, depending on moisture content. Young specimens are quite vividly colored, but more often are found duller in appearance. The fibrillose stipe is the same color, and with a distinct lilac down towards the base. The flesh is whitish, tinged with pink, or ochraceous, and has no apparent distinctive smell, or taste. The gills are pale lilac at first, fading paler. The spores are white.",
-   "habitat": "This species is mycorrhizal with a range of trees, and is found throughout the temperate zones of the world, in summer and autumn. This includes temperate and boreal forests of North America and probably Northern Europe. It seems to prefer birch and pine woods."
   }
  },
  "photo": {
@@ -98,10 +78,6 @@
   "frenchWikipedia": {
    "title": "Laccaria bicolor",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241800746"
-  },
-  "englishWikipedia": {
-   "title": "Laccaria bicolor",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389814047"
   }
  },
  "quality": {

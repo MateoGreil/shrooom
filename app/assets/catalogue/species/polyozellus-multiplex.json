@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Underw.) Murrill",
  "family": "Thelephoraceae",
  "name": {
-  "fr": "Chanterelle bleue",
-  "en": "blue chanterelle"
+  "fr": "Chanterelle bleue"
  },
  "aliases": [
   "Cantharellus multiplex Underw.",
@@ -13,31 +12,17 @@
   "Thelephora multiplex (Underw.) Kawam."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    5,
@@ -68,13 +53,8 @@
  },
  "text": {
   "fr": {
-   "intro": "Polyozellus multiplex, en français la Chanterelle bleue, est un champignonbasidiomycète de la famille des Thelephoraceae. C'est la seule espèce du genremonotypiquePolyozellus.\nLe chapeau de cette espèce ressemble à des entonnoirs ou des éventails de couleur bleue, violette, noirâtre avec des rides sur la face inférieure qui descendent jusqu'au pied.\nPolyozellus a eu une histoire mouvementée taxonomique et a été reclassé à plusieurs reprises à la fois au niveau de la famille et du genre.\nOn le trouve en Amérique du Nord, en Asie de l'Est et en Europe dans le Jura Franco-Suisse le plus souvent sur le sol dans les forêts de conifères, généralement sous les épicéas et les sapins. C'est une espèce comestible, qui est récoltée à des fins commerciales. Polyozellus multiplex contient un composé bioactif la polyozelline qui aurait différentes propriétés physiologiques et médicamenteuses, notamment sur le cancer de l'estomac.",
+   "intro": "Polyozellus multiplex, en français la Chanterelle bleue, est un champignon basidiomycète de la famille des Thelephoraceae. C'est la seule espèce du genre monotypique Polyozellus.\nLe chapeau de cette espèce ressemble à des entonnoirs ou des éventails de couleur bleue, violette, noirâtre avec des rides sur la face inférieure qui descendent jusqu'au pied.\nPolyozellus a eu une histoire mouvementée taxonomique et a été reclassé à plusieurs reprises à la fois au niveau de la famille et du genre.\nOn le trouve en Amérique du Nord, en Asie de l'Est et en Europe dans le Jura Franco-Suisse le plus souvent sur le sol dans les forêts de conifères, généralement sous les épicéas et les sapins. C'est une espèce comestible, qui est récoltée à des fins commerciales. Polyozellus multiplex contient un composé bioactif la polyozelline qui aurait différentes propriétés physiologiques et médicamenteuses, notamment sur le cancer de l'estomac.",
    "description": "Polyozellus multiplex fait partie du groupe de champignons connus sous le nom de champignons cantharelloïdes (qui comprend les genres Cantharellus, Craterellus, Gomphus et Polyozellus) en raison des similitudes des structures de l'appareil de fructification et de la morphologie de la région productrice de spores (Hyménophore) sur la face inférieure du chapeau. [14] Polyozellus multiplex pousse en paquets sur le sol, souvent en grand nombre pouvant former un cercle qui peut atteindre jusqu'à 1 mètre de diamètre), [5] [8], mais qui n'en font généralement qu'autour de 30 centimètres [19].\nLes chapeaux atteignent de 3 à 5 cm de diamètre et presque autant de haut, sont bleu violet à noir, avec des bords qui sont d'abord blanchâtres, et une surface pruinée due à l'accumulation des spores pulvérulentes blanches. [1] La surface supérieure peut être partagée en ce qui semble être plusieurs zones concentriques de texture causées par des zones de poils fins et les bords du chapeau, qui ont eux aussi une couche de poils très fins, sont lobés et ondulés. La face inférieure porte l'hyménium, le tissu où se forment les spores, qui a généralement des rides ou des veines peu profondes qui ont à peu près la même couleur ou sont plus pâles que la surface supérieure. [20] Certaines variations de couleur ont été observées en fonction du point de collecte. Par exemple, les spécimens trouvés en Alaska sont plus souvent de couleur noire avec un dessous gris foncé [18].\nLes sporophores peuvent atteindre jusqu'à 15 cm de hauteur (avec le pied) et 10 cm de diamètre. Le pied est violet foncé à noir avec une surface lisse et sèche. Les pieds sont souvent soudés à la base. Ils mesurent généralement de 1,5 à 2 cm de diamètre et atteignent jusqu'à 5 cm de longueur. La chair est violet foncé, souple mais se brise aisément. La sporée est blanche [21].\nLes spores sont de forme sensiblement sphériques à largement elliptiques. Elles sont couvertes de petites excroissances ressemblant à des verrues et mesurent de 6 à 8,5 µm sur 5,5 à 8 µm [21]. Vues au microscope, elles sont hyalines, translucides ou incolores. Des tests chimiques peuvent également être utilisés pour distinguer les spores : en présence d'hydroxyde de potassium (KOH), les spores deviennent légèrement vertes; les spores ne sont pas amyloïdes, ce qui signifie qu'elles ne fixent pas l'iode lorsqu'elles sont traités par le réactif de Melzer; les spores sont acyanophiles, ce qui signifie qu'elles n'absorbent pas facilement le bleu de méthylène. Les cystides qui constituent l'hyménium sont filamenteuses et mesurent 3-4 µm de large sur 28 à 40 µm de long. Le revêtement extérieur du chapeau -la cuticule ou pileipellis- est formé d'hyphes entrelacés, et des taches vert-olive en KOH. Des anses d'anastomose sont présentes, mais pas à toutes les partitions de cellules. [22] Les basides, les cellules porteuses de spores, font de 5 à 6 µm sur 32 à 38 µm et ont quatre spores [8]."
-  },
-  "en": {
-   "intro": "Polyozellus is a fungal genus in the family Thelephoraceae, a grouping of mushrooms known collectively as the leathery earthfans. Previously considered a monotypic genus, it now contains the Polyozellus multiplexspecies complex. The genus name is derived from the Greekpoly meaning many, and oz, meaning branch. It is commonly known as the blue chanterelle, the clustered blue chanterelle, bluefan, or, in Alaska, the black chanterelle. The distinctive fruit body of this species comprises blue- to purple-colored clusters of vase- or spoon-shaped caps with veiny wrinkles on the undersurface that run down the length of the stem.\nPolyozellus has had a varied taxonomic history and has been reclassified several times at both the family and genus level. The range of Polyozellus includes North America and eastern Asia, where it grows on the ground of coniferous forests, usually under spruce and fir trees. It contains edible species, and has been harvested for commercial purposes.",
-   "description": "Species in the genus have spathulate to funnel-shaped fruit body, with a ridged underside. They overlap in colour and range from brown to blue, purple or black, depending on species and stage of maturity. The pilei of young specimens are woolly or hirsute on top but become smooth with age, while the hymenium has a consistently matte appearance. Their consistency is soft and brittle. Microscopically all Polyozellus species are similar and share the features of hyaline, inamyloidspores covered in irregular lobes or nodules and clampedhyphae.",
-   "habitat": "Polyozellus grows in coniferous woods under spruce and fir, and more frequently at higher elevations. It is most often encountered in summer and fall.\nThis genus is northern and alpine in distribution, and rarely encountered. Collections have been made in the United States (including Maine, Oregon, Colorado, New Mexico, and Alaska), Canada (Quebec and British Columbia), China, Japan, and Korea. The disjunct distribution of the genus in North America and East Asia has been noted to occur in a number of other fungal species as well. In the American Pacific Northwest, the genus is found in September and October. It is also found in the Queen Charlotte Islands (off the northern Pacific coast of Canada), where it is commercially harvested."
   }
  },
  "photo": {
@@ -96,10 +76,6 @@
   "frenchWikipedia": {
    "title": "Chanterelle bleue",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=221569207"
-  },
-  "englishWikipedia": {
-   "title": "Polyozellus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1364422871"
   }
  },
  "quality": {

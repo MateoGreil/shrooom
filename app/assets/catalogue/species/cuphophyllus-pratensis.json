@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Pers.) Bon",
  "family": "Hygrophoraceae",
  "name": {
-  "fr": "Hygrophore des prés",
-  "en": "Meadow Waxcap"
+  "fr": "Hygrophore des prés"
  },
  "aliases": [
   "? pratensis Schaeff.",
@@ -86,35 +85,24 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q934772$da772b15-4561-be6c-e16f-36b3721fd38d",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -143,17 +131,10 @@
  },
  "text": {
   "fr": {
-   "intro": "L'hygrophore des prés (Hygrocybe pratensis ou Cuphophyllus pratensis) est une espèce de champignonsbasidiomycètes de la famille des Hygrophoraceae. Il a la silhouette typique des hygrophores, avec des lames épaisses, très espacées et à consistance cireuse. C'est un bon comestible facile à reconnaître avec son chapeau abricot et son pied clair. Il affectionne les milieux herbeux, surtout en altitude, mais se raréfie en raison de l'utilisation des sols par l'humain.",
+   "intro": "L'hygrophore des prés (Hygrocybe pratensis ou Cuphophyllus pratensis) est une espèce de champignons basidiomycètes de la famille des Hygrophoraceae. Il a la silhouette typique des hygrophores, avec des lames épaisses, très espacées et à consistance cireuse. C'est un bon comestible facile à reconnaître avec son chapeau abricot et son pied clair. Il affectionne les milieux herbeux, surtout en altitude, mais se raréfie en raison de l'utilisation des sols par l'humain.",
    "description": "C'est un champignon de taille petite à moyenne, avec un chapeau conique qui est obtus chez les spécimens jeunes, puis s'étale en conservant un mamelon net. Il est sec ou à peine un peu gras au toucher et hygrophane, de couleur abricot ou orange saumon. La marge, très fine et denticulée, devient souvent onduleuse et relevée avec l'âge. Les lames, épaisses, larges et nettement espacées, sont arquées et décurrentes. Elles sont cireuses, crème orangé, concolores au chapeau ou plus pâles. Des lamelles et des lamellules, de même couleur, sont visibles dans les intervalles. Le stipe est épais et aminci vers la base (qui est souvent courbée), et mesure entre 3 et 6 cm de long. Il est lisse à fibrilleux, cassant, de teinte un peu plus claire que le chapeau. La chair est orangé pâle dans le chapeau et blanche dans le pied. Elle a une saveur douce et une odeur faible.\nL'hygrophore des bois (Hygrophorus nemoreus) ressemble un peu à celui des prés. Mais comme son nom l'indique, il pousse surtout dans les bois. De plus, son chapeau est fibrilleux et il a une odeur de farine assez nette.",
    "habitat": "Comme son nom l'indique, l'hygrophore des prés pousse dans l'herbe des prairies et des pâturages, parfois dans les dunes fixées et même dans les bois clairs. Il est plus fréquent en montagne et dans les alpages, au dessus de 500 m d'altitude. On le trouve dans toute la zone tempérée de l'hémisphère nord. Le champignon ne supporte pas les sols enrichis en composés azotés (engrais) et, de ce fait, il est devenu très rare dans certaines régions d'Europe.",
    "edibility": "La chair douce et délicatement parfumée du champignon et son absence de viscosité en font un comestible très apprécié. La plupart des auteurs le présente comme le meilleur des hygrophores, mais il est devenu si rare que sa cueillette devrait être évitée."
-  },
-  "en": {
-   "intro": "Cuphophyllus pratensis is a species of agaric (gilled mushroom) in the familyHygrophoraceae. It has been given the recommended English name of meadow waxcap in the UK and in North America has variously been called the meadow waxy cap,salmon waxy cap, and butter meadowcap.\nThe species has a widespread, mainly temperate distribution, occurring in grassland in Europe and in woodland elsewhere. The basidiocarps (fruit bodies) are edible and are occasionally collected and sold commercially.",
-   "description": "The basidiocarps are agaricoid. The cap is convex at first, becoming flat, umbonate, or slightly depressed when expanded, up to 6 centimetres (2+1⁄4 in) across. The cap surface is smooth and dry, pale salmon to orange-buff. The lamellae (gills) are waxy, pale, and decurrent (widely attached to and running down the stipe). The stipe (stem) is up to 7 cm (2+3⁄4 in) long, smooth, cylindrical or tapering to the base, and creamy in colour. The flesh is whitish with a mild smell and taste (sometimes unpleasant). The spore print is white, the spores (under a microscope) smooth, inamyloid, ellipsoid, about 5.5 to 6.5 by 4.0 to 5.0 μm.",
-   "habitat": "The meadow waxcap has a widespread distribution, mainly occurring in temperate zones. It has been recorded in Europe, North Africa, North and South America, northern Asia, Australia, and New Zealand. Like other waxcaps, it grows in old, unimproved, short-sward grassland (pastures and lawns) in Europe, but in woodland elsewhere. Recent research suggests waxcaps are neither mycorrhizal nor saprotrophic but may be associated with mosses.",
-   "edibility": "The fruit bodies are edible and in some countries are seasonally collected for commercial sale in local markets.",
-   "lookalikes": "Cuphophyllus berkeleyi is very similar, but fruit bodies are white (sometimes being considered a variety of C. pratensis). The placeholder species C. graveolens is similar, as is C. colemannianus.Hygrophorus nemoreus is an ectomycorrhizal species, growing in woodland with oaks, and has a distinctly mealy smell. There is also H. pudorinus."
   }
  },
  "photo": {
@@ -175,10 +156,6 @@
   "frenchWikipedia": {
    "title": "Hygrophore des prés",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=227361605"
-  },
-  "englishWikipedia": {
-   "title": "Cuphophyllus pratensis",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1382161401"
   }
  },
  "quality": {

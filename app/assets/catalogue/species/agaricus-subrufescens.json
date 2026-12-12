@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Peck",
  "family": "Agaricaceae",
  "name": {
-  "fr": null,
-  "en": "Almond Mushroom"
+  "fr": null
  },
  "aliases": [
   "Agaricus brasiliensis Wasser, Didukh, de Amazonas & Stamets",
@@ -17,34 +16,17 @@
   "Psalliota subrufescens (Kuntze) Kauffman"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "caution",
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -79,24 +61,17 @@
   "fr": {
    "intro": "Agaricus subrufescens est une espèce de champignons (Fungi) basidiomycètes de la famille des Agaricaceae et du genre Agaricus. Surnommé Agaric Royal, Royal Sun Agaricus en anglais, Jisongrong en Chinois ou Himematsutake en Japonais (pour princesse Matsutake), il s'agit d'un champignon comestible à la saveur douce et au goût d'amande. Il est également connu pour être un champignon médicinal, des études et recherches semblant indiquer qu'il contiendrait des substances stimulant le système immunitaire. Originaire du Brésil et d'Amérique du Nord, cet Agaric fait l'objet de culture intensive.",
    "description": "Le chapeau d'A. subrufescens est initialement hémisphérique, devenant peu à peu convexe, avec un diamètre de 5 à 18 cm. Il est couvert de fibres ressemblant à des fil de soie, bien qu'en devenant mature il développe quelques écailles. Sa couleur varie du blanc au grisâtre voir au rouge-brun terne, sa marge se fendant de façon typique avec l'âge. Sa chair est blanche et a le goût de noix verte, avec une odeur d'amande. Ses lamelles libres sont nombreuses, serrées et fines. D'abord de couleurs blanchâtres, elles acquièrent une couleur plus rose pour finalement devenir marron-noir quand les spores se développent. Les spores sont en ellipsoïdes, minces, avec des teintes noires marron-violet vues au microscope, leur taille variant de 6 à 7,5 µm de long pour 4 à 5 µm de large. Le stipe, de caractère bulbeux à la base, mesure de 6 à 15 cm de haut et de 1 à 1,5 cm de large. Plein au début, il devient creux avec l'âge, sa cuticule étant cotonneuse voire squamuleuse près de la base. L'anneau est large avec une double lame, légèrement courbé près du pied, devenant plus fin et grisâtre en s'éloignant ; il est couvert par quelques écailles cotonneuses dans sa partie basse.",
-   "habitat": "Agaricus subrufescens peut pousser seul, le plus souvent en petit groupe de quelques individus sur des sols riches parfois mêmes proche des habitations. Originairement décrit depuis le Nord-Est américain et au Canada, il a été trouvé poussant en Californie, Hawaï, en Grande-Bretagne, aux Pays-Bas, Taïwan, aux Philippines et au Brésil.\nA.subrefecens était assez largement cultivé au début du XX siècle dans le nord-est des États-Unis, mais il céda sa place au profit d'A. bisporus (le Champignon de Paris) qui conquit la plupart des producteurs. Connu pour ses propriétés médicinales, il est cultivé à grande échelle depuis les années 1960 au Japon. D'autre pays emboîtèrent le pas comme les États-Unis, les Pays-Bas et surtout le Brésil qui commença la culture en masse au début des années 1990. La production d'A. subrefescens, peu connue en France, pourrait s'y développer en complément de la culture des champignons de Paris. Se cultivant sur des composts déjà existant pour A. bisporus et supportant une température plus élevée, il pourrait servir de complément estival aux producteurs.",
+   "habitat": "A.subrefecens était assez largement cultivé au début du XX siècle dans le nord-est des États-Unis, mais il céda sa place au profit d'A. bisporus (le Champignon de Paris) qui conquit la plupart des producteurs. Connu pour ses propriétés médicinales, il est cultivé à grande échelle depuis les années 1960 au Japon. D'autre pays emboîtèrent le pas comme les États-Unis, les Pays-Bas et surtout le Brésil qui commença la culture en masse au début des années 1990. La production d'A. subrefescens, peu connue en France, pourrait s'y développer en complément de la culture des champignons de Paris. Se cultivant sur des composts déjà existant pour A. bisporus et supportant une température plus élevée, il pourrait servir de complément estival aux producteurs.",
    "edibility": "Agaricus subrufescens est un bon comestible, avec une saveur douce et un goût d'amande. L'odeur d'amande qu'il dégage est principalement due à la présence de benzaldéhyde, d'alcool benzylique, de benzonitrile, et de benzoate de méthyle.\nAgaricus subrufescens contient des taux élevés de bêta-glucane, composé connu pour stimuler le système immunitaire. Ce champignon est utilisé en oncologie, au Japon et au Brésil. Outre la présence de bêta-glucane, l'effet du champignon sur le système immunitaire semble être dû à la présence combinée d'autres polysaccharides comme les alpha glucanes .\nAu Japon, Agaricus subrufescens est vendu sous les marques King Agaricus 100, Sen-Sei-Ro Gold, and ABMK, avec une estimation d'environ 500 000 utilisateurs. Il est aussi connu pour être l'un des compléments et l'une des solutions alternatives des plus utilisées par les patients atteint de cancer.\nBien que Agaricus subrufescens soit cultivé aux États-Unis, la majeure partie des importations viennent du Brésil et de la Chine. La variabilité de la qualité des A. subrufescens cultivés peut affecter la capacité du champignon à agir sur les cellules du système immunitaire.\nEn 2008, Watanabe et al. ont publié un rapport dans le Biological and Pharmaceutical Bulletin sur un nouvel hybride de A. subrufescens appelé Basidiomycetes-X (BDM-X) et une souche américaine. Ce nouvel hybride de A. subrufescens fut croisé ou hybridé avec un autre champignon médicinal, donnant un autre hybride pouvant posséder de 10 à 3 000 fois le potentiel du champignon classique."
-  },
-  "en": {
-   "intro": "Agaricus subrufescens (syn.Agaricus blazei, A. brasiliensis or A. rufotegulis) is a species of fungus, commonly known as the almond mushroom. It is edible for most people, with a somewhat sweet taste and a fragrance of almonds.",
-   "description": "The cap is initially hemispherical, later becoming convex, with a diameter of 5 to 25 centimetres (2 to 10 inches). The color of the cap may range from white to grayish or dull reddish brown; it stains yellow in KOH. Its surface is covered with silk-like fibers, although in maturity it develops small scales (squamulose). The cap margin typically splits with age. The flesh is white, and has the taste of \"green nuts\", with the odor of almonds. The gills are not attached to the stalk (free), narrow, and crowded closely together. They start out whitish in color, then later pinkish, and finally black-brown as the spores mature. The spore print is brown. The spores are ellipsoid, smooth, dark purplish-brown when viewed microscopically, with dimensions of 5.5–7 by 4–5 μm.\nThe stipe is 6 to 15 cm (2+1⁄2 to 6 in) long and 1 to 4 cm (1⁄2 to 1+1⁄2 in) thick, and sometimes bulbous at the base. Initially solid, the stipe becomes hollow with age; it is cottony (floccose) to scaly toward the base. The annulus is abundant and double-layered; it is bent downward toward the stem, smooth and whitish on the upper side, and covered with cottony scales on the lower side.\nA type of ergostane-type compounds called blazeispirols have been isolated from A. subrufescens.",
-   "habitat": "A. subrufescens forms fruit bodies singly or in clusters in leaf litter in rich soil, often in domestic habitats. Originally described from the northeastern U.S. and Canada, it has been found growing in California, Hawaii, Great Britain, the Netherlands, Taiwan, Japan, Philippines, Iran, Australia, Brazil, and Uruguay.",
-   "edibility": "Preliminary research indicates Agaricus subrufescens may have toxic effects on liver function marked by increased serum level of liver enzymes, especially in people with ovarian cancer, and may cause allergic reactions.\nContrary to concerns about possible hepatotoxicity, multiple peer-reviewed studies suggest that A. subrufescens (A. blazei Murill) exhibits hepatoprotective effects rather than toxicity in both human and animal models.\n• Clinical Study in Hepatitis B Patients: A 12-month open-label clinical study observed that 1,500 mg/day of A. blazei extract significantly reduced serum liver enzyme levels (ALT and AST) in chronic hepatitis B patients, indicating improved liver function without any adverse effects. No liver toxicity or renal abnormalities were reported in the patients throughout the study period.\n• Animal Studies on Alcohol and CCl4-Induced Liver Injury: Experimental models in rats demonstrated that ABM extract has protective and antioxidant effects against liver injury caused by alcohol and carbon tetrachloride (CCl4). These studies reported normalization of liver enzymes, increased antioxidant levels (GSH, vitamins C and E), and reduced lipid peroxidation, without evidence of liver toxicity.",
-   "lookalikes": "It resembles some related species, including A. hondensis."
   }
  },
  "photo": {
   "file": "photos/agaricus-subrufescens.webp",
-  "author": "Unknown author",
+  "author": "Heather Hallen-Adams",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Agaricus_subrufescens.jpg",
-  "selectedBy": "wikidata:P18",
+  "source": "https://commons.wikimedia.org/wiki/File:Agaricus_subrufescens_annulus.jpg",
+  "selectedBy": "commons:category",
   "modified": true
  },
  "taxon": {
@@ -109,10 +84,6 @@
   "frenchWikipedia": {
    "title": "Agaricus subrufescens",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=224967422"
-  },
-  "englishWikipedia": {
-   "title": "Agaricus subrufescens",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387996626"
   }
  },
  "quality": {

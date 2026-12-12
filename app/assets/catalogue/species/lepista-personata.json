@@ -4,14 +4,12 @@
  "scientificNameAuthorship": "(Fr.) Cooke",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Pied-violet",
-  "en": "Field Blewit"
+  "fr": "Pied-violet"
  },
  "aliases": [
   "Tricholome sinistre",
   "Tricholome des Oies",
   "Pied violet",
-  "Lepista personata",
   "Agaricus anserinus (Fr.) Eeden",
   "Agaricus personatus Fr.",
   "Agaricus personatus subsp. saevus Fr.",
@@ -41,31 +39,24 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q25379773$1CCC6711-4980-4EAF-9A4D-FD2642823A7C",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -95,17 +86,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Le pied-violet (Lepista personata, syn.Lepista saeva), est une espèce de champignonsbasidiomycètes de la famille des Tricholomataceae.\nLe champignons doit son nom à la coloration violet vif de son pied lorsqu'il est jeune, qui se décolore avec l'âge et lui fait alors mériter son autre qualificatif de tricholome sinistre. C'est un champignon assez répandu en Europe, qui pousse dans l'herbe et forme souvent des ronds de sorcières. Il est tout aussi comestible, voire meilleur, que le pied-bleu auquel il ressemble, mais n'est pas cultivé.",
+   "intro": "Le pied-violet (Lepista personata, syn. Lepista saeva), est une espèce de champignons basidiomycètes de la famille des Tricholomataceae.\nLe champignons doit son nom à la coloration violet vif de son pied lorsqu'il est jeune, qui se décolore avec l'âge et lui fait alors mériter son autre qualificatif de tricholome sinistre. C'est un champignon assez répandu en Europe, qui pousse dans l'herbe et forme souvent des ronds de sorcières. Il est tout aussi comestible, voire meilleur, que le pied-bleu auquel il ressemble, mais n'est pas cultivé.",
    "description": "Le chapeau est charnu, à l'aspect massif et peut atteindre 15 cm de diamètre. Il est d'abord globuleux, puis convexe et aplati. Sa surface est lisse et matte, de couleur beige ou café au lait, devenant gris-brun terne avec l'âge. Sa marge est délicatement ourlée et devient sinueuse sur le tard en se déroulant. Les lames sont minces, serrées et émarginées, plus pâles que le chapeau. Le stipe, épais et trapu, finement strié et pelucheux, est améthyste chez le champignon jeune, mais prend une teinte grisâtre en vieillissant. La chair est épaisse et blanchâtre ; elle a une saveur douce et une odeur fruitée à composante farineuse, qui devient désagréable avec l'âge. La sporée est rose pâle.\nLe pied-violet est facile à reconnaître lorsque son pied est coloré de violet vif. Lorsqu'il se décolore, on peut le confondre avec d'autres espèces. Le pied-bleu (Lepista nuda) est assez semblable, mais son chapeau et ses lames sont bleus. Les deux champignons présentent également des similitudes avec la lépiste blanchâtre (Lepista glaucocana), qui est plus pâle et dégage une odeur mentholée, et la lépiste sordide (Lepista sordida), dont le chapeau est nettement plus mince et laisse passer la lumière.\nOn peut également les confondre avec certains cortinaires violets, comme Cortinarius violaceus ou Cortinarius purpurascens, mais ces derniers ont une cortine et leurs sporées sont de couleur rouille. Tous ces champignons sont par ailleurs comestibles.",
    "habitat": "Le pied-violet pousse sur sol calcaire dans l'herbe des prés, des pâturages et des parcs, parfois en rond de sorcières. C'est un champignon d'arrière-saison, comme de nombreux tricholomes, que l'on rencontre de septembre à décembre.\nIl est très commun par endroit, largement distribué dans toute l'Europe. On l'aurait aussi signalé en Californie.",
    "edibility": "Le pied-violet est un bon comestible, parfois jugé supérieur au pied-bleu car plus charnu. Il a aussi l'avantage d'apparaître à une saison où il n'y a pas d'autres champignons de valeur. Sa chair est ferme et parfumée, et il peut être préparé seul, en fricassée, ou en accompagnement des viandes blanches et rouges."
-  },
-  "en": {
-   "intro": "Collybia personata (also recognised as Lepista personata, Lepista saeva, Clitocybe saeva and Tricholoma personatum, and commonly known as the field blewit and blue-leg) is a species of edible fungus commonly found growing in grassy areas across Europe.",
-   "description": "The fruiting body of the mushroom resembles an agaric. The cap is at first hemispherical or convex, becoming flat to slightly concave with maturity, up to 12 centimetres (4+3⁄4 in) in diameter. The cap cuticle is colored cream to light brown with a smooth texture to the touch and is often seen glistening when fresh. Along the periphery, the cap ends in a thick incurved margin which may unfold as the mushroom expands. The white to pallid flesh is thick, firm and delicate upon slicing. The underside of the cap bears crowded pinkish, cream to light brown gills, which are free or emarginate in relation to the stem.\nThe stem is cylindrical with a bulbous, or sometimes tapering base, and does not bear a ring. The stem is covered by a striking lavender or lilac-coloured fibrous skin which fades in older individuals, and has a thick, firm flesh concolorous with that of the cap. It is up to 3–7 cm (1+1⁄4–2+3⁄4 in) tall and 1–3 cm (1⁄2–1+1⁄4 in) in diameter.\nUnder a light microscope, the spores are seen hyaline to pink, ellipsoid in shape, and with fine warts. The spore dimensions are 6–8 by 4–5 μm. The species produces a pale pink spore print.",
-   "habitat": "Collybia personata is found fruiting in open grasslands, parks, pastures, forest clearings, and in the vicinity of forest edges, unlike C. nuda which is commonly found in woodland. Collybia personata fruits gregariously, forming distinctive fairy rings. It is widespread in Europe, where its fruiting season extends from summer to the beginning of winter. In the United Kingdom, the season extends from September through to December.",
-   "edibility": "Field blewits are edible.\nBlewits can be eaten as a cream sauce or sautéed in butter; they can also be cooked like tripe or as an omelette filling.\nField blewits are often infested with fly larvae and do not store very well; they should therefore be used soon after picking. They are also very porous, so they are best picked on a dry day.",
-   "lookalikes": "it is morphologically similar to C. nuda (wood blewit).\nIt also resembles Clitocybe tarda, which may be the identity of alleged California specimens."
   }
  },
  "photo": {
@@ -127,10 +111,6 @@
   "frenchWikipedia": {
    "title": "Pied violet",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=227303825"
-  },
-  "englishWikipedia": {
-   "title": "Collybia personata",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1346132510"
   }
  },
  "quality": {

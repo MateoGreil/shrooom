@@ -4,12 +4,11 @@
  "scientificNameAuthorship": "Ducousso & Eyssart.",
  "family": "Hydnaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -24,8 +23,7 @@
  "text": {
   "fr": {
    "intro": "Cantharellus garnierii est une espèce de Chanterelle du genre Cantharellus provenant des maquis miniers nickélifères de Nouvelle-Calédonie.\nC’est un champignon comestible."
-  },
-  "en": {}
+  }
  },
  "photo": null,
  "taxon": {
@@ -38,8 +36,7 @@
   "frenchWikipedia": {
    "title": "Cantharellus garnierii",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=207935143"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": [

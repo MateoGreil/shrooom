@@ -4,21 +4,16 @@
  "scientificNameAuthorship": "Hongo",
  "family": "Tricholomataceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
     "value": "edible"
    }
   ]
@@ -27,11 +22,8 @@
  "season": null,
  "text": {
   "fr": {
-   "intro": "Le baka-matsutaké (transcription intégrale du nom japonais, composé de Baka 馬鹿, バカ, littér. « qui ne distingue pas un cheval d'un cerf » = idiot, stupide), et matsu-take(マツタケ, 松茸) = Champignon du pin) est un champignonagaricomycète (ハラタケ目) de la famille des Tricholomatacées (目キシメジ科), décrit du Japon par le mycologue japonais Tsuguo Hongo en 1974, sous le nom latin de Tricholoma bakamatsutake. Le nom spécifique signifie « Matsutaké trompeur » ou « faux matsutaké », son odeur forte mais différente lui ôtant beaucoup de sa valeur marchande.\nIl a ensuite été signalé en Nouvelle-Guinée et en Chine. Il est sans doute très proche du légendaire Matsutaké, (Tricholoma matsutake), auquel il ressemble mais il vient principalement dans les forêts de Fagaceae (hêtres et chênes) plutôt que dans les pinèdes.",
+   "intro": "Le baka-matsutaké (transcription intégrale du nom japonais, composé de Baka 馬鹿, バカ, littér. « qui ne distingue pas un cheval d'un cerf » = idiot, stupide), et matsu-take () = Champignon du pin) est un champignon agaricomycète (ハラタケ目) de la famille des Tricholomatacées (目キシメジ科), décrit du Japon par le mycologue japonais Tsuguo Hongo en 1974, sous le nom latin de Tricholoma bakamatsutake. Le nom spécifique signifie « Matsutaké trompeur » ou « faux matsutaké », son odeur forte mais différente lui ôtant beaucoup de sa valeur marchande.\nIl a ensuite été signalé en Nouvelle-Guinée et en Chine. Il est sans doute très proche du légendaire Matsutaké, (Tricholoma matsutake), auquel il ressemble mais il vient principalement dans les forêts de Fagaceae (hêtres et chênes) plutôt que dans les pinèdes.",
    "description": "Chapeau 4-10 cm, hémisphérique à convexe, avant de s'étaler et largement ombonné, surface non visqueuse, brun châtain au centre, plus pâle (vers “cream-buff\") vers la marge, revêtement piléique apprimé-fibrilleux, souvent rompu en écailles peu distinctes, surtout vers le centre; marge blanchâtre, cotoneuse, incurvée dans la jeunesse.\nChair épaisse au disque, devenant brusquement mince vers la marge, ferme, blanche ; saveur douce, odeur agréable, très forte (plus forte que celle du T. matsutake).\nLamelles adnées, puis libres, crémeuses, souvent tachées de brun rougeâtre, 5-8 mm larges, serrées, souvent fourchues.\nStipe 6-10 cm de longueur, 12-16 mm d'épaisseur,"
-  },
-  "en": {
-   "intro": "Tricholoma bakamatsutake or 'bakamatsutake (literally \"fool's matsutake\") is a mushroom of the agaric genus Tricholoma. Found in China and Japan, it was described as new to science by mycologist Tsuguo Hongo in 1974. It is closely related to the matsutake (pine mushroom) Tricholoma matsutake, but occurs in Fagaceae forests (beeches and oaks) rather than pine forests."
   }
  },
  "photo": {
@@ -53,10 +45,6 @@
   "frenchWikipedia": {
    "title": "Tricholoma bakamatsutake",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=207269627"
-  },
-  "englishWikipedia": {
-   "title": "Tricholoma bakamatsutake",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1241906369"
   }
  },
  "quality": {

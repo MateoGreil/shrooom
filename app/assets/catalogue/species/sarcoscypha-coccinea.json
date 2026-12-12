@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Jacq.) Lambotte",
  "family": "Sarcoscyphaceae",
  "name": {
-  "fr": null,
-  "en": "Scarlet Cup"
+  "fr": null
  },
  "aliases": [
   "Aleuria insolita (Cooke) Boud.",
@@ -46,35 +45,17 @@
   "Scypharia coccinea (Jacq.) Quél., 1886"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q4317894"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -104,15 +85,9 @@
  },
  "text": {
   "fr": {
-   "intro": "La pézize écarlate (Sarcoscypha coccinea) est un champignonascomycète de la famille des Sarcoscyphaceae. Elle est largement distribuée dans l'hémisphère nord, et on l'a signalée sur tous les continents. Elle est reconnaissable par sa forme en coupe, dont l'intérieur rouge écarlate est à l'origine de ses noms scientifique et vernaculaire. Comestible médiocre, elle aurait des propriétés hémostatiques en usage externe utilisés traditionnellement par certains Indiens d'Amérique.",
-   "description": "Initialement sphériques, les ascocarpes (appelés apothécies) prennent ensuite une forme en coupe peu profonde, avec des bords enroulés. Ils mesurent entre 2 et 5 cm de diamètre. La surface intérieure est lisse et rouge écarlate, passant à l'orange lorsqu'elle est sèche. La surface extérieure (excipulum) est blanchâtre à rosée et furfuracée ou tomenteuse. Le stipe, lorsqu'il est présent, est corpulent et peut atteindre 4 cm de long (s'il est profondément enfoui) pour 0,3 à 0,7 cm d'épaisseur. Il est blanchâtre et tomenteux. Certains champignons ont une pigmentation réduite ou absente : ces formes peuvent être orange, jaunes ou même blanches (variétéalbida). Aux Pays-Bas, des apothécies blanches ont été trouvées poussant dans les polders.\nSarcoscypha coccinea présente de nombreuses similitudes avec les espèces voisines du genres, qui nécessitent généralement l'usage de microscopie pour leur identification. Dans sa zone de distribution, elle peut être confondue avec Sarcoscypha austriaca, Sarcoscypha jurana et Sarcoscypha macaronesica et la confusion entre les quatre espèces est courante dans la littérature mycologique. Sarcoscypha macaronesica est une espèce endémique de Macaronésie, poussant quasiment exclusivement sur les branches mortes de Lauracées. Sarcoscypha jurana, quant à elle, est inféodée au bois de tilleul mais Sarcoscypha coccinea croît également sur ce substrat. Finalement, Sarcoscypha austriaca possède une plasticité écologique tout aussi diversifiée que celle de Sarcoscypha coccinea. En plus des critères écologiques, la distinction entre ces espèces passe par l'observation de la taille et de la forme des ascospores, de la forme des poils du bord de l'apothécie et la germination des ascospores.",
+   "intro": "La pézize écarlate (Sarcoscypha coccinea) est un champignon ascomycète de la famille des Sarcoscyphaceae. Elle est largement distribuée dans l'hémisphère nord, et on l'a signalée sur tous les continents. Elle est reconnaissable par sa forme en coupe, dont l'intérieur rouge écarlate est à l'origine de ses noms scientifique et vernaculaire. Comestible médiocre, elle aurait des propriétés hémostatiques en usage externe utilisés traditionnellement par certains Indiens d'Amérique.",
+   "description": "Initialement sphériques, les ascocarpes (appelés apothécies) prennent ensuite une forme en coupe peu profonde, avec des bords enroulés. Ils mesurent entre 2 et 5 cm de diamètre. La surface intérieure est lisse et rouge écarlate, passant à l'orange lorsqu'elle est sèche. La surface extérieure (excipulum) est blanchâtre à rosée et furfuracée ou tomenteuse. Le stipe, lorsqu'il est présent, est corpulent et peut atteindre 4 cm de long (s'il est profondément enfoui) pour 0,3 à 0,7 cm d'épaisseur. Il est blanchâtre et tomenteux. Certains champignons ont une pigmentation réduite ou absente : ces formes peuvent être orange, jaunes ou même blanches (variété albida). Aux Pays-Bas, des apothécies blanches ont été trouvées poussant dans les polders.\nSarcoscypha coccinea présente de nombreuses similitudes avec les espèces voisines du genres, qui nécessitent généralement l'usage de microscopie pour leur identification. Dans sa zone de distribution, elle peut être confondue avec Sarcoscypha austriaca, Sarcoscypha jurana et Sarcoscypha macaronesica et la confusion entre les quatre espèces est courante dans la littérature mycologique. Sarcoscypha macaronesica est une espèce endémique de Macaronésie, poussant quasiment exclusivement sur les branches mortes de Lauracées. Sarcoscypha jurana, quant à elle, est inféodée au bois de tilleul mais Sarcoscypha coccinea croît également sur ce substrat. Finalement, Sarcoscypha austriaca possède une plasticité écologique tout aussi diversifiée que celle de Sarcoscypha coccinea. En plus des critères écologiques, la distinction entre ces espèces passe par l'observation de la taille et de la forme des ascospores, de la forme des poils du bord de l'apothécie et la germination des ascospores.",
    "habitat": "C'est une espèce saprotrophe qui pousse sur des matières ligneuses en décomposition provenant de divers arbres et arbustes : Rosacées (haies d'aubépines, de ronces, de prunelliers), hêtres, noisetiers, saules, ormes et chênes (en Méditerranée). La pézize écarlate est visible en hiver et au début du printemps.\nLe champignon a une large distribution dans l'hémisphère nord, et se trouve en Afrique, Asie et en Europe. Elle est devenue très rare sur les îles Britanniques."
-  },
-  "en": {
-   "intro": "Sarcoscypha coccinea, commonly known as the scarlet elf cup, scarlet elf cap, or the scarlet cup, is a species of fungus in the family Sarcoscyphaceae of the order Pezizales. The type species of the genus Sarcoscypha, S. coccinea has been known by many names since its first appearance in the scientific literature in 1772. Phylogenetic analysis shows the species to be most closely related to other Sarcoscypha species that contain numerous small oil droplets in their spores, such as the North Atlantic island species S. macaronesica. Due to similar physical appearances and sometimes overlapping distributions, S. coccinea has often been confused with S. occidentalis, S. austriaca, and S. dudleyi. The brilliant red interior of the cups—from which both the common and scientific names are derived—contrasts with the lighter-colored exterior. Molliardiomyces eucoccinea is the name given to the imperfect form of the fungus that lacks a sexually reproductive stage in its life cycle.\nThe saprobic fungus grows on decaying sticks and branches in damp spots on forest floors, generally buried under leaf litter or in the soil. The cup-shaped fruit bodies are usually produced during the cooler months of winter and early spring. It is widely distributed in the Northern Hemisphere and has been found in Africa, Eurasia, the Americas, and Australia. The edibility of the fruit bodies is well established, but its small size, small abundance, tough texture, and insubstantial fruitings would dissuade most people from collecting for the table. The fungus has been used medicinally by the Oneida Native Americans, and also as a colorful component of table decorations in England. In the northern part of Russia, where fruitings are more frequent, it is consumed in salads, fried with smetana, or just used as colored dressing for meals.",
-   "description": "Initially spherical, the fruit bodies are later shallowly saucer- or cup-shaped with rolled-in rims, and measure 2–6 cm (0.8–2.4 in) in diameter. The inner surface of the cup is deep red (fading to orange when dry) and smooth, while the outer surface is whitish and covered with a dense matted layer of tiny hairs (a tomentum). The stipe, when present, is stout and up to 4 cm (1.6 in) long (if deeply buried) by 0.3–0.7 cm (0.1–0.3 in) thick, and whitish, with a tomentum. Color variants of the fungus exist that have reduced or absent pigmentation; these forms may be orange, yellow, or even white (as in the variety albida). In the Netherlands, white fruit bodies have been found growing in the polders.\nSarcoscypha coccinea is one of several fungi whose fruit bodies have been noted to make a \"puffing\" sound—an audible manifestation of spore-discharge where thousands of asci simultaneously explode to release a cloud of spores.\nThe spores are 26–40 by 10–12 μm, elliptical, smooth, colorless, hyaline (translucent), and have small lipid droplets concentrated at either end. The droplets are refractive to light and visible with light microscopy. In older, dried specimens (such as herbarium material), the droplets may coalesce and hinder the identification of species. Depending on their geographical origin, the spores may have a delicate mucilaginous sheath or \"envelope\"; European specimens are devoid of an envelope while specimens from North America invariably have one.\nThe asci are long and cylindrical, and taper into a short stem-like base; they measure 300–375 by 14–16 μm. Although in most Pezizales all of the ascospores are formed simultaneously through delimitation by an inner and outer membrane, in S. coccinea the ascospores located in the basal parts of the ascus develop faster. The paraphyses (sterile filamentous hyphae present in the hymenium) are about 3 μm wide (and only slightly thickened at the apex), and contain red pigment granules.\nAnamorphic or imperfect fungi are those that seem to lack a sexual stage in their life cycle, and typically reproduce by the process of mitosis in structures called conidia. In some cases, the sexual stage—or teleomorph stage—is later identified, and a teleomorph-anamorph relationship is established between the species. The International Code of Nomenclature for algae, fungi, and plants permits the recognition of two (or more) names for one and the same organism, one based on the teleomorph, the other(s) restricted to the anamorph. The name of the anamorphic state of S. coccinea is Molliardiomyces eucoccinea, first described by Marin Molliard in 1904. Molliard found the growth of the conidia to resemble those of the genera Coryne and Chlorosplenium rather than the Pezizaceae, and he considered that this suggested an affinity between Sarcoscypha and the family Helvellaceae. In 1972, John W. Paden again described the anamorph, but like Molliard, failed to give a complete description of the species. In 1984, Paden created a new genus he named Molliardiomyces to contain the anamorphic forms of several Sarcoscypha species, and set Molliardiomyces eucoccinea as the type species. This form produces colorless conidiophores (specialized stalks that bear conidia) that are usually irregularly branched, measuring 30–110 by 3.2–4.7 μm. The conidia are ellipsoidal to egg-shaped, smooth, translucent (hyaline), and 4.8–16.0 by 2.3–5.8 μm; they tend to accumulate in \"mucilaginous masses\".",
-   "habitat": "A saprobic species,S. coccinea grows on decaying woody material from various plants: the rose family, beech, hazel, willow, elm, and, in the Mediterranean, oak. The fruit bodies of S. coccinea are often found growing singly or clustered in groups on buried or partly buried sticks in deciduous forests, growing from January to April. A Hungarian study noted that the fungus was found mainly on twigs of European hornbeam (Carpinus betulus) that were typically less than 5 cm (2.0 in) long. Fruit bodies growing on sticks above the ground tend to be smaller than those on buried wood. Mushrooms that are sheltered from wind also grow larger than their more exposed counterparts. The fruit bodies are persistent and may last for several weeks if the weather is cool. The time required for the development of fruit bodies has been estimated to be about 24 weeks, although it was noted that \"the maximum life span may well be more than 24 weeks because the decline of the colonies seemed to be associated more with sunny, windy weather rather than with old age.\" One field guide calls the fungus \"a welcome sight after a long, desperate winter and ... the harbinger of a new year of mushrooming\".\nCommon over much of the Northern Hemisphere, S. coccinea occurs in the Midwest, in the valleys between the Pacific coast, the Sierra Nevada, and the Cascade Range. Its North American distribution extends north to various locations in Canada and south to the Mexican state Jalisco. The fungus has also been collected from Chile in South America. It is also found in the Old World—Europe, Africa, Asia, Australia, and India. Specimens collected from the Macaronesian islands that once thought to be S. coccinea were later determined to be the distinct species S. macaronesica. A 1995 study of the occurrence of British Sarcoscypha (including S. coccinea and S. austriaca) concluded that S. coccinea was becoming very rare in Great Britain. All species of Sarcoscypha, including S. coccinea, are Red-Listed in Europe. In Turkey, it is considered critically endangered.\nThe fruit bodies have been noted to be a source of food for rodents in the winter and for slugs in the summer.",
-   "lookalikes": "Similar species include S. dudleyi and S. austriaca, and in the literature, confusion amongst the three is common. Examination of microscopic features is often required to definitively differentiate between the species. Sarcoscypha occidentalis has smaller cups (0.5–2.0 cm wide), a more pronounced stalk that is 1–3 cm long, and a smooth exterior surface. Unlike S. coccinea, it is only found in the New World and in east and midwest North America, but not in the far west. It also occurs in Central America and the Caribbean. In North America, S. austriaca and S. dudleyi are found in eastern regions of the continent. S. dudleyi has elliptical spores with rounded ends that are 25–33 by 12–14 μm and completely sheathed when fresh. S. austriaca has elliptical spores that are 29–36 by 12–15 μm that are not completely sheathed when fresh, but have small polar caps on either end. The Macaronesian species S. macaronesica, frequently misidentified as S. coccinea, has smaller spores, typically measuring 20.5–28 by 7.3–11 μm and smaller fruit bodies—up to 2 cm (0.8 in) wide.\nOther similar species include Plectania melastoma, Plectania nannfeldtii, and Scutellinia scutellata."
   }
  },
  "photo": {
@@ -134,10 +109,6 @@
   "frenchWikipedia": {
    "title": "Sarcoscypha coccinea",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=223576115"
-  },
-  "englishWikipedia": {
-   "title": "Sarcoscypha coccinea",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1365960930"
   }
  },
  "quality": {

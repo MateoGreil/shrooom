@@ -4,11 +4,9 @@
  "scientificNameAuthorship": "(Bull.) Murrill",
  "family": "Laetiporaceae",
  "name": {
-  "fr": "Polypore soufré",
-  "en": "Chicken Of The Woods"
+  "fr": "Polypore soufré"
  },
  "aliases": [
-  "Laetiporus sulphureus",
   "? imbricatus Fr.",
   "Agarico-carnis flammula Paulet",
   "Agarico-pulpa styptica Paulet",
@@ -111,47 +109,35 @@
   "Tyromyces sulphureus (Bull.) Donk"
  ],
  "edibility": {
-  "value": "disputed",
-  "conflict": true,
-  "flags": [
-   "choice",
-   "requiresCooking"
-  ],
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q772098$2f68d6b5-4c9e-e943-b1d4-fee1b43d2ed1",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q772098$4223637B-8245-406F-9099-D56A47D3081B",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic",
-  "parasitic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -184,15 +170,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Laetiporus sulphureus, le Polypore soufré, est une espèce de champignonsbasidiomycètes de la famille des Fomitopsidaceae. Ce champignon comestible se rencontre du printemps à l'automne, sur le tronc de nombreuses espèces de feuillus (plus rarement sur conifères).",
+   "intro": "Laetiporus sulphureus, le Polypore soufré, est une espèce de champignons basidiomycètes de la famille des Fomitopsidaceae. Ce champignon comestible se rencontre du printemps à l'automne, sur le tronc de nombreuses espèces de feuillus (plus rarement sur conifères).",
    "description": "• Chapeaux multiples, sessiles, de 10 à 30 cm de large, exceptionnellement de 50 cm voire plus sur des troncs couchés, étagés et imbriqués en éventail, d'aspect chamoisé, jaune soufre puis jaune orangé. Absence de pied proprement dit, champignon en console sur les troncs.\n• Chair de 1 à 3 cm d'épaisseur, blanchâtre, d'abord tendre et exsudant un jus jaunâtre, puis sèche, légère et friable comme du plâtre.\n• Odeur fongique forte, d'abord douceâtre rappelant à l'état juvénile celle de la chair de poulet puis évoluant vers celle du cèpe ou du bolet chez les individus plus âgés non caractéristique, saveur acidulée.\n• Tubes très fins, jaune soufre plus clair, courts, les pores petits, jaune citron très vif\n• Sporée : de couleur blanc-crème",
-   "edibility": "Selon les mycologues français, la FAO, l'ANSES française et le SPF Santé publique belge, il s'agit d'un bon comestible, à condition qu'il soit jeune et non parasité. Attention cependant, certaines personnes peuvent contracter des désordres intestinaux et des vertiges.\nApprécié aux États-Unis, il porte le nom vernaculaire de chicken of the woods, « Poulet-des-bois », qui, à l'état juvénile, évoque à la fois son goût et le caractère fibreux de sa chair (à l'instar de Lyophyllum decastes tandis que la poule des bois fait référence à son aspect de gros poulet ébouriffé). Sa consommation est ancienne. Il peut être grillé ou cuisiné en sauce à l'instar des viandes blanches.",
+   "edibility": "Selon les mycologues français, la FAO, l'ANSES française et le SPF Santé publique belge, il s'agit d'un bon comestible, à condition qu'il soit jeune et non parasité. Attention cependant, certaines personnes peuvent contracter des désordres intestinaux et des vertiges.\nApprécié aux États-Unis, il porte le nom vernaculaire de , « Poulet-des-bois », qui, à l'état juvénile, évoque à la fois son goût et le caractère fibreux de sa chair (à l'instar de Lyophyllum decastes tandis que la poule des bois fait référence à son aspect de gros poulet ébouriffé). Sa consommation est ancienne. Il peut être grillé ou cuisiné en sauce à l'instar des viandes blanches.",
    "lookalikes": "• Le Polypore soufré des montagnes (Laetiporus montanus), qui est très ressemblant mais un peu plus rougeâtre et qui pousse sur mélèze et d'autres conifères dans les zones montagnardes en été.\n• Le Polypore flamboyant (Pycnoporellus fulgens), qui lui ressemble mais qui a un chapeau hirsute-velouté un peu moins grand et un peu plus sombre dès le début, des pores roux à jaune pâle et qui pousse sur conifères avec ou après Fomitopsis pinicola.\n• Le Polypore cinnabre (Pycnoporus cinnabarinus), qui est moins grand, tenace à maturité et entièrement orange vif à rouge sanguin vif."
-  },
-  "en": {
-   "intro": "Laetiporus sulphureus is a species of bracket fungus (fungi that grow on trees). Its common names include sulphur polypore, sulphur shelf, and chicken-of-the-woods. Its fruit bodies grow as striking golden-yellow shelf-like structures on tree trunks and branches. Old fruitbodies fade to pale beige or pale grey. The undersurface of the fruit body is made up of tubelike pores rather than gills.\nFound in Europe and North America, L. sulphureus is a saprophyte and occasionally a weak parasite, causing brown cubical rot in the heartwood of trees on which it grows. Unlike many bracket fungi, it is edible when young, although adverse reactions have been reported.",
-   "description": "The fruiting body emerges directly from the trunk of a tree and is initially knob-shaped, but soon expands to fan-shaped shelves, typically growing in overlapping tiers. It is sulphur-yellow to bright orange in color and has a suedelike texture. Old fruitbodies fade to tan or whitish. Each shelf may be anywhere from 5 to 60 centimetres (2 to 23+1⁄2 inches) across and up to 4–12 cm (1+1⁄2–4+1⁄2 in) thick. The fertile surface is sulphur-yellow with small pores or tubes and produces a white spore print. When fresh, the flesh is succulent with a strong fungal aroma and exudes a yellowish, transparent juice, but soon becomes dry and brittle.\nAlthough fairly distinct, it can resemble Laetiporus persicinus.",
-   "habitat": "Laetiporus sulphureus is widely distributed across Europe (April to November) and North America, although its range may be restricted to areas east of the Rockies. It grows on dead or mature hardwoods and has been reported from a very wide variety of host trees, such as Quercus, Prunus, Pyrus, Populus, Salix, Robinia, and Fagus, occasionally also from conifers, from August to October or later, sometimes as early as June. In the Mediterranean region, this species is usually found on Ceratonia and Eucalyptus. It can usually be found growing in clusters.\nThe fungus causes brown cubical rot of heartwood in the roots, tree base and stem. After infection, the wood is at first discolored yellowish to red but subsequently becomes reddish-brown and brittle. At the final stages of decay, the wood can be rubbed like powder between the fingers.\nA specimen weighing 45 kilograms (100 lb) was found in the New Forest, Hampshire, United Kingdom, on 15 October 1990."
   }
  },
  "photo": {
@@ -214,10 +195,6 @@
   "frenchWikipedia": {
    "title": "Polypore soufré",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=242103887"
-  },
-  "englishWikipedia": {
-   "title": "Laetiporus sulphureus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1301102598"
   }
  },
  "quality": {

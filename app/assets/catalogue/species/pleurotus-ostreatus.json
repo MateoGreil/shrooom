@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Jacq.) P.Kumm.",
  "family": "Pleurotaceae",
  "name": {
-  "fr": "Pleurote en huître",
-  "en": "Oyster Mushroom"
+  "fr": "Pleurote en huître"
  },
  "aliases": [
   "Pleurote en forme d'huître",
@@ -91,31 +90,36 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q186451$D58DBF05-95CE-431B-AC07-003E8615709A",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "3e7833f89a2339bf1edff1f54795eabf4573c074",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q186451$2E9A35F9-3364-4F51-A2E2-7DDC1CE92962",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q186451$16583fcb-4cfe-5000-3c3d-6c8f078cec2a",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic",
-  "parasitic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -152,17 +156,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Pleurotus ostreatus, le Pleurote en (forme d') huître, est une espèce de champignonBasidiomycète du genre Pleurotus de la famille des Pleurotaceae. Cette espèce forestière fait depuis les années 1970 l'objet d'une culture industrielle qui a pris une certaine ampleur dans les années 1990-2000, c'est généralement cette espèce que l'on trouve sur les étals sous le nom de pleurotes.",
+   "intro": "Pleurotus ostreatus, le Pleurote en (forme d') huître, est une espèce de champignon Basidiomycète du genre Pleurotus de la famille des Pleurotaceae. Cette espèce forestière fait depuis les années 1970 l'objet d'une culture industrielle qui a pris une certaine ampleur dans les années 1990-2000, c'est généralement cette espèce que l'on trouve sur les étals sous le nom de pleurotes.",
    "description": "Chapeau : 7 à 14 centimètres, gris brun ou noirâtre mais souvent beaucoup plus clair, excentré, convexe puis étalé, en forme de coquille d'huitre puis flabelliforme.\nMarge : mince, enroulée puis festonnée avec un liseré noirâtre.\nLames : blanches, assez serrées, décurrentes, fourchues, galbées.\nStipe ou pied : 1 à 2 centimètres à quasi inexistant, latéral, blanc et ferme.\nChair : mince sauf au niveau du pied, blanche, vite élastique, presque toujours très saine.\nOdeur et saveur : linge mouillé, saveur douce.\nSporée : crème.",
    "habitat": "Le pleurote en huitre pousse de l'automne à l'hiver selon les régions, en touffes sur les feuillus vivants ou tombés. C'est un parasite de blessure mais il est également saprophyte.",
    "edibility": "C'est un comestible honorable (saveur douce et odeur de linge mouillé), si l'on n'est pas rebuté par la flaccidité de sa chair. Contrairement aux cèpes ou aux girolles, il ne se suffit pas vraiment à lui-même simplement poêlé, il bénéficiera largement d'être cuisiné de manière plus élaborée, en mélange ou en accompagnement.\nLes pleurotes sont fréquemment utilisés dans la cuisine chinoise ou japonaise. Ils sont servis le plus souvent frits ou en soupes.",
    "lookalikes": "L'espèce la plus proche est le Pleurote corne d'abondance (Pleurotus cornucopiae), plus précoce (mai à juillet) et présentant des lames décurrentes jusqu'à la base du pied où elles forment de profonds alvéoles.\nOn peut également citer Pleurotus pulmonarius, plus clair, blanchâtre et jaunissant, à lames couleur crème non décurrentes.\nLa confusion éventuelle est sans danger, ces espèces étant également comestibles."
-  },
-  "en": {
-   "intro": "Pleurotus ostreatus, commonly known as the oyster mushroom,grey oyster mushroom,oyster fungus, hiratake, or pearl oyster mushroom, is a popular edible mushroom found in temperate and subtropical forests around the world.",
-   "description": "The cap is broad, fan or oyster-shaped, and 2–30 centimetres (1–12 inches) wide. In the wild, it ranges from white to gray or brown; the margin is inrolled when young, smooth and often somewhat lobed or wavy. The flesh is white, firm, and varies in thickness due to stipe arrangement. The stipe, if present, is up to 4 cm (1+1⁄2 in) long and thick, off-center and attaching laterally to wood. The gills are whitish, sometimes becoming yellowish, and decurrent if a stalk is present. The spore print is white to lilac-gray, and best viewed on a dark background. The mushroom has the bittersweet aroma of benzaldehyde or bitter almonds.",
-   "habitat": "The oyster mushroom is widespread in many temperate and subtropical forests throughout the world, although it is absent from the Pacific Northwest of North America, being replaced by P. pulmonarius and P. populinus. It is a saprotroph that acts as a primary decomposer of wood, especially deciduous trees, and beech trees in particular. It is a white-rot wood-decay fungus.\nThe oyster mushroom can be found in many habitats, year round in the United Kingdom, while some related species (e.g. the branched oyster mushroom) grow only on trees.",
-   "lookalikes": "It is related to the similarly cultivated Pleurotus eryngii (king oyster mushroom). Other similar species include P. columbinus, P. cornucopiae,Hohenbuehelia petaloides, the hairy-capped Phyllotopsis nidulans, and the smaller Pleurocybella porrigens.\nOmphalotus nidiformis is a toxic lookalike found in Australia. In North America, potential lookalikes include the toxic muscarine-containing O. olivascens (the western jack-o'-lantern mushroom) and Clitocybe dealbata (the ivory funnel mushroom). Some toxic Lentinellus species are similar in appearance, but have gills with jagged edges and finely haired caps."
   }
  },
  "photo": {
@@ -184,10 +182,6 @@
   "frenchWikipedia": {
    "title": "Pleurotus ostreatus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=225414670"
-  },
-  "englishWikipedia": {
-   "title": "Pleurotus ostreatus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1366763686"
   }
  },
  "quality": {

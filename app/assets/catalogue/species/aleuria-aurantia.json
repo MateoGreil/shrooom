@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Pers.) Fuckel",
  "family": "Pyronemataceae",
  "name": {
-  "fr": "Pézize orangée",
-  "en": "Orange Peel Fungus"
+  "fr": "Pézize orangée"
  },
  "aliases": [
   "Helvella coccinea Bolton",
@@ -21,8 +20,8 @@
   "Scodellina aurantia (Pers.) Gray"
  ],
  "edibility": {
-  "value": "disputed",
-  "conflict": true,
+  "value": "edible",
+  "conflict": false,
   "flags": [],
   "votes": [
    {
@@ -30,30 +29,27 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "0cf8b8c22b197c0dbea41b00a065fe253ef5c53d",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1251715$0DFDD76C-A4F8-4D94-AC2B-F2C3D48955FC",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1251715$15139A39-5912-49BE-9FE6-4044B811E5F0",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    9,
@@ -81,16 +77,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Aleuria aurantia, la Pézize orangée, est un champignonascomycète, comestible cru mais peu goûteux de l'ordre des Pezizales. Il est parfois consommé en dessert (sucré) ou pour agrémenter une salade.",
+   "intro": "Aleuria aurantia, la Pézize orangée, est un champignon ascomycète, comestible cru mais peu goûteux de l'ordre des Pezizales. Il est parfois consommé en dessert (sucré) ou pour agrémenter une salade.",
    "description": "Le sporophore de ce champignon présente une forme de coupelle orangée. Il mesure généralement entre 3 et 12 cm de diamètre et s'étale avec l'âge. La face intérieure est duveteuse et la face extérieur est brillante.\nCe champignon est dépourvu de stipe.\nLa chair de la pézize orangée est orangée, cassante et dégage une odeur douce.",
    "habitat": "Aleuria aurantia se développe sur les sols terreux comme ceux des bords de route, des talus, des clairières ou des sentiers.",
    "lookalikes": "La pézize orangée peut être confondu avec la pézize écarlate (Sarcoscypha coccinea). Cette dernière est de couleur rouge-orangé. Elle a un court stipe et pousse sur du bois."
-  },
-  "en": {
-   "intro": "Aleuria aurantia (orange peel fungus) is a widespread ascomycete fungus in the order Pezizales. The bright orange, cup-shaped ascocarps often resemble orange peels strewn on the ground, giving this species its common name.",
-   "description": "The orange fruiting body is 1–10 centimetres (1⁄2–4 inches) wide, cup-shaped, externally fuzzy, and often misshapen due to crowding from other fruiting bodies. The flesh is fragile. The spores produce a white spore print, and scatter in visible clouds when disturbed.\nA variety with smaller spores appears in the Pacific Northwest.\nIt is fairly unique, resembling a discarded orange peel more than other fungi. Aleuria rhenana, Melastiza chateri, and species of Otidea may be vaguely similar.",
-   "habitat": "The orange peel fungus grows throughout North America, from November to March in the West and May to November in the East. It can also be found in south Chile and in Europe. It fruits mainly on bare clay or disturbed soil.",
-   "lookalikes": "Similar species include Acervus epispartius,Caloscypha fulgens, Sarcoscypha coccinea, Sowerbyella rhenana, and members of the genera Melastiza, Otidea, Peziza, Pithya, and Pulvinula. Particularly In Europe, A.aurantia may be confused with species of Otidea or Caloscypha which are poisonous or of unknown edibility."
   }
  },
  "photo": {
@@ -112,10 +102,6 @@
   "frenchWikipedia": {
    "title": "Aleuria aurantia",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=242034810"
-  },
-  "englishWikipedia": {
-   "title": "Aleuria aurantia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1347136353"
   }
  },
  "quality": {

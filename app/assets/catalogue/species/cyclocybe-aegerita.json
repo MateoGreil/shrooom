@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(V.Brig.) Vizzini",
  "family": "Tubariaceae",
  "name": {
-  "fr": "Pholiote du peuplier",
-  "en": null
+  "fr": "Pholiote du peuplier"
  },
  "aliases": [
   "Agaricus aegerita V.Brig.",
@@ -15,34 +14,17 @@
   "Pholiota aegerita Fr."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "caution",
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -81,11 +63,6 @@
    "habitat": "La Pholiote des peupliers pousse en touffes, au pied des arbres et sur le bois mort ou mourants, en particulier les peupliers et les saules mais aussi d'autres feuillus. Les fructifications apparaissent en automne, plus particulièrement dans le Midi de la France, où il est traditionnellement cultivé de façon artisanale sur des rondelles de bois de peuplier de quelques centimètres d'épaisseur.",
    "edibility": "Très bon comestible.",
    "lookalikes": "Il ne faut pas la confondre avec d'autres champignons lignivores du peuplier, comme Hemipholiota populnea."
-  },
-  "en": {
-   "intro": "Cyclocybe aegerita, also calledAgrocybe cylindracea, Agrocybe aegerita or Pholiota aegerita, is a species of fungus in the genus Cyclocybe. It is commonly known as the poplar fieldcap, poplar mushroom, or velvet pioppini (simplified Chinese: 茶树菇; traditional Chinese: 茶樹菇; pinyin: chá shù gū; lit. 'Tea Tree Mushroom'). In Japan, it is called Yanagi-matsutake (柳松茸).\nIt is a white rot fungus with a cap up to 10 centimetres (4 inches) wide. Although it resembles some poisonous species, it is edible and cultivated in some countries.",
-   "description": "The mushroom is a medium-sized agaric having a very open and convex cap, almost flat, with a diameter of 3–10 centimetres (1–4 inches). Underneath, it has numerous whitish radial plates adherent to the foot, later turning to a brownish-grey colour, and light elliptic spores of 8–11 by 5–7 μm. The white fibre foot is generally curved, having a membranous ring on the top part which promptly turns to tobacco colour due to the falling spores. When very young, its colour may be reddish-brown and later turn to a light brown colour, more ochre towards the centre, whiter around its border.\nIt is difficult to identify and some species in the genus are poisonous.",
-   "habitat": "It is a white rot fungus growing in tufts on logs and holes in poplars, as well as other large-leaved trees."
   }
  },
  "photo": {
@@ -107,10 +84,6 @@
   "frenchWikipedia": {
    "title": "Pholiote du peuplier",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241670707"
-  },
-  "englishWikipedia": {
-   "title": "Cyclocybe aegerita",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1362635932"
   }
  },
  "quality": {

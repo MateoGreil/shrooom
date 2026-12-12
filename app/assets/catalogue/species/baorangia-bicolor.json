@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Kuntze) G.Wu, Halling & Zhu L.Yang",
  "family": "Boletaceae",
  "name": {
-  "fr": "Bolet bicolore",
-  "en": "red and yellow bolete"
+  "fr": "Bolet bicolore"
  },
  "aliases": [
   "Baorangia rubelloides G.Wu, Halling & Zhu L.Yang",
@@ -15,37 +14,17 @@
   "Suillus bicolor Kuntze"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    6,
@@ -75,17 +54,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Baorangia bicolor, communément appelé Bolet bicolore, est une espèce de champignonsbasidiomycètes de la famille des Boletaceae. Il doit son nom à sa coloration partagée entre le jaune vif et le rouge vineux. Il fait partie du groupe des bolets dont la chair devient bleue lorsqu'elle est froissée ou coupée, bien que ce phénomène soit moins rapide que chez d'autres espèces. Il pousse au pied des feuillus, dans l'est de l'Amérique du Nord, ainsi qu'en Chine et au Népal. C'est un champignon comestible très apprécié, mais qui peut provoquer des troubles digestifs chez certains individus et qui doit toujours être bien cuit.",
+   "intro": "Baorangia bicolor, communément appelé Bolet bicolore, est une espèce de champignons basidiomycètes de la famille des Boletaceae. Il doit son nom à sa coloration partagée entre le jaune vif et le rouge vineux. Il fait partie du groupe des bolets dont la chair devient bleue lorsqu'elle est froissée ou coupée, bien que ce phénomène soit moins rapide que chez d'autres espèces. Il pousse au pied des feuillus, dans l'est de l'Amérique du Nord, ainsi qu'en Chine et au Népal. C'est un champignon comestible très apprécié, mais qui peut provoquer des troubles digestifs chez certains individus et qui doit toujours être bien cuit.",
    "description": "Comme son nom l'indique, le Bolet bicolore est entièrement teinté de jaune et de rouge. C'est un champignon à la silhouette plutôt trapue, dont le chapeau mesure entre 4 et 15 cm de diamètre et le pied de 5 à 10 cm de long pour 1 à 3 cm d'épaisseur. Dans le jeune âge, le chapeau est convexe, finement velouté et rouge vineux. Il s'étale en vieillissant, devient lisse et se décolore parfois pour prendre une teinte jaune rosé. Les tubes sont d'abord jaunes puis jaune olivâtre et plus courts que la plupart des bolets. Ils sont adnés, puis échancrés, et leurs pores sont si petits qu'on les distingue difficilement chez les jeunes spécimens. Ils sont concolores aux tubes et bleuissent au froissement. Le stipe est souvent clavé vers la base, plein et glabre. Il est rouge vineux teinté de jaune vers l'apex. La chair est jaune pâle, plus foncée dans le pied, et elle bleuit lentement à la coupe (mais plus faiblement que les pores). Sa saveur est douce et son odeur indistincte. La sporée est brun olive.",
    "habitat": "Le Bolet bicolore est présent en Amérique du Nord, où sa zone de distribution s'étend du sud-est du Canada et de la région des Grands Lacs, principalement à l'est des montagnes Rocheuses, jusqu'en Floride au sud, et dans le Midwest jusqu'au Wisconsin. On le rencontre également en Chine et au Népal. Cette distribution qui semble illogique est en réalité un phénomène observé pour de nombreuses plantes et animaux, et connue sous le nom de « disjonction d'Asa Gray ». Des fragments similaires de vestiges de flore tertiaire sont ainsi retrouvés à la fois dans l'est de l'Amérique du Nord et en Asie de l'Est.\nC'est une espèce mycorhizienne que l'on trouve principalement au pied des chênes et des hêtres. Au Québec, sa saison de fructification s'étend de juin à septembre et se concentre entre la mi-juillet et la mi-août. Il est occasionnel, bien que plus fréquent dans le sud de la province.",
    "edibility": "Le bolet bicolore est un excellent comestible, qui peut toutefois causer des troubles digestifs chez certaines personnes, surtout s'il n'est pas suffisamment cuit. Sa chair est à la fois ferme et tendre, et son parfum est marqué par des effluves salés et épicés qui rappellent le bouillon de poulet ou le curry."
-  },
-  "en": {
-   "intro": "Baorangia bicolor, also known as the two-colored bolete or red and yellow bolete after its two-tone coloring scheme, is a species of fungus in the genus Baorangia.\nIts fruit body, the mushroom, is classed as medium or large in size, which helps distinguish it from the many similar appearing species that have a smaller stature. A deep blue/indigo bruising of the pore surface and a less dramatic bruising coloration change in the stem over a period of several minutes are identifying characteristics that distinguish it from the similar poisonous species Boletus sensibilis. There are also nonpoisonous similar species, and two varieties, var. borealis and var. subreticulatus.\nBaorangia bicolor inhabits most of eastern North America, primarily east of the Rocky Mountains, and is in season during the summer and fall. It can also be found in China and Nepal. It is an edible mushroom.",
-   "description": "The color of the cap is light red when young and brick red in maturity. The cap is 4–15 cm (1+1⁄2–6 in) wide, with yellow pores underneath. It is one of several types of boletes that have the unusual reaction of the pore surface producing a dark blue/indigo when injured, although the reaction is slower than with other bluing boletes. When the flesh is exposed it also turns a dark blue, but less dramatically than the pore surface.\nThe stem is 5–10 cm (2–4 in) long and 1–3 cm (3⁄8–1+1⁄8 in) thick. The stem coloration is yellow at the apex and a red or rosy red for the lower two thirds. When injured it bruises blue very slowly and may hardly change color at all in some cases. The stem lacks a ring and lacks a partial veil.\nThe spore deposit is olive-brown. Viewed with a microscope, the spores are slightly oblong to ventricose in face view; in profile view, the spores are roughly inequilateral to oblong, and have a shallow suprahilar depression. The spores appear nearly hyaline (translucent) to pale dingy ochraceous when mounted in potassium hydroxide solution (KOH), have a smooth surface, and measure 8–12 by 3.5–5 μm. The tube trama is divergent and gelatinous, originates from a single central strand, not amyloid, and will often stain yellow-brown when placed in dilute potassium hydroxide (KOH).\nFurther methods of identification are chemical tests. With the application of FeSO4 to the cap cuticle (pileipellis), it will turn a dark grey, almost black color and with the application of potassium hydroxide or NH4OH it has a negative coloration. The context stains a bluish grey to an olive green when FeSO4 is applied to it, a pale orange to a pale yellow with the application of KOH, and negative with the application of NH4OH.",
-   "habitat": "The two-colored bolete is distributed from southeastern Canada and the Great Lakes Region, primarily east of the Rocky Mountains, as far south as the Florida peninsula, and out to the Midwest as far as Wisconsin. It is commonly found in deciduous woodland and usually grows under or close to broad-leaved trees, especially oak. It can be found in isolation and in groups or clusters, primarily during June through October. It is also found in China and Nepal. This unusual distribution is part of the Grayan disjunction, a phenomenon characterized by a species living in one continent or island and then also on the other side of the world with no specimens of the species living in between the specific habitats. The Grayan disjunction is not uncommon among fungi.",
-   "edibility": "The two-colored bolete is an edible mushroom, although some may have an allergic reaction after ingestion that results in stomach upset. The mushroom has a very mild to no taste. It can be cooked several ways and the varying color of the cap can be used to determine if the mushroom is ready to be eaten. Less mature caps are lighter red and are often larva infested and/or soft fleshed. Mature, safe-to-eat caps have a dark brick red color. Drying the two-colored bolete is a good method for storage. The time it takes to bruise when identifying the species for consumption; the mushroom should take several minutes to bruise compared to the instant bruising of the poisonous B. sensibilis.\nIt is one of the most used mushrooms of over 200 species of edible mushrooms used in Nepal.",
-   "lookalikes": "There are several similar species and the differences are minute in most cases. Boletus sensibilis differs in that it has an immediate bruising reaction and is poisonous, causing stomach upset if ingested, and in some cases a severe allergic reaction.B. miniato-olivaceus has a full yellow stem and slightly lighter cap coloration. It also has a more immediate bruising reaction and the stem is slightly longer in proportion to the cap.B. peckii has a smaller average size, a rose red cap that turns almost brown with age, flesh that is paler in color, and a bitter taste. B. speciosus has a fully reticulated stem, more brilliant colors, and very narrow cylindrical spores.\nHortiboletus rubellus subsp. rubens is almost indistinguishable in appearance.Boletus bicoloroides is very similar, but has only been found in Michigan and has larger spores. B. bicoloroides is slightly larger, the cap around 1 cm (3⁄8 in) wider and the stem 1 cm longer.Lanmaoa pallidorosea quickly stains blue. Hortiboletus species are usually smaller."
   }
  },
  "photo": {
@@ -107,10 +79,6 @@
   "frenchWikipedia": {
    "title": "Baorangia bicolor",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=225445242"
-  },
-  "englishWikipedia": {
-   "title": "Baorangia bicolor",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1371322697"
   }
  },
  "quality": {

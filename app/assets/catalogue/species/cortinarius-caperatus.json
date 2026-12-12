@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Pers.) Fr.",
  "family": "Cortinariaceae",
  "name": {
-  "fr": "Cortinaire ridé",
-  "en": "The Gypsy"
+  "fr": "Cortinaire ridé"
  },
  "aliases": [
   "Pholiote ridée",
@@ -21,35 +20,35 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "f2ab355508c33125429749346f9498ae0cc53814",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q669036$DB24A7FF-F038-4A3E-AEC0-6C8FA872BA69",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q669036$9FAEAF6A-B86B-4441-9E73-212102573719",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    7,
@@ -78,18 +77,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Cortinarius caperatus (autrefois Pholiota caperata), de son nom vernaculaire français, le cortinaire ridé est une espèce de champignonsbasidiomycètes aujourd'hui classée parmi les cortinaires. À vrai dire, cette espèce d'aspect intermédiaire entre les agarics, les pholiotes, les hébélomes et les cortinaires est passée de genre en genre à plusieurs reprises et a, pendant un temps, constitué un genre à elle seule sous le nom de Rozites caperatus.",
+   "intro": "Cortinarius caperatus (autrefois Pholiota caperata), de son nom vernaculaire français, le cortinaire ridé est une espèce de champignons basidiomycètes aujourd'hui classée parmi les cortinaires. À vrai dire, cette espèce d'aspect intermédiaire entre les agarics, les pholiotes, les hébélomes et les cortinaires est passée de genre en genre à plusieurs reprises et a, pendant un temps, constitué un genre à elle seule sous le nom de Rozites caperatus.",
    "description": "• Chapeau 5 à 10–14 cm, arrondi puis s'étalant, jaune roux, ridé vers le bord et couvert radialement de fines mèches fugaces blanches à légèrement rosées. La marge, souvent incurvée, se fendille avec l'âge.\n• Lames inégales et fortement dentelées ; sporée brun-roux.\n• Pied 8 à 12 cm (jusqu'à 20 cm) sur 1,5 à 2,5 cm, s'élargissant de haut en bas, couleur crème, pelucheux au-dessus d'un anneau (strié, membraneux et tenace) , fibrilleux au-dessous.\n• Chair ferme, crème à rosée, colorant l'eau en jaune ; odeur et saveur non significatives.",
    "habitat": "Le cortinaire ridé vient d'août à octobre, sous feuillus ou conifères, surtout en montagne mais éventuellement en plaine. Absente de certaines régions, elle peut abonder dans d'autres : son terrain de prédilection est un sol pauvre, acide et sablonneux.",
    "edibility": "Il s'agit d'un bon comestible à la chair consistante sur les exemplaires jeunes, comparable aux meilleurs agarics, à consommer rapidement car son pied devient fibreux et est facilement véreux.\nL'espèce a une forte capacité de concentration du césium 137.",
    "lookalikes": "Ce champignon peut par sa couleur évoquer certains hébélomes (de taille généralement plus modeste) et par son port certains cortinaires massifs, des agarics, des leucoagarics ou des phaeolépiotes, mais ne ressemble en fait qu'à lui-même: les rides de ses bords, la couleur claire de son voile de méchules, son anneau strié et son habitat particulier permettent de l'identifier assez aisément."
-  },
-  "en": {
-   "intro": "Cortinarius caperatus, commonly known as the wrinkled cort or gypsy mushroom, is a species of fungi of the genus Cortinarius. It was known as Rozites caperata for many years before genetic studies revealed that it belonged to the genus Cortinarius. The Latin specific name, caperatus, means wrinkled and refers to the distinctive texture of the cap. The ochre-coloured cap is up to 10 cm (4 in) across and has a fibrous surface. The clay-colored gills are attached to the stipe under the cap, and the stipe is whitish with a whitish ring. The flesh has a mild smell and flavor. It can resemble a number of other species, including the poisonous Inosperma erubescens in central Europe in summer.\nFruiting bodies of C. caperatus appear in northern parts of Europe and North America in addition to temperate Asia. They can be found in coniferous and beech woods in autumn as well as heathlands in late summer and autumn. The mushrooms have been found to bioaccumulatemercury and radioactive isotopes of caesium and can also be infested by maggots. It is otherwise a highly regarded edible species amongst European mushroom foragers.",
-   "description": "C. caperatus has a buff to brownish-ochre cap5–12 centimetres (2–4+3⁄4 in) diameter, which is covered with whitish fibres. The surface has a wrinkled and furrowed texture. It may have a lilac tinge when young. It is convex initially before expanding and flattening with a boss (umbo) in the centre. The stipe is 4–12 cm (1+1⁄2–4+3⁄4 in) long and 1–2.2 cm (1⁄2–3⁄4 in) thick; it is slightly swollen at the base, and whitish to beige with a noteworthy whitish ring, which is initially attached to the cap. The partial veil is a key identifying feature of the mushroom. The spores give an ochre-brown spore print. The warty almond-shaped spores measure 10–13 μm long by 8–9 μm wide. The flesh is cream-coloured and the flavor mild.",
-   "habitat": "C. caperatus is found across northern Europe, mainly in Scandinavia, where it is common, although it is uncommon in Denmark and Iceland. In the British Isles it is uncommon outside the Scottish Highlands and the New Forest. It has been classified as vulnerable in Germany and Great Britain and endangered in the Netherlands.C. caperatus had become less common in the vicinity of Salzburg in Austria between 1937 and 1988, thought due to picking.\nIt is widely found in northern parts of North America, as far south as Mendocino County on the west coast. It is uncommon in California.C. caperatus is a rare component of subarctic areas of western Greenland. The fungus also grows in temperate Asia, having been recorded growing with bilberry near oriental beech (Fagus orientalis) and fir near Pamukova in the Marmara Region of Turkey. It is also found in boggy areas of the taiga (boreal pine forest) in western Siberia.\nFruiting bodies sprout from August to October in conifer and beech woods, as well as heather (often close by sphagnum) in Scotland. It is mycorrhizal but non-selective in its hosts. Mushrooms appear from September to November in North America, and July and August in Alaska. It prefers acidic and sandy soils and avoids chalky ones, and may be found in the same habitats as bay bolete (Imleria badia), brown roll-rim (Paxillus involutus), and chanterelles. It forms relationships with Scots pine (Pinus sylvestris). It is often found under Sitka spruce (Picea sitchensis), or near huckleberry in North America. In Alaska it grows with dwarf birch (Betula nana) and American dwarf birch (B. glandulosa). In Greenland, it grows in association with white birch (B. pubescens).",
-   "edibility": "C. caperatus is a highly regarded edible mushroom with a mild to good flavour. It is said to mix well with stronger-flavoured fungi such as chanterelles, boletes, brittlegills or milk-caps. The mushroom can have a faintly bitter taste if eaten raw, but a pleasant nutty flavour when cooked. It can readily be dried for later use, such as adding to soups and stews. It is sold commercially in Finland, and is a popular target of foragers in many parts of Europe. Mycologist David Arora recommends discarding the tough stipes.",
-   "lookalikes": "Similar-looking North American species include Agrocybe praecox, which lacks the wrinkled cap and is found in cultivated areas, and Phaeolepiota aurea, which has a powdery-granular surface. Members of the Cortinarius subgenus Telamonia have thin rings and C. corrugatus has none, with a wrinkled cap.\nIn central Europe, old specimens could be mistaken for the highly poisonous Inosperma erubescens in summer, and young mushrooms for the inedible Cortinarius traganus, although the latter is readily distinguished by its unpleasant odour."
   }
  },
  "photo": {
@@ -111,10 +103,6 @@
   "frenchWikipedia": {
    "title": "Pholiote ridée",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=227587201"
-  },
-  "englishWikipedia": {
-   "title": "Cortinarius caperatus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1365978686"
   }
  },
  "quality": {

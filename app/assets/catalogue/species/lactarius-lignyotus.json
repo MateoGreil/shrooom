@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Fr.",
  "family": "Russulaceae",
  "name": {
-  "fr": "Lactaire velours",
-  "en": "Chocolate Milky"
+  "fr": "Lactaire velours"
  },
  "aliases": [
   "Lactaire couleur de suie",
@@ -31,11 +30,22 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "b4e1c9eba2a2e1d7c8f90dc170ee899d1d12c1a9"
+    ],
+    "statement": "Q80740$926951DD-2226-464A-B5BF-432BFF2B7FB3",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "Q1686195"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q80740$6CD42165-B568-419E-B44A-99AF9B934B34",
+    "rank": "normal"
    }
   ]
  },
@@ -68,14 +78,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Lactarius lignyotus ou Lactaire velours ou Lactaire couleur de suie, est une espèce de champignonsbasidiomycètes de la famille des russulacées. Son épithète latine signifie \"cendré\". Il est réputé être un des meilleurs lactaires.",
+   "intro": "Lactarius lignyotus ou Lactaire velours ou Lactaire couleur de suie, est une espèce de champignons basidiomycètes de la famille des russulacées. Son épithète latine signifie \"cendré\". Il est réputé être un des meilleurs lactaires.",
    "description": "• Chapeau 3 à 7–8 cm, convexe puis étalé et déprimé autour d'un petit mamelon. Cuticule mate, veloutée, brun bistre, non zonée contrairement à beaucoup de lactaires mais légèrement froncée radialement ; marge mince, enroulée au début, concolore.\n• Lames inégales, fourchues, décurrentes, blanches virant ocre clair par les spores vers la fin et rougissant aux endroits lésés.\n• Pied 4 à 8 cm, de la couleur du chapeau, resserré et plissé, voire alvéolé, au sommet.\n• Chair blanche, rougissant un peu à l'air, mince, cassante comme celle des russulacées mais cotonneuse et élastique. Lait blanc, aqueux, virant lentement couleur brique sur la chair. Saveur et odeur faibles.",
    "habitat": "Le lactaire couleur de suie vient à l'automne, en moyenne montagne, sur terrains acides et notamment dans les sapinières. Vosges et Forêt-Noire sont notamment ses lieux de prédilection, on peut l'y trouver en troupes nombreuses.",
    "edibility": "Il est réputé plus savoureux que les lactaires sanguins (sanguifluus, deliciosus, salmonicolor etc.) et serait donc la meilleure espèce du genre.",
    "lookalikes": "Il ne peut guère se confondre, sans grand risque, qu'avec des espèces proches comme Lactarius picinus ou Lactarius fuliginus, dont les lames sont plus jaunes, mais se reconnaît facilement à son habitat, au contraste (rare chez les lactaires) entre le chapeau brun foncé et les lames blanches ainsi qu'à son pied plissé au sommet."
-  },
-  "en": {
-   "intro": "Lactarius lignyotus (chocolate milky) is a member of the large milk-cap genus Lactarius in the order Russulales. It was first described scientifically by Elias Magnus Fries in 1855.\nThe cap is up to 10 centimetres (4 in) wide and brown. The stalk is brown and white at the base. The flesh oozes a milky latex when split. It has a yellow or ochre spore print.\nIt can be found in coniferous woodland in eastern North America. It is considered edible, but of little interest."
   }
  },
  "photo": {
@@ -97,10 +104,6 @@
   "frenchWikipedia": {
    "title": "Lactarius lignyotus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=217452050"
-  },
-  "englishWikipedia": {
-   "title": "Lactarius lignyotus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1233626401"
   }
  },
  "quality": {

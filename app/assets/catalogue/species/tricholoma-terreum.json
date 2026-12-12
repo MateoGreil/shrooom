@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Schaeff.) P.Kumm.",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Tricholome terreux",
-  "en": "Dirty Tricholoma"
+  "fr": "Tricholome terreux"
  },
  "aliases": [
   "Petit-gris",
@@ -62,31 +61,24 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "c0bcb673ce696bd390de216009b03564558dc0fb"
+    ],
+    "statement": "Q27266$48E01A8E-3354-4CFE-AA0D-8007F05D5B8A",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -116,23 +108,16 @@
  },
  "text": {
   "fr": {
-   "intro": "Tricholoma terreum, le Petit-gris ou Griset, est une espèce de champignonsbasidiomycètes, de la famille des Tricholomataceae. C'est un champignon comestible appréciant surtout les forêts de pins de l'Amérique du Nord et de l'Europe. Le taxonTricholoma myomyces, souvent cité, est parfois considéré comme un synonyme invalide de T. terreum ou parfois reconnu comme une espèce à part entière. De façon générale, le Petit-gris se reconnaît à son chapeau gris feutré-fibrilleux, ses lames typiquement grises, son pied blanchâtre et sa chair inodore. Lors de sa récolte, il faut prendre garde à la confusion avec les champignons toxiquesTricholome de Josserand et Tricholome tigré. Le premier présente une cuticule grasse, un pied taché de rose et une odeur de farine rance et le deuxième est plus imposant et montre un chapeau méchuleux et des lames glauques.",
+   "intro": "Tricholoma terreum, le Petit-gris ou Griset, est une espèce de champignons basidiomycètes, de la famille des Tricholomataceae. C'est un champignon comestible appréciant surtout les forêts de pins de l'Amérique du Nord et de l'Europe. Le taxon Tricholoma myomyces, souvent cité, est parfois considéré comme un synonyme invalide de T. terreum ou parfois reconnu comme une espèce à part entière. De façon générale, le Petit-gris se reconnaît à son chapeau gris feutré-fibrilleux, ses lames typiquement grises, son pied blanchâtre et sa chair inodore. Lors de sa récolte, il faut prendre garde à la confusion avec les champignons toxiques Tricholome de Josserand et Tricholome tigré. Le premier présente une cuticule grasse, un pied taché de rose et une odeur de farine rance et le deuxième est plus imposant et montre un chapeau méchuleux et des lames glauques.",
    "description": "Le chapeau du Tricholome terreux mesure de 4 à 8 cm de diamètre, reste convexe, plus ou moins bosselé et est coloré d'un gris souris à gris foncé. Feutré-laineux, il se marque de fibrilles radiales en vieillissant laissant apparaître la chair blanche. La marge, plus claire, mince, ondulée est souvent lacérée. Les lames échancrées sont inégales, fragiles et blanchâtres à typiquement gris perle assez soutenu. La sporée est blanche. Le pied, de 3 à 8 cm de long pour 0,8 à 1,5 cm de diamètre, est blanchâtre, droit ou légèrement courbé. La chair est blanche à gris clair. Il présente une odeur et une saveur fongiques douces et peu marquées, non farineuse. Les spores mesurent de 4 à 9 μm de long pour 3 à 6 μm de large.",
    "habitat": "Cette espèce ectomycorhizienne se développe dans les bois clairs de conifères d'Europe et d'Amérique du Nord, principalement sous les Pins et notamment le Pin sylvestre, mais également en association avec les Sapins et les Douglas ; plus rarement sous les feuillus. Elle apprécie également les coupe-feux et les endroits dégagés et pousse de façon solitaire, dispersée ou en troupe principalement à l'automne et pendant tout l'hiver dans les régions aux hivers doux à l'instar du pourtour méditerranéen.",
    "edibility": "Sans être un des meilleurs, c'est un champignon comestible apprécié, notamment en mélange avec d'autres espèces, pour son abondance et ses poussées tardives. Ses colonies abondantes sur la côte atlantique européenne en font un des champignons les plus cueillis au Nord de la péninsule ibérique.\nCependant, selon les mesures menées par la CRIIRAD en 1997 et 2015, le Tricholome terreux est une des espèces ayant la plus forte capacité de concentration en césium 137 présent dans le sol de certaines régions suite à l'accident de Tchernobyl.",
    "lookalikes": "Le Tricholome terreux, bon comestible à la saveur douce, peut être confondu avec d'autres espèces âcres, telles que Tricholoma sciodes ou Tricholoma virgatum. Mais l'espèce ressemblante la plus problématique est Tricholoma josserandii, toxique à l'origine de gastro-entérites et pouvant pousser à proximité. Elle se différencie du Petit-gris par sa poussée de fin de saison franche, sa cuticule lisse, son odeur désagréable de farine rance et la légère coloration rosâtre de l'extrémité de son pied. Plus grave est la confusion avec Tricholoma pardinum, le Tricholome tigré, très toxique. Également gris, il pousse plus tôt en saison et surtout en moyenne montagne calcaire et basaltique, il présente un pied plus robuste et un chapeau moins fibrillé radialement que tacheté comme le pelage, non d'un tigre mais d'une panthère."
-  },
-  "en": {
-   "intro": "Tricholoma terreum, commonly known as the mouse tricholoma,grey knight or dirty tricholoma, is a grey-capped mushroom of the large genus Tricholoma. It is found in coniferous woodlands in Europe and North America, and has also been encountered under introduced pine trees in Australia and New Zealand. It is regarded as edible, but is toxic in extremely high quantities.",
-   "description": "The cap is 4–7 centimetres (1+1⁄2–2+3⁄4 inches) wide and evenly covered in fine grey scales. Convex with a slight umbo, it is broadly conical in shape. The whitish stipe is 3–8 cm (1+1⁄4–3+1⁄4 in) long and 1.5 cm (1⁄2 in) wide and has no ring. There is no ring or volva. The whitish flesh is thin, easily broken, and has a pleasant mild to farinaceous smell and taste. The gills are fairly close and adnate to adnexed. The spore print is white. The oval spores are 6–7 μm long by 3.5–4.4 μm wide.",
-   "habitat": "Tricholoma terreum is found in Europe (September–December), where fruiting bodies appear under conifers, particularly pine and spruce, from late summer to late autumn. It can be found in much of North America from August to December, and slightly later on the West Coast. They may also arise in parks near these trees, and grow in fairy rings. They are generally in quite densely populated groups though not bunched. It has been recorded growing under exotic Pinus radiata plantations in Australia.",
-   "edibility": "With a mild taste, the species used to be widely regarded as a good edible. It is seen in markets in France, along with Clitocybe nebularis and Tricholoma portentosum.\nOne 1970s source recommended that inexperienced pickers avoid all grey tricholomas. Chemical tests published in 2014 show that the species may contain toxins which can cause rhabdomyolysis, leading to speculation that the mushroom was poisonous, apparently debunked in 2016. In 2018, research showed that only an abnormal quantity of Tricholoma mushrooms would trigger the rhabdomyolysis, with consumption of about 200 g safe unless there is an individual reaction. A 2024 study also tested for and concluded that toxin levels were negligible enough for T. terreum for it to be considered an edible mushroom.\nOne source lists T. terreum var. cystidiotum as edible but not recommended, as it can easily be confused with poisonous species and species of unknown edibility.",
-   "lookalikes": "It could be confused with the larger (and poisonous) T. pardinum has a mealy smell and cap scales; the edible T. orirubens has fine dark scales and pinkish gills."
   }
  },
  "photo": {
   "file": "photos/tricholoma-terreum.webp",
-  "author": "User:Strobilomyces",
+  "author": "Strobilomyces",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_terreum_20061105wa.jpg",
@@ -149,10 +134,6 @@
   "frenchWikipedia": {
    "title": "Tricholoma terreum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241609138"
-  },
-  "englishWikipedia": {
-   "title": "Tricholoma terreum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1384576594"
   }
  },
  "quality": {

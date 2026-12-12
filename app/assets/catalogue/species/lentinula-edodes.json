@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Berk.) Pegler",
  "family": "Omphalotaceae",
  "name": {
-  "fr": "Shi take",
-  "en": "Shiitake"
+  "fr": "Shi take"
  },
  "aliases": [
   "Lentin comestible",
@@ -34,39 +33,33 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q320999$498444D4-E8F5-478D-B110-753E9EA71AE1",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q320999$8E2E45C6-6FB4-463F-B6DD-365FA6571B79",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -100,14 +93,9 @@
  },
  "text": {
   "fr": {
-   "intro": "Le Lentin du Chêne (Lentinula edodes), Lentin comestible, Shiitake, Shiitaké (du japonais natif shiitake(シイタケ, 椎茸)), ou encore Champignon parfumé (du chinois : 香菇 ; pinyin : xiāng gū), est une espèce de champignonsbasidiomycètes de la famille des Marasmiaceae. C'est un champignon comestible poussant en Extrême-Orient sur le bois de divers feuillus et qui tire son nom japonais de l'arbre shii(シイ, 椎), Castanopsis cuspidata, qui est son hôte historique. C'est un arbre à très petites feuilles, de la famille des Fagaceae.\nCe champignon possède, en plus d'un parfum doux et agréable, des propriétés nutritives remarquables, avec une richesse en vitamines B, vitamine D, fer, potassium. Dans la médecine traditionnelle chinoise, il est considéré comme un élément neutre et orexigène (stimulant l'appétit) en cas d'anorexie.\nEn raison de toutes ces propriétés, c'est un élément récurrent de différentes cuisines chinoise, coréenne ou japonaise.",
+   "intro": "Le Lentin du Chêne (Lentinula edodes), Lentin comestible, Shiitake, Shiitaké (du japonais natif shiitake ()), ou encore Champignon parfumé (du chinois : ; pinyin : ), est une espèce de champignons basidiomycètes de la famille des Marasmiaceae. C'est un champignon comestible poussant en Extrême-Orient sur le bois de divers feuillus et qui tire son nom japonais de l'arbre shii (), Castanopsis cuspidata, qui est son hôte historique. C'est un arbre à très petites feuilles, de la famille des Fagaceae.\nCe champignon possède, en plus d'un parfum doux et agréable, des propriétés nutritives remarquables, avec une richesse en vitamines B, vitamine D, fer, potassium. Dans la médecine traditionnelle chinoise, il est considéré comme un élément neutre et orexigène (stimulant l'appétit) en cas d'anorexie.\nEn raison de toutes ces propriétés, c'est un élément récurrent de différentes cuisines chinoise, coréenne ou japonaise.",
    "description": "L'espèce est caractérisée par un chapeau convexe brun roux et charnu, sur lequel on peut observer des mèches laineuses blanches et des fibrilles. Ses lamelles sont serrées et blanches, tirant vers le beige. Le pied est cylindrique, solide et blanc, et peut comporter un anneau laineux. La chair est blanchâtre.",
    "edibility": "Ce champignon n'était pas réputé avoir de toxicité intrinsèque, mais des données récentes laissent penser qu'on a pu sous-estimer la toxicité naturelle ou acquise de certaines espèces dont celle-ci.\nBien que très consommé en Asie, le shiitake peut provoquer une « toxidermie » (éruptions cutanées) autrefois uniquement connue au Japon et maintenant décrite en Europe (Royaume-Uni, France). Cette éruption est régressive. Son mécanisme n'est pas clair et il pourrait s'agir plus d'une intolérance à l'un de ses composants, le lentinane, un polysaccharide, que d'une réaction allergique. Les recommandations actuelles sont de ne pas consommer ce champignon à l’état cru ou insuffisamment cuit, et ce quel que soit le mode de présentation (frais, séché puis réhydraté dans l’eau, poudre ou infusion).\nLa présence de formaldéhyde dans ces champignons peut poser problème en cas de consommation régulière. L'hétérogénéité des teneurs en formaldéhyde rendant encore plus difficile l'évaluation précise de l'intoxication induite par la consommation de ce champignon. Des doses maximales par jour ont été définies par l'OMS et différents organismes d’État comme la FSA ou l'AFSSA, avec des variabilités selon les pays.\nLe formaldéhyde est reconnu comme cancérigène pour l'homme. Toutes les recommandations sanitaires sont unanimes pour limiter notre exposition à ce polluant et nous inciter à réduire notre exposition le plus possible."
-  },
-  "en": {
-   "intro": "The shiitake (;Japanese:[ɕiꜜːtake]Chinese mushroom, black mushroom, Lentinula edodes or sometimes Lentinus edodes) is an edible mushroom native to East Asia and mainland Southeast Asia, which is cultivated and consumed around the globe. The earliest written records of their cultivation dates to 1209, during the Song dynasty in China.",
-   "habitat": "Shiitake grow in groups on the decaying wood of deciduous trees, particularly shii and other chinquapins, chestnut, oak, maple, beech, sweetgum, poplar, hornbeam, ironwood, and mulberry. Its natural distribution includes warm and moist climates in Southeast Asia.",
-   "edibility": "Rarely, consumption of raw or slightly cooked shiitake mushrooms may cause an allergic reaction called \"shiitake dermatitis\", including an erythematous, micro-papular, streaky pruriginousrash that occurs all over the body including face and scalp, appearing about 24 hours after consumption, possibly worsening by sun exposure and disappearing after 3 to 21 days. This effect – presumably caused by lentinan, a polysaccharide – is more common in East Asia, but may be growing in occurrence in Europe as shiitake consumption increases. Thorough cooking may eliminate the allergenicity."
   }
  },
  "photo": {
@@ -129,10 +117,6 @@
   "frenchWikipedia": {
    "title": "Lentinula edodes",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240593838"
-  },
-  "englishWikipedia": {
-   "title": "Shiitake",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1375418776"
   }
  },
  "quality": {

@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "DC.",
  "family": "Morchellaceae",
  "name": {
-  "fr": "Morillon",
-  "en": "Half-free morel"
+  "fr": "Morillon"
  },
  "aliases": [
   "Mitrophora semilibera",
-  "Morchella semilibera",
   "Helvella hybrida Sowerby",
   "Mitrophora hybrida (Sowerby) Boud.",
   "Mitrophora rimosipes (DC.) Anon.",
@@ -34,11 +32,10 @@
   "Phallus undosus Batsch, 1783"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [
-   "allergenic",
-   "choice"
+   "requiresCooking"
   ],
   "votes": [
    {
@@ -46,27 +43,24 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "fr.wikipedia:article",
+    "value": "requiresCooking",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=240839078"
+    ]
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "allergenic"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q1795398$1999FD7D-15BB-4CC1-81B8-9C1964993097",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal",
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -93,16 +87,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Morchella semilibera, le Morillon ou Morille à moitié libre, est une espèce de champignonsascomycètes de la famille des Morchellaceae. Il est caractérisé par sa profonde vallécule, en effet, le pied est connecté au niveau de la moitié du chapeau, rentrant à l'intérieur et rendant la moitié inférieure pendante \"libre\". C'est un champignon printanier assez commun qui pousse dans les endroits humides. Comme toutes les Morilles, c'est un comestible réputé, qui est toxique cru ou mal cuit.",
+   "intro": "Morchella semilibera, le Morillon ou Morille à moitié libre, est une espèce de champignons ascomycètes de la famille des Morchellaceae. Il est caractérisé par sa profonde vallécule, en effet, le pied est connecté au niveau de la moitié du chapeau, rentrant à l'intérieur et rendant la moitié inférieure pendante \"libre\". C'est un champignon printanier assez commun qui pousse dans les endroits humides. Comme toutes les Morilles, c'est un comestible réputé, qui est toxique cru ou mal cuit.",
    "description": "Le chapeau, qui mesure de 3 à 4 cm de haut, est de forme conique irrégulière ou en pyramide aux angles émoussés. Il n'est que partiellement attaché au pied, laissant les bords nettement libres. Il porte des côtes longitudinales, entre lesquelles de petits plis transverses forment un réseau d'alvéoles assez régulières. Sa couleur varie du bistre à l'ochracé en passant par l'olivâtre.\nLe stipe, long de 10 à 15 cm, est creux et plus ou moins peu granuleux en surface, et s'insére à mi-hauteur à l'intérieur du chapeau. Il est d'abord blanchâtre, puis jaunit avec l'âge et devient bosselé et ridé longitudinalement.\nLa chair est mince, blanche, puis jaunissante et fragile à maturité. Son odeur est nulle à très faiblement fongique à l'état juvénile, et devient plutôt désagréable et même nauséabonde en vieillissant.\nSes spores sont lisses, largement elliptiques, hyalines, mesurant 22-25 x 12-15 µm avec souvent de fines gouttelettes externes à chaque extrémité.\nSes asques sont octosporés, non amyloïdes, 250-300 x 17-20 µm. Les paraphyses sont septées, renflées aux extrémités, mesurant jusqu'à 12-14 µm.",
    "habitat": "Le morillon pousse au printemps dans les endroits aérés, herbeux et humides, comme les lisières, les taillis et les bords de cours d'eau. Il apparaît souvent sous les peupliers, mais aussi les aulnes et les ormes, ou parfois les conifères. Il est assez commun et fructifie d'avril à mai.\nLes analyses phylogénétiques ont montré un strict endémisme des morilles nord-américaines. Le nom Morchella semilibera doit ainsi s'appliquer exclusivement à l'espèce européenne, puisqu'elle a été initialement décrite sur ce continent. Les morilles « à moitié libre » qu'on lui assimilait en Amérique du Nord ont été renommées Morchella punctipes (à l'est) et Morchella populiphila (à l'ouest).",
    "edibility": "Le morillon est un champignon comestible, bien que d'intérêt moindre que les Morilles car peu charnu. Comme toutes les morilles, il ne doit en aucun cas être consommé cru ou insuffisamment cuit. Il contient en effet une toxine entraînant un syndrome hémolytique et urémique (destruction de globules rouges). Une consommation répétée de champignons frais peut aussi provoquer quelques troubles gastriques. En cas de récolte abondante, il est préférable de faire sécher une partie de cette récolte.",
    "lookalikes": "Le Morillon peut être confondu avec d'autres Morilles, en effet certaines autres espèces prennent occasionnellement une apparence avec un pied particulièrement élancé telles que la Morille élevée (Morchella elata) ou la Morille empourprée (Morchella purpurascens), mais leurs vallécule n'est jamais si profonde, entre autres. Deux espèces présentes en Espagne, le Morillon ibérique (Morchella iberica) et le Morillon des peupliers (Morchella populiphila), extrêmement ressemblantes au Morillon, ont elles par contre bien une très large vallécule avec un chapeau attaché à sa moitié. Elles pourraient arriver en France durant les prochaines années, surtout sous les plantations de peupliers américains importés. Toutes ces confusions possibles sont sans danger, la comestibilité de toutes les Morchella étant identique.\nCependant, l'espèce la plus communément confondue avec le Morillon est la Verpe de Bohème (Verpa bohemica), en particulier lorsque celle-ci est mature ou vieille, ses plis normalement distinctifs prenant alors la forme de veines rappelant beaucoup les alvéoles du Morillon, on notera cependant que le Morillon a un pied granulé alors que la Verpe a un pied lisse ou finement zébré horizontalement. Pour lever tout doute, il suffit d'effectuer une coupe verticale ; le chapeau du Morillon est relié à sa moitié au pied, alors que celui de la Verpe de Bohème est connecté uniquement tout en haut du pied, tombant sur toute sa longueur. La même chose peut s'appliquer dans un moindre degrés avec la Verpe conique (Verpa conica). Les Verpes partagent la même comestibilité et toxicité que les Morilles, cependant leur valeur culinaire est généralement considérée comme inférieure.\nIl faut surtout prendre garde à ne pas la confondre avec des Gyromitres, notamment les espèces du complexe du Gyromitre commun (Gyromitra esculenta), dont certaines possèdent un pied plutôt élancé. Cependant, le chapeau des Gyromitres n'est pas du tout alvéolé et est clairement cérébriforme."
-  },
-  "en": {
-   "intro": "Morchella semilibera, commonly called the half-free morel, is a species of fungus in the family Morchellaceae. It is native to Eurasia and is edible.",
-   "description": "The cap grows up to 5 centimetres (2 in) tall and wide, round at first and then conical. The ridges are vertical and slightly darker than the pits, blackish when dry. The underside is whitish and the flesh thin. The buff stalk is up to 10 cm long and 2.5 cm thick.\nThe spores are elliptical and smooth.\nIn age, when the head is smaller compared to the stalk, it can resemble Verpa species.",
-   "habitat": "The species is native to Europe and Asia. It grows individually or in groups in wooded areas."
   }
  },
  "photo": {
@@ -124,10 +113,6 @@
   "frenchWikipedia": {
    "title": "Morchella semilibera",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240839078"
-  },
-  "englishWikipedia": {
-   "title": "Morchella semilibera",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1376504536"
   }
  },
  "quality": {

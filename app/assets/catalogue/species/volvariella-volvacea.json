@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Bull.) Singer",
  "family": "Pluteaceae",
  "name": {
-  "fr": "Volvaire cultivée",
-  "en": "paddy straw mushroom"
+  "fr": "Volvaire cultivée"
  },
  "aliases": [
   "Volvaire asiatique",
@@ -35,9 +34,7 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
@@ -45,21 +42,27 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "c2905abfeb125d855962f33e066d5140dd06052d",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q641656$122D4B6E-F421-4CE2-83A9-11D5BB028CD7",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q641656$00F5B145-B3BC-4848-ADC6-C2814482473A",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -93,23 +96,19 @@
  },
  "text": {
   "fr": {
-   "intro": "Volvariella volvacea, la volvaire volvacée, aussi appelée volvaire cultivée ou volvaire asiatique, est une espèce de champignonsbasidiomycètes de la famille des Plutéacées et du genre Volvariella.",
-   "description": "C'est un champignon très proche de Volvariella speciosa :\n• Chapeau gris-brun clair, fonçant avec l'âge,\n• Lames claires, rosissant par la sporée (contrairement aux amanites),\n• Volve bien entendu, comme son nom l'indique deux fois,\n• Pied élancé, ne portant pas d'anneau,\n• Odeurraphanoïde.\nDe manière plus détaillée :\nLe chapeau mesure 5-6 (voire 7) cm de diamètre. Il est peu charnu, et convexe-parabolique (ovoïde). Le revêtement est sec, lisse, gris vers la marge, presque noir au centre (du disque). La marge du chapeau est d'abord légèrement incurvée, puis droite et déchirée, montrant alors la chair blanche sous-jacente. Le pied est central, de 4-6 (voire 7) × 0,5-0,8 cm, droit à légèrement courbé, cylindrique, presque bulbeux à la base, plein, blanchâtre puis brun-clair et sans anneau. La volve (sorte de voile universel plus ou moins membraneux qui persiste au pied de certains champignons) est en forme de sac, assez grande, 0,5-1 mm d’épaisseur, et va passer par les couleurs suivantes : mate, jaunâtre sali de brun, et finalement gris-brun foncé. Les lamelles sont libres, denses mais non serrées, de 4 à 6 mm large, blanches, puis rosâtres. La chair est mince dans le chapeau et sous forme de fibres dans le pied. Elle est blanche. Cette chair à un goût doux. La sporée est rosâtre.",
+   "intro": "Volvariella volvacea, la volvaire volvacée, aussi appelée volvaire cultivée ou volvaire asiatique, est une espèce de champignons basidiomycètes de la famille des Plutéacées et du genre Volvariella.",
+   "description": "C'est un champignon très proche de Volvariella speciosa :\n• Chapeau gris-brun clair, fonçant avec l'âge,\n• Lames claires, rosissant par la sporée (contrairement aux amanites),\n• Volve bien entendu, comme son nom l'indique deux fois,\n• Pied élancé, ne portant pas d'anneau,\n• Odeur raphanoïde.\nDe manière plus détaillée :\nLe chapeau mesure 5-6 (voire 7) cm de diamètre. Il est peu charnu, et convexe-parabolique (ovoïde). Le revêtement est sec, lisse, gris vers la marge, presque noir au centre (du disque). La marge du chapeau est d'abord légèrement incurvée, puis droite et déchirée, montrant alors la chair blanche sous-jacente. Le pied est central, de 4-6 (voire 7) × 0,5-0,8 cm, droit à légèrement courbé, cylindrique, presque bulbeux à la base, plein, blanchâtre puis brun-clair et sans anneau. La volve (sorte de voile universel plus ou moins membraneux qui persiste au pied de certains champignons) est en forme de sac, assez grande, 0,5-1 mm d’épaisseur, et va passer par les couleurs suivantes : mate, jaunâtre sali de brun, et finalement gris-brun foncé. Les lamelles sont libres, denses mais non serrées, de 4 à 6 mm large, blanches, puis rosâtres. La chair est mince dans le chapeau et sous forme de fibres dans le pied. Elle est blanche. Cette chair à un goût doux. La sporée est rosâtre.",
    "habitat": "En Europe, cette volvaire pousse principalement à l'automne, parfois tardivement, en terrain dégagé, sur des substrats riches en azote (terrains fumés, compost, déchets ménagers, sciure ou copeaux etc.).\nElle pousse également en Afrique tropicale.",
-   "edibility": "C'est un champignon comestible assez estimé.\nL'espèce est cultivée en Asie de l'Est et du Sud-Est, et particulièrement appréciée dans la cuisine chinoise et plus généralement asiatique. On l'appelle cǎogū (草菇, lit. \"champignon de paille\") en chinois, het fuang (ເຫັດເຟືອງ, lit. \"champignon de paille\") en laotien et nấm rơm envietnamien. Sa culture constitue 16 % de la production mondiale de champignons.\nOn la trouve souvent fraîche en Asie, mais en conserves ou séchée hors des pays cultivateurs.\nL'espèce est également consommée en Côte d'Ivoire, où elle est localement appelée \"le champignon des palmiers\".",
+   "edibility": "C'est un champignon comestible assez estimé.\nL'espèce est cultivée en Asie de l'Est et du Sud-Est, et particulièrement appréciée dans la cuisine chinoise et plus généralement asiatique. On l'appelle cǎogū (草菇, lit. \"champignon de paille\") en chinois, het fuang (ເຫັດເຟືອງ, lit. \"champignon de paille\") en laotien et nấm rơm en vietnamien. Sa culture constitue 16 % de la production mondiale de champignons.\nOn la trouve souvent fraîche en Asie, mais en conserves ou séchée hors des pays cultivateurs.\nL'espèce est également consommée en Côte d'Ivoire, où elle est localement appelée \"le champignon des palmiers\".",
    "lookalikes": "Volvariella volvacea n'est proche que des autres volvaires mais son aspect peut prêter à confusion avec des amanites mortelles, notamment l'amanite phalloïde. Le port, la couleur et même l'odeur peuvent se ressembler mais deux critères sont déterminants : l'amanite phalloïde porte un anneau et possède des lames immuablement blanches, ce qui n'est le cas d'aucune volvaire."
-  },
-  "en": {
-   "intro": "Volvariella volvacea (also known as paddy straw mushroom or straw mushroom) is a species of edible mushroom cultivated throughout East and Southeast Asia and used extensively in Asian cuisine. They are often available fresh in regions where they are cultivated, but elsewhere are more frequently found canned or dried. Worldwide, straw mushrooms are the third-most-consumed mushroom.",
-   "description": "In their button stage, straw mushrooms resemble poisonous death caps, but can be distinguished by several mycological features, including their pink spore print (spore prints of death caps are white). The two mushrooms have different distributions, with the death cap generally not found where the straw mushroom grows natively, but immigrants, particularly those from Southeast Asia to California and Australia, have been poisoned due to misidentification."
   }
  },
  "photo": {
   "file": "photos/volvariella-volvacea.webp",
-  "author": "Chong Fat",
-  "license": "Public domain",
+  "author": "James Sowerby ; modifiée par Natr",
+  "license": "Domaine public",
   "licenseUrl": null,
-  "source": "https://commons.wikimedia.org/wiki/File:StrawMushroom.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:1797_Volvariella_volvacea_Sowerby.jpg",
   "selectedBy": "wikidata:P18",
   "modified": true
  },
@@ -123,10 +122,6 @@
   "frenchWikipedia": {
    "title": "Volvaire volvacée",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=232256700"
-  },
-  "englishWikipedia": {
-   "title": "Volvariella volvacea",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387652663"
   }
  },
  "quality": {

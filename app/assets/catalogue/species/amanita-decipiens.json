@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Trimbach) Jacquet.",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Amanite trompeuse",
-  "en": null
+  "fr": "Amanite trompeuse"
  },
  "aliases": [
   "Amanita verna var. decipiens Trimbach"
@@ -25,12 +24,11 @@
  "season": null,
  "text": {
   "fr": {
-   "intro": "Amanita decipiens est une espèce de champignonsvénéneux, basidiomycètes du genre Amanita, de la famille des Amanitacées.\nElle est aussi connue sous les noms d'Amanite trompeuse et d'Amanite printanière trompeuse.",
+   "intro": "Amanita decipiens est une espèce de champignons vénéneux, basidiomycètes du genre Amanita, de la famille des Amanitacées.\nElle est aussi connue sous les noms d'Amanite trompeuse et d'Amanite printanière trompeuse.",
    "description": "Le chapeau de 3 à 8 cm de diamètre est hémisphérique à convexe, avant de prendre une forme plus étalée. Il est de couleur blanche.\nLe stipe lisse, de couleur blanche, mesure entre 6 et 12 cm de hauteur, pour 7 à 15 mm de diamètre. Il est terminé par un bulbe arrondi, sortant d'une volve en sac. Ce champignon présente un anneau anneau mince, qui peut souvent être observé plaqué au pied.\nLorsque de la potasse ou de la soude touche l'amanite trompeuse, cette dernière prend une couleur jaune vive sur la zone de contact.",
    "edibility": "L'amanite trompeuse est mortelle. Les toxines et les symptômes sont les mêmes que ceux de l'amanite phalloïde, l'amanite de printanière et l'amanite vireuse. Ainsi, ces champignons sont responsables du syndrome phalloïdien.",
    "lookalikes": "L'amanite trompeuse est une espèce proche de l'amanite phalloïde, l'amanite de printanière et l'amanite vireuse, ces trois champignons ayant à la fois des lames blanches sous le chapeau, un anneau sur le pied et une volve en sac\nLorsqu'elle est jeune, amanita decipiens peut également être confondue avec l'agaric jaunissant qui est un champignon toxique."
-  },
-  "en": {}
+  }
  },
  "photo": null,
  "taxon": {
@@ -43,8 +41,7 @@
   "frenchWikipedia": {
    "title": "Amanita decipiens",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241967921"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": [

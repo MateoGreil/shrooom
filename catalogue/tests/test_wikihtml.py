@@ -25,6 +25,13 @@ class HtmlToTextTest(unittest.TestCase):
         html = "<dl><dt>Chapeau</dt><dd>5 à 15&nbsp;cm</dd><dt>Lames</dt><dd>Libres, blanches</dd></dl><ul><li>Premier</li><li>Second</li></ul>"
         self.assertEqual(html_to_text(html), "Chapeau : 5 à 15 cm\nLames : Libres, blanches\n• Premier\n• Second")
 
+    def test_omits_foreign_language_markup_but_keeps_scientific_names(self):
+        html = '<p>Il se nomme <i lang="la">Amanita muscaria</i> <span lang="en">fly agaric</span> en latin.</p>'
+        self.assertEqual(html_to_text(html), "Il se nomme Amanita muscaria en latin.")
+
+    def test_preserves_spaces_between_inline_elements(self):
+        self.assertEqual(html_to_text("<i>Champignons</i> <a>mortels</a>"), "Champignons mortels")
+
     def test_line_breaks_inside_a_paragraph_become_new_lines(self):
         self.assertEqual(html_to_text("<p>Ligne un<br />Ligne deux</p>"), "Ligne un\nLigne deux")
 
@@ -42,32 +49,30 @@ class SectionsTest(unittest.TestCase):
     HTML = (
         "<p>intro</p>"
         '<h2 id="a">Description</h2><p>Chair blanche.</p>'
-        '<h3 id="b">Similar species</h3><p>Ressemble à.</p>'
-        '<h2 id="c">Habitat and distribution</h2><p>Sous les chênes.</p>'
+        '<h3 id="b">Espèces similaires</h3><p>Ressemble à.</p>'
+        '<h2 id="c">Habitat et répartition</h2><p>Sous les chênes.</p>'
         '<h3 id="d">Europe</h3><p>Partout en Europe.</p>'
-        '<h2 id="e">Toxicity</h2><p>Mortel.</p>'
+        '<h2 id="e">Toxicité</h2><p>Mortel.</p>'
     )
 
     def test_sections_are_split_with_their_level(self):
         self.assertEqual([(s["level"], s["title"]) for s in split_sections(self.HTML)],
-                         [(2, "Description"), (3, "Similar species"), (2, "Habitat and distribution"), (3, "Europe"), (2, "Toxicity")])
+                         [(2, "Description"), (3, "Espèces similaires"), (2, "Habitat et répartition"), (3, "Europe"), (2, "Toxicité")])
 
     def test_a_section_includes_its_unclaimed_subsections_only(self):
-        self.assertEqual(section_text(self.HTML, "en", "description"), "Chair blanche.")
-        self.assertEqual(section_text(self.HTML, "en", "lookalikes"), "Ressemble à.")
-        self.assertEqual(section_text(self.HTML, "en", "habitat"), "Sous les chênes.\nPartout en Europe.")
-        self.assertEqual(section_text(self.HTML, "en", "edibility"), "Mortel.")
+        self.assertEqual(section_text(self.HTML, "description"), "Chair blanche.")
+        self.assertEqual(section_text(self.HTML, "lookalikes"), "Ressemble à.")
+        self.assertEqual(section_text(self.HTML, "habitat"), "Sous les chênes.\nPartout en Europe.")
+        self.assertEqual(section_text(self.HTML, "edibility"), "Mortel.")
 
     def test_a_missing_role_gives_none(self):
-        self.assertIsNone(section_text(self.HTML, "fr", "lookalikes"))
+        self.assertIsNone(section_text(self.HTML, "missing"))
 
     def test_each_title_is_claimed_by_one_role(self):
-        self.assertEqual(claim_role("Similarity to edible species", "en"), "lookalikes")
-        self.assertEqual(claim_role("Ressemblance avec des espèces comestibles", "fr"), "lookalikes")
-        self.assertEqual(claim_role("Edibility and toxicity", "en"), "edibility")
-        self.assertEqual(claim_role("Comestibilité et usages", "fr"), "edibility")
-        self.assertEqual(claim_role("Habitat et distribution", "fr"), "habitat")
-        self.assertEqual(claim_role("Galerie", "fr"), None)
+        self.assertEqual(claim_role("Ressemblance avec des espèces comestibles"), "lookalikes")
+        self.assertEqual(claim_role("Comestibilité et usages"), "edibility")
+        self.assertEqual(claim_role("Habitat et distribution"), "habitat")
+        self.assertIsNone(claim_role("Galerie"))
 
 
 if __name__ == "__main__":

@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Vittad.) Wasser",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Lépiote pudique",
-  "en": "White Dapperling"
+  "fr": "Lépiote pudique"
  },
  "aliases": [
   "Lépiote lisse",
@@ -41,23 +40,17 @@
   "Mastocephalus naucinus (Fr.) Kuntze, 1891"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "unknown"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -86,17 +79,11 @@
  },
  "text": {
   "fr": {
-   "intro": "La lépiote pudique (Leucoagaricus leucothites) est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae. Elle est entièrement blanche et lisse, au contraire des lépiotes auxquelles elle est souvent associée. Le champignon pousse dans les prés, les haies et les bords de chemin. C'est un comestible relativement apprécié, à condition de ne pas le confondre avec les amanites blanches mortelles, qui se différencient par la présence d'un sac membraneux (volve) à la base du pied.",
+   "intro": "La lépiote pudique (Leucoagaricus leucothites) est une espèce de champignons basidiomycètes de la famille des Agaricaceae. Elle est entièrement blanche et lisse, au contraire des lépiotes auxquelles elle est souvent associée. Le champignon pousse dans les prés, les haies et les bords de chemin. C'est un comestible relativement apprécié, à condition de ne pas le confondre avec les amanites blanches mortelles, qui se différencient par la présence d'un sac membraneux (volve) à la base du pied.",
    "description": "Le chapeau, assez charnu au centre, est d'abord ovoïde, puis s'étale et se déprime chez les spécimens plus âgés. Il mesure entre 3 et 15 cm de diamètre. Sa surface est initialement lisse et d'un blanc pur, puis se craquelle parfois et se teinte de carné, d'ochracé ou de brunâtre en son centre. La marge est fine et légèrement frangée de restes vélaires. Les lames sont larges et libres, serrées, parfois anastomosées près du pied. Elles sont d'abord blanches, puis crème à rose grisâtre à maturité. La sporée est blanche à crème rosâtre pâle. Le stipe est cylindrique et élancé, un peu renflé à la base, et devient vite creux et fragile. Il mesure entre 4 et 12 cm de long. Sa surface est blanche et soyeuse, et se macule de jaune au toucher. Il porte un anneau souvent fugace et coulissant dans son tiers supérieur. La chair est épaisse et tendre, blanche immuable, à saveur douce et odeur faible.",
    "habitat": "C'est un champignon saprotrophe (qui se nourrit de matière organique morte), poussant au sol dans les milieux herbeux ouverts : pelouses, parcs, pâturages, parfois au bord des routes.",
    "edibility": "La lépiote pudique est un champignon comestible, d'un intérêt gastronomique variable en fonction des auteurs. Sa chair est peu parfumée, mais elle peut servir à compléter une récolte de rosés des prés et de marasmes des Oréades.",
    "lookalikes": "La lépiote pudique peut être facilement confondue avec les agarics blancs, et elle est souvent récoltée par mégarde par les amateurs de rosés des prés (Agaricus campestris), d'autant plus qu'elle pousse dans les mêmes milieux. Bien que ses lames puissent avoir la même couleur rosée, elles ne deviennent jamais brunes comme chez les agarics, dont la sporée est brun foncé. Le danger est surtout de la confondre avec les amanites blanches mortelles, comme l'amanite vireuse, l'amanite printanière, ou les formes blanches de l'amanite phalloïde. Ces dernières ne se distinguent nettement que par la présence d'une volve à la base du pied. Il est donc important de déterrer soigneusement et systématiquement les lépiotes pudiques pour s'assurer de l'absence de volve."
-  },
-  "en": {
-   "intro": "Leucocoprinus leucothites, commonly known as the smooth parasol, woman on motorcycle,ma'am on motorcycle,white dapperling, or white agaricus mushroom, is a species of agaric fungus found in disturbed areas.",
-   "description": "The mushroom's cap is 4 to 15 centimetres (1+1⁄2 to 6 in) wide, is granular, white or gray-brown in color then sometimes grayish or pinkish. The flesh may bruise yellowish and the gills reddish. The stipe is 5 to 12 cm long, commonly with a wide base, and bruising yellow or brown. A ring is usually present. The spores are white, smooth, and elliptical. They produce a white spore print.\nIt could be confused for Agaricus species as well as the deadly Amanita ocreata.",
-   "habitat": "Leucocoprinus leucothites has a worldwide distribution with most occurrences in Europe and North America. It can be generally found in disturbed, grassy areas such as gardens and parks, and sometimes in forests.\nThis mushroom has been recorded as a secondary food source for adults of the pleasing fungus beetleTritoma biguttata affinis.",
-   "edibility": "While sometimes regarded as edible, the species is suspected of being poisonous due to gastric-upset-causing toxins. It could also be confused with a deadly Amanita."
   }
  },
  "photo": {
@@ -118,10 +105,6 @@
   "frenchWikipedia": {
    "title": "Leucoagaricus leucothites",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240501329"
-  },
-  "englishWikipedia": {
-   "title": "Leucocoprinus leucothites",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1363006698"
   }
  },
  "quality": {

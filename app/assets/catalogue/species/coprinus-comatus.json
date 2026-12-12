@@ -4,11 +4,9 @@
  "scientificNameAuthorship": "(O.F.Müll.) Pers.",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Coprin chevelu",
-  "en": "Lawyer's Wig"
+  "fr": "Coprin chevelu"
  },
  "aliases": [
-  "Coprinus comatus",
   "Agaricus comatus Mull. ex Fr.",
   "Agaricus comatus O.F.Müll.",
   "Agaricus comatus subsp. comatus",
@@ -56,30 +54,36 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "7f41e9c6f2e8fe85a60c953ced4495695bc7c72a"
+    ],
+    "statement": "Q275125$7446FBAA-F243-4004-A9DE-7BD387097BA7",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "cb4cffd6f7c77c54b96957a2e2e7037f1aaeb2fd",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q275125$95EDF980-D79B-46C6-9F56-655FC01AF4DC",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q275125$138C1A0C-C789-4CC1-BD1B-636360456383",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    9,
@@ -107,18 +111,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Coprinus comatus, de son nom vernaculaire français le Coprin chevelu, est un champignonbasidiomycète comestible du genre Coprinus de la famille des Agaricaceae, il est facilement reconnaissable à la cuticuleméchuleuse du chapeau qui recouvre presque la totalité du stipe.",
+   "intro": "Coprinus comatus, de son nom vernaculaire français le Coprin chevelu, est un champignon basidiomycète comestible du genre Coprinus de la famille des Agaricaceae, il est facilement reconnaissable à la cuticule méchuleuse du chapeau qui recouvre presque la totalité du stipe.",
    "description": "Le chapeau de 6 à 12 cm de large en moyenne (jusqu'à 18 cm), en forme de fuseau fragile lorsque le spécimen est jeune, évolue vers une forme cylindrique, puis vers une forme de cloche à mesure que le champignon vieillit. Ses lames libres et blanches virent rapidement au rose puis au noir d'encre. Le stipe cylindrique de 6 à 15 cm de long et 1 à 1,5 cm de large se détache facilement du chapeau. Il est renflé à la base, avec une couleur évoluant comme celle du pied. Sans volve, il est pourvu d'un anneau en forme de bague mobile. Entièrement lisse et blanche au début, la cuticule devient méchuleuse (mèches retroussées parfois regroupées en écailles, d'où l'épithète spécifique de « chevelu ») crème puis fauve, enfin brune puis noirâtre. Il est déliquescent (le chapeau disparaît, ne laissant parfois que le pied), mais moins fortement que le coprin noir d'encre, Coprinus atramentarius dont le chapeau est plus foncé et ovoïde.\nIl est grégaire dans des lieux souvent inattendus, les jardins publics en ville par exemple.",
    "habitat": "Saprophyte, le Coprin chevelu pousse dans les pelouses, les prairies, les endroits dégagés des bois, les clairières, les bords de chemin et même les jardins, sur sols riches en azote. Comme l'étymologie de son nom l'indique, son substrat idéal est un sol fumé, notamment par du crottin de cheval et plus particulièrement par des crottes de chien, ce qui explique sa présence dans les parcs.",
    "edibility": "Le coprin chevelu est considéré comme un excellent comestible, à condition toutefois de le consommer jeune, c'est-à-dire entièrement blanc à la coupe, s'il y a du noir il est à rejeter. Il est préférable de le manger rapidement après sa récolte, on peut le conserver au réfrigérateur 1 ou 2 jours maximum. Toute partie rosâtre ou brunie doit être rejetée. On peut toutefois le conserver plusieurs jours en l'immergeant totalement dans l'eau. On peut le préparer en sauce blanche. On peut aussi le manger cru, dans une salade.\nLa consommation de boisson alcoolisée avec Coprinus comatus n'est pas dangereuse, ce qui n'est pas le cas avec son cousin Coprinopsis atramentaria (le coprin noir d'encre).\nComme tous les champignons, il peut bioaccumuler des métaux lourds et métalloïdes toxiques. Sa capacité à concentrer le mercure en a fait un candidat pour la dépollution du mercure (bio extraction par fongorémédiation).",
    "lookalikes": "• Le Coprin à odeur de livèche (Coprinus levisticolens), qui est très semblable mais qui sent la chicorée et qui a un pied très radicant.\n• Le Coprin des sables (Xerocoprinus arenarius), qui est très semblable mais qui est plus petit, a un pied très radicant avec une sorte de volve à la base et qui pousse dans les prairies sableuses xérophiles."
-  },
-  "en": {
-   "intro": "Coprinus comatus, commonly known as the shaggy ink cap, lawyer's wig, or shaggy mane, is a species of fungus. The young fruit bodies first appear as white cylinders emerging from the ground, then the bell-shaped caps open out. The white caps are covered with scales, the origin of its common names. The gills beneath the cap are white, then pink, then turn black. This mushroom is unusual because it will turn black and dissolve itself in a matter of hours after being picked or depositing spores.\nThe mushroom is often seen growing about lawns, gravel roads, and waste areas in the Northern Hemisphere and more locally in the Southern Hemisphere. When young it is an excellent edible mushroom but it spoils quickly and resembles some poisonous species.",
-   "description": "The shaggy ink cap is easily recognizable from its almost cylindrical cap which initially covers most of its stem. The cap ranges from 4–8 cm (1+1⁄2–3+1⁄4 in) in width and 6–20 cm (2+1⁄2–8 in) in height. It is mostly white with shaggy scales, which are slightly curling away from the cap and more pale brown at the apex.\nThe free gills change rapidly from white to pink, then deliquesces (melts) into a black liquid filled with spores (hence the \"ink cap\" name). It is deliquescent. The white and fairly thick stipe measures 6–40 cm (2–16 in) high by 1–2.5 cm (1⁄2–1 in) in diameter and has a loose ring near the bottom. Microscopically, the mushroom lacks pleurocystidia. The spore print is black-brown and the spores measure 10–13 by 6.5–8 μm. The flesh is white and the taste mild.",
-   "habitat": "It grows in groups in grasslands and meadows in North America and Europe, from June through to November in the United Kingdom. It appears to have been introduced to Australia, New Zealand, and Iceland.",
-   "edibility": "It is a choice edible mushroom, especially when young, before the gills start to turn black. They should be prepared soon after being collected as the black areas quickly turn bitter. The taste is mild; cooking produces a large quantity of liquid. It can sometimes be used in mushroom soup with parasol mushroom. Large quantities, microwaved then frozen, can be used as the liquid component of risotto, replacing the usual chicken stock. While other mushrooms similar to Coprinus comatus contain coprine and are thus poisonous when consumed with alcohol, this specific species does not have that effect.",
-   "lookalikes": "The mushroom can be confused with the poisonousCoprinopsis picacea (magpie fungus). In America, the 'vomiter' mushroom Chlorophyllum molybdites is responsible for most cases of mushroom poisoning due to its similarity with shaggy mane and other edible mushrooms.Coprinopsis atramentaria (the common ink cap) is similar, and contains coprine which can induce coprine poisoning, particularly when consumed with alcohol.Podaxis pistillaris is also similar."
   }
  },
  "photo": {
@@ -140,10 +137,6 @@
   "frenchWikipedia": {
    "title": "Coprin chevelu",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240264685"
-  },
-  "englishWikipedia": {
-   "title": "Coprinus comatus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388618918"
   }
  },
  "quality": {

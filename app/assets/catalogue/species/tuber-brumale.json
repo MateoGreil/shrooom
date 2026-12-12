@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Vittad.",
  "family": "Tuberaceae",
  "name": {
-  "fr": "Truffe",
-  "en": "Winter Truffle"
+  "fr": "Truffe"
  },
  "aliases": [
   "Rougeotte",
@@ -27,7 +26,12 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q370009$FA8A8987-2250-4C76-B885-8B449DFE4C90",
+    "rank": "normal"
    }
   ]
  },
@@ -63,15 +67,12 @@
  "text": {
   "fr": {
    "intro": "La Tuber brumale, en abrégé brumale, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte aux racines duquel il s'associe."
-  },
-  "en": {
-   "intro": "Tuber brumale, also known as Muscat truffle or winter truffle, is a species of truffle native to Southern Europe. It is naturally present in the soils of many truffle orchards."
   }
  },
  "photo": {
   "file": "photos/tuber-brumale.webp",
   "author": "moi-même",
-  "license": "Public domain",
+  "license": "Domaine public",
   "licenseUrl": null,
   "source": "https://commons.wikimedia.org/wiki/File:Tuber_brumale_-_Vue_sur_la_tranche_coup%C3%A9e.jpg",
   "selectedBy": "wikidata:P18",
@@ -87,10 +88,6 @@
   "frenchWikipedia": {
    "title": "Tuber brumale",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=239183328"
-  },
-  "englishWikipedia": {
-   "title": "Tuber brumale",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1323706141"
   }
  },
  "quality": {

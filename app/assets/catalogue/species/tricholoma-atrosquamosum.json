@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Sacc.",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Tricholome à squames noires",
-  "en": "Dark Scaled Knight"
+  "fr": "Tricholome à squames noires"
  },
  "aliases": [
   "Agaricus atrosquamosus Chevall.",
@@ -26,31 +25,17 @@
   "Trocholoma atrosquamosum var. squarrulosum (Bres.) Pearson & Dennis"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -79,16 +64,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Tricholoma atrosquamosum, le Tricholome à écailles noires, est une espèce de champignons(Fungi) du genreTricholoma. Il pousse en association avec les arbres à feuilles caduques sur les sols calcaires. Il est dispersé sur l'ensemble de l'écozone holarctique dont le Québec et l'Europe mais est globalement assez rare. Il s'agit d'une espèce comestible recherchée à la saveur farineuse et parfois poivrée.",
-   "description": "Le chapeau mesure de 4 à 10cm de largeur ; il est couvert d'écailles gris-marron foncé. Les jeunes spécimens ont un chapeau plus conique qui devient convexe, voire plat, avec l'âge. Il est généralement plus sombre que celui des autres tricholomes à chapeau gris. Le stipe mesure de 2,5 à 8cm de hauteur pour de 0,7 à 2cm de largeur et ne possède pas d'anneau ; il est gris avec de petites écailles noirâtres pouvant le recouvrir entièrement ou être restreintes au sommet de la tige ; sa base peut être teintée de vert ou de rose, et devient rougeâtre en séchant. Les lames, gris-marron, peuvent être adnées ou libres. Le champignon présente un goût et une odeur farineux, mais ceux-ci peuvent être fruités, poivrés ou épicés.\nLa variété squarrulosum se différencie de la variété type atrosquamosum par son pied blanchâtre et soyeux ne présentant pas de mèches grises ou très peu.",
+   "intro": "Tricholoma atrosquamosum, le Tricholome à écailles noires, est une espèce de champignons(Fungi) du genre Tricholoma. Il pousse en association avec les arbres à feuilles caduques sur les sols calcaires. Il est dispersé sur l'ensemble de l'écozone holarctique dont le Québec et l'Europe mais est globalement assez rare. Il s'agit d'une espèce comestible recherchée à la saveur farineuse et parfois poivrée.",
+   "description": "Le chapeau mesure de 4 à 10 cm de largeur ; il est couvert d'écailles gris-marron foncé. Les jeunes spécimens ont un chapeau plus conique qui devient convexe, voire plat, avec l'âge. Il est généralement plus sombre que celui des autres tricholomes à chapeau gris. Le stipe mesure de 2,5 à 8 cm de hauteur pour de 0,7 à 2 cm de largeur et ne possède pas d'anneau ; il est gris avec de petites écailles noirâtres pouvant le recouvrir entièrement ou être restreintes au sommet de la tige ; sa base peut être teintée de vert ou de rose, et devient rougeâtre en séchant. Les lames, gris-marron, peuvent être adnées ou libres. Le champignon présente un goût et une odeur farineux, mais ceux-ci peuvent être fruités, poivrés ou épicés.\nLa variété squarrulosum se différencie de la variété type atrosquamosum par son pied blanchâtre et soyeux ne présentant pas de mèches grises ou très peu.",
    "habitat": "Tricholoma atrosquamosum peut être trouvé en Amérique du Nord et en Europe. Il est globalement rare en Europe, et même en danger d'extinction aux Pays-Bas et en Tchéquie. Il est souvent riverain d'espèces comme Fagus (hêtres) ou Picea (épicéa) sur des sols calcaires. La variété squarrulosum est aussi rare (bien que plus répandu en Europe méridionale et souvent riveraine de Quercus (chênes), Pinus (pins) ou Fagus (hêtres) sur sol calcaire ; elle apparaît entre septembre et novembre. Les deux variétés sont rares dans les îles britanniques.",
    "edibility": "Les deux variétés squarrulosum et atrosquamosum sont comestibles, et même parfois très recherchées. Elles peuvent être confondues avec Tricholoma pardinum, toxique, qui est généralement plus gros et qui ne possède pas d'arôme de poivre."
-  },
-  "en": {
-   "intro": "Tricholoma atrosquamosum, commonly known as dark-scaled knight, is an edible gilled mushroom native to Europe. The grey-capped fruit bodies are generally found singly or in small groups in deciduous woodland on chalk-based soils.",
-   "description": "The cap is 4–10 cm (1.5–4 in) wide and covered with dark grey-brown scales. Young specimens have more conical caps which become convex to flat with maturity. It is generally darker than other grey-capped tricholomas. The stout stipe is 2.5–8 cm (0.98–3.15 in) high and 0.7–2 cm (0.28–0.79 in) wide and has no ring. It is grey with tiny blackish scales either all over or restricted to the apex. The base of the stipe can be tinged greenish or pinkish, and becomes reddish upon drying. The pale grey-brown gills are adnate or free (unattached to the stipe). The mushroom has a mealy smell and taste, though there can be a fruity, peppery or spicy edge to the former. The spore print is white.",
-   "habitat": "Tricholoma atrosquamosum is found in North America and Europe. It is generally rare in Europe, and in danger of extinction in the Netherlands. The fruit bodies appear under deciduous and coniferous trees, particularly beech and spruce on chalky (calcareous) soils. Variety squarrulosum is also rare (though more widely distributed in southern Europe), and associated with oak, pine and spruce on chalk soils, with its fruit bodies appearing September to November. Both subspecies are rare in the British Isles.",
-   "edibility": "Both subspecies are edible, and highly regarded by some. They can be confused with darker specimens of the poisonous T. pardinum, which is generally a larger mushroom and lacks the peppery aroma."
   }
  },
  "photo": {
@@ -110,10 +89,6 @@
   "frenchWikipedia": {
    "title": "Tricholoma atrosquamosum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=187945432"
-  },
-  "englishWikipedia": {
-   "title": "Tricholoma atrosquamosum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1194754335"
   }
  },
  "quality": {

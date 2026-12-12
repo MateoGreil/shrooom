@@ -5,25 +5,26 @@ import json
 import shutil
 from pathlib import Path
 
+from toxicity import ARS_URL, MNHN_URL
+
 SCHEMA_VERSION = 1
 LICENSE = {
     "name": "CC BY-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "notice": {
-        "fr": "Les textes des fiches sont adaptés de Wikipédia (fr et en) et redistribués sous la même licence. "
-              "Les noms proviennent de GBIF, Taxref (MNHN) et Catalogue of Life (CC BY 4.0). "
+        "fr": "Les textes des fiches sont adaptés de Wikipédia en français et redistribués sous la même licence. "
+              "Les noms proviennent de TAXREF (MNHN), de GBIF, de Wikidata et de Wikipédia en français. "
+              "Le Muséum national d’Histoire naturelle et l’ARS Normandie documentent les risques mortels de certaines espèces. "
               "Les photos gardent leur propre licence, indiquée sur chaque fiche.",
-        "en": "Species texts are adapted from Wikipedia (fr and en) and redistributed under the same licence. "
-              "Names come from GBIF, Taxref (MNHN) and Catalogue of Life (CC BY 4.0). "
-              "Photos keep their own licence, credited on each sheet.",
     },
 }
 SOURCES = [
-    {"id": "fr.wikipedia", "name": "Wikipédia (fr)", "license": "CC BY-SA 4.0", "url": "https://fr.wikipedia.org"},
-    {"id": "en.wikipedia", "name": "Wikipedia (en)", "license": "CC BY-SA 4.0", "url": "https://en.wikipedia.org"},
+    {"id": "fr.wikipedia", "name": "Wikipédia en français", "license": "CC BY-SA 4.0", "url": "https://fr.wikipedia.org"},
     {"id": "wikidata", "name": "Wikidata", "license": "CC0", "url": "https://www.wikidata.org"},
-    {"id": "commons.wikimedia.org", "name": "Wikimedia Commons", "license": "see each photo", "url": "https://commons.wikimedia.org"},
-    {"id": "gbif", "name": "GBIF (Taxref, Catalogue of Life)", "license": "CC BY 4.0", "url": "https://www.gbif.org"},
+    {"id": "mnhn", "name": "Muséum national d’Histoire naturelle", "license": "Référence documentaire", "url": MNHN_URL},
+    {"id": "ars-normandie", "name": "Agence régionale de santé Normandie", "license": "Référence documentaire", "url": ARS_URL},
+    {"id": "commons.wikimedia.org", "name": "Wikimedia Commons", "license": "Indiquée pour chaque photo", "url": "https://commons.wikimedia.org"},
+    {"id": "gbif", "name": "GBIF (TAXREF, Catalogue of Life)", "license": "CC BY 4.0", "url": "https://www.gbif.org"},
 ]
 
 

@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Farl. ex Murrill",
  "family": "Strophariaceae",
  "name": {
-  "fr": "Cepe de paille",
-  "en": "Wine Roundhead"
+  "fr": "Cepe de paille"
  },
  "aliases": [
   "Cèpe de paille",
@@ -24,33 +23,17 @@
   "Stropharia rugosoannulata f. lutea Hongo"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -83,16 +66,10 @@
  },
  "text": {
   "fr": {
-   "intro": "La Strophaire à anneau rugueux (Stropharia rugosoannulata) est une espèce de champignonsbasidiomycètes de la famille des Strophariaceae. Elle est facilement reconnaissable à son chapeau brun vineux, ses lames violacées, son anneau denté et aux cordons mycéliens qui prolongent son pied. Elle est assez commune en Amérique du Nord et en Europe, où elle pousse naturellement sur l'humus des milieux urbains ou des forêts de feuillus. Bien qu'il ait été découvert aux États-Unis, le champignon est surtout connu en Allemagne et en Europe centrale, où sa culture dans les jardins a été mise à la mode dans les années 1970. C'est un comestible acceptable, qui compense son goût un peu fade par sa taille importante.",
+   "intro": "La Strophaire à anneau rugueux (Stropharia rugosoannulata) est une espèce de champignons basidiomycètes de la famille des Strophariaceae. Elle est facilement reconnaissable à son chapeau brun vineux, ses lames violacées, son anneau denté et aux cordons mycéliens qui prolongent son pied. Elle est assez commune en Amérique du Nord et en Europe, où elle pousse naturellement sur l'humus des milieux urbains ou des forêts de feuillus. Bien qu'il ait été découvert aux États-Unis, le champignon est surtout connu en Allemagne et en Europe centrale, où sa culture dans les jardins a été mise à la mode dans les années 1970. C'est un comestible acceptable, qui compense son goût un peu fade par sa taille importante.",
    "description": "Le chapeau, qui peut mesurer jusqu'à 20 cm de diamètre, est d'abord campanulé ou convexe, puis s'étale tout en restant souvent faiblement umboné. Il est un peu viscidule et irrégulièrement couvert de restes vélaires blanchâtres, puis devient craquelant avec l'âge. Il est acajou à vineux violacé lorsqu'il est frais, et progressivement plus pâle, tan, ou même presque crème en vieillissant, plus jaune au sec. La marge est très nettement enroulée puis incurvée, et longtemps appendiculée de restes vélaires. Les lames sont adnées et blanches, puis gris-violet. Le stipe, qui est égal ou parfois clavé vers la base, mesure entre 5 et 18 cm de long pour 1 à 3 cm d'épaisseur. Il porte un anneau persistant supère, ample et membraneux, qui est souvent segmenté ou denté en dessous et sillonné ou strié au-dessus. Celui-ci est blanc, mais vite noirci par la sporée. La base du pied est reliée à de nombreux cordons mycéliens blancs. Sa surface est jaune ochracé et finement écailleuse au-dessus de l'anneau, et glabre ou fribrilleuse en dessous. La chair est blanche, épaisse et assez ferme. Elle a une saveur douce ou faiblement amère et raphanoïde. Son odeur est d'abord assez indistincte, plus ou moins métallique, puis semblable à celle des cèpes séchés en vieillissant. La sporée est gris-pourpre très foncé.",
    "habitat": "C'est une espèce saprotrophe qui pousse en troupe sur l'humus, comme la paille, les copeaux de bois ou la sciure, ainsi que dans les milieux urbains ouverts comme les jardins ou les parcs, dans les forêts de feuillus, dans les pâturages et les champs cultivés.\nElle assez commune et répandue à travers toute l'Amérique du Nord et l'Europe, où elle pourrait avoir été introduite. Elle aurait également été introduite en Australie et en Nouvelle-Zélande. La fructification intervient de mai à octobre, surtout par temps frais.",
    "edibility": "C'est une des seules strophaires qui soit comestible et elle est cultivée pour l'alimentation. Elle est légèrement parfumée et son goût est un peu fade, mais elle présente l'avantage d'être grande et charnue. En Europe centrale, elle est servie mijotée, grillée ou marinée. Néanmoins, la consommation de spécimens sauvages pourrait provoquer des gastro-entérites chez certaines personnes."
-  },
-  "en": {
-   "intro": "Stropharia rugosoannulata, commonly known as the wine cap,wine-red stropharia,wine cap stropharia, garden giant, burgundy mushroom, or king stropharia, is a species of agaric mushroom in the family Strophariaceae found in North America. It is regarded as a choice edible.",
-   "description": "The mushroom can grow to 20 centimetres (8 inches) high with a reddish-brown convex to flattening cap up to 30 cm (12 in) across, the size leading to another colloquial name godzilla mushroom. The gills are typically adnate, initially pale, then grey and finally dark purple-brown in colour. The spore print is dark purple-brown to black.\nThe firm flesh is white, as is the tall stem, which bears a wrinkled ring.",
-   "habitat": "The species is found on wood chips across North America in summer and autumn. It is also found in Europe, and has been introduced to Australia and New Zealand.",
-   "lookalikes": "It can resemble some members of its genus, such as S. hornemannii, as well as Agaricus (the gills of which are usually more pink)."
   }
  },
  "photo": {
@@ -114,10 +91,6 @@
   "frenchWikipedia": {
    "title": "Stropharia rugosoannulata",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=225101857"
-  },
-  "englishWikipedia": {
-   "title": "Stropharia rugosoannulata",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388687353"
   }
  },
  "quality": {

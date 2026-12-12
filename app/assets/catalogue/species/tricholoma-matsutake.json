@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(S.Ito & S.Imai) Singer",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Matsutaké",
-  "en": "Matsutake"
+  "fr": "Matsutaké"
  },
  "aliases": [
   "Tricholome Matsutaké",
@@ -29,26 +28,26 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q509308$22C5E213-61EE-4951-BD0C-E0CFA38D0707",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "0856301f4bc37dc4c91142de82f21b41dcd0360e"
+    ],
+    "statement": "Q509308$7C0D9FB9-F97B-4023-8864-E4B103CCA394",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -75,15 +74,9 @@
  },
  "text": {
   "fr": {
-   "intro": "Le matsutaké (マツタケ, 松茸, « champignon du pin ») est un champignon tricholome très prisé dans la cuisine japonaise. Le terme matsutaké (prononcé mattaké dans le Kansai) est en usage dans tout l'archipel et à tous les titres :\n• scientifique international, c'est le binôme latin : Tricholoma matsutake, Armillaria magnivelaris.\n• nom japonais normalisé ou scientifique national (和名 / 日本の学名) : écriture phonétique dite katakana : マツタケ (matsutake),\n• commercial et littéraire (au Japon), en hiragana (ou en kanjis : まつたけ [littéraire et poétique], まったけ [mattaké], 松茸, « champignon du Pin ».\nChose rare, il n'est pas concurrencé par d'autres noms vernaculaires ou régionaux. Par contre, la forte consommation annuelle au Japon (3 000 t environ, dont la moitié est importée), et un prix de vente au détail sur le marché intérieur pouvant atteindre 100 000 à 160 000 yens (800 à 1 280 €) le kilogramme, encouragent une synonymisation outrancière des espèces ou variétés ressemblantes, mais distinctes, poussant dans des milieux très différents, pour tenter de s'octroyer une sorte d'appellation d'origine contrôlée ou un label de qualité.\nAu sens strict, le matsutaké « vrai », identifiable à son parfum caractéristique, serait inféodé aux racines de Pinus densiflora Sieb. et Zucc. [ Aka-matsu ], un des arbres les plus communs au Japon. Les forêts dites « à matsutaké » sont bien plus lucratives pour leurs matsu-takés que pour la valeur marchande du bois d'Aka-matsu.\nL'abondance de ses poussées traditionnelles, sa grande taille et son parfum suave, aromatique, exercent sur les Japonais une fascination qui alimente une frénésie automnale de parties de chasse (松茸狩り, Matsutaké-kari), avec barbecues pour le cuisiner et le déguster in situ.\nC'est le plus prisé des champignons dans la civilisation et la gastronomie japonaise où il arrive en tête devant la truffe du Périgord et la truffe du Piémont, caractérisé par son parfum sui generis, à la fois « suave et capiteux », immortalisé par l'adage : « Qui dit fragrance dit matsutaké, qui dit saveur dit shimeji » [textes anciens, proverbes, cueillette figurée par des statuaires de l'époque Yayoi, etc.). Son nom en chinois : 鲍鱼菇 ; pinyin : bàoyúgū ; litt. « champignon ormier » ou encore chinois : 松菌 ; pinyin : sōngjūn ; litt. « bactérie des pins ».",
+   "intro": "Le matsutaké (, « champignon du pin ») est un champignon tricholome très prisé dans la cuisine japonaise. Le terme matsutaké (prononcé mattaké dans le Kansai) est en usage dans tout l'archipel et à tous les titres :\n• scientifique international, c'est le binôme latin : Tricholoma matsutake, Armillaria magnivelaris.\n• nom japonais normalisé ou scientifique national (和名 / 日本の学名) : écriture phonétique dite katakana : (),\n• commercial et littéraire (au Japon), en hiragana (ou en kanjis : [littéraire et poétique], [mattaké], , « champignon du Pin ».\nChose rare, il n'est pas concurrencé par d'autres noms vernaculaires ou régionaux. Par contre, la forte consommation annuelle au Japon (3 000 t environ, dont la moitié est importée), et un prix de vente au détail sur le marché intérieur pouvant atteindre 100 000 à 160 000 yens (800 à 1 280 €) le kilogramme, encouragent une synonymisation outrancière des espèces ou variétés ressemblantes, mais distinctes, poussant dans des milieux très différents, pour tenter de s'octroyer une sorte d'appellation d'origine contrôlée ou un label de qualité.\nAu sens strict, le matsutaké « vrai », identifiable à son parfum caractéristique, serait inféodé aux racines de Pinus densiflora Sieb. et Zucc. [ Aka-matsu ], un des arbres les plus communs au Japon. Les forêts dites « à matsutaké » sont bien plus lucratives pour leurs matsu-takés que pour la valeur marchande du bois d'Aka-matsu.\nL'abondance de ses poussées traditionnelles, sa grande taille et son parfum suave, aromatique, exercent sur les Japonais une fascination qui alimente une frénésie automnale de parties de chasse (, Matsutaké-kari), avec barbecues pour le cuisiner et le déguster in situ.\nC'est le plus prisé des champignons dans la civilisation et la gastronomie japonaise où il arrive en tête devant la truffe du Périgord et la truffe du Piémont, caractérisé par son parfum sui generis, à la fois « suave et capiteux », immortalisé par l'adage : « Qui dit fragrance dit matsutaké, qui dit saveur dit shimeji » [textes anciens, proverbes, cueillette figurée par des statuaires de l'époque Yayoi, etc.). Son nom en chinois : ; pinyin : ; litt. « champignon ormier » ou encore chinois : ; pinyin : ; litt. « bactérie des pins ».",
    "description": "• Chapeau de 8 à 20 cm de diamètre, atteignant parfois 30 cm, initialement sphérique, devenant convexe avant de s'étaler. La surface est revêtue d'écailles fibrilleuses brun jaunâtre pâle ou brun châtain pouvant noircir (brun noir) avec l'âge et se fendre radialement pour laisser apparaître çà et là la chair blanche sous-jacente. La marge du chapeau est enroulée vers l'intérieur.\n• Stipe 10-20 x 1,5-3 cm (les spécimens géants atteignent jusqu'à 30 cm de long), massif, d'épaisseur égale ou légèrement atténué vers le haut, solide, la surface est blanche au-dessus de l'anneau, la partie inférieure engainée dans une armille fibrilleuse brune semblable à celle du chapeau ; anneau tendre, persistant ;\n• les spores largement circulaires, 6,5 ~ 7,5 x 4,5 à 6,5 µm. Il fait parfois une courte apparition pendant la saison des pluies (juin), mais c'est en octobre qu'il colonise principalement la litière des forêts de pins rouges du en formant souvent des ronds de fées. Comestible réputé. Distribution: Japon (toutes régions), Corée, Chine, Taïwan.",
    "habitat": "• À l'origine, le nom « matsutaké » renvoie uniquement à l'espèce japonaise, décrite par S. Ito et S. Imai, Tricholoma matsutake, mais depuis les années 80, le nom fait référence à un groupe d'espèces ressemblantes susceptibles d'être vendues aux gourmets japonais ! (Hosford et al., 1997).\n• Au sens strict défini par son habitat et son parfum, Tricholoma matsutake était réputé abondant et largement distribué au Japon, puis il fut signalé en Corée, Chine et Taïwan. En fait, le statut endémique a été attribué à très peu d'espèces japonaises compte tenu du retard de l'inventaire dans les pays voisins d'Extrême-Orient et d'Asie du Sud-Est, exception faite de l'ancien « extrême orient soviétique » abondamment prospecté par Bondartsev. Hongo la classe dans la zone Extrême-Orientale.\n• Il y aurait une quinzaine d'espèces et au moins une variété réparties dans le monde selon Zang, 1990; Liu et al., 1999, à briguer \" l'appellation Matsutaké\".\n• En Asie, il s'agit principalement de T. matsutake, dont la distribution s'est quelque peu élargie.\n• En Amérique du Nord, c'est le T. magnivelare (« American matsutake »).\n• En Europe, T. caligatum, (European matsutake) loc. cit.\n• Des espèces apparentées : T. bakamatsutake, T. quercicola, T. fulvocastaneum et T. robustum.\n• Et jusqu'en Océanie (Wang et al., 1997).\n• Rien qu'en Chine, cinq espèces (et une variété) auraient été identifiées dans au moins huit provinces (Liu et al., 1999), dont T. matsutake est la plus précieuse et fait l'objet d'une exploitation intensive. Il est activement recherché en Corée et en Chine, dans la région autonome du Guangxi et la province du Yunan, dans le Sud de la Chine..\n• Mais ces sosies de treizième zone n'atteignent pas 10% de la valeur du véritable matsutaké de Nagano ou de Saijô. Ceci semble dû en grande partie à la dégradation ou l'inadéquation de l'odeur, le délai de livraison et le manque de fraîcheur. Il en va de même pour des espèces japonaises très proches comme le Tricholoma bakamatsutake."
-  },
-  "en": {
-   "intro": "Matsutake (Japanese: 松茸/マツタケ), Tricholoma matsutake, is a species of mushroom, with a cap that can reach up to 40 centimetres (16 in) wide. It resembles at least one poisonous species.\nGrowing in Eurasia and North America, it is a mycorrhizal species. It is a choice edible mushroom prized in Japanese cuisine.",
-   "description": "The cap, stem, and gills are initially white then discolor brownish. Similarly dark fibrils appear on the cap and stalk. The cap can reach up to 40 centimetres (16 in) across while the stem is up to 25 cm (9+3⁄4 in) long and 5 cm thick. A ring is usually present. The flesh is white and firm, with a cinnamon-like aroma. The spore print is white.",
-   "habitat": "Matsutake mushrooms grow in East Asia, South Asia (Bhutan), and Southeast Asia (Laos), parts of Europe such as Estonia, Finland, Norway, Poland, Sweden, and in northern North America, especially the Pacific Northwest around November.\nMatsutake mushrooms grow under trees and are usually concealed under litter on the forest floor, forming a symbiotic relationship with roots of various tree species, typically in fir and pine forests. In Korea and Japan, matsutake mushrooms are most commonly associated with Pinus densiflora. In China, matsutake (Chinese: 松茸; pinyin: sōngróng) is mainly distributed in the northeast and southwest regions. In the northeast, the growth of matsutake depends on the P. densiflora, its distribution is the same as that of P. densiflora.Longjing City, Jilin Province, China is known as the \"Hometown of Matsutake\". \"天佛指山/Tianfozhi Mountain\" in Longjing has been approved as a national nature reserve by the State Council of China. This is the first nature reserve for an edible mushroom and its ecosystem in China.",
-   "lookalikes": "In Japan, several closely related species have been found, including Tricholoma bakamatsutake (baka-matsutake – 'fool's matsutake' in Japanese), T. fulvocastaneum (nise-matsutake – 'fake matsutake'), and T. robustum (matsutake-modoki – 'imitation of matsutake'). Of those species, only baka-matsutake has a taste similar to that of matsutake. Both baka-matsutake and nise-matsutake grow in Fagaceae forests, while matsutake-modoki grows in the same pine forests as the genuine matsutake.\nIn the North American Pacific Northwest, T. murrillianum is found in coniferous forests of one or more of the following tree species: western hemlock, Douglas-fir, Noble fir, Shasta red fir, Sugar pine, Ponderosa pine, or Lodgepole pine. In California and parts of Oregon, it is also associated with hardwoods, including Tanoak, Madrone, Rhododendron, Salal, and Manzanita. In northeastern North America, the closely related mushroom Tricholoma magnivelare is generally found in Jack pine forests. A 2000 report categorized T. nauseosum as a synonym of T. matsutake.Inocybe pyriodora is a small poisonous lookalike with brown spores."
   }
  },
  "photo": {
@@ -105,10 +98,6 @@
   "frenchWikipedia": {
    "title": "Matsutaké",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241136635"
-  },
-  "englishWikipedia": {
-   "title": "Matsutake",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1379287216"
   }
  },
  "quality": {

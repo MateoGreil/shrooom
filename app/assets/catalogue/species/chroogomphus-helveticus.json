@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Singer) M.M.Moser",
  "family": "Gomphidiaceae",
  "name": {
-  "fr": "Gomphide helvétique",
-  "en": null
+  "fr": "Gomphide helvétique"
  },
  "aliases": [
   "Gomphidius helveticus Singer"
@@ -21,7 +20,12 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q111697$e31525f3-4da8-26f9-0305-1875eb44a7d2",
+    "rank": "normal"
    }
   ]
  },
@@ -54,12 +58,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Le Gomphide helvétique (Chroogomphus helveticus) est un champignonbasidiomycète de la famille de Gomphidiaceae.\nIl est jaune ou orange et se teinte de rouge brique au moindre contact. C'est une espèce européenne d'altitude assez rare que l'on rencontre dans les Alpes, les Carpates et les zones montagneuses des Balkans. Il pousse sous les conifères et parasite parfois d'autres champignons qui partagent le même milieu. Il est comestible, mais peu apprécié, et comme il peut être confondu avec certains cortinaires mortels, sa cueillette est plutôt déconseillée.",
+   "intro": "Le Gomphide helvétique (Chroogomphus helveticus) est un champignon basidiomycète de la famille de Gomphidiaceae.\nIl est jaune ou orange et se teinte de rouge brique au moindre contact. C'est une espèce européenne d'altitude assez rare que l'on rencontre dans les Alpes, les Carpates et les zones montagneuses des Balkans. Il pousse sous les conifères et parasite parfois d'autres champignons qui partagent le même milieu. Il est comestible, mais peu apprécié, et comme il peut être confondu avec certains cortinaires mortels, sa cueillette est plutôt déconseillée.",
    "description": "Le chapeau est d'abord convexe puis plus ou moins aplati et mamelonné, et mesure entre 3 et 5 cm de diamètre. Sa surface est matte et sèche, finement feutrée à squamuleuse, bien que les écailles ne soient pas très visibles par temps humide ou chez les vieux spécimens. Elle est jaune à abricot, souvent teintée de rose ou de violet, et devient orange brique au toucher. La marge est aiguë et enroulée au début. Les lames sont épaisses et moyennement espacées, nettement décurrentes et facilement séparables. Elles sont d'abord subconcolores au chapeau, puis sont teintées de gris par les spores. Le stipe, de la même couleur, est souvent effilé à la base et mesure entre 3 et 6 cm de long. Il est fibrilleux, orné de restes vélaires filamenteux à l'apexet d'un mycélium jaune pâle ou rosâtre à la base. La chair est épaisse au centre du chapeau, ferme et fibreuse dans le pied, de couleur jaunâtre orangée. Sa saveur est douce et son odeur agréable et un peu fruitée.\nIl ressemble beaucoup au Gomphide rutilant (Chroogomphus rutilus) avec lequel on l'a longtemps confondu. Le genre comprend d'autres espèces assez proches, comme Chroogomphus tomentosus, pour l'instant inconnu en Europe, ou Chroogomphus mediterraneus, qui est plutôt méditerranéen. Il existe aussi un risque de confusion avec les cortinaires mortels comme le Cortinaire de montagnes (Cortinarius orellanus).",
    "habitat": "Le Gomphide helvétique est une espèce ectomycorhizienne qui pousse dans les forêts de conifères et mixtes. Il a été initialement décrit sous le pin des Alpes (Pinus cembra), puis également trouvé en symbiose avec l'épicéa (Picea abies) et le mélèze (Larix decidua). Il forme parfois des associations tripartites avec d'autres champignons de l'ordre des Boletales : avec Rhizopogon vulgaris sous épicéa, et avec le Bolet de Sibérie (Suillus sibiricus) et le Bolet larmoyant (Suillus plorans) sous pin des Alpes. Ses hyphes forment alors des suçoirs (haustorium) qui s'insèrent dans les cellules de l'ectomycorhize pour en absorber l'eau et les nutriments.\nC'est une espèce européenne qui apparaît surtout en altitude, dans les Alpes, les Carpates et les hautes montagnes des Balkans. Elle fructifie en automne, en septembre et octobre.",
    "edibility": "Le Gomphide helvétique est comestible, mais jugé sans valeur. Il aurait tendance à noircir les sauces à cause de sa sporée foncée. En Suisse, l'espèce fait partie de la liste des champignons admis comme champignons comestibles établie par ordonnance du Département fédéral de l'intérieur."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/chroogomphus-helveticus.webp",
@@ -80,8 +83,7 @@
   "frenchWikipedia": {
    "title": "Chroogomphus helveticus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=212813490"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

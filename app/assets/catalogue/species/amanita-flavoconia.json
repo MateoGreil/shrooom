@@ -4,11 +4,9 @@
  "scientificNameAuthorship": "G.F.Atk.",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Amanite à voile jaune",
-  "en": "Yellow Patches"
+  "fr": "Amanite à voile jaune"
  },
  "aliases": [
-  "Amanita flavoconia",
   "Amanita flavoconia var. inquinata Tulloss, Ovrebo & Halling",
   "Amanita flavoconia var. sinapicolor Tulloss, Ovrebo & Halling",
   "Amplariella flavoconia (G.F.Atk.) E.-J.Gilbert",
@@ -22,16 +20,10 @@
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "unknown"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    6,
@@ -65,13 +57,6 @@
    "description": "Le chapeau est initialement de forme ovoïde, mais à maturité devient convexe et éventuellement aplati. De jaune-orangé à orange vif, il atteint un diamètre de 3 à 9 cm. Les spécimens jeunes sont couverts de verrues jaune qui peuvent s'enlever facilement ou être emportées par la pluie.",
    "habitat": "Champignon mycorhizien commun, Amanita flavoconia pousse en solitaire ou en groupes sur le sol durant l'été et l'automne, dans les bois de feuillus et mixtes. Connu pour préférer les pruches, il est également associé dans les forêts de haute altitude à l'épinette rouge.\nEn Amérique du Nord, Amanita flavoconia a une large répartition et a été recueilli en plusieurs endroits, comme l'Ontario, au Canada, l'Iowa aux États-Unis et au Mexique Il a été décrit comme « l'une des espèces d'amanite les plus communes et répandues dans l'est de l'Amérique du Nord. »",
    "lookalikes": "Cette espèce a souvent été confondue avec A. muscaria, dont certaines sous-espèces sont également de couleur orange. Elle a aussi une certaine ressemblance avec A. frostiana et A. flavorubescens. Une étude de 1982 a conclu qu'une « grande majorité » des spécimens d'herbier étiquetés comme A. frostiana étaient en fait A. flavoconia. L'utilisation des caractéristiques microscopiques est nécessaire pour distinguer clairement les espèces: A. flavoconia a des spores elliptiques amyloïdes, tandis que A. frostiana a des spores rondes, non amyloïdes ; A. muscaria a des spores non amyloïdes, elliptiques. Sur le sol, A. flavorubescens se distingue généralement par la couleur jaune de son chapeau."
-  },
-  "en": {
-   "intro": "Amanita flavoconia, commonly known as yellow patches, yellow wart, orange amanita, yellow-dust amanita or the American yellow dust amanita, is a species of mushroom in the family Amanitaceae. It has an orangish-yellow cap with yellowish-orange patches or warts, a yellowish-orange annulus, and a white to orange stem. Common and widespread throughout eastern North America, it grows on the ground in broad-leaved and mixed forests, especially in mycorrhizal association with hemlock.",
-   "description": "The cap is initially ovoid in shape, but in maturity becomes convex and eventually flattened. Orange to bright yellow-orange in color, it reaches diameters of 3 to 9 centimetres (1 to 3+1⁄2 inches). Young specimens are covered with chrome yellow warts that may be easily rubbed off or washed away with rain.\nThe cap surface is smooth and sticky (viscid) beneath the warts; the edge of the cap is striate, reflecting the arrangement of the gills underneath. The flesh is white. The gills are barely free from the stem, and packed close together. They are white or tinged yellow on the edges, and initially covered with a yellowish partial veil. The stem is typically 5.5 to 11.5 cm (2 to 4+1⁄2 in) long by 0.7 to 1.4 cm (1⁄4 to 1⁄2 in) thick, equal or slightly tapered upward from a small rounded bulb at the base. Its color may range from white to yellowish orange, and the surface may be smooth, or covered with small flakes. The base of the stem usually has chrome yellow flakes of universal veil material adhering loosely to the bulb, or in the soil around the base. The partial veil leaves a skirt-like ring, (annulus) on the upper stem. The spore print is white.\nCampbell and Petersen published a detailed description of the characteristics of A. flavoconia grown in culture. In the era prior to the commonplace use of DNA analysis and phylogenetics, cultural characters were often used to help provide additional taxonomic information; they found considerable variability between different isolates.\nTwo variants have been reported from Colombia, collected from Quercus humboldtii forests: A. flavoconia var. sinapicolor and var. inquinata.\nThe spores are elliptical, smooth, and have dimensions of 7–9 by 5–8 μm. They are hyaline (translucent), and amyloid, meaning that they absorb the iodine stain in Melzer's reagent. The spore-bearing cells, the basidia, are up to 35–43 μm long by 4–12 μm, and each have four sterigmata, extensions that hold the spores. The outer layer, or cuticle of the cap (known technically as the pileipellis) is made of filamentous interwoven gelatinized hyphae, with diameters between 3 and 7 μm.",
-   "habitat": "A common mycorrhizal mushroom, A. flavoconia grows solitarily or in groups on the ground in the summer to the fall, in broad-leaved and mixed woods. Noted for preferring hemlock, it is also associated with high elevation red spruce forests.\nIn North America, A. flavoconia has a wide distribution and has been collected from several locations, including Ontario, Canada; the United States (Iowa), and Mexico. It has been described as \"of the most common and widespread species of Amanita in eastern North America.\"",
-   "edibility": "As the edibility of this species is unknown, it should not be consumed, and a number of its relatives are quite poisonous.",
-   "lookalikes": "This species has often been confused with A. muscaria, some subspecies of which are also orange-colored. It also bears some resemblance to A. frostiana and A. flavorubescens. One 1982 study concluded that a \"large majority\" of herbarium specimens labeled as A. frostiana were actually A. flavoconia. The use of microscopic features is necessary to distinguish clearly among the species: A. flavoconia has elliptic, amyloid spores, while A. frostiana has round, non-amyloid spores; A. muscaria has nonamyloid, elliptic spores. In the field, A. flavorubescens can usually be distinguished by its yellow cap color."
   }
  },
  "photo": {
@@ -93,10 +78,6 @@
   "frenchWikipedia": {
    "title": "Amanite à voile jaune",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=239038601"
-  },
-  "englishWikipedia": {
-   "title": "Amanita flavoconia",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1380651276"
   }
  },
  "quality": {

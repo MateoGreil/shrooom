@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Peck",
  "family": "Russulaceae",
  "name": {
-  "fr": "Russule verdâtre",
-  "en": "Short-stemmed Russula"
+  "fr": "Russule verdâtre"
  },
  "aliases": [
   "Russule à lames glauques",
@@ -14,31 +13,17 @@
   "Russula brevipes var. megaspora Shaffer"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -70,21 +55,14 @@
  },
  "text": {
   "fr": {
-   "intro": "Russula brevipes, la Russule à pied court, est une espèce de champignonsbasidiomycètes de la famille des Russulacées. C'est un comestible très médiocre."
-  },
-  "en": {
-   "intro": "Russula brevipes is a species of mushroom commonly known as the short-stemmed russula or the stubby brittlegill. The fruit bodies are white and large, with convex to funnel-shaped caps measuring 7–30 cm (3–12 in) wide set atop a thick stipe up to 8 cm (3 in) long. The gills on the cap underside are closely spaced and sometimes have a faint bluish tint. The spores are roughly spherical and have a network-like surface dotted with warts. Forms of the mushroom that develop a bluish band at the top of the stipe are sometimes referred to as varietyacrior.\nFruiting from summer to autumn, the mushrooms often develop under masses of leaves or conifer needles in a mycorrhizal association with trees from several genera, including fir, spruce, Douglas-fir, and hemlock. It is widespread in North America, and was reported from Pakistan in 2006. Although edible, the mushrooms have a bland or bitter flavor. They become more palatable once parasitized by the ascomycete fungus Hypomyces lactifluorum, a bright orange mold that covers the fruit body and transforms them into lobster mushrooms.",
-   "description": "Fully grown, the cap can range from 7 to 30 cm (3 to 12 in) in diameter, whitish to dull-yellow, and is funnel-shaped with a central depression. The gills are narrow and thin, decurrent in attachment, nearly white when young but becoming pale yellow to buff with age, and sometimes forked near the stipe. The stipe is 3–8 cm long and 2.5–4 cm thick. It is initially white but develops yellowish-brownish discolorations with age. The mushroom sometimes develops a pale green band at the top of the stipe. The spore print is white to light cream.\nThe spores of R. brevipes are egg-shaped to more or less spherical, and measure 7.5–10 by 6.5–8.5 μm; they have a partially reticulate (network-like) surface dotted with warts measuring up to 1 μm high. The cap cuticle is arranged in the form of a cutis (characterized by hyphae that run parallel to the cap surface) comprising interwoven hyphae with rounded tips. There are no cystidia on the cap (pileocystidia).\nThe variantR. brevipes var. acrior Shaffer has a subtle green shading at the stipe apex and on the gills.R. brevipes var. megaspora has spores measuring 9–14 by 8–12 μm.",
-   "habitat": "It is a common ectomycorrhizal fungus associated with several hosts across temperate forest ecosystems. Typical hosts include trees in the genera Abies, Picea, Pseudotsuga, and Tsuga. The fungus has been reported in Pakistan's Himalayan moist temperate forests associated with Pinus wallichiana. Fruit bodies grow singly or in groups; fruiting season occurs from summer to autumn. It appears from July to October in eastern North America, and from October to January in western North America (most abundantly in late autumn). The mushrooms are usually found as \"shrumps\"—low, partially emerged mounds on the forest floor, and have often been partially consumed by mammals such as rodents or deer.\nStudies have demonstrated that geographically separated R. brevipes populations (globally and continentally) develop significant genetic differentiation, suggesting that gene flow between these populations is small. In contrast, there was little genetic differentiation observed between populations sampled from a smaller area (less than about 1,000 metres or 3,300 feet).R. brevipes is one of several Russula species that associates with the myco-heterotrophic orchid Limodorum abortivum.",
-   "edibility": "\"Although attractive when clean and crisp, this harmless, prolific mushroom is constantly maligned because it mimics prized edibles such as the white matsutake and forms promising 'shrumps' like those of the king bolete and chanterelle.\"\n— David Arora\nRussula brevipes is a non-descript edible species that tends to assume the flavors of meats and sauces it is cooked with. It is one of several Russula species harvested in the wild from Mexico's Iztaccíhuatl–Popocatépetl National Park and sold in local markets in nearby Ozumba. The mushrooms are suitable for pickling due to their crisp texture.\nFruit bodies are commonly parasitized by the ascomycete fungus Hypomyces lactifluorum, transforming them into an edible known as a lobster mushroom. In this form, the surface of the fruit body develops into a hard, thin crust dotted with minute pimples, and the gills are reduced to blunt ridges. The flesh of the mushroom—normally brittle and crumbly—becomes compacted and less breakable. Mycologist David Arora wrote that R. brevipes is \"edible, but better kicked than picked\".\nSesquiterpene lactones are a diverse group of biologically active compounds that are being investigated for their antiinflammatory and antitumor activities. Some of these compounds have been isolated and chemically characterized from Russula brevipes: russulactarorufin, lactarorufin-A, and 24-ethyl-cholesta-7,22E-diene-3β,5α,6β-triol.",
-   "lookalikes": "The subalpine waxy cap (Hygrophorus subalpinus) is somewhat similar in appearance to R. brevipes but lacks its brittle flesh, and it has a sticky, glutinous cap. The Pacific Northwest species Russula cascadensis also resembles R. brevipes, but has an acrid taste and smaller fruit bodies. Another lookalike, R. vesicatoria, has gills that often fork near the stipe attachment.R. angustispora is quite similar to R. brevipes, but has narrower spores measuring 6.5–8.5 by 4.5–5 μm, and it does not have the pale greenish band that sometimes develops in the latter species. The European look-alike R. delica is widely distributed, although rarer in the northern regions of the continent. Similar to R. brevipes in overall morphology, it has somewhat larger spores (9–12 by 7–8.5 μm) with a surface ornamentation featuring prominent warts interconnected by a zebra-like patterns of ridges. The milk-cap mushroom Lactifluus piperatus can be distinguished from R. brevipes by the production of latex when the mushroom tissue is cut or injured."
+   "intro": "Russula brevipes, la Russule à pied court, est une espèce de champignons basidiomycètes de la famille des Russulacées. C'est un comestible très médiocre."
   }
  },
  "photo": {
   "file": "photos/russula-brevipes.webp",
   "author": "Joseph O'Brien, USDA Forest Service, Bugwood.org",
   "license": "CC BY 3.0 us",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.fr",
   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_5058053.jpg",
   "selectedBy": "wikidata:P18",
   "modified": true
@@ -99,10 +77,6 @@
   "frenchWikipedia": {
    "title": "Russule à pied court",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=231928157"
-  },
-  "englishWikipedia": {
-   "title": "Russula brevipes",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1299592077"
   }
  },
  "quality": {

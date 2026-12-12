@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Desm.) Pérez-De-Greg.",
  "family": "Hydnaceae",
  "name": {
-  "fr": "Chanterelle noircissante",
-  "en": "Blackening Chanterelle"
+  "fr": "Chanterelle noircissante"
  },
  "aliases": [
   "Cantharellus cibarius var. ramosus (Schulzer) Quél.",
@@ -16,7 +15,7 @@
   "Cantharellus melanoxeros Desm."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -60,8 +59,7 @@
    "habitat": "La Chanterelle noircissante est un champignon mycorhizien se développant en symbiose avec de nombreux feuillus, notamment sous les hêtres et plus rarement certains conifères.\nOn la retrouve sur l'ensemble du continent européen au sein des forêts de feuillus âgées et des pessières ouvertes de Fennoscandie ; des hêtraies à Aspérules d'Autriche, d'Allemagne, de France, de Suisse et du Luxembourg ; des hétraies à Céphalanthère d'Allemagne, du Danemark et de Slovénie ; des hétraies à Luzule d'Allemagne, du Luxembourg et de Suisse ; et des chênaies-charmaies de France, d'Autriche, de Suisse et de Slovénie.",
    "edibility": "La Chanterelle noircissante est un comestible savoureux souvent ramassé par les cueilleurs de champignons et occasionnellement vendu sur les étals de marchés. Sa valeur marchande n'est néanmoins pas très importante.",
    "lookalikes": "• La Chanterelle jaune et violette (Craterellus ianthinoxanthus), lui ressemble mais son hyménophore est beaucoup moins développé, presque lisse, elle est plus conique et elle ne noircit pas. Pour lever tout doute, elle devient orangé-rosâtre puis lentement brun-chocolat au contact du phénol. Comestible réputé.\n• La Chanterelle en tube (Craterellus tubaeformis), qui a un hyménophore un peu mieux formé, moins ramifié sans teintes lilas et qui ne noircit pas. Comestible réputé."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/craterellus-melanoxeros.webp",
@@ -82,8 +80,7 @@
   "frenchWikipedia": {
    "title": "Craterellus melanoxeros",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238438607"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

@@ -4,12 +4,11 @@
  "scientificNameAuthorship": "Peck",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -51,13 +50,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Boletus gertrudiae, de son nom vernaculaire en français cèpe de Gertrude, est une espèce de champignons basidiomycètes, comestible, d'Amérique du Nord du genreBoletus de la famille des Boletaceae. Il est proche du groupe des Boletus edulis, mais l'analyse phylogénétique tend à prouver qu'il s'agit d'une espèce différente.",
+   "intro": "Boletus gertrudiae, de son nom vernaculaire en français cèpe de Gertrude, est une espèce de champignons basidiomycètes, comestible, d'Amérique du Nord du genre Boletus de la famille des Boletaceae. Il est proche du groupe des Boletus edulis, mais l'analyse phylogénétique tend à prouver qu'il s'agit d'une espèce différente.",
    "description": "Hyménophore :\nHymenium :\nStipe :\nChair :\nSporée :\nSpores :",
    "habitat": "Amérique du Nord",
    "edibility": "Souvent vendu hors de Chine comme Boletus edulis séché."
-  },
-  "en": {
-   "intro": "Boletus gertrudiae is a species of bolete fungus in the family Boletaceae. Found in North America, it was first described scientifically by mycologist Charles Horton Peck in 1911, from collections made in Old Lyme, Connecticut. The specific epithet honors Miss Gertrude Wells who \"though young in years, has already manifested a remarkable interest in mushrooms and has a wonderful proficiency in the knowledge of them.\""
   }
  },
  "photo": {
@@ -79,10 +75,6 @@
   "frenchWikipedia": {
    "title": "Boletus gertrudiae",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=232908486"
-  },
-  "englishWikipedia": {
-   "title": "Boletus gertrudiae",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1194828646"
   }
  },
  "quality": {

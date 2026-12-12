@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import io
 import json
+import re
 import sys
 import time
 from collections import Counter
@@ -15,6 +16,7 @@ from PIL import Image
 import bundle
 import gbif
 import rules
+import toxicity
 import wikihtml
 import wikimedia
 from http_cache import FetchError, Fetcher
@@ -33,18 +35,9 @@ MIN_PHOTO_SIDE = 500
 MAX_PHOTO_RATIO = 3
 
 FRENCH_WIKIPEDIA = "fr.wikipedia"
-ENGLISH_WIKIPEDIA = "en.wikipedia"
 SCOPE_CATEGORIES = {
-    "fr": {
-        EDIBLE: ["Catégorie:Champignon comestible"],
-        POISONOUS: ["Catégorie:Champignon toxique"],
-        DEADLY: [],
-    },
-    "en": {
-        EDIBLE: ["Category:Edible fungi"],
-        POISONOUS: ["Category:Poisonous fungi"],
-        DEADLY: ["Category:Deadly fungi"],
-    },
+    "Catégorie:Champignon comestible": EDIBLE,
+    "Catégorie:Champignon toxique": POISONOUS,
 }
 WIKIDATA_EDIBILITY = {
     "Q654236": (EDIBLE, None),
@@ -54,21 +47,9 @@ WIKIDATA_EDIBILITY = {
     "Q19888591": (DEADLY, None),
     "Q19888537": (None, "caution"),
     "Q19888579": (None, "allergenic"),
-}
-MYCOMORPHBOX_EDIBILITY = {
-    "choice": (EDIBLE, "choice"),
-    "edible": (EDIBLE, None),
-    "poisonous": (POISONOUS, None),
-    "deadly": (DEADLY, None),
-    "caution": (None, "caution"),
-    "not recommended": (None, "caution"),
-    "allergenic": (None, "allergenic"),
-}
-MYCOMORPHBOX_ECOLOGY = {
-    "mycorrhizal": "mycorrhizal",
-    "saprotrophic": "saprotrophic",
-    "saprophytic": "saprotrophic",
-    "parasitic": "parasitic",
+    "Q4317894": (None, "caution"),
+    "Q1169875": (None, "caution"),
+    "Q1686195": (None, None),
 }
 ROLE_ORDER = ("description", "habitat", "edibility", "lookalikes")
 
@@ -79,8 +60,9 @@ class Candidate:
     entity: dict
     scientific_name: str
     fr_title: str
-    en_title: str | None
-    votes: list[tuple[str, str]]
+    category_votes: list[tuple[str, str]]
+    mnhn_lethal: bool = False
+    ars_lethal: bool = False
 
 
 @dataclass
@@ -101,53 +83,42 @@ def read_names(path: Path) -> list[str]:
 
 def select_species(fetcher: Fetcher, include_names: list[str], exclude_names: set[str], stats: Counter) -> list[Candidate]:
     votes: dict[str, list[tuple[str, str]]] = {}
-    for language, categories in SCOPE_CATEGORIES.items():
-        host = wikimedia.WIKIPEDIA_HOSTS[language]
-        source_prefix = FRENCH_WIKIPEDIA if language == "fr" else ENGLISH_WIKIPEDIA
-        for verdict, names in categories.items():
-            for category in names:
-                pages = wikimedia.category_pages(fetcher, host, category)
-                stats["categoryPages"] += len(pages)
-                source = f"{source_prefix}:{category}"
-                for qid in wikimedia.page_ids(fetcher, host, pages):
-                    votes.setdefault(qid, []).append((source, verdict))
+    for category, verdict in SCOPE_CATEGORIES.items():
+        pages = wikimedia.category_pages(fetcher, category)
+        stats["categoryPages"] += len(pages)
+        for qid in wikimedia.page_ids(fetcher, pages):
+            votes.setdefault(qid, []).append((f"{FRENCH_WIKIPEDIA}:{category}", verdict))
 
-    candidates: dict[str, Candidate] = {}
-    for qid, entity in wikimedia.entities(fetcher, list(votes)).items():
+    included = wikimedia.page_ids(fetcher, include_names)
+    stats["unresolvedIncludes"] = len(include_names) - len(included)
+    if stats["unresolvedIncludes"]:
+        print(f"Some names in {INCLUDE_FILE.name} have no distinct French Wikipedia article.", file=sys.stderr)
+    mnhn_names = toxicity.mnhn_lethal_names(fetcher)
+    mnhn_ids = set(wikimedia.page_ids(fetcher, mnhn_names))
+    if len(mnhn_ids) != len(mnhn_names):
+        raise FetchError(f"Incomplete French Wikipedia mapping for the MNHN lethal taxa: {len(mnhn_ids)}/{len(mnhn_names)}")
+    ars_names = toxicity.ars_lethal_names(fetcher)
+    stats["mnhnTaxa"] = len(mnhn_ids)
+    stats["arsTaxa"] = len(ars_names)
+
+    candidates = []
+    for qid, entity in wikimedia.entities(fetcher, list(dict.fromkeys([*votes, *included]))).items():
         scientific_name = wikimedia.scientific_name(entity)
+        fr_title = wikimedia.sitelink(entity, "frwiki")
         if not wikimedia.is_species(entity):
             stats["notASpecies"] += 1
         elif not scientific_name:
             stats["withoutScientificName"] += 1
-        elif not wikimedia.sitelink(entity, "frwiki"):
+        elif not fr_title:
             stats["withoutFrenchArticle"] += 1
         elif scientific_name.casefold() in exclude_names:
             stats["excluded"] += 1
         else:
-            candidates[qid] = Candidate(qid, entity, scientific_name, wikimedia.sitelink(entity, "frwiki"),
-                                        wikimedia.sitelink(entity, "enwiki"), votes[qid])
-
-    for name in include_names:
-        if all(candidate.scientific_name.casefold() != name.casefold() for candidate in candidates.values()):
-            _include(fetcher, name, candidates, stats)
+            candidates.append(Candidate(qid, entity, scientific_name, fr_title, votes.get(qid, []),
+                                        mnhn_lethal=qid in mnhn_ids, ars_lethal=scientific_name.casefold() in ars_names))
 
     stats["selected"] = len(candidates)
-    return sorted(candidates.values(), key=lambda candidate: candidate.scientific_name.casefold())
-
-
-def _include(fetcher: Fetcher, name: str, candidates: dict[str, Candidate], stats: Counter) -> None:
-    for language in ("en", "fr"):
-        qids = wikimedia.page_ids(fetcher, wikimedia.WIKIPEDIA_HOSTS[language], [name])
-        if qids:
-            break
-    entity = wikimedia.entities(fetcher, qids[:1]).get(qids[0]) if qids else None
-    scientific_name = wikimedia.scientific_name(entity) if entity else None
-    if not entity or not wikimedia.is_species(entity) or not wikimedia.sitelink(entity, "frwiki") or not scientific_name:
-        stats["unresolvedIncludes"] += 1
-        print(f"include skipped (no French Wikipedia article for a species): {name}", file=sys.stderr)
-        return
-    candidates[qids[0]] = Candidate(qids[0], entity, scientific_name, wikimedia.sitelink(entity, "frwiki"),
-                                    wikimedia.sitelink(entity, "enwiki"), [])
+    return sorted(candidates, key=lambda candidate: candidate.scientific_name.casefold())
 
 
 def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_size: int) -> tuple[dict, bytes | None]:
@@ -156,23 +127,17 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_si
     if taxon is None:
         warnings.append("notMatchedInGbif")
 
-    french_page = wikimedia.parse_page(fetcher, "fr", candidate.fr_title)
-    english_page = (
-        wikimedia.parse_page(fetcher, "en", candidate.en_title, props=("text", "revid", "wikitext"))
-        if candidate.en_title
-        else None
-    )
+    french_page = wikimedia.parse_page(fetcher, candidate.fr_title)
     if french_page is None:
         warnings.append("frenchArticleUnavailable")
 
-    morph = wikimedia.mycomorphbox(english_page and english_page["wikitext"])
-    edibility = rules.merge_edibility(edibility_votes(candidate, morph, report))
+    edibility = rules.merge_edibility(edibility_votes(candidate, french_page, report))
     if not edibility["votes"]:
         warnings.append("noEdibilitySource")
     if edibility["conflict"]:
         report.conflicts.append({"species": candidate.scientific_name, "votes": edibility["votes"]})
 
-    text = {"fr": extract_text(french_page, "fr"), "en": extract_text(english_page, "en")}
+    text = {"fr": extract_text(french_page)}
     if not text["fr"].get("description") and not text["fr"].get("habitat"):
         warnings.append("noFrenchDescription")
     vernacular = _guarded(warnings, "gbifNamesFailed", [], lambda: _vernacular(fetcher, taxon))
@@ -192,7 +157,7 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_si
         "name": names,
         "aliases": aliases,
         "edibility": edibility,
-        "ecology": ecology(morph),
+        "ecology": [],
         "season": season,
         "text": text,
         "photo": photo,
@@ -203,8 +168,7 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_si
             "gbifAcceptedName": accepted["scientificName"] if accepted else None,
         },
         "sources": {
-            "frenchWikipedia": wikipedia_source("fr", french_page),
-            "englishWikipedia": wikipedia_source("en", english_page),
+            "frenchWikipedia": wikipedia_source(french_page),
         },
         "quality": {"warnings": sorted(set(warnings))},
     }
@@ -235,26 +199,60 @@ def _accepted_name(fetcher: Fetcher, taxon: dict | None) -> dict | None:
     return gbif.accepted_name(fetcher, taxon["acceptedUsageKey"])
 
 
-def edibility_votes(candidate: Candidate, morph: dict, report: Report) -> list[Vote]:
-    votes = [Vote(source, verdict, None, verdict) for source, verdict in candidate.votes]
-    for qid in wikimedia.claim_ids(candidate.entity, wikimedia.EDIBILITY):
-        verdict, flag = WIKIDATA_EDIBILITY.get(qid, (None, None))
-        votes.append(Vote("wikidata:P789", verdict, flag, qid))
-        if verdict is None and flag is None:
-            report.unmapped[f"wikidata {qid}"] += 1
-    for raw in morph.get("howedible", []):
-        verdict, flag = MYCOMORPHBOX_EDIBILITY.get(raw, (None, None))
-        votes.append(Vote("en.wikipedia:Mycomorphbox", verdict, flag, raw))
-        if verdict is None and flag is None:
-            report.unmapped[f"mycomorphbox {raw}"] += 1
+def edibility_votes(candidate: Candidate, french_page: dict | None, report: Report) -> list[Vote]:
+    votes = [Vote(source, verdict, None, verdict, affirmative=False) for source, verdict in candidate.category_votes]
+    if candidate.mnhn_lethal:
+        votes.append(Vote("mnhn", DEADLY, None, DEADLY, references=(toxicity.MNHN_URL,)))
+    if candidate.ars_lethal:
+        votes.append(Vote("ars-normandie", DEADLY, None, DEADLY, references=(toxicity.ARS_URL,)))
+
+    article = french_page and french_page["text"]
+    if article:
+        passages = [wikihtml.lead_text(article) or "", *wikihtml.role_sections(article, "edibility")]
+        verdict, flags = toxicity.article_indications(passages, candidate.scientific_name, candidate.fr_title)
+        source = f"{FRENCH_WIKIPEDIA}:article"
+        references = (wikipedia_source(french_page)["url"],)
+        if verdict:
+            votes.append(Vote(source, verdict, None, verdict, references=references))
+        votes.extend(Vote(source, None, flag, flag, references=references) for flag in sorted(flags))
+
+    has_french_edible_category = any(verdict == EDIBLE for _, verdict in candidate.category_votes)
+    votes.extend(wikidata_edibility(candidate.entity, bool(article) and has_french_edible_category, report))
     return votes
 
 
-def extract_text(page: dict | None, language: str) -> dict[str, str]:
+def wikidata_edibility(entity: dict, can_confirm_edible: bool, report: Report) -> list[Vote]:
+    if not wikimedia.is_species(entity):
+        return []
+    votes = []
+    statements = wikimedia.active_statements(entity, wikimedia.EDIBILITY)
+    has_preferred = any(statement.get("rank") == "preferred" for statement in statements)
+    for statement in statements:
+        value = wikimedia.statement_value(statement)
+        rank = statement.get("rank")
+        if not isinstance(value, dict) or not value.get("id") or rank not in {"preferred", "normal"}:
+            continue
+        references = wikimedia.reference_hashes(statement)
+        if not references:
+            report.sheets["ignoredP789WithoutIndependentReference"] += 1
+            continue
+        qid = value["id"]
+        verdict, flag = WIKIDATA_EDIBILITY.get(qid, (None, None))
+        if qid not in WIKIDATA_EDIBILITY:
+            report.unmapped[f"wikidata {qid}"] += 1
+        qualified = bool(statement.get("qualifiers"))
+        if qualified and verdict == EDIBLE and flag not in rules.EDIBILITY_PRECAUTIONS:
+            flag = "caution"
+        affirmative = can_confirm_edible and not qualified and (rank == "preferred" or not has_preferred)
+        votes.append(Vote("wikidata:P789", verdict, flag, qid, affirmative, references, statement.get("id"), rank))
+    return votes
+
+
+def extract_text(page: dict | None) -> dict[str, str]:
     if not page or not page["text"]:
         return {}
     texts = {"intro": wikihtml.lead_text(page["text"])}
-    texts.update({role: wikihtml.section_text(page["text"], language, role) for role in ROLE_ORDER})
+    texts.update({role: wikihtml.section_text(page["text"], role) for role in ROLE_ORDER})
     return {role: text for role, text in texts.items() if text}
 
 
@@ -262,7 +260,7 @@ def build_names(candidate: Candidate, vernacular: list[dict]) -> tuple[dict[str,
     taxref: list[str] = []
     other_french: list[str] = []
     for record in vernacular:
-        if record["language"] != "fra":
+        if record["language"] not in {"fr", "fra"}:
             continue
         pieces = rules.split_name_list(record["name"])
         if "TAXREF" in record["source"].upper():
@@ -277,13 +275,16 @@ def build_names(candidate: Candidate, vernacular: list[dict]) -> tuple[dict[str,
     ordered += wikimedia.common_names(candidate.entity, "fr") + wikimedia.aliases(candidate.entity, "fr")
     ordered += [label] if label and label.casefold() != scientific else []
 
-    french = next((rules.capitalize(name) for name in map(rules.clean_name, ordered) if name), None)
-    english = next(
-        (name for name in (rules.clean_name(record["name"]) for record in vernacular if record["language"] == "eng") if name),
-        None,
+    french_names = [
+        name
+        for name in map(rules.clean_name, ordered)
+        if name and name.casefold() != scientific
+    ]
+    french = rules.capitalize(french_names[0]) if french_names else None
+    aliases = rules.dedupe(
+        [name for name in french_names if name.casefold() != (french or "").casefold()]
     )
-    aliases = rules.dedupe([name for name in map(rules.clean_name, ordered) if name and name.casefold() != (french or "").casefold()])
-    return {"fr": french, "en": english}, aliases
+    return {"fr": french}, aliases
 
 
 def add_synonyms(aliases: list[str], synonyms: list[str], accepted: dict | None) -> list[str]:
@@ -298,11 +299,6 @@ def authorship(taxon: dict | None) -> str | None:
         return None
     authors = taxon["scientificName"].strip()[len(taxon["canonicalName"].strip()) :].strip()
     return authors or None
-
-
-def ecology(morph: dict) -> list[str]:
-    values = [MYCOMORPHBOX_ECOLOGY[value] for value in morph.get("ecologicaltype", []) if value in MYCOMORPHBOX_ECOLOGY]
-    return list(dict.fromkeys(values))
 
 
 def build_season(fetcher: Fetcher, taxon: dict | None) -> dict | None:
@@ -339,6 +335,10 @@ def _file_title(title: str) -> str:
 def is_acceptable_photo(info: dict | None) -> bool:
     if not info or not rules.is_allowed_license(info["license"]):
         return False
+    if re.match(r"cc[ -]by", info["license"], re.IGNORECASE):
+        author = info["author"].casefold()
+        if not author or author.startswith("contributeur anonyme") or author in {"own work", "moi-même", "travail personnel"}:
+            return False
     if info["mime"] != "image/jpeg" or min(info["width"], info["height"]) < MIN_PHOTO_SIDE:
         return False
     return max(info["width"], info["height"]) / min(info["width"], info["height"]) <= MAX_PHOTO_RATIO
@@ -347,9 +347,9 @@ def is_acceptable_photo(info: dict | None) -> bool:
 def photo_credit(info: dict, selector: str, sheet_id: str) -> dict:
     return {
         "file": f"photos/{sheet_id}.webp",
-        "author": info["author"] or "Unknown author",
-        "license": info["license"],
-        "licenseUrl": info["licenseUrl"] or None,
+        "author": info["author"] or "Auteur inconnu",
+        "license": "Domaine public" if info["license"].lower() == "public domain" else info["license"],
+        "licenseUrl": re.sub(r"/deed\.[\w-]+$", "/deed.fr", info["licenseUrl"]) if info["licenseUrl"] else None,
         "source": info["pageUrl"],
         "selectedBy": selector,
         "modified": True,
@@ -365,12 +365,12 @@ def photo_bytes(fetcher: Fetcher, info: dict, photo_size: int) -> bytes:
     return output.getvalue()
 
 
-def wikipedia_source(language: str, page: dict | None) -> dict | None:
+def wikipedia_source(page: dict | None) -> dict | None:
     if not page:
         return None
     return {
         "title": page["title"],
-        "url": f"https://{wikimedia.WIKIPEDIA_HOSTS[language]}/w/index.php?oldid={page['revisionId']}",
+        "url": f"https://{wikimedia.FRENCH_WIKIPEDIA_HOST}/w/index.php?oldid={page['revisionId']}",
     }
 
 

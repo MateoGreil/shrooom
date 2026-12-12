@@ -4,13 +4,11 @@
  "scientificNameAuthorship": "(L.) Gray",
  "family": "Russulaceae",
  "name": {
-  "fr": "Lactaire délicieuse",
-  "en": "Saffron Milk-Cap"
+  "fr": "Lactaire délicieuse"
  },
  "aliases": [
   "Lactaire délicieux",
   "Roussillous",
-  "Lactarius deliciosus",
   "Agaricus deliciosus L.",
   "Agaricus deliciosus var. lamelliporus Barla",
   "Agaricus lactifluus subsp. deliciosus (L.) Pers., 1801",
@@ -47,30 +45,36 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q62138$D51156FF-E653-4814-A135-1DAFF289D618",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "6900f4734c396c8f78ccc4f19b33a7d81e02e469",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q62138$54BA6818-7A42-46A7-9D40-DE5B43799938",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q62138$7bc4d3af-469a-bb12-ab64-e5b0fa65f486",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -100,26 +104,20 @@
  },
  "text": {
   "fr": {
-   "intro": "Lactarius deliciosus, le Lactaire délicieux, est une espèce de champignonsbasidiomycètes de la famille des Russulaceae.\nIl fait partie d'un groupe de Lactaires à latex orangé ou rougeâtre assez ressemblants et souvent confondus entre eux par les cueilleurs ; la section Deliciosi. Son inféodation stricte aux Pins, son latex orange, son pied court à fossettes (scrobiculé) et son chapeau zoné permettent de le différencier de ses espèces proches. Présent sur l'ensemble de l'Eurasie et des Amériques, il s'agit d'un champignon comestible très estimé des peuples du pourtour méditerranéen et partie prenante de la gastronomieprovençale.",
+   "intro": "Lactarius deliciosus, le Lactaire délicieux, est une espèce de champignons basidiomycètes de la famille des Russulaceae.\nIl fait partie d'un groupe de Lactaires à latex orangé ou rougeâtre assez ressemblants et souvent confondus entre eux par les cueilleurs ; la section Deliciosi. Son inféodation stricte aux Pins, son latex orange, son pied court à fossettes (scrobiculé) et son chapeau zoné permettent de le différencier de ses espèces proches. Présent sur l'ensemble de l'Eurasie et des Amériques, il s'agit d'un champignon comestible très estimé des peuples du pourtour méditerranéen et partie prenante de la gastronomie provençale.",
    "description": "Le Lactaire délicieux est un champignon dont le sporophore présente un pied et un chapeau. Le pied est central. Sous le chapeau, l'hyménophore est constitué de lames.\nSon chapeau mesure de 5 à 12 cm de diamètre parfois jusqu'à 16 cm. Il est charnu, légèrement convexe, puis plat, déprimé au centre et enfin en forme d'entonnoir. Sa marge est mince, pruineuse chez les jeunes spécimens et longtemps enroulée, puis recourbée vers le bas et ondulée en vieillissant. Sa cuticule est mince, élastique, soyeuse, un peu visqueuse et brillante par temps humide, d'aspect glacé, mat, feutré quand elle est sèche, avec des zones concentriques évidentes, souvent avec des fossettes, également nommées scrobicules, et des guttules surtout vers la marge. Le chapeau est coloré de crème orangé, rose orangé, rouge orangé, orange ou orange chair ; les guttules et zonations étant plus foncées et tirant sur le brun rougeâtre. Il présente parfois des taches verdâtres dans les lésions.\nL'hyménophore est constitué de lames épaisses et serrées, adnées à sub-décurrentes, minces et élastiques, avec de nombreuses lamellules arquées et fourchues au niveau du pied. Elles sont de couleur orange, jaune orangé ou orange saumoné pâle et ne verdissent pas sur les lésions. Leur sporée est crème jaune pâle.\nSon stipe (pied), est court et cylindrique, mesurant de 2 à 4 cm de haut, parfois 6 cm, pour 1 à 2 cm d'épais, rarement 3 cm, est coloré de blanc orangé à crème orangé et clairement couvert de fossettes (scrobicules) irrégulières plus foncées, de couleurs orange foncé, rouge orangé ou orange brun. Plein puis creux, il est souvent vermoulu. Il ne verdit pas.\nLa chair est ferme et épaisse, généralement cassante, de couleur orange carotte, puis plus foncée, presque rougeâtre ; le cœur du pied conservant une coloration blanche. Son odeur est fruitée et agréable et son goût est similaire quoi que légèrement amer sur le tard. De toutes ses parties coule un latex orange vif, tachant, peu abondant, à la saveur douce qui rougit très lentement et ne verdit quasiment pas à l'oxydation, ou alors après une ou plusieurs heures.\nSes spores sont elliptiques, elles mesurent 7 à 9 µm x 6 à 7 µm, à crêtes basses (0,5 µm de haut) connectées en un réseau presque complet. Les basides sont clavées, tétrasporiques. Ses cheilocystides sont peu nombreuses, de 2 types: les unes fusiformes à subulées, mesurant 25 à 35 µm x 4 à 6 µm ; les autres cylindriques à étroitement clavées, cloisonnées, mesurant 33 à 70 µm x 4 à 7 µm. Les pleurocystides sont rares, fusiformes à subulées, mesurant 45 à 60 µm x 6 à 8 µm. La cuticule est faite d'hyphes couchées, parallèles, de 2 à 6 µm de large, gélifiées.",
    "habitat": "Le Lactaire délicieux pousse en troupes souvent abondantes, avec des pieds parfois cespiteux, dans les bois secs thermophiles en association ectomycorhizienne exclusive avec les Pins dont Pinus halepensis, P. Ieucodermis, P. nigra, P. pinaster, P. pinea, P. strobus et P. sylvestris. Il est plutôt indifférent au pH et à la texture du sol. Très fréquent sur le pourtour méditerranéen à l'automne, il se raréfie à des latitudes plus élevées où il semble néanmoins devenir plus courant.\nLe Lactaire délicieux est présent sur l'ensemble de l'écozone néarctique, du Canada au Mexique, de l'écozone néotropicale du Guatemala à l'Uruguay ainsi que de l'écozone paléarctique, en Europe, en Afrique du Nord et en Asie de la Turquie à Hong-Kong en passant par la Sibérie et l'Himalaya.",
-   "edibility": "Selon les mycologues français, la FAO, l'ANSES française, le DFI suisse et le SPF Santé publique belge, il s'agit d'un bon champignon comestible.\nConnu au moins depuis la Rome antique, le Lactaire délicieux (ou à tout le moins une des espèces comestibles de la sous-section Deliciosini) figure sur une fresque de Pompéi nommée « Cacciagion é funghi ». Il est considéré comme un comestible de choix par les peuples méditerranéens notamment en Catalogne (sous le nom de \"Rovello\" ou \"Pinetell\"), aux Baléares, en Provence dans le sud de la France et en Italie : en Ligurie (sous le nom de \"Sanguin\"), en Sardaigne, en Campanie et en Calabre (sous le nom de \"Rosito\"). Il est également consommé en Grèce et dans les îles de la mer Égée. Il fait aussi partie des champignons les plus consommés, avec le Cèpe de Bordeaux, par les peuples sibériens et chinois. Enfin, il est aussi récolté en Pologne, en Bulgarie, en Biélorussie, en Ukraine, en Turquie, en Arménie, en Jordanie, au Kirghizstan, au Népal, à Hong-Kong, au Canada, aux États-Unis, au Mexique, au Costa-Rica, au Guatemala, au Chili et en Uruguay.\nLe Lactaire délicieux fait l'objet d'un commerce important dans le nord de l'Espagne où il constitue parfois une part non négligeable de l'économie locale notamment en Catalogne où sa cueillette déclenche une fièvre populaire, la « febre cercatore », chaque cueilleur repartant le panier rempli de chapeaux sanguinolents coupés à ras ainsi qu'à Castille-et-León, où sa récolte est également florissante.\nLe Lactaire délicieux est notamment apprécié au grill accommodé d'une persillade placée dans la partie conique du champignon. Le cuire à feu vif permet de faire évaporer le lait qui est légèrement âcre. Traditionnellement, il est utilisé en tant que farce d'artichauts dans la recette provençale des artichauts à la barigoule. Préparés à l'huile, les champignons peuvent être conservés deux années et consommés à l’apéritif ou en entrée : après les avoir fait dégorger dans une poêle, puis cuits mouillés d'un verre de vinaigre, ils sont placés dans un bocal, assaisonnés d'herbes de Provence, de sel, de poivre et parfois d'un peu de piment, puis recouverts d'huile. Ou encore, ils peuvent être lavés et déposés dans un récipient en couches bien serrées et salées à la manière d'une choucroute, l'eau rendue par les champignons les recouvrant petit à petit.\nLe Lactaire délicieux colore l'urine en rouge sans que ce soit délétère. Cependant l'espèce a la capacité de concentrer le césium 137.\nL. deliciosus ainsi que d'autres espèces de sa section peuvent occasionnellement être parasités par le mycoparasiteHypomyces lateritius, qui fait dégénérer l'hyménophore sous le chapeau en une surface blanche lisse. Sa présence ne semble pas nuire à la comestibilité ou à la sécurité alimentaire des Lactaires infectés et lui donne une texture croquante parfois recherchée.",
+   "edibility": "Selon les mycologues français, la FAO, l'ANSES française, le DFI suisse et le SPF Santé publique belge, il s'agit d'un bon champignon comestible.\nConnu au moins depuis la Rome antique, le Lactaire délicieux (ou à tout le moins une des espèces comestibles de la sous-section Deliciosini) figure sur une fresque de Pompéi nommée « Cacciagion é funghi ». Il est considéré comme un comestible de choix par les peuples méditerranéens notamment en Catalogne (sous le nom de \"Rovello\" ou \"Pinetell\"), aux Baléares, en Provence dans le sud de la France et en Italie : en Ligurie (sous le nom de \"Sanguin\"), en Sardaigne, en Campanie et en Calabre (sous le nom de \"Rosito\"). Il est également consommé en Grèce et dans les îles de la mer Égée. Il fait aussi partie des champignons les plus consommés, avec le Cèpe de Bordeaux, par les peuples sibériens et chinois. Enfin, il est aussi récolté en Pologne, en Bulgarie, en Biélorussie, en Ukraine, en Turquie, en Arménie, en Jordanie, au Kirghizstan, au Népal, à Hong-Kong, au Canada, aux États-Unis, au Mexique, au Costa-Rica, au Guatemala, au Chili et en Uruguay.\nLe Lactaire délicieux fait l'objet d'un commerce important dans le nord de l'Espagne où il constitue parfois une part non négligeable de l'économie locale notamment en Catalogne où sa cueillette déclenche une fièvre populaire, la « febre cercatore », chaque cueilleur repartant le panier rempli de chapeaux sanguinolents coupés à ras ainsi qu'à Castille-et-León, où sa récolte est également florissante.\nLe Lactaire délicieux est notamment apprécié au grill accommodé d'une persillade placée dans la partie conique du champignon. Le cuire à feu vif permet de faire évaporer le lait qui est légèrement âcre. Traditionnellement, il est utilisé en tant que farce d'artichauts dans la recette provençale des artichauts à la barigoule. Préparés à l'huile, les champignons peuvent être conservés deux années et consommés à l’apéritif ou en entrée : après les avoir fait dégorger dans une poêle, puis cuits mouillés d'un verre de vinaigre, ils sont placés dans un bocal, assaisonnés d'herbes de Provence, de sel, de poivre et parfois d'un peu de piment, puis recouverts d'huile. Ou encore, ils peuvent être lavés et déposés dans un récipient en couches bien serrées et salées à la manière d'une choucroute, l'eau rendue par les champignons les recouvrant petit à petit.\nLe Lactaire délicieux colore l'urine en rouge sans que ce soit délétère. Cependant l'espèce a la capacité de concentrer le césium 137.\nL. deliciosus ainsi que d'autres espèces de sa section peuvent occasionnellement être parasités par le mycoparasite Hypomyces lateritius, qui fait dégénérer l'hyménophore sous le chapeau en une surface blanche lisse. Sa présence ne semble pas nuire à la comestibilité ou à la sécurité alimentaire des Lactaires infectés et lui donne une texture croquante parfois recherchée.",
    "lookalikes": "En Europe, Lactarius deliciosus se distingue de ses congénères par son association exclusive avec les Pins, la couleur orangée verdissante de son latex, son pied scorbiculé, son odeur fruitée et son goût doux. Malgré tout, il est très souvent confondu avec les autres espèces de Lactaires à lait orangé, mais ces confusions n'ont pas de conséquences néfastes pour la santé car la sécurité alimentaire de toutes les espèces de Lactaire à lait orangé ou rouge est la même. Cependant, la valeur gustative varie grandement en fonction de l'espèce, de bon comestible à mauvais.\nVu de dessus, le Lactaire délicieux est également morphologiquement proche de Lactaires à lait blanc tels que le Lactaire des mélèzes (Lactarius porninsis), le Lactaire pubescent (Lactarius pubescens) et le Lactaire à toison (Lactarius torminosus), cependant, une fois la couleur du lait notifiée, l'erreur n'est plus possible."
-  },
-  "en": {
-   "intro": "Lactarius deliciosus, commonly known as the delicious milk cap,saffron milk cap, or red pine mushroom, is one of the best-known members of the large milk-cap genus Lactarius in the order Russulales. It is native to Europe, but has been accidentally introduced to other regions along with pine trees, with which the fungus is symbiotic.",
-   "description": "Lactarius deliciosus has a carrot-orange cap that is convex to vase shaped, inrolled when young, 3 to 20 centimetres (1 to 8 inches) across, often with darker orange lines in the form of concentric circles. The cap is sticky and viscid when wet, but is often dry. It has crowded decurrent gills and a squat orange stipe that is often hollow, 2 to 8 cm (1 to 3 in) long and 1 to 2.5 cm (1⁄2 to 1 in) thick. The flesh and gills stain a deep green color when handled. When fresh, it exudes an orange-red latex that does not change color. The spore print is cream-coloured.\nWhen grown in liquid culture, the mycelium produces a mixture of fatty acids and various compounds such as chroman-4-one, anofinic acid, 3-hydroxyacetylindole, ergosterol, and cyclic dipeptides.",
-   "habitat": "L. deliciosus grows under conifers on acidic soils and forms a mycorrhizal relationship with its host tree. It is native to the southern Pyrenees where it grows under Mediterranean pines, as well as throughout the Mediterranean basin in Portugal, Bulgaria, Spain, Greece, Italy, Cyprus, France and elsewhere. Both this fungus and L. deterrimus are collected and sold in the İzmir Province of southwestern Turkey, and the Antalya Province of the south coast. In the island of Cyprus, large numbers of L. deliciosus are found in the high altitude Pinus nigra and P. brutia forests of the Troodos mountain range, where locals hunt them with vigour, as this fungus is highly esteemed among the local delicacies.\nAfter analysing DNA from collections around the world, mycologists Jorinde Nuytinck, Annemieke Verbeken, and Steve Miller have concluded that L. deliciosus is a distinct European species that differs genetically, morphologically, and ecologically from populations in North America or Central America. It has been reportedly introduced to Chile, Australia and New Zealand, where it grows in Pinus radiata plantations. The species has also been introduced to South Africa. In Australia, popular places for collecting this mushroom, especially among the Polish community, are around Macedon in Victoria, Mount Crawford in the Adelaide Hills and in the Oberon area in New South Wales, Australia, where they can grow to the size of a dinner plate, and in the pine forests of the Australian Capital Territory. Many people of Italian, Polish, Ukrainian and other eastern European ancestry in the states of Victoria and New South Wales, Australia travel to collect these mushrooms after autumn rainfall around Easter time.\nPine plantations and Siberian pine forests are favourable habitats for this species.\nIt can also be found in Argentina (\"níscalo\"), Chile (\"callampa rosada\") and Uruguay (\"hongo delicioso\", or \"hongo catalán\").",
-   "lookalikes": "The mushroom is similar to L. rubrilacteus, which stains blue and exudes a red latex. It also resembles L. olympianus, which has white latex and tastes unpleasant. Additionally, L. thyinos is orange but does not stain greenish, and L. salmoneus has a white cap. It is also morphologically similar to L. quieticolor, which has been found in Pinus plantations in Chile and Brazil."
   }
  },
  "photo": {
   "file": "photos/lactarius-deliciosus.webp",
-  "author": "Unknown author",
+  "author": "Borch3kawki",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_deliciosus.jpg",
-  "selectedBy": "wikidata:P18",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_deliciosus_01.jpg",
+  "selectedBy": "commons:category",
   "modified": true
  },
  "taxon": {
@@ -132,10 +130,6 @@
   "frenchWikipedia": {
    "title": "Lactaire délicieux",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=235657574"
-  },
-  "englishWikipedia": {
-   "title": "Lactarius deliciosus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1379422902"
   }
  },
  "quality": {

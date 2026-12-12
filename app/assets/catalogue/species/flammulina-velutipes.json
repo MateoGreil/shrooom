@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Curtis) Singer",
  "family": "Physalacriaceae",
  "name": {
-  "fr": "Collybie à pied velouté",
-  "en": "Velvet Shank"
+  "fr": "Collybie à pied velouté"
  },
  "aliases": [
   "Énoki",
@@ -59,7 +58,6 @@
   "value": "edible",
   "conflict": false,
   "flags": [
-   "caution",
    "choice"
   ],
   "votes": [
@@ -69,25 +67,25 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q372893$6758A56F-9CA7-4F57-8A89-37809AE19984",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "895db442582c4fb14967de33aeffa3ec24d14e30"
+    ],
+    "statement": "Q372893$9742884D-56D4-405D-96E7-F95B73C4EEC2",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -119,15 +117,9 @@
  },
  "text": {
   "fr": {
-   "intro": "Flammulina velutipes est une espèce de champignon comestible de la famille des Physalacriaceae, appelé communément collybie à pied velouté ou désigné par son nom japonaisenokitaké, abrégé en enoki.",
+   "intro": "Flammulina velutipes est une espèce de champignon comestible de la famille des Physalacriaceae, appelé communément collybie à pied velouté ou désigné par son nom japonais enokitaké, abrégé en enoki.",
    "description": "• Chapeau plat de 5-10 cm, visqueux, jaune orangé à fauvâtre vif.\n• Lames larges, peu serrées, crème ochracé.\n• Stipe de 5 cm, typiquement velouté de brun roux sombre à noirâtre vers la base, sommet blanc jaunâtre glabre.\n• Sporée blanche. Dermatocystides et poils gélifiés.\nChair pâle, odeur faible, \"métallique\". Bon comestible à l'état très jeune, cultivé au Japon depuis 1969 sous le nom de Enokitaké avec une méthode d'allongement du pied, devenant alors très tendre pour être consommés en soupe comme des vermicelles.",
    "habitat": "Sur bois mort de feuillus (en particulier de Salix, Fagus et Alnus), parfois sur arbres vivants et affaiblis, en hiver. En bouquets."
-  },
-  "en": {
-   "intro": "Flammulina velutipes, the velvet foot, velvet stem, velvet shank or wild enoki, is a species of gilled mushroom in the family Physalacriaceae. The species occurs in Europe and North America.",
-   "description": "Flammulina velutipes grows up to 10 centimetres (4 in) tall and wide. The cap is light orange, darker toward the center. The stem fades to a darker color near the base. The flesh of the cap is yellow, while that of the stem is brown. The odour and flavour are pleasant. The spore print is white.",
-   "habitat": "The species occurs throughout Europe (October to February) and in North America (through May in the east).\nVelvet shank is saprotrophic especially on dead or dying elm, as well as ash, beech and oak.",
-   "lookalikes": "It may resemble F. populicola and F. lupinicola. Marasmiellus dichrous and Xeromphalina tenuipes are also similar. Caution should be warranted when collecting this species, as it can closely resemble and grow in similar habitats as the deadly poisonous Galerina marginata. However, that species has a rusty brown spore print."
   }
  },
  "photo": {
@@ -149,10 +141,6 @@
   "frenchWikipedia": {
    "title": "Flammulina velutipes",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=237949547"
-  },
-  "englishWikipedia": {
-   "title": "Flammulina velutipes",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389977802"
   }
  },
  "quality": {

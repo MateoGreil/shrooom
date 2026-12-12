@@ -4,32 +4,21 @@
  "scientificNameAuthorship": "Both & R.Riedel",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": null,
  "text": {
   "fr": {
@@ -38,11 +27,6 @@
    "habitat": "Mycorhize avec des feuillus, surtout de chênes et de hêtres; seul, dispersés, ou grégaire, l'été et l'automne; largement distribuée dans l'Est de l'Amérique du Nord.",
    "edibility": "Excellent comestible",
    "lookalikes": "Boletus atkinsonii, a récemment décrit, paraît être à peu près identique à Boletus nobilis Peck et Boletus nobilissimus."
-  },
-  "en": {
-   "intro": "Boletus nobilissimus is an ediblebasidiomycete mushroom, of the genus Boletus in the family Boletaceae. Long considered a variety of European Boletus edulis, it has become a species on its own in 2000, with 2010 molecular study finding that it is most closely related to B. atkinsonii, B. quercophilus of Costa Rica and then B. barrowsii of western United States. It is found in abundance in open oak forests after heavy rains and warm weather (30 °C or more).",
-   "description": "Cap :\nThe cap is 9.5 to 15 cm in diameter, initially convex in shape, before becoming broadly convex to plane as it ages; The surface is dry with small hair, yellow brown to vinaceous brown, and then dark brown. The thick flesh is white and does not turn blue when bruised.\nPores :\nThe pores are white when young, becoming yellowish or brownish yellow to greenish olivaceous, unchanged when bruised.\nStipe :\nFrom 8 to 12 cm long; 1–3 cm thick, dry, solid; whitish or brownish; club shaped to bulbous with strongly raised reticulation.\nSpore print :\nThe spore print is yellowish-brown.\nSpores Ellipsoid to subfusiform, smooth, pale yellow, 11.5–13.5 x 4–5 μm. :",
-   "habitat": "Forms mycorrhiza with hardwoods, especially oak and beech in presence of pines; single, scattered, or gregarious, in summer and fall; collected in New England, New York, and other Eastern parts of United States, with distribution limits unknown."
   }
  },
  "photo": {
@@ -64,10 +48,6 @@
   "frenchWikipedia": {
    "title": "Boletus nobilissimus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=176180457"
-  },
-  "englishWikipedia": {
-   "title": "Boletus nobilissimus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1332835634"
   }
  },
  "quality": {

@@ -4,14 +4,13 @@
  "scientificNameAuthorship": "Malençon & R.Heim",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Amanite compacte",
-  "en": "Heavy Amidella"
+  "fr": "Amanite compacte"
  },
  "aliases": [
   "Amanita curtipes var. ponderosa (Malençon & R.Heim) M.L.Castro"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -49,9 +48,6 @@
  "text": {
   "fr": {
    "intro": "Amanita ponderosa est une espèce de champignons de la famille des Amanitaceae, présente uniquement dans le sud-ouest de la Péninsule ibérique et dans certaines régions d'Italie et d'Afrique du Nord. Amanita ponderosa, dont le nom vulgaire en espagnol est gurumelo, est un champignon comestible très apprécié en Espagne."
-  },
-  "en": {
-   "intro": "Amanita ponderosa, also known as heavy amidella or gurumelo in Spanish, is a mushroom-forming fungus in the family Amanitaceae."
   }
  },
  "photo": {
@@ -73,10 +69,6 @@
   "frenchWikipedia": {
    "title": "Amanita ponderosa",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=211418193"
-  },
-  "englishWikipedia": {
-   "title": "Amanita ponderosa",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1195427238"
   }
  },
  "quality": {

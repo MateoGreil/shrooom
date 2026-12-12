@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(DC.) Vizzini, Contu & Justo",
  "family": "Pluteaceae",
  "name": {
-  "fr": "Volvaire gluante",
-  "en": "Big sheath mushroom"
+  "fr": "Volvaire gluante"
  },
  "aliases": [
   "Volvaire visqueuse",
@@ -40,35 +39,24 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q26678484$95614190-8CD0-49A7-998A-4A5176DA4080",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    9,
@@ -97,17 +85,11 @@
  },
  "text": {
   "fr": {
-   "intro": "La volvaire gluante (Volvariella gloiocephala, syn.Volvopluteus gloiocephalus) est un champignonbasidiomycète de la famille des Pluteaceae.\nElle se reconnaît facilement par sa taille imposante, son chapeau visqueux, bien que de couleur variable, et la large volve blanche qui enveloppe sa base. Contrairement aux dangereuses amanites blanches avec lesquelles elle peut éventuellement être confondue, elle n'a pas d'anneau et ses lames rosissent avec l'âge. C'est un champignon présent sur tous les continents, qui pousse dans les milieux herbeux, en solitaire ou en groupe. Elle est comestible et même parfois cultivée.",
+   "intro": "La volvaire gluante (Volvariella gloiocephala, syn. Volvopluteus gloiocephalus) est un champignon basidiomycète de la famille des Pluteaceae.\nElle se reconnaît facilement par sa taille imposante, son chapeau visqueux, bien que de couleur variable, et la large volve blanche qui enveloppe sa base. Contrairement aux dangereuses amanites blanches avec lesquelles elle peut éventuellement être confondue, elle n'a pas d'anneau et ses lames rosissent avec l'âge. C'est un champignon présent sur tous les continents, qui pousse dans les milieux herbeux, en solitaire ou en groupe. Elle est comestible et même parfois cultivée.",
    "description": "Le chapeau a un diamètre compris entre 5 et 15 cm. Lorsque le champignon est jeune, il est plus ou moins ovale ou conique, puis se dilate pour devenir convexe ou plat, parfois avec une légère dépression centrale chez les spécimens âgés. La surface est nettement visqueuse et la couleur varie du blanc pur au gris ou au brun grisâtre. Les lames sont serrées, libres et ventrues (renflées au milieu) et mesurent jusqu'à 2 cm de large. Elles sont initialement blanches, puis deviennent roses avec l'âge. Le stipe est cylindrique, s'élargissant vers la base, et mesure entre 8 et 22,5 cm de long pour 0,7 à 1,5 cm de large. La surface est blanche, lisse ou légèrement pruineuse (recouverte de fins granules blancs pulvérulents). La volve est sacciforme (en forme de poche) et mesure 2 à 3 cm de haut. Sa surface est blanche et lisse. La chair est blanche dans le pied et le chapeau, et elle ne change pas lorsqu'elle est meurtrie ou exposée à l'air. L'odeur et la saveur varient d'indistincts à raphanoïdes (ressemblant à des radis), ou encore similaires à ceux des pommes de terre crues pelées. La sporée est brun rosé.",
    "habitat": "C'est une espèce saprotrophe qui pousse au sol dans les jardins, les champs, à l'intérieur et à l'extérieur des zones forestières, ainsi que sur la matière végétale en décomposition, comme le compost ou les tas de copeaux de bois. En Chine, elle a été observée dans les fourrés de bambou. Le champignon fructifie généralement en groupes, bien qu'il puisse également montrer une croissance solitaire. Il n'est pas rare qu'une saison de fructification « spectaculaire » soit suivie de plusieurs années sans apparition.\nLa Volvaire gluante a une répartition cosmopolite et a été signalée sur tous les continents. Les données moléculaires ont corroboré sa présence en Europe et en Amérique du Nord, mais les enregistrements d'autres continents restent à confirmer.",
    "edibility": "La Volvaire gluante est comestible, jugée bonne à médiocre en fonction des auteurs. Il est conseillé de faire une sporée (qui doit être rose) avant de la consommer, pour s'assurer de ne pas avoir récolté des amanites. Elle est cultivée en Afrique du Nord.",
    "lookalikes": "La Volvaire gluante est parfois confondue avec les amanites blanches mortelles, comme l'Amanite vireuse, l'Amanite printanière, ou les formes blanches de l'Amanite phalloïde. Elles se distinguent par un chapeau jamais gluant, un anneau sur le pied et des lames blanches."
-  },
-  "en": {
-   "intro": "Volvopluteus gloiocephalus, commonly known as the big sheath mushroom, rose-gilled grisette, or stubble rosegill, is a species of mushroom in the family Pluteaceae. For most of the 20th century it has been known under the names Volvariella gloiocephala or V. speciosa, but recent molecular studies have placed it as the type species of the genus Volvopluteus, newly created in 2011.\nThe cap of the mushroom is about 5–15 cm (2–6 in) in diameter, varies from white to grey or grey-brown, and is markedly sticky when fresh. The gills start out as white but they soon turn pink. The stipe is white and has a sack-like volva at the base. Microscopical features and DNA sequence data are of great importance for separating V. gloiocephalus from related species. V. gloiocephalus is a saprotrophic fungus that grows on grassy fields and accumulations of organic matter like compost or woodchip piles. It has been reported from all continents except Antarctica.",
-   "description": "The cap of V. gloiocephalus is between 5 and 15 cm (2 and 6 in) in diameter, more or less ovate or conical when young, then expands to convex or flat, sometimes with a slight central depression in old specimens. The surface is markedly viscid in fresh basidiocarps; the color ranges from pure white to grey or greyish brown. The gills are crowded, free from the stipe, ventricose (swollen in the middle), and up to 2 cm (0.8 in) broad; they are white when young but turn pink with age. The stipe is 5–22.5 cm (2–9 in) long and 0.7–2.5 cm (0.3–1.0 in) wide, cylindrical, broadening towards the base; the surface is white, smooth or slightly pruinose (covered with fine white powdery granules). The volva is 2–3 cm (0.8–1.2 in) high, sacciform (pouch-like), white and has a smooth surface. The flesh is white on stipe and cap and it does not change when bruised or exposed to air. Smell and taste vary from indistinct to raphanoid (radish-like) or similar to raw peeled potatoes. The spore print is pinkish brown.\nThe basidiospores are ellipsoid and measure 12–16 by 8–9.5 μm. Basidia are 20–35 by 7–15 μm and usually four-spored, but sometimes two-spored basidia can occur. Pleurocystidia are 60–90 by 20–50 μm with variable morphology: club-shaped, fusiform, ovoid, and sometimes with a small apical papilla. Cheilocystidia are 55–100 by 15–40 μm with similar morphology to the pleurocystidia; they completely cover the gill edge. The cap cuticle (pileipellis) is an ixocutis (parallel hyphae wide embedded in a gelatinous matrix). Stipitipellis is a cutis (parallel hyphae not embedded in a gelatinous matrix). Caulocystidia are sometimes present, measuring 70–180 by 10–25 μm; they are mostly cylindrical.Clamp connections are absent from the hyphae.",
-   "habitat": "Volvopluteus gloiocephalus is a saprotrophic mushroom that grows on the ground in gardens, grassy fields, both in and outside forest areas, and on accumulations of vegetable matter like compost or woodchip piles. It has also been reported fruiting in greenhouses. In China, it grows in bamboo thickets. It usually fruits in groups of several basidiocarps but it can also be found growing solitary. It is not unusual for a season of \"spectacular\" fruiting to be followed by several years with no appearance of the mushroom.\nThis species has been reported from all continents except Antarctica, usually under names such as Volvariella gloiocephala or V. speciosa. Molecular data have so far corroborated its occurrence in Europe and North America but records from other continents remain unconfirmed.",
-   "lookalikes": "Molecular analyses of the internal transcribed spacer region clearly separate the four species currently recognized in Volvopluteus, but morphological identification can be more difficult due to the sometimes overlapping morphological variation among the species. Size of the fruit bodies, color of the cap, spore size, presence or absence of cystidia and morphology of the cystidia are the most important characters for morphological species delimitation in the genus. V. earlei has smaller fruit bodies (cap less than 5 cm (2 in) in diameter), has no pleurocystidia (usually), and the cheilocystidia usually have a very long apical excrescence (outgrowth). In V. asiaticus the majority of the pleurocystidia have an apical excrescence up to 10–15 μm long and the cheilocystidia are predominantly lageniform (flask-shaped). V. michiganensis has smaller basidiospores, on average less than 12.5 μm long.Volvariella acystidiata, known from central Africa (Zaire) and Italy, can be distinguished by its smaller fruit bodies, with caps up to 3 cm (1.2 in) in diameter, and, microscopically, by the complete absence of cheilo- and pleurocystidia. Additionally, Volvariella taylori and Volvariella volvacea are similar."
   }
  },
  "photo": {
@@ -129,10 +111,6 @@
   "frenchWikipedia": {
    "title": "Volvaire gluante",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=226010797"
-  },
-  "englishWikipedia": {
-   "title": "Volvopluteus gloiocephalus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1335589463"
   }
  },
  "quality": {

@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "(Bull.) Quél.",
  "family": "Auriculariaceae",
  "name": {
-  "fr": "Oreille de Judas",
-  "en": "Jelly Ear"
+  "fr": "Oreille de Judas"
  },
  "aliases": [
   "Oreille-de-Judas",
-  "Auricularia auricula-judae",
   "Champignon noir",
   "Auricula auricularis (Gray) Kuntze",
   "Auricula tremellosa (Fr.) Kuntze",
@@ -69,18 +67,17 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "d7e3f6daaa2f13495071d33557c25f9d80866e9e"
+    ],
+    "statement": "Q321342$3482977c-405f-a501-26f8-450c4e4b7208",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic",
-  "parasitic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -117,16 +114,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Auricularia auricula-judae, communément appelée Oreille-de-Judas, est une espèce de champignonsbasidiomycètes comestibles du genreAuricularia, dont la forme extérieure rappelle celle d'une oreille.\nÀ l'état jeune, les sporophores sont gélatineux et cartilagineux. Ils deviennent ensuite plus fermes et se racornissent en séchant.",
-   "description": "L'oreille-de-Judas est un champignon sessile ou substipité de couleur brun-rose à pourprée, ridé à veiné, ayant la forme d'une petite coupe (de 0,5 à 5cm de hauteur, de 3 à 8cm de diamètre en moyenne, avec des extrêmes allant de 1 à 12cm) avec une face inférieure généralement mate et une face supérieure (hyménium) luisante, lisse ou plus ou moins grossièrement ridée. Elle peut parfois presque prendre l'apparence d'une oreille humaine brun-rouge en s'avançant avec l'âge. La face externe, légèrement plus pâle et subtilement veloutée (furfuracée), peut être couverte d'un feutre de poils ou d'une pruine blanchâtre.\nFixé sur le côté, il a une chair mince (de 0,8 à 1,2cm d'épaisseur). Elle est translucide, gélatineuse, élastique et ferme, devenant plus coriace en vieillissant. Il appartient aux mycètes communément appelés « champignons en gelée », parmi lesquels on retrouve les Trémelles.\nIl pousse toute l'année sur les troncs de feuillus vivants ou morts avec une prédilection pour le sureau.",
+   "intro": "Auricularia auricula-judae, communément appelée Oreille-de-Judas, est une espèce de champignons basidiomycètes comestibles du genre Auricularia, dont la forme extérieure rappelle celle d'une oreille.\nÀ l'état jeune, les sporophores sont gélatineux et cartilagineux. Ils deviennent ensuite plus fermes et se racornissent en séchant.",
+   "description": "L'oreille-de-Judas est un champignon sessile ou substipité de couleur brun-rose à pourprée, ridé à veiné, ayant la forme d'une petite coupe (de 0,5 à 5 cm de hauteur, de 3 à 8 cm de diamètre en moyenne, avec des extrêmes allant de 1 à 12 cm) avec une face inférieure généralement mate et une face supérieure (hyménium) luisante, lisse ou plus ou moins grossièrement ridée. Elle peut parfois presque prendre l'apparence d'une oreille humaine brun-rouge en s'avançant avec l'âge. La face externe, légèrement plus pâle et subtilement veloutée (furfuracée), peut être couverte d'un feutre de poils ou d'une pruine blanchâtre.\nFixé sur le côté, il a une chair mince (de 0,8 à 1,2 cm d'épaisseur). Elle est translucide, gélatineuse, élastique et ferme, devenant plus coriace en vieillissant. Il appartient aux mycètes communément appelés « champignons en gelée », parmi lesquels on retrouve les Trémelles.\nIl pousse toute l'année sur les troncs de feuillus vivants ou morts avec une prédilection pour le sureau.",
    "habitat": "Ces champignons ont comme stratégie écologique la saprotrophie sur bois mort. Ils peuvent aussi être des agents de la pourriture fibreuse (appelée aussi pourriture blanche) sur les bois vivants, devenant des parasites des organes fragilisés de leur hôte.",
    "edibility": "L'oreille-de-Judas ne présente pas de toxicité particulière. Cependant, des cas de « syndrome de Szechwan » (une atteinte plaquettaire découverte par des dentistes intrigués par des saignements répétés chez des patients consommateurs réguliers de cuisine chinoise) ont été rapportés au début des années 1980 chez des personnes ayant consommé une grande quantité de champignons noirs, mais d'autres facteurs ont pu jouer un rôle conjoint dans le déclenchement des hémorragies, et aucune suite n'a été donnée à cette constatation dans la littérature médicale."
-  },
-  "en": {
-   "intro": "Auricularia auricula-judae, commonly known as wood ear, jelly ear or historically as Jew's ear, is a species of fungus in the orderAuriculariales. Basidiocarps (fruit bodies) are brown, gelatinous, and have a noticeably ear-like shape. They grow on wood, especially elder. The specific epithet is derived from the belief that Judas Iscariot hanged himself from an elder tree.\nThe fungus can be found throughout the year in Europe, where it normally grows on wood of broadleaf trees and shrubs. Auricularia auricula-judae was used in folk medicine as recently as the 19th century for complaints including sore throats, sore eyes and jaundice, and as an astringent. It is edible but not widely consumed.",
-   "description": "The fruit body of A. auricula-judae is normally up to 9 cm (3+1⁄2 in) across and up to 3 mm (1⁄8 in) thick. It is often reminiscent of a floppy ear, but can also be cup-shaped. It is attached to the substrate laterally and sometimes by a very short stalk. Fruit bodies have a tough, gelatinous, elastic texture when fresh, but dry hard and brittle. The upper surface is a reddish-tan-brown with a purplish tint and finely pilose (covered in tiny, grey, downy hairs). It can be smooth, as is typical of younger specimens, or undulating with folds and wrinkles. The colour becomes darker with age. The under surface is a lighter grey-brown and smooth, sometimes folded or wrinkled, and may have \"veins\", making it appear even more ear-like.\nEntirely white fruit bodies are occasionally encountered and were once given the name Auricularia lactea, but they are merely unpigmented forms and often occur in company with ordinary, pigmented fruit bodies.\nThe spores of A. auricula-judae are allantoid (sausage-shaped), 15–22 x 5–7 μm; the basidia are cylindrical, 65–85 × 4–5.5 μm, with three transverse septa (internal cross-walls). Hairs on the upper surface are 100–150 μm in length and 5–7.5 μm in diameter. They are hyaline, thick-walled, and have acute to rounded tips.",
-   "habitat": "Auricularia auricula-judae grows on the wood of deciduous trees and shrubs, particularly Sambucus nigra (elder). It is also common on Acer pseudoplatanus (sycamore), Fagus sylvatica (beech), Fraxinus excelsior (ash), Euonymus europaeus (spindle), and in one particular case, the sycamore draining board of an old sink in Hatton Garden. It very rarely grows on conifers. It favours older branches, where it feeds as a saprotroph (on dead wood) or a weak parasite (on living wood), and it causes a white rot.\nCommonly growing solitarily, it can also be gregarious (in a group) or caespitose (in a tuft). Spores are ejected from the underside of the fruit bodies with as many as several hundred thousand an hour, and the high rate continues when the bodies have been significantly dried. Even when they have lost some 90% of their weight through dehydration, the bodies continue to release a small number of spores. It is found all year, but is most common in autumn.\nThe species is widespread throughout Europe, but is not known to occur elsewhere. It was formerly thought to be a variable species with a worldwide distribution, but molecular research, based on cladistic analysis of DNA sequences, has shown that non-European species are distinct. The cultivated \"A. auricula-judae\" of China and East Asia is Auricularia heimuer and, to a lesser extent, A. villosula. The North American \"A. auricula-judae\" on broadleaf trees is Auricularia angiospermarum, with Auricularia americana on conifers.",
-   "lookalikes": "In Europe, the only similar species is Auricularia cerrina, recently described on oak (Quercus) from the Czech Republic, but probably more widespread in southern Europe. It can be distinguished by its dark grey to almost black fruit bodies. The Asian Auricularia heimuer is very similar and has long been confused with A. auricula-judae. It can be distinguished microscopically by its shorter basidia and shorter spores (11–13 × 4–5 μm). The American Auricularia angiospermarum is also similar, but also has shorter basidia and spores (13–15 × 4.8–5.5 μm)."
   }
  },
  "photo": {
@@ -148,10 +139,6 @@
   "frenchWikipedia": {
    "title": "Oreille-de-Judas",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=242109886"
-  },
-  "englishWikipedia": {
-   "title": "Auricularia auricula-judae",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1331010774"
   }
  },
  "quality": {

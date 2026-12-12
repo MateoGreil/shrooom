@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "Cooke",
  "family": "Hydnangiaceae",
  "name": {
-  "fr": "Laque améthyste",
-  "en": "Amethyst Deceiver"
+  "fr": "Laque améthyste"
  },
  "aliases": [
   "Laccaire améthyste",
-  "Laccaria amethystina",
   "Agaricus amethystinus Huds.",
   "Agaricus amethystinus var. ioides Pers.",
   "Agaricus amethystinus var. purpurellus Pers.",
@@ -25,39 +23,39 @@
   "Russuliopsis laccata var. amethystina (Cooke) J.Schröt."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "7f41e9c6f2e8fe85a60c953ced4495695bc7c72a",
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "338a5b0001a29d6927ce994eac18bb694ed65658"
+    ],
+    "statement": "Q28492278$C72120E6-C743-4533-A41E-01D9279C2A33",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q4317894"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q4317894",
+    "references": [
+     "d24eaaa5c31fd49e61bc9d815d4f3823060c1269"
+    ],
+    "statement": "Q28492278$f8ecebb4-4f5a-1b4a-38ec-d2a92b693a07",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -86,23 +84,16 @@
  },
  "text": {
   "fr": {
-   "intro": "Laccaria amethystina, le laccaire améthyste, est une espèce de champignons basidiomycètessaprophytes de la famille des hydnangiacées.",
+   "intro": "Laccaria amethystina, le laccaire améthyste, est une espèce de champignons basidiomycètes saprophytes de la famille des hydnangiacées.",
    "description": "L'hyménophore (chapeau), large de 2 à 8 cm est convexe jeune, puis devient ombiliqué et étalé. De couleur violet sombre, mat, plus ou moins proche de l'améthyste qui lui a donné son nom. Hygrophane, il devient plus terne et blanchâtre au dessèchement.\nSa marge est mince, arrondie puis droite, striée et fendillée en temps sec.\nSes lames sont espacées, inégales, de la couleur du chapeau, puis pruineuses par la sporée, blanche.\nLe stipe (pied) est haut de 4 à 10 cm, fin, tortueux et de la couleur du chapeau, duveteux vers le bas. Il est fibreux.\nSa chair est mince, lilas plus clair, et présente des odeurs et saveurs douces.",
    "habitat": "Il pousse de la fin de l'été au début de l'hiver dans les emplacements humides des bois de conifères ou de feuillus. Il est parfois aussi fréquent que l'espèce type du genre, Laccaria laccata. Il est courant dans l'hémisphère nord.",
    "edibility": "C'est un comestible honorable, aussi bon - certains disent meilleur - que le type. Il vient en abondance et ne pose (contrairement à laccata) aucun vrai problème d'identification. Le stipe fibreux et coriace n'est pas consommé.\nL'espèce a une forte capacité de concentration du césium 137.",
-   "lookalikes": "• Le Laccaire bicolore (Laccaria bicolor), qui est semblable mais dont seul les lames et la moitié du pied possèdent des tons mauves, le reste étant brun-roux. Comestible.\n• Le Laccaire de Transilvanie (Laccaria transilvanica), semblable au précèdent L. bicolor mais qui a des spores elliptiques et plus petites. Comestible.\n• Le Mycène pur (Mycena pura), qui peut parfois avoir des tons violets mais sa marge est striée, sa chair est cassante, notamment son pied non résistant à la torsion, et il sent la rave. Toxique.\n• L'Omphale de Swartz (Rickenella swartzii), qui a aussi un pied teinté de mauve mais qui est plus petit, au pied encore plus grêle, non résistant à la torsion, aux lames blanches très décurrentes et au chapeau brun crème. Sans intérêt alimentaire.\n• L'Hygrophore violet (Chromosera viola), qui est plus petit, au pied non résistant à la torsion , aux lames un peu plus pâles que le reste du sporophore, peu nombreuses, espacées, très hautes et décurrentes. Sans intérêt alimentaire.\n• L'Inocybe lilacin (Inocybe geophyllavar. lilacina), qui a un chapeau conique mamelonné fibrilleux, des lames grisâtre rouille, un pied non résistant à la torsion et une odeur spermatique. Toxique.\n• Le Cortinaire bibelot (Cortinarius bibulus), qui a un chapeau mamelonné, des lames violettes à rouille, un pied non résistant à la torsion et de la cortine sur le pied. Sans intérêt alimentaire."
-  },
-  "en": {
-   "intro": "Laccaria amethystina, commonly known as the amethyst deceiver, or amethyst laccaria, is a small brightly colored mushroom. Because its bright amethyst coloration fades with age and weathering, it becomes difficult to identify, hence the common name \"deceiver\". This common name is shared with its close relation L. laccata, which also fades and weathers. Recently, some of the other species in the genus have been given the common name of \"deceiver\".\nIt is found mainly in Northern temperate zones, in deciduous and coniferous forests, though it is reported to occur in tropical Central and South America as well. The mushroom is edible, but can absorb arsenic from the soil.",
-   "description": "The cap is up to 6 centimetres (2+1⁄4 in) in diameter, and is initially convex, later flattening, typically with a central depression (navel). When moist it is a deep purplish lilac, which fades upon drying out. It is sometimes slightly scurfy at the center, and has pale striations at the margin.\nThe stem is the same colour as the cap, and has whitish fibrils at the base, which become mealy at the top. It is fibrous, hollow, fairly tough when rolled in the fingers, with dimensions of 0.6 to 7 cm (1⁄4 to 2+3⁄4 in) long by 0.1 to 0.7 cm (1⁄16 to 1⁄4 in) thick. The flesh is without a distinctive taste or smell, and is thin, with pale lilac coloration. The gills are colored as the cap, often quite distantly spaced, and are dusted by the white spores; their attachment to the stem is sinuate—having a concave indentation before attaching to the stem.\nThe spores are spherical and hyaline, and bear pointed spines (echinulate) that are long relative to the size of the spore; they typically have dimensions of 7–10 by 7–10 μm. The basidia, the spore-bearing cells, are club-shaped and hyaline, and are 30–64.5 by 8.5–14 μm.",
-   "habitat": "The species is common in most temperate zones of Europe (June–December), Asia, Central, South, and eastern North America. It grows solitary to scattered with a variety of deciduous and coniferous trees, with which it is mycorrhizally associated, though it most commonly occurs with trees in the Fagales. It appears in late summer to early winter, and often with beech; in Central and South America, it more commonly grows in association with oak. Research has shown that L. amethystina is a so-called \"ammonia fungus\", an ecological classification referring to those fungi that grow abundantly on soil after the addition of ammonia, or other nitrogen-containing material; the congeneric species Laccaria bicolor is also an ammonia fungus.",
-   "edibility": "As with other members of the genus, this species is edible, though generally not considered choice. While not inherently toxic, in soils that are polluted with arsenic, it can bioaccumulate a high concentration of that element. The gills of nontoxic specimens should be cleaned thoroughly.",
-   "lookalikes": "There are several purplish species in North America that were formally labeled as L. amethystina before Gregory M. Mueller described them as distinct species in 1984.Laccaria amethysteo-occidentalis is found in western North America. Besides geographical difference, L. amethysteo-occidentalis differs from L. amethystina in several ways: ecologically, the former occurs only in association with conifers, while the latter occurs mainly with hardwoods of the order Fagales. The sporocarp of L. amethysteo-occidentalis is on average larger than that of L. amethystina, and has a deeper purple coloration, that fades to vinaceous rather than brownish shades. The spores are also quite distinct between the two, in that the spores of L. amethysteo-occidentalis are not as strongly globose as those of L. amethystina, being generally of a subglobose or even broadly ellipsoid shape, and additionally having much shorter spines than the spores of L. amethystina.\nAnother species that was segregated by Mueller from L. amethystina is L. vinaceobrunnea, a species found in the Gulf Coast region of the southern United States. L. vinaceobrunnea is distinguished from L. amethystina and L. amethysteo-occidentalis macroscopically by color, with the former species having a deep purple color only in very young specimens, which soon fades to a violaceous- or reddish-brown color, and eventually to dull orange-brown or buff color with age. Its spore features are intermediate between L. amethystina and L. amethysteo-occidentalis, having a subglobose to broadly ellipsoid shape like L. amethysteo-occidentalis (rather than the strongly globose shape of L. amethystina spores) and long spines characteristic of L. amethystina. The pileipellis of L. vinaceobrunnea is unique within Laccaria, having a distinct palisadoderm, rather than the undifferentiated type or fasciculatetrichoderm that is characteristic of other species of Laccaria.L. vinaceobrunnea is also somewhat distinguished by habitat, being highly specific in association with Quercus virginiana. L. amethystina is also often associated with this species, but is associated with many other tree species in the Fagales as well.\nIn 1988, a third species of purple Laccaria, L. gomezii, was described by Mueller as distinct from L. amethystina. This species is associated with Quercus and is endemic to the cloud forests of Central America and northern South America (habitats in which L. amethystina also occurs). L. gomezii is similar to L. vinaceobrunnea in a number of characteristics, but the fresh sporocarp is a darker purple than either L. vinaceobrunnea or L. amethystina. Its lamellae distinguish it from other members of the L. amethystina group, with L. gomezii having attached to subdecurrant, very closely spaced lamellae, in contrast to the sinuate to arcuate, narrowly attached lamellae of other species in this group. The spores of L. gomezii are similar to those of L. vinaceobrunnea and Laccaria amethysteo-occidentalis, and it lacks the distinct pileipellis hyphae of L. vinaceobrunnea."
+   "lookalikes": "• Le Laccaire bicolore (Laccaria bicolor), qui est semblable mais dont seul les lames et la moitié du pied possèdent des tons mauves, le reste étant brun-roux. Comestible.\n• Le Laccaire de Transilvanie (Laccaria transilvanica), semblable au précèdent L. bicolor mais qui a des spores elliptiques et plus petites. Comestible.\n• Le Mycène pur (Mycena pura), qui peut parfois avoir des tons violets mais sa marge est striée, sa chair est cassante, notamment son pied non résistant à la torsion, et il sent la rave. Toxique.\n• L'Omphale de Swartz (Rickenella swartzii), qui a aussi un pied teinté de mauve mais qui est plus petit, au pied encore plus grêle, non résistant à la torsion, aux lames blanches très décurrentes et au chapeau brun crème. Sans intérêt alimentaire.\n• L'Hygrophore violet (Chromosera viola), qui est plus petit, au pied non résistant à la torsion , aux lames un peu plus pâles que le reste du sporophore, peu nombreuses, espacées, très hautes et décurrentes. Sans intérêt alimentaire.\n• L'Inocybe lilacin (Inocybe geophylla var. lilacina), qui a un chapeau conique mamelonné fibrilleux, des lames grisâtre rouille, un pied non résistant à la torsion et une odeur spermatique. Toxique.\n• Le Cortinaire bibelot (Cortinarius bibulus), qui a un chapeau mamelonné, des lames violettes à rouille, un pied non résistant à la torsion et de la cortine sur le pied. Sans intérêt alimentaire."
   }
  },
  "photo": {
   "file": "photos/laccaria-amethystina.webp",
-  "author": "Luridiformis at en.wikipedia",
+  "author": "Luridiformis",
   "license": "CC BY 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Laccaria_amethystina_2.jpg",
@@ -119,10 +110,6 @@
   "frenchWikipedia": {
    "title": "Laccaire améthyste",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241799926"
-  },
-  "englishWikipedia": {
-   "title": "Laccaria amethystina",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1378268679"
   }
  },
  "quality": {

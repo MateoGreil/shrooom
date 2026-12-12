@@ -4,13 +4,11 @@
  "scientificNameAuthorship": "(Wulfen) Fr.",
  "family": "Sparassidaceae",
  "name": {
-  "fr": "Sparassis crépu",
-  "en": "Brain Fungus"
+  "fr": "Sparassis crépu"
  },
  "aliases": [
   "Clavaire crépue",
   "Morille des pins",
-  "Sparassis crispa",
   "Clavaria crispa (Scop.) Sacc.",
   "Clavaria crispa Wulfen",
   "Elvela ramosa Schaeff., 1774",
@@ -33,26 +31,26 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q36992$B9669B2E-B437-4429-90D3-9472E9A7489A",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "45ec9f37bcae32c810a38470b9c7a521248baa49"
+    ],
+    "statement": "Q36992$01CFF175-A0F0-4B2B-83EA-C17BDD4E6259",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -82,17 +80,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Sparassis crispa, de ses noms vernaculaires le Sparassis crépu, Clavaire crépue, Morille des pins, Morille Blanche, Morille d'automne, Crête de coq ou Chou-fleur, ou communement appelée gallinette en Provence, est une espèce de champignonsbasidiomycètes, cérébriformes, comestibles jeunes, de la famille des Sparassidacées.",
+   "intro": "Sparassis crispa, de ses noms vernaculaires le Sparassis crépu, Clavaire crépue, Morille des pins, Morille Blanche, Morille d'automne, Crête de coq ou Chou-fleur, ou communement appelée gallinette en Provence, est une espèce de champignons basidiomycètes, cérébriformes, comestibles jeunes, de la famille des Sparassidacées.",
    "description": "Le sporophore peut atteindre de 8 à 20 cm de haut sur 10 à 40 cm de large. Il est formé d'un stipe ou pied épais s'évasant et se divisant en rameaux foliacés contournés, crépus, serrés et entremêlés. Le sporophore est couleur blanc-crème à légèrement rosé, brunissant à la marge avec l'âge.\nL'hyménium sous forme de pores très fins sur les deux faces des lobes, présente une sporée claire.\nSa chair est mince, crème, plus jaune dans le bas du stipe, est tendre et craquante, tendant à devenir élastique sur les vieux exemplaires.\nL'odeur est agréable. Sa saveur est proche de la noix.",
    "habitat": "Sparassis crispa est assez commun de septembre à novembre, parfois décembre, dans les régions tempérées de l'hémisphère nord. Il se développe au pied et sur les racines des conifères, principalement des pins, souvent à l'abri des vents dominants. Il est fidèle à ses emplacements et peut repousser sur sa base si elle n'est pas arrachée. Saprophyte ou parasite.",
    "edibility": "C'est un champignon comestible, vendu sur certains marchés et apprécié, d'autant qu'il est abondant (certains exemplaires peuvent peser plusieurs kilos) ; il se prête bien à des préparations élaborées et peut également être desséché. Il peut également être consommé en dessert.\nToutefois, il met plusieurs semaines à disparaître dans le milieu naturel et on se méfiera de la consommation d'exemplaires trop gros ou trop vieux, qui deviennent coriaces et indigestes.",
    "lookalikes": "La taille, l'aspect et l'odeur du Sparassis crispa ne prêtent guère à confusion. La principale espèce proche est le Sparassis brevipes (également appelé Sparassis laminosa ou Clavaire lamelleuse), de taille plus petite, plus jaunes, au carpophore plus régulier et légèrement zoné, poussant principalement au pied de feuillus et dégageant une odeur tantôt d'eau de javel, tantôt d'urine. Ils sont à éviter.\nOn pourrait éventuellement aussi confondre Sparassis crispa, avec Ramaria botrytis, de son nom vernaculaire la clavaire chou-fleur, également comestible. Cette dernière est de taille plus modeste et présente des rameaux nettement rosés, plus épais, plus apparents et moins lobés.\nEn général les débutants devront se méfier des clavaires, ramaires et autres champignons ramifiés de tous genres et couleurs comme les ramaires du genre Ramaria, dont de nombreuses espèces sont toxiques et à tout le moins purgatives."
-  },
-  "en": {
-   "intro": "Sparassis crispa is a species of fungus in the family Sparassidaceae. It is sometimes called cauliflower fungus, or cauliflower mushroom.",
-   "description": "S. crispa grows in an entangled globe between 10 and up to 40 centimetres (20 in) in diameter, with larger specimens weighing 14 kilograms (30 lb) or more. The lobes, which carry the spore-bearing surface, are flat and wavy, resembling farfalle pasta, coloured white to creamy yellow. When young they are tough and rubbery but later they become soft. They are monomitic. The odour is pleasant and the taste of the flesh mild. After rain, their fruiting bodies can smell intensely like petrichor. The fruiting body often originates from a central, thick stump out of the soil, which has a watery/marbly appearance to it when cut.\nThe spore print is cream, the smooth oval spores measuring 5–7 μm by 3.5–5 μm. The hyphae in the flesh contain clamp connections.",
-   "habitat": "This species is fairly common in temperate Europe and the British Isles, from July to November. It is a brown rot fungus, found growing parasitically at the base of conifer trunks, often pines but also spruce, cedar, larch and others.",
-   "lookalikes": "The less well-known S. brevipes, found in Europe, can be distinguished by its less crinkled, zoned folds and lack of clamp connections. In the North American Pacific Northwest, a lookalike species S. radicata (possibly a synonym) can be found from August to November.S. spathulata may replace the species in eastern North America."
   }
  },
  "photo": {
@@ -114,10 +106,6 @@
   "frenchWikipedia": {
    "title": "Sparassis crépu",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238899396"
-  },
-  "englishWikipedia": {
-   "title": "Sparassis crispa",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387793992"
   }
  },
  "quality": {

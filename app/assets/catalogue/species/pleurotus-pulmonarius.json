@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Fr.) Quél.",
  "family": "Pleurotaceae",
  "name": {
-  "fr": "Pleurote pulmonaire",
-  "en": "Pale Oyster"
+  "fr": "Pleurote pulmonaire"
  },
  "aliases": [
   "Agaricus pulmonarius Fr.",
@@ -34,30 +33,36 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q1261868$8A71D60D-16A1-453C-931E-AE973C50DCE8",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "b308b230d29103b2afddb11a43b94318446b5db7",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1261868$6BF87DE5-D22F-4888-B189-9E2D13EE6747",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1261868$f2fbdf4d-4e09-3c65-2b0a-ef4649e3f371",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    5,
@@ -92,20 +97,13 @@
    "intro": "Le Pleurote pulmonaire (Pleurotus pulmonarius) est une espèce de champignons du genre Pleurotus, très proche du Pleurote en huître (Pleurotus ostreatus) mais il y a malgré tout quelques différences notables. Le chapeau du Pleurote pulmonaire est plus pâle et plus petit que celui du Pleurote en huître et son pied est plus développé. Il préfère aussi des climats plus chauds et apparaît plus tardivement durant l'été. Par ailleurs, le goût et la culture des deux espèces sont généralement considérées identiques. En Amérique du Nord, il ressemble beaucoup à Pleurotus populinus, qui se développe uniquement sur les trembles et les peupliers.",
    "description": "• Son chapeau fait de 5 à plus de 20 cm, est d'abord convexe avant de s'aplatir.\n• Les lamelles sont décurrentes.\n• La sporée est de couleur blanche à jaunâtre.\n• Le stipe est court et légèrement décalé du centre du chapeau.\n• Les spores sont de couleur blanche à jaunâtre voire gris-lavande lorsqu'elles sont compactées, plus ou moins cylindriques, d'une dimension de 7,5 à 11 sur 3 à 4 µm.",
    "habitat": "Le Pleurote pulmonaire est répandu dans les forêts tempérées et subtropicales à travers le monde. Dans l'est des États-Unis, l'espèce est généralement retrouvée sur des feuillus alors que de l'ouest, elle pousse plutôt sur des conifères."
-  },
-  "en": {
-   "intro": "Pleurotus pulmonarius, commonly known as the Indian oyster mushroom, Italian oyster mushroom, phoenix mushroom, or the lung oyster mushroom, is a species of fungus from family Pleurotaceae. This species has a close kinship with Pleurotus ostreatus, the pearl oyster.",
-   "description": "• Pileus: 5 — 20+ cm, convex, becoming broadly convex to flat\n• Gills: Whitish; decurrent if stipe is present; small beetles may be present\n• Spore print: White, greyish, or lilac\n• Stipe: If present, short and offset from the center of the cap; bald\n• Microscopic features: Spores white to lavender-gray when dense, more or less cylindrical, 7.5–11 × 3–4 μm.\n• Odour: Pleasant, like anise",
-   "habitat": "Pleurotus pulmonarius is widespread in temperate and subtropical forests throughout the world. In the eastern United States, this species is generally found on hardwoods while in the west it can also be found on conifers.",
-   "edibility": "This species is edible and is thus commercially cultivated. Pleurotus pulmonarius is a commonly cultivated oyster mushroom species in Europe and North America.\nPleurotus pulmonarius is commercially cultivated in New Zealand, sold as \"Oyster mushrooms\". The archetypal oyster mushroom, Pleurotus ostreatus, cannot be imported into New Zealand due to perceived risks to its forestry industry.\nThe cultivation of Pleurotus pulmonarius is very similar to how one would cultivate other types of Pleurotus species, like P. ostreatus, by transferring mycelium from a petri plate onto grain and then transferring the resulting \"grain spawn\" after the mycelium colonizes it to substrates of straw, wood chips, sawdust, cardboard, coffee grounds, and other cellulose-based substrates.",
-   "lookalikes": "This species is very similar and has a close kinship to Pleurotus ostreatus, the pearl oyster, but with a few noticeable differences. The caps of P.pulmonarius are much paler and smaller than P.ostreatus and develop more of a stem. P. pulmonarius also prefers warmer weather than P.ostreatus and will appear later in the summer. The taste and cultivation of the two species is generally described as largely the same.\nAnother similar species, North America's Pleurotus populinus, is restricted to growing on aspen and cottonwood (genus Populus).\nIt may resemble a Clitocybe, some of which are poisonous, when growing on the top of wood.\nCommercially available strains of this species are often labelled as \"Pleurotus sajor-caju\", which is a synonym of Lentinus sajor-caju. Lentinus sajor-caju has an annulus (ring) on the stipe while P. pulmonarius has a bare stipe. Secondly, L. sajor-caju is composed of trimitic or dimitic hyphae while P. pulmonarius is monomitic."
   }
  },
  "photo": {
   "file": "photos/pleurotus-pulmonarius.webp",
   "author": "Jörg Hempel",
   "license": "CC BY-SA 3.0 de",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.fr",
   "source": "https://commons.wikimedia.org/wiki/File:Pleurotus_pulmonarius_LC0228.jpg",
   "selectedBy": "wikidata:P18",
   "modified": true
@@ -120,10 +118,6 @@
   "frenchWikipedia": {
    "title": "Pleurotus pulmonarius",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=242149850"
-  },
-  "englishWikipedia": {
-   "title": "Pleurotus pulmonarius",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1380641226"
   }
  },
  "quality": {

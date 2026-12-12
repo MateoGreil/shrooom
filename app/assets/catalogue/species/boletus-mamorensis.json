@@ -4,24 +4,19 @@
  "scientificNameAuthorship": "Redeuilh",
  "family": "Boletaceae",
  "name": {
-  "fr": "Cèpe de la Mamora",
-  "en": null
+  "fr": "Cèpe de la Mamora"
  },
  "aliases": [
   "Cèpe de la Mâmora",
   "Boletus aereus var. mamorensis (Redeuilh) Guinb."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
     "value": "edible"
    }
   ]
@@ -34,9 +29,6 @@
    "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques Boletus aereus var. mamorensis, le Cèpe de la Mamora, sont les suivantes :\nSon chapeau est convexe, brun blanchâtre à brun clair chez les échantillons jeunes et frais. Elle s'assombrit aux bords après la récolte, et devient avec l'âge brun sombre avec des taches décolorées. La surface du chapeau est plus ou moins irrégulière.\nL'hyménophore présente des tubes blancs, devenant jaunes puis enfin vert olivâtre avec l'âge. Les pores sont concolores.\nSon stipe est réticulé dans sa partie supérieure, son réseau est plus développé que celui de la var. aereus, souvent plus saillant. Chez l'adulte, le stipe est robuste, régulièrement cylindrique, droit ou parfois sinueux ou tortueux, profondément radicant.\nSa chair est blanche et ferme.\nSes spores mesurent 12,5 à 17,5 μm x 5 à 6,25 μm.",
    "habitat": "Le Cèpe de la Maâmora apprécie les suberaie où il est ectomycorhizien du chêne-liège Quercus suber (ssp. occidentalis), Il pousse dans les collines et en moyenne montagne en Afrique du nord et plus particulièrement le Maroc, de préférence en terrain sableux. Il est très rare dans le Sud de l'Europe mais y a déjà été signalé.",
    "edibility": "Le Cèpe de la Mamora est une espèce comestible selon l'ANSES, elle l'est au même titre que Boletus aereus. Elle est commercialisée sur le marché français à partir d'importations du Maroc."
-  },
-  "en": {
-   "intro": "Boletus mamorensis is an ediblefungus of the genus Boletus native to Morocco. It is closely related to B. aereus."
   }
  },
  "photo": null,
@@ -50,10 +42,6 @@
   "frenchWikipedia": {
    "title": "Cèpe de la Mamora",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238438272"
-  },
-  "englishWikipedia": {
-   "title": "Boletus mamorensis",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1302302746"
   }
  },
  "quality": {

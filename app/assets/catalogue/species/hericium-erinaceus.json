@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Bull.) Pers.",
  "family": "Hericiaceae",
  "name": {
-  "fr": "Hydne hérisson",
-  "en": "Bearded Tooth"
+  "fr": "Hydne hérisson"
  },
  "aliases": [
   "Clavaria caput-medusae Bull., 1788",
@@ -70,26 +69,17 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q19737$54E6D04E-9C2C-4BB9-A32F-00794DF9865F",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -119,16 +109,10 @@
  },
  "text": {
   "fr": {
-   "intro": "L'hydne hérisson (Hericium erinaceus) est une espèce de champignonsbasidiomycètes de la famille des Hericiaceae. C'est un hydne, c'est-à-dire un champignon dont l'hyménium se présente sous la forme d'aiguillons. Ces derniers sont blancs, mous et pendants, et contrairement à d'autres espèces proches, ils ne sont pas réticulés. L'hydne hérisson est un parasite des feuillus qui est répandu dans tout l'hémisphère nord. C'est un champignon comestible quand il est jeune, qui possède des propriétés médicinales. Il est cultivé, surtout en Chine, depuis les années 1960.",
+   "intro": "L'hydne hérisson (Hericium erinaceus) est une espèce de champignons basidiomycètes de la famille des Hericiaceae. C'est un hydne, c'est-à-dire un champignon dont l'hyménium se présente sous la forme d'aiguillons. Ces derniers sont blancs, mous et pendants, et contrairement à d'autres espèces proches, ils ne sont pas réticulés. L'hydne hérisson est un parasite des feuillus qui est répandu dans tout l'hémisphère nord. C'est un champignon comestible quand il est jeune, qui possède des propriétés médicinales. Il est cultivé, surtout en Chine, depuis les années 1960.",
    "description": "Le basidiome forme une masse pendante de forme variable à partir d'une base latérale épaisse arrivant du substrat. Il mesure entre 9,5 et 20,5 cm de hauteur pour 7 à 25 cm de largeur. Il donne naissance à des rangées serrées de longs aiguillons (de 2 à 7 cm) non ramifiés, mous et barbus. Ces derniers sont blancs lorsque le champignon est frais, puis deviennent jaune brunâtre à brun rougeâtre en séchant. La chair est molle et épaisse, blanche immuable. Elle a une odeur et une saveur d'abord indistinctes, puis amères et désagréables.",
    "habitat": "L'hydne hérisson est une espèce saprotrophe ou parasite, qui croît en solitaire sur le bois vivant ou récemment coupé de feuillus. On le trouve surtout sur les hêtres et les chênes, mais aussi les noyers, les arbres fruitiers, les frênes ou les platanes. Il peut être l'agent de caries.\nL'espèce est largement distribuée dans l'hémisphère nord. On la trouve sur tout le continent européen, du Portugal à la Russie (jusqu'à l'Oural), mais aussi dans le nord de la Turquie et dans le Caucase (Géorgie, Arménie). Elle évolue en Asie de l'Est (Mongolie, Chine, Corée, Japon, et Extrême-Orient russe), ainsi que dans le nord de l'Inde, au Pakistan et au Népal. Le champignon est assez commun en Amérique du Nord et centrale, et en Colombie. Il a également été signalé dans le sud-est de l'Australie.\nEn 2003, Hericium erinaceus est proposé parmi 33 espèces de champignons menacées pour figurer sur la convention de Berne du Conseil de l'Europe, mais cette soumission n'a pas aboutie.",
    "edibility": "L'hydne hérisson est un bon comestible lorsqu'il est jeune, même s'il peut être coriace. Bulliard notait dans la description initiale de l'espèce qu'elle était consommée « dans plusieurs de nos provinces, et notamment dans la Lorraine »."
-  },
-  "en": {
-   "intro": "Hericium erinaceus, commonly known as lion's mane, yamabushitake, bearded tooth fungus, or bearded hedgehog, is a species of tooth fungus. It tends to grow in a single clump with dangling spines longer than 1 centimetre (1⁄2 inch). It can be mistaken for other Hericium species that grow in the same areas.\nNative to North America and Eurasia, the mushrooms are common during late summer and autumn on hardwoods, particularly American beech and maple. It is typically considered saprophytic, as it mostly feeds on dead trees. It can also be found on living trees, usually in association with a wound.\nIt is an edible mushroom and used in traditional Chinese medicine. It is generally safe to eat, but its medicinal effectiveness, safety in supplements, and active compounds are unproven.",
-   "description": "The fruit bodies of H. erinaceus are large, irregular bulbous tubercules. They are 5–40 centimetres (2–15+1⁄2 inches) in diameter and dominated by crowded, hanging, spore-producing spines, which are 1–5 cm (1⁄2–2 in) long or longer.\nThe hyphal system is monomitic, amyloid, and composed of thin- to thick-walled hyphae that are approximately 3–15 μm (microns) wide. The hyphae also contain clamped septa and gloeoplerous elements (filled with oily, resinous substances), which can come into the hymenium as gloeocystidia.\nThe basidia are 25–40 μm long and 5–7 μm wide, contain four spores each and possess a basal clamp. The white amyloid spores measure approximately 5–7 μm in length and 4–5 μm in width. The spore shape is described as subglobose to short ellipsoid and the spore surface is smooth to finely roughened.\nIt has been observed that H. erinaceus can fruit intermittently for 20 years on the same dead tree. It is hypothesized that H. erinaceus can survive for 40 years. The mating system of H. erinaceus species found in the U.S. was shown to be bifactorially heterothallic.\nThe monokaryotic mycelium growth of H. erinaceus is slower than dikaryotic growth and only a relatively low percentage of monokaryotic cultures yield fruit bodies. Monokaryotic fruit bodies are also smaller than dikaryotic fruit bodies. The monokaryotic mycelium was found to produce fusoid to subglobose chlamydospores of 6–8 x 8–10 μm size. These spores can stay viable for more than seven years and be stored under anaerobic conditions. Chlamydospore germination requires 30 to 52 hours, with a germination success rate of 32 to 54%.\nSpore production is highest at midday, relative to temperature increase and a decrease of relative humidity. Daily trends toward lower relative humidity can favor sporulation, however, levels of relative humidity that are too low do not favor high total spore production.\nH. erinaceus contains diverse chemicals, including polysaccharides, such as β-glucan, as well as hericenones and erinacines. From its essential oil, 77 aroma and flavor compounds were identified, including hexadecanoic acid (26% of total oil composition), linoleic acid (13%), phenylacetaldehyde (9%) and benzaldehyde (3%), and other oils, such as 2-methyl-3-furanthiol, 2-ethylpyrazine and 2,6-diethylpyrazine. Low concentrations of ergosterol are present.",
-   "habitat": "In Europe, the fruit bodies of H. erinaceus are mainly produced annually from August to November. In North America, they appear from October to February in the west, from July to October in the Mountain states, and from September to February in the east.\nIn the wild, lion's mane is usually associated with a tree wound and causes a white pocket rot. Decayed tissue becomes spongy and eventually disintegrates to form a cavity. The distinctive fruiting bodies (basidiocarps) generally appear near the edges of old wounds in autumn. It has been described as a symbiotic associate of host trees, possibly occupying an endophytic habitat.\nH. erinaceus hosts in North America include maple, ash, oaks, and eucalyptus. In California, lion's mane has been found on coast live oak, canyon live oak, interior live oak, California black oak, blue oak, and valley oak.\nLion's mane is able to withstand cold temperatures and frost conditions.",
-   "lookalikes": "Similar species in the genus include H. americanum and H. coralloides, both found in eastern North America. Additional species with a resemblance include Donkia pulcherrima, Radulomyces copelandii and some within Sarcodontia."
   }
  },
  "photo": {
@@ -150,10 +134,6 @@
   "frenchWikipedia": {
    "title": "Hericium erinaceus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241822097"
-  },
-  "englishWikipedia": {
-   "title": "Hericium erinaceus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1390961592"
   }
  },
  "quality": {

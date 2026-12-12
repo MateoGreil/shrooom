@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "(Batsch) Lloyd",
  "family": "Lycoperdaceae",
  "name": {
-  "fr": "Vesse de loup géante",
-  "en": "Giant Puffball"
+  "fr": "Vesse de loup géante"
  },
  "aliases": [
   "Vesse-de-loup géante",
-  "Calvatia gigantea",
   "Bovista gigantea (Batsch) Gray",
   "Bovista gigantea Lloyd",
   "Bovistaria gigantea (Batsch) P.Karst.",
@@ -23,35 +21,25 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "inedible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "22e9e3acd16749521cfe9e37674334bdce5f8f50"
+    ],
+    "statement": "Q222449$ECD69700-DF5A-4512-9EF7-5E27663A51F6",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -87,18 +75,12 @@
    "intro": "La Vesse-de-loup géante (Calvatia gigantea), appelée aussi Lycoperdon géant, Boviste géant ou Tête de mort, est une spectaculaire espèce de champignon de la famille des Agaricaceae. Il se présente sous forme d'une boule blanche qui peut atteindre ou dépasser la taille d'un ballon de football. D'après la documentation scientifique de Helmut et Renate Grüner (éd. Solar), son poids peut atteindre jusqu'à 20 voire 25 kg pour une taille d'un mètre de haut.\nIl est considéré comme assez rare, ce qui ne l'empêche pas de se développer parfois en groupes impressionnants dans certaines prairies ou sous-bois.\nJeune, il est traditionnellement considéré comme comestible. La façon la plus simple de le préparer est d'en couper quelques tranches, qu'on fait cuire à la poêle comme des escalopes de veau. Cependant, il accumule le mercure, et est donc à éviter.",
    "description": "Le sporophore globuleux sans stipe peut être important, présentant des spécimens qui peuvent atteindre 80 centimètres de diamètre et un poids de 20 kg (plus pour des spécimens cultivés).\nSa croissance est rapide, parfois en une seule nuit. Elle peut produire 5 000 milliards de spores (5,1 10 basidiospores pour un corps de 38 x 37 x 22 cm).",
    "habitat": "La vesse-de-loup géante affectionne les prairies enrichies par des matières fécales fraîches, comme celles de ruminants ou de gallinacés.",
-   "edibility": "Jeune et tant que sa chair est bien blanche, il est comestible (cru ou cuit). On peut le poêler en tranches ou en cubes, on peut le paner à la manière d'une escalope et même le griller. Il peut aussi être mangé cru en salade, découpé et saupoudré d'un peu de sel et de citron, après 2 heures de macération environ.\nUne précaution élémentaire permettra d’éviter des incidents voire accidents fâcheux si on récolte de très petits exemplaires : certains champignons (dont les mortelles amanites phalloïdes) juste au sortir de terre se présentent comme des œufs blancs qui peuvent être confondus avec de toutes jeunes vesses de loup. Couper l’œuf en deux de haut en bas permet de lever le doute. L’intérieur de la jeune vesse est uniformément blanc alors que la coupe du champignon naissant laisse déjà présager l’organisation future en pied et chapeau. Si on se trouve dans ce dernier cas l’exemplaire est à jeter et le couteau qui a fait la coupe à laver avant toute autre utilisation.\nComme tous les champignons, il est très peu calorique et contient beaucoup de fibres, c'est de ce point de vue un bon aliment en cas de régime. Mais comme beaucoup de champignons sauvages, il contient également des toxines en faible quantité et peut fixer certains métaux très toxiques (dont mercure et méthylmercure par exemple) et il est donc déconseillé d'en manger de grandes quantités ou plusieurs fois par semaine. Il bioaccumule particulièrement bien le mercure avec des teneurs atteignant jusqu'à 19,7 ppm en poids sec mesurées lors d'une étude qui a analysé des échantillons de 32 espèces de champignons prélevés sur des sols scandinavesa priori non pollués.\nPar rapport à d'autres espèces (agarics par exemple), il semble moins bioaccumuler le méthylmercure que le mercure (dans les agarics, très bioaccumulateurs de mercure et méthylmercure, sur sol non-pollué on peut trouver 20 à 50 fois plus de mercure que dans le sol environnant)."
-  },
-  "en": {
-   "intro": "Calvatia gigantea, commonly known in English as the giant puffball, is a puffball mushroom found in meadows, fields, and deciduous forests in late summer and autumn. It is found in temperate areas throughout the world. It is edible when young.",
-   "description": "Calvatia gigantea grows up to 10–50 centimetres (4–19+1⁄2 in) wide and high. It can grow to 80 cm diameter and weigh several kilograms. A specimen weighing over 23 kg (51 lb) was recorded in Thunder Bay, Ontario, Canada.\nThe interior of an immature puffball is white, while that of a mature specimen is greenish brown. The fruiting body of a puffball mushroom develops within a few weeks and soon begins to decompose and rot, at which point it becomes dangerous to eat. Unlike most mushrooms, all the spores of the giant puffball are created inside the fruiting body; large specimens can easily contain several trillion. The spores are yellowish, smooth, and 3–6 μm in size. They produce a white spore print when young, while it is olive with an unpleasant smell in age. Prof. John Lindley has calculated that C. gigantea grows at a rate of sixty million new cells per minute on its way to making seven quintillion (7 × 10) spores.",
-   "habitat": "The giant puffball is commonly found in meadows, fields, and deciduous forests in late summer and autumn. It is found in temperate areas throughout the world.",
-   "lookalikes": "Identification techniques make it relatively easy to distinguish from others of its genus.\nGiant puffballs resemble the poisonous common earthball (Scleroderma citrinum). The latter species is distinguished by a much firmer, elastic fruiting body, and having an interior that becomes dark purplish-black with white reticulation early in development.\nImmature gilled species, including various Amanita species, can look similar to puffballs while still contained within their universal veil. Many such species are poisonous, or even deadly, such as the destroying angel. To distinguish puffballs, they are cut open; edible puffballs have a solid white interior with no gills or other irregularities. If the inside of the puffball looks gelatinous, it may be a stinkhorn fungus and should not be consumed."
+   "edibility": "Jeune et tant que sa chair est bien blanche, il est comestible (cru ou cuit). On peut le poêler en tranches ou en cubes, on peut le paner à la manière d'une escalope et même le griller. Il peut aussi être mangé cru en salade, découpé et saupoudré d'un peu de sel et de citron, après 2 heures de macération environ.\nUne précaution élémentaire permettra d’éviter des incidents voire accidents fâcheux si on récolte de très petits exemplaires : certains champignons (dont les mortelles amanites phalloïdes) juste au sortir de terre se présentent comme des œufs blancs qui peuvent être confondus avec de toutes jeunes vesses de loup. Couper l’œuf en deux de haut en bas permet de lever le doute. L’intérieur de la jeune vesse est uniformément blanc alors que la coupe du champignon naissant laisse déjà présager l’organisation future en pied et chapeau. Si on se trouve dans ce dernier cas l’exemplaire est à jeter et le couteau qui a fait la coupe à laver avant toute autre utilisation.\nComme tous les champignons, il est très peu calorique et contient beaucoup de fibres, c'est de ce point de vue un bon aliment en cas de régime. Mais comme beaucoup de champignons sauvages, il contient également des toxines en faible quantité et peut fixer certains métaux très toxiques (dont mercure et méthylmercure par exemple) et il est donc déconseillé d'en manger de grandes quantités ou plusieurs fois par semaine. Il bioaccumule particulièrement bien le mercure avec des teneurs atteignant jusqu'à 19,7 ppm en poids sec mesurées lors d'une étude qui a analysé des échantillons de 32 espèces de champignons prélevés sur des sols scandinaves a priori non pollués.\nPar rapport à d'autres espèces (agarics par exemple), il semble moins bioaccumuler le méthylmercure que le mercure (dans les agarics, très bioaccumulateurs de mercure et méthylmercure, sur sol non-pollué on peut trouver 20 à 50 fois plus de mercure que dans le sol environnant)."
   }
  },
  "photo": {
   "file": "photos/calvatia-gigantea.webp",
-  "author": "Sulfur (English Wikipedia)",
+  "author": "Sulfur",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Giant_Puffball.jpg",
@@ -115,10 +97,6 @@
   "frenchWikipedia": {
    "title": "Vesse-de-loup géante",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241388146"
-  },
-  "englishWikipedia": {
-   "title": "Calvatia gigantea",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387520250"
   }
  },
  "quality": {

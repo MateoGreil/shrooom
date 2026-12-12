@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Cordier) Gillet",
  "family": "Cortinariaceae",
  "name": {
-  "fr": "Cortinaire remarquable",
-  "en": "Goliath Webcap"
+  "fr": "Cortinaire remarquable"
  },
  "aliases": [
   "Agaricus praestans Cordier",
@@ -29,22 +28,17 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q613450$9932B0DB-A542-4B8F-9334-67181FBE91A4",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -72,16 +66,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Cortinarius praestans, en français, le cortinaire remarquable, cortinaire majestueux, cortinaire élégant, aussi appelé cortinaire de Berkeley, est une espèce de champignonsbasidiomycètes de la famille des cortinariacées.",
+   "intro": "Cortinarius praestans, en français, le cortinaire remarquable, cortinaire majestueux, cortinaire élégant, aussi appelé cortinaire de Berkeley, est une espèce de champignons basidiomycètes de la famille des cortinariacées.",
    "description": "Le chapeau de 10 à 20 cm est globuleux puis largement étalé, brun vineux.\nSes lames serrées, inégales, blanchâtres sont un peu violacées, cachées au début par une abondante cortine blanc violacé.\nLe stipe (pied) de 10 à 15–20 cm, est obèse au début (jusqu'à 7 cm de diamètre) reste robuste et bulbeux, blanchâtre et porte des fibrilles violettes.\nLa chair est épaisse et ferme, blanche, un peu ocrée dans le bulbe du pied. Odeur et saveur faibles.\nSporée brun-roux.",
    "habitat": "Il pousse à l'automne en groupes, parfois en cercle dans des forêts de feuillus (chênes, frênes) sur sol calcaire et argilo-calcaire. Il est plutôt rare.",
    "edibility": "C'est un excellent comestible, sans doute le meilleur des cortinaires. À protéger toutefois du fait de sa rareté.",
    "lookalikes": "Le cortinaire remarquable peut se confondre avec d'autres gros cortinaires tels que Cortinarius varius, C. purpurascens ou C. alboviolaceus (de nombreux cortinaires présentent des teintes violacées) mais il s'en distingue facilement par sa taille et, comme son nom scientifique l'indique, sa prestance."
-  },
-  "en": {
-   "intro": "|ti\nCortinarius praestans, also known as the goliath webcap, is a basidiomycetemushroom of the genus Cortinarius. The mushroom has orangish-yellow caps that reach up to 20 cm (7.9 in) in diameter, and thick club-shaped stipes up to 15 cm (5.9 in) long. The edible mushroom is found in Europe.",
-   "description": "Mature caps are convex, usually grooved at the rolled-in margins, and typically reach diameters between 10–20 cm (3.9–7.9 in). The surface color of the cap is chestnut or chocolate-brown with violet-copper tint. It has a light covering of surface fibrils and veil remnants that may appear as if pressed against the surface, or like small scales. The gills are whitish with an amethyst tint then later creamy clay- to rust-colored. They are crowded closely together, and have edges that are usually wavy and scalloped. The stem is 10–15 cm (3.9–5.9 in) long and 3–5 cm (1.2–2.0 in) thick, solid, and thickened at the base in an emarginate bulb that is roughly club-shaped to ventricose. The stem surface is covered with silky fibrils, and is whitish-violet when very young, later losing the violet tones. The surface becomes fibrillosely floccose or whitish at the base and violet at the top, later becoming covered with the violet to whitish silky cortina (a cobwebby partial veil). The flesh is thick, whitish, and has a mild taste and no odor. The mushroom is considered a good edible species.\nThe spore print is ochre-rust colored. The spores are fusiformly lemon-shaped, densely covered with small \"warts\", and measure 15–17 by 8–10 μm. The edges of the gills have cystidiate hairs 4–6 μm wide, protruding 20-40 μm, and degenerate sterile basidia 10–11 μm wide protruding 10–12 μm. The typical basidia measure 30–35 by 12–13 μm.",
-   "habitat": "The fruit bodies of the fungus grow in deciduous forests, mainly on calcareous soils. It is common in western Europe, particularly England and France. It was one of 35 mushrooms to gain legal protection in Hungary in 2005, making it a fineable offense to pick them."
   }
  },
  "photo": {
@@ -103,10 +92,6 @@
   "frenchWikipedia": {
    "title": "Cortinaire remarquable",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=229440288"
-  },
-  "englishWikipedia": {
-   "title": "Cortinarius praestans",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1379488860"
   }
  },
  "quality": {

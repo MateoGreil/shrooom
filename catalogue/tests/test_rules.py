@@ -35,7 +35,9 @@ class MergeEdibilityTest(unittest.TestCase):
 
     def test_flags_are_sorted_and_unique(self):
         votes = [Vote("a", "edible", "choice", "choice"), Vote("b", "edible", "requiresCooking", "x"), Vote("c", "edible", "choice", "choice")]
-        self.assertEqual(merge_edibility(votes)["flags"], ["choice", "requiresCooking"])
+        result = merge_edibility(votes)
+        self.assertEqual(result["flags"], ["choice", "requiresCooking"])
+        self.assertEqual(result["value"], "unknown")
 
 
 class SeasonTest(unittest.TestCase):
@@ -64,9 +66,12 @@ class AuthorTest(unittest.TestCase):
     def test_commons_boilerplate_is_reduced_to_the_author(self):
         cases = {
             "No machine-readable author provided. Archenzo assumed (based on copyright claims). CC BY-SA 3.0": "Archenzo",
-            "BoletusAestivalis.JPG : Archenzo derivative work: Ak ccm ( talk )": "Archenzo; modified by Ak ccm",
+            "BoletusAestivalis.JPG : Archenzo derivative work: Ak ccm ( talk )": "Archenzo ; modifiée par Ak ccm",
             "This image was created by user Dan Molter (shroomydan) at Mushroom Observer , a source for mycological images. You can contact this user here .": "Dan Molter (shroomydan) (Mushroom Observer)",
-            "The original uploader was Michaelll at English Wikipedia . ( Original text: Michael Mortensen )": "Michaelll (English Wikipedia)",
+            "The original uploader was Michaelll at English Wikipedia . ( Original text: Michael Mortensen )": "Michaelll",
+            "Luridiformis at en.wikipedia": "Luridiformis",
+            "Marshman at the English Wikipedia": "Marshman",
+            "en:User:Ben DeRoy": "Ben DeRoy",
             "Photo by Archenzo . Northern Apennine Mountains (Appennino piacentino).": "Archenzo",
             "Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute": "Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute",
         }

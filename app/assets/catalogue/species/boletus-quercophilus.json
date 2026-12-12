@@ -4,12 +4,11 @@
  "scientificNameAuthorship": "Halling & G.M.Muell.",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -50,13 +49,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Boletus quercophilus, Bolet des chênes est une espèce de champignons basidiomycètes, excellent comestible du genre Boletus dans la famille des Boletaceae découvert récemment au Costa Rica. Ce bolet ou cèpe du chêne est morphologiquement proche de Boletus edulis. Mais la phylogénétique montre qu'il s'agit d'une espèce spécifique et le place dans un des cinq clades d'edulissensu lato. Il se caractérise par une cuticule de couleur beige puis brune et un pied réticulé d'un maillage brun en vieillissant. L'hymenium blanc jeune ne verdit pas comme chez edulis.",
+   "intro": "Boletus quercophilus, Bolet des chênes est une espèce de champignons basidiomycètes, excellent comestible du genre Boletus dans la famille des Boletaceae découvert récemment au Costa Rica. Ce bolet ou cèpe du chêne est morphologiquement proche de Boletus edulis. Mais la phylogénétique montre qu'il s'agit d'une espèce spécifique et le place dans un des cinq clades d'edulis sensu lato. Il se caractérise par une cuticule de couleur beige puis brune et un pied réticulé d'un maillage brun en vieillissant. L'hymenium blanc jeune ne verdit pas comme chez edulis.",
    "description": "Chapeau convexe de 6 à 15 cm de diamètre, s'étalant en vieillissant, morphologiquement proche de celui de Boletus edulis.\nCuticule : beige-brun à brun foncé, et brun adulte\nChair blanche inodore, qui ne se colore pas à la coupe.\nHyménium : pores blancs, puis jaune pâle et beiges en vieillissant.\nStipe : pied beige clair, réticulé de veines brunes vers le haut en vieillissant.\nSporée :\nSpores :",
    "habitat": "Mycorhize avec Quercus copeyensis et Quercus rapurahuensis, versant ouest de Volcan Poas et de près de Cerro de la Muerte. Cordillère volcanique du Talamanca au Costa-Rica, Amérique centrale, il n'est pas signalé en dehors du Costa Rica.",
    "edibility": "Excellent comestible."
-  },
-  "en": {
-   "intro": "Boletus quercophilus is a species of porcini-like fungus native to Costa Rica, where it grows under Quercus copeyensis and Quercus seemannii."
   }
  },
  "photo": {
@@ -78,10 +74,6 @@
   "frenchWikipedia": {
    "title": "Boletus quercophilus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=221047133"
-  },
-  "englishWikipedia": {
-   "title": "Boletus quercophilus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1226956930"
   }
  },
  "quality": {

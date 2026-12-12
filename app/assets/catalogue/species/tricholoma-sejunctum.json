@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Sowerby) Quél.",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Jaunet",
-  "en": "Deceiving Knight"
+  "fr": "Jaunet"
  },
  "aliases": [
   "Tricholome disjoint",
@@ -36,23 +35,26 @@
   "Tricholoma sejunctum var. subdulce Maire"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "unknown"
+    "source": "fr.wikipedia:article",
+    "value": "caution",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=238615135"
+    ]
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -81,25 +83,18 @@
  },
  "text": {
   "fr": {
-   "intro": "Tricholoma sejunctum, le Jaunet ou Tricholome disjoint, est une espèce de champignons (Fungi) de la famille des Tricholomataceae et du genreTricholoma. Il s'agit d'un champignon au chapeau généralement coloré d'un jaune-verdâtre mais pouvant prendre de nombreuses autres teintes différentes. Il se distingue par son chapeau souvent fendu à la cuticule visqueuse ornée de nettes fibrilles brunes et au centre coloré de noir, ses lames blanches, son pied lisse et fibrilleux et son goût amer. Il présente un large spectre de biotope plus ou moins caractérisable suivant les variétés. Considéré comme non comestible par les mycologues français, il est tout de même consommé en Chine et au Mexique.",
+   "intro": "Tricholoma sejunctum, le Jaunet ou Tricholome disjoint, est une espèce de champignons (Fungi) de la famille des Tricholomataceae et du genre Tricholoma. Il s'agit d'un champignon au chapeau généralement coloré d'un jaune-verdâtre mais pouvant prendre de nombreuses autres teintes différentes. Il se distingue par son chapeau souvent fendu à la cuticule visqueuse ornée de nettes fibrilles brunes et au centre coloré de noir, ses lames blanches, son pied lisse et fibrilleux et son goût amer. Il présente un large spectre de biotope plus ou moins caractérisable suivant les variétés. Considéré comme non comestible par les mycologues français, il est tout de même consommé en Chine et au Mexique.",
    "description": "Tricholoma sejunctum présente un chapeau de 30 à 100 mm de diamètre, conique-obtus dans sa jeunesse, puis s'aplatissant en vieillissant et présentant parfois un mamelon central. Sa cuticule, lisse et visqueuse par temps humide, est ornée de nettes et fines fibrilles radiales brunes sur fond gris olive à jaune olive voire brunâtre. Son centre, souvent plus sombre, est finement squamuleux. Sa marge, plus claire, parfois crème, est longtemps enroulée et s'ondule avec le temps. Sa chair est blanchâtre, jaune verdâtre sous la cuticule, généralement mince, mais épaisse au centre. Elle exhale un parfum de farine et présente une saveur du même acabit mais plus ou moins amère voire astringente. Ses lames échancrées, larges, sont blanchâtres au début, puis crème à jaunâtre vers le bord du chapeau. Le pied, mesurant de 40 à 130 mm de long pour 8 à 25 mm de diamètre, est cylindrique ou un peu clavé et présente une base radicante parfois colorée de rose. Sa surface est fibrilleuse, blanche, parfois tachée de jaune vert dans sa vieillesse.\nLes spores du Tricholome disjoint, arrondies à largement elliptiques, sont lisses, hyalines et guttulées. Elles mesurent de 4,8 à 7 μm de long par 4.3 à 5,6 μm de large. Comme tous les Tricholomes, sa sporée est blanche. Ses basides de morphologie classiques portent leurs spores par quatre et ne sont pas bouclées. Cette espèce ne présente pas de cystides.",
-   "habitat": "Le Jaunet pousse de façon isolée ou en troupe en été comme en automne dans les sous-bois de feuillus et de conifères ainsi que dans les forêts mixtes. Ectomycorhizien, il est principalement associé aux Chênes, au Hêtre, à l'Épicéa et aux Pins. La variété grise coniferum est plus spécifique au Pin sylvestre.\nTricholoma sejunctum est présent sur l'ensemble de l'écozoneholarctique, à savoir l'Amérique du Nord, l'Europe, l'Afrique du Nord et l'Asie. En Belgique, il est considéré comme une espèce en danger critique d'extinction.",
+   "habitat": "Le Jaunet pousse de façon isolée ou en troupe en été comme en automne dans les sous-bois de feuillus et de conifères ainsi que dans les forêts mixtes. Ectomycorhizien, il est principalement associé aux Chênes, au Hêtre, à l'Épicéa et aux Pins. La variété grise coniferum est plus spécifique au Pin sylvestre.\nTricholoma sejunctum est présent sur l'ensemble de l'écozone holarctique, à savoir l'Amérique du Nord, l'Europe, l'Afrique du Nord et l'Asie. En Belgique, il est considéré comme une espèce en danger critique d'extinction.",
    "edibility": "Le Jaunet est considéré comme non-comestible par les mycologues français. Il est cependant consommé en Chine et au Mexique"
-  },
-  "en": {
-   "intro": "Tricholoma sejunctum (colloquially yellow blusher in the eastern regions of North America) is a mushroom that appears across much of the Northern Hemisphere and is associated with pine forests.",
-   "description": "The cap is 3–8 centimetres (1+1⁄4–3+1⁄4 in) wide, greenish-brownish yellow, and slightly moist; it has dark fibrils near the center. The gills and stipe are whitish-yellow, the latter growing up to 10 centimetres (4 in) long. The odor is mild to mealy and the taste mild to unpleasant.",
-   "habitat": "In North America, it appears on the Northwest coast and in the east.",
-   "edibility": "There is some confusion as to the certain identification of the species, so it is considered unsafe for eating. While classified as inedible by some field guides, it seems to have been traditionally consumed in much of world without noted ill effects. More recently, in Europe it has been identified as responsible for poisonings.\nThe species is reportedly consumed in China's Yunnan province, where it is generally known as 荞面菌 (Pinyin: qiao mian jun; lit. 'Buckwheat Noodle Mushroom') on account of this property, despite the fact that its proper name is 黄绿口蘑 (lit. 'Yellow Green Mouth Mushroom').",
-   "lookalikes": "Tricholoma flavovirens is usually larger and fleshier, with more solid yellow gills and stipe and a less fibrillose cap. Other similar species include Tricholoma arvernense, and T. viridilutescens."
   }
  },
  "photo": {
   "file": "photos/tricholoma-sejunctum.webp",
-  "author": "Karelj",
-  "license": "Public domain",
-  "licenseUrl": null,
-  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_sejunctum_1.jpg",
+  "author": "Archenzo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:TricholomaSejunctum.JPG",
   "selectedBy": "wikidata:P18",
   "modified": true
  },
@@ -113,10 +108,6 @@
   "frenchWikipedia": {
    "title": "Tricholoma sejunctum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238615135"
-  },
-  "englishWikipedia": {
-   "title": "Tricholoma sejunctum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1281398533"
   }
  },
  "quality": {

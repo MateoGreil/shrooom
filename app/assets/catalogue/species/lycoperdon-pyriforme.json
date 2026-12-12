@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Schaeff.",
  "family": "Lycoperdaceae",
  "name": {
-  "fr": "Vesse de loup en poire",
-  "en": "Pear-shaped Puffball"
+  "fr": "Vesse de loup en poire"
  },
  "aliases": [
   "Vesse de loup en forme de poire",
@@ -47,7 +46,12 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "912cb4b5a73c3b0a8ca755f732645ed7af1834d5"
+    ],
+    "statement": "Q865798$844971EB-45D4-49A4-B88A-574D301ED4DC",
+    "rank": "normal"
    }
   ]
  },
@@ -88,18 +92,9 @@
    "description": "Le sporophore du lycoperdon pyriforme ressemble à une petite poire à l'envers. Il n'a pas d'anneau. Il se rencontre à la fin de l'été sur les souches en décomposition.\nSon pied se rétrécit à la base. Sa couleur est blanche, devient brune, tendant quelquefois vers le gris. Les cordons mycéliens (voir mycélium), blancs, restent visibles en pénétrant dans le support de culture. L'enveloppe comporte des petits granules qui disparaissent, puis se forme l'hyménium, partie fertile où les spores vont exister. La chair blanche, appelée glèbe chez les vesses, deviendra alors brune-olive, un trou s'ouvrira au sommet du chapeau, et les spores s'échapperont par là, emportés par le vent et la pluie. Restera une chose craquelée, sèche et brune. -.",
    "edibility": "Comestible à l'état jeune mais de qualité gustative médiocre.",
    "lookalikes": "Le lycoperdon pyriforme peut être confondu avec Morganella subincarnata, des Morganella, des Agaricaceae. Morganella subincarnata a une teinte plus rouge."
-  },
-  "en": {}
+  }
  },
- "photo": {
-  "file": "photos/lycoperdon-pyriforme.webp",
-  "author": "Unknown author",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:2012-03-18_Lycoperdon_pyriforme_Schaeff_205850.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
- },
+ "photo": null,
  "taxon": {
   "wikidataId": "Q865798",
   "gbifTaxonKey": 10852503,
@@ -110,10 +105,11 @@
   "frenchWikipedia": {
    "title": "Lycoperdon pyriforme",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241969274"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
-  "warnings": []
+  "warnings": [
+   "noPhoto"
+  ]
  }
 }

@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(M.Zang, M.S.Yuan & M.Q.Gong) Q.B.Wang & Y.J.Yao",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": "Netcap King Bolete"
+  "fr": null
  },
  "aliases": [
   "Aureoboletus reticuloceps M.Zang, M.S.Yuan & M.Q.Gong"
@@ -21,7 +20,12 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q2909375$A0973B87-DF5D-4510-94BA-960D4AA2A0AB",
+    "rank": "normal"
    }
   ]
  },
@@ -31,9 +35,6 @@
   "fr": {
    "intro": "Boletus reticuloceps, le Cèpe réticulé, est une espèce de champignons de la famille des Boletaceae. Il est très proche de Boletus edulis et se rencontre au Tibet et dans l'Ouest de la Chine.",
    "description": "Le chapeau est brun fortement réticulé à crêtes blanches. Stipe : pied blanc et réticulé."
-  },
-  "en": {
-   "intro": "Boletus reticuloceps is a species of fungus in the family Boletaceae. The species was first described scientifically in 1993 as Aureoboletus reticuloceps, and later transferred to the genus Boletus in 2005. The fruit bodies have a dry cap, that is yellowish-brown, deeply wrinkled and reticulated, and covered with fibrils that form minute brown scales. Its stem is finely reticulated. The hymenophore is white when young, but becomes yellow in maturity. The flesh does not change color when bruised or injured. Its spores are olive-brown to brown. The species is found in Asia; the type collection was made in Sichuan, China, growing in forest made largely of Abies fargesii. Similar species include Aureoboletus thibetanus, Boletus castanopsidis, and B. mottiae."
   }
  },
  "photo": {
@@ -55,10 +56,6 @@
   "frenchWikipedia": {
    "title": "Boletus reticuloceps",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=201493607"
-  },
-  "englishWikipedia": {
-   "title": "Boletus reticuloceps",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1196234025"
   }
  },
  "quality": {

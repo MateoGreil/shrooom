@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "(Bull.) Cooke",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Pied bleu",
-  "en": "Wood Blewit"
+  "fr": "Pied bleu"
  },
  "aliases": [
   "Tout-bleu",
-  "Lepista nuda",
   "Pied-bleu",
   "Agaricus bicolor Pers.",
   "Agaricus bulbosus Bolton",
@@ -55,41 +53,38 @@
   "Tricholoma sordidum var. lilaceum (Quél.) Anon."
  ],
  "edibility": {
-  "value": "disputed",
-  "conflict": true,
-  "flags": [
-   "choice"
-  ],
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "7f41e9c6f2e8fe85a60c953ced4495695bc7c72a",
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "2f12138733c64ad923a9f3ab9e66d928a9d84710",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q29362$E4FD0C6B-C0EE-4A5D-85AA-0FC52B2A8349",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q29362$9B4A81AE-DC05-4631-96BB-E555269AC804",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    9,
@@ -118,18 +113,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Le pied bleu est le nom vernaculaire français de Collybia nuda, une espèce de champignonsbasidiomycètes, excellent comestible, rattaché à la famille des clitocybacées.",
+   "intro": "Le pied bleu est le nom vernaculaire français de Collybia nuda, une espèce de champignons basidiomycètes, excellent comestible, rattaché à la famille des clitocybacées.",
    "description": "• Chapeau : charnu, 2-12, voire 15 cm de diamètre piléique, au début fortement convexe, puis plan, obtus ou parfois légèrement mamelonné, à marge d'abord enroulée, parfois irrégulière avec l'âge, d'un beau bleu-violacé, gris violet, gris brunâtre, souvent nuancé de brun ou de roussâtre surtout au centre s'étendant avec l'âge, un peu hygrophane par temps humide. La marge n'est jamais striée. Surface très lisse, humide, nue (d'où l'épithète latine), sauf l'extrême bord qui est pruineuse dans la jeunesse.\n• Stipe : 2 à 10 cm sur 1 à 3 cm, robuste charnu à fibreux élastique, plein puis devenant creux, lilacin, violet clair ou gris violacé, un peu bulbeux vers la base s'évasant sous les lames, rayé de fibrilles longitudinales blanchâtres à argentées sur fond violet, un peu floconneux sous les lames et souvent duveteux à la base par le mycélium violet clair.\n• Lames : inégales, étroites (3 à 9 mm), arquées-décurrentes, mais un peu échancrées au contact du pied, serrées, intercalées de lamelles et lamellules, se séparant en bloc, d'un superbe violet, plus vif que le chapeau, pâlissant puis brun terne par l'âge. Sporée légèrement rosée.\n• Chair : assez épaisse, à la fois tendre et cassante, fibreuse dans le pied, blanche, teintée de violacé dans le haut du pied, odeur agréable, un peu anisée et fruitée, caractéristique, rappelant celle des Clitocybes hygrophanes. Saveur douce.",
    "habitat": "C'est un champignon tardif en saison qui vient surtout après les premiers froids, dans les bois de feuillus comme de conifères, sur les végétaux en décomposition (branches, brindilles et feuilles ou aiguilles), en troupes souvent nombreuses. Il forme assez fréquemment des ronds de sorcières.",
    "edibility": "Le pied bleu est un comestible recherché pour sa chair tendre et parfumée. Son goût un peu sucré peut parfois déplaire ou au contraire être une des raisons de sa recherche par certains amateurs. De rares cas de syndromes digestifs ont été signalés en cas de consommations trop abondantes, répétées et surtout de champignons trop avancés. Il est conseillé de ne cueillir que les exemplaires plus jeunes (violets, fermes, marge enroulée) et d'éviter les exemplaires âgés, gelés ou imbus (gorgés d'eau). Par ailleurs, ce champignon est très solidaire de son mycélium, qui est arraché quand on le ramasse sans précautions. De plus, l'espèce a une forte capacité de concentration du césium 137.",
-   "lookalikes": "La variété glaucocanus est blanc violacé avant de perdre tous ses pigments bleus. La variété sordidus, (élevée ci-dessous au rang d'espèce par certains auteurs) d'un violet plus pourpré, quoique fugace, vient hors des bois, plutôt en touffes, avec une prédilection pour les lieux fumés des prés et pâturages.\nLes espèces les plus proches sont d'autres Lepista (Rhodopaxillus), notamment Lepista personata = Lepista saeva = anserina (le Pied violet ou petit Pied bleu), à chapeau et lames pâles, seul le pied étant d'un beau violet ; Lepista sordida. Ces champignons sont comestibles.\nLes débutants confondent souvent le pied bleu avec les cortinaires de la section CaerulescensCortinaire violet, qui possède un profil très différent, avec souvent des restes de cortine et affiche une couleur beaucoup plus foncée, nullement lilacée. Ce Cortinaire est sans intérêt gastronomique et plutôt à rejeter, son odeur forte étant nauséeuse.\nLa confusion est également possible avec Cortinarius purpurascens (le Cortinaire purpurescent)."
-  },
-  "en": {
-   "intro": "Collybia nuda, commonly known as the blewit, wood blewit or blue foot and previously described as Lepista nuda and Clitocybe nuda, is a species of fungi. Described by Pierre Bulliard in 1790, it was also known as Tricholoma nudum for many years. It is morphologically similar and related to the field blewit, Collybia personata; both mushrooms were reassigned to the genus Collybia in 2023.\nThe species is native to Europe and North America. It is found in both coniferous and deciduous woodlands. It has been cultivated in Britain, the Netherlands and France. It is a widely consumed edible mushroom.",
-   "description": "This mushroom can range from lilac to purple-pink. Some North American specimens are duller and tend toward tan, but usually have purplish tones on the stem and gills. Younger specimens are lighter with more convex caps, while mature specimens have a darker color and flatter cap, ranging from 4–15 cm (1+1⁄2–6 in) in diameter. The gills are attached to the short, stout stem, which is about 2–6 cm (3⁄4–2+3⁄8 in) long and 1–2.5 cm wide, sometimes larger at the base. Wood blewits have a very distinctive odor, which has been likened by one author to that of frozen orange juice.\nWood blewits can be easily distinguished by their odor, as well as by their spore print, which is white to pale pink.",
-   "habitat": "The wood blewit is found in Europe and North America and is becoming more common in Australia and New Zealand, where it appears to have been introduced. In Australia it has developed a relationship with some eucalyptus species and gorse; with an entirely different growth pattern and differs slightly in appearance to its European Lepista nuda cousins.\nIt is a saprotrophic species, growing on decaying leaf litter. In the United Kingdom, it appears from September through to December.\nSoil analysis of soil containing mycelium from a wood blewit fairy ring under Norway spruce (Picea abies) and Scots pine (Pinus sylvestris) in southeast Sweden yielded fourteen halogenated low molecular weight organic compounds, three of which were brominated and the others chlorinated. It is unclear whether these were metabolites or pollutants. Brominated compounds are unknown as metabolites from terrestrial fungi.\nThe form glaucocana is found in mountainous environs.",
-   "edibility": "Wood blewits are good edible mushrooms.\nBlewits can be eaten as a cream sauce or sautéed in butter. They can also be cooked like tripe or as omelette filling, and also make good stewing mushrooms. They have a strong flavour, so they combine well with leeks or onions.\nWood blewits can be dried, or can be preserved in olive oil or white vinegar after blanching.\nThe wood blewit has been cultivated in Britain, the Netherlands and France. Cultivated wood blewits are said not to taste as good as wild wood blewits.",
-   "lookalikes": "Wood blewits can be confused with certain blue or purple species of the genus Cortinarius, including the uncommon C. camphoratus, many of which may be poisonous. Cortinarius mushrooms often have the remains of a veil under their caps and a ring-like impression on their stem. Cortinarius species produce a rusty brown spore print after several hours on white paper. Their brown spores often dust their stems and objects beneath them.\nThe species also resembles Collybia brunneocephala, Clitocybe tarda, Laccaria amethysteo-occidentalis, and Lepista subconnexa. It could be confused for members of the rare Texas genus Asproinocybe."
+   "lookalikes": "La variété glaucocanus est blanc violacé avant de perdre tous ses pigments bleus. La variété sordidus, (élevée ci-dessous au rang d'espèce par certains auteurs) d'un violet plus pourpré, quoique fugace, vient hors des bois, plutôt en touffes, avec une prédilection pour les lieux fumés des prés et pâturages.\nLes espèces les plus proches sont d'autres Lepista (Rhodopaxillus), notamment Lepista personata = Lepista saeva = anserina (le Pied violet ou petit Pied bleu), à chapeau et lames pâles, seul le pied étant d'un beau violet ; Lepista sordida. Ces champignons sont comestibles.\nLes débutants confondent souvent le pied bleu avec les cortinaires de la section Caerulescens Cortinaire violet, qui possède un profil très différent, avec souvent des restes de cortine et affiche une couleur beaucoup plus foncée, nullement lilacée. Ce Cortinaire est sans intérêt gastronomique et plutôt à rejeter, son odeur forte étant nauséeuse.\nLa confusion est également possible avec Cortinarius purpurascens (le Cortinaire purpurescent)."
   }
  },
  "photo": {
@@ -151,10 +139,6 @@
   "frenchWikipedia": {
    "title": "Pied bleu",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241231358"
-  },
-  "englishWikipedia": {
-   "title": "Collybia nuda",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1345817657"
   }
  },
  "quality": {

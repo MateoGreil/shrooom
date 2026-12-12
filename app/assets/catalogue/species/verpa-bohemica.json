@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Krombh.) J.Schröt.",
  "family": "Morchellaceae",
  "name": {
-  "fr": "Verpe de Bohème",
-  "en": "early false morel"
+  "fr": "Verpe de Bohème"
  },
  "aliases": [
   "Verpe de Bohême",
@@ -27,10 +26,10 @@
   "Verpa bohemica var. pallida Pilát & Svrček"
  ],
  "edibility": {
-  "value": "disputed",
+  "value": "poisonous",
   "conflict": true,
   "flags": [
-   "caution"
+   "requiresCooking"
   ],
   "votes": [
    {
@@ -38,30 +37,24 @@
     "value": "poisonous"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
+    "source": "fr.wikipedia:article",
+    "value": "requiresCooking",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=237138474"
+    ]
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q1463716$4E55FA50-4CCF-43A2-8CD4-818112ACC2FF",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    3,
@@ -89,18 +82,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Verpa bohemica, la Verpe de Bohême, est une espèce de champignonsascomycètes de la famille des Morchellaceae. Elle ressemble aux Morilles, bien qu'elle n'en soit pas une. Son chapeau conique, qui n'est pas soudé au pied, est orné de grosses rides très irrégulières mais n'a pas d'alvéoles. Elle apparaît au début du printemps en terrains humides et sablonneux. Elle n'est pas très fréquente, plus abondante en montagne.",
+   "intro": "Verpa bohemica, la Verpe de Bohême, est une espèce de champignons ascomycètes de la famille des Morchellaceae. Elle ressemble aux Morilles, bien qu'elle n'en soit pas une. Son chapeau conique, qui n'est pas soudé au pied, est orné de grosses rides très irrégulières mais n'a pas d'alvéoles. Elle apparaît au début du printemps en terrains humides et sablonneux. Elle n'est pas très fréquente, plus abondante en montagne.",
    "description": "Le chapeau (qui est une apothécie) est conique et mesure en moyenne de 2 à 5 cm de haut pour 2 à 4 cm de large. Il est campanulé et posé sur le pied comme un dé à coudre. Sa surface interne est blanc jaunâtre et constitue la partie stérile. La surface fertile se situe à l'extérieur : elle est profondément marquée par des côtes épaisses et flexueuses qui sont orientées longitudinalement et parfois ramifiées. Elles sont brun-jaune à fauve et forment des cavités et des sillons très différents des alvéoles des morilles. La marge est libre et sinueuse, et peut présenter un mince filet blanc.\nLe stipe est cylindrique et un peu rétréci vers le chapeau. Il s'allonge parfois démesurément, jusqu'à 20 cm de long, donnant un port particulièrement élevé au champignon. Sa surface est blanc jaunâtre et montre souvent des zébrures floconneuses blanchâtres horizontales. Il est fragile, d'abord farci d'une moelle cotonneuse, puis devient vite creux. Il pénètre dans le chapeau et s'y rattache à mi-hauteur environ.\nLa chair du champignon est blanchâtre, mince et fragile, à la consistance comme de cire d'abeille. Sa saveur est douce et son odeur d'abord fongique et agréable, puis spermatique avec l'âge. La sporée est jaune.*\nSes spores sont ellipsoïdes-allongées à cylindriques, parfois suballantoïdes, lisses, non guttulées, hyalines, très grandes, mesurant 50-87 x 15-20(22) µm. Ses asques sont clavés, à 2 spores, inamyloïdes, mesurant 250-350 x 18-25 µm et les paraphyses sont cylindriques, légèrement sinueuses, parfois fourchues, septées, légèrement élargies à l'apex, mesurant jusqu'à 5-8 µm de diamètre.",
    "habitat": "Surtout répandue en montagne, la Verpe de Bohême est un champignon printanier. Elle pousse dans les taillis, sous les frênes, les ormeaux et les noisetiers, sur sol dans les endroits mal drainés, dans les forêts riveraines ou alluviales, solitaire, dispersée ou grégaire.",
    "edibility": "La Verpe de Bohême est traditionnellement considérée comme comestible : jugée excellente, égale ou inférieure aux morilles selon les avis divergents. Comme ces dernières, elle est toxique crue ou mal cuite et ne doit être consommée qu'après une cuisson complète, de préférence après une dessication puis une réhydratation.\nTout comme avec les morilles, des effets indésirables ont été constatés chez des individus sensibles à la suite d'une consommation excessive en une seule prise ou de façon répétée sur plusieurs jours. Les symptômes décrits comprennent un dérangement intestinal et une défaillance de coordination motrice. Des cas de coma après consommation excessive du champignon ont été rapportés. Ils ont longtemps été considérés analogues à ceux que provoque l'ingestion de Gyromitra esculenta (syndrome gyromitrien). Une hypothèse était que Verpa bohemica synthétiserait de faibles quantités de la même toxine (gyromitrine), mais elle a été réfutée par les spécialistes de la mycotoxicologie et est aujourd'hui une suspicion qui a été démentie, acceptée comme originellement infondée. Il est cependant toujours à prendre en compte qu'une cuisson insuffisante génère des intoxications similaires à celles des morilles (syndrome gastro-intestinal et syndrome cérébelleux). La Verpe de Bohême est signalée comme comestible par la Société mycologique de France. Elle fait également partie de la liste des champignons comestibles publiée par l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail (France) en 2017. En Suisse, elle est reprise dans la liste positive des champignons comestibles commercialisables entérinée par le Département fédéral de l'intérieur dans une ordonnance de 2016.\nComme pour tous les champignons, il est conseillé de s'en tenir à de petites quantités, surtout s'il s'agit d'une première dégustation, afin de vérifier le niveau de tolérance du consommateur. Certains spécialistes recommandent également de ne consommer que le chapeau et non le pied. La Verpe de Bohême est aussi fréquemment vendue comme « morille » sur les marchés, stratégie malhonnête.",
-   "lookalikes": "Par son apparition printanière, son habitat et sa silhouette, la Verpe de Bohême est souvent confondue avec les différentes morilles (Morchellaspp.), notamment avec le Morillon (Morchella semilibera), à la silhouette ressemblante. Cependant le Morillon a un chapeau alvéolé, alors que la Verpe de Bohême a un chapeau plissé sans alvéoles. Cependant, à maturité, les plis de V. bohemica se transforment en veines ressemblant grandement aux alvéoles de M. semilibera. Malgré cela, il existe un critère très fiable et évident pour les différencier ; le chapeau de V. bohemica est relié au haut au du pied, alors que celui de M. semilibera est relié à sa moitié au pied, il suffit d'effectuer une coupe verticale pour vérifier. Enfin on peut aussi noter que le pied de la Verpe est plus ou moins orné de zébrures horizontales, alors que celui du Morillon est orné de fines granules.\nIl existe aussi une autre espèce de Verpe très ressemblante ; la Verpe conique (Verpa conica) dont le chapeau en forme de dé à coudre est presque lisse ou très peu ridé, de même comestibilité que la Verpe de bohème.\nUn risque de confusion existe aussi avec le Gyromitre (Gyromitra esculenta) qui a déjà provoqué des empoisonnements mortels. Il a un chapeau en forme de cervelle qui est soudé au pied à sa base."
-  },
-  "en": {
-   "intro": "Verpa bohemica is a species of fungus in the family Morchellaceae. The synonymPtychoverpa bohemica is often used by European mycologists and it is commonly known as the early morel or the wrinkled thimble-cap.\nThe mushroom has a pale yellow or brown thimble-shaped cap—2 to 4 cm (3⁄4 to 1+5⁄8 in) in diameter by 2 to 5 cm (3⁄4 to 2 in) long—that has a surface wrinkled and ribbed with brain-like convolutions. A feature distinguishing the species from true morels (genus Morchella), the cap hangs free from the top of the stem, which is lighter in color, brittle, and up to 12 cm (4+3⁄4 in) long by 1 to 2.5 cm (3⁄8 to 1 in) thick. Microscopically, the mushroom is distinguished by its large spores, typically 60–80 by 15–18 μm, and the presence of only two spores per ascus.\nVerpa bohemica is found in northern North America, Europe, and Asia. It fruits in early spring, growing on the ground in woods following the snowmelt, before the appearance of true morels. Although widely considered edible, if incorrectly prepared, consumption of the mushroom may lead to poisoning in susceptible individuals; symptoms include gastrointestinal upset and lack of muscular coordination.",
-   "description": "The cap of this fungus (known technically as an apothecium) is 2 to 4 centimetres (3⁄4 to 1+5⁄8 inches) in diameter and 2 to 5 cm (3⁄4 to 2 in) long, with a conical or bell shape. It is folded into longitudinal ridges that often fuse together (anastomose) in a veinlike network. The cap varies in color from yellowish brown to reddish brown, with a pale underside, is attached to the stem at the top only, with the lobed edge free. The stem is 6 to 12 cm (2+3⁄8 to 4+3⁄4 in) long and 1 to 2.5 cm (3⁄8 to 1 in) thick, cream-white in color, and tapering upward. Although the stem is initially loosely stuffed with cottony hyphae, it eventually becomes hollow in maturity; overall, the mushroom is rather fragile. The spore deposit is yellow, and the flesh is white.\nRelative to other typical mushroom species, the spores of V. bohemica are huge, typically measuring 60–80 by 15–18 μm. They are elliptical, smooth, sometimes curved, and appear hyaline (translucent) to yellowish. The spores, which number two (more rarely three) per ascus are characteristic for this species. The smooth, elliptical asci measure 275–350 μm long by 16–23 μm wide. The British-Canadian mycologist Arthur Henry Reginald Buller determined that the asci are heliotropic—they bend toward light. As he noted, \"I cut transverse sections though their pilei, examined these sections under the microscope, and at once perceived that in all the hymenial grooves and depressions the asci were curved outwards so that their opercula must have faced the strongest rays of light to which the ends of the asci has been subjected in the places where the fruit-bodies developed.\" This response to the stimulus of light is significant because it permits a fruit body to point and later discharge its asci towards open spaces, thus increasing the chances that the spores will be dispersed by wind. The paraphyses are thick and club-shaped, with diameters of 7–8 μm at their tips.",
-   "habitat": "The fungus has a wide distribution throughout northern North America; its range extends south to the Great Lakes in the Midwestern United States, and south to northern California on the West Coast. In Europe, the fungus is widely distributed, and has been collected from Austria, the Czech Republic, Denmark, Finland, Germany, Norway, Poland, Russia, Romania, Slovenia, Spain, Sweden, and Ukraine. In Asia, it has been recorded from India and Turkey.\nThe fruit bodies of V. bohemica grow singly or scattered on the ground in woods in early spring, often before the appearance of the morel, and throughout the morel season. It is often found along riverbanks, near cottonwoods, willows and aspens, often buried in plant litter. The fungus prefers to fruit in moist areas with ample sunlight. Its minimum growth temperature is 3 °C (37 °F), with an optimum of 22 °C (72 °F), and a maximum of about 30 °C (86 °F). A study of carbon and nitrogenisotope ratios indicated that V. bohemica is saprobic, that is, obtaining nutrients from decomposing organic matter. It has been suggested, however, that the fungus is mycorrhizal for at least part of its life cycle.\nA 10-year study of the distribution, time of fruiting and habitats of morel and false morel population in Iowa showed that early false morels are the first morels to fruit in the spring, appearing shortly after leaves begin to form on deciduous trees. Narrow-head morels (Morchella angusticeps) fruit next, followed by the yellow or white morels (M. esculenta), then lastly M. crassipes. The fruit bodies serve as a habitat for breeding dipterans (flies), including Porricondyla media, Pegomya geniculata, and Trichocera annulata.",
-   "edibility": "Despite being sold (usually frozen) in Russia, the edibility of Verpa is debated. Although it is eaten by many, consumption of large amounts in a single sitting, or on successive days, has been reported to cause poisoning in susceptible individuals. Symptoms include gastrointestinal upset and lack of muscular coordination, similar to the effects reported by some individuals after consuming the false morel species Gyromitra esculenta. The responsible toxin in G. esculenta is gyromitrin; it was suspected that V. bohemica may be able to synthesize low levels of the toxin, but this has yet to be experimentally detected. Overconsumption of the mushroom has been reported to induce coma. There are also reports of alcohol intolerance (disulfiram-like reaction) after consumption.\nAccording to one report, the edibility of Verpa is similar to that of Morchella. It should always be cooked thoroughly and, if being eaten for the first time, restricted to small portions to test tolerance. Some advocate only eating the caps and discarding the stems. Opinions on the flavor of the mushrooms vary, ranging from \"strong but not on a par with true morels\", to \"pleasant\", to \"not distinctive\".",
-   "lookalikes": "The closely related Verpa conica typically has a smooth cap, but it can be wrinkled; V. conica may be distinguished microscopically by its eight-spored asci. Its North American range extends much further south than V. bohemica.\nAnother similar group of species are the \"half-free\" morels, e.g. Morchella semilibera, M. populiphila, and M. punctipes. These typically have a honeycombed cap attached to the stalk for about half of its length, and with ridges that are darker than the pits. In cross-section, the stem of M. semilibera stem is hollow, while that of V. bohemica usually has cottony wisps;M. semilibera usually has vertical perforations near the base, while V. bohemica does not.\nVerpa bohemica may be reliably distinguished from all similar species by its much larger spores."
+   "lookalikes": "Par son apparition printanière, son habitat et sa silhouette, la Verpe de Bohême est souvent confondue avec les différentes morilles (Morchella spp.), notamment avec le Morillon (Morchella semilibera), à la silhouette ressemblante. Cependant le Morillon a un chapeau alvéolé, alors que la Verpe de Bohême a un chapeau plissé sans alvéoles. Cependant, à maturité, les plis de V. bohemica se transforment en veines ressemblant grandement aux alvéoles de M. semilibera. Malgré cela, il existe un critère très fiable et évident pour les différencier ; le chapeau de V. bohemica est relié au haut au du pied, alors que celui de M. semilibera est relié à sa moitié au pied, il suffit d'effectuer une coupe verticale pour vérifier. Enfin on peut aussi noter que le pied de la Verpe est plus ou moins orné de zébrures horizontales, alors que celui du Morillon est orné de fines granules.\nIl existe aussi une autre espèce de Verpe très ressemblante ; la Verpe conique (Verpa conica) dont le chapeau en forme de dé à coudre est presque lisse ou très peu ridé, de même comestibilité que la Verpe de bohème.\nUn risque de confusion existe aussi avec le Gyromitre (Gyromitra esculenta) qui a déjà provoqué des empoisonnements mortels. Il a un chapeau en forme de cervelle qui est soudé au pied à sa base."
   }
  },
  "photo": {
@@ -122,10 +108,6 @@
   "frenchWikipedia": {
    "title": "Verpe de Bohême",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=237138474"
-  },
-  "englishWikipedia": {
-   "title": "Verpa bohemica",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1368169825"
   }
  },
  "quality": {

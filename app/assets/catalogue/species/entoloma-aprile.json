@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Britzelm.) Sacc.",
  "family": "Entolomataceae",
  "name": {
-  "fr": "Entolome d'avril",
-  "en": "April Pinkgill"
+  "fr": "Entolome d'avril"
  },
  "aliases": [
   "? aprile Britzelm.",
@@ -17,7 +16,7 @@
   "Rhodophyllus plebejus (Kalchbr.) Romagn."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -55,9 +54,8 @@
  },
  "text": {
   "fr": {
-   "intro": "Entoloma aprile est une espèce de champignonsbasidiomycètes de la famille des Entolomataceae."
-  },
-  "en": {}
+   "intro": "Entoloma aprile est une espèce de champignons basidiomycètes de la famille des Entolomataceae."
+  }
  },
  "photo": {
   "file": "photos/entoloma-aprile.webp",
@@ -78,8 +76,7 @@
   "frenchWikipedia": {
    "title": "Entoloma aprile",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=178061876"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": [

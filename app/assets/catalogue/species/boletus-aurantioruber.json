@@ -4,15 +4,14 @@
  "scientificNameAuthorship": "(E.A.Dick & Snell) Both, Bessette & W.J.Neill",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [
   "Boletus edulis f. aurantioruber (E.A.Dick & Snell) Vassilkov",
   "Boletus edulis subsp. aurantioruber E.A.Dick & Snell"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -26,13 +25,12 @@
  "season": null,
  "text": {
   "fr": {
-   "intro": "Boletus aurantioruber, communément appelé en français Cèpe rouge-orangé, est une espècecomestible de champignonsbasidiomycètes, de la région du Michigan. C'est un cèpe du genre Boletus et de la famille des Boletaceae. Ressemblant morphologiquement à Boletus pinophilus européen, il est classé dans le groupe des Boletus edulis sensu stricto par une analyse phylogénétique récente qui a précisé qu'il s'agit d'une espèce différente de Boletus edulis et non uniquement une variété.",
+   "intro": "Boletus aurantioruber, communément appelé en français Cèpe rouge-orangé, est une espèce comestible de champignons basidiomycètes, de la région du Michigan. C'est un cèpe du genre Boletus et de la famille des Boletaceae. Ressemblant morphologiquement à Boletus pinophilus européen, il est classé dans le groupe des Boletus edulis sensu stricto par une analyse phylogénétique récente qui a précisé qu'il s'agit d'une espèce différente de Boletus edulis et non uniquement une variété.",
    "description": "Hyménophore : 6-20 cm de diamètre, convexe à largement convexe puis subétalé, viscidule, glabre, lisse, parfois légèrement alvéolé,\nCuticule : orange rougeâtre ou rouille, à marge unie.\nHymenium : face poroïde blanche puis jaune olivacé à maturité, immuable ou brunissant un peu au froissement. Pores circulaires et petits, 2-3 par mm. Couche de tubes concolore à la face poroïde, 1-2 cm de longueur.\nStipe : le stipe va de 8 à 15 x 2 à 4 cm, est égal à clavé vers la base, parfois bulbeux, plein, lisse ou avec de fortes réticulations pâles sur fond blanchâtre, crème à brunâtre, au moins dans la partie supérieure. Le stipe est plus jaune que Boletus edulis. Le voile partiel est absent.\nChair : blanche, immuable à la coupe, à odeur et saveur indistinctes.\nSporée : brun olive\nSpores : ellipsoïdes à fusiformes.",
    "habitat": "Solitaire ou dispersé ; il se rencontre sur sol sous Abies balsamea.",
    "edibility": "Excellent comestible.",
    "lookalikes": "Jeune, la confusion est possible entre Boletus chippewaensis et Boletus aurantioruber, dont la cuticule est typiquement rouge-orangée et le pied nettement plus réticulé."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/boletus-aurantioruber.webp",
@@ -53,8 +51,7 @@
   "frenchWikipedia": {
    "title": "Boletus aurantioruber",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=207923950"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

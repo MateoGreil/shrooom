@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Chatin",
  "family": "Tuberaceae",
  "name": {
-  "fr": "Truffe d'été",
-  "en": null
+  "fr": "Truffe d'été"
  },
  "aliases": [
   "Truffe de Bourgogne",
@@ -24,7 +23,7 @@
   "Tuber aestivum Vittad."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -72,8 +71,7 @@
  "text": {
   "fr": {
    "intro": "Tuber uncinatum, de ses noms vernaculaires français truffe de Bourgogne, truffe d'automne, truffe de Champagne est un champignon ascomycète comestible (du genre Tuber). Dans son ouvrage sur la truffe paru en 1892, Adolphe Chatin la désigne comme truffe de Bourgogne et de Champagne.\nLargement répandue dans toute l'Europe, elle se met en symbiose avec une grande variété d'arbres : chênes, noisetiers, charmes, hêtres et pins. Elle est peu exigeante du point de vue chaleur et qualité du sol."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/tuber-uncinatum.webp",
@@ -94,8 +92,7 @@
   "frenchWikipedia": {
    "title": "Tuber uncinatum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238759465"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": [

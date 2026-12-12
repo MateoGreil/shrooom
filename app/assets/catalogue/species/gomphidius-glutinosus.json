@@ -4,12 +4,10 @@
  "scientificNameAuthorship": "(Schaeff.) Fr.",
  "family": "Gomphidiaceae",
  "name": {
-  "fr": "Gomphide glutineux",
-  "en": "Slimy Spike"
+  "fr": "Gomphide glutineux"
  },
  "aliases": [
   "Mufle de vache",
-  "Gomphidius glutinosus",
   "Agaricus adhaerens J.F.Gmel.",
   "Agaricus fuscus Batsch",
   "Agaricus glutinosus Schaeff.",
@@ -30,36 +28,25 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "not recommended"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "67519627665730a72393befdb406af7ada1019d0"
+    ],
+    "statement": "Q790626$D5C4250D-7C67-4356-8034-49456470237C",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal",
-  "parasitic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    7,
@@ -88,17 +75,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Le Gomphide glutineux (Gomphidius glutinosus) est un champignonbasidiomycète de la famille des Gomphidiaceae. Comme son nom l'indique, il est caractérisé par son aspect visqueux comme le gluten.",
+   "intro": "Le Gomphide glutineux (Gomphidius glutinosus) est un champignon basidiomycète de la famille des Gomphidiaceae. Comme son nom l'indique, il est caractérisé par son aspect visqueux comme le gluten.",
    "description": "• Chapeau : 5 à 10 cm, convexe puis étalé, voire déprimé et mamelonné, brun clair, plus foncé au centre, recouvert d'un voile gluant transparent, épais et détachable, relié à la zone annulaire du pied chez les exemplaires jeunes, comme une cortine ; marge incurvée au début.\n• Lames : espacées, blanches virant progressivement au brun foncé : la sporée est noire.\n• Pied : 4 à 6 cm blanc et sec en haut, jaune taché de noir et visqueux en dessous d'une zone annulaire plus resserrée, souvent tachée par les spores.\n• Chair : molle, brunâtre, jaune à la base du pied ; odeur faible, saveur acidulée.",
    "habitat": "Le gomphide glutineux pousse de juillet à novembre sous les conifères, souvent l'épicéa.",
    "edibility": "Une fois nettoyé de sa « bave », c'est un comestible honorable ou considéré médiocre."
-  },
-  "en": {
-   "intro": "Gomphidius glutinosus, commonly known as glutinous gomphidius,purple slime spike,slimy spike,slimy spike-cap, or hideous gomphidius, is a species of gilled mushroom. Although it has gills, it is a member of the order Boletales, along with the boletes. Initially, it is completely covered with a slimy veil, breaking through to reveal a greyish or brownish-capped mushroom with decurrent greyish gills which sometimes resembles a child's top.\nThe species is found in Europe and North America. It sprouts in pine, fir and spruce woodland in autumn. Opinions differ on the suitability of this mushroom for the table, with some holding it in high regard and others viewing it with caution.",
-   "description": "Said to resemble a child's top, the mushroom has a dull dark purple, dark brownish or greyish cap ranging from 3–12 cm (1+1⁄8–4+3⁄4 in) in diameter; it has a central boss and an inrolled margin, and is initially convex and later flattens and may develop blackish markings. The cap surface is smooth and sticky. As with other members of the genus, the whole mushroom is often covered with slimy or sticky veil when young. The fungus tears free of the veil as it grows, leaving some strands and an indistinct ring.\nThe white stipe is 4–10 cm tall and 0.7–2 cm wide, and narrows toward the base, which is yellow. The yellow segment stains dark green to black with Melzer's reagent. The whitish flesh may have a wine-coloured tinge and has little taste or smell. The widely spaced decurrent gills are waxy in texture, with a hairy surface from the cystidia. Sometimes branched, they are initially whitish, then grey and later blackening with spores. The spore print is brownish-black. The large spores are spindle-shaped and measure 17–20 μm long by 5.5–6 μm wide.",
-   "habitat": "Gomphidius glutinosus is found in Eurasia and North America up to elevations of 2,900 metres (9,600 ft), and is generally abundant across its range. It occurs in autumn under various species of conifer—both in natural woods and plantations—such as balsam fir (Abies balsamea), Norway spruce (Picea abies) and grand fir (Abies grandis). The mushrooms may be single, scattered, or occasionally growing in clumps. Fruiting bodies sprout in the autumn, to as late as December in northern California.",
-   "edibility": "Opinions differ on the suitability of this mushroom for the table; some guides hold it in high regard, while others view it with caution.Gomphidius glutinosus has a mild flavour well-suited for cooking with other mushrooms, and in soups and stews. It is not suited for drying. Removing the slime and skin of the cap is recommended as soon as possible after picking. Maggots only rarely attack this species. It, however, accumulates heavy metals.",
-   "lookalikes": "Brownish specimens may be mistaken at a glance for Suillus luteus, but a look under the cap will see there are gills rather than pores. Another similar-looking species is Hygrophorus hypothejus, found in similar habitat though with yellow gills which do not separate from the cap. The North American species Gomphidius smithii is similar but has a pale purple to wine-coloured cap.\nOther similar species include Gomphidius oregonensis and Gomphidius subroseus."
   }
  },
  "photo": {
@@ -120,10 +100,6 @@
   "frenchWikipedia": {
    "title": "Gomphide glutineux",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241291593"
-  },
-  "englishWikipedia": {
-   "title": "Gomphidius glutinosus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1377889417"
   }
  },
  "quality": {

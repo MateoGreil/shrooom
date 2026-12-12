@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Fr.",
  "family": "Schizophyllaceae",
  "name": {
-  "fr": "Schizophylle commun",
-  "en": "Common Porecrust, Split gill fungus"
+  "fr": "Schizophylle commun"
  },
  "aliases": [
   "Agaricus alneus L.",
@@ -47,26 +46,25 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "Q4317894"
+    "value": "edible",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q941733$F423C4CF-8BF8-42BD-BF9B-D16F1A89D840",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q941733$21F8399C-105E-4C29-A74A-52648F114DD1",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "saprotrophic",
-  "parasitic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -104,14 +102,9 @@
  "text": {
   "fr": {
    "intro": "Schizophyllum commune, appelé aussi Schizophylle commun, est une espèce de petits champignons blancs, au chapeau caractéristique, de la famille des Schizophyllacées dans l'ordre des Agaricales, que l'on trouve sur le bois mort. Cette espèce, ou complexe d'espèces, ubiquiste, responsable de la pourriture brune et agent pathogène, fait l'objet de nombreuses études scientifiques et applications biotechnologiques.",
-   "description": "Le chapeau long de 1 à 4 cm, en éventail ou feuille lobée, souvent à marge découpée irrégulièrement, sessile ou avec un court pied, est blanc grisâtre avec un aspect givré, parfois avec nuances purpuracées. Ce chapeau feutré est parfois verdi par des algues unicellulaires microscopiques. Lorsqu'il pousse sous une branche (espèce épiphyte), il se développe radialement. Les lames sont inégales et peu serrées, ochracées, couleur chair ou lilas chez les spécimens jeunes ; chacune est composée de deux lames accolées, d'où le nom anglais de cette espèce Split Gill (« lames fendues »), et son nom scientifique, de schizo-, (du grec), « fendu » et phýllon, « feuille ». Ces lames peuvent s'enrouler par temps sec, pour protéger ainsi l'hyménium de la dessiccation, ou s'ouvrir par temps humide pour favoriser la dispersion des spores. La sporée est crème à faiblement ochracée ; l'odeur est faible et la saveur douce.",
+   "description": "Le chapeau long de 1 à 4 cm, en éventail ou feuille lobée, souvent à marge découpée irrégulièrement, sessile ou avec un court pied, est blanc grisâtre avec un aspect givré, parfois avec nuances purpuracées. Ce chapeau feutré est parfois verdi par des algues unicellulaires microscopiques. Lorsqu'il pousse sous une branche (espèce épiphyte), il se développe radialement. Les lames sont inégales et peu serrées, ochracées, couleur chair ou lilas chez les spécimens jeunes ; chacune est composée de deux lames accolées, d'où le nom anglais de cette espèce (« lames fendues »), et son nom scientifique, de schizo-, (du grec), « fendu » et phýllon, « feuille ». Ces lames peuvent s'enrouler par temps sec, pour protéger ainsi l'hyménium de la dessiccation, ou s'ouvrir par temps humide pour favoriser la dispersion des spores. La sporée est crème à faiblement ochracée ; l'odeur est faible et la saveur douce.",
    "habitat": "C'est une espèce très résistante adaptée à de nombreux habitats forestiers, de lisière ou de milieux ouverts. Il fait souvent partie des premiers champignons à coloniser un arbre affaibli ou mort, sur pied ou couché, ainsi que sur le bois coupé. Il pousse surtout sur le bois de feuillus, mais aussi de conifères.\nSans être rare, il semble en régression comme beaucoup des champignons inféodés au bois mort, probablement en raison des traitements fongicides et de la raréfaction des bois morts dans les forêts cultivées.\nSchizophyllum commune serait le champignon le plus largement distribué dans le monde : on l'a trouvé à peu près partout sauf en Antarctique.",
    "edibility": "Cette espèce à la chair élastique et résistante est comestible, mais généralement considérée comme sans intérêt. Elle est toutefois largement consommée au Mexique et dans le nord-est de l'Inde (Manipur et Mizoram), ainsi qu'au Pérou, dans le sud-est de l'Asie et en Afrique. En Indonésie, en Malaisie et à Hong Kong, les indigènes la mâchent comme du chewing-gum."
-  },
-  "en": {
-   "intro": "Schizophyllum commune is a species of fungus in the genus Schizophyllum. The mushroom resembles undulating waves of tightly packed corals or a loose Chinese fan. Gillies or split-gills vary from creamy yellow to pale white in colour. The cap is 1–4 centimetres (3⁄8–1+5⁄8 in) wide with a dense yet spongey body texture.\nIt is found on rotting wood throughout the world. This fungus is an opportunistic environmental pathogen.",
-   "description": "Schizophyllum commune is usually described as a morphological species of global distribution, but some research has suggested that it may be a species complex encompassing several cryptic species of more narrow distribution, as typical of many mushroom-forming Basidiomycota.\nThe caps are 1–4 centimetres (3⁄8–1+5⁄8 in) wide with white or grayish hairs. They grow in shelf-like arrangements, without stalks. The gills, which produce basidiospores on their surface, split when the mushroom dries out, earning this mushroom the common name split gill. The mushrooms can remain dry for decades and then be revived with moisture. The spore print is white.\nIt has a tetrapolar mating system with each cell containing two mating-type loci (called A and B) that govern different aspects of the mating process, leading to 4 possible phenotypes after cell fusion. Each locus codes for a mating type sublocus (α or β) and each type is multi-allelic: the A locus has 9 alleles for the α type and an estimated 32 for its β type, and the B locus has 9 alleles each for both its α and β types. When combined this gives an estimated 9×32×9×9=23328 potential mating type specificities. This does not mean all different mating types are compatible with one another, because compatibility between haploid individuals exists only when for both the A and the B mating-type locus at least the α or β are different. Strains are thus compatible with (1−19×32)×(1−19×9)≈0.984=98.4% of the population.\nWhile all mating types can initially fuse with any other mating type, a fertile fruit body and subsequent spores will result only if both the A and B loci of the merging cells are compatible. If neither the A nor B are compatible the result is normal monokaryticmycelium, and if only one of A or B are compatible, the result is either two mycelia growing in opposite directions (only A compatible) or a \"flat\" phenotype with no mycelia (only B compatible).\nThe genome of Schizophyllum commune was sequenced in 2010.",
-   "habitat": "It is common in rotting wood. It can be found throughout the world, year-round in places such as North America."
   }
  },
  "photo": {
@@ -133,10 +126,6 @@
   "frenchWikipedia": {
    "title": "Schizophyllum commune",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=224079196"
-  },
-  "englishWikipedia": {
-   "title": "Schizophyllum commune",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1383045995"
   }
  },
  "quality": {

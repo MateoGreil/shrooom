@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Bull.) P.Kumm.",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Clitocybe odorant",
-  "en": "Aniseed Funnel"
+  "fr": "Clitocybe odorant"
  },
  "aliases": [
   "Clitocybe anisé",
@@ -38,35 +37,24 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "cd0487b984912643f841e9eb2cef5e02e9322710"
+    ],
+    "statement": "Q913466$967FE2AD-9A3A-4FA2-93B0-D3A138CA62AD",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -95,18 +83,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Clitocybe odora, de son nom vernaculaire, le Clitocybe odorant ou Clitocybe anisé, est un champignonagaricomycète du genreClitocybe et de la famille des Tricholomataceae.",
+   "intro": "Clitocybe odora, de son nom vernaculaire, le Clitocybe odorant ou Clitocybe anisé, est un champignon agaricomycète du genre Clitocybe et de la famille des Tricholomataceae.",
    "description": "Hyménophore :\n(chapeau) : de 3 à 7 cm, convexe puis s'aplatissant, à marge finement enroulée\nCuticule :\nhygrophane, de couleur bleu verdâtre à gris verdâtre, parfois partiellement décolorée et paraissant givrée ou pruineuse\nLames :\nfines et espacées, légèrement décurrentes, à lamelle et lamellules intercalées, de couleur blanche à blanchâtre à reflets glauques : néant\nStipe :\n(pied) fibrilleux et pruineux, souvent flexueux, s'épaississant plus ou moins à la base, de couleur bleu verdâtre pâle, plus clair vers la base, sans anneau\nOdeur :\nexhalaison fortement et suavement anisée, même lorsqu'il est séché\nSporée :\nspores blanches",
    "habitat": "Saprophyte, principalement dans les bois de feuillus, moins fréquemment sous les conifères et parfois en lisière de ceux-ci, à partir du milieu de l'été et jusqu'à la fin de l'automne.",
    "edibility": "Comestible de bonne qualité, il est le plus souvent utilisé comme condiment. Il est possible comme avec la truffe, de le mettre dans un bocal avec œuf qui en prendra le parfum.",
    "lookalikes": "Peu probable dans des conditions normales en raison de la couleur qui le distingue des autres membres de la famille ainsi que son odeur anisée typique. Il existe toutefois d'autres clitocybes sentant plus ou moins l'anis tels que Clitocybe anisata, cistophila, fragrans, obsoleta, rufuloalutacea ou suaveolens"
-  },
-  "en": {
-   "intro": "Collybia odora, commonly known as the blue green anise mushroom, or aniseed toadstool, is a blue-green mushroom that smells strongly like anise. It grows near deciduous and coniferous trees, in small groups alongside tree roots. This mushroom is edible but may resemble poisonous species. C. odora var. pacifica is commonly known as the pacific anise cly.",
-   "description": "Young specimens have a bell-shaped cap with a light blue texture that fades to grey in age. The cap measures 3–8 centimetres (1–3 in) wide. Mature specimens have blue-green, cup-shaped caps with a rough surface; the gills are adnate to decurrent and creamy white or blue-green. The spore print is whitish to slightly pink.\nThe stem is white to buff or cap-colored with no ring. It grows up to 6 cm (2+1⁄2 in) tall and 2 cm thick. The mushroom has a strong scent and taste of aniseed, hence its name. The odor is due to the presence of p-anisaldehyde and a small amount of benzaldehyde.\nThere is a white variety (Collybia odora var. albaLange) that has the same strong odour.",
-   "habitat": "Found in both deciduous, and coniferous woods, it is widespread in the temperate zones, occurring in Asia, Europe (August to December), and North America (around August to November). On the East Coast of North America it favours oak woodland, but it is often abundant in the coniferous forests of the Pacific Northwest. It grows under trees and in debris.",
-   "edibility": "The caps can be dried and used as a condiment, or used fresh for flavouring. Mushroom hunters are advised to pick mature specimens, as the younger ones can be confused with several similar poisonous ones that grow with this mushroom. Every part of the mushroom should be examined before collecting for the table. Also, the stem and the cut cap should be checked to see if there are any fly larvae. Some guides recommend against eating the species.",
-   "lookalikes": "Young specimens could be confused with Stropharia aeruginosa, in addition to other poisonous species."
   }
  },
  "photo": {
@@ -128,10 +109,6 @@
   "frenchWikipedia": {
    "title": "Clitocybe odora",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241613308"
-  },
-  "englishWikipedia": {
-   "title": "Collybia odora",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1388943643"
   }
  },
  "quality": {

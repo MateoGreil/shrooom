@@ -4,42 +4,21 @@
  "scientificNameAuthorship": "G.F.Atk. & V.G.Ballen",
  "family": "Amanitaceae",
  "name": {
-  "fr": null,
-  "en": "Ballen's American Caesar"
+  "fr": null
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -72,22 +51,15 @@
    "description": "Ce champignon se reconnaît à son large chapeau orange-brun, partiellement couvert d'une plaque épaisse de tissu blanc de sa volve, dont la marge est nettement striée, jaune d'or. Ses lames et son stipe sont jaune de beurre, en net contraste avec la volve, qui est épaisse et blanche. Le stipe est robuste, souvent plus de 30 cm et droit ou légèrement courbé, et partiellement creux ou bien rempli d'une chair blanche cotonneuse.\nLes spores de cette espèce ne changent pas de couleur dans une solution Réactif de Melzer, et sont donc appelées inamyloïde. Ce caractère, associé avec la présence de l'anneau, et l'absence d'un bulbe à la base du stipe situent ce champignon dans la section Caesareae.",
    "habitat": "Ce champignon forme des mycorhizes avec l'arbousier d'Amérique (Arbutus menziesii) dans son aire méridionale (Californie centrale jusqu'à l'état de Washington). Pourtant, dans la partie septentrionale de son aire (Washington jusqu'au sud de Canada), son allié préféré est le Sapin de Douglas (Pseudotsuga menziesii).",
    "edibility": "Ce champignon est comestible, mais il faut prendre des précautions en ramassant Amanita capyotroderma, car il se confond facilement avec d'autres espèces du genre Amanita qui comprend quelques-uns des champignons les plus vénéneux, notamment Amanita phalloides et Amanita ocreata."
-  },
-  "en": {
-   "intro": "Amanita calyptroderma also known as coccora, coccoli or the Pacific amanita, is a white-spored mushroom that fruits naturally in the Sierra Nevada and coastal forests of the western United States during the fall, winter and spring.",
-   "description": "This mushroom's cap is about 10–25 centimetres (4–10 inches) in diameter, usually orange-brown in color (but sometimes white), and partially covered by a thick white patch of universal veil. It has white, close gills. Its cream-colored stalk is about 10–20 cm in length and 2–4 cm (3⁄4–1+1⁄2 in) in width, adorned with a partial veil. It has a partially hollow stem (filled with a stringy white pith), and a large, sacklike volva at the base of the stalk.\nThe spores of this species, which are white, do not change color when placed in a solution of Melzer's reagent, and thus are termed inamyloid. This characteristic in combination with the skirt-like annulus and absence of a bulb at the base of the stalk place this mushroom in the sectionCaesareae.",
-   "habitat": "This mushroom occurs in conifer forests, forming mycorrhizae with madrone (Arbutus menziesii) in the southern part of its range (Central California northwards to Washington). However, in the northern part of its range (Washington to southern Canada), its preferred host is Douglas-fir(Pseudotsuga menziesii).",
-   "edibility": "Experienced mushroom hunters regard this mushroom as a good edible species, but caution must be exercised when collecting A. calyptroderma for the table, since it can be confused with other species in the genus.Amanita contains some of the deadliest mushrooms in the world, most notably A. phalloides and A. ocreata.",
-   "lookalikes": "The deadly poisonous A. phalloides is similar in appearance.\nAmanita vernicoccora is a closely related edible species, which fruits in hilly or mountainous areas from late winter to spring. Otherwise similar in appearance, its cap is yellow.A. caesarea is also related and edible."
   }
  },
  "photo": {
   "file": "photos/amanita-calyptroderma.webp",
-  "author": "Unknown author",
-  "license": "CC BY-SA 2.5",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-  "source": "https://commons.wikimedia.org/wiki/File:Amanita_lanei.jpg",
-  "selectedBy": "wikidata:P18",
+  "author": "Alan Rockefeller",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_capyotroderma_group_Oakland.JPG",
+  "selectedBy": "commons:category",
   "modified": true
  },
  "taxon": {
@@ -100,10 +72,6 @@
   "frenchWikipedia": {
    "title": "Amanita calyptroderma",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240559098"
-  },
-  "englishWikipedia": {
-   "title": "Amanita calyptroderma",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389948699"
   }
  },
  "quality": {

@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Quél.",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Lépiote châtain",
-  "en": "Chestnut Dapperling"
+  "fr": "Lépiote châtain"
  },
  "aliases": [
   "Lepiota castanea var. vinosobrunnea J.Aug.Schmitt",
@@ -20,26 +19,22 @@
   "flags": [],
   "votes": [
    {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
+    "source": "ars-normandie",
+    "value": "deadly",
+    "references": [
+     "https://www.normandie.ars.sante.fr/media/18812/download"
+    ]
    },
    {
-    "source": "en.wikipedia:Category:Deadly fungi",
-    "value": "deadly"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "deadly"
+    "source": "fr.wikipedia:article",
+    "value": "poisonous",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=156321746"
+    ]
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -68,13 +63,7 @@
  },
  "text": {
   "fr": {
-   "intro": "Lepiota castanea, la lépiote châtain, est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae.\nMoyennement toxique, il est préférable de ne pas la consommer."
-  },
-  "en": {
-   "intro": "Lepiota castanea, commonly known as the chestnut dapperling or petite parasol, is an uncommon, gilled mushroom of the genus Lepiota in the order Agaricales. It was described by French mycologist Lucien Quélet in 1881.\nIt is known to contain amatoxins and is potentially deadly poisonous.",
-   "description": "The cap is broadly bell-shaped to flat, white with dark red-brown scales; it is up to 3 cm in diameter. The gills are whitish and the stem is typically chestnut brown and up to 8 cm long, with an indistinct ring.\nThe flesh is whitish, with a mild taste. The spore print is white.",
-   "habitat": "It can be found in coniferous and deciduous woodlands, mostly singly or in small groups.",
-   "edibility": "Like several other species of the genus Lepiota, it contains potentially fatal amatoxins which affect the liver."
+   "intro": "Lepiota castanea, la lépiote châtain, est une espèce de champignons basidiomycètes de la famille des Agaricaceae.\nMoyennement toxique, il est préférable de ne pas la consommer."
   }
  },
  "photo": {
@@ -96,10 +85,6 @@
   "frenchWikipedia": {
    "title": "Lepiota castanea",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=156321746"
-  },
-  "englishWikipedia": {
-   "title": "Lepiota castanea",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1293034935"
   }
  },
  "quality": {

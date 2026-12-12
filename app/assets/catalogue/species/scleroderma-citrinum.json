@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Pers.",
  "family": "Sclerodermataceae",
  "name": {
-  "fr": "Scléroderme vulgaire",
-  "en": "Common Earthball"
+  "fr": "Scléroderme vulgaire"
  },
  "aliases": [
   "Scléroderme commun",
@@ -28,8 +27,8 @@
   "Scleroderma vulgare var. novoguineense Henn."
  ],
  "edibility": {
-  "value": "disputed",
-  "conflict": true,
+  "value": "poisonous",
+  "conflict": false,
   "flags": [],
   "votes": [
    {
@@ -37,30 +36,17 @@
     "value": "poisonous"
    },
    {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "poisonous"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "poisonous"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q1210127$98c74de7-461f-883c-7f22-84323291d27f",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -92,17 +78,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Scleroderma citrinum, le Scléroderme vulgaire, est une espèce de champignonsbasidiomycètes de la famille des Sclérodermatacées. Il se présente sous forme d'un sac qui finit par craquer pour libérer les spores qu'il contient. C'est le plus gros et le plus commun des sclérodermes, presque sans pied, légèrement enfoui dans le sol. La couche externe (nommée péridium) est simple, épaisse d'environ 5 mm, grossièrement et fortement squameuse, squames brunes sur fond jaune citron ou brun-jaune pâle, coriace, tenace, se déchirant à maturité. Il se nourrit de matière organique en décomposition et vit dans les bois de feuillus ou de conifères, sur sol exclusivement acide. Sa chair est toxique.",
+   "intro": "Scleroderma citrinum, le Scléroderme vulgaire, est une espèce de champignons basidiomycètes de la famille des Sclérodermatacées. Il se présente sous forme d'un sac qui finit par craquer pour libérer les spores qu'il contient. C'est le plus gros et le plus commun des sclérodermes, presque sans pied, légèrement enfoui dans le sol. La couche externe (nommée péridium) est simple, épaisse d'environ 5 mm, grossièrement et fortement squameuse, squames brunes sur fond jaune citron ou brun-jaune pâle, coriace, tenace, se déchirant à maturité. Il se nourrit de matière organique en décomposition et vit dans les bois de feuillus ou de conifères, sur sol exclusivement acide. Sa chair est toxique.",
    "description": "Le sporophore de ce champignon est gastéroïde, irrégulièrement globuleux, souvent comprimé aux pôles, de 2 à 12 cm de diamètre, attaché à même le sol par une touffe de filaments mycéliens radicants.\nSon enveloppe, le péridium, très épais, d'1 à 5 mm, est de couleur crème, jaune ochracé à l'extérieur et craquelé en verrues pyramidales irrégulières et brunissantes. À l'intérieur, la gleba est dense, grisâtre pâle, puis noir violacé à noir brunâtre, marbrée de veines blanchâtres et pulvérulente à la fin. La sporée est brun olivâtre sombre.\nLe champignon dégage une odeur désagréable, aigre, dite vireuse, qui rappelle celle des vieux oignons, de chambre à air ou de caoutchouc. On la retrouve chez d'autres espèces, telles que le Bolet tacheté, mais elle peut être masquée.",
    "habitat": "Saprobionte, le Scléroderme vulgaire vient à la fin de l'été et en automne sur substrat acide, dans les bois de feuillus ou de conifères humides, l'humus moussu ou sableux, les tourbières et les marécages en voie d'assèchement. Il est parfois l'hôte du Bolet parasite (Pseudoboletus parasiticus).",
    "edibility": "Bien que l'aspect et la consistance de sa gléba puisse le faire passer pour de la truffe, le Scléroderme vulgaire a non seulement mauvais goût, mais est toxique s'il est consommé en grande quantité, provocant vomissements et diarrhées — inoffensif en petite quantité.\nLe Scléroderme (dont la chair noire, marbrée de blanc, avant maturité, rappelle un peu celle des truffes) peut être inséré dans du foie gras, le faisant passer pour de la vraie truffe. Cette pratique frauduleuse a duré de nombreuses années, un examen au microscope des spores permet de dévoiler l'escroquerie.",
    "lookalikes": "Les débutants pourront confondre les sclérodermes avec des vesses-de-loup qui ont parfois le même aspect globuleux et le même mode de dissémination des spores. Le scléroderme, jeune, est beaucoup plus ferme et ne part pas aussi vite en fumée.\nPlus proches, il existe plusieurs autres espèces de sclérodermes, de taille plus petite et aux écailles moins marquées, comme Scleroderma verrucosum."
-  },
-  "en": {
-   "intro": "Scleroderma citrinum, commonly known as the common earthball,pigskin poison puffball, or common earth ball, is a species of earthball fungus.",
-   "description": "The fruit bodies grow to 10 centimetres (4 in) broad and 6 cm high with a yellowish peridium, or outer skin.\nEarthballs are superficially similar to, and considered look-alikes of, the edible puffball (particularly Apioperdon pyriforme), but whereas the puffball has a single opening on top through which the spores are dispersed, the earthball just breaks up to release the spores. Moreover, S. citrinum has much firmer flesh and a dark gleba (interior) much earlier in development than puffballs. Scleroderma citrinum has no stem but is attached to the soil by mycelial cords. The peridium is thick and firm, usually ochre yellow externally with irregular warts.",
-   "habitat": "Found in Europe and in North America, it is the most common species of earthball fungus in the United Kingdom and occurs widely in woods, heathland and in short grass from autumn to winter. S. citrinum has two synonyms, S. aurantium (Vaill.) and Scleroderma vulgare Horn.",
-   "edibility": "Scleroderma citrinum is poisonous and can be mistaken with truffles by inexperienced mushroom hunters. Ingestion of S. citrinum can cause gastrointestinal distress in humans and animals. Some individuals may experience lacrimation, rhinitis and rhinorrhea, and conjunctivitis from exposure to its spores.\nPigments found in the fruiting body of S. citrinum Pers. are sclerocitrin, norbadione A, xerocomic acid, and badione A."
   }
  },
  "photo": {
@@ -124,10 +104,6 @@
   "frenchWikipedia": {
    "title": "Scleroderma citrinum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240092965"
-  },
-  "englishWikipedia": {
-   "title": "Scleroderma citrinum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1347136139"
   }
  },
  "quality": {

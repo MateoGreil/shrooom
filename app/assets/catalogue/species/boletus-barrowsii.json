@@ -4,38 +4,21 @@
  "scientificNameAuthorship": "Thiers & A.H.Sm.",
  "family": "Boletaceae",
  "name": {
-  "fr": "Boletus barowsii",
-  "en": "Barrow's Bolete"
+  "fr": "Boletus barowsii"
  },
  "aliases": [],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -70,16 +53,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Boletus barowsii, le Bolet de Barrow ou Roi des bolets blancs (en anglais : the white king bolete), est une espèce de champignons basidiomycètes, excellent comestible, du genre Boletus dans la famille des Boletaceae. Comme Boletus persoonii en Europe, lui aussi parfaitement blanc, il a longtemps été considéré comme une variété, avant d'être reconnu comme une espèce à part entière lors des analyses phylogénétiques du groupe des edulis sensu lato.",
+   "intro": "Boletus barowsii, le Bolet de Barrow ou Roi des bolets blancs (en anglais : ), est une espèce de champignons basidiomycètes, excellent comestible, du genre Boletus dans la famille des Boletaceae. Comme Boletus persoonii en Europe, lui aussi parfaitement blanc, il a longtemps été considéré comme une variété, avant d'être reconnu comme une espèce à part entière lors des analyses phylogénétiques du groupe des edulis sensu lato.",
    "description": "Le chapeau est de 6 à 25 cm de diamètre, initialement de forme convexe, avant de s'aplatir en vieillissant.\nLa surface est lisse ou légèrement tomenteuse, la couleur de la cuticule est gris-blanc, blanc ou chamois.\nLa chair épaisse est blanche et ne bleuit pas quand on l'écrase.\nLes pores sont d'abord blanchâtres, puis jaunes.\nLe stipe est ventru blanc avec un motif réticulé brun, et peut atteindre 6 à 20 cm de hauteur avec un diamètre apical de 2–6 cm.\nL'impression de spores est brun olive, les spores sont elliptiques à fusiformes.",
    "edibility": "Ce champignon est un excellent comestible, même cru. Il est malheureusement souvent véreux.",
    "lookalikes": "• Boletus satanas présente la même couleur de cuticule"
-  },
-  "en": {
-   "intro": "Boletus barrowsii, also known in English as the white king bolete after its pale colored cap, is a species of fungus in the genus Boletus. It was formerly considered a color variant of B. edulis.\nIt can be found under ponderosa pine and live oak in western North America during autumn. It is edible and highly regarded.",
-   "description": "The cap is 5–25 centimetres (2–10 inches) in diameter, initially convex in shape before flattening, with a smooth or slightly tomentose surface, and gray-white, white or buff color. The thick flesh is white and does not stain blue when bruised. The pores are initially whitish, later yellow. The stout stipe is white with a brown reticulated pattern, and may be 6–20 cm (2+1⁄2–8 in) high with an apical diameter of 2–6 cm (1–2 in). The spores are elliptical to spindle-shaped and 13–15 x 4–5 μm in dimensions; they produce an olive-brown spore print.\nLike B. edulis, it is often found eaten by maggots. It has a strong odor while drying.",
-   "habitat": "The white king bolete is ectomycorrhizal, found under Pinus ponderosa (ponderosa pine) inland, and Quercus agrifolia (coast live oak) closer to the west coast. Fruit bodies appear after rain, and will be more abundant if this occurs in early autumn rather than later in the year through to winter. It is abundant in the warmer parts of its range, namely Arizona and New Mexico, but also occurs in Colorado, west into California and north to British Columbia. It has been recorded from the San Marcos Foothills in Santa Barbara County.",
-   "lookalikes": "In addition to B. edulis, the species could also be confused with the similarly pale-capped B. satanas, though the flesh of the latter stains blue when cut or bruised, and it has a reddish stem and pores. The latter species is poisonous when raw.\nCaloboletus marshii is also similar."
   }
  },
  "photo": {
@@ -101,10 +78,6 @@
   "frenchWikipedia": {
    "title": "Boletus barrowsii",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=216580138"
-  },
-  "englishWikipedia": {
-   "title": "Boletus barrowsii",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1296167044"
   }
  },
  "quality": {

@@ -4,43 +4,24 @@
  "scientificNameAuthorship": "(Berk.) Boedijn",
  "family": "Hymenogastraceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [
   "Chamaeceras sulciceps (Berk.) Kuntze",
   "Marasmius sulciceps Berk."
  ],
  "edibility": {
-  "value": "deadly",
+  "value": "poisonous",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
-   },
-   {
-    "source": "en.wikipedia:Category:Deadly fungi",
-    "value": "deadly"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "deadly"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "deadly"
    }
   ]
  },
- "ecology": [
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -78,11 +59,6 @@
  "text": {
   "fr": {
    "intro": "Galerina sulciceps est une espèce de champignon vénéneux de la famille des Strophariaceae. Distribuée en Indonésie et Inde, cette espèce est réputée plus dangereuse que l'Amanite phalloïde."
-  },
-  "en": {
-   "intro": "Galerina sulciceps is a dangerously toxic species of fungus in the family Hymenogastraceae, of the order Agaricales. It is distributed in tropical Indonesia and India, but has reportedly been found fruiting in European greenhouses on occasion. More toxic than the deathcap (Amanita phalloides), G. sulciceps has been shown to contain the toxins alpha- (α-), beta- (β-) and gamma- (γ-) amanitin; a series of poisonings in Indonesia in the 1930s resulted in 14 deaths from the consumption of this species. It has a typical \"little brown mushroom\" appearance, with barely any obvious external characteristics to help differentiate it from many other similar undistinguished brown species. The fruit bodies of the fungus are tawny to ochre, deepening to reddish-brown at the base of the stem. The gills are well-separated, and there is no ring present on the stem.",
-   "description": "The cap is initially egg-shaped in young specimens, but changes shape as it matures, becoming convex and later more or less flat with a central depression. At the center of the cap is a roughly spherical umbo – a nipple-like protrusion. The cap is hygrophanous, meaning it changes color depending on its state of hydration: the color is tawny in moist specimens, changing to ochre with dark brown edges when dried. The cap diameter is typically 1.5 to 4 cm (0.6 to 1.6 in), with a surface that is smooth, and almost gelatinous in consistency. The edge of the cap is thin and wavy, and is often split open. The gills are broadly adnate (attached to the stalk slightly above the bottom of the gill, with most of the gill fused to the stem) to slightly decurrent (running down the length of the stem). Interspersed between the gills are shorter gills, called lamellulae, that start from the cap, but do not reach the stem. The gills are broad (up to 4 mm) and thick at the base (1 mm), and when mature can develop veins that run between the gills on the undersurface of the cap. The stem is 0.4 to 2.5 cm (0.2 to 1.0 in) long, 0.15 to 0.3 cm (0.06 to 0.12 in) thick, and usually attached centrally to the underside of the cap, although it may sometimes be slightly off-center. Stems are solid, cylindrical, and may be pruinose (dusted with a very fine layer of powder).\nBerkeley's original description noted a resemblance to a small Marasmius peronatus, a mushroom today known as Gymnopus peronatus.\nThe spores are ellipsoid to almond-shaped, with dimensions of 7.2–9.7 by 4.5–5.8 μm. The basidia (spore-bearing cells) are cylindrical to slightly club-shaped, four-spored, and measure 30–45 by 5.5–6 μm. The sterigmata (projections of the basidia that attach the spores) are 5–6 μm long. The pleurocystidia (cystidia located in the gill face) are thin-walled, with long, somewhat cylindrical necks, and may range in color from translucent (hyaline) to pale brownish-yellow. They are typically 40 by 10.5 μm, although they may occasionally be larger—up to 142 by 18 by 8 μm. Cystidia in the gill edge—the cheilocystidia—are similar in appearance to the pleurocystidia. The hyphae of G. sulciceps have clamp connections—short branches connecting one cell to the previous cell to allow passage of the products of nuclear division.",
-   "habitat": "This species grows on dead wood in tropical locales like Indonesia (Java and Sumatra), and near India (Sri Lanka), where it is prolific in some areas. It is not found in North America. In Germany, it has been found growing in greenhouses, and is known in the vernacular as the Gewächshaus-Häubling, meaning \"greenhouse Galerina\". In one instance, the mushroom was discovered fruiting in dense groups in pots of orchids standing on moist conifer sawdust."
   }
  },
  "photo": {
@@ -104,10 +80,6 @@
   "frenchWikipedia": {
    "title": "Galerina sulciceps",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=216068560"
-  },
-  "englishWikipedia": {
-   "title": "Galerina sulciceps",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1381567254"
   }
  },
  "quality": {

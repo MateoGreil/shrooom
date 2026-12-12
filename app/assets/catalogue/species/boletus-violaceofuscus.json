@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "W.F.Chiu",
  "family": "Boletaceae",
  "name": {
-  "fr": null,
-  "en": null
+  "fr": null
  },
  "aliases": [],
  "edibility": {
@@ -18,16 +17,22 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q2909377$72F97019-12AB-41A0-82D6-BEDC3BFD386E",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q2909377$BA73B0F1-C202-4577-B7B5-E968DC7AA001",
+    "rank": "normal"
    }
   ]
  },
@@ -64,10 +69,6 @@
    "description": "Chapeau de 4-9 cm large, convexe, brun violacé puis bleu violet à violet foncé, surface lisse, finement veloutée, viscidule.\nHyménium constitué de tubes sinués, libres, déprimés autour stipe, d'abord blanc, jaunissants avec l'âge.\nSporée brun olivacé.\nStipe 6-8 cm x 1-1.5 cm, cylindrique, atténué vers l'apex, concolore au chapeau (brun, mauve, noir) ou plus pâle, fortement réticulé de veines blanchâtres.\nChair couleur blanchâtre, immuable au froissement.\nSpores 19-21 x 6,5-9 µm, subfusiformes.",
    "habitat": "Fructifie de juillet à septembre. Mycorhize avec les chênes (divers Quercus) en Chine (Kwangtung, Kwangsi, Guizhou), Japon (partout), Taïwan (alt: 1800 m) Trouvé sur le marché de Kunming (1.890 m) en 1948.",
    "edibility": "Bon comestible, saveur de noisette, plus ferme et moins envahi de larves que le cèpe. Parfois vendu hors de Chine comme Boletus edulis séché."
-  },
-  "en": {
-   "intro": "Boletus violaceofuscus is a fungus of the genus Boletus native to China. First Described by W.F Chiu in 1948. It is related to Boletus separans.",
-   "description": "The cap has a diameter of 4-7 cm, hemispherical when young, broad to almost flat when mature. Colored dark blue, \"Blue Violet,\" and sometimes ageing to \"Maroon Purple,\" the top is usually smooth, rarely wrinkled or with corrugations with a faintly velvety texture. Pore tubes on the underside are 3-6mm long and 0.5 to 1mm wide, white when young a pale yellowish when mature or bruised.\nThe stipe is 5-7cm long and 1-2 cm thick, not strongly attached to the cap with a narrow top tending toward the thick middle shape typical of Boletus. The stipe is somewhat the same color as the cap, but paler with distinct white mesh veins. The flesh is solid, white and tending to become spongy when old, prone to infestation with larvae.\nThe spores appear green-gray or olive under the microscope, with a tapered elliptical shape of 12-14um x 5-6um size."
   }
  },
  "photo": {
@@ -89,10 +90,6 @@
   "frenchWikipedia": {
    "title": "Boletus violaceofuscus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=169491193"
-  },
-  "englishWikipedia": {
-   "title": "Boletus violaceofuscus",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1195429738"
   }
  },
  "quality": {

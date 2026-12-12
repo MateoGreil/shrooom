@@ -4,13 +4,11 @@
  "scientificNameAuthorship": "(Schaeff.) With.",
  "family": "Fistulinaceae",
  "name": {
-  "fr": "Langue de bœuf",
-  "en": "Beef-Steak Fungus"
+  "fr": "Langue de bœuf"
  },
  "aliases": [
   "Fistuline hépatique",
   "Langue de boeuf",
-  "Fistulina hepatica",
   "Agarico-carnis lingua-bovis Paulet",
   "Boletus buglossum Retz.",
   "Boletus bulliardii J.F.Gmel.",
@@ -32,37 +30,17 @@
   "Ptychogaster hepaticus Lloyd"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "parasitic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -91,17 +69,11 @@
  },
  "text": {
   "fr": {
-   "intro": "Fistulina hepatica, la Fistuline hépatique, également couramment nommée Langue de bœuf, est une espèce de champignonsbasidiomycètes proche des Polyporaceae et des Boletaceae. Sa forme de langue rougeâtre rappelant de la viande, la texture molle de sa chair et ses tubes indépendants sont assez caractéristiques pour qu'elle soit facilement reconnaissable. À cause de ses caractères intermédiaires, elle est d'abord placée au sein de la famille spécifique des Fistulinaceae, pour être ensuite rangée dans les Schizophyllaceae, sans que cela ne fasse consensus. Elle pousse dans l'ensemble de l'hémisphère Nord essentiellement sur les vieux Chênes et Châtaigniers, dont elle est un parasite agent de la pourriture brune au développement particulièrement lent. Espèce comestible au goût acidulé, elle est également recherchée par les ébénistes pour la coloration rougeâtre qu'elle donne au bois.",
+   "intro": "Fistulina hepatica, la Fistuline hépatique, également couramment nommée Langue de bœuf, est une espèce de champignons basidiomycètes proche des Polyporaceae et des Boletaceae. Sa forme de langue rougeâtre rappelant de la viande, la texture molle de sa chair et ses tubes indépendants sont assez caractéristiques pour qu'elle soit facilement reconnaissable. À cause de ses caractères intermédiaires, elle est d'abord placée au sein de la famille spécifique des Fistulinaceae, pour être ensuite rangée dans les Schizophyllaceae, sans que cela ne fasse consensus. Elle pousse dans l'ensemble de l'hémisphère Nord essentiellement sur les vieux Chênes et Châtaigniers, dont elle est un parasite agent de la pourriture brune au développement particulièrement lent. Espèce comestible au goût acidulé, elle est également recherchée par les ébénistes pour la coloration rougeâtre qu'elle donne au bois.",
    "description": "La Fistuline hépatique produit un sporophore au chapeau mesurant de 10 à 20 cm (jusqu'à 40 cm) de diamètre pour une épaisseur de 2 à 6 cm vers la base. Il est globuleux puis allongé comme une langue ou bien en demi-cercle, strié radialement et couvert d'aspérités évoquant des papilles. Sa marge est peu aiguë et sa cuticule séparable. Il est coloré d'un brun rouge grenat, brillant et visqueux par temps humide sur sa face supérieure devenant plus sombre en vieillissant. Le chapeau excrète parfois des perles de liquide rouge semblables à du sang. Des spores de couleur crème sont parfois présentes sur sa face inférieure, indice permettant d'indiquer sa sporée ocre. Son hyménium est constitué de tubes cylindriques jaune pâle, fins (2 à 3 pores par millimètre), non soudés et indépendants, rappelant des cannellonis à la loupe. Ils mesurent de 0,5 à 5 cm de long, s'ouvrant par des pores ronds de couleur crème rosâtre, brunissant à la meurtrissure. Le pied, latéral, écailleux et concolore au chapeau, est quasi inexistant, ou mesure tout au plus 5 cm de long. La chair est épaisse, dense, tendre, marbrée de rougeâtre et étonnamment ferme quand elle n'est pas trop gorgée d'eau, mais spongieuse et molle lorsqu'elle est aqueuse, devenant coriace avec le temps. Elle évoque clairement la texture de la viande : rouge carnée, parcourue de veines blanchâtres, elle est souvent comparée à de la chair sanguinolente de foie de bœuf, mais aussi à celle du thon rouge. L'odeur des pores et de la chaire est faible et leur saveur acidulée et salée.\nLa Fistuline hépatique présente des spores ovoïdes, lisses, incolores et aux parois légèrement épaissies, présentant une unique guttule et mesurant de 4 à 6 μm de long pour 3 à 4,5 μm de large. Elles sont portées par quatre par des stérigmates particulièrement fins de 3 μm sur des basides clavées et bouclées mesurant 20 à 25 μm de long pour 6 à 7 μm de large ; les basidioles sont nombreuses. La marge de cette espèce montre des cystides cylindriques et ventrues, à parois fines, d'un diamètre de 5 à 7 μm et d'une longueur allant jusqu'à 60 à 70 μm. Ses hyphes peuvent être clairement bouclées dans l'hyménium ou quasiment pas dans les tubes et la trame.",
    "habitat": "La Fistuline hépatique est une espèce commune à assez rare sur l'ensemble de l'hémisphère Nord, qui se développe à partir des blessures et des cavités des arbres, principalement dans la portion basse du tronc sur des sujets vivants ou morts, parfois sur les souches. En Europe et en Afrique du Nord, ses essences de prédilection sont presque exclusivement les Chênes et le Châtaignier au sein des forêts de feuillus thermophiles. Ses fructifications sont visibles seules ou en petits groupes, principalement à l'automne, et parfois tout au long de l'année dans les régions tempérées. En Amérique du Nord, l'espèce pousse également sur les Chênes, en été et en automne où elle est largement répandue à l'Est des Montagnes Rocheuses, mais plus rare au Québec. Dans ces contrées, cette espèce pousse également occasionnellement sur les Érables, les Aulnes, les Bouleaux, les Charmes, les Noisetiers, les Hêtres et les Tilleuls.",
    "edibility": "Bien que son goût acide et sa texture insolite puissent ne pas plaire à tous, la Fistuline hépatique est considérée comme un bon comestible à condition de la consommer jeune, les spécimens âgés devenant coriaces et ligneux. Avec le Polypore soufré, il s'agit d'un des rares Polypores comestibles. Elle peut être cuisinée comme une tranche de foie ; son aspect, sa consistance ainsi que sa chair rose qui brunit à la cuisson la rapprochent sensiblement de la viande, certains l'appréciant d'ailleurs en steak. Ce champignon est également consommé cru afin d'agrémenter une salade ou de confectionner des sushis et sashimis.\nDans son sens mycologique large, la Fistuline hépatique est notamment appréciée pour ses valeurs gustatives en France, en Bulgarie, en Turquie, en Chine, au Népal, en Australie, au Costa-Rica et au Chili.",
    "lookalikes": "Avec sa forme de langue rougeâtre, la texture de sa chair et ses tubes indépendants, la Fistuline hépatique ne prête guère à confusion. Néanmoins, elle est parfois confondue avec le toxique Polypore rutilant en raison de sa consistance molle.\nFistulina hepatica se différencie des autres espèces du genre Fistulina par les pores de son hyménium couleur crème lorsque fraîches et brunissant lorsque sèches, sa cuticule faiblement sillonnée radialement, lisse, glabre et aux petites papilles ainsi que ses spores incolores, ovoïdes, à paroi mince et ne mesurant pas plus de 6 μm de long."
-  },
-  "en": {
-   "intro": "Fistulina hepatica, commonly known as the beefsteak fungus, beefsteak polypore, poor man's steak, ox tongue, or tongue mushroom, is a bracket fungus classified in the Agaricales. As its common names suggest, it visually resembles a slab of meat.\nThe species can be found in Europe, Africa, Australia, and North America. It is edible when cooked, although older specimens may need special preparation.",
-   "description": "The cap is 7–30 centimetres (3–12 in) wide and 2–6 cm (3⁄4–2+1⁄4 in) thick. Its shape resembles a large tongue and it is rough-surfaced. It is pinkish-red when young, darkening to reddish-brown with age. The stem, if present, is up to 5 cm (2 in) long and 4 cm wide. The hymenium is creamy-white. The flesh bleeds a dull red juice when cut, which can cause stains. The cut flesh itself resembles meat. It is sour in taste. The spores are pink and the spore print pinkish.",
-   "habitat": "The species is commonly seen in Britain and the rest of Europe from July to October, but can also be found in North America, Australia, North Africa, and Southern Africa.\nIt is fairly common, and can often be found on oaks and sweet chestnut, from August to the end of autumn, on either living or dead wood. It has a tendency to impart a reddish-brown stain to the living wood of oaks, creating a desirable timber type. In Australia, it can be found growing from wounds on Eucalyptus trees. It causes a brown rot on the trees which it infects.",
-   "lookalikes": "Lookalikes include Pseudofistulina radicata, Amylocystis lapponica, Ischnoderma resinosum, Leptoporus mollis, and Rhodofomes cajanderi."
   }
  },
  "photo": {
@@ -123,10 +95,6 @@
   "frenchWikipedia": {
    "title": "Fistuline hépatique",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=239958885"
-  },
-  "englishWikipedia": {
-   "title": "Fistulina hepatica",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389566907"
   }
  },
  "quality": {

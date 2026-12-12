@@ -4,11 +4,9 @@
  "scientificNameAuthorship": "Fr.",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Amanite fauve",
-  "en": "Tawny Grisette"
+  "fr": "Amanite fauve"
  },
  "aliases": [
-  "Amanita fulva",
   "Agaricus fulvus Schaeff.",
   "Amanita fulva f. alba (Courtec.) Contu",
   "Amanita vaginata f. fulva (Fr.) Veselý",
@@ -21,10 +19,9 @@
   "Vaginata fulva (Fr.) A.H.Sm."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [
-   "caution",
    "requiresCooking"
   ],
   "votes": [
@@ -33,26 +30,24 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "fr.wikipedia:article",
+    "value": "requiresCooking",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=235558937"
+    ]
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q301792$0DAF2E3A-BE86-49D3-BD36-87BEFD39B680",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    7,
@@ -84,13 +79,6 @@
    "intro": "L'Amanite fauve (Amanita fulva) est une espèce de champignons du genre Amanita et de la famille des Amanitaceae. Anciennement classée dans le sous-genre Amanitopsis, elle fait maintenant partie du sous-genre Vaginae, marqué par l'absence d'anneau, la marge du chapeau striée, un voile général membraneux, non friable, la volve en sac et le chapeau nu. Le représentant le plus connu de cette section est Amanita vaginata (l'Amanite vaginée, Grisette), dont Amanita fulva a longtemps été considéré comme en étant une variété.",
    "description": "Champignon d'aspect grêle poussant à la fin de l'été et en automne, dans les bois ou les forêts de feuillus, le plus souvent sur sol acide. Le chapeau, à marge striée, lisse et légèrement visqueux, est de couleur fauve, souvent avec des nuances orangées. Ovoïde au début, il est ensuite campanulé avec un mamelon central. Lamelles peu serrées et blanches. Le pied, creux et fragile, est très étroit (environ 12 cm de long pour 1 cm de large), blanc ou beige. Il ne porte aucune chinure. Volve en sac assez large par rapport au pied. Chair blanche sans saveur particulière.",
    "edibility": "Plusieurs amanites étant mortelles ou fortement toxiques, il convient d'être très prudent quand on récolte ces champignons. Cependant, l'absence d'anneau et le long pied grêle permettent assez facilement d'identifier la section Vaginae.\nL'amanite fauve est comestible, mais à condition d'être bien cuite avant d'être consommée : elle contient en effet des hémolysines, toxines s'attaquant aux globules rouges, mais ces toxines sont détruites à partir de 70°C.\nEn outre, comme beaucoup de champignons, cette amanite peut fortement bioconcentrer des métaux lourds et/ou métalloïdes toxiques si le sol ou le substrat en contiennent. Le mercure est un métal volatil. Une partie du mercure absorbé peut être relargué dans l'air à la cuisson (la vapeur de mercure est toxique), mais il ne devrait pas être cueilli en zone polluée ou naturellement riche en métaux ou métalloïdes toxiques.\nCe n'est enfin pas un champignon très recherché car son pied ne présente pas d'intérêt culinaire et son chapeau est peu charnu. S'abstenir de le manger évitera toute prise de risque pour les cueilleurs peu confirmés."
-  },
-  "en": {
-   "intro": "Amanita fulva, commonly called the tawny grisette or the orange-brown ringless amanita, is a basidiomycete mushroom of the genus Amanita. It is found frequently in deciduous and coniferous forests of Europe and possibly North America.",
-   "description": "A membranous universal veil initially encapsulates the fruiting body, which develops into a white, sacklike volva with rusty-brown blemishes. Whitish veil remnants rarely remain on the cap, which is otherwise smooth with a strongly striated margin. It is up to 10 centimetres (4 inches) in diameter, convex to plane or umbonate, and orange-brown to reddish-tan. It is viscid when moist.\nThe gills are free, close, and broad. The flesh is white to cream. The stem or stipe is white and smooth or powdery, sometimes tinged with orange-brown and with very fine hairs. It is slender, ringless, hollow and quite fragile, tapering towards the top; up to 15 cm tall and 1–1.5 cm in thickness.\nThe spores are white, 9 × 12 μm or (9.0-) 10.0–12.5 (-19.3) x (8.2-) 9.3–12.0 (-15.5) μm in size, globose; nonamyloid.",
-   "habitat": "Amanita fulva, distributed throughout Europe, occurs in a variety of forests. It is generally found with oak, birch, spruce, pine, chestnut and alder, forming mycorrhizae. It is often found with birch in Scandinavia, while collections from southern Europe are usually from forests of oak, chestnut and pine. It grows in acidic soils and fruits from summer to late autumn (May to November in the United Kingdom). It is a common to scarce fungus and is very common in Britain.\nAmanita fulva is considered to be widely distributed in North America in deciduous and coniferous forests, although collections could possibly be of a different, yet undescribed species. Additionally, the name A. fulva has previously been misapplied to other North American taxa, such as A. amerifulva and others.\nAdults of the pleasing fungus beetleTritoma mimetica have been recorded from this mushroom (or perhaps from A. amerifulva), but it does not seem to be a regular food source for them.",
-   "edibility": "Although this Amanita fulva is considered edible, it must be identified with care as some other members of the genus Amanita are poisonous and a few can be deadly. For this reason, consuming A. fulva can be dangerous and is not recommended. It is potentially toxic when raw and suitable for consumption only after cooking.",
-   "lookalikes": "A. vaginata is very similar, but is not as fulvous in color."
   }
  },
  "photo": {
@@ -112,10 +100,6 @@
   "frenchWikipedia": {
    "title": "Amanite fauve",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=235558937"
-  },
-  "englishWikipedia": {
-   "title": "Amanita fulva",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1363051910"
   }
  },
  "quality": {

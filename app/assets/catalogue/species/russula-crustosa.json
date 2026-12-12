@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "Peck, 1887",
  "family": "Russulaceae",
  "name": {
-  "fr": "Russule croûteuse",
-  "en": "Green Quilt Russula"
+  "fr": "Russule croûteuse"
  },
  "aliases": [],
  "edibility": {
@@ -18,16 +17,22 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q15120148$9618CD3F-FEB2-4690-8138-70565CFB5507",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "Q1686195"
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q15120148$9DA73A15-E547-4620-A38E-C686755128DF",
+    "rank": "normal"
    }
   ]
  },
@@ -64,12 +69,6 @@
    "intro": "Russula crustosa, la russule croûteuse, est une espèce de champignons de la famille des Russulaceae. Elle pousse en Asie et en Amérique du Nord.",
    "description": "Le sporophore a un chapeau de 5 à 12,5 cm de diamètre qui est d'abord convexe avant de s'aplanir avec le temps et de présenter souvent un creux central. À maturité, la surface sèche du chapeau se divise en taches verdâtres autour de la marge. Cette dernière présente des rainures radiales qui correspondent aux lames de la face inférieure. Les lames, adnées et serrées, sont de couleur blanche, crème ou jaune pâle. Le stipe, de couleur blanche à jaune pâle, mesure de 3 à 9 cm de long sur 1,2 à 2,5 cm d'épais et devient creux avec le temps, est the stem is white to pale yellow, and becomes hollow in age. La chair, blanchâtre, est dure et compacte lorsque le champignon est jeune. La sporée est jaunâtre à chamois pâle (ce qui permet de la distinguer de la sporée blanche de la russule verdoyante), et les spores, de forme elliptique, présentent des verrues isolées ou de fins connexifs. Hyalines, elles mesurent de 6 à 9 µm sur 5,5 à 7.\nChampignon comestible, R. crustosa n'a pas d'odeur distinctive et a une saveur douce ou légèrement âcre. Les autres russules verdâtres, dont la russule vert-gazon (Russula subgraminicolor), la russule vert-de-gris (R. aeruginea) et la russule variable (Russula variata), se distinguent très facilement par la surface non craquelée den leurs chapeaux.\nR. crustosa est souvent prise pour la russule verdoyante (Russula virescens), champignon comestible dont la surface du chapeau est parsemée de plaques verdâtres, dont la chair se casse plus facilement et dont la sporée est blanche.",
    "habitat": "R. crustosa est un champignon mycorhizique associé aux feuillus, et notamment le chêne et le cayer. Les sporophores poussent sur le sol dans les forêts mixtes, seuls, dispersés ou en groupes. La fructification se produit de juin à décembre. L'espèce Tritoma angulata, coléoptère de la famille des Erotylidae, s'en nourrit.\nEn Amérique du Nord, le champignon est courant et largement répandu dans le sud-est des États-Unis. En Asie, on le trouve en Chine, en Inde, en Malaisie et en Thaïlande."
-  },
-  "en": {
-   "intro": "Russula crustosa, commonly known as the crusty russula, is a species of fungus in the family Russulaceae. It is found in Asia and North America.",
-   "description": "The fruit bodies have caps that are initially convex before flattening out in age, often developing a central depression, and measure 5–12.5 cm (2.0–4.9 in) in diameter. In maturity, the dry cap surface breaks up into greenish patches around the margin. The margin of the cap has radial grooves that match the gills on the underside. The closely spaced gills are white, cream, or pale yellow in color, and have an adnate attachment to the stem. Measuring 3–9 cm (1.2–3.5 in) long by 1.2–2.5 cm (0.5–1.0 in) thick, the stem is white to pale yellow, and becomes hollow in age. The flesh is hard and compact (when young), and whitish. The spore print is pale buff, and the spores are elliptic in shape, and somewhat warted with a few fine interconnecting lines. They are hyaline (translucent), amyloid, and measure 6–9 by 5.5–7 μm.\nAn edible mushroom,R. crustosa has no distinguishing odor, and a taste ranging from mild to slightly acrid. Other greenish Russulas, including R. subgraminicolor, R. aeruginea, and R. variata, can be most readily distinguished by their non-cracking cap surfaces.",
-   "habitat": "In North America, the mushroom is common, and widespread in the southeastern United States. In Asia, Russula crustosa is found in China, India, Malaysia, and Thailand.\nRussula crustosa is a mycorrhizal fungus and associated with broadleaf trees, particularly oak and hickory. The fruit bodies grow on the ground in mixed forests singly, scattered, or in groups. Fruiting occurs between June and December.\nAdults of the pleasing fungus beetleTritoma angulata have been recorded from this mushroom, but it does not seem to be a regular food source for them.",
-   "lookalikes": "Russula crustosa is commonly mistaken for Russula virescens, a more desirable edible mushroom that features greenish patches on its cap surface. The latter species has flesh that breaks apart more readily, and a white spore print."
   }
  },
  "photo": {
@@ -91,10 +90,6 @@
   "frenchWikipedia": {
    "title": "Russula crustosa",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241215098"
-  },
-  "englishWikipedia": {
-   "title": "Russula crustosa",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1363040253"
   }
  },
  "quality": {

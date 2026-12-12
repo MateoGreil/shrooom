@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(L.) Fr.",
  "family": "Russulaceae",
  "name": {
-  "fr": "Russule des épicéas",
-  "en": null
+  "fr": "Russule des épicéas"
  },
  "aliases": [
   "Russule intègre",
@@ -52,35 +51,24 @@
  "edibility": {
   "value": "edible",
   "conflict": false,
-  "flags": [
-   "caution"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
-   },
-   {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "caution"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q901119$81E90A3F-E403-4F41-8D63-5104ABCEA35E",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    7,
@@ -113,13 +101,6 @@
    "description": "Le chapeau fait de 8 à 15 cm de diamètre. Il est d'abord à peu près de forme sphérique et devient ensuite plat ou déprimé. La cuticule est brillante, de couleur variable, mais est habituellement brune et teintée de violet, pourpre, jaune ou vert. Les lamelles sont fines, bien espacées, facilement émiettables en petits morceaux, d'abord blanches et devenant d'un jaune éclatant à terme. Le pied est épais et blanc, mais présente des taches jaunes ou rousses avec l'âge. La chair est blanche, très ferme, et a une saveur douce. L'impression de spores est jaune-ocre. Elles sont fortement elliptiques. Le pied fait 6 à 10 cm de long sur 2 à 3 cm de diamètre.",
    "habitat": "David Arora a déclaré que l'espèce est largement répandue et peut généralement être trouvée disséminée sous les conifères. Les auteurs de la grande encyclopédie des champignons disent que l'espèce peut souvent être trouvée dans les forêts d'épicéas et de sapins en montagne.",
    "edibility": "Les auteurs de « la grande encyclopédie des champignons » prétendent que l'espèce a une texture croquante et un goût de noisette. C'est un champignon largement consommé dans le Nord de l'Europe. David Arora affirme que l'espèce est bonne quand elle est jeune. Il existe des espèces de comestibilité inconnue qui ressemblent à cette espèce. Selon une étude de 1878, l'empoisonnement avec cette espèce a été fréquent mais il est devenu plus rare. L'étude a conclu que la cuisson longue le débarrasse de ses propriétés toxiques, mais que les processus culinaires rapides comme les grillades ne le font pas. Dans un manuel de 1871, Mordecai Cubitt Cooke déclare que la saveur de l'espèce est très douce."
-  },
-  "en": {
-   "intro": "Russula integra, commonly known as the entire russula, is a species of mushroom. The fungus stems from the huge genus of Russula. It is found in conifer forests across Europe and throughout North America.\nThe fruiting body is mildly flavoured with a slight cashew-like taste and dense flesh. It is edible when cooked thoroughly and is popular in parts of Europe.",
-   "description": "The cap is almost shaped like a sphere at first, and soon becomes flattened or depressed; it is 6–12 cm (2.4–4.7 in) broad. The cuticle is shiny, varies in color, but is usually brown and tinged with violet, purple, yellow, or green. The gills are thick, widely spaced, easily crumbled into small pieces, white at first and then turns bright yellow eventually. The stipe is thick and white, but stains yellow or russet with age; it measures 5–12 cm (2.0–4.7 in) long and 2–3 cm (0.79–1.18 in) thick. The flesh is white, very firm, and has a mild flavor. The spore print is yellow-ochre, broadly elliptical, and has amyloid warts.",
-   "habitat": "The species is widely distributed and can commonly be found scattered under conifers. It can commonly be found in spruce forests or fir forests in the mountains. The species is rare in New York and can be found there in August.",
-   "edibility": "The species has a crunchy texture and tastes nutty. It is popular to eat in Northern and Central Europe. In Romanian, the mushroom is called pâinişoară (\"little bread\") due to its edibility and perceived taste and texture. According to David Arora, the species is good when it is young. There are similar-looking species with unknown edibility.\nAccording to an 1878 study, poisoning from this species used to be frequent, but is now rare. The study concluded that long cooking gets rid of its toxic properties, but that rapid culinary processes such as roasting do not.",
-   "lookalikes": "Russula mustelina is similar, with a brown cap, white stalk, yellow spores, and firm flesh."
   }
  },
  "photo": {
@@ -141,10 +122,6 @@
   "frenchWikipedia": {
    "title": "Russula integra",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=197728337"
-  },
-  "englishWikipedia": {
-   "title": "Russula integra",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1321666766"
   }
  },
  "quality": {

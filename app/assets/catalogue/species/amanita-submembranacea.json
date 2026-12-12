@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Bon) Gröger",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Amanite à volve grise",
-  "en": "Peeling Paint Ringless Amanita"
+  "fr": "Amanite à volve grise"
  },
  "aliases": [
   "Amanita subalpina M.M.Moser",
@@ -13,13 +12,22 @@
   "Amanitopsis submembranacea Bon"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "requiresCooking"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
+   },
+   {
+    "source": "fr.wikipedia:article",
+    "value": "requiresCooking",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=238406035"
+    ]
    }
   ]
  },
@@ -56,9 +64,6 @@
   "fr": {
    "intro": "L’amanite à volve grise, ou Amanita submembranacea est un champignon qui se rencontre en montagne durant l’été, sur sol acide, dans les forêts de conifères, notamment sous les épicéas, les sapins, les pins et les mélèzes d'Europe et d'Amérique du Nord.\nC’est un champignon comestible médiocre, à condition d’être cuit au minimum 20 minutes. Son identification n’est pas toujours simple, car elle peut être confondue avec d’autres amanites de la section Vaginatae, telles que Amanita ceciliae, Amanita battarrae ou Amanita fulva.",
    "description": "Le chapeau mesure de 6 à 10 cm qui est de couleur brun gris, brun rougeâtre, brun olive, gris ocre, vert olive. D’abord ovoïde, il devient ensuite convexe puis aplani avec l’âge, souvent légèrement omboné ou parfois déprimé au centre. Sa surface est lisse et brillante, avec une marge longuement striée. Sa couleur varie du brun jaunâtre au brun olive ou au brun gris, souvent ornée de restes de voile grisâtres.\nLes lames sont libres, de couleur blanche à crème.\nLe pied mesure de 9 à 12 cm. Dépourvu d’anneau, il est légèrement épaissi vers la base et présente un sommet un peu élargi. Sa couleur est brun clair, finement chinée de blanchâtre. La volve est membraneuse, de couleur blanc cassé à grisâtre sur sa face interne.\nLa chair est blanche, sans odeur marquée, à saveur douce rappelant la noisette."
-  },
-  "en": {
-   "intro": "Amanita submembranacea is a species of fungus belonging to the family Amanitaceae.\nIt is native to Europe and Northern America."
   }
  },
  "photo": {
@@ -80,10 +85,6 @@
   "frenchWikipedia": {
    "title": "Amanita submembranacea",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238406035"
-  },
-  "englishWikipedia": {
-   "title": "Amanita submembranacea",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1380327000"
   }
  },
  "quality": {

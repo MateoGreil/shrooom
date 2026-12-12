@@ -1,5 +1,10 @@
 # Extra species, one scientific name per line. They are added to the catalogue
 # when they have a French Wikipedia article.
-#
-# Example:
-# Boletus pinophilus
+Boletus reticulatus
+Clitocybe rivulosa
+Galerina marginata
+Inocybe erubescens
+Lepiota brunneoincarnata
+Lepiota castanea
+Paxillus involutus
+Podostroma cornu-damae

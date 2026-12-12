@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Schulzer ex Kalchbr.) Singer",
  "family": "Boletaceae",
  "name": {
-  "fr": "Bolet rude des trembles",
-  "en": "Slate Bolete"
+  "fr": "Bolet rude des trembles"
  },
  "aliases": [
   "Bolet des peupliers",
@@ -42,17 +41,16 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q2360294$777f747a-490c-1188-1c38-d6c3d8f33809",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    6,
@@ -88,9 +86,6 @@
    "habitat": "Le Bolet rude des trembles est un champignon mycorhizien. On le rencontre sous les peupliers (Populus), surtout sous peuplier tremble (Populus tremula) et peuplier blanc (Populus alba).",
    "edibility": "Le Bolet rude des trembles est comestible. Comme toutes les espèces de Leccinum au sens large, son pied fibreux et indigeste est souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Les Bolets rudes sont à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. Sa taille le rendant particulièrement intéressant pour un Leccinum, il est consommé occasionnellement , parfois de façon accidentelle en confusion avec un Cèpe.",
    "lookalikes": "• Le Bolet rude (Leccinum scabrum), qui n'a pas de taches bleues à la base, sa chair est immuable et il vient sous bouleaux. Comestible.\n• Le Bolet ramoneur (Leccinum variicolor), qui a un chapeau marbré plus foncé et vient sous bouleaux. Rare, sans intérêt alimentaire.\n• Le Bolet rude à base bleue (Leccinum cyaneobasileucum), qui est bien plus pâle et vient sous bouleaux. Rare, sans intérêt alimentaire.\n• Le Bolet rude des schistes (Leccinum schistophilum), qui vient sur terrain schisteux sous bouleaux. Rare, sans intérêt alimentaire.\n• Le Bolet rude des bouleaux nains (Leccinum rotundifoliae), qui est plus pâle et vient sous bouleaux nains. Rare, sans intérêt alimentaire.\n• Les Cèpes (B. edulis, B. aereus, B. pinophilus, B. aestivalis) dont le pied est réticulé et non pas squamuleux et dont la chair est immuable (na change pas de couleur à la coupe). Comestibles réputés."
-  },
-  "en": {
-   "intro": "Leccinum duriusculum is a bolete mushroom in the genus Leccinum. Originally called Boletus duriusculus by Hungarian–Croatian mycologist Stephan Schulzer von Müggenburg in 1874, it was transferred to Leccinum by Rolf Singer in 1947."
   }
  },
  "photo": {
@@ -112,10 +107,6 @@
   "frenchWikipedia": {
    "title": "Leccinum duriusculum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=224508169"
-  },
-  "englishWikipedia": {
-   "title": "Leccinum duriusculum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1251128727"
   }
  },
  "quality": {

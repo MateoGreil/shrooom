@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Desf.) Trappe",
  "family": "Pezizaceae",
  "name": {
-  "fr": null,
-  "en": "Desert truffle"
+  "fr": null
  },
  "aliases": [
   "Rhizopogon niveus (Desf.) Rabenh.",
@@ -18,7 +17,7 @@
   "Tuber niveum Desf."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -32,9 +31,8 @@
  "season": null,
  "text": {
   "fr": {
-   "intro": "Tirmania nivea, la Truffe blanche du Tafilalet, est une espèce de champignonsascomycètes de la famille des Pezizaceae, originaire des régions désertique d'Afrique du Nord (Sahara). Son nom vernaculaire provient de la région marocaine du Tafilalet.\nCe champignon produit des fructifications souterraines nommées « ascosporeshypogées ». Il appartient aux « truffes du désert » également nommées « terfas » ou terfesse qui ne sont pas considérées comme de véritables truffes selon la législation française. Cette espèce vit en association ectomycorhizienne avec des plantes du genre Helianthemum, notamment Helianthemum lippii, toujours sur sol calcaire\nCette espèce comestible est activement recherchée par les Touaregs qui les repèrent au craquelement du sol et les vendent au bord des routes. Fin des années 2010, le kilogramme se vend de 100 à 150 dh, ce qui correspond approximativement à 40 fois le prix d'un kilogramme de légumes courants tels que des pommes de terre, carottes ou des oignons et au double d'un kilogramme de viande de mouton. Traditionnellement consommé bouilli et accompagné de matière grasse dans la cuisine marocaine, ce champignon est parfois revenu à la poêle dans l'huile d'olive et accompagné d'oignons, fines herbes et épices façon cuisine européenne. Son parfum est semblable à celui de truffe noire la puissance en moins."
-  },
-  "en": {}
+   "intro": "Tirmania nivea, la Truffe blanche du Tafilalet, est une espèce de champignons ascomycètes de la famille des Pezizaceae, originaire des régions désertique d'Afrique du Nord (Sahara). Son nom vernaculaire provient de la région marocaine du Tafilalet.\nCe champignon produit des fructifications souterraines nommées « ascospores hypogées ». Il appartient aux « truffes du désert » également nommées « terfas » ou terfesse qui ne sont pas considérées comme de véritables truffes selon la législation française. Cette espèce vit en association ectomycorhizienne avec des plantes du genre Helianthemum, notamment Helianthemum lippii, toujours sur sol calcaire\nCette espèce comestible est activement recherchée par les Touaregs qui les repèrent au craquelement du sol et les vendent au bord des routes. Fin des années 2010, le kilogramme se vend de 100 à 150 dh, ce qui correspond approximativement à 40 fois le prix d'un kilogramme de légumes courants tels que des pommes de terre, carottes ou des oignons et au double d'un kilogramme de viande de mouton. Traditionnellement consommé bouilli et accompagné de matière grasse dans la cuisine marocaine, ce champignon est parfois revenu à la poêle dans l'huile d'olive et accompagné d'oignons, fines herbes et épices façon cuisine européenne. Son parfum est semblable à celui de truffe noire la puissance en moins."
+  }
  },
  "photo": {
   "file": "photos/tirmania-nivea.webp",
@@ -55,8 +53,7 @@
   "frenchWikipedia": {
    "title": "Tirmania nivea",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=208168885"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": [

@@ -4,24 +4,19 @@
  "scientificNameAuthorship": "Peck",
  "family": "Boletaceae",
  "name": {
-  "fr": "Cèpe à pied variable",
-  "en": null
+  "fr": "Cèpe à pied variable"
  },
  "aliases": [
   "Boletus fagicola",
   "Boletus variipes var. fagicola A.H.Sm. & Thiers"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Category:Edible fungi",
     "value": "edible"
    }
   ]
@@ -61,12 +56,6 @@
    "habitat": "Aux philippines, il mycorhise avec Pinus kesiya. Les deux clades de fagicola seraient des espèces proches mais différentes dont un clade est signalée au Michigan et en Pensilvanie, l'autre clade au Costa Rica et à Belize. Dispersé ou grégaire; sur sol mal drainé, occasionnels sous chênes et les hêtres, Fagus grandifolia.",
    "edibility": "Excellent comestible.",
    "lookalikes": "Certainement avec Boletus reticulatus mais qui n'existe pas sur le continent américain, et Xanthoconium affine diffère par son pied tout au plus réticulé à l'apex et par sa sporée jaune brunâtre à ocre brunâtre, sans teinte olive."
-  },
-  "en": {
-   "intro": "Boletus variipes is a species of bolete fungus in the family Boletaceae. It is native to North America and mycorrhizal with hardwoods. It is an edible mushroom.",
-   "description": "Boletus variipes has a dry tan or brown-gray cap, which is broad, convex to almost flat, between 6 and 20 centimetres (2+1⁄2 and 8 inches) wide, with a tendency to become cracked or finely patched in maturity. The pore surface below is white when young (when the pores appear \"stuffed\"), yellowing to olive as the spores mature, with a density of 1 to 2 pores per millimetre. The stipe is whitish to brown, frequently reticulated, between 8 and 15 cm (3 and 6 in) long and 1 to 3.5 cm (1⁄2 to 1+1⁄2 in) thick, equal or wider in the middle or towards the base.\nThe flesh does not discolor when cut or bruised. The spore print is olive brown.",
-   "habitat": "Boletus variipes is common throughout eastern North America and has been documented in Costa Rica. It is mycorrhizal with hardwoods, particularly oaks.",
-   "lookalikes": "Boletus variipes is closely related to Boletus edulis."
   }
  },
  "photo": {
@@ -88,10 +77,6 @@
   "frenchWikipedia": {
    "title": "Boletus variipes",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=154419607"
-  },
-  "englishWikipedia": {
-   "title": "Boletus variipes",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1332833687"
   }
  },
  "quality": {

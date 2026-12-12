@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "(Fr.) Donk",
  "family": "Lyophyllaceae",
  "name": {
-  "fr": "Tricholome de la Saint-Georges",
-  "en": "St George's Mushroom"
+  "fr": "Tricholome de la Saint-Georges"
  },
  "aliases": [
   "Mousseron de la Saint-Georges",
@@ -56,27 +55,27 @@
     "value": "edible"
    },
    {
-    "source": "en.wikipedia:Category:Edible fungi",
-    "value": "edible"
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "7f41e9c6f2e8fe85a60c953ced4495695bc7c72a",
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q731944$D4B6278B-2383-462C-93C6-35EAA4A9C572",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "eb2cec62fd4f125831bdcb99e96d7b57b75789c0"
+    ],
+    "statement": "Q731944$1BE2A70A-E2C8-401A-91D2-02714782487E",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal",
-  "saprotrophic"
- ],
+ "ecology": [],
  "season": {
   "months": [
    4,
@@ -109,17 +108,11 @@
    "habitat": "Ce « mousseron » pousse au printemps, de la fin avril à juin selon les régions, rarement à l'automne et souvent effectivement aux alentours de la Saint-Georges dans le Sud de la France, dans les vergers (pommiers), dans les prairies, les pelouses, les haies, surtout dans le voisinage des ormes et des aubépines. Extrêmement fidèle à ses stations, il forme souvent des cercles qui s'agrandissent régulièrement de quelques centimètres par an avant de finir par se disloquer en fonction des obstacles rencontrés. Il pousse à la même époque que les morilles.",
    "edibility": "Comestible savoureux et très recherché pour les uns, d'autant que c'est un des premiers champignons que l'on peut cueillir à la sortie de l'hiver, il est beaucoup moins apprécié par d'autres du fait de son goût de farine très prononcé. On pourra se contenter de quelques exemplaires très jeunes dans la sauce d'un rôti où ils remplaceront les petits champignons de Paris. De plus, ils sont parfaitement adéquats pour accompagner un poisson à chair blanche ou des coquilles Saint-Jacques, avec lesquelles ils se marient particulièrement bien.\nCe mousseron s'étant avéré hypoglycémiant (abaisse la teneur du sucre dans le sang) au point de pouvoir remplacer l'insuline des diabétiques, une consommation massive pourrait théoriquement provoquer chez des personnes non diabétiques, des malaises, nausées et vertiges, bien qu'aucun incident n'ait été signalé à ce jour.",
    "lookalikes": "Le Tricholome de la St Georges étant une espèce exclusivement printanière, beaucoup d'espèces lui ressemblant et pouvant être confondues avec lui peuvent être écartées de par leur pousse automnale. Parmi elles on notera surtout le très toxique Entolome livide (Entoloma sinuatum) qui a une odeur semblable, mais vient en automne et dont les lames, d'abord jaunâtres, se teintent de rose à maturité. Il n'est cependant pas impossible qu'il fasse des poussées précoces au début de l'été, ce pourquoi il faut faire extrêmement attention lorsque l'on ramasse des Tricholomes de la St Georges tardifs vers la fin du printemps.\nConcernant ses confusions possibles printanières, on notera les espèces suivantes :\n• L'Inocybe de Patouillard (Inosperma erubescens), très toxique, qui vient à la même période. L'inocybe toxique montre un chapeau plus conique, puis longtemps mamelonné, rougissant après la cueillette. Ses lames sont deux fois plus larges et brunissent à maturité. Son odeur n'est pas farineuse et sa sporée est brun tabac, alors que celle du mousseron est blanche.\n• Les Entolomes de printemps, surtout l'Entolome des haies (Entoloma sepium), l'Entolome en bouclier (Entoloma clypeatum), et l'Entolome de Saunders (Entoloma saundersii), qui sont comestibles, ont un chapeau plutôt gris-brun (sauf sepium qui est plus clair et ressemble particulièrement à gambosa) plus ou moins mamelonné finement fibrilleux et une sporée rose.\n• Melanoleuca strictipes et son groupe d'espèces, au chapeau blanc déprimé à maturité avec un mamelon léger, odeur pharmaceutique, lames blanche."
-  },
-  "en": {
-   "intro": "Calocybe gambosa, commonly known as St. George's mushroom, is a species of fungus. It was previously considered a part of large genus Tricholoma. Its common name is derived from Saint George's Day (23 April), around when it appears in the United Kingdom.\nThe mushroom grows mainly in European grasslands. It is considered a delicacy in Europe.",
-   "description": "The cap measures from 5–15 cm (2 to 6 inches) in diameter and has a smooth texture with ridges on it. The colour of the cap, stipe and flesh ranges from white to creamy. The sinuate gills are white and crowded. The stubby stipe is bulky at the base. The flesh is dense and soft, with a mealy or cucumber smell. The spore print is white.",
-   "habitat": "Calocybe gambosa is common in grasslands in Europe, often in areas rich in limestone. It is common on the Swedish islands Öland and Gotland, both situated in the Baltic Sea. On the South Downs in southern England, it has formed huge fairy rings that appear to be several hundred years old. It is found from April to June in the United Kingdom, earlier in warmer countries and later in cooler ones. It appears in March in Italy, hence its regional name marzolino (also known as prugnolo).",
-   "lookalikes": "Care must be taken not to confuse it with the highly poisonous Inosperma erubescens, which grows in the same habitats. The latter has a more pungent fruity smell and bruises red. Entoloma sinuatum, also poisonous, has a rancid smell. Additionally, it may resemble the inedible Melanoleuca strictipes."
   }
  },
  "photo": {
   "file": "photos/calocybe-gambosa.webp",
-  "author": "User:Strobilomyces",
+  "author": "Strobilomyces",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Calocybe_gambosa_080420wa.jpg",
@@ -136,10 +129,6 @@
   "frenchWikipedia": {
    "title": "Tricholome de la Saint-Georges",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=236099599"
-  },
-  "englishWikipedia": {
-   "title": "Calocybe gambosa",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1389325722"
   }
  },
  "quality": {

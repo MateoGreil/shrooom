@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "J.E.Lange",
  "family": "Agaricaceae",
  "name": {
-  "fr": "Lépiote de josserand",
-  "en": "Fatal Dapperling"
+  "fr": "Lépiote de josserand"
  },
  "aliases": [
   "Lepiota josserandii Bon & Boiffard",
@@ -21,26 +20,22 @@
     "value": "poisonous"
    },
    {
-    "source": "en.wikipedia:Category:Poisonous fungi",
-    "value": "poisonous"
+    "source": "ars-normandie",
+    "value": "deadly",
+    "references": [
+     "https://www.normandie.ars.sante.fr/media/18812/download"
+    ]
    },
    {
-    "source": "en.wikipedia:Category:Deadly fungi",
-    "value": "deadly"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "deadly"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "deadly"
+    "source": "fr.wikipedia:article",
+    "value": "deadly",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=241249751"
+    ]
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    8,
@@ -69,13 +64,10 @@
  },
  "text": {
   "fr": {
-   "intro": "Lepiota subincarnata, la Lépiote de josserand ou la Lépiote subincarnate, est une espèce de champignons de la famille des Agaricaceae et du genreLepiota. Cette petite Lépiote particulièrement toxique, voire mortelle, au chapeau rose pâle à brun rougeâtre profond est caractérisée par son odeur agréablement fruitée de mandarine. Elle est cosmopolite et très commune dans les champs, parcs et jardins européens où elle se nourrit de matière organique en décomposition. Le cueilleur de champignons devra y prendre garde lors des récoltes de Marasme des Oréades.",
+   "intro": "Lepiota subincarnata, la Lépiote de josserand ou la Lépiote subincarnate, est une espèce de champignons de la famille des Agaricaceae et du genre Lepiota. Cette petite Lépiote particulièrement toxique, voire mortelle, au chapeau rose pâle à brun rougeâtre profond est caractérisée par son odeur agréablement fruitée de mandarine. Elle est cosmopolite et très commune dans les champs, parcs et jardins européens où elle se nourrit de matière organique en décomposition. Le cueilleur de champignons devra y prendre garde lors des récoltes de Marasme des Oréades.",
    "description": "La Lépiote de Josserand produit un sporophore au chapeau mesurant de 5 à 6 cm de diamètre, coloré sur de brun rose très pâle au rouge rosé voire au rose vineux sur fond pâle et à la texture variable feutrée à squamuleuse pouvant développer de grandes écailles. Le calotte centrale du chapeau est souvent largement umboné et plus sombre. Ses lames libres et assez serrées sont d'un crème pâle et exhalent une odeur fruitée de mandarine typique. Le pied, cylindrique à légèrement clavée, mesurant 5 cm de long pour moins d'1 cm d'épaisseur, présente une zone annulaire laineuse bien distinct, au dessus de laquelle le pied est blanchâtre et en dessous de laquelle il est chargé d'écailles est plus foncée et concolores au chapeau. Sa chair blanche dégage une saveur douce.\nSa sporée blanche est constituée de spores ellipsoïdes-oblongues mesurant de 6 à 7,5 μm de long pour 3 à 4,5 μm de large. D'abondantes cystides cylindriques à clavées ornent les arêtes des lames, alors qu'elles sont absentes sur leurs faces. La cuticule du chapeau est composée d'éléments érigés et cylindriques.\nCette espèce est morphologiquement proche de L. helveola, une espèce du Sud de l'Europe ; de L. kuehneri à la base du pied blanchâtre et aux lames inodores ; de la Lepiote persillée à l'odeur de persil ; de Lepiota brunneoincarnata qui s'en distingue par son chapeau vinacé à violacé, et par ses spores plus grandes (7-10 μm de long) ; et de L. subgracilis diffère par ses couleurs de chapeau plus gris-brun avec seulement un soupçon de rose et des spores beaucoup plus longues (9-13 μm). Lepiota subincarnata et Lepiota josserandii ont été considérées par le passé comme des espèces différentes mais sont à l'heure actuelle synonymisées.",
    "habitat": "La Lépiote de Josserand pousse en petites troupes sur la litière en décomposition, dans les haies et les jardins où elle est saprotrophe. Elle apprécie également les bois clairs de feuillus et de conifères aux sols riches en nutriments. Il s'agit d'une espèce rudérale à tendance subhéliophile.\nCette espèce est holarctique. Elle est présente en Amérique du Nord et en Eurasie ainsi qu'en Nouvelle-Zélande où elle est considérée comme exotique. En Asie, elle est présente en Israël, au Pakistan et au Sud-Ouest de la Chine. Elle est commune en Europe dont le Portugal, l'Espagne, la France, la Grande-Bretagne, les Pays-Bas, la Belgique, l'Italie, l'Allemagne, l'Autriche et l'Ukraine. Elle est rare au Québec.",
-   "edibility": "Extrêmement toxiqueLepiota subincarnata contient des amatoxines qui provoquent une insuffisance rénale et hépatique pouvant être létale. Cette grande toxicité proche de celle de l'Amanite phalloïde est commune à quelques espèces du genre Lepiota, dont les espèces de petite taille doivent de manière générale être évitées.\nDe nombreux cas graves d'intoxication sont référencés dans la littérature médicale comme aux USA en 2010 où une femme de 43 ans dû subir une greffe de foie et à New-York en 1986 où un Finnois d'une quarantaine d'années meurt 4,5 jours après l'ingestion d'une trentaine de champignons."
-  },
-  "en": {
-   "intro": "Lepiota subincarnata, commonly known as the fatal dapperling and deadly parasol, is a gilled mushroom of the genus Lepiota in the order Agaricales. It was first described scientifically by the Danish mycologist Jakob Emanuel Lange in 1940. Bon and Boiffard described Lepiota josserandii in 1974, which turned out to be the same species.\nThe mushroom's cap is light red to red-brown and cream-colored closer to the margin. The gills are whitish and the flesh is white to pinkish towards the top. The stem may be slightly larger at the base, cream-colored with patches of the cap color. The odor is somewhat fruity and the taste is unpleasant.\nThe species is found in Eurasia and North America, in woods as well as richly soiled parks. It is known to contain alpha-amanitin and consuming this fungus can be potentially lethal."
+   "edibility": "Extrêmement toxique Lepiota subincarnata contient des amatoxines qui provoquent une insuffisance rénale et hépatique pouvant être létale. Cette grande toxicité proche de celle de l'Amanite phalloïde est commune à quelques espèces du genre Lepiota, dont les espèces de petite taille doivent de manière générale être évitées.\nDe nombreux cas graves d'intoxication sont référencés dans la littérature médicale comme aux USA en 2010 où une femme de 43 ans dû subir une greffe de foie et à New-York en 1986 où un Finnois d'une quarantaine d'années meurt 4,5 jours après l'ingestion d'une trentaine de champignons."
   }
  },
  "photo": {
@@ -97,10 +89,6 @@
   "frenchWikipedia": {
    "title": "Lepiota subincarnata",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=241249751"
-  },
-  "englishWikipedia": {
-   "title": "Lepiota subincarnata",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1293035072"
   }
  },
  "quality": {

@@ -4,8 +4,7 @@
  "scientificNameAuthorship": "J.Z.Ying",
  "family": "Russulaceae",
  "name": {
-  "fr": "Palomet",
-  "en": "Green Russula"
+  "fr": "Palomet"
  },
  "aliases": [
   "Russule verdoyante",
@@ -20,7 +19,7 @@
   "Russula virescens (Schaeff.) Fr."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -60,13 +59,12 @@
  },
  "text": {
   "fr": {
-   "intro": "Russula viridirubrolimbata, de son nom japonais Futa-iro-bénitaké フタイロベニタケ (二色紅茸) qui peut être traduit palomet bicolore, est une espèce de champignonsbasidiomycètes comestibles de la famille des Russulacées.",
+   "intro": "Russula viridirubrolimbata, de son nom japonais Futa-iro-bénitaké フタイロベニタケ (二色紅茸) qui peut être traduit palomet bicolore, est une espèce de champignons basidiomycètes comestibles de la famille des Russulacées.",
    "description": "• Chapeau de 5,5 à 8 cm de diamètre, surface légèrement visqueuse par temps humide, subveloutée, rouge carmin à Marocain, vite craquelée en petites plaques montrant la chair rose sous-jacente, sauf au centre qui est souvent vert sombre. Marge courtement striée-tuberculée. Intensité du rouge très variable, le pigment vert étant plus ou moins résistant.\n• Lames presque libres, serrées, blanches, parfois fourchues.\n• Stipe : blanc, réaction nulle ou presque au sulfate de fer (rose très pâle). Réaction cassis au phénol, de 4 à 6 x 1,2 à 2 cm, épais, égal ou appointi en bas, blanc, un peu rivulé, spongieux-farci.\n• Chair : Immuable, assez épaisse, plutôt compacte, blanche. Saveur douce. Odeur imperceptible.\n• Sporée blanche.\n• Spores largement ovoïdes, 7-8 x 5,5-6,5 µm, finement ponctuées de verrues discrètement réticulées, non amyloïdes.",
    "habitat": "Sous feuillus ou conifères, solitaire ou disséminées sur le sol des forêts mixtes Pinus-Quercus.",
    "edibility": "Comme le Palomet d'Europe (également présent au Japon) dont elle ne diffère que par la teinte plus ou moins rougeâtre du chapeau et l'habitat, c'est un excellent comestible, sans doute la meilleure des russules.",
    "lookalikes": "Elle peut être confondue avec la Russule vert-de-gris et la Russule craquelée."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/russula-viridirubrolimbata.webp",
@@ -87,8 +85,7 @@
   "frenchWikipedia": {
    "title": "Russula viridirubrolimbata",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=222650647"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

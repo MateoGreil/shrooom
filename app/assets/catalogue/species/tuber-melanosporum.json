@@ -4,14 +4,12 @@
  "scientificNameAuthorship": "Vittad.",
  "family": "Tuberaceae",
  "name": {
-  "fr": "Truffe noire",
-  "en": "Black Périgord Truffle"
+  "fr": "Truffe noire"
  },
  "aliases": [
   "Truffe du Périgord",
   "Truffe noire du Périgord",
   "Truffe à spore noire",
-  "Tuber melanosporum",
   "truffes noires",
   "Tuber brumale var. melanosporum (Vittad.) E.Fisch.",
   "Tuber hiemalbum Chatin",
@@ -20,29 +18,17 @@
   "Tuber nigrum Bull."
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [
-   "choice"
-  ],
+  "flags": [],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
-   },
-   {
-    "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -75,18 +61,12 @@
   "fr": {
    "intro": "Tuber melanosporum, la Truffe à spore noire, Truffe du Périgord ou Truffe noire, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte, et saprophyte car il se nourrit de matières organiques de végétaux en décomposition. La récolte des truffes, appelée cavage, a lieu entre décembre et février, généralement à l'aide d’un chien truffier dressé pour les repérer, parfois d'un cochon truffier ou d'une mouche truffigène.",
    "description": "Les sporophores, en forme de tubercule globuleux, sont arrondis, irréguliers ou lobés : ce sont les truffes proprement dites. Elles sont enfouies dans le sol à une profondeur de 5 à 30 centimètres. De taille variable (généralement de 5 à 10 cm de diamètre), son poids moyen varie entre 20 et 100 g. Elle peut toutefois atteindre les 500 grammes, voire plus : un spécimen trouvé en décembre 1999 aux environs de Sorges pesait 1,147 kg. Le record de la plus grosse truffe jamais trouvée est de 10,5 kg."
-  },
-  "en": {
-   "intro": "Tuber melanosporum, commonly called black truffle, Périgord truffle or French black truffle, is a species of truffle native to Southern Europe. It is one of the most expensive edible fungi in the world. In 2013, the truffle cost between 1,000 and 2,000 euros per kilogram.",
-   "description": "The round, dark brown fruiting bodies (ascocarps) have a black-brown skin with small pyramidal cusps. They have a strong, aromatic smell and normally reach a size of up to 10 centimetres (4 inches). Some may be significantly larger, such as a black truffle found in 2012 in Dordogne with a mass of 1.277 kilograms (2.82 pounds).\nTheir flesh is initially white, then dark. It is permeated by white veins, which turn brown with age. The spores are elliptical and measure about 22–55 μm by 20–35 μm. They are dark brown and covered with large spikes.\nIn the Northern Hemisphere, the fruiting bodies develop from April to June and are harvested from November to March.\nUntil 2010, all truffle species were thought to be homothallic, that is, capable of sexual reproduction from a single organism. Subsequent research indicated that black truffles are heterothallic; that is, sexual reproduction requires contact between the mycelia of different mating types. If mycelia of different mating types surround a tree, eventually, one type becomes predominant.\nThe fruiting bodies of the black truffle exude a scent reminiscent of undergrowth, strawberries, wet earth, or dried fruit with a hint of cocoa. Their taste, which fully develops after the truffles are heated, is slightly peppery and bitter. If stored at room temperature, the aromatic compounds dissipate, while storage around the freezing point (0 °C) leads to an increased synthesis of these compounds.\nThe volatile compounds that contribute to the aroma and are developed by the fruiting bodies include 2-methyl-1-butanol, isoamyl alcohol, 2-methylbutyraldehyde, and 3-methylbutyraldehyde, as well as traces of sulfur compounds. One of these, dimethyl sulfide, is what attracts truffle dogs, truffle hogs and truffle flies to the fruiting bodies. Several species of yeast, which produce part of the aromatic compounds, have been isolated from Tuber melanosporum and Tuber magnatum.\nThe genome of the black truffle was published in 2010. It contains 125 million base pairs, 58% of the genome consists of transposable elements, and the genome contains only 7,500 identified protein-encoding genes. During symbiosis, genes involved in the decomposition of plant cell walls and lipids are induced. This indicates that black truffles decompose the cell walls of their host plants at the beginning of the symbiosis.\nTruffles contain the endocannabinoidanandamide (AEA) and the major metabolic enzymes of the endocannabinoid system (ECS). The AEA content increases in the late stages of truffles' development. AEA and ECS metabolic enzymes may have evolved earlier than endocannabinoid-binding receptors, and AEA might be an ancient attractant to truffle-eating animals, which are well-equipped with endocannabinoid-binding receptors.",
-   "habitat": "The natural habitat of the black truffle includes various regions in Spain, France, Italy, and Croatia. These are presumably the areas where the host plants found refuge during the last Ice Age. In these areas, the search for black truffles and their cultivation is a tradition going back more than 200 years. Truffles are still collected manually in a traditional way in large areas of natural forests. For example, the county of Alto Maestrazgo (province of Castellón, Spain) has an ideal ground with suitable conditions for cultivating truffles. Albocàsser, Atzaneta, Culla, and Morella are just some of the villages in this region where one can find black truffles in large numbers.\nClimate change has increasingly affected this form of recollection, and since 2010, a significant drop in productivity has occurred in naturally producing forests.",
-   "lookalikes": "The black truffle is morphologically very similar to the commercially less valuable Chinese truffle (Tuber indicum). To avoid fraud or misidentifications in commerce, a RFLP genetic test has been developed to distinguish the two species. Externally, they can be distinguished by their skin, which is smoother and dark red or dark brown in the Chinese truffle. Two other similar truffle species are the summer truffle (Tuber aestivum) and the winter truffle (Tuber brumale), whose flesh is gray-black with white veins that remain always white, unlike those of black truffles which change color when exposed to the air."
   }
  },
  "photo": {
   "file": "photos/tuber-melanosporum.webp",
   "author": "moi-même",
-  "license": "Public domain",
+  "license": "Domaine public",
   "licenseUrl": null,
   "source": "https://commons.wikimedia.org/wiki/File:Truffe02.jpg",
   "selectedBy": "wikidata:P18",
@@ -102,10 +82,6 @@
   "frenchWikipedia": {
    "title": "Truffe noire",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=240692291"
-  },
-  "englishWikipedia": {
-   "title": "Tuber melanosporum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1387329895"
   }
  },
  "quality": {

@@ -1,32 +1,29 @@
 # Species catalogue
 
-The species sheets shipped inside the app, in `app/assets/catalogue/`. Nothing here is written by hand: a sync script builds every sheet from open sources, and the result is reviewed as a normal diff before a release.
+The app bundles generated species sheets in `app/assets/catalogue/`. The sources provide the text and facts; there are no hand-written sheets. Review the generated diff before a release.
 
-## Sources
+## Scope and sources
 
-| Sheet field | Source | Licence |
+The sync discovers species from the French Wikipedia categories *Champignon comestible* and *Champignon toxique*, plus explicit additions in `species_include.txt`. A taxon needs a Wikidata scientific name (`P225`), an active species or subspecies rank (`P105`), and a French Wikipedia article. The list is not exhaustive and does not imply geographic presence in France.
+
+| Sheet field | Source | Licence / credit |
 |---|---|---|
-| Description, habitat, edibility text, lookalikes | Wikipedia sections, French first, English as fallback | CC BY-SA 4.0 |
-| Edibility value (edible / poisonous / deadly) | English Wikipedia infobox (`Mycomorphbox`), cross-checked with Wikidata (`P789`) and with the Wikipedia categories used to select species | CC BY-SA 4.0, CC0 |
-| Ecology (mycorrhizal, saprotrophic, parasitic) | English Wikipedia infobox | CC BY-SA 4.0 |
-| Season | GBIF observations by month, in Europe (worldwide when Europe has too few records) | CC0 |
-| Scientific name, synonyms, family | Wikidata, GBIF | CC0, CC BY 4.0 |
-| French and English names | Taxref (MNHN) and Catalogue of Life through GBIF, then Wikidata and the French Wikipedia title | CC BY 4.0, CC0 |
-| Photo | Wikimedia Commons: the Wikidata main image, otherwise the first suitable file in the species category | Per photo, listed on each sheet |
-
-Species come from the Wikipedia categories *Champignon comestible*, *Champignon toxique* (French), *Edible fungi*, *Poisonous fungi* and *Deadly fungi* (English). A species is kept only if it is a taxon at species or subspecies rank and has a French Wikipedia article.
+| Intro, description, habitat, edibility text, lookalikes | French Wikipedia only | CC BY-SA 4.0; exact revision on each sheet |
+| Edibility value and precautions | French Wikipedia categories and explicit warnings in the French article, French MNHN list and ARS Normandy table of potentially deadly species, and independently referenced Wikidata `P789` statements | CC BY-SA 4.0 and CC0; MNHN and ARS facts only, with source links |
+| Ecology | Not populated without a suitable source | — |
+| Season | GBIF human observations by month, in Europe or worldwide when European coverage is too sparse | Aggregate counts only |
+| Scientific name, synonyms, family | Wikidata and GBIF | CC0, CC BY 4.0 |
+| French names | TAXREF (MNHN) first via GBIF, then other French-tagged GBIF or Wikidata metadata and the French Wikipedia title | CC BY 4.0, CC0, CC BY-SA 4.0 |
+| Photo | Wikimedia Commons: the Wikidata main image, otherwise the first suitable file in the species category | Per photo, with the author, licence and Commons file URI on each sheet |
 
 ## Edibility rules
 
-The edibility value is what the structured sources agree on, or the most severe verdict when they do not: deadly, then poisonous, then edible. Text is never used to decide it.
+- A positive category membership is not enough for `edible`. It must be backed by an independently referenced, unqualified Wikidata `P789` edible statement, with a French article available and no conflicting precaution. Unreferenced, deprecated, and Wikipedia-import-only statements do not verify the category.
+- A conditional edible statement or a clear consumption precaution in the French article cannot produce `edible`, even if another statement is unqualified. For example, cooked-only morels are `unknown` unless there is separate evidence of toxicity.
+- An independently supported `deadly` warning takes precedence. The French MNHN list, for instance, confirms this for *Gyromitra esculenta*. A positive category never weakens `poisonous` or `deadly` evidence. If a confirmed edible verdict and a poisonous verdict disagree and there is no lethal warning, the value is `disputed`.
+- With no decisive evidence the value is `unknown`. Neither `unknown` nor `edible` is a consumption recommendation. The catalogue is not a substitute for an expert identification or advice.
 
-- One source saying deadly is enough: deadly always wins.
-- Deadly and poisonous together is not a disagreement.
-- A source saying edible and another saying poisonous, with no deadly, give `disputed`. It usually means edible once cooked and toxic when raw, or edible for some people only. The sheet lists every vote so the app can explain the disagreement.
-- With no structured source, the value is `unknown`. It is never guessed.
-- `flags` carries nuances that do not change the value: `requiresCooking`, `caution`, `allergenic`, `choice`.
-
-The catalogue is not a mycologist's opinion. The app must show the source of each sheet, the licence notice stored in `catalogue.json`, and a general warning.
+`edibility` records the value, flags, conflicts, and votes. Wikidata votes carry the statement ID, rank, and independent reference hashes so a reviewer can locate the exact references without importing their text. French article, MNHN, and ARS votes link to their evidence. Flags are `requiresCooking`, `caution`, `allergenic`, and `choice`.
 
 ## Output
 
@@ -34,34 +31,38 @@ The catalogue is not a mycologist's opinion. The app must show the source of eac
 app/assets/catalogue/
 ├── catalogue.json     # index: licence notice, sources, one short entry per species
 ├── species/<id>.json  # one sheet per species
-└── photos/<id>.webp   # one photo per species, longest side 800 px
+└── photos/<id>.webp   # licensed photos, longest side at most 800 px
 ```
 
-The index holds what lists and search need: names, aliases, edibility, ecology, season months. A sheet holds the text in French and in English: an `intro` taken from the lead of the article, plus a `description`, `habitat`, `edibility` and `lookalikes` text when the article has the matching sections. It also gives the address of the exact Wikipedia revision each text was taken from, the photo credit, and quality warnings.
+The index holds the fields needed for lists and search. `name` and `text` contain only the `fr` key. A missing French vernacular name is `null`; the app can display the scientific name. Aliases also include scientific synonyms. `text.fr` contains only roles found in the article, and the exact article revision is stored as `sources.frenchWikipedia`. `ecology` is an empty list. Photo attribution, season coverage, and quality warnings are kept separately.
 
 The species `id` is derived from the scientific name. If a species is renamed, add its old id to the app's migration rather than relying on ids never to change.
 
 ## Running the sync
 
-Requirements: Python 3.10 or later, and Pillow (`pip install pillow`).
+Requirements: Python 3.10 or later, Pillow for photos, and pypdf to read the ARS table.
 
 ```bash
+python3 -m pip install -r catalogue/requirements.txt
 python3 catalogue/tools/sync_catalogue.py
 ```
 
-The first run takes about 20 minutes for 370 species and caches every response in `catalogue/.cache/` for 7 days, so a run made from a warm cache takes about half a minute. The summary printed at the end lists the selection counts, the warnings, and every species whose sources disagree.
+An initial run can take several minutes. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists the selection counts, warnings, conflicts, and errors.
 
 | Option | Effect |
 |---|---|
-| `--only "Amanita phalloides,Boletus edulis"` | Restrict the run to these scientific or French names |
+| `--only "Amanita phalloides,Boletus edulis"` | Restrict the run by scientific name or French article title |
 | `--limit 20` | Process the first 20 species |
 | `--dry-run` | Fetch and report without writing the bundle |
 | `--refresh` | Ignore the response cache |
+| `--ttl-days 3650` | Reuse an older local cache snapshot |
 | `--out DIR` | Write the bundle somewhere else |
+
+Use `--dry-run` or `--out` with `--only` or `--limit` to inspect a sample without replacing the bundled assets.
 
 ## Adding or removing species
 
-List scientific names, one per line, in `species_include.txt` or `species_exclude.txt`. An included species must have a French Wikipedia article; species that only have an English one are skipped and reported in the summary.
+List scientific names, one per line, in `species_include.txt` or `species_exclude.txt`. Included names may use a scientific synonym if that is the name French Wikipedia recognizes. Exclusions use the scientific name on the generated sheet and take precedence. Missing French articles and ineligible ranks are reported during selection.
 
 ## Tests
 
@@ -69,8 +70,4 @@ List scientific names, one per line, in `species_include.txt` or `species_exclud
 python3 -m unittest discover -s catalogue/tests
 ```
 
-They cover the rules that matter for safety and for the text: the edibility merge, the season, the licence filter, the section extraction and the infobox parsing. They need no network.
-
-## Using another source
-
-The sheet format is the contract with the app, not any of the sources above. A new source only has to produce the same sheet dictionary and index entries; the bundle writer stays unchanged. The `sources` block on each sheet tells the app where its content came from.
+Tests run without a network. They cover the French source requests and text extraction, conservative edibility rules and provenance, season and licence filters, and the checked-in bundle contract.

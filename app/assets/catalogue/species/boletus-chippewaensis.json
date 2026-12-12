@@ -4,14 +4,13 @@
  "scientificNameAuthorship": "A.H.Sm. & Thiers",
  "family": "Boletaceae",
  "name": {
-  "fr": "Cèpe d'Amérique",
-  "en": "Chippewa Bolete"
+  "fr": "Cèpe d'Amérique"
  },
  "aliases": [
   "Bolet du Chippewa"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -51,13 +50,12 @@
  },
  "text": {
   "fr": {
-   "intro": "Boletus chippewaensis, de son nom vernaculaire en français Bolet du Chippewa et plus généralement Cèpe d'Amérique est un champignon basidiomycètescomestible de la région du Michigan. C'est un cèpe du genre Boletus de la famille des Boletaceae, Classé dans le groupe de Boletus edulis, une analyse phylogénétique récente a précisé qu'il s'agit d'une espèce différente de Boletus edulis et pas d'une variété, mais classée dans le clade de Boletus edulissensu stricto.",
+   "intro": "Boletus chippewaensis, de son nom vernaculaire en français Bolet du Chippewa et plus généralement Cèpe d'Amérique est un champignon basidiomycètes comestible de la région du Michigan. C'est un cèpe du genre Boletus de la famille des Boletaceae, Classé dans le groupe de Boletus edulis, une analyse phylogénétique récente a précisé qu'il s'agit d'une espèce différente de Boletus edulis et pas d'une variété, mais classée dans le clade de Boletus edulis sensu stricto.",
    "description": "Hyménophore : 6-20 cm de diam., convexe à largement convexe puis subétalé, parfois légèrement alvéolé à marge unie. Morphologiquement semblable au Boletus edulis européen.\nCuticule : viscidule, glabre, lisse, brun jaunâtre à brun ocré ou jaune taché de rouille vers le centre.\nHymenium : Face poroïde blanche puis jaune olivacé à maturité, immuable ou brunissant un peu au froissement. Pores circulaires et petits, 2-3 par mm. Couche de tubes concolore à la face poroïde, 1-2 cm de longueur.\nStipe : Le stipe va de 8 à 15 x 2 à 4 cm, est égal à clavé vers la base, parfois bulbeux, plein, lisse ou avec fines réticulations pâles sur fond blanchâtre, crème à brunâtre, au moins dans la partie supérieure. Le stipe est plus jaune que Boletus edulis. Le voile partiel est absent.\nChair : Chair blanche, immuable à la coupe, à odeur et saveur indistinctes.\nSporée : brun olive\nSpores : ellipsoïdes à fusiformes, lisses, brun pâle, 12-18 x 4,5-6 µm",
    "habitat": "Solitaire ou dispersé; il se rencontre sur sol sous les feuillus du genre Quercus et Fagus régionaux.",
    "edibility": "Excellent comestible",
    "lookalikes": "Jeune, la confusion est possible avec Boletus aurantioruber, dont la cuticule est typiquement rouge-orangée et le pied nettement plus réticulé."
-  },
-  "en": {}
+  }
  },
  "photo": {
   "file": "photos/boletus-chippewaensis.webp",
@@ -78,8 +76,7 @@
   "frenchWikipedia": {
    "title": "Boletus chippewaensis",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=197383963"
-  },
-  "englishWikipedia": null
+  }
  },
  "quality": {
   "warnings": []

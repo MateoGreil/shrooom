@@ -4,11 +4,9 @@
  "scientificNameAuthorship": "(Wulfen) Spreng.",
  "family": "Tuberaceae",
  "name": {
-  "fr": "Tuber aestivum",
-  "en": "Summer Truffle"
+  "fr": "Truffe d’été"
  },
  "aliases": [
-  "truffe d’été",
   "Hymenangium aestivum (Wulfen) Rabenh.",
   "Lycoperdon aestivum Wulfen",
   "Rhizopogon aestivus (Wulfen) Fr.",
@@ -28,17 +26,16 @@
    },
    {
     "source": "wikidata:P789",
-    "value": "edible"
-   },
-   {
-    "source": "en.wikipedia:Mycomorphbox",
-    "value": "edible"
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9"
+    ],
+    "statement": "Q74692$C83CC3B1-F417-4E4E-A26F-52AD0B2C1927",
+    "rank": "normal"
    }
   ]
  },
- "ecology": [
-  "mycorrhizal"
- ],
+ "ecology": [],
  "season": {
   "months": [
    1,
@@ -77,17 +74,12 @@
    "intro": "La Truffe blanche d’été, Tuber aestivum, dite encore truffe de la Saint-Jean, ou simplement truffe d’été, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte, et saprophyte, car il se nourrit de matières organiques de végétaux en décomposition.",
    "description": "De forme tubéreuse, parfois en forme de rognon, avec cavité ou dépression basales cette truffe dépasse rarement la taille d'un œuf.\nLe peridium (l'extérieur du champignon) est noir ou brunâtre, orné de verrues pyramidales en saillie souvent striées semblable à Tuber uncinatum. La taille et l'aspect des verrues varient beaucoup d'un individu à l'autre, ce critère ne permet pas de distinguer Tuber aestivum de Tuber uncinatum.\nLa gleba (intérieur de la truffe) est beige à marron, voire de couleur brune ou grise, strié de veines ivoire, plus ou moins jaunâtres pour les spécimens matures, ramifiés et anastomosés. Une chair claire ou blanche est signe de non maturité. De ce fait, on voit alors très peu les veines de ces truffes. C'est cette immaturité qui leur a donné le qualificatif de truffe blanche.\nElles ont une odeur de noisette ou rave, fraîches elles dégagent un arôme délicat et agréable de champignon sauvages. Leur goût est d'ailleurs semblable à ceux-ci, mais moins puissant que la truffe de Bourgogne et surtout que celui de Tuber melanosporum. Consommée peu de temps après sa récolte, cette truffe d'été entre sans problème dans la gastronomie des régions productrices lors de la saison estivale.\nCette truffe se développe entre avril et juin, en fonction des pluies de printemps et fructifie de juin à fin septembre. Mais récoltée souvent immature et cueillie en surface, elle est asséchée par le soleil d'été. Une autre raison de son immaturité est le goût qu'ont pour elle insectes et divers animaux.",
    "habitat": "Elle est fréquente en France, en Italie et, depuis les années 1960, en Wallonie.\nTuber aestivum préfère les sols à dominante de calcium-magnésium, égouttés, riches en granulations fines et grossières. Elle a la particularité de fructifier très près de la surface du sol et pousse en symbiose avec les noisetiers, les chênes, hêtres, etc.\nEn France, les Provençaux la consomment fréquemment, elle est présente sur les marchés en été, le plus connu étant celui de Carpentras. Tuber aestivum est également recherchée en Italie, en Toscane, Ombrie, Marche, Abruzzes, etc. Elle a été découverte pour la première fois en Belgique en 1964 à la Montagne-au-Buis, puis à Fagnolle en 1968. Cette truffe, très répandue en Europe et sur le pourtour de la Méditerranée, se retrouve de l'Allemagne à la Grèce ainsi qu'au Maroc et en Algérie.\nSa récolte annuelle atteint 150 tonnes."
-  },
-  "en": {
-   "intro": "Tuber aestivum (summer truffle) or Tuber uncinatum (burgundy truffle) is a species of truffle found across Europe.",
-   "description": "The two truffles are a similar size, color and flavor, but the flesh (gleba) of summer truffles has a paler hazel color and a less intense aroma.\nBurgundy truffles are somewhat large, with bodies (ascocarps) from 2 to 10 centimetres (1 to 4 inches) in diameter. Their brown or black outer skin (peridium) forms pyramidal warts about 3 to 9 mm (1⁄8 to 3⁄8 in) wide, resembling rough bark. They have a hazelnut-like aroma.",
-   "habitat": "Summer truffles are most often found in the southern part of the distribution area of the species, notably in the Mediterranean climate areas of France, Italy and Spain.\nBurgundy truffles have a wider distribution than any other truffle species. They are found across Europe, from Spain to eastern Europe and from Sweden to North Africa. In France they are found mainly in the northeast and in Italy, in the north. In the United Kingdom they were plentiful prior to the 20th century, but are now rare. Their distribution may not yet be definitively established: as of 2007, there are unconfirmed reports of findings in China.\nThe Chinese \"population\" has since been identified as a new species Tuber sinoaestivum. As of 2022 it is the closest-known species to T. aestivum, its sister species."
   }
  },
  "photo": {
   "file": "photos/tuber-aestivum.webp",
   "author": "Rippitippi",
-  "license": "Public domain",
+  "license": "Domaine public",
   "licenseUrl": null,
   "source": "https://commons.wikimedia.org/wiki/File:Tuber_aestivum_Valnerina_014.jpg",
   "selectedBy": "wikidata:P18",
@@ -103,10 +95,6 @@
   "frenchWikipedia": {
    "title": "Tuber aestivum",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=238926745"
-  },
-  "englishWikipedia": {
-   "title": "Tuber aestivum",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1383359618"
   }
  },
  "quality": {

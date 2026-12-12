@@ -4,14 +4,13 @@
  "scientificNameAuthorship": "(Both) Raspé & Vadthanarat",
  "family": "Boletaceae",
  "name": {
-  "fr": "Boletus pallidoroseus",
-  "en": null
+  "fr": "Boletus pallidoroseus"
  },
  "aliases": [
   "Boletus pallidoroseus Both"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
   "flags": [],
   "votes": [
@@ -54,9 +53,6 @@
    "intro": "Boletinellus pallidoroseus, est une espèce de champignons basidiomycètes du genre Boletus de la famille des Boletaceae. Il ressemble à un hybride entre Boletus bicolor et Boletus pseudosensibilis. Cette espèce assez récemment décrite se caractérise par des couleurs rose, bleu comme des ecchymoses, et présente une réaction verte à l'ammoniaque. On le trouve en Caroline du Nord, Virginie-Occidentale, dans l'État de New York, et dans l'Illinois.",
    "description": "Hyménohore de 6 à 17 cm; convexe, devenant largement convexe ou presque plat et sec; lisse ou finement veloutée par endroits; rose pur quand il est jeune, devenant beige rosé.\nSurface des pores: jaune, devenant jaune olive; ecchymoses bleu; pores circulaires, 1-2 par mm; des tubes superficiels de moins de 1 cm de profondeur.\nLe stipe va de 5-8 cm de long, de 2-3 cm d'épaisseur, plus ou moins égaux, non réticulée, ou légèrement à l'apex; assez lisse, jaunâtre au-dessus; rose clair en dessous, le bleu des ecchymoses, puis, lentement, brunâtre; le mycélium basal est blanchâtre.\nChair blanche à jaunâtre dans l'hyménophore, jaune dans je stipe. Elle bleuit dans les endroits où il a été tranché.\nOdeur proche du bouillon de bœuf, goût fade.\nSporée : brun olive. Caractéristiques microscopiques : Spores de 9-12 x 3.5 à 5.5 μ; lisse; subfusiforme; jaune dans le KOH.\nÉté et automne.",
    "habitat": "Mycorhiziens avec les feuillus - peut-être exclusivement de chênes; seul ou dispersés, parfois grégaire. Connu dans les états de New York, en Virginie occidentale, Caroline du Nord, et dans l'Illinois."
-  },
-  "en": {
-   "intro": "Lanmaoa pallidorosea, formerly known as Boletus pallidoroseus, is a fungus of the genus Lanmaoa native to North America. It was described scientifically by Ernst Both in 1998. The species was transferred from Boletus to Lanmaoa in 2019.Lanmaoa pallidorosea is the most closely related known species to Lanmaoa asiatica.Lanmaoa asiatica is found in East and Southeast Asia such as in China and the Philippines and is known to produce Lilliputian hallucinations when eaten raw or undercooked. According to mycologist Colin Domnauer, who is studying Lanmaoa asiatica, Lanmaoa pallidorosea is commonly consumed cooked without any negative effects."
   }
  },
  "photo": {
@@ -78,10 +74,6 @@
   "frenchWikipedia": {
    "title": "Boletus pallidoroseus",
    "url": "https://fr.wikipedia.org/w/index.php?oldid=154419675"
-  },
-  "englishWikipedia": {
-   "title": "Lanmaoa pallidorosea",
-   "url": "https://en.wikipedia.org/w/index.php?oldid=1369022245"
   }
  },
  "quality": {
