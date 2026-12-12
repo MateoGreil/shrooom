@@ -149,6 +149,77 @@ void main() {
     },
   );
 
+  testWidgets('la date de la récolte peut être modifiée depuis le sheet', (
+    tester,
+  ) async {
+    final db = AppDatabase.forTesting(
+      DatabaseConnection(
+        NativeDatabase.memory(),
+        closeStreamsSynchronously: true,
+      ),
+    );
+    final tmpDir = Directory.systemTemp.createTempSync('shrooom-harvest-date');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
+
+    late String findId;
+    await tester.runAsync(() async {
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, PhotoStore(tmpDir), speciesRepo);
+      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+      final saved = await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          quantity: 2,
+          foundAt: DateTime(2026, 10, 14, 9, 30),
+        ),
+      );
+      findId = saved.id;
+    });
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          photoStoreDirProvider.overrideWithValue(tmpDir),
+        ],
+        child: MaterialApp(
+          localizationsDelegates: const [
+            ...AppLocalizations.localizationsDelegates,
+            ...GlobalMaterialLocalizations.delegates,
+          ],
+          supportedLocales: AppLocalizations.supportedLocales,
+          theme: AppTheme.light(),
+          home: HarvestScreen(findId: findId),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.textContaining('14 October'), findsOneWidget);
+
+    await tester.tap(find.text('Edit'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.textContaining('Wed 14 October'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('5'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('OK'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('OK'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.textContaining('5 October'),
+      findsOneWidget,
+      reason: 'la page récolte reflète la nouvelle date',
+    );
+
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpAndSettle();
+    await db.close();
+  });
+
   testWidgets('fermer le sheet sans valider ne modifie rien', (tester) async {
     final db = AppDatabase.forTesting(
       DatabaseConnection(

@@ -464,6 +464,30 @@ void main() {
     dir.deleteSync(recursive: true);
   });
 
+  test('modification : la date d\'une trouvaille peut être changée', () async {
+    final db = newDb();
+    final dir = Directory.systemTemp.createTempSync('shrooom_update_date');
+    final speciesRepo = SpeciesRepository(db);
+    final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+    final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+    final saved = await findRepo.save(
+      FindDraft(
+        speciesId: cepe.id,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 9, 30),
+        photos: const [],
+      ),
+    );
+
+    await findRepo.update(saved.id, foundAt: DateTime(2026, 10, 5, 18, 0));
+    final rows = await findRepo.watchAll().first;
+    expect(rows.single.find.foundAt, DateTime(2026, 10, 5, 18, 0));
+
+    await db.close();
+    dir.deleteSync(recursive: true);
+  });
+
   test('quantité : +1 atomique et plancher à 1', () async {
     final db = newDb();
     final dir = Directory.systemTemp.createTempSync('shrooom_qty');

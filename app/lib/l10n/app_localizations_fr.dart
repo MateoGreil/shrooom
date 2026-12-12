@@ -320,4 +320,7 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get spotDeleteConfirm =>
       'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.';
+
+  @override
+  String get harvestDateLabel => 'Date et heure';
 }

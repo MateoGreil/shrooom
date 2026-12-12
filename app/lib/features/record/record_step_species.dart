@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
@@ -71,6 +72,28 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
     } finally {
       if (mounted) setState(() => _creating = false);
     }
+  }
+
+  Future<void> _pickFoundAt() async {
+    final current =
+        ref.read(recordControllerProvider).foundAt ?? DateTime.now();
+    final date = await showDatePicker(
+      context: context,
+      initialDate: current,
+      firstDate: DateTime(2000),
+      lastDate: DateTime.now().add(const Duration(days: 1)),
+    );
+    if (date == null || !mounted) return;
+    final time = await showTimePicker(
+      context: context,
+      initialTime: TimeOfDay.fromDateTime(current),
+    );
+    if (time == null || !mounted) return;
+    ref
+        .read(recordControllerProvider.notifier)
+        .setFoundAt(
+          DateTime(date.year, date.month, date.day, time.hour, time.minute),
+        );
   }
 
   bool _matchesExactly(List<SpeciesEntry> suggestions, String query) {
@@ -156,6 +179,12 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
           value: draft.quantity,
           onChanged: controller.setQuantity,
         ),
+        const SizedBox(height: 10),
+        _DateCard(
+          title: l10n.harvestDateLabel,
+          value: draft.foundAt ?? DateTime.now(),
+          onTap: _pickFoundAt,
+        ),
       ],
     );
   }
@@ -196,6 +225,57 @@ class _QuantityCard extends StatelessWidget {
           const SizedBox(width: 12),
           QuantityStepper(value: value, onChanged: onChanged),
         ],
+      ),
+    );
+  }
+}
+
+class _DateCard extends StatelessWidget {
+  const _DateCard({
+    required this.title,
+    required this.value,
+    required this.onTap,
+  });
+
+  final String title;
+  final DateTime value;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(16),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 13),
+        decoration: BoxDecoration(
+          color: AppColors.surface,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: AppColors.line),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              title,
+              style: const TextStyle(
+                fontSize: 16.5,
+                fontWeight: FontWeight.w800,
+                color: AppColors.ink,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              DateFormat('EEE d MMMM · HH:mm', l10n.localeName).format(value),
+              style: const TextStyle(
+                fontSize: 15,
+                fontWeight: FontWeight.w700,
+                color: AppColors.forest,
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

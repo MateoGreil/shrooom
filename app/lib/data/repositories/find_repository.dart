@@ -229,11 +229,17 @@ class FindRepository {
     );
   }
 
-  Future<void> update(String findId, {int? quantity, bool? uncertain}) async {
+  Future<void> update(
+    String findId, {
+    int? quantity,
+    bool? uncertain,
+    DateTime? foundAt,
+  }) async {
     await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
       FindsTableCompanion(
         quantity: quantity == null ? const Value.absent() : Value(quantity),
         uncertain: uncertain == null ? const Value.absent() : Value(uncertain),
+        foundAt: foundAt == null ? const Value.absent() : Value(foundAt),
       ),
     );
   }

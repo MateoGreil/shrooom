@@ -648,6 +648,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The spot is removed. Its harvests keep their position and stay in the journal.'**
   String get spotDeleteConfirm;
+
+  /// Label of the date & time picker row (record flow step 2 and harvest edit sheet)
+  ///
+  /// In en, this message translates to:
+  /// **'Date & time'**
+  String get harvestDateLabel;
 }
 
 class _AppLocalizationsDelegate

@@ -38,6 +38,7 @@ class RecordDraft {
     this.circleRadiusMeters = 80,
     this.polygonPoints = const [],
     this.locationSkipped = false,
+    this.foundAt,
   });
 
   final List<DraftPhotoState> photos;
@@ -51,6 +52,7 @@ class RecordDraft {
   final double circleRadiusMeters;
   final List<LatLng> polygonPoints;
   final bool locationSkipped;
+  final DateTime? foundAt;
 
   bool get hasSpecies =>
       selectedSpeciesName != null && selectedSpeciesName!.trim().isNotEmpty;
@@ -95,6 +97,7 @@ class RecordDraft {
     List<LatLng>? polygonPoints,
     bool? locationSkipped,
     bool clearSelection = false,
+    DateTime? foundAt,
   }) {
     return RecordDraft(
       photos: photos ?? this.photos,
@@ -112,6 +115,7 @@ class RecordDraft {
       circleRadiusMeters: circleRadiusMeters ?? this.circleRadiusMeters,
       polygonPoints: polygonPoints ?? this.polygonPoints,
       locationSkipped: locationSkipped ?? this.locationSkipped,
+      foundAt: foundAt ?? this.foundAt,
     );
   }
 }
@@ -168,6 +172,7 @@ class RecordController extends Notifier<RecordDraft> {
   }
 
   void setUncertain(bool value) => state = state.copyWith(uncertain: value);
+  void setFoundAt(DateTime value) => state = state.copyWith(foundAt: value);
   void setQuantity(int value) =>
       state = state.copyWith(quantity: value < 1 ? 1 : value);
   void setLocationMode(LocationMode mode) =>
@@ -225,7 +230,7 @@ class RecordController extends Notifier<RecordDraft> {
         longitude: geometryCenter(geometry)?.longitude,
         quantity: draft.quantity,
         uncertain: draft.uncertain,
-        foundAt: DateTime.now(),
+        foundAt: draft.foundAt ?? DateTime.now(),
         photos: [
           for (final p in draft.photos)
             DraftPhoto(fileName: p.fileName, takenAt: DateTime.now()),

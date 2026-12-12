@@ -125,5 +125,9 @@
   "spotDeleteConfirm": "The spot is removed. Its harvests keep their position and stay in the journal.",
   "@spotDeleteConfirm": {
     "description": "Spot page"
+  },
+  "harvestDateLabel": "Date & time",
+  "@harvestDateLabel": {
+    "description": "Label of the date & time picker row (record flow step 2 and harvest edit sheet)"
   }
 }

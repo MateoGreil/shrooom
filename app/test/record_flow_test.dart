@@ -95,8 +95,11 @@ void main() {
     tempDir.deleteSync(recursive: true);
   });
 
-  Future<void> pumpFlow(WidgetTester tester) async {
-    await tester.binding.setSurfaceSize(const Size(390, 1400));
+  Future<void> pumpFlow(
+    WidgetTester tester, {
+    Size surface = const Size(390, 1400),
+  }) async {
+    await tester.binding.setSurfaceSize(surface);
     addTearDown(() => tester.binding.setSurfaceSize(null));
     await tester.pumpWidget(
       UncontrolledProviderScope(
@@ -186,6 +189,47 @@ void main() {
     expect(finds.single.find.spotId, isNotNull);
     expect(finds.single.find.latitude, closeTo(48.405, 0.0001));
     expect(finds.single.find.longitude, closeTo(2.701, 0.0001));
+  });
+
+  testWidgets('the found date can be changed in step 2', (tester) async {
+    await pumpFlow(tester, surface: const Size(800, 600));
+    final l10n = lookupAppLocalizations(const Locale('en'));
+
+    expect(find.text(l10n.recordStep1Title), findsOneWidget);
+    await tester.tap(find.text(l10n.actionContinue));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'cèpe');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(l10n.recordCreateSpecies('cèpe')));
+    await tester.pumpAndSettle();
+
+    await tester.ensureVisible(find.text(l10n.harvestDateLabel));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(l10n.harvestDateLabel));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('5'));
+    await tester.pumpAndSettle();
+    final all15 = find.text('15');
+    debugPrint(
+      'ALL15 count=${all15.evaluate().length} rects=${[for (var i = 0; i < all15.evaluate().length; i++) tester.getRect(all15.at(i)).toString()]}',
+    );
+
+    await tester.tap(find.text('OK'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('OK'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text(l10n.actionContinue));
+    await tester.pumpAndSettle();
+    expect(find.text(l10n.recordStep3Title), findsOneWidget);
+    await tester.tap(find.text(l10n.recordSave));
+    await tester.pumpAndSettle();
+
+    final finds = await tester.runAsync(
+      () => container.read(findRepositoryProvider).watchAll().first,
+    );
+    expect(finds, hasLength(1));
+    expect(finds!.single.find.foundAt.day, 5);
   });
 
   test('editing the species query clears a previous selection', () {

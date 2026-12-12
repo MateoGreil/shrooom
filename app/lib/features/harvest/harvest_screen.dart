@@ -149,6 +149,7 @@ class HarvestScreen extends ConsumerWidget {
       entry.find.id,
       quantity: edit.quantity,
       uncertain: edit.uncertain,
+      foundAt: edit.foundAt,
     );
   }
 
@@ -193,12 +194,14 @@ class HarvestEdit {
     required this.quantity,
     required this.uncertain,
     this.speciesName,
+    this.foundAt,
     this.deleted = false,
   });
 
   final int quantity;
   final bool uncertain;
   final String? speciesName;
+  final DateTime? foundAt;
   final bool deleted;
 }
 
@@ -214,6 +217,7 @@ class HarvestEditSheet extends StatefulWidget {
 class _HarvestEditSheetState extends State<HarvestEditSheet> {
   late final _quantity = ValueNotifier<int>(widget.entry.find.quantity ?? 1);
   late final _uncertain = ValueNotifier<bool>(widget.entry.find.uncertain);
+  late final _foundAt = ValueNotifier<DateTime>(widget.entry.find.foundAt);
   late final _nameController = TextEditingController(
     text: widget.entry.species.name,
   );
@@ -222,8 +226,33 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
   void dispose() {
     _quantity.dispose();
     _uncertain.dispose();
+    _foundAt.dispose();
     _nameController.dispose();
     super.dispose();
+  }
+
+  Future<void> _pickFoundAt() async {
+    final current = _foundAt.value;
+    final date = await showDatePicker(
+      context: context,
+      initialDate: current,
+      firstDate: DateTime(2000),
+      lastDate: DateTime.now().add(const Duration(days: 1)),
+    );
+    if (date == null || !mounted) return;
+    final time = await showTimePicker(
+      context: context,
+      initialTime: TimeOfDay.fromDateTime(current),
+    );
+    if (time == null || !mounted) return;
+    _foundAt.value = DateTime(
+      date.year,
+      date.month,
+      date.day,
+      time.hour,
+      time.minute,
+    );
+    setState(() {});
   }
 
   Future<void> _confirmDelete() async {
@@ -265,6 +294,7 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
         quantity: _quantity.value,
         uncertain: _uncertain.value,
         speciesName: name.isEmpty ? null : name,
+        foundAt: _foundAt.value,
       ),
     );
   }
@@ -291,6 +321,37 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
           _SheetLabel(l10n.harvestSpeciesLabel),
           TextField(controller: _nameController, onSubmitted: (_) => _save()),
           const SizedBox(height: 10),
+          _SheetLabel(l10n.harvestDateLabel),
+          InkWell(
+            onTap: _pickFoundAt,
+            borderRadius: BorderRadius.circular(10),
+            child: Container(
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+              decoration: BoxDecoration(
+                color: AppColors.surfaceAlt,
+                borderRadius: BorderRadius.circular(10),
+                border: Border.all(color: AppColors.line),
+              ),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: Text(
+                      DateFormat(
+                        'EEE d MMMM · HH:mm',
+                        l10n.localeName,
+                      ).format(_foundAt.value),
+                      style: const TextStyle(
+                        fontSize: 15,
+                        fontWeight: FontWeight.w700,
+                        color: AppColors.ink,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 14),
           _SheetLabel(l10n.harvestQuantity),
           Row(
             children: [
