@@ -93,6 +93,11 @@ jobs:
           Description: |-
             Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
             gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
+          CurrentVersion: 1.1.1
+          CurrentVersionCode: 8
+          Builds:
+            - versionName: 1.1.1
+              versionCode: 8
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
