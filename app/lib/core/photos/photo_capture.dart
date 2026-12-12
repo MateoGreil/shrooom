@@ -64,25 +64,49 @@ Future<CapturedPhoto?> capturePhoto(
       requestFullMetadata: true,
     );
     if (picked == null) return null;
-    final bytes = await picked.readAsBytes();
-    final extension = p
-        .extension(picked.name)
-        .replaceFirst('.', '')
-        .toLowerCase();
-    final file = await store.saveTemporary(
-      bytes,
-      fileExtension: extension.isEmpty ? 'jpg' : extension,
-    );
-    final exif = await readExifPhotoData(bytes);
-    return CapturedPhoto(
-      file: file,
-      takenAt: exif.takenAt,
-      latitude: exif.latitude,
-      longitude: exif.longitude,
-    );
+    return await importPickedPhoto(picked, store);
   } on PlatformException {
     throw const PhotoCaptureFailure();
   }
+}
+
+Future<List<CapturedPhoto>> capturePhotos(
+  PhotoStore store, {
+  required int limit,
+}) async {
+  try {
+    final picked = await ImagePicker().pickMultiImage(
+      maxWidth: 2048,
+      imageQuality: 85,
+      limit: limit,
+      requestFullMetadata: true,
+    );
+    return [
+      for (final file in picked.take(limit))
+        await importPickedPhoto(file, store),
+    ];
+  } on PlatformException {
+    throw const PhotoCaptureFailure();
+  }
+}
+
+Future<CapturedPhoto> importPickedPhoto(XFile picked, PhotoStore store) async {
+  final bytes = await picked.readAsBytes();
+  final extension = p
+      .extension(picked.name)
+      .replaceFirst('.', '')
+      .toLowerCase();
+  final file = await store.saveTemporary(
+    bytes,
+    fileExtension: extension.isEmpty ? 'jpg' : extension,
+  );
+  final exif = await readExifPhotoData(bytes);
+  return CapturedPhoto(
+    file: file,
+    takenAt: exif.takenAt,
+    latitude: exif.latitude,
+    longitude: exif.longitude,
+  );
 }
 
 class PhotoCaptureFailure implements Exception {

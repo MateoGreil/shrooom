@@ -116,20 +116,32 @@ class RecordController extends Notifier<RecordDraft> {
   @override
   RecordDraft build() => RecordDraft();
 
-  Future<void> addPhotoWithExif(CapturedPhoto photo) async {
-    final fileName = photo.file.uri.pathSegments.last;
-    final bytes = await photo.file.readAsBytes();
-    state = state.copyWith(
-      photos: [
-        ...state.photos,
+  Future<void> addPhotosWithExif(List<CapturedPhoto> photos) async {
+    final draft = state;
+    var pin = draft.pin;
+    var foundAt = draft.foundAt;
+    final imported = <DraftPhotoState>[];
+    for (final photo in photos) {
+      final bytes = await photo.file.readAsBytes();
+      if (pin == null && photo.latitude != null && photo.longitude != null) {
+        pin = LatLng(photo.latitude!, photo.longitude!);
+      }
+      if (foundAt == null && photo.takenAt != null) foundAt = photo.takenAt;
+      imported.add(
         DraftPhotoState(
-          fileName: fileName,
+          fileName: photo.file.uri.pathSegments.last,
           thumbnail: bytes,
           latitude: photo.latitude,
           longitude: photo.longitude,
           takenAt: photo.takenAt,
         ),
-      ],
+      );
+    }
+    if (imported.isEmpty) return;
+    state = draft.copyWith(
+      photos: [...draft.photos, ...imported],
+      pin: pin,
+      foundAt: foundAt,
     );
   }
 

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:geolocator/geolocator.dart';
+import 'package:image_picker_platform_interface/image_picker_platform_interface.dart';
 
 import 'package:shrooom/core/theme/app_theme.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
@@ -12,10 +13,13 @@ import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/geolocation.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/features/catalogue/catalogue_screen.dart';
+import 'package:shrooom/features/record/record_controller.dart';
 import 'package:shrooom/features/record/record_flow_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
+import 'package:shrooom/shared/widgets/photo_tile.dart';
 
 import 'support/catalog_fixtures.dart';
+import 'support/fake_image_picker.dart';
 import 'support/widget_test_support.dart';
 
 class FakeGeolocation implements Geolocation {
@@ -81,6 +85,7 @@ void main() {
 
   late AppDatabase db;
   late Directory tempDir;
+  late FakeImagePicker picker;
   final l10n = lookupAppLocalizations(const Locale('fr'));
   final browser = find.byType(CatalogueBrowser);
   final search = find.descendant(of: browser, matching: find.byType(TextField));
@@ -89,11 +94,23 @@ void main() {
     'Choisir une espèce',
   );
   final continueButton = find.widgetWithText(FilledButton, l10n.actionContinue);
+  final takePhotoButton = find.widgetWithText(
+    FilledButton,
+    l10n.recordTakePhoto,
+  );
+  final galleryButton = find.widgetWithText(
+    OutlinedButton,
+    l10n.recordPickFromGallery,
+  );
+  final gpsParis = File('test/fixtures/gps_paris.jpg').readAsBytesSync();
+  final noGps = File('test/fixtures/no_gps.jpg').readAsBytesSync();
 
   setUp(() {
     db = openTestDatabase();
     tempDir = Directory.systemTemp.createTempSync('shrooom_record_test');
     addTearDown(() => tempDir.deleteSync(recursive: true));
+    picker = FakeImagePicker();
+    ImagePickerPlatform.instance = picker;
   });
 
   Future<void> pumpFlow(
@@ -167,6 +184,97 @@ void main() {
     expect(species, isEmpty);
     expect(finds, isEmpty);
   }
+
+  Future<void> addPhotosFromPicker(
+    WidgetTester tester,
+    Finder button, {
+    required int expectedPhotos,
+  }) async {
+    final container = ProviderScope.containerOf(
+      tester.element(find.byType(RecordFlowScreen)),
+    );
+    await tester.runAsync(() async {
+      await tester.tap(button);
+      for (var i = 0; i < 500; i++) {
+        if (container.read(recordControllerProvider).photos.length >=
+            expectedPhotos) {
+          return;
+        }
+        await Future<void>.delayed(const Duration(milliseconds: 20));
+      }
+      fail('the picked photos were not added within 10s');
+    });
+    await tester.pumpAndSettle();
+  }
+
+  RecordDraft currentDraft(WidgetTester tester) =>
+      ProviderScope.containerOf(tester.element(find.byType(RecordFlowScreen)))
+          .read(recordControllerProvider);
+
+  testWidgets('picking from the gallery adds every selected photo at once', (
+    tester,
+  ) async {
+    picker.gallery.addAll([
+      XFile.fromData(gpsParis, name: 'gps_paris.jpg'),
+      XFile.fromData(noGps, name: 'no_gps_1.jpg'),
+      XFile.fromData(noGps, name: 'no_gps_2.jpg'),
+    ]);
+    await pumpFlow(tester);
+
+    await addPhotosFromPicker(tester, galleryButton, expectedPhotos: 3);
+
+    expect(picker.requestedLimit, 6);
+    expect(find.byType(PhotoTile), findsNWidgets(3));
+    expect(find.byType(PhotoAddTile), findsOneWidget);
+    expect(tester.widget<FilledButton>(takePhotoButton).onPressed, isNotNull);
+    final draft = currentDraft(tester);
+    expect(draft.foundAt, DateTime(2026, 10, 14, 9, 41));
+    expect(draft.pin!.latitude, closeTo(48.856575, 0.0001));
+    expect(draft.pin!.longitude, closeTo(2.352219, 0.0001));
+
+    await goToSpeciesStep(tester);
+    await selectCepe(tester);
+    await goToLocationStep(tester);
+    expect(find.text('48,857° N · 2,352° E'), findsOneWidget);
+
+    await closeTestApp(tester, db);
+  });
+
+  testWidgets('the gallery is limited to the remaining photo slots', (
+    tester,
+  ) async {
+    XFile galleryPhoto(int i) => XFile.fromData(noGps, name: 'photo_$i.jpg');
+    picker.gallery.addAll([galleryPhoto(0), galleryPhoto(1)]);
+    await pumpFlow(tester);
+
+    await addPhotosFromPicker(tester, galleryButton, expectedPhotos: 2);
+    expect(picker.requestedLimit, 6);
+    expect(find.byType(PhotoTile), findsNWidgets(2));
+
+    picker.gallery.addAll([for (var i = 2; i < 6; i++) galleryPhoto(i)]);
+    await addPhotosFromPicker(tester, galleryButton, expectedPhotos: 6);
+
+    expect(picker.requestedLimit, 4);
+    expect(find.byType(PhotoTile), findsNWidgets(6));
+    expect(find.byType(PhotoAddTile), findsNothing);
+    expect(tester.widget<FilledButton>(takePhotoButton).onPressed, isNull);
+    expect(tester.widget<OutlinedButton>(galleryButton).onPressed, isNull);
+
+    await closeTestApp(tester, db);
+  });
+
+  testWidgets('taking a photo adds it alone', (tester) async {
+    picker.camera = XFile.fromData(gpsParis, name: 'camera.jpg');
+    await pumpFlow(tester);
+
+    await addPhotosFromPicker(tester, takePhotoButton, expectedPhotos: 1);
+
+    expect(picker.requestedLimit, isNull);
+    expect(find.byType(PhotoTile), findsOneWidget);
+    expect(find.byType(PhotoAddTile), findsOneWidget);
+
+    await closeTestApp(tester, db);
+  });
 
   testWidgets('records a catalogue species without location', (tester) async {
     await pumpFlow(tester);

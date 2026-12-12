@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart' show ImageSource;
-import 'package:latlong2/latlong.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/photos/photo_capture.dart';
@@ -38,24 +37,28 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
     if (_picking) return;
     setState(() => _picking = true);
     try {
-      final photo = await capturePhoto(ref.read(photoStoreProvider), source);
-      if (photo == null) return;
-      final controller = ref.read(recordControllerProvider.notifier);
-      final draft = ref.read(recordControllerProvider);
-      if (photo.latitude != null &&
-          photo.longitude != null &&
-          draft.pin == null) {
-        controller.setPin(LatLng(photo.latitude!, photo.longitude!));
+      final photos = await _capture(source);
+      if (photos.isNotEmpty) {
+        await ref
+            .read(recordControllerProvider.notifier)
+            .addPhotosWithExif(photos);
       }
-      if (photo.takenAt != null && draft.foundAt == null) {
-        controller.setFoundAt(photo.takenAt!);
-      }
-      await controller.addPhotoWithExif(photo);
     } on PhotoCaptureFailure {
       if (mounted) showPhotoError(context);
     } finally {
       if (mounted) setState(() => _picking = false);
     }
+  }
+
+  Future<List<CapturedPhoto>> _capture(ImageSource source) async {
+    final store = ref.read(photoStoreProvider);
+    if (source == ImageSource.camera) {
+      final photo = await capturePhoto(store, source);
+      return [?photo];
+    }
+    final remaining =
+        maxRecordPhotos - ref.read(recordControllerProvider).photos.length;
+    return capturePhotos(store, limit: remaining);
   }
 
   @override
