@@ -36,6 +36,33 @@ class SpotRepository {
     return _watchTrigger().asyncMap((_) => _loadAll());
   }
 
+  Stream<SpotWithParts?> watchById(String spotId) {
+    return watchAll().map(
+      (spots) => spots.where((spot) => spot.spot.id == spotId).firstOrNull,
+    );
+  }
+
+  Future<void> rename(String spotId, String? name) async {
+    final trimmed = name?.trim();
+    await (_db.update(_db.spotsTable)..where((t) => t.id.equals(spotId))).write(
+      SpotsTableCompanion(
+        name: Value(trimmed?.isEmpty == true ? null : trimmed),
+      ),
+    );
+  }
+
+  /// Supprime le spot : les récoltes liées sont détachées (elles gardent
+  /// leur position et deviennent des pins isolés sur la carte).
+  Future<void> delete(String spotId) async {
+    await _db.transaction(() async {
+      await (_db.update(_db.findsTable)..where((t) => t.spotId.equals(spotId)))
+          .write(const FindsTableCompanion(spotId: Value(null)));
+      await (_db.delete(
+        _db.spotsTable,
+      )..where((t) => t.id.equals(spotId))).go();
+    });
+  }
+
   Stream<void> _watchTrigger() async* {
     yield null;
     yield* _db.tableUpdates(
@@ -272,17 +299,5 @@ class SpotRepository {
         _db.spotPartsTable,
       )..where((t) => t.id.equals(partId))).go();
     }
-  }
-
-  Future<void> delete(String spotId) async {
-    await (_db.update(_db.findsTable)..where((t) => t.spotId.equals(spotId)))
-        .write(const FindsTableCompanion(spotId: Value(null)));
-    await (_db.delete(_db.spotsTable)..where((t) => t.id.equals(spotId))).go();
-  }
-
-  Future<void> rename(String spotId, String? name) async {
-    await (_db.update(_db.spotsTable)..where((t) => t.id.equals(spotId))).write(
-      SpotsTableCompanion(name: Value(name)),
-    );
   }
 }

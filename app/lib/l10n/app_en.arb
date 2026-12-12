@@ -97,5 +97,33 @@
   "speciesNoHarvests": "No harvest of this species yet.",
   "@speciesNoHarvests": {
     "description": "Shown on the species page when the species has no harvest"
+  },
+  "spotPageTitle": "Spot",
+  "@spotPageTitle": {
+    "description": "Spot page"
+  },
+  "spotHarvests": "Harvests",
+  "@spotHarvests": {
+    "description": "Spot page"
+  },
+  "spotNearby": "Nearby spots",
+  "@spotNearby": {
+    "description": "Spot page"
+  },
+  "spotRenameLabel": "Spot name",
+  "@spotRenameLabel": {
+    "description": "Spot page"
+  },
+  "spotEditTitle": "Edit spot",
+  "@spotEditTitle": {
+    "description": "Spot page"
+  },
+  "spotDelete": "Delete spot",
+  "@spotDelete": {
+    "description": "Spot page"
+  },
+  "spotDeleteConfirm": "The spot is removed. Its harvests keep their position and stay in the journal.",
+  "@spotDeleteConfirm": {
+    "description": "Spot page"
   }
 }

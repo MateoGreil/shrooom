@@ -524,6 +524,93 @@ void main() {
     },
   );
 
+  test(
+    'spots : supprimer un spot détache les récoltes et cascade les parties',
+    () async {
+      final db = newDb();
+      final dir = Directory.systemTemp.createTempSync('shrooom_spot_delete');
+      final speciesRepo = SpeciesRepository(db);
+      final spotRepo = SpotRepository(db);
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+
+      final spot = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.4, 2.7), 80),
+      );
+      final area = await spotRepo.upsert(
+        SpotArea(const [
+          GeoPoint(48.4, 2.7),
+          GeoPoint(48.4, 2.701),
+          GeoPoint(48.399, 2.701),
+        ]),
+      );
+      expect(
+        area.spot.id,
+        spot.spot.id,
+        reason: 'les parties se chevauchent : un seul spot',
+      );
+      final find = await findRepo.save(
+        FindDraft(
+          speciesId: girolle.id,
+          spotId: spot.spot.id,
+          latitude: 48.4,
+          longitude: 2.7,
+          quantity: 2,
+          uncertain: false,
+          foundAt: DateTime(2026, 10, 14, 9),
+          photos: const [],
+        ),
+      );
+
+      await spotRepo.delete(spot.spot.id);
+
+      expect(await spotRepo.watchAll().first, isEmpty);
+      final parts = await db.select(db.spotPartsTable).get();
+      final vertices = await db.select(db.spotPartVerticesTable).get();
+      expect(parts, isEmpty, reason: 'les parties sont supprimées en cascade');
+      expect(
+        vertices,
+        isEmpty,
+        reason: 'les sommets sont supprimés en cascade',
+      );
+      final rows = await findRepo.watchAll().first;
+      expect(rows, hasLength(1));
+      expect(rows.first.find.id, find.id);
+      expect(rows.first.find.spotId, isNull, reason: 'la récolte est détachée');
+      expect(
+        rows.first.find.latitude,
+        48.4,
+        reason: 'la position est conservée',
+      );
+      expect(
+        rows.first.find.longitude,
+        2.7,
+        reason: 'la position est conservée',
+      );
+
+      await db.close();
+      dir.deleteSync(recursive: true);
+    },
+  );
+
+  test('spots : renommage normalise le nom (vide → null)', () async {
+    final db = newDb();
+    final spotRepo = SpotRepository(db);
+    final spot = await spotRepo.upsert(
+      const SpotCircle(GeoPoint(48.4, 2.7), 80),
+    );
+
+    await spotRepo.rename(spot.spot.id, '  Zone du vieux chêne  ');
+    var rows = await spotRepo.watchAll().first;
+    expect(rows.single.spot.name, 'Zone du vieux chêne');
+
+    await spotRepo.rename(spot.spot.id, '   ');
+    rows = await spotRepo.watchAll().first;
+    expect(rows.single.spot.name, isNull, reason: 'un nom vide efface le nom');
+
+    await db.close();
+  });
+
   test('distance haversine : ordre de grandeur contrôlé', () {
     final d = distanceMeters(48.40, 2.35, 48.401, 2.351);
     expect(d, greaterThan(70), reason: '~130 m attendu');

@@ -606,6 +606,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No harvest of this species yet.'**
   String get speciesNoHarvests;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'Spot'**
+  String get spotPageTitle;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'Harvests'**
+  String get spotHarvests;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'Nearby spots'**
+  String get spotNearby;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'Spot name'**
+  String get spotRenameLabel;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'Edit spot'**
+  String get spotEditTitle;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'Delete spot'**
+  String get spotDelete;
+
+  /// Spot page
+  ///
+  /// In en, this message translates to:
+  /// **'The spot is removed. Its harvests keep their position and stay in the journal.'**
+  String get spotDeleteConfirm;
 }
 
 class _AppLocalizationsDelegate

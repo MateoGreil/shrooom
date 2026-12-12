@@ -298,4 +298,26 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get speciesNoHarvests => 'Pas encore de récolte de cette espèce.';
+
+  @override
+  String get spotPageTitle => 'Spot';
+
+  @override
+  String get spotHarvests => 'Récoltes';
+
+  @override
+  String get spotNearby => 'Spots proches';
+
+  @override
+  String get spotRenameLabel => 'Nom du spot';
+
+  @override
+  String get spotEditTitle => 'Modifier le spot';
+
+  @override
+  String get spotDelete => 'Supprimer le spot';
+
+  @override
+  String get spotDeleteConfirm =>
+      'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.';
 }

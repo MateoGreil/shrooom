@@ -23,6 +23,8 @@ import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/data/repositories/spot_repository.dart';
 import 'package:shrooom/features/harvest/harvest_screen.dart';
 import 'package:shrooom/features/map/map_screen.dart';
+import 'package:shrooom/features/map/spot_screen.dart';
+import 'package:shrooom/shared/widgets/find_card.dart';
 import 'package:shrooom/features/map/spot_palette.dart';
 import 'package:shrooom/features/record/record_controller.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
@@ -397,54 +399,161 @@ void main() {
     },
   );
 
-  testWidgets('tap sur une zone → fiche récolte, suppression depuis la carte', (
-    tester,
-  ) async {
-    final env = await _seededEnv();
-    await tester.pumpWidget(_mapApp(env));
-    await tester.pumpAndSettle();
+  testWidgets(
+    'page spot : récoltes, spot voisin, suppression détache les récoltes',
+    (tester) async {
+      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final speciesRepo = SpeciesRepository(db);
+      final spotRepo = SpotRepository(db);
+      final findRepo = FindRepository(
+        db,
+        PhotoStore(Directory.systemTemp.createTempSync('shrooom-spot-page')),
+        speciesRepo,
+      );
+      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      final chanterelle = await speciesRepo.getOrCreateByName('Chanterelle');
+      final spotA = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.4, 2.7), 80),
+      );
+      final spotB = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.405, 2.705), 80),
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: girolle.id,
+          spotId: spotA.spot.id,
+          latitude: 48.4,
+          longitude: 2.7,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: girolle.id,
+          spotId: spotA.spot.id,
+          latitude: 48.4,
+          longitude: 2.7,
+          quantity: 3,
+          foundAt: DateTime(2026, 10, 13, 9),
+        ),
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: chanterelle.id,
+          spotId: spotB.spot.id,
+          latitude: 48.405,
+          longitude: 2.705,
+          foundAt: DateTime(2026, 10, 12, 9),
+        ),
+      );
+      final env = (db: db, speciesId: girolle.id);
 
-    await tester.tap(find.text('Girolles'));
-    await tester.pumpAndSettle();
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
 
-    expect(find.byType(HarvestScreen), findsOneWidget);
-    expect(
-      find.text('Girolle'),
-      findsOneWidget,
-      reason: 'la récolte rattachée au spot est ouverte',
-    );
+      await tester.tap(find.text('Girolles'));
+      await tester.pumpAndSettle();
 
-    await tester.tap(find.text('Edit'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.widgetWithText(TextButton, 'Delete harvest'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.widgetWithText(TextButton, 'Delete harvest').last);
-    await tester.pumpAndSettle();
+      expect(find.byType(SpotScreen), findsOneWidget);
+      expect(find.text('Harvests'), findsOneWidget);
+      expect(
+        find.widgetWithText(FindCard, 'Girolle'),
+        findsNWidgets(2),
+        reason: 'les récoltes du spot sont listées',
+      );
+      expect(find.text('Nearby spots'), findsOneWidget);
+      expect(
+        find.widgetWithText(FindCard, 'Chanterelles'),
+        findsOneWidget,
+        reason: 'le spot voisin apparaît avec son espèce dominante',
+      );
+      expect(find.textContaining(RegExp(r'^\d{3} m$')), findsOneWidget);
 
-    expect(find.byType(HarvestScreen), findsNothing);
-    expect(
-      find.text('Girolles'),
-      findsNothing,
-      reason: 'le spot orphelin a disparu de la carte',
-    );
+      await tester.tap(find.text('Edit'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(TextButton, 'Delete spot'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(TextButton, 'Delete spot').last);
+      await tester.pumpAndSettle();
 
-    await _disposeApp(tester, env.db);
-  });
+      expect(find.byType(SpotScreen), findsNothing);
+      expect(
+        find.text('Girolles'),
+        findsNothing,
+        reason: 'le spot supprimé n\'est plus sur la carte',
+      );
+      expect(
+        find.byType(ShroomPin),
+        findsNWidgets(2),
+        reason: 'les récoltes détachées deviennent des pins isolés',
+      );
+      expect(find.text('Chanterelles'), findsOneWidget);
 
-  testWidgets('tap sur une zone de spot ouvre sa page récolte', (tester) async {
+      await _disposeApp(tester, env.db);
+    },
+  );
+
+  testWidgets(
+    'page spot : supprimer la dernière récolte referme la page (spot orphelin)',
+    (tester) async {
+      final env = await _seededEnv();
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Girolles'));
+      await tester.pumpAndSettle();
+      expect(find.byType(SpotScreen), findsOneWidget);
+
+      await tester.tap(find.widgetWithText(FindCard, 'Girolle'));
+      await tester.pumpAndSettle();
+      expect(find.byType(HarvestScreen), findsOneWidget);
+
+      await tester.tap(find.text('Edit'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(TextButton, 'Delete harvest'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(TextButton, 'Delete harvest').last);
+      await tester.pumpAndSettle();
+
+      expect(
+        find.byType(HarvestScreen),
+        findsNothing,
+        reason: 'la fiche récolte est fermée après la suppression',
+      );
+      expect(
+        find.byType(SpotScreen),
+        findsNothing,
+        reason: 'le spot orphelin disparaît et sa page se referme',
+      );
+      expect(
+        find.text('Girolles'),
+        findsNothing,
+        reason: 'plus de libellé sur la carte',
+      );
+      expect(
+        find.byType(ShroomPin),
+        findsOneWidget,
+        reason:
+            'il ne reste que le pin isolé existant : la récolte est supprimée',
+      );
+
+      await _disposeApp(tester, env.db);
+    },
+  );
+
+  testWidgets('tap sur un pin isolé ouvre sa page récolte', (tester) async {
     final env = await _seededEnv();
     await tester.pumpWidget(_mapApp(env));
     await tester.pumpAndSettle();
 
     final camera = MapCamera.of(tester.element(find.byType(TileLayer)));
-    final insideZone = camera.latLngToScreenOffset(
-      const LatLng(48.4068, 2.701),
-    );
-    await tester.tapAt(insideZone);
+    final pinPx = camera.latLngToScreenOffset(const LatLng(48.408, 2.706));
+    await tester.tapAt(pinPx);
     await tester.pump(const Duration(milliseconds: 400));
     await tester.pumpAndSettle();
 
     expect(find.byType(HarvestScreen), findsOneWidget);
+    expect(find.textContaining('13 October'), findsOneWidget);
 
     await _disposeApp(tester, env.db);
   });

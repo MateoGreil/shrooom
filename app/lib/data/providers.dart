@@ -41,6 +41,14 @@ final findRepositoryProvider = Provider<FindRepository>(
   ),
 );
 
-final speciesProvider = StreamProvider.autoDispose<List<SpeciesEntry>>(
+final speciesProvider = StreamProvider<List<SpeciesEntry>>(
   (ref) => ref.watch(speciesRepositoryProvider).watchAll(),
+);
+
+final spotsProvider = StreamProvider<List<SpotWithParts>>(
+  (ref) => ref.watch(spotRepositoryProvider).watchAll(),
+);
+
+final findsProvider = StreamProvider<List<FindWithDetails>>(
+  (ref) => ref.watch(findRepositoryProvider).watchAll(),
 );
