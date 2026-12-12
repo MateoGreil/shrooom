@@ -25,12 +25,14 @@ class SpotShape {
     this.color = AppColors.forest,
     this.label,
     this.spotId,
+    this.labelAnchor,
   });
 
   final SpotGeometry geometry;
   final Color color;
   final String? label;
   final String? spotId;
+  final GeoPoint? labelAnchor;
 }
 
 /// Carte de base de l'app : tuiles OSM chargées à la demande, marqueurs,
@@ -176,7 +178,9 @@ class _ShroomMapState extends State<ShroomMap> {
               for (final shape in widget.spotShapes)
                 if (shape.label != null)
                   Marker(
-                    point: _labelAnchor(shape.geometry),
+                    point: shape.labelAnchor != null
+                        ? toLatLng(shape.labelAnchor!)
+                        : _labelAnchor(shape.geometry),
                     width: 240,
                     height: 32,
                     alignment: Alignment.center,

@@ -3,6 +3,7 @@ import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/db/database.dart';
@@ -236,12 +237,16 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           ? AppColors.muted
           : SpotPalette.colorFor(speciesId, species);
       final label = speciesEntry?.label ?? spot.spot.name;
+      final labelAnchor = boundingBoxCenter(
+        spot.parts.map((part) => part.geometry).toList(),
+      );
       for (var i = 0; i < spot.parts.length; i++) {
         shapes.add(
           SpotShape(
             geometry: spot.parts[i].geometry,
             color: color,
             label: i == 0 ? label : null,
+            labelAnchor: labelAnchor,
             spotId: spot.spot.id,
           ),
         );

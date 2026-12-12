@@ -492,6 +492,38 @@ void main() {
     dir.deleteSync(recursive: true);
   });
 
+  test(
+    'centre du libellé : boîte englobante de toutes les parties du spot',
+    () {
+      const metersPerDegree = 111320;
+      final lat = 37.42243458;
+      final lng = -122.08671384;
+      final circle = SpotCircle(GeoPoint(lat, lng), 176.46);
+      final area = SpotArea([
+        GeoPoint(lat + 215 / metersPerDegree, lng + 0.0022),
+        GeoPoint(lat + 60 / metersPerDegree, lng + 0.0035),
+        GeoPoint(lat - 183 / metersPerDegree, lng + 0.0002),
+        GeoPoint(lat + 220 / metersPerDegree, lng + 0.0002),
+      ]);
+
+      final center = boundingBoxCenter([circle, area]);
+      final circleOnly = boundingBoxCenter([circle]);
+
+      expect(center.latitude, greaterThan(lat - 183 / metersPerDegree));
+      expect(center.latitude, lessThan(lat + 220 / metersPerDegree));
+      expect(center.longitude, greaterThan(lng));
+      expect(center.longitude, lessThan(lng + 0.0035));
+      expect(
+        center.longitude - circleOnly.longitude,
+        greaterThan(0.0005),
+        reason: 'le libellé se décale vers la zone, il n\'est pas au centre du cercle',
+      );
+      final reversed = boundingBoxCenter([area, circle]);
+      expect(reversed.latitude, center.latitude);
+      expect(reversed.longitude, center.longitude);
+    },
+  );
+
   test('distance haversine : ordre de grandeur contrôlé', () {
     final d = distanceMeters(48.40, 2.35, 48.401, 2.351);
     expect(d, greaterThan(70), reason: '~130 m attendu');

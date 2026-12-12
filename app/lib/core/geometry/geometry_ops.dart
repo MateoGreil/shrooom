@@ -224,3 +224,34 @@ GeoPoint? geometryCenter(SpotGeometry? geometry) {
     SpotArea(:final points) => centroidOf(points),
   };
 }
+
+const _metersPerDegreeLatitude = 111320;
+
+GeoPoint boundingBoxCenter(List<SpotGeometry> geometries) {
+  var minLat = double.infinity;
+  var maxLat = double.negativeInfinity;
+  var minLng = double.infinity;
+  var maxLng = double.negativeInfinity;
+  void extend(double lat, double lng, double radiusMeters) {
+    minLat = math.min(minLat, lat - radiusMeters / _metersPerDegreeLatitude);
+    maxLat = math.max(maxLat, lat + radiusMeters / _metersPerDegreeLatitude);
+    final metersPerDegreeLongitude =
+        _metersPerDegreeLatitude * math.cos(lat * math.pi / 180);
+    minLng = math.min(minLng, lng - radiusMeters / metersPerDegreeLongitude);
+    maxLng = math.max(maxLng, lng + radiusMeters / metersPerDegreeLongitude);
+  }
+
+  for (final geometry in geometries) {
+    switch (geometry) {
+      case SpotPoint(:final center):
+        extend(center.latitude, center.longitude, 0);
+      case SpotCircle(:final center, :final radiusMeters):
+        extend(center.latitude, center.longitude, radiusMeters);
+      case SpotArea(:final points):
+        for (final vertex in points) {
+          extend(vertex.latitude, vertex.longitude, 0);
+        }
+    }
+  }
+  return GeoPoint((minLat + maxLat) / 2, (minLng + maxLng) / 2);
+}

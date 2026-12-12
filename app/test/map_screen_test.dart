@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_map/flutter_map.dart' show MarkerLayer;
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -327,6 +328,67 @@ void main() {
         find.text('Cèpes'),
         findsOneWidget,
         reason: 'le spot contient la girolle filtrée : il doit rester affiché (label = espèce dominante)',
+      );
+
+      await _disposeApp(tester, env.db);
+    },
+  );
+
+  testWidgets(
+    'libellé de spot : centré sur toutes les formes, pas sur la première',
+    (tester) async {
+      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final speciesRepo = SpeciesRepository(db);
+      final spotRepo = SpotRepository(db);
+      final findRepo = FindRepository(
+        db,
+        PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-label')),
+        speciesRepo,
+      );
+      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      const center = GeoPoint(48.4, 2.7);
+      final circle = await spotRepo.upsert(SpotCircle(center, 80));
+      await spotRepo.upsert(
+        SpotArea(const [
+          GeoPoint(48.4005, 2.701),
+          GeoPoint(48.4005, 2.703),
+          GeoPoint(48.3995, 2.703),
+          GeoPoint(48.3995, 2.701),
+        ]),
+      );
+      expect(
+        (await spotRepo.watchAll().first).single.spot.id,
+        circle.spot.id,
+        reason: 'les deux parties se chevauchent : un seul spot',
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: girolle.id,
+          spotId: circle.spot.id,
+          latitude: 48.4,
+          longitude: 2.7,
+          foundAt: DateTime(2026, 10, 14),
+        ),
+      );
+      final env = (db: db, speciesId: girolle.id);
+
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
+      final labelMarkers = [
+        for (final layer in layers)
+          for (final marker in layer.markers)
+            if (marker.width == 240) marker,
+      ];
+      expect(labelMarkers, hasLength(1));
+      final point = labelMarkers.single.point;
+      expect(point.latitude, greaterThan(48.3995));
+      expect(point.longitude, closeTo(2.7010, 0.0001));
+      expect(
+        point.longitude - 2.7,
+        greaterThan(0.0005),
+        reason: 'le libellé est décalé vers la zone, pas au centre du cercle',
       );
 
       await _disposeApp(tester, env.db);
