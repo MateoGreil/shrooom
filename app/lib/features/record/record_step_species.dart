@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:intl/intl.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/flow_footer.dart';
 import '../../shared/widgets/quantity_stepper.dart';
 import '../../shared/widgets/search_field.dart';
@@ -268,7 +268,6 @@ class _DateCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
     return InkWell(
       onTap: onTap,
       borderRadius: BorderRadius.circular(16),
@@ -292,7 +291,7 @@ class _DateCard extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             Text(
-              DateFormat('EEE d MMMM · HH:mm', l10n.localeName).format(value),
+              shortDateTime(context, value),
               style: const TextStyle(
                 fontSize: 15,
                 fontWeight: FontWeight.w700,

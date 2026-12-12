@@ -3,10 +3,6 @@ import 'dart:math' as math;
 import '../utils/geo_utils.dart';
 import 'spot_geometry.dart';
 
-/// Opérations géométriques sur les formes de spots (point, cercle, zone).
-/// Les zones sont des polygones fermés implicitement (dernier sommet relié
-/// au premier).
-
 bool geometryContains(SpotGeometry geometry, GeoPoint p) {
   switch (geometry) {
     case SpotPoint(:final center):
@@ -71,8 +67,6 @@ bool _overlap(SpotGeometry a, SpotGeometry b) {
   }
 }
 
-/// `cover` recouvre-t-il `covered` entièrement ? (simplification : toute
-/// partie recouverte par une autre est supprimée)
 bool geometryCovers(SpotGeometry cover, SpotGeometry covered) {
   switch (covered) {
     case SpotPoint(:final center):
@@ -181,8 +175,6 @@ bool segmentsIntersect(GeoPoint a1, GeoPoint a2, GeoPoint b1, GeoPoint b2) {
 }
 
 double distancePointToSegment(GeoPoint p, GeoPoint a, GeoPoint b) {
-  // Projection sur un plan local équirectangulaire — précision largement
-  // suffisante aux échelles d'un spot (quelques centaines de mètres).
   final latRad = p.latitude * math.pi / 180;
   final xScale = 111320 * math.cos(latRad);
   const yScale = 110540.0;

@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:intl/intl.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
@@ -8,6 +7,7 @@ import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
@@ -153,7 +153,7 @@ class SpeciesScreen extends ConsumerWidget {
           ),
           TextButton(
             onPressed: () => Navigator.pop(dialogContext, controller.text),
-            child: Text(l10n.harvestSave),
+            child: Text(l10n.actionSave),
           ),
         ],
       ),
@@ -242,7 +242,7 @@ class SpeciesScreen extends ConsumerWidget {
                 const Spacer(),
                 TextButton(
                   onPressed: () => _openRenameDialog(context, ref),
-                  child: Text(l10n.harvestEdit),
+                  child: Text(l10n.actionEdit),
                 ),
               ],
             ),
@@ -286,10 +286,7 @@ class SpeciesScreen extends ConsumerWidget {
             for (var i = 0; i < days.length; i++) ...[
               SizedBox(height: i == 0 ? 15 : 14),
               FindSectionTitle(
-                label: DateFormat(
-                  'd MMMM',
-                  l10n.localeName,
-                ).format(days[i].day),
+                label: harvestDay(context, days[i].day),
                 count: days[i].total,
               ),
               const SizedBox(height: 9),

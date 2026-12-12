@@ -14,6 +14,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/quantity_stepper.dart';
@@ -64,7 +65,7 @@ class HarvestScreen extends ConsumerWidget {
                 const Spacer(),
                 TextButton(
                   onPressed: () => _openEditSheet(context, ref, entry),
-                  child: Text(l10n.harvestEdit),
+                  child: Text(l10n.actionEdit),
                 ),
               ],
             ),
@@ -90,10 +91,7 @@ class HarvestScreen extends ConsumerWidget {
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Text(
-                  DateFormat(
-                    'EEEE d MMMM · HH:mm',
-                    l10n.localeName,
-                  ).format(entry.find.foundAt),
+                  harvestDateTime(context, entry.find.foundAt),
                   style: const TextStyle(
                     fontSize: 14,
                     fontWeight: FontWeight.w600,
@@ -292,6 +290,7 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
             child: Text(l10n.actionCancel),
           ),
           TextButton(
+            style: TextButton.styleFrom(foregroundColor: AppColors.terraInk),
             onPressed: () => Navigator.pop(dialogContext, true),
             child: Text(l10n.harvestDelete),
           ),
@@ -364,10 +363,7 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
                   children: [
                     Expanded(
                       child: Text(
-                        DateFormat(
-                          'EEE d MMMM · HH:mm',
-                          l10n.localeName,
-                        ).format(_foundAt.value),
+                        shortDateTime(context, _foundAt.value),
                         style: const TextStyle(
                           fontSize: 15,
                           fontWeight: FontWeight.w700,
@@ -402,7 +398,7 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
               children: [
                 Expanded(
                   child: PrimaryButton(
-                    label: l10n.harvestSave,
+                    label: l10n.actionSave,
                     onPressed: _save,
                   ),
                 ),
@@ -613,7 +609,7 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
           onCancel: () => Navigator.of(context).maybePop(),
           onSaved: () => Navigator.of(context).maybePop(),
           onConfirm: _confirm,
-          saveLabel: l10n.harvestSave,
+          saveLabel: l10n.actionSave,
           initialPin: widget.initial,
         ),
       ),

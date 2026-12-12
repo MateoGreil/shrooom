@@ -45,7 +45,7 @@ class SpeciesRepository {
 
   Future<SpeciesEntry> getOrCreateByName(String name) async {
     final trimmed = name.trim();
-    assert(trimmed.isNotEmpty, 'Le nom d\'espèce ne peut pas être vide');
+    assert(trimmed.isNotEmpty, 'Species name cannot be empty');
     final key = _keyFor(trimmed);
 
     final existing =
@@ -66,7 +66,7 @@ class SpeciesRepository {
 
   Future<String> rename(String speciesId, String newName) async {
     final trimmed = newName.trim();
-    assert(trimmed.isNotEmpty, 'Le nom d\'espèce ne peut pas être vide');
+    assert(trimmed.isNotEmpty, 'Species name cannot be empty');
     final key = _keyFor(trimmed);
 
     final current = await (_db.select(

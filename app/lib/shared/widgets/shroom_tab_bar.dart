@@ -27,10 +27,6 @@ List<_TabSpec> _tabs(AppLocalizations l10n) => [
   _TabSpec('map', l10n.tabMap),
 ];
 
-/// Barre d'onglets basse de la planche : surface pleine largeur,
-/// filet supérieur, icône + libellé, sélection verte.
-/// Se place en `bottomNavigationBar` (ancrée) ou dans une Stack
-/// en bas de l'écran (variante flottante de la carte).
 class ShroomTabBar extends ConsumerWidget {
   const ShroomTabBar({super.key, this.onTabTap});
 

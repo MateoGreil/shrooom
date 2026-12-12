@@ -19,7 +19,6 @@ class DraggableHandle {
   final ValueChanged<LatLng> onMoved;
 }
 
-/// Élément de spot dessiné sur la carte (zone, cercle ou point isolé).
 class SpotShape {
   const SpotShape({
     required this.geometry,
@@ -38,11 +37,6 @@ class SpotShape {
   final VoidCallback? onTap;
 }
 
-/// Carte de base de l'app : tuiles OSM chargées à la demande, marqueurs,
-/// formes de spots, poignées déplaçables (pin, poignée de rayon, sommets).
-///
-/// Le drag des poignées désactive le pan de la carte pendant le geste :
-/// `onPointerDown`/`onPointerUp` basculent `InteractiveFlag.drag`.
 class ShroomMap extends StatefulWidget {
   const ShroomMap({
     super.key,
@@ -363,7 +357,6 @@ class _UserDot extends StatelessWidget {
   }
 }
 
-/// Poignée déplaçable : cercle surface, contour forest épais.
 class _HandleDot extends StatelessWidget {
   const _HandleDot();
 
@@ -383,7 +376,6 @@ class _HandleDot extends StatelessWidget {
   }
 }
 
-/// Pin de localisation : goutte forest, contour surface, ombre au sol.
 class ShroomPin extends StatelessWidget {
   const ShroomPin({super.key, this.color = AppColors.forest, this.size = 40});
 
@@ -409,8 +401,7 @@ class _PinPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final w = size.width;
     final h = size.height;
-    final shadow = Paint()
-      ..color = const Color(0xFF252E20).withValues(alpha: 0.16);
+    final shadow = Paint()..color = AppColors.ink.withValues(alpha: 0.16);
     canvas.drawOval(
       Rect.fromCenter(center: Offset(w / 2, h - 3), width: w * 0.5, height: 6),
       shadow,
@@ -571,12 +562,12 @@ class SpotShapesPainter extends CustomPainter {
         .map((path) => path.getBounds())
         .reduce((a, b) => a.expandToInclude(b))
         .inflate(_borderWidth);
-    final white = Paint()..color = const Color(0xFFFFFFFF);
+    final white = Paint()..color = AppColors.surface;
     final stroke = Paint()
       ..style = PaintingStyle.stroke
       ..strokeWidth = _borderWidth * 2
       ..strokeJoin = StrokeJoin.round
-      ..color = const Color(0xFFFFFFFF);
+      ..color = AppColors.surface;
     final erase = Paint()..blendMode = BlendMode.dstOut;
     final tint = Paint()..blendMode = BlendMode.srcIn;
 

@@ -30,8 +30,6 @@ class DraftPhotoState {
 
 enum RecordStep { photo, species, location }
 
-/// Brouillon d'une trouvaille pendant le parcours d'enregistrement.
-/// Les photos sont stockées en zone temporaire et promues au save.
 class RecordDraft {
   RecordDraft({
     this.photos = const [],
@@ -261,8 +259,6 @@ class RecordController extends Notifier<RecordDraft> {
     ref.invalidateSelf();
   }
 
-  /// Enregistre la trouvaille : crée/fusionne le spot si un lieu est fourni,
-  /// sauvegarde la trouvaille rattachée, nettoie le brouillon.
   Future<void> save() async {
     final draft = state;
     if (!draft.hasSpecies) throw StateError('Cannot save without a species');

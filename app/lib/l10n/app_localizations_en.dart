@@ -242,13 +242,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get mapFilterAll => 'All';
 
   @override
-  String get harvestEdit => 'Edit';
+  String get actionEdit => 'Edit';
 
   @override
   String get harvestEditTitle => 'Edit harvest';
 
   @override
-  String get harvestSave => 'Save';
+  String get actionSave => 'Save';
 
   @override
   String get harvestDelete => 'Delete harvest';
@@ -274,15 +274,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get speciesEditTitle => 'Edit species';
-
-  @override
-  String get semanticsEditHarvest => 'Edit this harvest';
-
-  @override
-  String get semanticsEditSpecies => 'Edit this species';
-
-  @override
-  String get semanticsOpenHarvest => 'Open this harvest';
 
   @override
   String get harvestEditPosition => 'Edit position';
@@ -393,4 +384,8 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mapSearchNoResult => 'No matching species';
+
+  @override
+  String get journalEmpty =>
+      'No harvest yet. Record your first find from the home screen!';
 }

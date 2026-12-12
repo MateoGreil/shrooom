@@ -53,6 +53,29 @@ Future<void> drainAndClose(WidgetTester tester, AppDatabase db) async {
 }
 
 void main() {
+  testWidgets('journal vide : message d\'état au lieu d\'un écran blanc', (
+    tester,
+  ) async {
+    final db = newTestDb();
+    final tmpDir = Directory.systemTemp.createTempSync('shrooom-journal-empty');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          photoStoreDirProvider.overrideWithValue(tmpDir),
+        ],
+        child: const _LocalizedApp(home: FindsScreen()),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(
+      find.text('No harvest yet. Record your first find from the home screen!'),
+      findsOneWidget,
+    );
+    await drainAndClose(tester, db);
+  });
+
   testWidgets('page espèce : le titre suit le renommage sans quitter la page', (
     tester,
   ) async {

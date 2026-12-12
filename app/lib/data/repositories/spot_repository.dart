@@ -19,14 +19,6 @@ class SpotWithParts {
   final List<SpotPart> parts;
 }
 
-/// Spots = une ou plusieurs parties (point, cercle, zone).
-///
-/// À la sauvegarde d'une géométrie ([upsert]) :
-/// - si elle chevauche un spot existant, elle fusionne dedans (nouvelle
-///   partie) — si elle chevauche plusieurs spots, ils fusionnent en un seul ;
-/// - sinon un nouveau spot est créé ;
-/// - puis les parties intégralement recouvertes par une autre sont
-///   supprimées (simplification, ex. cercle ⊂ zone).
 class SpotRepository {
   SpotRepository(this._db);
 
@@ -51,8 +43,6 @@ class SpotRepository {
     );
   }
 
-  /// Supprime le spot : les récoltes liées sont détachées (elles gardent
-  /// leur position et deviennent des pins isolés sur la carte).
   Future<void> delete(String spotId) async {
     await _db.transaction(() async {
       await (_db.update(_db.findsTable)..where((t) => t.spotId.equals(spotId)))
@@ -100,19 +90,15 @@ class SpotRepository {
           spot: spot,
           parts: [
             for (final part in partsBySpot[spot.id] ?? const [])
-              SpotPart(
-                entry: part,
-                geometry: _geometryOf(
-                  part,
-                  verticesByPart[part.id] ?? const [],
-                ),
-              ),
+              if (_geometryOf(part, verticesByPart[part.id] ?? const [])
+                  case final geometry?)
+                SpotPart(entry: part, geometry: geometry),
           ],
         ),
     ].where((s) => s.parts.isNotEmpty).toList();
   }
 
-  static SpotGeometry _geometryOf(
+  static SpotGeometry? _geometryOf(
     SpotPartEntry entry,
     List<SpotPartVertexEntry> vertices,
   ) {
@@ -131,11 +117,10 @@ class SpotRepository {
           vertices.map((v) => GeoPoint(v.latitude, v.longitude)).toList(),
         );
       default:
-        throw StateError('Type de partie inconnu : ${entry.kind}');
+        return null;
     }
   }
 
-  /// Le spot qui contient ce point (pour rattacher une trouvaille), sinon null.
   Future<SpotWithParts?> spotContainingPoint(
     double latitude,
     double longitude,
@@ -149,8 +134,6 @@ class SpotRepository {
     return null;
   }
 
-  /// Sauvegarde une géométrie de spot : fusionne dans un spot chevauché
-  /// (ou en crée un nouveau), puis simplifie les parties.
   Future<SpotWithParts> upsert(SpotGeometry geometry, {String? name}) {
     return _db.transaction(() async {
       final all = await _loadAll();
@@ -265,12 +248,12 @@ class SpotRepository {
     }
   }
 
-  /// Supprime toute partie intégralement recouverte par une autre.
   Future<void> _simplify(String spotId) async {
     final parts = await (_db.select(
       _db.spotPartsTable,
     )..where((t) => t.spotId.equals(spotId))).get();
     final geometries = <String, SpotGeometry>{};
+    final toDelete = <String>{};
     final withVertices = <String, List<SpotPartVertexEntry>>{};
     for (final part in parts) {
       final vertices =
@@ -279,10 +262,11 @@ class SpotRepository {
                 ..orderBy([(t) => OrderingTerm(expression: t.position)]))
               .get();
       withVertices[part.id] = vertices;
-      geometries[part.id] = _geometryOf(part, vertices);
+      final geometry = _geometryOf(part, vertices);
+      if (geometry == null) toDelete.add(part.id);
+      if (geometry != null) geometries[part.id] = geometry;
     }
 
-    final toDelete = <String>{};
     for (final candidate in parts) {
       if (toDelete.contains(candidate.id)) continue;
       final covered = parts.any(

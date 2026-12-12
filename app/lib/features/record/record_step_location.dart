@@ -168,6 +168,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
             child: Text(l10n.actionCancel),
           ),
           TextButton(
+            style: TextButton.styleFrom(foregroundColor: AppColors.terraInk),
             onPressed: () => Navigator.pop(dialogContext, true),
             child: Text(l10n.editRemoveLocation),
           ),

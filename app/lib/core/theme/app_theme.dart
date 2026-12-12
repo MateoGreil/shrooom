@@ -23,7 +23,7 @@ abstract final class AppTheme {
       outline: AppColors.lineStrong,
       outlineVariant: AppColors.line,
       error: AppColors.deadlyBg,
-      onError: Colors.white,
+      onError: AppColors.surface,
       scrim: AppColors.forestDeep,
     );
 
@@ -117,7 +117,7 @@ abstract final class AppTheme {
       textTheme: textTheme,
       splashFactory: InkSparkle.splashFactory,
       appBarTheme: const AppBarTheme(
-        backgroundColor: Colors.transparent,
+        backgroundColor: AppColors.clear,
         foregroundColor: AppColors.ink,
         elevation: 0,
         scrolledUnderElevation: 0,
@@ -125,7 +125,7 @@ abstract final class AppTheme {
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor: AppColors.surface,
-        surfaceTintColor: Colors.transparent,
+        surfaceTintColor: AppColors.clear,
         indicatorColor: AppColors.forestTint,
         height: 74,
         labelBehavior: NavigationDestinationLabelBehavior.alwaysShow,
@@ -182,7 +182,7 @@ abstract final class AppTheme {
       ),
       cardTheme: CardThemeData(
         color: AppColors.surface,
-        surfaceTintColor: Colors.transparent,
+        surfaceTintColor: AppColors.clear,
         elevation: 0,
         margin: EdgeInsets.zero,
         shape: RoundedRectangleBorder(
@@ -234,7 +234,7 @@ abstract final class AppTheme {
               : AppColors.lineStrong,
         ),
         thumbColor: const WidgetStatePropertyAll(AppColors.surface),
-        trackOutlineColor: const WidgetStatePropertyAll(Colors.transparent),
+        trackOutlineColor: const WidgetStatePropertyAll(AppColors.clear),
       ),
       snackBarTheme: SnackBarThemeData(
         backgroundColor: AppColors.forestDeep,
@@ -250,7 +250,7 @@ abstract final class AppTheme {
       ),
       bottomSheetTheme: const BottomSheetThemeData(
         backgroundColor: AppColors.surface,
-        surfaceTintColor: Colors.transparent,
+        surfaceTintColor: AppColors.clear,
         showDragHandle: true,
         dragHandleColor: AppColors.lineStrong,
         shape: RoundedRectangleBorder(

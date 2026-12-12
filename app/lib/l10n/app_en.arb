@@ -66,9 +66,9 @@
   "mapRemoveFilter": "Remove filter",
   "mapFilterBySpecies": "Filter by species",
   "mapFilterAll": "All",
-  "harvestEdit": "Edit",
+  "actionEdit": "Edit",
   "harvestEditTitle": "Edit harvest",
-  "harvestSave": "Save",
+  "actionSave": "Save",
   "harvestDelete": "Delete harvest",
   "harvestDeleteConfirm": "Delete this harvest? This cannot be undone.",
   "harvestQuantity": "Quantity",
@@ -77,9 +77,6 @@
   "harvestNoLocation": "No location",
   "harvestAddPhoto": "Add a photo",
   "speciesEditTitle": "Edit species",
-  "semanticsEditHarvest": "Edit this harvest",
-  "semanticsEditSpecies": "Edit this species",
-  "semanticsOpenHarvest": "Open this harvest",
   "harvestEditPosition": "Edit position",
   "harvestQuantityValue": "×{quantity}",
   "@harvestQuantityValue": {
@@ -213,5 +210,9 @@
   "mapSearchNoResult": "No matching species",
   "@mapSearchNoResult": {
     "description": "Map species search"
+  },
+  "journalEmpty": "No harvest yet. Record your first find from the home screen!",
+  "@journalEmpty": {
+    "description": "Journal empty state"
   }
 }

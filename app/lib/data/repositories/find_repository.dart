@@ -322,7 +322,6 @@ class FindRepository {
     );
   }
 
-  /// Ajoute une photo à une trouvaille existante (bouton appareil photo de l'accueil).
   Future<void> addPhoto(String findId, DraftPhoto photo) async {
     await _db
         .into(_db.findPhotosTable)

@@ -30,11 +30,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  material_ui: ^1.1.0
 
   # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.8
   flutter_riverpod: ^3.5.0
   drift: ^2.36.0
   sqlite3_flutter_libs: ^0.6.0+eol
@@ -42,7 +39,6 @@ dependencies:
   path: ^1.9.1
   flutter_map: ^8.4.0
   latlong2: ^0.10.1
-  flutter_map_marker_popup: ^8.1.2
   geolocator: ^14.2.0
   image_picker: ^1.2.4
   exif: ^3.3.0

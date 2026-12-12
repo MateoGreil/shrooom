@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:intl/intl.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
@@ -96,6 +96,7 @@ class FindsScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
     final finds =
         ref.watch(allFindsProvider).value ?? const <FindWithDetails>[];
     final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
@@ -114,7 +115,20 @@ class FindsScreen extends ConsumerWidget {
                   ref.read(findsListModeProvider.notifier).select(next),
             ),
             Expanded(
-              child: mode == 0
+              child: species.isEmpty && finds.isEmpty
+                  ? Padding(
+                      padding: const EdgeInsets.fromLTRB(16, 40, 16, 24),
+                      child: Text(
+                        l10n.journalEmpty,
+                        textAlign: TextAlign.center,
+                        style: const TextStyle(
+                          fontSize: 15,
+                          color: AppColors.muted,
+                          height: 1.5,
+                        ),
+                      ),
+                    )
+                  : mode == 0
                   ? _SpeciesListView(rows: rows)
                   : _DateListView(sections: _groupedByDay(finds)),
             ),
@@ -233,7 +247,7 @@ class _Segment extends StatelessWidget {
         child: Container(
           padding: const EdgeInsets.symmetric(vertical: 8),
           decoration: BoxDecoration(
-            color: active ? AppColors.surface : Colors.transparent,
+            color: active ? AppColors.surface : AppColors.clear,
             borderRadius: BorderRadius.circular(10),
             boxShadow: active ? AppColors.segmentShadow : null,
           ),
@@ -284,17 +298,13 @@ class _DateListView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 2, 16, 24),
       children: [
         for (var i = 0; i < sections.length; i++) ...[
           if (i > 0) const SizedBox(height: 14),
           FindSectionTitle(
-            label: DateFormat(
-              'd MMMM',
-              l10n.localeName,
-            ).format(sections[i].day),
+            label: harvestDay(context, sections[i].day),
             count: sections[i].total,
           ),
           const SizedBox(height: 9),

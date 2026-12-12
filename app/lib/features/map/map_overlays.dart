@@ -225,7 +225,7 @@ class MapFilterButton extends StatelessWidget {
           boxShadow: AppColors.liftShadow,
         ),
         child: Material(
-          color: Colors.transparent,
+          color: AppColors.clear,
           borderRadius: BorderRadius.circular(AppRadius.md),
           child: InkWell(
             onTap: onTap,
@@ -335,7 +335,7 @@ class MapFab extends StatelessWidget {
           boxShadow: AppColors.liftShadow,
         ),
         child: Material(
-          color: Colors.transparent,
+          color: AppColors.clear,
           shape: const CircleBorder(),
           child: InkWell(
             onTap: onTap,

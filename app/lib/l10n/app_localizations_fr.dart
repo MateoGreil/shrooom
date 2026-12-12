@@ -78,7 +78,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get homeEmptyToday =>
-      'Aucune récolte aujourd’hui — partez vous promener !';
+      'Aucune récolte aujourd’hui — partez vous promener !';
 
   @override
   String get findsTitle => 'Mes champignons';
@@ -90,7 +90,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get findsByDate => 'Récoltes';
 
   @override
-  String get findsUncertainChip => 'Peut-être ?';
+  String get findsUncertainChip => 'Peut-être ?';
 
   @override
   String get speciesSeeAllFinds => 'Voir toutes les récoltes';
@@ -109,7 +109,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get recordStep1Subtitle =>
-      'Optionnelles — prenez-en autant que vous voulez : un par champignon, ou plusieurs angles.';
+      'Optionnelles — prenez-en autant que vous voulez : une par champignon, ou plusieurs angles.';
 
   @override
   String get recordTakePhoto => 'Prendre une photo';
@@ -118,7 +118,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get recordPickFromGallery => 'Choisir dans la galerie';
 
   @override
-  String get recordStep2Title => 'Quelle espèce avez-vous trouvée ?';
+  String get recordStep2Title => 'Quelle espèce avez-vous trouvée ?';
 
   @override
   String get recordStep2Subtitle =>
@@ -132,25 +132,25 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String recordCreateSpecies(Object name) {
-    return 'Créer « $name »';
+    return 'Créer « $name »';
   }
 
   @override
-  String get recordNotSure => 'Je ne suis pas sûr';
+  String get recordNotSure => 'Identification à vérifier';
 
   @override
   String get recordNotSureHelp =>
-      'Le champignon sera marqué « à vérifier » dans votre journal.';
+      'Le champignon sera marqué « à vérifier » dans votre journal.';
 
   @override
-  String get recordQuantity => 'Combien de champignons ?';
+  String get recordQuantity => 'Combien de champignons ?';
 
   @override
-  String get recordStep3Title => 'Où l\'avez-vous trouvée ?';
+  String get recordStep3Title => 'Où l\'avez-vous trouvée ?';
 
   @override
   String get recordStep3PinSubtitle =>
-      'Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.';
+      'Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.';
 
   @override
   String get recordStep3CircleSubtitle =>
@@ -174,7 +174,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get recordNoLocationNote =>
-      'Sans lieu, le champignon sera enregistré dans votre journal, mais n\'apparaîtra pas sur la carte.';
+      'Sans lieu, le champignon sera enregistré dans votre journal, mais n’apparaîtra pas sur la carte.';
 
   @override
   String get recordSave => 'Enregistrer le champignon';
@@ -243,20 +243,20 @@ class AppLocalizationsFr extends AppLocalizations {
   String get mapFilterAll => 'Toutes';
 
   @override
-  String get harvestEdit => 'Modifier';
+  String get actionEdit => 'Modifier';
 
   @override
   String get harvestEditTitle => 'Modifier la récolte';
 
   @override
-  String get harvestSave => 'Enregistrer';
+  String get actionSave => 'Enregistrer';
 
   @override
   String get harvestDelete => 'Supprimer la récolte';
 
   @override
   String get harvestDeleteConfirm =>
-      'Supprimer cette récolte ? Cette action est définitive.';
+      'Supprimer cette récolte ? Cette action est définitive.';
 
   @override
   String get harvestQuantity => 'Quantité';
@@ -274,16 +274,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get harvestAddPhoto => 'Ajouter une photo';
 
   @override
-  String get speciesEditTitle => 'Modifier l\'espèce';
-
-  @override
-  String get semanticsEditHarvest => 'Modifier cette récolte';
-
-  @override
-  String get semanticsEditSpecies => 'Modifier cette espèce';
-
-  @override
-  String get semanticsOpenHarvest => 'Ouvrir cette récolte';
+  String get speciesEditTitle => 'Modifier l’espèce';
 
   @override
   String get harvestEditPosition => 'Modifier la position';
@@ -329,14 +320,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get editRemoveLocationConfirm =>
-      'Retirer la position de cette récolte ? Elle restera dans le journal.';
+      'Retirer la position de cette récolte ? Elle restera dans le journal.';
 
   @override
-  String get speciesMergeConfirmTitle => 'Fusionner les espèces ?';
+  String get speciesMergeConfirmTitle => 'Fusionner les espèces ?';
 
   @override
   String speciesMergeConfirmBody(String name) {
-    return '« $name » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C\'est irréversible.';
+    return '« $name » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C\'est irréversible.';
   }
 
   @override
@@ -354,21 +345,21 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
-  String get speciesDelete => 'Supprimer l\'espèce';
+  String get speciesDelete => 'Supprimer l’espèce';
 
   @override
   String get speciesDeleteConfirm =>
-      'Cette espèce n\'a aucune récolte. La supprimer ?';
+      'Cette espèce n’a aucune récolte. La supprimer ?';
 
   @override
   String get actionBack => 'Retour';
 
   @override
-  String get recordDiscardTitle => 'Abandonner cet enregistrement ?';
+  String get recordDiscardTitle => 'Abandonner cet enregistrement ?';
 
   @override
   String get recordDiscardConfirm =>
-      'Les photos, l\'espèce et le lieu saisis jusqu\'ici seront perdus.';
+      'Les photos, l’espèce et le lieu saisis jusqu\'ici seront perdus.';
 
   @override
   String get recordDiscardAction => 'Abandonner';
@@ -382,7 +373,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String locationRadius(int meters) {
-    return 'Rayon : $meters m';
+    return 'Rayon : $meters m';
   }
 
   @override
@@ -391,8 +382,12 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get photoPickError =>
-      'La photo n\'a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l\'appareil photo et à la photothèque.';
+      'La photo n’a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l’appareil photo et à la photothèque.';
 
   @override
   String get mapSearchNoResult => 'Aucune espèce correspondante';
+
+  @override
+  String get journalEmpty =>
+      'Pas encore de récolte. Enregistrez votre première trouvaille depuis l’accueil !';
 }

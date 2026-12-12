@@ -2,7 +2,6 @@ import 'package:geolocator/geolocator.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-/// Wrapper Geolocator — surchargeable dans les tests.
 abstract class Geolocation {
   Future<bool> isLocationServiceEnabled();
   Future<LocationPermission> checkPermission();

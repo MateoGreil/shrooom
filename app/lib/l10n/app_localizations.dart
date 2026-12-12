@@ -499,11 +499,11 @@ abstract class AppLocalizations {
   /// **'All'**
   String get mapFilterAll;
 
-  /// No description provided for @harvestEdit.
+  /// No description provided for @actionEdit.
   ///
   /// In en, this message translates to:
   /// **'Edit'**
-  String get harvestEdit;
+  String get actionEdit;
 
   /// No description provided for @harvestEditTitle.
   ///
@@ -511,11 +511,11 @@ abstract class AppLocalizations {
   /// **'Edit harvest'**
   String get harvestEditTitle;
 
-  /// No description provided for @harvestSave.
+  /// No description provided for @actionSave.
   ///
   /// In en, this message translates to:
   /// **'Save'**
-  String get harvestSave;
+  String get actionSave;
 
   /// No description provided for @harvestDelete.
   ///
@@ -564,24 +564,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Edit species'**
   String get speciesEditTitle;
-
-  /// No description provided for @semanticsEditHarvest.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit this harvest'**
-  String get semanticsEditHarvest;
-
-  /// No description provided for @semanticsEditSpecies.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit this species'**
-  String get semanticsEditSpecies;
-
-  /// No description provided for @semanticsOpenHarvest.
-  ///
-  /// In en, this message translates to:
-  /// **'Open this harvest'**
-  String get semanticsOpenHarvest;
 
   /// No description provided for @harvestEditPosition.
   ///
@@ -762,6 +744,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'No matching species'**
   String get mapSearchNoResult;
+
+  /// Journal empty state
+  ///
+  /// In en, this message translates to:
+  /// **'No harvest yet. Record your first find from the home screen!'**
+  String get journalEmpty;
 }
 
 class _AppLocalizationsDelegate

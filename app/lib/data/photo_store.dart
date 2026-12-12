@@ -5,9 +5,6 @@ import 'package:path/path.dart' as p;
 
 import '../core/utils/new_id.dart';
 
-/// Stocke les fichiers photo dans le dossier documents de l'app.
-/// Deux zones : `photos/tmp` pendant le parcours d'enregistrement,
-/// `photos` une fois la trouvaille enregistrée.
 class PhotoStore {
   PhotoStore(this._documentsDir);
 
@@ -70,5 +67,15 @@ class PhotoStore {
   Future<void> deletePermanent(String fileName) async {
     final f = File(p.join(_permanentDir.path, fileName));
     if (f.existsSync()) await f.delete();
+  }
+
+  Future<void> purgeTemporary() async {
+    try {
+      await for (final entity in _tmpDir.list()) {
+        if (entity is File) await entity.delete();
+      }
+    } on FileSystemException {
+      return;
+    }
   }
 }

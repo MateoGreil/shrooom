@@ -11,6 +11,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../data/repositories/spot_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_back_button.dart';
@@ -91,7 +92,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
                 const Spacer(),
                 TextButton(
                   onPressed: () => _openEditSheet(context, ref, spot),
-                  child: Text(l10n.harvestEdit),
+                  child: Text(l10n.actionEdit),
                 ),
               ],
             ),
@@ -279,6 +280,7 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
             child: Text(l10n.actionCancel),
           ),
           TextButton(
+            style: TextButton.styleFrom(foregroundColor: AppColors.terraInk),
             onPressed: () => Navigator.pop(dialogContext, true),
             child: Text(l10n.spotDelete),
           ),
@@ -324,7 +326,7 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
               children: [
                 Expanded(
                   child: PrimaryButton(
-                    label: l10n.harvestSave,
+                    label: l10n.actionSave,
                     onPressed: _save,
                   ),
                 ),
@@ -390,7 +392,7 @@ class _NearbySpotRow extends StatelessWidget {
         mainAxisSize: MainAxisSize.min,
         children: [
           Text(
-            _formatDistance(nearby.$2),
+            formatDistance(context, nearby.$2),
             style: const TextStyle(
               fontSize: 14,
               fontWeight: FontWeight.w600,
@@ -403,10 +405,5 @@ class _NearbySpotRow extends StatelessWidget {
       ),
       onTap: onTap,
     );
-  }
-
-  String _formatDistance(double meters) {
-    if (meters < 1000) return '${meters.round()} m';
-    return '${(meters / 1000).toStringAsFixed(1)} km';
   }
 }

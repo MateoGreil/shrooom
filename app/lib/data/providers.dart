@@ -14,7 +14,6 @@ final databaseProvider = Provider<AppDatabase>((ref) {
   return db;
 });
 
-/// Dossier documents de l'app — surchargé dans main() au boot.
 final photoStoreDirProvider = Provider<Directory>(
   (ref) => throw UnimplementedError(
     'photoStoreDirProvider doit être surchargé au boot',

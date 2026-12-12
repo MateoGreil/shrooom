@@ -17,36 +17,36 @@
   "homeGreeting": "Bonjour",
   "homeTodaySection": "Aujourd'hui",
   "homeRecord": "Enregistrer un champignon",
-  "homeEmptyToday": "Aucune récolte aujourd’hui — partez vous promener !",
+  "homeEmptyToday": "Aucune récolte aujourd’hui — partez vous promener !",
   "findsTitle": "Mes champignons",
   "findsBySpecies": "Espèces",
   "findsByDate": "Récoltes",
-  "findsUncertainChip": "Peut-être ?",
+  "findsUncertainChip": "Peut-être ?",
   "speciesSeeAllFinds": "Voir toutes les récoltes",
   "recordStepPhoto": "Photo",
   "recordStepSpecies": "Espèce",
   "recordStepLocation": "Lieu",
   "recordStep1Title": "Ajoutez des photos",
-  "recordStep1Subtitle": "Optionnelles — prenez-en autant que vous voulez : un par champignon, ou plusieurs angles.",
+  "recordStep1Subtitle": "Optionnelles — prenez-en autant que vous voulez : une par champignon, ou plusieurs angles.",
   "recordTakePhoto": "Prendre une photo",
   "recordPickFromGallery": "Choisir dans la galerie",
-  "recordStep2Title": "Quelle espèce avez-vous trouvée ?",
+  "recordStep2Title": "Quelle espèce avez-vous trouvée ?",
   "recordStep2Subtitle": "Tapez librement le nom — vos saisies passées vous sont proposées.",
   "recordSpeciesHint": "Tapez un nom…",
   "recordAlreadyRegistered": "Déjà enregistré",
-  "recordCreateSpecies": "Créer « {name} »",
-  "recordNotSure": "Je ne suis pas sûr",
-  "recordNotSureHelp": "Le champignon sera marqué « à vérifier » dans votre journal.",
-  "recordQuantity": "Combien de champignons ?",
-  "recordStep3Title": "Où l'avez-vous trouvée ?",
-  "recordStep3PinSubtitle": "Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.",
+  "recordCreateSpecies": "Créer « {name} »",
+  "recordNotSure": "Identification à vérifier",
+  "recordNotSureHelp": "Le champignon sera marqué « à vérifier » dans votre journal.",
+  "recordQuantity": "Combien de champignons ?",
+  "recordStep3Title": "Où l'avez-vous trouvée ?",
+  "recordStep3PinSubtitle": "Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.",
   "recordStep3CircleSubtitle": "Un cercle autour du point, de la taille que vous voulez — glissez la poignée pour ajuster le rayon.",
   "recordStep3PolygonSubtitle": "Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.",
   "locationModePin": "Repère",
   "locationModeCircle": "Cercle",
   "locationModePolygon": "Zone",
   "recordSkipLocation": "Passer cette étape",
-  "recordNoLocationNote": "Sans lieu, le champignon sera enregistré dans votre journal, mais n'apparaîtra pas sur la carte.",
+  "recordNoLocationNote": "Sans lieu, le champignon sera enregistré dans votre journal, mais n’apparaîtra pas sur la carte.",
   "recordSave": "Enregistrer le champignon",
   "recordSaveError": "Impossible d'enregistrer le champignon. Réessayez.",
   "recordNoLocationYet": "Pas encore de lieu",
@@ -66,20 +66,17 @@
   "mapRemoveFilter": "Retirer le filtre",
   "mapFilterBySpecies": "Filtrer par espèce",
   "mapFilterAll": "Toutes",
-  "harvestEdit": "Modifier",
+  "actionEdit": "Modifier",
   "harvestEditTitle": "Modifier la récolte",
-  "harvestSave": "Enregistrer",
+  "actionSave": "Enregistrer",
   "harvestDelete": "Supprimer la récolte",
-  "harvestDeleteConfirm": "Supprimer cette récolte ? Cette action est définitive.",
+  "harvestDeleteConfirm": "Supprimer cette récolte ? Cette action est définitive.",
   "harvestQuantity": "Quantité",
   "harvestSpeciesLabel": "Espèce",
   "harvestUncertainLabel": "Identification incertaine",
   "harvestNoLocation": "Aucune localisation",
   "harvestAddPhoto": "Ajouter une photo",
-  "speciesEditTitle": "Modifier l'espèce",
-  "semanticsEditHarvest": "Modifier cette récolte",
-  "semanticsEditSpecies": "Modifier cette espèce",
-  "semanticsOpenHarvest": "Ouvrir cette récolte",
+  "speciesEditTitle": "Modifier l’espèce",
   "harvestEditPosition": "Modifier la position",
   "harvestQuantityValue": "×{quantity}",
   "@harvestQuantityValue": {
@@ -134,15 +131,15 @@
   "@editRemoveLocation": {
     "description": "Location editor in edit mode"
   },
-  "editRemoveLocationConfirm": "Retirer la position de cette récolte ? Elle restera dans le journal.",
+  "editRemoveLocationConfirm": "Retirer la position de cette récolte ? Elle restera dans le journal.",
   "@editRemoveLocationConfirm": {
     "description": "Location editor in edit mode"
   },
-  "speciesMergeConfirmTitle": "Fusionner les espèces ?",
+  "speciesMergeConfirmTitle": "Fusionner les espèces ?",
   "@speciesMergeConfirmTitle": {
     "description": "Species rename merge confirmation"
   },
-  "speciesMergeConfirmBody": "« {name} » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C'est irréversible.",
+  "speciesMergeConfirmBody": "« {name} » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C'est irréversible.",
   "@speciesMergeConfirmBody": {
     "description": "Species rename merge confirmation",
     "placeholders": {
@@ -164,11 +161,11 @@
       }
     }
   },
-  "speciesDelete": "Supprimer l'espèce",
+  "speciesDelete": "Supprimer l’espèce",
   "@speciesDelete": {
     "description": "Species page, when the species has no harvest"
   },
-  "speciesDeleteConfirm": "Cette espèce n'a aucune récolte. La supprimer ?",
+  "speciesDeleteConfirm": "Cette espèce n’a aucune récolte. La supprimer ?",
   "@speciesDeleteConfirm": {
     "description": "Species page, when the species has no harvest"
   },
@@ -176,11 +173,11 @@
   "@actionBack": {
     "description": "Record flow navigation and feedback"
   },
-  "recordDiscardTitle": "Abandonner cet enregistrement ?",
+  "recordDiscardTitle": "Abandonner cet enregistrement ?",
   "@recordDiscardTitle": {
     "description": "Record flow navigation and feedback"
   },
-  "recordDiscardConfirm": "Les photos, l'espèce et le lieu saisis jusqu'ici seront perdus.",
+  "recordDiscardConfirm": "Les photos, l’espèce et le lieu saisis jusqu'ici seront perdus.",
   "@recordDiscardConfirm": {
     "description": "Record flow navigation and feedback"
   },
@@ -193,7 +190,7 @@
     "description": "Record flow navigation and feedback"
   },
   "editLocationSubtitle": "Déplacez le repère ou ajustez la zone, puis enregistrez.",
-  "locationRadius": "Rayon : {meters} m",
+  "locationRadius": "Rayon : {meters} m",
   "@locationRadius": {
     "description": "Location editor",
     "placeholders": {
@@ -206,12 +203,16 @@
   "@mapLocationUnavailable": {
     "description": "Shown when recenter has no position"
   },
-  "photoPickError": "La photo n'a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l'appareil photo et à la photothèque.",
+  "photoPickError": "La photo n’a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l’appareil photo et à la photothèque.",
   "@photoPickError": {
     "description": "Shown when picking or taking a photo fails"
   },
   "mapSearchNoResult": "Aucune espèce correspondante",
   "@mapSearchNoResult": {
     "description": "Map species search"
+  },
+  "journalEmpty": "Pas encore de récolte. Enregistrez votre première trouvaille depuis l’accueil !",
+  "@journalEmpty": {
+    "description": "Journal empty state"
   }
 }
