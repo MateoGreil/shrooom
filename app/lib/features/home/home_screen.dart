@@ -5,6 +5,7 @@ import 'package:intl/intl.dart' show DateFormat;
 import 'package:path/path.dart' as p;
 
 import '../../core/theme/app_colors.dart';
+import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/exif_photo.dart';
 import '../../data/providers.dart';
@@ -46,27 +47,35 @@ class HomeScreen extends ConsumerWidget {
             child: ConstrainedBox(
               constraints: BoxConstraints(minHeight: constraints.maxHeight),
               child: IntrinsicHeight(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    _BrandRow(title: l10n.appTitle),
-                    const SizedBox(height: 16),
-                    _GreetingHeader(
-                      eyebrow: _todayEyebrow(context),
-                      title: l10n.homeGreeting,
-                    ),
-                    const SizedBox(height: 16),
-                    today.when(
-                      data: (entries) => _TodaySection(entries: entries),
-                      loading: () => const SizedBox.shrink(),
-                      error: (_, _) => const SizedBox.shrink(),
-                    ),
-                    const SizedBox(height: 16),
-                    const Spacer(),
-                    _RecordCta(label: l10n.homeRecord),
-                    const Spacer(),
-                    const SizedBox(height: 16),
-                  ],
+                child: Padding(
+                  padding: const EdgeInsets.fromLTRB(
+                    AppSpacing.screenHorizontal,
+                    6,
+                    AppSpacing.screenHorizontal,
+                    22,
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      _BrandRow(title: l10n.appTitle),
+                      const SizedBox(height: 16),
+                      _GreetingHeader(
+                        eyebrow: _todayEyebrow(context),
+                        title: l10n.homeGreeting,
+                      ),
+                      const SizedBox(height: 16),
+                      today.when(
+                        data: (entries) => _TodaySection(entries: entries),
+                        loading: () => const SizedBox.shrink(),
+                        error: (_, _) => const SizedBox.shrink(),
+                      ),
+                      const SizedBox(height: 16),
+                      const Spacer(),
+                      _RecordCta(label: l10n.homeRecord),
+                      const Spacer(),
+                      const SizedBox(height: 16),
+                    ],
+                  ),
                 ),
               ),
             ),
@@ -218,8 +227,9 @@ class _TodayFindCard extends ConsumerWidget {
         children: [
           _CameraIconButton(onPressed: () => _addPhotoToFind(ref)),
           PlusOneButton(
-            onPressed: () =>
-                ref.read(findRepositoryProvider).incrementQuantity(entry.find.id),
+            onPressed: () => ref
+                .read(findRepositoryProvider)
+                .incrementQuantity(entry.find.id),
           ),
         ],
       ),

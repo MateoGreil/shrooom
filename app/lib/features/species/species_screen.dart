@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../core/theme/app_spacing.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
@@ -11,11 +12,11 @@ import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../map/map_screen.dart';
 
-final speciesFindsProvider =
-    StreamProvider.autoDispose.family<List<FindWithDetails>, String>(
-  (ref, speciesId) =>
-      ref.watch(findRepositoryProvider).watchBySpecies(speciesId),
-);
+final speciesFindsProvider = StreamProvider.autoDispose
+    .family<List<FindWithDetails>, String>(
+      (ref, speciesId) =>
+          ref.watch(findRepositoryProvider).watchBySpecies(speciesId),
+    );
 
 class _SpeciesTile {
   const _SpeciesTile({required this.createdAt, this.fileName});
@@ -78,7 +79,8 @@ class SpeciesScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    final finds = ref.watch(speciesFindsProvider(speciesId)).value ??
+    final finds =
+        ref.watch(speciesFindsProvider(speciesId)).value ??
         const <FindWithDetails>[];
     final days = _groupedByDay(finds);
 
@@ -86,14 +88,16 @@ class SpeciesScreen extends ConsumerWidget {
       body: SafeArea(
         bottom: false,
         child: ListView(
-          padding: const EdgeInsets.fromLTRB(20, 8, 20, 30),
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.screenHorizontal,
+            8,
+            AppSpacing.screenHorizontal,
+            30,
+          ),
           children: [
             const _BackButton(),
             const SizedBox(height: 15),
-            Text(
-              speciesName,
-              style: Theme.of(context).textTheme.headlineSmall,
-            ),
+            Text(speciesName, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 15),
             FindCard(
               leading: const _LocationIcon(),
@@ -108,8 +112,10 @@ class SpeciesScreen extends ConsumerWidget {
             for (var i = 0; i < days.length; i++) ...[
               SizedBox(height: i == 0 ? 15 : 14),
               FindSectionTitle(
-                label: DateFormat('d MMMM', l10n.localeName)
-                    .format(days[i].day),
+                label: DateFormat(
+                  'd MMMM',
+                  l10n.localeName,
+                ).format(days[i].day),
                 count: days[i].total,
               ),
               const SizedBox(height: 9),
@@ -203,8 +209,9 @@ class _PhotoTile extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     final photoStore = ref.watch(photoStoreProvider);
-    final photo =
-        tile.fileName == null ? null : photoStore.permanentFile(tile.fileName!);
+    final photo = tile.fileName == null
+        ? null
+        : photoStore.permanentFile(tile.fileName!);
 
     return Stack(
       children: [
