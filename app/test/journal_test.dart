@@ -16,6 +16,7 @@ import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/features/finds/finds_screen.dart';
+import 'package:shrooom/features/species/species_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 
 class _LocalizedApp extends StatelessWidget {
@@ -52,6 +53,60 @@ Future<void> drainAndClose(WidgetTester tester, AppDatabase db) async {
 }
 
 void main() {
+  testWidgets('page espèce : le titre suit le renommage sans quitter la page', (
+    tester,
+  ) async {
+    final db = newTestDb();
+    final tmpDir = Directory.systemTemp.createTempSync('shrooom-rename');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
+
+    late String cepeId;
+    await tester.runAsync(() async {
+      final store = PhotoStore(tmpDir);
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, store, SpeciesRepository(db));
+      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+      cepeId = cepe.id;
+      await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          quantity: 1,
+          foundAt: DateTime(2026, 10, 14, 9, 30),
+        ),
+      );
+    });
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          photoStoreDirProvider.overrideWithValue(tmpDir),
+        ],
+        child: _LocalizedApp(
+          home: SpeciesScreen(speciesId: cepeId, speciesName: 'Cèpe'),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Cèpe'), findsOneWidget);
+
+    await tester.tap(find.text('Edit'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'Cèpe de Bordeaux');
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Save'));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.text('Cèpe de Bordeaux'),
+      findsOneWidget,
+      reason: 'le titre de la page reflète le nouveau nom sans la quitter',
+    );
+    expect(find.text('Cèpe'), findsNothing);
+
+    await drainAndClose(tester, db);
+  });
+
   testWidgets('journal — une espèce sans récolte reste dans la liste', (
     tester,
   ) async {

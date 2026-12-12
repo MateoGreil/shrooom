@@ -4,6 +4,7 @@ import 'package:intl/intl.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
+import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
@@ -96,7 +97,16 @@ class SpeciesScreen extends ConsumerWidget {
 
   Future<void> _openRenameDialog(BuildContext context, WidgetRef ref) async {
     final l10n = AppLocalizations.of(context);
-    final controller = TextEditingController(text: speciesName);
+    final controller = TextEditingController(
+      text:
+          ref
+              .read(speciesProvider)
+              .value
+              ?.where((e) => e.id == speciesId)
+              .firstOrNull
+              ?.name ??
+          speciesName,
+    );
     final newName = await showDialog<String>(
       context: context,
       builder: (dialogContext) => AlertDialog(
@@ -119,16 +129,27 @@ class SpeciesScreen extends ConsumerWidget {
       ),
     );
     final trimmed = newName?.trim();
-    if (trimmed == null || trimmed.isEmpty || trimmed == speciesName) return;
+    if (trimmed == null ||
+        trimmed.isEmpty ||
+        trimmed ==
+            (ref
+                    .read(speciesProvider)
+                    .value
+                    ?.where((e) => e.id == speciesId)
+                    .firstOrNull
+                    ?.name ??
+                speciesName)) {
+      return;
+    }
     final repo = ref.read(speciesRepositoryProvider);
-    final existing = await repo.suggest(trimmed).first;
-    if (!context.mounted) return;
+    final existing = ref.read(speciesProvider).value ?? const <SpeciesEntry>[];
     final clashes = existing.any(
       (entry) =>
           entry.name.toLowerCase() == trimmed.toLowerCase() &&
           entry.id != speciesId,
     );
     if (clashes) {
+      if (!context.mounted) return;
       final confirmed = await showDialog<bool>(
         context: context,
         builder: (dialogContext) => AlertDialog(
@@ -158,6 +179,17 @@ class SpeciesScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
+    final species = ref
+        .watch(speciesProvider)
+        .value
+        ?.where((e) => e.id == speciesId)
+        .firstOrNull;
+    final currentName = species?.name ?? speciesName;
+    ref.listen(speciesProvider, (_, next) {
+      if (next.hasValue && !(next.value ?? []).any((e) => e.id == speciesId)) {
+        Navigator.of(context).maybePop();
+      }
+    });
     final finds =
         ref.watch(speciesFindsProvider(speciesId)).value ??
         const <FindWithDetails>[];
@@ -185,7 +217,7 @@ class SpeciesScreen extends ConsumerWidget {
               ],
             ),
             const SizedBox(height: 15),
-            Text(speciesName, style: Theme.of(context).textTheme.headlineSmall),
+            Text(currentName, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 15),
             FindCard(
               leading: const _LocationIcon(),
