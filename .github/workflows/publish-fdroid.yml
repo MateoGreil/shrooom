@@ -93,11 +93,11 @@ jobs:
           Description: |-
             Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
             gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
-          CurrentVersion: 1.1.1
-          CurrentVersionCode: 8
+          CurrentVersion: 1.2.0
+          CurrentVersionCode: 9
           Builds:
-            - versionName: 1.1.1
-              versionCode: 8
+            - versionName: 1.2.0
+              versionCode: 9
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
@@ -107,6 +107,9 @@ jobs:
           EOF
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/8.txt <<'EOF'
           On the map, a named spot now shows its name followed by the species in parentheses, and a spot without a harvest keeps its name. Long labels wrap to a second line instead of overflowing.
+          EOF
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/9.txt <<'EOF'
+          Several photos can be picked at once from the gallery when recording a find: "Choisir dans la galerie" selects them in one go, within the limit of six photos per record. The place and the date are prefilled from the first selected photo that carries them.
           EOF
       - name: Extract app icon from the APK
         run: |
