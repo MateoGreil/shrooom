@@ -541,6 +541,56 @@ void main() {
     },
   );
 
+  testWidgets(
+    'un spot réduit à un point affiche un pin et son libellé au-dessus',
+    (tester) async {
+      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final speciesRepo = SpeciesRepository(db);
+      final spotRepo = SpotRepository(db);
+      final findRepo = FindRepository(
+        db,
+        PhotoStore(Directory.systemTemp.createTempSync('shrooom-point-spot')),
+        speciesRepo,
+      );
+      final pleurote = await speciesRepo.getOrCreateByName('Pleurote');
+      final spot = await spotRepo.upsert(
+        const SpotPoint(GeoPoint(48.405, 2.701)),
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: pleurote.id,
+          spotId: spot.spot.id,
+          latitude: 48.405,
+          longitude: 2.701,
+          foundAt: DateTime(2026, 10, 14),
+        ),
+      );
+      final env = (db: db, speciesId: pleurote.id);
+
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
+      final pinMarkers = [
+        for (final layer in layers)
+          for (final marker in layer.markers)
+            if (marker.width == 30) marker,
+      ];
+      expect(pinMarkers, hasLength(1), reason: 'un pin pour le spot point');
+      expect(pinMarkers.single.point, const LatLng(48.405, 2.701));
+
+      final label = find.text('Pleurotes');
+      expect(label, findsOneWidget);
+      expect(
+        tester.getRect(label).center.dy,
+        lessThan(tester.getCenter(find.byType(ShroomPin)).dy),
+        reason: 'le libellé est au-dessus du pin',
+      );
+
+      await _disposeApp(tester, env.db);
+    },
+  );
+
   testWidgets('tap sur un pin isolé ouvre sa page récolte', (tester) async {
     final env = await _seededEnv();
     await tester.pumpWidget(_mapApp(env));

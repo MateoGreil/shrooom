@@ -214,8 +214,16 @@ void main() {
             if (marker.width == 240) marker,
       ];
       expect(labelMarkers, hasLength(1));
-      expect(labelMarkers.single.alignment, Alignment.bottomCenter);
-      expect(labelMarkers.single.height, 82);
+      expect(labelMarkers.single.alignment, Alignment.topCenter);
+      expect(labelMarkers.single.height, 36);
+
+      final pinRect = tester.getRect(find.byType(ShroomPin));
+      final labelRect = tester.getRect(find.text('cepe'));
+      expect(
+        labelRect.bottom,
+        lessThanOrEqualTo(pinRect.top),
+        reason: 'le libellé ne recouvre pas le pin',
+      );
     },
   );
 }

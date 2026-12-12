@@ -218,29 +218,37 @@ class _ShroomMapState extends State<ShroomMap> {
             markers: [
               for (final shape in widget.spotShapes)
                 if (shape.label != null)
-                  Marker(
-                    point: shape.labelAnchor != null
-                        ? toLatLng(shape.labelAnchor!)
-                        : _labelAnchor(shape.geometry),
-                    width: 240,
-                    height: 82,
-                    alignment:
-                        (shape.spotId == null ||
-                            zonesBySpot.contains(shape.spotId))
-                        ? Alignment.center
-                        : Alignment.bottomCenter,
-                    child: Align(
-                      alignment:
-                          (shape.spotId == null ||
-                              zonesBySpot.contains(shape.spotId))
-                          ? Alignment.center
-                          : Alignment.topCenter,
-                      child: GestureDetector(
-                        onTap: shape.onTap,
-                        child: _SpotLabel(shape.label!, shape.color),
+                  if (shape.spotId == null ||
+                      zonesBySpot.contains(shape.spotId))
+                    Marker(
+                      point: shape.labelAnchor != null
+                          ? toLatLng(shape.labelAnchor!)
+                          : _labelAnchor(shape.geometry),
+                      width: 240,
+                      height: 32,
+                      alignment: Alignment.center,
+                      child: Center(
+                        child: GestureDetector(
+                          onTap: shape.onTap,
+                          child: _SpotLabel(shape.label!, shape.color),
+                        ),
+                      ),
+                    )
+                  else
+                    Marker(
+                      point: shape.labelAnchor != null
+                          ? toLatLng(shape.labelAnchor!)
+                          : _labelAnchor(shape.geometry),
+                      width: 240,
+                      height: 36,
+                      alignment: Alignment.topCenter,
+                      child: Center(
+                        child: GestureDetector(
+                          onTap: shape.onTap,
+                          child: _SpotLabel(shape.label!, shape.color),
+                        ),
                       ),
                     ),
-                  ),
             ],
           ),
       ],
