@@ -171,6 +171,18 @@ class SpeciesScreen extends ConsumerWidget {
                 color: AppColors.muted,
               ),
             ),
+            if (days.isEmpty) ...[
+              const SizedBox(height: 15),
+              Text(
+                l10n.speciesNoHarvests,
+                style: const TextStyle(
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w400,
+                  color: AppColors.muted,
+                  height: 1.5,
+                ),
+              ),
+            ],
             for (var i = 0; i < days.length; i++) ...[
               SizedBox(height: i == 0 ? 15 : 14),
               FindSectionTitle(

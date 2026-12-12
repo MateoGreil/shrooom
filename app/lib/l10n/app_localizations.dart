@@ -600,6 +600,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'© OpenStreetMap contributors'**
   String get mapAttribution;
+
+  /// Shown on the species page when the species has no harvest
+  ///
+  /// In en, this message translates to:
+  /// **'No harvest of this species yet.'**
+  String get speciesNoHarvests;
 }
 
 class _AppLocalizationsDelegate

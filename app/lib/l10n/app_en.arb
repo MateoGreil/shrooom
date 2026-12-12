@@ -93,5 +93,9 @@
   "mapAttribution": "© OpenStreetMap contributors",
   "@mapAttribution": {
     "description": "Visible tile attribution required by the OpenStreetMap Foundation tile usage policy"
+  },
+  "speciesNoHarvests": "No harvest of this species yet.",
+  "@speciesNoHarvests": {
+    "description": "Shown on the species page when the species has no harvest"
   }
 }

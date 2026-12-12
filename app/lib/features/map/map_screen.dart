@@ -26,10 +26,6 @@ final findsProvider = StreamProvider<List<FindWithDetails>>(
   (ref) => ref.watch(findRepositoryProvider).watchAll(),
 );
 
-final speciesProvider = StreamProvider<List<SpeciesEntry>>(
-  (ref) => ref.watch(speciesRepositoryProvider).watchAll(),
-);
-
 class MapFilter extends Notifier<String?> {
   @override
   String? build() => null;

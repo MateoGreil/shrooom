@@ -52,6 +52,54 @@ Future<void> drainAndClose(WidgetTester tester, AppDatabase db) async {
 }
 
 void main() {
+  testWidgets('journal — une espèce sans récolte reste dans la liste', (
+    tester,
+  ) async {
+    final db = newTestDb();
+    final tmpDir = Directory.systemTemp.createTempSync('shrooom-journal-empty');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
+
+    await tester.runAsync(() async {
+      final store = PhotoStore(tmpDir);
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, store, SpeciesRepository(db));
+      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+      await speciesRepo.getOrCreateByName('Chanterelle');
+      await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          quantity: 2,
+          foundAt: DateTime(2026, 10, 14, 9, 30),
+        ),
+      );
+    });
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          photoStoreDirProvider.overrideWithValue(tmpDir),
+        ],
+        child: const _LocalizedApp(home: FindsScreen()),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Cèpe'), findsOneWidget);
+    expect(
+      find.text('Chanterelle'),
+      findsOneWidget,
+      reason: 'l\'espèce sans récolte reste visible',
+    );
+    expect(
+      find.text('2 species'),
+      findsOneWidget,
+      reason: 'l\'en-tête compte toutes les espèces',
+    );
+
+    await drainAndClose(tester, db);
+  });
+
   testWidgets('journal — par espèces agrège une ligne par espèce, '
       'par date sectionne et montre la pastille incertaine', (tester) async {
     final db = newTestDb();

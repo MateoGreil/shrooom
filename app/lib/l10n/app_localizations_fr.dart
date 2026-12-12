@@ -295,4 +295,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get mapAttribution => '© Contributeurs OpenStreetMap';
+
+  @override
+  String get speciesNoHarvests => 'Pas encore de récolte de cette espèce.';
 }

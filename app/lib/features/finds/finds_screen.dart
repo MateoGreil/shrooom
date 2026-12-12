@@ -43,7 +43,10 @@ class _DaySection {
   int total = 0;
 }
 
-List<_SpeciesRow> _groupedBySpecies(List<FindWithDetails> finds) {
+List<_SpeciesRow> _groupedBySpecies(
+  List<FindWithDetails> finds,
+  List<SpeciesEntry> species,
+) {
   final rows = <String, _SpeciesRow>{};
   for (final entry in finds) {
     final row = rows.putIfAbsent(
@@ -55,7 +58,12 @@ List<_SpeciesRow> _groupedBySpecies(List<FindWithDetails> finds) {
         ? null
         : entry.photos.first.fileName;
   }
-  return rows.values.toList();
+  final grouped = rows.values.toList();
+  for (final entry in species) {
+    if (rows.containsKey(entry.id)) continue;
+    grouped.add(_SpeciesRow(entry));
+  }
+  return grouped;
 }
 
 List<_DaySection> _groupedByDay(List<FindWithDetails> finds) {
@@ -90,8 +98,9 @@ class FindsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final finds =
         ref.watch(allFindsProvider).value ?? const <FindWithDetails>[];
+    final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
     final mode = ref.watch(findsListModeProvider);
-    final rows = _groupedBySpecies(finds);
+    final rows = _groupedBySpecies(finds, species);
 
     return Scaffold(
       body: SafeArea(
@@ -259,7 +268,7 @@ class _SpeciesListView extends StatelessWidget {
         return FindCard(
           photoFileName: row.photoFileName,
           speciesName: row.species.name,
-          count: row.total,
+          count: row.total > 0 ? row.total : null,
           countChip: true,
           onTap: () => _openSpecies(context, row.species),
         );
