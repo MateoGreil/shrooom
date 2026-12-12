@@ -128,6 +128,18 @@
   "@spotDeleteConfirm": {
     "description": "Spot page"
   },
+  "spotShapeLabel": "Forme du spot",
+  "@spotShapeLabel": {
+    "description": "Spot page: shape row of the edit sheet, then title of the shape editor"
+  },
+  "spotShapeSubtitle": "Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.",
+  "@spotShapeSubtitle": {
+    "description": "Spot shape editor"
+  },
+  "spotShapeSaveError": "Impossible d'enregistrer le spot. Réessayez.",
+  "@spotShapeSaveError": {
+    "description": "Spot shape editor, when saving fails"
+  },
   "harvestDateLabel": "Date et heure",
   "@harvestDateLabel": {
     "description": "Label of the date & time picker row (record flow step 2 and harvest edit sheet)"

@@ -306,6 +306,17 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.';
 
   @override
+  String get spotShapeLabel => 'Forme du spot';
+
+  @override
+  String get spotShapeSubtitle =>
+      'Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.';
+
+  @override
+  String get spotShapeSaveError =>
+      'Impossible d\'enregistrer le spot. Réessayez.';
+
+  @override
   String get harvestDateLabel => 'Date et heure';
 
   @override

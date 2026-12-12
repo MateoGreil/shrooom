@@ -24,7 +24,9 @@ import 'package:shrooom/features/map/map_screen.dart';
 import 'package:shrooom/features/map/spot_screen.dart';
 import 'package:shrooom/features/map/spot_palette.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
+import 'package:shrooom/shared/widgets/buttons.dart';
 import 'package:shrooom/shared/widgets/find_card.dart';
+import 'package:shrooom/shared/widgets/shroom_back_button.dart';
 import 'package:shrooom/shared/widgets/shroom_map.dart';
 import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
 
@@ -295,8 +297,7 @@ void main() {
       expect(
         find.text('Zone mixte (Cèpe de Bordeaux)'),
         findsOneWidget,
-        reason:
-            'le spot contient la girolle filtrée : il reste affiché, avec son nom et son espèce dominante',
+        reason: 'le spot contient la girolle filtrée : il reste affiché, avec son nom et son espèce dominante',
       );
 
       await _disposeApp(tester, env.db);
@@ -522,6 +523,129 @@ void main() {
   );
 
   testWidgets(
+    'page spot : la forme du spot se remplace depuis la feuille de modification',
+    (tester) async {
+      final env = await _seededEnv();
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Zone test (Girolle)'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Modifier'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Forme du spot'), findsOneWidget);
+      expect(find.text('Cercle'), findsOneWidget);
+
+      await tester.tap(find.text('Cercle'));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(SpotShapeScreen), findsOneWidget);
+      expect(
+        find.descendant(
+          of: find.byType(SpotShapeScreen),
+          matching: find.text('Forme du spot'),
+        ),
+        findsOneWidget,
+      );
+      expect(
+        find.descendant(
+          of: find.byType(SpotShapeScreen),
+          matching: find.text('Retirer le lieu'),
+        ),
+        findsNothing,
+        reason: 'un spot ne peut pas rester sans forme',
+      );
+
+      await tester.tap(
+        find.descendant(
+          of: find.byType(SpotShapeScreen),
+          matching: find.text('Repère'),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(
+        find.descendant(
+          of: find.byType(SpotShapeScreen),
+          matching: find.text('Enregistrer'),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.byType(SpotShapeScreen),
+        findsNothing,
+        reason: 'l\'éditeur de forme se referme après l\'enregistrement',
+      );
+      expect(
+        find.text('Modifier le spot'),
+        findsNothing,
+        reason: 'la feuille de modification se referme avec lui',
+      );
+      expect(find.byType(SpotScreen), findsOneWidget);
+      final spot = (await SpotRepository(env.db).watchAll().first).single;
+      expect(spot.spot.name, 'Zone test');
+      expect(spot.parts.single.geometry, isA<SpotPoint>());
+
+      await tester.tap(
+        find.descendant(
+          of: find.byType(SpotScreen),
+          matching: find.byType(ShroomBackButton),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(
+        find.byType(ShroomPin),
+        findsNWidgets(2),
+        reason: 'le spot devient un pin, à côté de la récolte isolée',
+      );
+      expect(find.text('Zone test (Girolle)'), findsOneWidget);
+
+      await _disposeApp(tester, env.db);
+    },
+  );
+
+  testWidgets(
+    'page spot : annuler l\'éditeur de forme ramène à la feuille sans rien changer',
+    (tester) async {
+      final env = await _seededEnv();
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Zone test (Girolle)'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Modifier'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Cercle'));
+      await tester.pumpAndSettle();
+      expect(find.byType(SpotShapeScreen), findsOneWidget);
+
+      await tester.tap(
+        find.descendant(
+          of: find.byType(SpotShapeScreen),
+          matching: find.text('Annuler'),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(find.byType(SpotShapeScreen), findsNothing);
+      expect(
+        find.text('Modifier le spot'),
+        findsOneWidget,
+        reason: 'la feuille de modification reste ouverte',
+      );
+      await tester.tap(find.widgetWithText(PrimaryButton, 'Enregistrer'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Modifier le spot'), findsNothing);
+      final spot = (await SpotRepository(env.db).watchAll().first).single;
+      expect(spot.parts.single.geometry, isA<SpotCircle>());
+
+      await _disposeApp(tester, env.db);
+    },
+  );
+
+  testWidgets(
     'un spot réduit à un point affiche un pin et son libellé au-dessus',
     (tester) async {
       final db = openTestDatabase();
@@ -653,9 +777,7 @@ void main() {
   ) async {
     final db = openTestDatabase();
     final spotRepo = SpotRepository(db);
-    final photosDir = Directory.systemTemp.createTempSync(
-      'shrooom-empty-spot',
-    );
+    final photosDir = Directory.systemTemp.createTempSync('shrooom-empty-spot');
     addTearDown(() => photosDir.deleteSync(recursive: true));
     await spotRepo.upsert(
       const SpotPoint(GeoPoint(48.405, 2.701)),

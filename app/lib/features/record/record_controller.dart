@@ -190,6 +190,28 @@ class RecordController extends Notifier<RecordDraft> {
       state = state.copyWith(quantity: value < 1 ? 1 : value);
   void setLocationMode(LocationMode mode) =>
       state = state.copyWith(locationMode: mode);
+  void loadGeometry(SpotGeometry geometry) {
+    state = switch (geometry) {
+      SpotPoint(:final center) => state.copyWith(
+        locationMode: LocationMode.pin,
+        pin: LatLng(center.latitude, center.longitude),
+        polygonPoints: const [],
+      ),
+      SpotCircle(:final center, :final radiusMeters) => state.copyWith(
+        locationMode: LocationMode.circle,
+        pin: LatLng(center.latitude, center.longitude),
+        circleRadiusMeters: radiusMeters,
+        polygonPoints: const [],
+      ),
+      SpotArea(:final points) => state.copyWith(
+        locationMode: LocationMode.polygon,
+        polygonPoints: [
+          for (final p in points) LatLng(p.latitude, p.longitude),
+        ],
+      ),
+    };
+  }
+
   void setPin(LatLng pin) => state = state.copyWith(pin: pin);
   void setCircleRadius(double meters) =>
       state = state.copyWith(circleRadiusMeters: meters < 10 ? 10 : meters);

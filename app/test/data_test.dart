@@ -613,6 +613,130 @@ void main() {
     await db.close();
   });
 
+  test('spots : remplacer la forme garde le spot, fusionne un voisin chevauché et simplifie', () async {
+    final db = newDb();
+    final spotRepo = SpotRepository(db);
+    final speciesRepo = SpeciesRepository(db);
+    final dir = Directory.systemTemp.createTempSync('shrooom_replace');
+    addTearDown(() => dir.deleteSync(recursive: true));
+    final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+    final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+
+    final spotA = await spotRepo.upsert(
+      const SpotCircle(GeoPoint(48.4, 2.35), 300),
+      name: 'Zone cèpes',
+    );
+    await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: spotA.spot.id,
+        latitude: 48.4,
+        longitude: 2.35,
+        foundAt: DateTime(2026, 10, 14, 9),
+      ),
+    );
+    final spotB = await spotRepo.upsert(
+      const SpotPoint(GeoPoint(48.42, 2.35)),
+      name: 'Sous le hêtre',
+    );
+    await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: spotB.spot.id,
+        latitude: 48.42,
+        longitude: 2.35,
+        foundAt: DateTime(2026, 10, 15, 9),
+      ),
+    );
+
+    await spotRepo.replaceGeometry(
+      spotA.spot.id,
+      const SpotPoint(GeoPoint(48.4, 2.35)),
+    );
+    var rows = await spotRepo.watchAll().first;
+    final reshaped = rows.singleWhere((s) => s.spot.id == spotA.spot.id);
+    expect(rows, hasLength(2), reason: 'le point ne touche pas le spot B');
+    expect(reshaped.spot.name, 'Zone cèpes');
+    expect(reshaped.parts.single.geometry, isA<SpotPoint>());
+    expect(
+      (await findRepo.watchAll().first).map((f) => f.find.spotId),
+      unorderedEquals([spotA.spot.id, spotB.spot.id]),
+      reason: 'les récoltes restent rattachées à leur spot',
+    );
+
+    await spotRepo.replaceGeometry(
+      spotA.spot.id,
+      const SpotArea([
+        GeoPoint(48.39, 2.34),
+        GeoPoint(48.39, 2.36),
+        GeoPoint(48.43, 2.36),
+        GeoPoint(48.43, 2.34),
+      ]),
+    );
+    rows = await spotRepo.watchAll().first;
+    expect(rows, hasLength(1), reason: 'le spot B chevauché est fusionné');
+    expect(rows.single.spot.id, spotA.spot.id);
+    expect(rows.single.spot.name, 'Zone cèpes');
+    expect(
+      rows.single.parts.single.geometry,
+      isA<SpotArea>(),
+      reason: 'le point de B, recouvert par la zone, est simplifié',
+    );
+    final finds = await findRepo.watchAll().first;
+    expect(
+      finds.map((f) => f.find.spotId),
+      everyElement(spotA.spot.id),
+      reason: 'les récoltes de B passent sous le spot modifié',
+    );
+    await db.close();
+  });
+
+  test(
+    'spots : un spot sans nom qui en absorbe un nommé hérite de son nom',
+    () async {
+      final db = newDb();
+      final spotRepo = SpotRepository(db);
+
+      final anonymous = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.4, 2.35), 80),
+      );
+      await spotRepo.upsert(
+        const SpotPoint(GeoPoint(48.5, 2.35)),
+        name: 'Sous le hêtre',
+      );
+
+      await spotRepo.replaceGeometry(
+        anonymous.spot.id,
+        const SpotArea([
+          GeoPoint(48.39, 2.34),
+          GeoPoint(48.39, 2.36),
+          GeoPoint(48.51, 2.36),
+          GeoPoint(48.51, 2.34),
+        ]),
+      );
+
+      final rows = await spotRepo.watchAll().first;
+      expect(rows.single.spot.id, anonymous.spot.id);
+      expect(rows.single.spot.name, 'Sous le hêtre');
+      await db.close();
+    },
+  );
+
+  test('spots : remplacer la forme d\'un spot disparu crée un spot avec cette forme', () async {
+    final db = newDb();
+    final spotRepo = SpotRepository(db);
+
+    await spotRepo.replaceGeometry(
+      'gone',
+      const SpotPoint(GeoPoint(48.4, 2.35)),
+    );
+
+    final rows = await spotRepo.watchAll().first;
+    expect(rows.single.spot.id, isNot('gone'));
+    expect(rows.single.parts.single.geometry, isA<SpotPoint>());
+    await db.close();
+  });
+
   test('recouvrement : une zone concave ne couvre pas une zone qui traverse son échancrure', () {
     final u = [
       const GeoPoint(48.400, 2.700),

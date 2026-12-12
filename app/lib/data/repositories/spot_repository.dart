@@ -153,36 +153,11 @@ class SpotRepository {
       } else {
         final target = _pickMergeTarget(overlapping);
         targetId = target.spot.id;
-        final otherSpots = overlapping
-            .where((s) => s.spot.id != targetId)
-            .map((s) => s.spot.id)
-            .toList();
-        if (otherSpots.isNotEmpty) {
-          final otherNames = overlapping
-              .where((s) => s.spot.id != targetId && s.spot.name != null)
-              .map((s) => s.spot.name);
-          final targetName = target.spot.name ?? otherNames.firstOrNull ?? name;
-          if (targetName != null) {
-            await (_db.update(_db.spotsTable)
-                  ..where((t) => t.id.equals(targetId)))
-                .write(SpotsTableCompanion(name: Value(targetName)));
-          }
-          for (final otherId in otherSpots) {
-            await (_db.update(_db.findsTable)
-                  ..where((t) => t.spotId.equals(otherId)))
-                .write(FindsTableCompanion(spotId: Value(targetId)));
-            await (_db.update(_db.spotPartsTable)
-                  ..where((t) => t.spotId.equals(otherId)))
-                .write(SpotPartsTableCompanion(spotId: Value(targetId)));
-            await (_db.delete(
-              _db.spotsTable,
-            )..where((t) => t.id.equals(otherId))).go();
-          }
-        } else if (name != null && target.spot.name == null) {
-          await (_db.update(_db.spotsTable)
-                ..where((t) => t.id.equals(targetId)))
-              .write(SpotsTableCompanion(name: Value(name)));
-        }
+        await _absorbInto(
+          target,
+          overlapping.where((s) => s.spot.id != targetId),
+          fallbackName: name,
+        );
       }
 
       await _insertPart(spotId: targetId, geometry: geometry);
@@ -192,10 +167,61 @@ class SpotRepository {
     });
   }
 
+  Future<void> replaceGeometry(String spotId, SpotGeometry geometry) {
+    return _db.transaction(() async {
+      final all = await _loadAll();
+      final current = all.where((s) => s.spot.id == spotId).firstOrNull;
+      if (current == null) {
+        await upsert(geometry);
+        return;
+      }
+      final overlapping = all.where((s) {
+        if (s.spot.id == spotId) return false;
+        return s.parts.any(
+          (part) => geometriesOverlap(part.geometry, geometry),
+        );
+      });
+      await (_db.delete(
+        _db.spotPartsTable,
+      )..where((t) => t.spotId.equals(spotId))).go();
+      await _insertPart(spotId: spotId, geometry: geometry);
+      await _absorbInto(current, overlapping);
+      await _simplify(spotId);
+    });
+  }
+
   SpotWithParts _pickMergeTarget(Iterable<SpotWithParts> overlapping) {
     final named = overlapping.where((s) => s.spot.name != null).toList();
     if (named.isNotEmpty) return named.first;
     return overlapping.first;
+  }
+
+  Future<void> _absorbInto(
+    SpotWithParts target,
+    Iterable<SpotWithParts> others, {
+    String? fallbackName,
+  }) async {
+    final targetId = target.spot.id;
+    final absorbed = others.toList();
+    final targetName =
+        target.spot.name ??
+        absorbed.map((s) => s.spot.name).nonNulls.firstOrNull ??
+        fallbackName;
+    if (targetName != null && targetName != target.spot.name) {
+      await (_db.update(_db.spotsTable)..where((t) => t.id.equals(targetId)))
+          .write(SpotsTableCompanion(name: Value(targetName)));
+    }
+    for (final other in absorbed) {
+      await (_db.update(_db.findsTable)
+            ..where((t) => t.spotId.equals(other.spot.id)))
+          .write(FindsTableCompanion(spotId: Value(targetId)));
+      await (_db.update(_db.spotPartsTable)
+            ..where((t) => t.spotId.equals(other.spot.id)))
+          .write(SpotPartsTableCompanion(spotId: Value(targetId)));
+      await (_db.delete(
+        _db.spotsTable,
+      )..where((t) => t.id.equals(other.spot.id))).go();
+    }
   }
 
   Future<void> _insertPart({

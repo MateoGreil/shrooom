@@ -5,6 +5,7 @@ import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/geolocation.dart';
@@ -38,7 +39,12 @@ class RecordStepLocation extends ConsumerStatefulWidget {
     required this.onSaved,
     this.onConfirm,
     this.saveLabel,
-    this.initialPin,
+    this.saveErrorLabel,
+    this.title,
+    this.subtitle,
+    this.initialGeometry,
+    this.editedSpotId,
+    this.canRemoveLocation = true,
   });
 
   final VoidCallback onCancel;
@@ -46,16 +52,24 @@ class RecordStepLocation extends ConsumerStatefulWidget {
   final VoidCallback onSaved;
   final Future<void> Function(bool skipLocation)? onConfirm;
   final String? saveLabel;
-  final LatLng? initialPin;
+  final String? saveErrorLabel;
+  final String? title;
+  final String? subtitle;
+  final SpotGeometry? initialGeometry;
+  final String? editedSpotId;
+  final bool canRemoveLocation;
 
   @override
   ConsumerState<RecordStepLocation> createState() => _RecordStepLocationState();
 }
 
 class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
+  static const _maxFitRetries = 30;
+
   final MapController _mapController = MapController();
   bool _scrollLocked = false;
   bool _saving = false;
+  int _fitRetries = 0;
 
   RecordController get _controller =>
       ref.read(recordControllerProvider.notifier);
@@ -63,15 +77,15 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   @override
   void initState() {
     super.initState();
-    final initialPin = widget.initialPin;
-    if (initialPin != null) {
+    final initialGeometry = widget.initialGeometry;
+    if (initialGeometry != null) {
       Future.microtask(() {
         if (!mounted) return;
-        final controller = ref.read(recordControllerProvider.notifier);
-        if (ref.read(recordControllerProvider).pin == null) {
-          controller.setPin(initialPin);
-        }
+        ref
+            .read(recordControllerProvider.notifier)
+            .loadGeometry(initialGeometry);
       });
+      WidgetsBinding.instance.addPostFrameCallback((_) => _fitToGeometry());
     }
     ref.listenManual<AsyncValue<LatLng?>>(currentLocationProvider, (_, next) {
       if (next.isLoading) return;
@@ -89,6 +103,34 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   void dispose() {
     _mapController.dispose();
     super.dispose();
+  }
+
+  bool _hasMapSize() {
+    try {
+      final size = _mapController.camera.nonRotatedSize;
+      return size.width.isFinite && size.height.isFinite && size > Size.zero;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  void _fitToGeometry() {
+    final geometry = widget.initialGeometry;
+    if (!mounted || geometry == null) return;
+    if (!_hasMapSize()) {
+      if (_fitRetries < _maxFitRetries) {
+        _fitRetries++;
+        WidgetsBinding.instance.addPostFrameCallback((_) => _fitToGeometry());
+      }
+      return;
+    }
+    _mapController.fitCamera(
+      CameraFit.coordinates(
+        coordinates: _outlineOf(geometry),
+        padding: const EdgeInsets.all(60),
+        maxZoom: _locatedZoom,
+      ),
+    );
   }
 
   void _setScrollLocked(bool locked) {
@@ -193,7 +235,9 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     } catch (_) {
       if (!mounted) return;
       setState(() => _saving = false);
-      messenger.showSnackBar(SnackBar(content: Text(l10n.recordSaveError)));
+      messenger.showSnackBar(
+        SnackBar(content: Text(widget.saveErrorLabel ?? l10n.recordSaveError)),
+      );
     }
   }
 
@@ -210,15 +254,22 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     final draftReady = draft.hasLocation || draft.locationSkipped;
     final locationAsync = ref.watch(currentLocationProvider);
     final userLocation = locationAsync.value;
-    final waitingForLocation = locationAsync.isLoading && draft.pin == null;
+    final waitingForLocation =
+        locationAsync.isLoading &&
+        draft.pin == null &&
+        widget.initialGeometry == null;
+    final savingWithoutLocation =
+        widget.onConfirm == null || widget.canRemoveLocation;
 
     return RecordStepScaffold(
       step: 2,
       showProgress: widget.onConfirm == null,
-      title: l10n.recordStep3Title,
-      subtitle: widget.onConfirm != null
-          ? l10n.editLocationSubtitle
-          : _subtitle(l10n, draft.locationMode),
+      title: widget.title ?? l10n.recordStep3Title,
+      subtitle:
+          widget.subtitle ??
+          (widget.onConfirm != null
+              ? l10n.editLocationSubtitle
+              : _subtitle(l10n, draft.locationMode)),
       onCancel: widget.onCancel,
       cancelLabel: widget.cancelLabel,
       physics: _scrollLocked ? const NeverScrollableScrollPhysics() : null,
@@ -277,56 +328,63 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
         const SizedBox(height: 12),
         _buildLocationCard(l10n, draft, userLocation),
         const SizedBox(height: 6),
-        Center(
-          child: TextButton(
-            onPressed: _saving
-                ? null
-                : (widget.onConfirm != null
-                      ? _removeLocation
-                      : () => _save(skipLocation: true)),
-            style: TextButton.styleFrom(
-              foregroundColor: AppColors.terraInk,
-              textStyle: const TextStyle(
-                fontFamily: AppTheme.uiFont,
-                fontSize: 16.5,
-                fontWeight: FontWeight.w800,
-              ),
-            ),
-            child: Text(
-              widget.onConfirm != null
-                  ? l10n.editRemoveLocation
-                  : l10n.recordSkipLocation,
-            ),
-          ),
-        ),
-        const SizedBox(height: 2),
-        Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            const Padding(
-              padding: EdgeInsets.only(top: 3),
-              child: ShroomIcon('map', size: 15, color: AppColors.muted),
-            ),
-            const SizedBox(width: 8),
-            Expanded(
-              child: Text(
-                l10n.recordNoLocationNote,
-                style: const TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w400,
-                  color: AppColors.muted,
-                  height: 1.5,
+        if (savingWithoutLocation)
+          Center(
+            child: TextButton(
+              onPressed: _saving
+                  ? null
+                  : (widget.onConfirm != null
+                        ? _removeLocation
+                        : () => _save(skipLocation: true)),
+              style: TextButton.styleFrom(
+                foregroundColor: AppColors.terraInk,
+                textStyle: const TextStyle(
+                  fontFamily: AppTheme.uiFont,
+                  fontSize: 16.5,
+                  fontWeight: FontWeight.w800,
                 ),
               ),
+              child: Text(
+                widget.onConfirm != null
+                    ? l10n.editRemoveLocation
+                    : l10n.recordSkipLocation,
+              ),
             ),
-          ],
-        ),
+          ),
+        if (savingWithoutLocation) ...[
+          const SizedBox(height: 2),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              const Padding(
+                padding: EdgeInsets.only(top: 3),
+                child: ShroomIcon('map', size: 15, color: AppColors.muted),
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  l10n.recordNoLocationNote,
+                  style: const TextStyle(
+                    fontSize: 14,
+                    fontWeight: FontWeight.w400,
+                    color: AppColors.muted,
+                    height: 1.5,
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ],
       ],
     );
   }
 
   Widget _buildMap(RecordDraft draft, LatLng? userLocation) {
-    final anchor = draft.pin ?? widget.initialPin ?? userLocation;
+    final initialCenter = geometryCenter(widget.initialGeometry);
+    final anchor =
+        draft.pin ??
+        (initialCenter == null ? null : toLatLng(initialCenter)) ??
+        userLocation;
     return ShroomMap(
       controller: _mapController,
       center: anchor ?? defaultRecordCenter,
@@ -336,12 +394,13 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
         ..._spotShapes(draft),
         for (final spot
             in ref.watch(spotsProvider).value ?? const <SpotWithParts>[])
-          for (final part in spot.parts)
-            SpotShape(
-              geometry: part.geometry,
-              color: AppColors.muted,
-              spotId: 'existing-${spot.spot.id}',
-            ),
+          if (spot.spot.id != widget.editedSpotId)
+            for (final part in spot.parts)
+              SpotShape(
+                geometry: part.geometry,
+                color: AppColors.muted,
+                spotId: 'existing-${spot.spot.id}',
+              ),
       ],
       markers: _markers(draft),
       handles: _handles(draft),
@@ -353,14 +412,43 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     );
   }
 
+  double _metersPerDegreeLongitude(double latitude) =>
+      _metersPerDegreeLatitude * math.cos(latitude * math.pi / 180);
+
   LatLng _radiusHandlePoint(LatLng center, double radiusMeters) {
-    final metersPerDegreeLongitude =
-        _metersPerDegreeLatitude * math.cos(center.latitude * math.pi / 180);
     return LatLng(
       center.latitude,
-      center.longitude + radiusMeters / metersPerDegreeLongitude,
+      center.longitude +
+          radiusMeters / _metersPerDegreeLongitude(center.latitude),
     );
   }
+
+  List<LatLng> _outlineOf(SpotGeometry geometry) => switch (geometry) {
+    SpotPoint(:final center) => [LatLng(center.latitude, center.longitude)],
+    SpotCircle(:final center, :final radiusMeters) => [
+      LatLng(
+        center.latitude + radiusMeters / _metersPerDegreeLatitude,
+        center.longitude,
+      ),
+      LatLng(
+        center.latitude - radiusMeters / _metersPerDegreeLatitude,
+        center.longitude,
+      ),
+      LatLng(
+        center.latitude,
+        center.longitude +
+            radiusMeters / _metersPerDegreeLongitude(center.latitude),
+      ),
+      LatLng(
+        center.latitude,
+        center.longitude -
+            radiusMeters / _metersPerDegreeLongitude(center.latitude),
+      ),
+    ],
+    SpotArea(:final points) => [
+      for (final p in points) LatLng(p.latitude, p.longitude),
+    ],
+  };
 
   List<SpotShape> _spotShapes(RecordDraft draft) {
     final pin = draft.pin;

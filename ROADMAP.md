@@ -39,6 +39,7 @@ The flow for recording a mushroom you have just found, in this order:
 - **A spot is a geometric shape**: a point, a circle or an area — and it can combine several parts (e.g. circle + area)
 - **Automatic merging**: when a geometry is saved, if it overlaps an existing spot (partly or entirely) it is merged into it (as a new part of the same spot); if it overlaps several spots, they are merged into one; otherwise a new spot is created
 - **Simplification on every save**: any part entirely covered by another is removed (e.g. a circle covered by an area disappears)
+- **Editing a spot**: from its page, a spot can be renamed, deleted, or reshaped — the editor of the record flow lets you redraw it as a pin, a circle or an area, and the new shape replaces the current one (a spot touched by the new shape is merged into it, as when saving a geometry)
 - Exact rendering of spots on the map: to be defined
 
 ### ✅ Journal — « Mes champignons »

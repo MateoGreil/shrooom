@@ -22,6 +22,7 @@ import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../../core/geometry/geometry_ops.dart';
+import '../../core/geometry/spot_geometry.dart';
 import '../record/record_controller.dart';
 import '../map/spot_screen.dart';
 import '../catalogue/catalogue_screen.dart';
@@ -593,7 +594,11 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
           onSaved: () => Navigator.of(context).maybePop(),
           onConfirm: _confirm,
           saveLabel: l10n.actionSave,
-          initialPin: widget.initial,
+          initialGeometry: widget.initial == null
+              ? null
+              : SpotPoint(
+                  GeoPoint(widget.initial!.latitude, widget.initial!.longitude),
+                ),
         ),
       ),
     );

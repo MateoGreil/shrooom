@@ -615,6 +615,24 @@ abstract class AppLocalizations {
   /// **'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.'**
   String get spotDeleteConfirm;
 
+  /// Spot page: shape row of the edit sheet, then title of the shape editor
+  ///
+  /// In fr, this message translates to:
+  /// **'Forme du spot'**
+  String get spotShapeLabel;
+
+  /// Spot shape editor
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.'**
+  String get spotShapeSubtitle;
+
+  /// Spot shape editor, when saving fails
+  ///
+  /// In fr, this message translates to:
+  /// **'Impossible d\'enregistrer le spot. Réessayez.'**
+  String get spotShapeSaveError;
+
   /// Label of the date & time picker row (record flow step 2 and harvest edit sheet)
   ///
   /// In fr, this message translates to:

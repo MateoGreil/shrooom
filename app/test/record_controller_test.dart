@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:latlong2/latlong.dart';
 
 import 'package:shrooom/core/photos/photo_capture.dart';
+import 'package:shrooom/core/geometry/spot_geometry.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/features/record/record_controller.dart';
 
@@ -79,5 +80,49 @@ void main() {
       photos.every((p) => store.permanentFile(p.fileName) != null),
       isTrue,
     );
+  });
+
+  test('loadGeometry seeds the location draft from an existing shape', () {
+    final db = openTestDatabase();
+    final tempDir = Directory.systemTemp.createTempSync('shrooom_geometry');
+    addTearDown(() => tempDir.deleteSync(recursive: true));
+    final container = ProviderContainer(
+      overrides: [
+        databaseProvider.overrideWithValue(db),
+        photoStoreDirProvider.overrideWithValue(tempDir),
+      ],
+    );
+    addTearDown(container.dispose);
+    addTearDown(db.close);
+    final subscription = container.listen(recordControllerProvider, (_, _) {});
+    addTearDown(subscription.close);
+    final controller = container.read(recordControllerProvider.notifier);
+
+    controller.loadGeometry(const SpotCircle(GeoPoint(48.4, 2.7), 120));
+    var draft = container.read(recordControllerProvider);
+    expect(draft.locationMode, LocationMode.circle);
+    expect(draft.pin, const LatLng(48.4, 2.7));
+    expect(draft.circleRadiusMeters, 120);
+    expect(draft.locationGeometry, isA<SpotCircle>());
+
+    controller.loadGeometry(
+      const SpotArea([
+        GeoPoint(48.4, 2.7),
+        GeoPoint(48.401, 2.7),
+        GeoPoint(48.401, 2.702),
+      ]),
+    );
+    draft = container.read(recordControllerProvider);
+    expect(draft.locationMode, LocationMode.polygon);
+    expect(draft.polygonPoints, hasLength(3));
+    expect(draft.hasLocation, isTrue);
+    expect(draft.locationGeometry, isA<SpotArea>());
+
+    controller.loadGeometry(const SpotPoint(GeoPoint(10, 20)));
+    draft = container.read(recordControllerProvider);
+    expect(draft.locationMode, LocationMode.pin);
+    expect(draft.pin, const LatLng(10, 20));
+    expect(draft.polygonPoints, isEmpty);
+    expect(draft.locationGeometry, isA<SpotPoint>());
   });
 }

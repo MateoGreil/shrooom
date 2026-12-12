@@ -18,6 +18,8 @@ import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
+import '../record/record_controller.dart';
+import '../record/record_step_location.dart';
 import 'spot_palette.dart';
 
 final spotProvider = StreamProvider.autoDispose.family<SpotWithParts?, String>((
@@ -224,14 +226,15 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
       if (context.mounted) Navigator.of(context).maybePop();
       return;
     }
-    if (edit.name != spot.spot.name) {
-      await ref.read(spotRepositoryProvider).rename(spot.spot.id, edit.name);
+    final name = edit.name;
+    if (name != null && name != spot.spot.name) {
+      await ref.read(spotRepositoryProvider).rename(spot.spot.id, name);
     }
   }
 }
 
 class SpotEdit {
-  const SpotEdit({required this.name, this.deleted = false});
+  const SpotEdit({this.name, this.deleted = false});
 
   final String? name;
   final bool deleted;
@@ -278,15 +281,27 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
       ),
     );
     if (confirmed == true && mounted) {
-      Navigator.pop(
-        context,
-        SpotEdit(name: _nameController.text, deleted: true),
-      );
+      Navigator.pop(context, const SpotEdit(deleted: true));
     }
   }
 
+  String? get _pendingName =>
+      _nameController.text == (widget.spot.spot.name ?? '')
+      ? null
+      : _nameController.text;
+
   void _save() {
-    Navigator.pop(context, SpotEdit(name: _nameController.text));
+    Navigator.pop(context, SpotEdit(name: _pendingName));
+  }
+
+  Future<void> _editShape() async {
+    final saved = await Navigator.of(context).push<bool>(
+      MaterialPageRoute<bool>(
+        builder: (_) => SpotShapeScreen(spot: widget.spot),
+      ),
+    );
+    if (saved != true || !mounted) return;
+    Navigator.pop(context, SpotEdit(name: _pendingName));
   }
 
   @override
@@ -312,6 +327,12 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
             _SheetLabel(l10n.spotRenameLabel),
             TextField(controller: _nameController, onSubmitted: (_) => _save()),
             const SizedBox(height: 10),
+            _SheetLabel(l10n.spotShapeLabel),
+            _ShapeField(
+              value: _shapeKindLabel(l10n, widget.spot.parts.first.geometry),
+              onTap: _editShape,
+            ),
+            const SizedBox(height: 14),
             Row(
               children: [
                 Expanded(
@@ -331,6 +352,103 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
               ],
             ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+class SpotShapeScreen extends ConsumerStatefulWidget {
+  const SpotShapeScreen({super.key, required this.spot});
+
+  final SpotWithParts spot;
+
+  @override
+  ConsumerState<SpotShapeScreen> createState() => _SpotShapeScreenState();
+}
+
+class _SpotShapeScreenState extends ConsumerState<SpotShapeScreen> {
+  Future<void> _confirm(bool _) async {
+    final geometry = ref.read(recordControllerProvider).locationGeometry;
+    if (geometry == null) {
+      throw StateError('Cannot save a spot without a shape');
+    }
+    await ref
+        .read(spotRepositoryProvider)
+        .replaceGeometry(widget.spot.spot.id, geometry);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return Scaffold(
+      backgroundColor: AppColors.bg,
+      body: SafeArea(
+        bottom: false,
+        child: RecordStepLocation(
+          onCancel: () => Navigator.of(context).maybePop(),
+          onSaved: () => Navigator.of(context).pop(true),
+          onConfirm: _confirm,
+          saveLabel: l10n.actionSave,
+          saveErrorLabel: l10n.spotShapeSaveError,
+          title: l10n.spotShapeLabel,
+          subtitle: l10n.spotShapeSubtitle,
+          initialGeometry: widget.spot.parts.first.geometry,
+          editedSpotId: widget.spot.spot.id,
+          canRemoveLocation: false,
+        ),
+      ),
+    );
+  }
+}
+
+String _shapeKindLabel(AppLocalizations l10n, SpotGeometry geometry) =>
+    switch (geometry) {
+      SpotPoint() => l10n.locationModePin,
+      SpotCircle() => l10n.locationModeCircle,
+      SpotArea() => l10n.locationModePolygon,
+    };
+
+class _ShapeField extends StatelessWidget {
+  const _ShapeField({required this.value, required this.onTap});
+
+  final String value;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: AppLocalizations.of(context).spotShapeLabel,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(10),
+        child: Container(
+          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+          decoration: BoxDecoration(
+            color: AppColors.surfaceAlt,
+            borderRadius: BorderRadius.circular(10),
+            border: Border.all(color: AppColors.line),
+          ),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  value,
+                  style: const TextStyle(
+                    fontSize: 15,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.ink,
+                  ),
+                ),
+              ),
+              const ShroomIcon(
+                'chevron-right',
+                size: 20,
+                color: AppColors.muted,
+              ),
+            ],
+          ),
         ),
       ),
     );
