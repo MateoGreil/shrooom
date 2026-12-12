@@ -124,52 +124,59 @@ class SpotRepository {
 
   /// Sauvegarde une géométrie de spot : fusionne dans un spot chevauché
   /// (ou en crée un nouveau), puis simplifie les parties.
-  Future<SpotWithParts> upsert(SpotGeometry geometry, {String? name}) async {
-    final all = await _loadAll();
-    final overlapping = all.where(
-      (s) => s.parts.any((part) => geometriesOverlap(part.geometry, geometry)),
-    );
+  Future<SpotWithParts> upsert(SpotGeometry geometry, {String? name}) {
+    return _db.transaction(() async {
+      final all = await _loadAll();
+      final overlapping = all.where(
+        (s) =>
+            s.parts.any((part) => geometriesOverlap(part.geometry, geometry)),
+      );
 
-    String targetId;
-    if (overlapping.isEmpty) {
-      targetId = newId();
-      await _db
-          .into(_db.spotsTable)
-          .insert(SpotsTableCompanion.insert(id: targetId, name: Value(name)));
-    } else {
-      final target = _pickMergeTarget(overlapping);
-      targetId = target.spot.id;
-      final otherSpots = overlapping
-          .where((s) => s.spot.id != targetId)
-          .map((s) => s.spot.id)
-          .toList();
-      if (otherSpots.isNotEmpty) {
-        final targetName = target.spot.name ?? name;
-        if (targetName != null) {
+      String targetId;
+      if (overlapping.isEmpty) {
+        targetId = newId();
+        await _db
+            .into(_db.spotsTable)
+            .insert(
+              SpotsTableCompanion.insert(id: targetId, name: Value(name)),
+            );
+      } else {
+        final target = _pickMergeTarget(overlapping);
+        targetId = target.spot.id;
+        final otherSpots = overlapping
+            .where((s) => s.spot.id != targetId)
+            .map((s) => s.spot.id)
+            .toList();
+        if (otherSpots.isNotEmpty) {
+          final targetName = target.spot.name ?? name;
+          if (targetName != null) {
+            await (_db.update(_db.spotsTable)
+                  ..where((t) => t.id.equals(targetId)))
+                .write(SpotsTableCompanion(name: Value(targetName)));
+          }
+          for (final otherId in otherSpots) {
+            await (_db.update(_db.findsTable)
+                  ..where((t) => t.spotId.equals(otherId)))
+                .write(FindsTableCompanion(spotId: Value(targetId)));
+            await (_db.update(_db.spotPartsTable)
+                  ..where((t) => t.spotId.equals(otherId)))
+                .write(SpotPartsTableCompanion(spotId: Value(targetId)));
+            await (_db.delete(
+              _db.spotsTable,
+            )..where((t) => t.id.equals(otherId))).go();
+          }
+        } else if (name != null && target.spot.name == null) {
           await (_db.update(_db.spotsTable)
                 ..where((t) => t.id.equals(targetId)))
-              .write(SpotsTableCompanion(name: Value(targetName)));
+              .write(SpotsTableCompanion(name: Value(name)));
         }
-        for (final otherId in otherSpots) {
-          await (_db.update(_db.findsTable)
-                ..where((t) => t.spotId.equals(otherId)))
-              .write(FindsTableCompanion(spotId: Value(targetId)));
-          await (_db.update(_db.spotPartsTable)
-                ..where((t) => t.spotId.equals(otherId)))
-              .write(SpotPartsTableCompanion(spotId: Value(targetId)));
-          await (_db.delete(
-            _db.spotsTable,
-          )..where((t) => t.id.equals(otherId))).go();
-        }
-      } else if (name != null && target.spot.name == null) {
-        await (_db.update(_db.spotsTable)..where((t) => t.id.equals(targetId)))
-            .write(SpotsTableCompanion(name: Value(name)));
       }
-    }
 
-    await _insertPart(spotId: targetId, geometry: geometry);
-    await _simplify(targetId);
-    return (await _loadAll()).firstWhere((s) => s.spot.id == targetId);
+      await _insertPart(spotId: targetId, geometry: geometry);
+      await _simplify(targetId);
+      final spots = await _loadAll();
+      return spots.firstWhere((s) => s.spot.id == targetId);
+    });
   }
 
   SpotWithParts _pickMergeTarget(Iterable<SpotWithParts> overlapping) {

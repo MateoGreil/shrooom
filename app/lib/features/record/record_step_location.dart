@@ -57,6 +57,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   void initState() {
     super.initState();
     ref.listenManual<AsyncValue<LatLng?>>(currentLocationProvider, (_, next) {
+      if (next.isLoading) return;
       final here = next.value;
       if (here == null) return;
       Future.microtask(() {
@@ -132,12 +133,9 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   Future<void> _recenter() async {
-    var here = ref.read(currentLocationProvider).value;
-    if (here == null) {
-      ref.invalidate(currentLocationProvider);
-      here = await ref.read(currentLocationProvider.future);
-    }
-    if (here == null || !mounted) return;
+    ref.invalidate(currentLocationProvider);
+    var here = await ref.read(currentLocationProvider.future);
+    if (here == null) return;
     _mapController.move(
       here,
       math.max(_mapController.camera.zoom, _locatedZoom),

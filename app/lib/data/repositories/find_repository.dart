@@ -3,6 +3,7 @@ import 'package:drift/drift.dart';
 import '../../core/utils/new_id.dart';
 import '../db/database.dart';
 import '../photo_store.dart';
+import 'species_repository.dart';
 
 class DraftPhoto {
   DraftPhoto({
@@ -53,10 +54,11 @@ class FindWithDetails {
 }
 
 class FindRepository {
-  FindRepository(this._db, this._photoStore);
+  FindRepository(this._db, this._photoStore, this._speciesRepository);
 
   final AppDatabase _db;
   final PhotoStore _photoStore;
+  final SpeciesRepository _speciesRepository;
 
   Stream<List<FindWithDetails>> watchAll() {
     final query = _db.select(_db.findsTable).join([
@@ -192,13 +194,33 @@ class FindRepository {
   }
 
   Future<void> delete(String findId) async {
-    final photos = await (_db.select(
-      _db.findPhotosTable,
-    )..where((t) => t.findId.equals(findId))).get();
+    final find = await (_db.select(
+      _db.findsTable,
+    )..where((t) => t.id.equals(findId))).getSingleOrNull();
+    if (find == null) return;
+    final photos = await _db.transaction(() async {
+      final rows = await (_db.select(
+        _db.findPhotosTable,
+      )..where((t) => t.findId.equals(findId))).get();
+      await (_db.delete(
+        _db.findsTable,
+      )..where((t) => t.id.equals(findId))).go();
+      await _deleteOrphanSpot(find.spotId);
+      return rows;
+    });
     for (final photo in photos) {
       await _photoStore.deletePermanent(photo.fileName);
     }
-    await (_db.delete(_db.findsTable)..where((t) => t.id.equals(findId))).go();
+  }
+
+  Future<void> _deleteOrphanSpot(String? spotId) async {
+    if (spotId == null) return;
+    await _db.customUpdate(
+      'DELETE FROM spots_table WHERE id = ? '
+      'AND NOT EXISTS (SELECT 1 FROM finds_table WHERE spot_id = ?)',
+      variables: [Variable.withString(spotId), Variable.withString(spotId)],
+      updates: {_db.spotsTable},
+    );
   }
 
   Future<void> attachToSpot(String findId, String? spotId) async {
@@ -207,7 +229,6 @@ class FindRepository {
     );
   }
 
-  /// Incrémente la quantité (bouton +1 de l'accueil), minimum 1.
   Future<void> update(String findId, {int? quantity, bool? uncertain}) async {
     await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
       FindsTableCompanion(
@@ -219,36 +240,61 @@ class FindRepository {
 
   Future<void> updateLocation(
     String findId, {
-    required double latitude,
-    required double longitude,
+    required double? latitude,
+    required double? longitude,
     String? spotId,
   }) async {
-    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
-      FindsTableCompanion(
-        latitude: Value(latitude),
-        longitude: Value(longitude),
-        spotId: Value(spotId),
-      ),
-    );
-  }
-
-  Future<void> clearLocation(String findId) async {
-    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
-      const FindsTableCompanion(
-        latitude: Value(null),
-        longitude: Value(null),
-        spotId: Value(null),
-      ),
-    );
-  }
-
-  Future<void> incrementQuantity(String findId, {int delta = 1}) async {
-    final find = await (_db.select(
+    final previous = await (_db.select(
       _db.findsTable,
     )..where((t) => t.id.equals(findId))).getSingle();
-    final next = (find.quantity ?? 1) + delta;
-    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
-      FindsTableCompanion(quantity: Value(next < 1 ? 1 : next)),
+    await _db.transaction(() async {
+      await (_db.update(
+        _db.findsTable,
+      )..where((t) => t.id.equals(findId))).write(
+        FindsTableCompanion(
+          latitude: Value(latitude),
+          longitude: Value(longitude),
+          spotId: Value(spotId),
+        ),
+      );
+      if (previous.spotId != spotId) await _deleteOrphanSpot(previous.spotId);
+    });
+  }
+
+  Future<void> clearLocation(String findId) =>
+      updateLocation(findId, latitude: null, longitude: null, spotId: null);
+
+  Future<void> incrementQuantity(String findId, {int delta = 1}) {
+    return _db.customUpdate(
+      'UPDATE finds_table SET quantity = MAX(1, COALESCE(quantity, 1) + ?) '
+      'WHERE id = ?',
+      variables: [Variable.withInt(delta), Variable.withString(findId)],
+      updates: {_db.findsTable},
+    );
+  }
+
+  Future<void> reassignSpecies(String findId, String name) async {
+    final species = await _speciesRepository.getOrCreateByName(name);
+    final previous = await (_db.select(
+      _db.findsTable,
+    )..where((t) => t.id.equals(findId))).getSingle();
+    if (previous.speciesId == species.id) return;
+    await _db.transaction(() async {
+      await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
+          .write(FindsTableCompanion(speciesId: Value(species.id)));
+      await _deleteOrphanSpecies(previous.speciesId);
+    });
+  }
+
+  Future<void> _deleteOrphanSpecies(String speciesId) async {
+    await _db.customUpdate(
+      'DELETE FROM species_table WHERE id = ? '
+      'AND NOT EXISTS (SELECT 1 FROM finds_table WHERE species_id = ?)',
+      variables: [
+        Variable.withString(speciesId),
+        Variable.withString(speciesId),
+      ],
+      updates: {_db.speciesTable},
     );
   }
 

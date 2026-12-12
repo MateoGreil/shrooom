@@ -89,7 +89,8 @@ Future<MapTestEnv> _seededEnv() async {
   final spotRepo = SpotRepository(db);
   final findRepo = FindRepository(
     db,
-    PhotoStore(Directory('shrooom-map-test-photos')),
+    PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-test-photos')),
+    speciesRepo,
   );
 
   final species = await speciesRepo.getOrCreateByName('Girolle');

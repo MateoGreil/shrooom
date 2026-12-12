@@ -37,5 +37,6 @@ final findRepositoryProvider = Provider<FindRepository>(
   (ref) => FindRepository(
     ref.watch(databaseProvider),
     ref.watch(photoStoreProvider),
+    ref.watch(speciesRepositoryProvider),
   ),
 );

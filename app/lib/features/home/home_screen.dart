@@ -15,6 +15,7 @@ import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/plus_one_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../record/record_controller.dart';
 import '../record/record_flow_screen.dart';
 import '../species/species_screen.dart';
 
@@ -334,13 +335,13 @@ class _CameraIconButton extends StatelessWidget {
   }
 }
 
-class _RecordCta extends StatelessWidget {
+class _RecordCta extends ConsumerWidget {
   const _RecordCta({required this.label});
 
   final String label;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(AppRadius.card),
@@ -353,9 +354,14 @@ class _RecordCta extends StatelessWidget {
         ],
       ),
       child: FilledButton.icon(
-        onPressed: () => Navigator.of(context).push(
-          MaterialPageRoute<void>(builder: (_) => const RecordFlowScreen()),
-        ),
+        onPressed: () {
+          ref.invalidate(currentLocationProvider);
+          Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => const RecordFlowScreen(),
+            ),
+          );
+        },
         style: FilledButton.styleFrom(
           elevation: 0,
           backgroundColor: AppColors.forest,

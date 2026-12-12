@@ -36,7 +36,7 @@ void main() {
       await tester.runAsync(() async {
         final store = PhotoStore(tmpDir);
         final speciesRepo = SpeciesRepository(db);
-        final findRepo = FindRepository(db, store);
+        final findRepo = FindRepository(db, store, SpeciesRepository(db));
         final girolle = await speciesRepo.getOrCreateByName('Girolle');
         final saved = await findRepo.save(
           FindDraft(

@@ -127,7 +127,7 @@ void main() {
       final tmpDir = await Directory.systemTemp.createTemp('shrooom-rename');
       addTearDown(() async => tmpDir.delete(recursive: true));
       final store = PhotoStore(tmpDir);
-      final findRepo = FindRepository(db, store);
+      final findRepo = FindRepository(db, store, SpeciesRepository(db));
 
       final cepe = await speciesRepo.getOrCreateByName('Cèpe');
       final bolet = await speciesRepo.getOrCreateByName('Bolet');
@@ -238,7 +238,7 @@ void main() {
     final speciesRepo = SpeciesRepository(db);
     final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
     addTearDown(() async => tmpDir.delete(recursive: true));
-    final findRepo = FindRepository(db, PhotoStore(tmpDir));
+    final findRepo = FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db));
 
     final spot = await spotRepo.upsert(
       const SpotCircle(GeoPoint(48.400, 2.350), 300),
@@ -275,7 +275,7 @@ void main() {
       addTearDown(() async => tmpDir.delete(recursive: true));
       final store = PhotoStore(tmpDir);
       final speciesRepo = SpeciesRepository(db);
-      final repo = FindRepository(db, store);
+      final repo = FindRepository(db, store, SpeciesRepository(db));
 
       final species = await speciesRepo.getOrCreateByName('Girolle');
       final file = await store.saveTemporary(tinyPng, fileExtension: 'png');
@@ -319,6 +319,165 @@ void main() {
       await db.close();
     },
   );
+
+  test('spots : upsert n\'émet un état intermédiaire et supprime les spots orphelins', () async {
+    final db = newDb();
+    final dir = Directory.systemTemp.createTempSync('shrooom_orphan');
+    final speciesRepo = SpeciesRepository(db);
+    final spotRepo = SpotRepository(db);
+    final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+    final girolle = await speciesRepo.getOrCreateByName('Girolle');
+
+    final emissions = <List<SpotWithParts>>[];
+    final sub = spotRepo.watchAll().listen(emissions.add);
+    await Future<void>.delayed(const Duration(milliseconds: 50));
+
+    final spot = await spotRepo.upsert(
+      SpotCircle(const GeoPoint(48.40, 2.70), 80),
+    );
+    final find = await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: spot.spot.id,
+        latitude: 48.40,
+        longitude: 2.70,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 9),
+        photos: const [],
+      ),
+    );
+
+    await findRepo.delete(find.id);
+    final remaining = await spotRepo.watchAll().first;
+    expect(remaining, isEmpty, reason: 'le spot sans trouvaille doit disparaître');
+    final shapesAfterUpsert = emissions.where((e) => e.isNotEmpty).toList();
+    final totalParts = shapesAfterUpsert.fold<int>(
+      0,
+      (sum, e) => sum + e.fold<int>(0, (n, s) => n + s.parts.length),
+    );
+    expect(totalParts, greaterThan(0));
+    expect(
+      shapesAfterUpsert.last.single.parts.length,
+      1,
+      reason: 'l\'état final après upsert est une seule partie simplifiée',
+    );
+
+    await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: null,
+        latitude: null,
+        longitude: null,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 9),
+        photos: const [],
+      ),
+    );
+    final cleared = await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: null,
+        latitude: 48.40,
+        longitude: 2.70,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 9),
+        photos: const [],
+      ),
+    );
+    final attached = await spotRepo.upsert(
+      SpotCircle(const GeoPoint(48.40, 2.70), 80),
+    );
+    await findRepo.updateLocation(
+      cleared.id,
+      latitude: 48.40,
+      longitude: 2.70,
+      spotId: attached.spot.id,
+    );
+    expect((await spotRepo.watchAll().first), hasLength(1));
+    await findRepo.clearLocation(cleared.id);
+    expect(await spotRepo.watchAll().first, isEmpty);
+
+    await sub.cancel();
+    await db.close();
+    dir.deleteSync(recursive: true);
+  });
+
+  test('réassignation d\'espèce : une seule trouvaille change, l\'espèce orpheline est supprimée', () async {
+    final db = newDb();
+    final dir = Directory.systemTemp.createTempSync('shrooom_reassign');
+    final speciesRepo = SpeciesRepository(db);
+    final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+    final girolle = await speciesRepo.getOrCreateByName('Girolle');
+    final chanterelle = await speciesRepo.getOrCreateByName('Chanterelle');
+
+    final a = await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: null,
+        latitude: null,
+        longitude: null,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 9),
+        photos: const [],
+      ),
+    );
+    final b = await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: null,
+        latitude: null,
+        longitude: null,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 10),
+        photos: const [],
+      ),
+    );
+
+    await findRepo.reassignSpecies(a.id, 'chanterelle');
+    final all = (await findRepo.watchAll().first)!;
+    final byId = {for (final f in all) f.find.id: f};
+    expect(byId[a.id]!.species.id, chanterelle.id);
+    expect(byId[b.id]!.species.id, girolle.id);
+    final species = await db.select(db.speciesTable).get();
+    expect(species.map((s) => s.name), unorderedEquals(['Girolle', 'Chanterelle']));
+
+    await findRepo.reassignSpecies(b.id, 'chanterelle');
+    final after = await db.select(db.speciesTable).get();
+    expect(after.map((s) => s.name), ['Chanterelle']);
+    await db.close();
+    dir.deleteSync(recursive: true);
+  });
+
+  test('quantité : +1 atomique et plancher à 1', () async {
+    final db = newDb();
+    final dir = Directory.systemTemp.createTempSync('shrooom_qty');
+    final speciesRepo = SpeciesRepository(db);
+    final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+    final girolle = await speciesRepo.getOrCreateByName('Girolle');
+    final find = await findRepo.save(
+      FindDraft(
+        speciesId: girolle.id,
+        spotId: null,
+        latitude: null,
+        longitude: null,
+        quantity: 1,
+        uncertain: false,
+        foundAt: DateTime(2026, 10, 14, 9),
+        photos: const [],
+      ),
+    );
+    await findRepo.incrementQuantity(find.id);
+    await findRepo.incrementQuantity(find.id, delta: -5);
+    final row = await (db.select(db.findsTable)..where((t) => t.id.equals(find.id))).getSingle();
+    expect(row.quantity, 1);
+    await db.close();
+    dir.deleteSync(recursive: true);
+  });
 
   test('distance haversine : ordre de grandeur contrôlé', () {
     final d = distanceMeters(48.40, 2.35, 48.401, 2.351);

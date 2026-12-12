@@ -88,7 +88,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final spots = ref.read(spotsProvider).value;
     final finds = ref.read(findsProvider).value;
     final location = ref.read(currentLocationProvider);
-    if (spots == null || finds == null || location.isLoading) return;
+    if (spots == null || finds == null) return;
     _didFitCamera = true;
     if (_userMoved) return;
 
@@ -109,8 +109,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     }
   }
 
-  void _recenter() {
-    final location = ref.read(currentLocationProvider).value;
+  Future<void> _recenter() async {
+    ref.invalidate(currentLocationProvider);
+    final location = await ref.read(currentLocationProvider.future);
+    if (!mounted) return;
     _mapController.move(location ?? _defaultCenter, _recenterZoom);
   }
 

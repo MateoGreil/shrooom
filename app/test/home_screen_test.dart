@@ -69,7 +69,7 @@ void main() {
       (tester) async {
     final species =
         await SpeciesRepository(db).getOrCreateByName('Cèpe de Bordeaux');
-    await FindRepository(db, PhotoStore(tmpDir)).save(
+    await FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db)).save(
       FindDraft(
         speciesId: species.id,
         quantity: 1,
@@ -97,7 +97,7 @@ void main() {
 
   testWidgets('a find from another day does not appear today', (tester) async {
     final species = await SpeciesRepository(db).getOrCreateByName('Girolle');
-    await FindRepository(db, PhotoStore(tmpDir)).save(
+    await FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db)).save(
       FindDraft(
         speciesId: species.id,
         quantity: 2,

@@ -64,7 +64,7 @@ void main() {
     await tester.runAsync(() async {
       final store = PhotoStore(tmpDir);
       final speciesRepo = SpeciesRepository(db);
-      final findRepo = FindRepository(db, store);
+      final findRepo = FindRepository(db, store, SpeciesRepository(db));
 
       final cepe = await speciesRepo.getOrCreateByName('Cèpe de Bordeaux');
       final girolle = await speciesRepo.getOrCreateByName('Girolle');

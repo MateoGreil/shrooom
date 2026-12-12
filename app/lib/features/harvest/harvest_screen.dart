@@ -99,18 +99,21 @@ class HarvestScreen extends ConsumerWidget {
             const SizedBox(height: 18),
             _LocationRow(
               entry: entry,
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => EditLocationScreen(
-                    findId: entry.find.id,
-                    initial:
-                        entry.find.latitude == null ||
-                            entry.find.longitude == null
-                        ? null
-                        : LatLng(entry.find.latitude!, entry.find.longitude!),
+              onTap: () {
+                ref.invalidate(currentLocationProvider);
+                Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => EditLocationScreen(
+                      findId: entry.find.id,
+                      initial:
+                          entry.find.latitude == null ||
+                              entry.find.longitude == null
+                          ? null
+                          : LatLng(entry.find.latitude!, entry.find.longitude!),
+                    ),
                   ),
-                ),
-              ),
+                );
+              },
             ),
           ],
         ),
