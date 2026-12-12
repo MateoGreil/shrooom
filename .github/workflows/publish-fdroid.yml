@@ -101,12 +101,12 @@ jobs:
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
-          Attention : le passage au catalogue supprime les récoltes, photos et espèces saisies librement dans la version 1.0.0 ou antérieure. Les spots nommés sont conservés.
+          Warning: switching to the catalogue deletes the harvests, photos and freely typed species from version 1.0.0 or earlier. Named spots are kept.
 
-          Catalogue hors ligne en français, recherche, favoris, fiches illustrées et sélection depuis le catalogue lors de la saisie. Une fiche ne permet pas de décider de la comestibilité d’une récolte.
+          Offline catalogue in French, search, favorites, illustrated sheets and catalogue selection while typing. A sheet does not decide whether a harvest is edible.
           EOF
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/8.txt <<'EOF'
-          Sur la carte, un spot nommé affiche désormais son nom suivi de l’espèce entre parenthèses, et un spot sans récolte garde son nom. Les libellés longs passent sur deux lignes au lieu de déborder.
+          On the map, a named spot now shows its name followed by the species in parentheses, and a spot without a harvest keeps its name. Long labels wrap to a second line instead of overflowing.
           EOF
       - name: Extract app icon from the APK
         run: |
