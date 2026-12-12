@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart' hide Path;
 
+import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../l10n/app_localizations.dart';
@@ -171,9 +172,47 @@ class _ShroomMapState extends State<ShroomMap> {
   }
 
   Widget _shapesLayer() {
+    final zonesBySpot = <String?>{};
+    for (final shape in widget.spotShapes) {
+      if (shape.geometry is! SpotPoint) zonesBySpot.add(shape.spotId);
+    }
+    final pointPins = <SpotShape>[];
+    for (final shape in widget.spotShapes) {
+      if (shape.geometry is! SpotPoint) continue;
+      final point = (shape.geometry as SpotPoint).center;
+      final covered = widget.spotShapes.any(
+        (other) =>
+            other.spotId == shape.spotId &&
+            other.geometry is! SpotPoint &&
+            geometryContains(other.geometry, point),
+      );
+      if (!covered) pointPins.add(shape);
+    }
+
     return Stack(
       children: [
-        _SpotShapesLayer(shapes: widget.spotShapes),
+        _SpotShapesLayer(
+          shapes: [
+            for (final shape in widget.spotShapes)
+              if (shape.geometry is! SpotPoint) shape,
+          ],
+        ),
+        if (pointPins.isNotEmpty)
+          MarkerLayer(
+            markers: [
+              for (final pin in pointPins)
+                Marker(
+                  point: _labelAnchor(pin.geometry),
+                  width: 30,
+                  height: 36,
+                  alignment: Alignment.bottomCenter,
+                  child: GestureDetector(
+                    onTap: pin.onTap,
+                    child: ShroomPin(color: pin.color, size: 30),
+                  ),
+                ),
+            ],
+          ),
         if (widget.spotShapes.any((s) => s.label != null))
           MarkerLayer(
             markers: [
@@ -184,9 +223,18 @@ class _ShroomMapState extends State<ShroomMap> {
                         ? toLatLng(shape.labelAnchor!)
                         : _labelAnchor(shape.geometry),
                     width: 240,
-                    height: 32,
-                    alignment: Alignment.center,
-                    child: Center(
+                    height: 82,
+                    alignment:
+                        (shape.spotId == null ||
+                            zonesBySpot.contains(shape.spotId))
+                        ? Alignment.center
+                        : Alignment.bottomCenter,
+                    child: Align(
+                      alignment:
+                          (shape.spotId == null ||
+                              zonesBySpot.contains(shape.spotId))
+                          ? Alignment.center
+                          : Alignment.topCenter,
                       child: GestureDetector(
                         onTap: shape.onTap,
                         child: _SpotLabel(shape.label!, shape.color),
@@ -438,7 +486,6 @@ class SpotShapesPainter extends CustomPainter {
 
   static const _fillAlpha = 0.14;
   static const _borderWidth = 2.0;
-  static const _pointRadius = 6.0;
   static const _distance = Distance();
 
   @override
@@ -478,16 +525,10 @@ class SpotShapesPainter extends CustomPainter {
           break;
       }
     }
-    if (zones.isEmpty && freePoints.isEmpty) return;
-
-    final zoneBounds = zones.isEmpty
-        ? Rect.zero
-        : zones
-              .map((path) => path.getBounds())
-              .reduce((a, b) => a.expandToInclude(b));
-    final bounds = freePoints.isEmpty
-        ? zoneBounds
-        : zoneBounds.expandToInclude(_boundsOf(freePoints));
+    if (zones.isEmpty) return;
+    final bounds = zones
+        .map((path) => path.getBounds())
+        .reduce((a, b) => a.expandToInclude(b));
     final worldWidth = camera.getWorldWidthAtZoom();
     final firstCopy = (-bounds.right / worldWidth).ceil();
     final lastCopy = ((size.width - bounds.left) / worldWidth).floor();
@@ -496,24 +537,9 @@ class SpotShapesPainter extends CustomPainter {
     for (var copy = firstCopy; copy <= lastCopy; copy++) {
       final shift = Offset(worldWidth * copy, 0);
       final shifted = [for (final zone in zones) zone.shift(shift)];
-      if (shifted.isNotEmpty) {
-        _paintZone(canvas, shifted, [
-          for (final inner in inners) inner.shift(shift),
-        ], color: color);
-      }
-      for (final center in freePoints) {
-        final point = center + shift;
-        if (shifted.any((path) => path.contains(point))) continue;
-        canvas.drawCircle(point, _pointRadius, Paint()..color = color);
-        canvas.drawCircle(
-          point,
-          _pointRadius,
-          Paint()
-            ..style = PaintingStyle.stroke
-            ..strokeWidth = _borderWidth
-            ..color = AppColors.surface,
-        );
-      }
+      _paintZone(canvas, shifted, [
+        for (final inner in inners) inner.shift(shift),
+      ], color: color);
     }
   }
 
@@ -603,20 +629,6 @@ class SpotShapesPainter extends CustomPainter {
       path.lineTo(moved.dx, moved.dy);
     }
     return path..close();
-  }
-
-  Rect _boundsOf(List<Offset> points) {
-    var left = points.first.dx;
-    var top = points.first.dy;
-    var right = left;
-    var bottom = top;
-    for (final point in points) {
-      left = math.min(left, point.dx);
-      top = math.min(top, point.dy);
-      right = math.max(right, point.dx);
-      bottom = math.max(bottom, point.dy);
-    }
-    return Rect.fromLTRB(left, top, right, bottom).inflate(_pointRadius);
   }
 
   @override

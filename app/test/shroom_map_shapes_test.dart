@@ -2,11 +2,13 @@ import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:shrooom/core/geometry/spot_geometry.dart';
 import 'package:shrooom/core/theme/app_colors.dart';
+import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/shroom_map.dart';
 
 const _size = Size(400, 400);
@@ -153,18 +155,67 @@ void main() {
     },
   );
 
-  test('un point isolé reste un disque plein', () async {
-    final bytes = await _paint([
-      const SpotShape(geometry: SpotPoint(GeoPoint(48.4, 2.7))),
-    ]);
+  test(
+    'les points ne sont plus peints par le painter (marqueurs pin à la place)',
+    () async {
+      final bytes = await _paint([
+        const SpotShape(geometry: SpotPoint(GeoPoint(48.4, 2.7))),
+      ]);
 
-    final center = _screen(_center);
-    final index =
-        (center.dy.round() * _size.width.toInt() + center.dx.round()) * 4;
-    final forest = AppColors.forest.toARGB32();
-    expect(bytes.getUint8(index + 3), 255);
-    expect(bytes.getUint8(index), (forest >> 16) & 0xFF);
-    expect(bytes.getUint8(index + 1), (forest >> 8) & 0xFF);
-    expect(bytes.getUint8(index + 2), forest & 0xFF);
-  });
+      var painted = 0;
+      for (var i = 3; i < bytes.lengthInBytes; i += 4) {
+        if (bytes.getUint8(i) > 0) painted++;
+      }
+      expect(painted, 0);
+    },
+  );
+
+  testWidgets(
+    'un spot réduit à un point montre un pin et son libellé au-dessus',
+    (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          localizationsDelegates: const [
+            ...AppLocalizations.localizationsDelegates,
+            ...GlobalMaterialLocalizations.delegates,
+          ],
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: Scaffold(
+            body: ShroomMap(
+              center: _center,
+              zoom: 15,
+              spotShapes: const [
+                SpotShape(
+                  spotId: 'spot',
+                  label: 'cepe',
+                  labelAnchor: GeoPoint(48.4, 2.7),
+                  geometry: SpotPoint(GeoPoint(48.4, 2.7)),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
+      final pinMarkers = [
+        for (final layer in layers)
+          for (final marker in layer.markers)
+            if (marker.width == 30) marker,
+      ];
+      expect(pinMarkers, hasLength(1));
+      expect(pinMarkers.single.alignment, Alignment.bottomCenter);
+      expect(find.byType(ShroomPin), findsOneWidget);
+
+      final labelMarkers = [
+        for (final layer in layers)
+          for (final marker in layer.markers)
+            if (marker.width == 240) marker,
+      ];
+      expect(labelMarkers, hasLength(1));
+      expect(labelMarkers.single.alignment, Alignment.bottomCenter);
+      expect(labelMarkers.single.height, 82);
+    },
+  );
 }

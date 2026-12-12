@@ -300,7 +300,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             color: color,
             label: i == 0 ? label : null,
             labelAnchor: labelAnchor,
-            onTap: i == 0 ? () => _openSpot(spot.spot.id) : null,
+            onTap: () => _openSpot(spot.spot.id),
             spotId: spot.spot.id,
           ),
         );
