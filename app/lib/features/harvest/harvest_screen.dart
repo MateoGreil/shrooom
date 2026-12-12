@@ -75,7 +75,7 @@ class HarvestScreen extends ConsumerWidget {
               children: [
                 Text(
                   DateFormat(
-                    'EEEE d MMMM',
+                    'EEEE d MMMM · HH:mm',
                     l10n.localeName,
                   ).format(entry.find.foundAt),
                   style: const TextStyle(
