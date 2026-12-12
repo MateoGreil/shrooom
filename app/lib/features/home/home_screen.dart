@@ -43,44 +43,66 @@ class HomeScreen extends ConsumerWidget {
 
     return Scaffold(
       body: SafeArea(
-        child: LayoutBuilder(
-          builder: (context, constraints) => SingleChildScrollView(
-            child: ConstrainedBox(
-              constraints: BoxConstraints(minHeight: constraints.maxHeight),
-              child: IntrinsicHeight(
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(
-                    AppSpacing.screenHorizontal,
-                    6,
-                    AppSpacing.screenHorizontal,
-                    22,
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      _BrandRow(title: l10n.appTitle),
-                      const SizedBox(height: 16),
-                      _GreetingHeader(
-                        eyebrow: _todayEyebrow(context),
-                        title: l10n.homeGreeting,
-                      ),
-                      const SizedBox(height: 16),
-                      today.when(
-                        data: (entries) => _TodaySection(entries: entries),
-                        loading: () => const SizedBox.shrink(),
-                        error: (_, _) => const SizedBox.shrink(),
-                      ),
-                      const SizedBox(height: 16),
-                      const Spacer(),
-                      _RecordCta(label: l10n.homeRecord),
-                      const Spacer(),
-                      const SizedBox(height: 16),
-                    ],
+        bottom: false,
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            Positioned.fill(
+              child: SingleChildScrollView(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpacing.screenHorizontal,
+                  6,
+                  AppSpacing.screenHorizontal,
+                  130,
+                ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    _BrandRow(title: l10n.appTitle),
+                    const SizedBox(height: 16),
+                    _GreetingHeader(
+                      eyebrow: _todayEyebrow(context),
+                      title: l10n.homeGreeting,
+                    ),
+                    const SizedBox(height: 16),
+                    today.when(
+                      data: (entries) => _TodaySection(entries: entries),
+                      loading: () => const SizedBox.shrink(),
+                      error: (_, _) => const SizedBox.shrink(),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            Positioned(
+              left: 0,
+              right: 0,
+              bottom: 0,
+              child: IgnorePointer(
+                child: Container(
+                  height: 96,
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [
+                        AppColors.bg.withValues(alpha: 0),
+                        AppColors.bg.withValues(alpha: 0.95),
+                        AppColors.bg,
+                      ],
+                      stops: [0, 0.35, 1],
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
+            Positioned(
+              left: AppSpacing.screenHorizontal,
+              right: AppSpacing.screenHorizontal,
+              bottom: 22,
+              child: _RecordCta(label: l10n.homeRecord),
+            ),
+          ],
         ),
       ),
       bottomNavigationBar: const ShroomTabBar(),

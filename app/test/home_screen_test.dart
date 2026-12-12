@@ -14,6 +14,7 @@ import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/features/home/home_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
+import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
@@ -92,6 +93,57 @@ void main() {
 
     await db.close();
   });
+
+  testWidgets(
+    'the record CTA stays anchored above the tab bar with a long list',
+    (tester) async {
+      await tester.binding.setSurfaceSize(const Size(800, 600));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+
+      await tester.runAsync(() async {
+        final speciesRepo = SpeciesRepository(db);
+        final findRepo = FindRepository(db, PhotoStore(tmpDir), speciesRepo);
+        final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+        for (var i = 0; i < 10; i++) {
+          await findRepo.save(
+            FindDraft(
+              speciesId: cepe.id,
+              quantity: 2,
+              foundAt: DateTime.now().subtract(Duration(minutes: i + 1)),
+            ),
+          );
+        }
+      });
+
+      await pumpHome(tester);
+      await tester.pumpAndSettle();
+
+      final ctaRect = tester.getRect(find.text('Record a mushroom'));
+      final tabBarRect = tester.getRect(find.byType(ShroomTabBar));
+      expect(
+        ctaRect.bottom,
+        lessThan(tabBarRect.top),
+        reason: 'le CTA reste au-dessus de la barre d\'onglets',
+      );
+      expect(
+        ctaRect.top,
+        greaterThan(460),
+        reason: 'le CTA reste ancré en bas même avec une liste longue',
+      );
+      await tester.drag(
+        find.byType(SingleChildScrollView),
+        const Offset(0, -300),
+      );
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Record a mushroom'),
+        findsOneWidget,
+        reason: 'le CTA reste visible après un scroll',
+      );
+
+      await db.close();
+    },
+  );
 
   testWidgets('a find from another day does not appear today', (tester) async {
     final species = await SpeciesRepository(db).getOrCreateByName('Girolle');
