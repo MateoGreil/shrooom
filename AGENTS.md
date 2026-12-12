@@ -3,7 +3,7 @@
 ## Stack
 
 - **App**: Flutter (Android + iOS) in `app/` — Drift (SQLite), Riverpod, flutter_map, `flutter gen-l10n`.
-- **Design source of truth**: `design/index.html` (editable OpenDesign board). Implementation contract: `docs/DESIGN-SPEC.md` (French).
+- **Design source of truth**: `design/index.html` (editable OpenDesign board). Implementation contract: `docs/DESIGN-SPEC.md`.
 
 ## Conventions
 

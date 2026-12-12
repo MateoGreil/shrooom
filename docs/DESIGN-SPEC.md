@@ -1,58 +1,58 @@
-# Shrooom — Spécification de design
+# Shrooom — Design specification
 
-La [planche HTML éditable](../design/index.html) illustre l’app Flutter. Pour le comportement exact, le code dans `app/lib/features/` fait foi, et les libellés français viennent de [`app/lib/l10n/app_fr.arb`](../app/lib/l10n/app_fr.arb). Ouvrir `design/index.html` dans un navigateur pour consulter les maquettes ; « Lancer la démo » permet de parcourir les flux principaux. Les dates, coordonnées, récoltes et filtres mis en scène sont des exemples.
+The [editable HTML board](../design/index.html) illustrates the Flutter app. For exact behavior, the code in `app/lib/features/` is authoritative, and the French labels come from [`app/lib/l10n/app_fr.arb`](../app/lib/l10n/app_fr.arb). Open `design/index.html` in a browser to view the mockups; « Lancer la démo » walks through the main flows. The dates, coordinates, harvests and filters staged there are examples.
 
-## Navigation et écrans
+## Navigation and screens
 
-Trois onglets : **Accueil · Champignons · Carte**. Dans **Champignons**, le segment **Espèces** ouvre le catalogue embarqué par défaut ; **Récoltes** ouvre le journal personnel. Il n’y a ni onglet « Guide », ni création libre d’espèce dans le parcours d’enregistrement.
+Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« Carte »)**. In **Mushrooms**, the **Species (« Espèces »)** segment opens the bundled catalogue by default; **Harvests (« Récoltes »)** opens the personal journal. There is no "Guide" tab and no free species creation in the recording flow.
 
-| Écran | État représenté |
+| Screen | State depicted |
 |---|---|
-| 01 | Accueil — récoltes du jour, ajout de photo ou `+1`, bouton d’enregistrement |
-| 02 | Espèces — catalogue hors ligne, recherche, filtres, statuts et étoiles |
-| 03 | Récoltes — journal groupé par date, quantités et identifications incertaines |
-| 04 | Mes récoltes de cette espèce — photos et lien carte, depuis la fiche ou l’accueil |
-| 05 | Carte filtrée sur une espèce |
-| 06 | Enregistrement 1/3 — photos optionnelles |
-| 07 | Enregistrement 2/3 — aucune espèce sélectionnée, bouton Continuer désactivé |
-| 08–10 | Enregistrement 3/3 — Repère, Cercle, Zone |
-| 11 | Carte des spots — vue non filtrée |
-| 12–13 | Espèces — favoris et recherche par alias combinés avec le filtre de comestibilité ; favoris vides |
-| 14–15 | Fiche de référence — en-tête, carrousel et récoltes ; suite du même défilement avec saison, texte enrichi, références ouvertes et sources |
-| 16 | Choisir une espèce — même catalogue, avec un accès distinct à la fiche |
-| 17–18 | Détail puis modification d’une récolte, avec réattribution d’espèce |
-| 19 | Enregistrement 2/3 — espèce sélectionnée et bouton Continuer actif |
-| 20–21 | Recherche sans résultat ; fiche sans photo ni saison et à la comestibilité non renseignée |
-| 22–23 | Catalogue en cours de chargement ; échec du chargement avec « Réessayer » |
-| 24 | Espèces — filtre De saison et fin du rail de filtres |
+| 01 | Home — harvests of the day, photo upload or `+1`, record button |
+| 02 | Species — offline catalogue, search, filters, statuses and stars |
+| 03 | Harvests — journal grouped by date, quantities and uncertain identifications |
+| 04 | « Mes récoltes de cette espèce » — photos and map link, from the sheet or the home screen |
+| 05 | Map filtered on a species |
+| 06 | Record 1/3 — optional photos |
+| 07 | Record 2/3 — no species selected, Continue button disabled |
+| 08–10 | Record 3/3 — « Repère », « Cercle », « Zone » |
+| 11 | Spot map — unfiltered view |
+| 12–13 | Species — favorites and alias search combined with the edibility filter; empty favorites |
+| 14–15 | Reference sheet — header, carousel and harvests; rest of the same scroll with season, rich text, open references and sources |
+| 16 | « Choisir une espèce » — same catalogue, with a distinct access to the sheet |
+| 17–18 | Harvest detail then editing, with species reassignment |
+| 19 | Record 2/3 — species selected and Continue button enabled |
+| 20–21 | Search with no result; sheet without photo or season and with edibility unset |
+| 22–23 | Catalogue loading; load failure with « Réessayer » |
+| 24 | Species — « De saison » filter and end of the filter rail |
 
-## Catalogue et journal
+## Catalogue and journal
 
-- Le catalogue est utilisable sans connexion. La recherche accepte le nom français, le nom scientifique et les alias ; elle ne crée jamais d’espèce. Une ligne présente la miniature ou son substitut, le nom affiché, le nom scientifique s’il diffère, le statut de comestibilité et une étoile indépendante.
-- Le rail défile horizontalement : Favoris, Toutes, Comestible, Toxique, Mortel, Discuté, Non renseigné, De saison. Un seul statut à la fois ; Favoris et De saison peuvent se combiner avec ce statut et la recherche. Le total du catalogue reste visible, avec un compteur distinct au-dessus des résultats filtrés. L’absence de favoris est distinguée d’une recherche sans correspondance.
-- Dans le catalogue, toucher la ligne ouvre la fiche ; toucher l’étoile ne change pas d’écran. Dans le sélecteur, la ligne choisit l’espèce et revient au formulaire ; le bouton d’information ouvre la fiche sans choisir. Le sélecteur est partagé entre l’enregistrement et la modification d’une récolte.
-- Le journal affiche uniquement les récoltes personnelles, regroupées par date. Chaque ligne ouvre le détail de la récolte. Toucher le nom dans ce détail ouvre la fiche de référence. La modification permet de sélectionner une autre espèce, d’ajuster la date et l’heure, la quantité et l’incertitude, puis d’enregistrer.
-- « Mes récoltes de cette espèce » ne s’affiche sur une fiche que si des récoltes de cette espèce existent. Cette page personnelle regroupe les photos (ou les substituts) par jour ; le compteur indique la somme des quantités, pas le nombre de photos. Le lien « Voir toutes les récoltes » ouvre la carte filtrée quand des récoltes sont localisées.
+- The catalogue works offline. Search accepts the French name, the scientific name and aliases; it never creates a species. A row shows the thumbnail or its stand-in, the displayed name, the scientific name when it differs, the edibility status and an independent star.
+- The rail scrolls horizontally: « Favoris », « Toutes », « Comestible », « Toxique », « Mortel », « Discuté », « Non renseigné », « De saison ». One status at a time; « Favoris » and « De saison » can be combined with that status and the search. The catalogue total stays visible, with a separate counter above the filtered results. Having no favorites is distinguished from a search with no match.
+- In the catalogue, tapping a row opens the sheet; tapping the star does not change screens. In the picker, the row selects the species and returns to the form; the information button opens the sheet without selecting. The picker is shared between recording and editing a harvest.
+- The journal shows only personal harvests, grouped by date. Each row opens the harvest detail. Tapping the name in that detail opens the reference sheet. Editing lets you select another species, adjust the date and time, the quantity and the uncertainty, then save.
+- « Mes récoltes de cette espèce » only appears on a sheet if harvests of that species exist. This personal page groups the photos (or stand-ins) by day; the counter shows the sum of the quantities, not the number of photos. The « Voir toutes les récoltes » link opens the filtered map when harvests have a location.
 
-## Fiche de référence
+## Reference sheet
 
-La fiche défile sans barre d’onglets : retour et étoile, nom et nom scientifique, bandeau de statut et précisions disponibles, puis avertissement. La fiche, son statut et ses photos ne servent pas à décider de consommer un champignon.
+The sheet scrolls without a tab bar: back and star, name and scientific name, status banner and available details, then a warning. The sheet, its status and its photos are not meant to decide whether to eat a mushroom.
 
-- Le carrousel contient de une à dix photos quand elles sont disponibles. Balayage horizontal ou chevrons ; le compteur et le crédit cliquable de chaque image suivent la photo affichée. Si aucune photo n’est disponible, un substitut est affiché.
-- Une carte présente douze cases mensuelles, un résumé de saison et les observations GBIF quand la saison est connue, ainsi que l’écologie si elle est renseignée. La présence d’un mois reflète les observations, pas une garantie de présence sur le terrain.
-- Les extraits de Wikipédia conservent notamment emphase, italiques, liens et listes. Les sections varient selon l’espèce et les données disponibles. « Références » est repliable ; un renvoi bibliographique peut ouvrir cette section. « Sources et crédits » reste distinct, avec l’article de Wikipédia, les sources de statut disponibles et la provenance des noms et observations. Ouvrir un lien externe n’est pas nécessaire pour afficher la fiche.
+- The carousel holds one to ten photos when available. Horizontal swipe or chevrons; the counter and the clickable credit of each image follow the displayed photo. If no photo is available, a stand-in is displayed.
+- A card shows twelve monthly boxes, a season summary and the GBIF observations when the season is known, as well as the ecology when it is filled in. A month being present reflects the observations, not a guarantee of presence in the field.
+- The Wikipedia excerpts keep emphasis, italics, links and lists, among others. Sections vary by species and available data. « Références » is collapsible; a bibliographic reference may open this section. « Sources et crédits » stays separate, with the Wikipedia article, the available status sources and the provenance of the names and observations. Opening an external link is not required to display the sheet.
 
-## Enregistrement et carte
+## Recording and map
 
-1. **Photo** : appareil photo ou galerie système, plusieurs images possibles ; poursuivre sans photo est permis.
-2. **Espèce** : sélection obligatoire dans le catalogue. L’identification peut être marquée « à vérifier ». La quantité, la date et l’heure sont éditables.
-3. **Lieu** : repère, cercle ajustable ou zone d’au moins trois points. La zone permet de retirer le dernier point. Un lieu peut être prérempli depuis la photo ou la position actuelle. On peut enregistrer sans lieu ; la récolte reste alors dans le journal. Les modes du formulaire ne sont pas des outils de création directe depuis l’onglet Carte.
+1. **Photo**: system camera or gallery, several images possible; continuing without a photo is allowed.
+2. **Species**: mandatory selection from the catalogue. The identification can be marked « Identification à vérifier ». The quantity, date and time are editable.
+3. **Location**: pin, adjustable circle or an area of at least three points. The area lets you remove the last point. A location can be pre-filled from the photo or the current position. Saving without a location is possible; the harvest then stays in the journal. The form's modes are not tools for direct creation from the Map tab.
 
-La carte affiche les récoltes et spots, permet de filtrer par espèce et de recentrer sur la position de l’utilisateur. Le fond cartographique dessiné dans la planche est une illustration statique ; le crédit OpenStreetMap représente celui des tuiles de l’app. La démo simule les actions principales sans accéder à l’appareil photo, à la localisation ou à une base de données.
+The map shows harvests and spots, lets you filter by species and recenter on the user's position. The basemap drawn in the board is a static illustration; the OpenStreetMap credit stands for the one in the app's tiles. The demo simulates the main actions without accessing the camera, location or a database.
 
-## Système visuel et fichiers de la planche
+## Visual system and board files
 
-- Cadre de référence 390 × 844, zones système simulées. Typographie Fraunces pour les titres et Nunito Sans pour l’interface. Fond `bg`, cartes `surface`, action principale `forest`, textes `ink` et `muted`. Les statuts gardent une distinction textuelle en plus de leurs couleurs. Les tokens Flutter sont définis dans `app/lib/core/theme/`.
-- `design/index.html` contient les écrans HTML/CSS/SVG et le script de démo ; `design/assets/fonts/` et `design/assets/stock/` restent locaux. Les photos stock figurent des récoltes personnelles ; leurs crédits sont dans `design/assets/stock/credits.json`.
-- Les exemples du catalogue de la planche du dépôt pointent vers des fichiers WebP déjà présents sous `../app/assets/catalogue/photos/`. L’espace de design **Shrooom - Interfaces** contient les mêmes fichiers copiés sous `assets/catalogue/photos/`, et son HTML utilise ce préfixe. Les crédits Wikimedia et les extraits attribués sont des instantanés des fiches dans `app/assets/catalogue/species/`, pas une lecture dynamique du catalogue. La démo utilise un échantillon et montre jusqu’à dix vues créditées du Cèpe de Bordeaux ; le plafond de dix concerne l’app.
-- Après une régénération du catalogue, actualiser la planche du dépôt depuis `app/assets/catalogue/` (vignettes, statuts, galeries et crédits), puis copier dans l’espace de design les fichiers référencés par `../app/assets/catalogue/photos/` vers `assets/catalogue/photos/` et écrire le HTML en remplaçant ce préfixe. Vérifier que chaque fichier référencé existe et correspond au crédit affiché. Aucun accès au catalogue complet n’est requis par la démo.
+- Reference frame 390 × 844, system areas simulated. Fraunces typography for titles and Nunito Sans for the interface. Background `bg`, cards `surface`, primary action `forest`, texts `ink` and `muted`. Statuses keep a textual distinction in addition to their colors. The Flutter tokens are defined in `app/lib/core/theme/`.
+- `design/index.html` contains the HTML/CSS/SVG screens and the demo script; `design/assets/fonts/` and `design/assets/stock/` stay local. The stock photos stand for personal harvests; their credits are in `design/assets/stock/credits.json`.
+- The catalogue samples in the repo's board point to WebP files already present under `../app/assets/catalogue/photos/`. The **Shrooom - Interfaces** design workspace contains the same files copied under `assets/catalogue/photos/`, and its HTML uses that prefix. The Wikimedia credits and attributed excerpts are snapshots of the sheets in `app/assets/catalogue/species/`, not a dynamic read of the catalogue. The demo uses a sample and shows up to ten credited views of the Cèpe de Bordeaux; the ten cap applies to the app.
+- After regenerating the catalogue, refresh the repo's board from `app/assets/catalogue/` (thumbnails, statuses, galleries and credits), then copy into the design workspace the files referenced by `../app/assets/catalogue/photos/` to `assets/catalogue/photos/` and write the HTML with that prefix replaced. Check that every referenced file exists and matches the displayed credit. The demo requires no access to the full catalogue.
