@@ -89,5 +89,14 @@
  },
  "quality": {
   "warnings": []
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus vermiculosus</b></i>, de son <a title=\"Nom vernaculaire\" href=\"https://fr.wikipedia.org/wiki/Nom_vernaculaire\">nom vernaculaire</a> le <b>Bolet vermiculé</b>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> d'Amérique du Nord du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> dans la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Ce bolet non comestible se caractérise bien par son chapeau brun grisâtre, brun orangé à brun rougeâtre, ses tubes brun-rouge ou brun foncé au début et le bleuissement de toutes ses parties au contact. Il est fort proche par sa morphologie du <i><a title=\"Boletus luridus\" href=\"https://fr.wikipedia.org/wiki/Boletus_luridus\">Boletus luridus</a></i> d'Europe dont il paraît fort proche phylogénétiquement.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> a de 4-15 cm de diamètre, convexe puis largement convexe. \n</p><p><a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">Cuticule</a> : sèche, finement veloutée, tomenteuse, puis glabre avec l'âge, brun foncé ou brun olivacé au début, pâlissant rapidement à jaune brunâtre, bleuissant au froissement.\n</p><p><a title=\"Hymenium\" href=\"https://fr.wikipedia.org/wiki/Hymenium\">Hymenium</a> : la face des tubes est brun-rouge foncé, bleuissant instantanément au froissement ; tubes jaunes, 0,6-2 cm de longueur. Les pores sont circulaires et petits, 2-3 par mm.\n</p><p><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a> : le pied de 5-12 x 1,5-4 cm, est égal, légèrement élargi vers la base, plein, sec, glabre ou presque, jaune pâle, brunâtre vers la base avec l'âge, bleuissant au froissement.\n</p><p>Chair : chair jaune, bleuissant instantanément à la coupe.\n</p><p>Odeur et saveur : odeur et saveur indistinctes.\n</p><p>Sporée : brun olive.\n</p><p>Spores suboblongues à subfusiformes, lisses, brun pâle, 9-12,5 x 3-4 µm.\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Dispersé ou grégaire ; sous chênes et hêtres ; très rare.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Non recommandé \n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219926220#cite_ref-1\">↑</a> Ann. Rep. N.Y. St. Mus. 23: 130, 1873.\n</li>\n</ol>\n</div>"
+  }
  }
 }

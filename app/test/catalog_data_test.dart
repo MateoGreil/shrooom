@@ -230,6 +230,23 @@ void main() {
       expect(sheet.photo?.license, isNotEmpty);
     });
 
+    test('the shipped excerpts retain the pinned article formatting', () async {
+      final sheet = await repository.loadSheet('boletus-reticulatus');
+      final intro = sheet.formattedTexts['intro']!;
+      final revisionUrl = sheet.frenchWikipedia!.url;
+
+      expect(intro, contains('<i><b>Boletus reticulatus</b></i>'));
+      expect(
+        intro,
+        contains('href="https://fr.wikipedia.org/wiki/Basidiomycota"'),
+      );
+      expect(
+        sheet.formattedTexts.values.join(),
+        contains('$revisionUrl#cite_note'),
+      );
+      expect(sheet.formattedTexts['references'], isNotEmpty);
+    });
+
     test('every sheet and all its photos are bundled', () async {
       final index = await repository.loadIndex();
       final assets = (await AssetManifest.loadFromAssetBundle(rootBundle))

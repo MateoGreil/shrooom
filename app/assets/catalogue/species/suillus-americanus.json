@@ -89,5 +89,10 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Bolet d'Amérique</p>\n\n<p>Le <b>Bolet d'Amérique</b>, <i><b>Suillus americanus</b></i>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycota\" href=\"https://fr.wikipedia.org/wiki/Basidiomycota\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> de <i><a title=\"Suillaceae\" href=\"https://fr.wikipedia.org/wiki/Suillaceae\">Suillaceae</a></i>.\n</p>"
+  }
  }
 }

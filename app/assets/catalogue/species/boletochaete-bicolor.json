@@ -51,5 +51,12 @@
  },
  "quality": {
   "warnings": []
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletochaete bicolor</b></i> est un champignon du genre <i><a title=\"Boletochaete\" href=\"https://fr.wikipedia.org/wiki/Boletochaete\">Boletochaete</a></i> dans la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<dl><dt>Hymenophore</dt></dl>\n<p>Chapeau velours, de couleur pourpre.\n</p>\n<dl><dt>Hyménium</dt></dl>\n<p>Tubes jaune.\n</p>\n<dl><dt>Stipe</dt></dl>\n<p>brunâtre, presque lisse.\n</p>\n<dl><dt>Chair</dt></dl>\n<p>blanche, immuable.\n</p>\n<dl><dt>Sporée</dt></dl>\n<p>brun cannelle, les spores ovoïdes, lisses, inamyloïde.  Mal étudié et peu connu.\n</p>\n<dl><dt>Habitat</dt></dl>\n<p>La mycorhize n'est pas déterminée avec certitude, éventuellement avec la végétation cisalpine et les <a title=\"Diptérocarpacées\" href=\"https://fr.wikipedia.org/wiki/Dipt%C3%A9rocarpac%C3%A9es\">Diptérocarpacées</a>).\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=176921174#cite_ref-1\">↑</a> Singer, R.,1986, <i>in</i> Agaric. mod. Tax., Edn 4 (Koenigstein): 981 pp. + 88 pl, 1986\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=176921174#cite_ref-2\">↑</a> Massee, In: Bull. Misc. Inf., Kew: 205, 1909\n</li>\n</ol>\n</div>"
+  }
  }
 }

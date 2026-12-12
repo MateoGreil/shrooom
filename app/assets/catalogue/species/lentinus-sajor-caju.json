@@ -130,5 +130,10 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Lentinus sajor-caju</b></i> (jadis <i>Pleurotus sajor-caju</i>) est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Polyporaceae\" href=\"https://fr.wikipedia.org/wiki/Polyporaceae\">Polyporaceae</a></i>.\n</p><p>C'est un champignon qui fait l'objet d'une <a title=\"Myciculture\" href=\"https://fr.wikipedia.org/wiki/Myciculture\">culture</a> sur des déchets végétaux, notamment en Asie.\n</p>"
+  }
  }
 }

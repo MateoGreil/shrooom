@@ -91,5 +91,10 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Lepiota castanea</b></i>, la <b>lépiote châtain</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p><p>Moyennement toxique, il est préférable de ne pas la consommer.\n</p>"
+  }
  }
 }

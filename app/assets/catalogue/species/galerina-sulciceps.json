@@ -86,5 +86,11 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Galerina sulciceps</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Liste des champignons toxiques\" href=\"https://fr.wikipedia.org/wiki/Liste_des_champignons_toxiques\">champignon vénéneux</a> de la famille des <i><a title=\"Strophariaceae\" href=\"https://fr.wikipedia.org/wiki/Strophariaceae\">Strophariaceae</a></i>. <span title=\"Ce passage nécessite une référence.\">Distribuée en <a title=\"Indonésie\" href=\"https://fr.wikipedia.org/wiki/Indon%C3%A9sie\">Indonésie</a> et <a title=\"Inde\" href=\"https://fr.wikipedia.org/wiki/Inde\">Inde</a>, cette espèce est réputée plus dangereuse que l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">Amanite phalloïde</a></span><sup><a title=\"Aide:Référence nécessaire\" href=\"https://fr.wikipedia.org/wiki/Aide:R%C3%A9f%C3%A9rence_n%C3%A9cessaire\">[réf. nécessaire]</a></sup>.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216068560#cite_ref-MycoBank24_janvier_2023_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=216068560#cite_ref-MycoBank24_janvier_2023_1-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=216068560#cite_ref-MycoBank24_janvier_2023_1-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=216068560#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>24 janvier 2023</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216068560#cite_ref-Boedijn_1951_2-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=216068560#Q110918648\">Boedijn 1951</a>, <abbr title=\"page(s)\">p.</abbr> 224-225\n</li>\n</ol></div>\n</div>"
+  }
  }
 }

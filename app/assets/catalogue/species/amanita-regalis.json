@@ -90,5 +90,11 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Amanita regalis</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> du genre <i><a title=\"Amanita\" href=\"https://fr.wikipedia.org/wiki/Amanita\">Amanita</a></i> que l'on trouve en <a title=\"Scandinavie\" href=\"https://fr.wikipedia.org/wiki/Scandinavie\">Scandinavie</a>, dans l'<a title=\"Europe de l&#x27;Est\" href=\"https://fr.wikipedia.org/wiki/Europe_de_l%27Est\">Europe de l'Est</a> et en <a title=\"Alaska\" href=\"https://fr.wikipedia.org/wiki/Alaska\">Alaska</a>. Ressemblant à l'<a title=\"Amanite tue-mouches\" href=\"https://fr.wikipedia.org/wiki/Amanite_tue-mouches\">amanite tue-mouches</a> mais sans sa couleur, il est également toxique.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#cite_ref-MycoBank26_juin_2020_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>26 juin 2020</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#cite_ref-GBIF28_avril_2026_2-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#cite_ref-GBIF28_avril_2026_2-1\">b</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#GBIF\">GBIF Secretariat. GBIF Backbone Taxonomy. Checklist dataset https://doi.org/10.15468/39omei accessed via GBIF.org, consulté le <time>28 avril 2026</time>.</a>\n</li>\n</ol></div>\n</div>"
+  }
  }
 }

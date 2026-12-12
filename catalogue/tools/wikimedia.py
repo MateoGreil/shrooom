@@ -65,20 +65,44 @@ def page_ids(fetcher: Fetcher, titles: list[str]) -> list[str]:
     return ids
 
 
-def parse_page(fetcher: Fetcher, title: str) -> dict | None:
-    try:
-        data = get(fetcher, FRENCH_WIKIPEDIA_HOST, action="parse", page=title,
+def _parse_title_url(title: str) -> str:
+    return api_url(FRENCH_WIKIPEDIA_HOST, action="parse", page=title,
                    prop="text|revid", redirects=1, disabletoc=1, disableeditsection=1)
-    except NotFoundError:
+
+
+def _parsed_page(data: dict | list | None) -> dict | None:
+    parsed = data.get("parse") if isinstance(data, dict) and "error" not in data else None
+    if not isinstance(parsed, dict) or not isinstance(parsed.get("title"), str) or type(parsed.get("revid")) is not int:
         return None
-    if "error" in data:
-        return None
-    parsed = data["parse"]
     return {
         "title": parsed["title"],
         "revisionId": parsed["revid"],
         "text": parsed.get("text"),
     }
+
+
+def parse_page(fetcher: Fetcher, title: str) -> dict | None:
+    try:
+        return _parsed_page(fetcher.get_json(_parse_title_url(title)))
+    except NotFoundError:
+        return None
+
+
+def _page_at_revision(data: dict | list | None, revision_id: int) -> dict | None:
+    page = _parsed_page(data)
+    if page is not None and page["revisionId"] == revision_id and isinstance(page["text"], str) and page["text"]:
+        return page
+    return None
+
+
+def parse_pinned_page(fetcher: Fetcher, title: str, revision_id: int) -> dict:
+    if cached := _page_at_revision(fetcher.get_cached_json(_parse_title_url(title)), revision_id):
+        return cached
+    data = get(fetcher, FRENCH_WIKIPEDIA_HOST, action="parse", oldid=revision_id,
+               prop="text|revid", disabletoc=1, disableeditsection=1)
+    if page := _page_at_revision(data, revision_id):
+        return page
+    raise FetchError(f"French Wikipedia did not return revision {revision_id} ({title})")
 
 
 def entities(fetcher: Fetcher, qids: list[str]) -> dict[str, dict]:

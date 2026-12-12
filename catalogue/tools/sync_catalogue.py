@@ -17,17 +17,15 @@ import gallery
 import gbif
 import rules
 import toxicity
+import wikiformat
 import wikihtml
 import wikimedia
-from http_cache import FetchError, Fetcher
+from bundle import DEFAULT_CACHE, DEFAULT_OUTPUT, REPO_ROOT
+from http_cache import USER_AGENT, FetchError, Fetcher
 from rules import DEADLY, EDIBLE, POISONOUS, Vote
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_OUTPUT = REPO_ROOT / "app" / "assets" / "catalogue"
-DEFAULT_CACHE = REPO_ROOT / "catalogue" / ".cache"
 INCLUDE_FILE = REPO_ROOT / "catalogue" / "species_include.txt"
 EXCLUDE_FILE = REPO_ROOT / "catalogue" / "species_exclude.txt"
-USER_AGENT = "ShrooomCatalogueSync/0.1 (https://git.greil.fr/mat/shrooom)"
 
 FRENCH_WIKIPEDIA = "fr.wikipedia"
 SCOPE_CATEGORIES = {
@@ -154,6 +152,7 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
         "ecology": [],
         "season": season,
         "text": text,
+        "formattedText": {"fr": extract_formatted_text(french_page)},
         "taxon": {
             "wikidataId": candidate.qid,
             "gbifTaxonKey": taxon["taxonKey"] if taxon else None,
@@ -244,6 +243,12 @@ def extract_text(page: dict | None) -> dict[str, str]:
     texts = {"intro": wikihtml.lead_text(page["text"])}
     texts.update({role: wikihtml.section_text(page["text"], role) for role in ROLE_ORDER})
     return {role: text for role, text in texts.items() if text}
+
+
+def extract_formatted_text(page: dict | None) -> dict[str, str]:
+    if not page or not page["text"]:
+        return {}
+    return wikiformat.extract(page["text"], page["title"], wikipedia_source(page)["url"])
 
 
 def build_names(candidate: Candidate, vernacular: list[dict]) -> tuple[dict[str, str | None], list[str]]:

@@ -86,5 +86,11 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Amanita arocheae</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de champignons du genre <i><a title=\"Amanita\" href=\"https://fr.wikipedia.org/wiki/Amanita\">Amanita</a></i> que l'on trouve en <a title=\"Amérique centrale\" href=\"https://fr.wikipedia.org/wiki/Am%C3%A9rique_centrale\">Amérique centrale</a> et du <a title=\"Amérique du Sud\" href=\"https://fr.wikipedia.org/wiki/Am%C3%A9rique_du_Sud\">Sud</a>. Proche de l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">amanite phalloïde</a>, il provoque lui aussi des <a title=\"Liste des champignons toxiques\" href=\"https://fr.wikipedia.org/wiki/Liste_des_champignons_toxiques\">empoisonnements mortels</a>. Il doit son nom au <a title=\"Mycologie\" href=\"https://fr.wikipedia.org/wiki/Mycologie\">mycologue</a> mexicain, Regla Maria Aroche.\n</p><p>On l'appelle <i>hongo gris</i> au <a title=\"Mexique\" href=\"https://fr.wikipedia.org/wiki/Mexique\">Mexique</a>, on le trouve sous les <a title=\"Chêne\" href=\"https://fr.wikipedia.org/wiki/Ch%C3%AAne\">chênes</a>. Contrairement à l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">amanite phalloïde</a>, son chapeau est de couleur brunâtre à grisâtre.\n</p>",
+   "references": "<h2>Référence taxinomique</h2>\n<ul><li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=359392\"><i>Amanita arocheae</i> </a></li>\n<li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"National Center for Biotechnology Information\" href=\"https://fr.wikipedia.org/wiki/National_Center_for_Biotechnology_Information\">NCBI</a></i> : <a href=\"https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=235524\"><i>Amanita arocheae</i> Tulloss, Ovrebo &amp; Halling, 1992</a> (<a href=\"http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?lin=s&amp;p=has_linkout&amp;id=235524\">taxons inclus</a>)</li></ul>"
+  }
  }
 }

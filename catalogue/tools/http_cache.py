@@ -21,6 +21,7 @@ class ClientError(FetchError):
     pass
 
 
+USER_AGENT = "ShrooomCatalogueSync/0.1 (https://git.greil.fr/mat/shrooom)"
 RETRY_DELAYS = (2, 4, 8)
 REQUEST_TIMEOUT = 60
 
@@ -30,7 +31,7 @@ class Fetcher:
         self,
         cache_dir: str,
         user_agent: str,
-        ttl_seconds: int,
+        ttl_seconds: int | None,
         min_interval: float = 0.2,
         refresh: bool = False,
     ) -> None:
@@ -57,12 +58,21 @@ class Fetcher:
     def get_json(self, url: str) -> dict | list:
         return json.loads(self.get(url))
 
+    def get_cached_json(self, url: str) -> dict | list | None:
+        try:
+            with open(self._cache_path(url), "rb") as cache_file:
+                return json.load(cache_file)
+        except (FileNotFoundError, ValueError):
+            return None
+
     def _cache_path(self, url: str) -> str:
         digest = hashlib.sha1(url.encode("utf-8")).hexdigest()
         return os.path.join(self.cache_dir, digest)
 
     def _is_fresh(self, path: str) -> bool:
-        return os.path.exists(path) and time.time() - os.path.getmtime(path) < self.ttl_seconds
+        return os.path.exists(path) and (
+            self.ttl_seconds is None or time.time() - os.path.getmtime(path) < self.ttl_seconds
+        )
 
     def _download(self, url: str) -> bytes:
         last_error: Exception | None = None

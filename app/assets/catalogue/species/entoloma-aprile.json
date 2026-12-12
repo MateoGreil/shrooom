@@ -82,5 +82,11 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Entoloma aprile</b></i> est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycota\" href=\"https://fr.wikipedia.org/wiki/Basidiomycota\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Entolomataceae\" href=\"https://fr.wikipedia.org/wiki/Entolomataceae\">Entolomataceae</a></i>.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=178061876#cite_ref-CatalogueofLife6_avril_2020_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=178061876#CatalogueofLife\"><i>Catalogue of Life Checklist</i>, consulté le <time>6 avril 2020</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=178061876#cite_ref-BioLib6_avril_2020_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=178061876#cite_ref-BioLib6_avril_2020_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=178061876#cite_ref-BioLib6_avril_2020_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=178061876#BioLib\"><i>BioLib</i>, consulté le <time>6 avril 2020</time>.</a>\n</li>\n</ol></div>\n</div>"
+  }
  }
 }

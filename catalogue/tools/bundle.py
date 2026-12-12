@@ -6,6 +6,9 @@ from pathlib import Path
 
 from toxicity import ARS_URL, MNHN_URL
 
+REPO_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_OUTPUT = REPO_ROOT / "app" / "assets" / "catalogue"
+DEFAULT_CACHE = REPO_ROOT / "catalogue" / ".cache"
 SCHEMA_VERSION = 1
 LICENSE = {
     "name": "CC BY-SA 4.0",
@@ -41,32 +44,39 @@ def index_entry(sheet: dict) -> dict:
     }
 
 
-def read_sheets(bundle_dir: Path) -> list[dict]:
+def read_index(bundle_dir: Path) -> dict:
     index = json.loads((bundle_dir / "catalogue.json").read_text(encoding="utf-8"))
     if index["schemaVersion"] != SCHEMA_VERSION:
         raise ValueError("Unsupported catalogue schema")
+    return index
+
+
+def read_sheets(bundle_dir: Path, *, index: dict | None = None) -> list[dict]:
+    index = read_index(bundle_dir) if index is None else index
     return [json.loads((bundle_dir / entry["sheet"]).read_text(encoding="utf-8")) for entry in index["species"]]
 
 
-def write_bundle(staging: Path, sheets: list[dict], generated_on: str) -> dict:
+def write_bundle(staging: Path, sheets: list[dict], generated_on: str, *, source_index: dict | None = None) -> dict:
     species_dir = staging / "species"
     species_dir.mkdir()
     digest = hashlib.sha256()
+    original_entries = {entry["id"]: entry for entry in source_index["species"]} if source_index is not None else {}
     entries = []
     for sheet in sheets:
         sheet_text = json.dumps(sheet, ensure_ascii=False, indent=1) + "\n"
         (species_dir / f"{sheet['id']}.json").write_text(sheet_text, encoding="utf-8")
         digest.update(sheet_text.encode("utf-8"))
-        entries.append(index_entry(sheet))
+        entries.append(original_entries[sheet["id"]] if source_index is not None else index_entry(sheet))
 
+    content_hash = digest.hexdigest()[:12]
     index = {
         "schemaVersion": SCHEMA_VERSION,
         "generatedOn": generated_on,
-        "contentHash": digest.hexdigest()[:12],
+        "contentHash": content_hash,
         "license": LICENSE,
         "sources": SOURCES,
         "species": entries,
-    }
+    } if source_index is None else {**source_index, "contentHash": content_hash, "species": entries}
     (staging / "catalogue.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return index
 

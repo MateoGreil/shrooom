@@ -8,7 +8,7 @@ The sync discovers species from the French Wikipedia categories *Champignon come
 
 | Sheet field | Source | Licence / credit |
 |---|---|---|
-| Intro, description, habitat, edibility text, lookalikes | French Wikipedia only | CC BY-SA 4.0; exact revision on each sheet |
+| Intro, description, habitat, edibility text, lookalikes, notes and references | French Wikipedia only | CC BY-SA 4.0; exact revision on each sheet |
 | Edibility value and precautions | French Wikipedia categories and explicit warnings in the French article, French MNHN list and ARS Normandy table of potentially deadly species, and independently referenced Wikidata `P789` statements | CC BY-SA 4.0 and CC0; MNHN and ARS facts only, with source links |
 | Ecology | Not populated without a suitable source | — |
 | Season | GBIF human observations by month, in Europe or worldwide when European coverage is too sparse | Aggregate counts only |
@@ -34,7 +34,11 @@ app/assets/catalogue/
 └── photos/            # cover and gallery photos, WebP, longest side at most 640 px by default
 ```
 
-The index holds the fields needed for lists and search. `name` and `text` contain only the `fr` key. A missing French vernacular name is `null`; the app can display the scientific name. Aliases also include scientific synonyms. `text.fr` contains only roles found in the article, and the exact article revision is stored as `sources.frenchWikipedia`. `ecology` is an empty list. Each sheet stores its ordered credits in `photos` and keeps the first in `photo` for compatibility. The index points to the same cover. A gallery contains directly categorised JPEG, PNG, and WebP files with an eligible licence, sufficient dimensions, and usable attribution; duplicate files are skipped. The sync does not recurse into subcategories, which can contain look-alikes, illustrations, or other taxa.
+The index holds the fields needed for lists and search. `name`, `text`, and `formattedText` contain only the `fr` key. A missing French vernacular name is `null`; the app can display the scientific name. Aliases also include scientific synonyms. `text.fr` remains the original plaintext extraction and fallback. `formattedText.fr` contains sanitized HTML fragments keyed by `intro`, `description`, `habitat`, `edibility`, `lookalikes`, or `references`, omitting empty excerpts. Both come from the exact revision stored in `sources.frenchWikipedia`; the rich text is not used for edibility decisions.
+
+The rich excerpts keep original headings and subsections in the selected roles, emphasis, quotes, citation markers, reference lists, tables, and meaningful captions. In-article anchors (including citation and backlink anchors) target the pinned revision; relative Wiki and protocol-relative links become HTTPS links. External HTTP(S) text links are retained. Media and image-only links, embedded or active content, page navigation, and source stylesheets are not bundled. Inline CSS is restricted to text formatting such as font weight, italics, and underlining. No HTML in the excerpts loads an external resource on render.
+
+`ecology` is an empty list. Each sheet stores its ordered credits in `photos` and keeps the first in `photo` for compatibility. The index points to the same cover. A gallery contains directly categorised JPEG, PNG, and WebP files with an eligible licence, sufficient dimensions, and usable attribution; duplicate files are skipped. The sync does not recurse into subcategories, which can contain look-alikes, illustrations, or other taxa.
 
 The species `id` is derived from the scientific name. If a species is renamed, add its old id to the app's migration rather than relying on ids never to change.
 
@@ -71,6 +75,29 @@ python3 catalogue/tools/sync_catalogue.py \
 
 `--only` and `--limit` require `--out` or `--dry-run`. `--dry-run` still downloads and encodes selected photos to measure their size.
 
+### Adding rich text to an existing bundle
+
+```bash
+python3 catalogue/tools/sync_text_formatting.py
+```
+
+This replaces the existing `app/assets/catalogue` bundle only after the entire run succeeds. It updates `formattedText` and the index content hash, leaving plaintext, source revisions, species identities and order, edibility, photo metadata, and photo files intact. It neither downloads photos nor reselects species. It reuses a cached title response from `catalogue/.cache/http` only if its revision matches the sheet. Otherwise it requests the saved `oldid`, never the current article. A failed or mismatched revision aborts the write.
+
+| Option | Effect |
+|---|---|
+| `--from-bundle DIR` | Read this existing bundle instead of `app/assets/catalogue` |
+| `--out DIR` | Write elsewhere instead of replacing the input bundle |
+| `--cache DIR` | Use HTTP responses from `DIR/http` |
+| `--only 'Amanita phalloides,Boletus edulis'` | Select by sheet ID, scientific name, French name, or French article title; requires `--dry-run` or a separate output directory |
+| `--dry-run` | Extract and report without writing a bundle |
+
+For a preview with copied photos, not a replacement of the original:
+
+```bash
+python3 catalogue/tools/sync_text_formatting.py \
+  --only 'Amanita phalloides' --out /tmp/shrooom-rich-text-preview
+```
+
 ## Adding or removing species
 
 List scientific names, one per line, in `species_include.txt` or `species_exclude.txt`. Included names may use a scientific synonym if that is the name French Wikipedia recognizes. Exclusions use the scientific name on the generated sheet and take precedence. Missing French articles and ineligible ranks are reported during selection.
@@ -81,4 +108,4 @@ List scientific names, one per line, in `species_include.txt` or `species_exclud
 python3 -m unittest discover -s catalogue/tests
 ```
 
-Tests run without a network. They cover the French source requests and text extraction, conservative edibility rules and provenance, season and licence filters, and the checked-in bundle contract.
+Tests run without a network. They cover plaintext and rich text extraction, HTML sanitization, pinned revision requests and cache reuse, non-destructive enrichment and previews, conservative edibility rules and provenance, season and licence filters, and the checked-in bundle contract.

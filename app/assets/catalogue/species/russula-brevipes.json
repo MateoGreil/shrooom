@@ -83,5 +83,11 @@
   "warnings": [
    "noFrenchDescription"
   ]
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i>Russula brevipes</i></p>\n\n<p><i><b>Russula brevipes</b></i>, la <b>Russule à pied court</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Russulacée\" href=\"https://fr.wikipedia.org/wiki/Russulac%C3%A9e\">Russulacées</a>.\nC'est un comestible très médiocre.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-2\">c</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-3\">d</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-OEPP3_d%C3%A9cembre_2023_2-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
+  }
  }
 }
