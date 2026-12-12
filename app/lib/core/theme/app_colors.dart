@@ -50,28 +50,28 @@ abstract final class AppColors {
   ];
 
   static List<BoxShadow> get cardShadow => [
-        BoxShadow(
-          color: const Color(0xFF262E1E).withValues(alpha: 0.10),
-          blurRadius: 24,
-          offset: const Offset(0, 8),
-        ),
-      ];
+    BoxShadow(
+      color: const Color(0xFF262E1E).withValues(alpha: 0.10),
+      blurRadius: 24,
+      offset: const Offset(0, 8),
+    ),
+  ];
 
   static List<BoxShadow> get liftShadow => [
-        BoxShadow(
-          color: const Color(0xFF262E1E).withValues(alpha: 0.16),
-          blurRadius: 30,
-          offset: const Offset(0, 12),
-        ),
-      ];
+    BoxShadow(
+      color: const Color(0xFF262E1E).withValues(alpha: 0.16),
+      blurRadius: 30,
+      offset: const Offset(0, 12),
+    ),
+  ];
 
   static List<BoxShadow> get segmentShadow => [
-        BoxShadow(
-          color: const Color(0xFF262E1E).withValues(alpha: 0.14),
-          blurRadius: 4,
-          offset: const Offset(0, 1),
-        ),
-      ];
+    BoxShadow(
+      color: const Color(0xFF262E1E).withValues(alpha: 0.14),
+      blurRadius: 4,
+      offset: const Offset(0, 1),
+    ),
+  ];
 }
 
 abstract final class AppRadius {

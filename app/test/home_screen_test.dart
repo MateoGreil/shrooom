@@ -51,8 +51,9 @@ void main() {
     );
   }
 
-  testWidgets('greeting, record CTA and empty state when nothing today',
-      (tester) async {
+  testWidgets('greeting, record CTA and empty state when nothing today', (
+    tester,
+  ) async {
     await pumpHome(tester);
     await tester.pumpAndSettle();
 
@@ -65,16 +66,13 @@ void main() {
     await db.close();
   });
 
-  testWidgets('today find shows card, count and +1 increments quantity',
-      (tester) async {
-    final species =
-        await SpeciesRepository(db).getOrCreateByName('Cèpe de Bordeaux');
+  testWidgets('today find shows card, count and +1 increments quantity', (
+    tester,
+  ) async {
+    final species = await SpeciesRepository(db)
+        .getOrCreateByName('Cèpe de Bordeaux');
     await FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db)).save(
-      FindDraft(
-        speciesId: species.id,
-        quantity: 1,
-        foundAt: DateTime.now(),
-      ),
+      FindDraft(speciesId: species.id, quantity: 1, foundAt: DateTime.now()),
     );
 
     await pumpHome(tester);

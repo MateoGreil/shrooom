@@ -276,56 +276,57 @@ void main() {
     },
   );
 
-  testWidgets('filtre espèce : un spot contenant l\'espèce reste visible même si elle est minoritaire', (
-    tester,
-  ) async {
-    final db = AppDatabase.forTesting(NativeDatabase.memory());
-    final speciesRepo = SpeciesRepository(db);
-    final spotRepo = SpotRepository(db);
-    final findRepo = FindRepository(
-      db,
-      PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-minority')),
-      speciesRepo,
-    );
-    final cepe = await speciesRepo.getOrCreateByName('Cèpe');
-    final girolle = await speciesRepo.getOrCreateByName('Girolle');
-    final spot = await spotRepo.upsert(
-      const SpotCircle(GeoPoint(48.405, 2.701), 300),
-      name: 'Zone mixte',
-    );
-    for (var i = 0; i < 2; i++) {
+  testWidgets(
+    'filtre espèce : un spot contenant l\'espèce reste visible même si elle est minoritaire',
+    (tester) async {
+      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final speciesRepo = SpeciesRepository(db);
+      final spotRepo = SpotRepository(db);
+      final findRepo = FindRepository(
+        db,
+        PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-minority')),
+        speciesRepo,
+      );
+      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      final spot = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.405, 2.701), 300),
+        name: 'Zone mixte',
+      );
+      for (var i = 0; i < 2; i++) {
+        await findRepo.save(
+          FindDraft(
+            speciesId: cepe.id,
+            spotId: spot.spot.id,
+            latitude: 48.405,
+            longitude: 2.701,
+            foundAt: DateTime(2026, 10, 14),
+          ),
+        );
+      }
       await findRepo.save(
         FindDraft(
-          speciesId: cepe.id,
+          speciesId: girolle.id,
           spotId: spot.spot.id,
           latitude: 48.405,
           longitude: 2.701,
-          foundAt: DateTime(2026, 10, 14),
+          foundAt: DateTime(2026, 10, 13),
         ),
       );
-    }
-    await findRepo.save(
-      FindDraft(
-        speciesId: girolle.id,
-        spotId: spot.spot.id,
-        latitude: 48.405,
-        longitude: 2.701,
-        foundAt: DateTime(2026, 10, 13),
-      ),
-    );
-    final env = (db: db, speciesId: girolle.id);
+      final env = (db: db, speciesId: girolle.id);
 
-    await tester.pumpWidget(_mapApp(env, seededFilter: env.speciesId));
-    await tester.pumpAndSettle();
+      await tester.pumpWidget(_mapApp(env, seededFilter: env.speciesId));
+      await tester.pumpAndSettle();
 
-    expect(
-      find.text('Cèpes'),
-      findsOneWidget,
-      reason: 'le spot contient la girolle filtrée : il doit rester affiché (label = espèce dominante)',
-    );
+      expect(
+        find.text('Cèpes'),
+        findsOneWidget,
+        reason: 'le spot contient la girolle filtrée : il doit rester affiché (label = espèce dominante)',
+      );
 
-    await _disposeApp(tester, env.db);
-  });
+      await _disposeApp(tester, env.db);
+    },
+  );
 
   testWidgets('sheet de filtre : sélection et retrait du filtre local', (
     tester,

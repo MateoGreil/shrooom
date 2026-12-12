@@ -89,6 +89,66 @@ void main() {
     },
   );
 
+  testWidgets(
+    'page récolte : pas de débordement en français à 360 dp avec chips',
+    (tester) async {
+      await tester.binding.setSurfaceSize(const Size(360, 800));
+      addTearDown(() => tester.binding.setSurfaceSize(null));
+      final db = AppDatabase.forTesting(
+        DatabaseConnection(
+          NativeDatabase.memory(),
+          closeStreamsSynchronously: true,
+        ),
+      );
+      final tmpDir = Directory.systemTemp.createTempSync('shrooom-harvest-fr');
+      addTearDown(() => tmpDir.deleteSync(recursive: true));
+
+      late String findId;
+      await tester.runAsync(() async {
+        final speciesRepo = SpeciesRepository(db);
+        final findRepo = FindRepository(db, PhotoStore(tmpDir), speciesRepo);
+        final girolle = await speciesRepo.getOrCreateByName('Girolle');
+        final saved = await findRepo.save(
+          FindDraft(
+            speciesId: girolle.id,
+            quantity: 12,
+            uncertain: true,
+            foundAt: DateTime(2026, 10, 14, 9, 30),
+          ),
+        );
+        findId = saved.id;
+      });
+
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            databaseProvider.overrideWithValue(db),
+            photoStoreDirProvider.overrideWithValue(tmpDir),
+          ],
+          child: MaterialApp(
+            locale: const Locale('fr'),
+            localizationsDelegates: const [
+              ...AppLocalizations.localizationsDelegates,
+              ...GlobalMaterialLocalizations.delegates,
+            ],
+            supportedLocales: AppLocalizations.supportedLocales,
+            theme: AppTheme.light(),
+            home: HarvestScreen(findId: findId),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(find.text('Girolle'), findsOneWidget);
+      expect(find.text('×12'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+
+      await tester.pumpWidget(const SizedBox());
+      await tester.pumpAndSettle();
+      await db.close();
+    },
+  );
+
   testWidgets('fermer le sheet sans valider ne modifie rien', (tester) async {
     final db = AppDatabase.forTesting(
       DatabaseConnection(
@@ -107,13 +167,25 @@ void main() {
       final girolle = await speciesRepo.getOrCreateByName('Girolle');
       final chanterelle = await speciesRepo.getOrCreateByName('Chanterelle');
       final first = await findRepo.save(
-        FindDraft(speciesId: girolle.id, quantity: 1, foundAt: DateTime(2026, 10, 14, 9)),
+        FindDraft(
+          speciesId: girolle.id,
+          quantity: 1,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
       );
       await findRepo.save(
-        FindDraft(speciesId: girolle.id, quantity: 3, foundAt: DateTime(2026, 10, 14, 10)),
+        FindDraft(
+          speciesId: girolle.id,
+          quantity: 3,
+          foundAt: DateTime(2026, 10, 14, 10),
+        ),
       );
       final saved = await findRepo.save(
-        FindDraft(speciesId: chanterelle.id, quantity: 1, foundAt: DateTime(2026, 10, 14, 11)),
+        FindDraft(
+          speciesId: chanterelle.id,
+          quantity: 1,
+          foundAt: DateTime(2026, 10, 14, 11),
+        ),
       );
       findId = first.id;
       expect(saved.speciesId, chanterelle.id);
@@ -152,7 +224,9 @@ void main() {
         SpeciesRepository(db),
       ).watchAll().first,
     );
-    final finds = rows!.map((f) => (f.find.id, f.species.name, f.find.quantity));
+    final finds = rows!.map(
+      (f) => (f.find.id, f.species.name, f.find.quantity),
+    );
     final edited = finds.where((f) => f.$1 == findId).single;
     expect(edited.$2, 'Girolle');
     expect(edited.$3, 1);

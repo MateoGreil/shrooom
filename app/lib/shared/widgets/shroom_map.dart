@@ -6,9 +6,10 @@ import 'package:latlong2/latlong.dart' hide Path;
 
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
+import '../../l10n/app_localizations.dart';
 
 const _tileUrl = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-const _userAgent = 'shrooom/0.1 (https://git.greil.fr/mat/shrooom)';
+const _userAgentPackageName = 'fr.greil.shrooom';
 
 class DraggableHandle {
   const DraggableHandle({required this.point, required this.onMoved});
@@ -19,7 +20,11 @@ class DraggableHandle {
 
 /// Élément de spot dessiné sur la carte (zone, cercle ou point isolé).
 class SpotShape {
-  const SpotShape({required this.geometry, this.color = AppColors.forest, this.label});
+  const SpotShape({
+    required this.geometry,
+    this.color = AppColors.forest,
+    this.label,
+  });
 
   final SpotGeometry geometry;
   final Color color;
@@ -108,7 +113,8 @@ class _ShroomMapState extends State<ShroomMap> {
   @override
   Widget build(BuildContext context) {
     final dragging = _draggingHandle >= 0;
-    final baseFlags = InteractiveFlag.drag |
+    final baseFlags =
+        InteractiveFlag.drag |
         InteractiveFlag.pinchZoom |
         InteractiveFlag.doubleTapZoom |
         InteractiveFlag.doubleTapDragZoom |
@@ -117,8 +123,8 @@ class _ShroomMapState extends State<ShroomMap> {
     final flags = !widget.interactive
         ? InteractiveFlag.none
         : dragging
-            ? InteractiveFlag.none
-            : baseFlags;
+        ? InteractiveFlag.none
+        : baseFlags;
 
     return FlutterMap(
       mapController: _controller,
@@ -140,12 +146,20 @@ class _ShroomMapState extends State<ShroomMap> {
         onMapEvent: (event) => _camera = event.camera,
       ),
       children: [
-        TileLayer(urlTemplate: _tileUrl, userAgentPackageName: _userAgent),
+        TileLayer(
+          urlTemplate: _tileUrl,
+          userAgentPackageName: _userAgentPackageName,
+        ),
         ...widget.extraLayers,
         if (widget.spotShapes.isNotEmpty) _shapesLayer(),
         if (widget.userLocation != null) _userLocationLayer(),
         MarkerLayer(markers: widget.markers),
         if (widget.handles.isNotEmpty) _handlesLayer(),
+        Positioned(
+          left: 4,
+          bottom: 4,
+          child: _TileAttribution(AppLocalizations.of(context).mapAttribution),
+        ),
       ],
     );
   }
@@ -157,29 +171,35 @@ class _ShroomMapState extends State<ShroomMap> {
       final g = shape.geometry;
       switch (g) {
         case SpotArea(:final points):
-          polygons.add(Polygon(
-            points: [for (final p in points) LatLng(p.latitude, p.longitude)],
-            color: shape.color.withValues(alpha: 0.14),
-            borderColor: shape.color,
-            borderStrokeWidth: 2,
-          ));
+          polygons.add(
+            Polygon(
+              points: [for (final p in points) LatLng(p.latitude, p.longitude)],
+              color: shape.color.withValues(alpha: 0.14),
+              borderColor: shape.color,
+              borderStrokeWidth: 2,
+            ),
+          );
         case SpotCircle(:final center, :final radiusMeters):
-          circles.add(CircleMarker(
-            point: LatLng(center.latitude, center.longitude),
-            radius: radiusMeters,
-            useRadiusInMeter: true,
-            color: shape.color.withValues(alpha: 0.14),
-            borderStrokeWidth: 2,
-            borderColor: shape.color,
-          ));
+          circles.add(
+            CircleMarker(
+              point: LatLng(center.latitude, center.longitude),
+              radius: radiusMeters,
+              useRadiusInMeter: true,
+              color: shape.color.withValues(alpha: 0.14),
+              borderStrokeWidth: 2,
+              borderColor: shape.color,
+            ),
+          );
         case SpotPoint(:final center):
-          circles.add(CircleMarker(
-            point: LatLng(center.latitude, center.longitude),
-            radius: 6,
-            color: shape.color,
-            borderStrokeWidth: 2,
-            borderColor: AppColors.surface,
-          ));
+          circles.add(
+            CircleMarker(
+              point: LatLng(center.latitude, center.longitude),
+              radius: 6,
+              color: shape.color,
+              borderStrokeWidth: 2,
+              borderColor: AppColors.surface,
+            ),
+          );
       }
     }
     return Stack(
@@ -224,12 +244,7 @@ class _ShroomMapState extends State<ShroomMap> {
     final here = widget.userLocation!;
     return MarkerLayer(
       markers: [
-        Marker(
-          point: here,
-          width: 28,
-          height: 28,
-          child: const _UserDot(),
-        ),
+        Marker(point: here, width: 28, height: 28, child: const _UserDot()),
       ],
     );
   }
@@ -394,3 +409,26 @@ class _PinPainter extends CustomPainter {
 
 LatLng toLatLng(GeoPoint p) => LatLng(p.latitude, p.longitude);
 GeoPoint toGeoPoint(LatLng p) => GeoPoint(p.latitude, p.longitude);
+
+class _TileAttribution extends StatelessWidget {
+  const _TileAttribution(this.label);
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: AppColors.bg.withValues(alpha: 0.82),
+        borderRadius: BorderRadius.circular(4),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
+        child: Text(
+          label,
+          style: const TextStyle(fontSize: 11, color: AppColors.ink),
+        ),
+      ),
+    );
+  }
+}

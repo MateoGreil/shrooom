@@ -292,4 +292,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String harvestQuantityValue(int quantity) {
     return '×$quantity';
   }
+
+  @override
+  String get mapAttribution => '© Contributeurs OpenStreetMap';
 }

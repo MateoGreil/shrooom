@@ -72,7 +72,10 @@ class HarvestScreen extends ConsumerWidget {
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 6),
-            Row(
+            Wrap(
+              spacing: 8,
+              runSpacing: 6,
+              crossAxisAlignment: WrapCrossAlignment.center,
               children: [
                 Text(
                   DateFormat(
@@ -85,9 +88,7 @@ class HarvestScreen extends ConsumerWidget {
                     color: AppColors.muted,
                   ),
                 ),
-                const SizedBox(width: 8),
                 if (quantity > 1) CountChip(count: quantity),
-                const SizedBox(width: 8),
                 if (entry.find.uncertain) const UncertainChip(),
               ],
             ),
@@ -153,7 +154,11 @@ class HarvestScreen extends ConsumerWidget {
 
   Future<void> _addPhoto(BuildContext context, WidgetRef ref) async {
     try {
-      final picked = await ImagePicker().pickImage(source: ImageSource.camera);
+      final picked = await ImagePicker().pickImage(
+        source: ImageSource.camera,
+        maxWidth: 2048,
+        imageQuality: 85,
+      );
       if (picked == null) return;
       final bytes = await picked.readAsBytes();
       final extension = p
@@ -405,7 +410,11 @@ class _PhotoGrid extends StatelessWidget {
         }
         return ClipRRect(
           borderRadius: BorderRadius.circular(10),
-          child: Image.file(file, fit: BoxFit.cover),
+          child: Image.file(
+            file,
+            fit: BoxFit.cover,
+            cacheWidth: (120 * MediaQuery.devicePixelRatioOf(context)).round(),
+          ),
         );
       },
     );

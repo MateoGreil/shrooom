@@ -238,7 +238,11 @@ void main() {
     final speciesRepo = SpeciesRepository(db);
     final tmpDir = await Directory.systemTemp.createTemp('shrooom-photos');
     addTearDown(() async => tmpDir.delete(recursive: true));
-    final findRepo = FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db));
+    final findRepo = FindRepository(
+      db,
+      PhotoStore(tmpDir),
+      SpeciesRepository(db),
+    );
 
     final spot = await spotRepo.upsert(
       const SpotCircle(GeoPoint(48.400, 2.350), 300),
@@ -350,7 +354,11 @@ void main() {
 
     await findRepo.delete(find.id);
     final remaining = await spotRepo.watchAll().first;
-    expect(remaining, isEmpty, reason: 'le spot sans trouvaille doit disparaître');
+    expect(
+      remaining,
+      isEmpty,
+      reason: 'le spot sans trouvaille doit disparaître',
+    );
     final shapesAfterUpsert = emissions.where((e) => e.isNotEmpty).toList();
     final totalParts = shapesAfterUpsert.fold<int>(
       0,
@@ -444,7 +452,10 @@ void main() {
     expect(byId[a.id]!.species.id, chanterelle.id);
     expect(byId[b.id]!.species.id, girolle.id);
     final species = await db.select(db.speciesTable).get();
-    expect(species.map((s) => s.name), unorderedEquals(['Girolle', 'Chanterelle']));
+    expect(
+      species.map((s) => s.name),
+      unorderedEquals(['Girolle', 'Chanterelle']),
+    );
 
     await findRepo.reassignSpecies(b.id, 'chanterelle');
     final after = await db.select(db.speciesTable).get();
@@ -473,7 +484,9 @@ void main() {
     );
     await findRepo.incrementQuantity(find.id);
     await findRepo.incrementQuantity(find.id, delta: -5);
-    final row = await (db.select(db.findsTable)..where((t) => t.id.equals(find.id))).getSingle();
+    final row = await (db.select(
+      db.findsTable,
+    )..where((t) => t.id.equals(find.id))).getSingle();
     expect(row.quantity, 1);
     await db.close();
     dir.deleteSync(recursive: true);

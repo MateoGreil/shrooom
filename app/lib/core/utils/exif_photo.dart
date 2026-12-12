@@ -25,8 +25,10 @@ Future<ExifPhotoData> readExifPhotoData(List<int> bytes) async {
         refTag: 'GPS GPSLongitudeRef',
         negativeRefs: const ['W'],
       ),
-      takenAt: _date(tags['EXIF DateTimeOriginal']?.printable ??
-          tags['Image DateTime']?.printable),
+      takenAt: _date(
+        tags['EXIF DateTimeOriginal']?.printable ??
+            tags['Image DateTime']?.printable,
+      ),
     );
   } catch (_) {
     return const ExifPhotoData();
@@ -55,9 +57,9 @@ double? _gpsCoordinate(
 
 DateTime? _date(String? printable) {
   if (printable == null || printable.isEmpty) return null;
-  final match =
-      RegExp(r'(\d{4})[:-](\d{2})[:-](\d{2})[ T](\d{2}):(\d{2}):(\d{2})')
-          .firstMatch(printable);
+  final match = RegExp(
+    r'(\d{4})[:-](\d{2})[:-](\d{2})[ T](\d{2}):(\d{2}):(\d{2})',
+  ).firstMatch(printable);
   if (match == null) return null;
   return DateTime(
     int.parse(match.group(1)!),

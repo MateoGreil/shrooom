@@ -89,5 +89,9 @@
         "type": "int"
       }
     }
+  },
+  "mapAttribution": "© OpenStreetMap contributors",
+  "@mapAttribution": {
+    "description": "Visible tile attribution required by the OpenStreetMap Foundation tile usage policy"
   }
 }

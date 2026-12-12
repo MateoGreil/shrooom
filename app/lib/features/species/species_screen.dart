@@ -297,7 +297,12 @@ class _PhotoTile extends ConsumerWidget {
                         color: AppColors.muted,
                       ),
                     )
-                  : Image.file(photo, fit: BoxFit.cover),
+                  : Image.file(
+                      photo,
+                      fit: BoxFit.cover,
+                      cacheWidth: (180 * MediaQuery.devicePixelRatioOf(context))
+                          .round(),
+                    ),
             ),
           ),
         ),

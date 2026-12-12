@@ -42,11 +42,8 @@ final Uint8List tinyPng = base64Decode(
 );
 
 AppDatabase newTestDb() => AppDatabase.forTesting(
-      DatabaseConnection(
-        NativeDatabase.memory(),
-        closeStreamsSynchronously: true,
-      ),
-    );
+  DatabaseConnection(NativeDatabase.memory(), closeStreamsSynchronously: true),
+);
 
 Future<void> drainAndClose(WidgetTester tester, AppDatabase db) async {
   await tester.pumpWidget(const SizedBox.shrink());
@@ -112,8 +109,11 @@ void main() {
     expect(find.text('2 species'), findsOneWidget);
     expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
     expect(find.text('Girolle'), findsOneWidget);
-    expect(find.text('×3'), findsOneWidget,
-        reason: 'les 2 trouvailles de cèpes totalisent 3 champignons');
+    expect(
+      find.text('×3'),
+      findsOneWidget,
+      reason: 'les 2 trouvailles de cèpes totalisent 3 champignons',
+    );
 
     await tester.tap(find.text('Harvest'));
     await tester.pumpAndSettle();

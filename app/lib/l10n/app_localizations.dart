@@ -594,6 +594,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'×{quantity}'**
   String harvestQuantityValue(int quantity);
+
+  /// Visible tile attribution required by the OpenStreetMap Foundation tile usage policy
+  ///
+  /// In en, this message translates to:
+  /// **'© OpenStreetMap contributors'**
+  String get mapAttribution;
 }
 
 class _AppLocalizationsDelegate

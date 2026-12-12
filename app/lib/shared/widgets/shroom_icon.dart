@@ -6,12 +6,7 @@ import '../../core/theme/app_colors.dart';
 /// Icône SVG extraite de la planche de design (`assets/icons/<name>.svg`).
 /// La couleur remplace `currentColor` dans le SVG.
 class ShroomIcon extends StatelessWidget {
-  const ShroomIcon(
-    this.name, {
-    super.key,
-    this.size = 22,
-    this.color,
-  });
+  const ShroomIcon(this.name, {super.key, this.size = 22, this.color});
 
   final String name;
   final double size;

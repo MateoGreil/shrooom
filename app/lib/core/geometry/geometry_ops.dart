@@ -10,10 +10,20 @@ import 'spot_geometry.dart';
 bool geometryContains(SpotGeometry geometry, GeoPoint p) {
   switch (geometry) {
     case SpotPoint(:final center):
-      return distanceMeters(center.latitude, center.longitude, p.latitude, p.longitude) <=
+      return distanceMeters(
+            center.latitude,
+            center.longitude,
+            p.latitude,
+            p.longitude,
+          ) <=
           pointContainmentMeters;
     case SpotCircle(:final center, :final radiusMeters):
-      return distanceMeters(center.latitude, center.longitude, p.latitude, p.longitude) <=
+      return distanceMeters(
+            center.latitude,
+            center.longitude,
+            p.latitude,
+            p.longitude,
+          ) <=
           radiusMeters;
     case SpotArea(:final points):
       return pointInPolygon(p, points);
@@ -31,10 +41,20 @@ bool _overlap(SpotGeometry a, SpotGeometry b) {
     case SpotCircle(:final center, :final radiusMeters):
       switch (b) {
         case SpotPoint(center: final bc):
-          return distanceMeters(center.latitude, center.longitude, bc.latitude, bc.longitude) <=
+          return distanceMeters(
+                center.latitude,
+                center.longitude,
+                bc.latitude,
+                bc.longitude,
+              ) <=
               radiusMeters;
         case SpotCircle(center: final bc, radiusMeters: final br):
-          return distanceMeters(center.latitude, center.longitude, bc.latitude, bc.longitude) <=
+          return distanceMeters(
+                center.latitude,
+                center.longitude,
+                bc.latitude,
+                bc.longitude,
+              ) <=
               radiusMeters + br;
         case SpotArea(points: final pts):
           return circleIntersectsPolygon(center, radiusMeters, pts);
@@ -60,7 +80,12 @@ bool geometryCovers(SpotGeometry cover, SpotGeometry covered) {
     case SpotCircle(:final center, :final radiusMeters):
       switch (cover) {
         case SpotCircle(center: final cc, radiusMeters: final cr):
-          return distanceMeters(center.latitude, center.longitude, cc.latitude, cc.longitude) +
+          return distanceMeters(
+                    center.latitude,
+                    center.longitude,
+                    cc.latitude,
+                    cc.longitude,
+                  ) +
                   radiusMeters <=
               cr;
         case SpotArea(points: final pts):
@@ -80,7 +105,11 @@ bool geometryCovers(SpotGeometry cover, SpotGeometry covered) {
   }
 }
 
-bool _circleInsidePolygon(GeoPoint center, double radius, List<GeoPoint> polygon) {
+bool _circleInsidePolygon(
+  GeoPoint center,
+  double radius,
+  List<GeoPoint> polygon,
+) {
   for (var i = 0; i < polygon.length; i++) {
     final a = polygon[i];
     final b = polygon[(i + 1) % polygon.length];
@@ -94,9 +123,11 @@ bool pointInPolygon(GeoPoint p, List<GeoPoint> polygon) {
   for (var i = 0, j = polygon.length - 1; i < polygon.length; j = i++) {
     final pi = polygon[i];
     final pj = polygon[j];
-    final crosses = (pi.longitude > p.longitude) != (pj.longitude > p.longitude);
+    final crosses =
+        (pi.longitude > p.longitude) != (pj.longitude > p.longitude);
     if (crosses) {
-      final latAtLng = (pj.latitude - pi.latitude) *
+      final latAtLng =
+          (pj.latitude - pi.latitude) *
               (p.longitude - pi.longitude) /
               (pj.longitude - pi.longitude) +
           pi.latitude;
@@ -106,7 +137,11 @@ bool pointInPolygon(GeoPoint p, List<GeoPoint> polygon) {
   return inside;
 }
 
-bool circleIntersectsPolygon(GeoPoint center, double radius, List<GeoPoint> polygon) {
+bool circleIntersectsPolygon(
+  GeoPoint center,
+  double radius,
+  List<GeoPoint> polygon,
+) {
   if (pointInPolygon(center, polygon)) return true;
   for (var i = 0; i < polygon.length; i++) {
     final a = polygon[i];
@@ -162,7 +197,8 @@ double distancePointToSegment(GeoPoint p, GeoPoint a, GeoPoint b) {
   final dx = bx - ax;
   final dy = by - ay;
   final lengthSq = dx * dx + dy * dy;
-  if (lengthSq == 0) return math.sqrt((px - ax) * (px - ax) + (py - ay) * (py - ay));
+  if (lengthSq == 0)
+    return math.sqrt((px - ax) * (px - ax) + (py - ay) * (py - ay));
   var t = ((px - ax) * dx + (py - ay) * dy) / lengthSq;
   t = t < 0 ? 0 : (t > 1 ? 1 : t);
   final cx = ax + t * dx;

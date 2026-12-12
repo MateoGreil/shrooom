@@ -52,7 +52,8 @@ class RecordDraft {
   final List<LatLng> polygonPoints;
   final bool locationSkipped;
 
-  bool get hasSpecies => selectedSpeciesName != null && selectedSpeciesName!.trim().isNotEmpty;
+  bool get hasSpecies =>
+      selectedSpeciesName != null && selectedSpeciesName!.trim().isNotEmpty;
 
   bool get hasLocation =>
       !locationSkipped &&
@@ -70,7 +71,10 @@ class RecordDraft {
         return SpotPoint(GeoPoint(p.latitude, p.longitude));
       case LocationMode.circle:
         final p = pin!;
-        return SpotCircle(GeoPoint(p.latitude, p.longitude), circleRadiusMeters);
+        return SpotCircle(
+          GeoPoint(p.latitude, p.longitude),
+          circleRadiusMeters,
+        );
       case LocationMode.polygon:
         return SpotArea([
           for (final p in polygonPoints) GeoPoint(p.latitude, p.longitude),
@@ -95,8 +99,12 @@ class RecordDraft {
     return RecordDraft(
       photos: photos ?? this.photos,
       speciesQuery: speciesQuery ?? this.speciesQuery,
-      selectedSpeciesId: clearSelection ? null : (selectedSpeciesId ?? this.selectedSpeciesId),
-      selectedSpeciesName: clearSelection ? null : (selectedSpeciesName ?? this.selectedSpeciesName),
+      selectedSpeciesId: clearSelection
+          ? null
+          : (selectedSpeciesId ?? this.selectedSpeciesId),
+      selectedSpeciesName: clearSelection
+          ? null
+          : (selectedSpeciesName ?? this.selectedSpeciesName),
       uncertain: uncertain ?? this.uncertain,
       quantity: quantity ?? this.quantity,
       locationMode: locationMode ?? this.locationMode,
@@ -139,10 +147,7 @@ class RecordController extends Notifier<RecordDraft> {
   void setSpeciesQuery(String query) {
     final selected = state.selectedSpeciesName;
     final diverged = selected == null || _nameKey(query) != _nameKey(selected);
-    state = state.copyWith(
-      speciesQuery: query,
-      clearSelection: diverged,
-    );
+    state = state.copyWith(speciesQuery: query, clearSelection: diverged);
   }
 
   static String _nameKey(String name) => name.trim().toLowerCase();
@@ -156,12 +161,17 @@ class RecordController extends Notifier<RecordDraft> {
     if (query.isEmpty) return;
     final repo = ref.read(speciesRepositoryProvider);
     final entry = await repo.getOrCreateByName(query);
-    state = state.copyWith(selectedSpeciesId: entry.id, selectedSpeciesName: entry.name);
+    state = state.copyWith(
+      selectedSpeciesId: entry.id,
+      selectedSpeciesName: entry.name,
+    );
   }
 
   void setUncertain(bool value) => state = state.copyWith(uncertain: value);
-  void setQuantity(int value) => state = state.copyWith(quantity: value < 1 ? 1 : value);
-  void setLocationMode(LocationMode mode) => state = state.copyWith(locationMode: mode);
+  void setQuantity(int value) =>
+      state = state.copyWith(quantity: value < 1 ? 1 : value);
+  void setLocationMode(LocationMode mode) =>
+      state = state.copyWith(locationMode: mode);
   void setPin(LatLng pin) => state = state.copyWith(pin: pin);
   void setCircleRadius(double meters) =>
       state = state.copyWith(circleRadiusMeters: meters < 10 ? 10 : meters);
@@ -172,7 +182,10 @@ class RecordController extends Notifier<RecordDraft> {
   void undoLastPolygonPoint() {
     if (state.polygonPoints.isEmpty) return;
     state = state.copyWith(
-      polygonPoints: state.polygonPoints.sublist(0, state.polygonPoints.length - 1),
+      polygonPoints: state.polygonPoints.sublist(
+        0,
+        state.polygonPoints.length - 1,
+      ),
     );
   }
 
@@ -224,7 +237,9 @@ class RecordController extends Notifier<RecordDraft> {
 }
 
 final recordControllerProvider =
-    NotifierProvider.autoDispose<RecordController, RecordDraft>(RecordController.new);
+    NotifierProvider.autoDispose<RecordController, RecordDraft>(
+      RecordController.new,
+    );
 
 final currentLocationProvider = FutureProvider<LatLng?>((ref) async {
   final geo = ref.watch(geolocatorProvider);

@@ -273,7 +273,11 @@ class _TodayFindCard extends ConsumerWidget {
 
   Future<void> _addPhotoToFind(WidgetRef ref) async {
     try {
-      final picked = await ImagePicker().pickImage(source: ImageSource.camera);
+      final picked = await ImagePicker().pickImage(
+        source: ImageSource.camera,
+        maxWidth: 2048,
+        imageQuality: 85,
+      );
       if (picked == null) return;
       final bytes = await picked.readAsBytes();
       final extension = p
@@ -357,9 +361,7 @@ class _RecordCta extends ConsumerWidget {
         onPressed: () {
           ref.invalidate(currentLocationProvider);
           Navigator.of(context).push(
-            MaterialPageRoute<void>(
-              builder: (_) => const RecordFlowScreen(),
-            ),
+            MaterialPageRoute<void>(builder: (_) => const RecordFlowScreen()),
           );
         },
         style: FilledButton.styleFrom(

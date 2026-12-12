@@ -17,11 +17,7 @@ class HomeShell extends ConsumerWidget {
     final index = ref.watch(tabIndexProvider);
     return IndexedStack(
       index: index,
-      children: const [
-        HomeScreen(),
-        FindsScreen(),
-        MapScreen(),
-      ],
+      children: const [HomeScreen(), FindsScreen(), MapScreen()],
     );
   }
 }

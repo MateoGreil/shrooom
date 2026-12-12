@@ -141,19 +141,18 @@ class FindCard extends ConsumerWidget {
             children: [
               leading ?? _FindThumb(photo: photo),
               Expanded(
-                child: Row(
-                  spacing: 6,
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  spacing: 4,
                   children: [
-                    Flexible(
-                      child: Text(
-                        speciesName,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontSize: 17.5,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.ink,
-                        ),
+                    Text(
+                      speciesName,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 17.5,
+                        fontWeight: FontWeight.w800,
+                        color: AppColors.ink,
                       ),
                     ),
                     if (uncertain) const UncertainChip(),
@@ -180,7 +179,13 @@ class _FindThumb extends StatelessWidget {
     if (photo != null) {
       return ClipRRect(
         borderRadius: BorderRadius.circular(10),
-        child: Image.file(photo!, width: 56, height: 56, fit: BoxFit.cover),
+        child: Image.file(
+          photo!,
+          width: 56,
+          height: 56,
+          fit: BoxFit.cover,
+          cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
+        ),
       );
     }
     return Container(

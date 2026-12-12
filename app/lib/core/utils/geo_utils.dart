@@ -2,15 +2,11 @@ import 'dart:math' as math;
 
 const double _earthRadius = 6371000;
 
-double distanceMeters(
-  double lat1,
-  double lon1,
-  double lat2,
-  double lon2,
-) {
+double distanceMeters(double lat1, double lon1, double lat2, double lon2) {
   final dLat = _toRad(lat2 - lat1);
   final dLon = _toRad(lon2 - lon1);
-  final a = math.sin(dLat / 2) * math.sin(dLat / 2) +
+  final a =
+      math.sin(dLat / 2) * math.sin(dLat / 2) +
       math.cos(_toRad(lat1)) *
           math.cos(_toRad(lat2)) *
           math.sin(dLon / 2) *
