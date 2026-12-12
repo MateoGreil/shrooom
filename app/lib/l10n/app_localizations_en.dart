@@ -286,4 +286,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get harvestEditPosition => 'Edit position';
+
+  @override
+  String harvestQuantityValue(int quantity) {
+    return '×$quantity';
+  }
 }

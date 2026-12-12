@@ -102,6 +102,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         CameraFit.coordinates(
           coordinates: visiblePoints,
           padding: const EdgeInsets.all(80),
+          maxZoom: 16,
         ),
       );
     } else if (location.value != null) {
@@ -174,6 +175,16 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     );
   }
 
+  Map<String, Set<String>> _speciesBySpot(List<FindWithDetails> finds) {
+    final bySpot = <String, Set<String>>{};
+    for (final item in finds) {
+      final spotId = item.find.spotId;
+      if (spotId == null) continue;
+      (bySpot[spotId] ??= <String>{}).add(item.find.speciesId);
+    }
+    return bySpot;
+  }
+
   Map<String, String> _dominantSpeciesBySpot(List<FindWithDetails> finds) {
     final countsBySpot = <String, Map<String, int>>{};
     for (final item in finds) {
@@ -207,13 +218,17 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   List<SpotShape> _spotShapes({
     required List<SpotWithParts> spots,
     required Map<String, String> dominantBySpot,
+    required Map<String, Set<String>> speciesBySpot,
     required List<SpeciesEntry> species,
     required String? filter,
   }) {
     final shapes = <SpotShape>[];
     for (final spot in spots) {
       final speciesId = dominantBySpot[spot.spot.id];
-      if (filter != null && speciesId != filter) continue;
+      if (filter != null &&
+          !(speciesBySpot[spot.spot.id]?.contains(filter) ?? false)) {
+        continue;
+      }
       final speciesEntry = speciesId == null
           ? null
           : _speciesById(species, speciesId);
@@ -258,11 +273,13 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     required List<FindWithDetails> finds,
     required String? filter,
   }) {
-    final dominantBySpot = _dominantSpeciesBySpot(finds);
+    final speciesBySpot = _speciesBySpot(finds);
     final points = <LatLng>[];
     for (final spot in spots) {
-      final speciesId = dominantBySpot[spot.spot.id];
-      if (filter != null && speciesId != filter) continue;
+      if (filter != null &&
+          !(speciesBySpot[spot.spot.id]?.contains(filter) ?? false)) {
+        continue;
+      }
       for (final part in spot.parts) {
         switch (part.geometry) {
           case SpotPoint(:final center):
@@ -306,6 +323,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
 
     final effectiveFilter = ref.watch(mapFilterProvider);
     final dominantBySpot = _dominantSpeciesBySpot(finds);
+    final speciesBySpot = _speciesBySpot(finds);
     final filterSpecies = effectiveFilter == null
         ? null
         : _speciesById(species, effectiveFilter);
@@ -320,6 +338,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             spotShapes: _spotShapes(
               spots: spots,
               dominantBySpot: dominantBySpot,
+              speciesBySpot: speciesBySpot,
               species: species,
               filter: effectiveFilter,
             ),

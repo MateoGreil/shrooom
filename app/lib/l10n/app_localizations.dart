@@ -588,6 +588,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Edit position'**
   String get harvestEditPosition;
+
+  /// Quantity shown in the harvest edit sheet
+  ///
+  /// In en, this message translates to:
+  /// **'×{quantity}'**
+  String harvestQuantityValue(int quantity);
 }
 
 class _AppLocalizationsDelegate

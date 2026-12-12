@@ -80,5 +80,14 @@
   "semanticsEditHarvest": "Edit this harvest",
   "semanticsEditSpecies": "Edit this species",
   "semanticsOpenHarvest": "Open this harvest",
-  "harvestEditPosition": "Edit position"
+  "harvestEditPosition": "Edit position",
+  "harvestQuantityValue": "×{quantity}",
+  "@harvestQuantityValue": {
+    "description": "Quantity shown in the harvest edit sheet",
+    "placeholders": {
+      "quantity": {
+        "type": "int"
+      }
+    }
+  }
 }

@@ -17,6 +17,7 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_icon.dart';
+import '../../core/geometry/geometry_ops.dart';
 import '../record/record_controller.dart';
 import '../record/record_step_location.dart';
 
@@ -126,148 +127,28 @@ class HarvestScreen extends ConsumerWidget {
     WidgetRef ref,
     FindWithDetails entry,
   ) async {
-    final repo = ref.read(findRepositoryProvider);
-    final speciesRepo = ref.read(speciesRepositoryProvider);
-    final l10n = AppLocalizations.of(context);
-
-    final quantityNotifier = ValueNotifier<int>(entry.find.quantity ?? 1);
-    final uncertainNotifier = ValueNotifier<bool>(entry.find.uncertain);
-    final nameController = TextEditingController(text: entry.species.name);
-
-    await showModalBottomSheet<void>(
+    final edit = await showModalBottomSheet<HarvestEdit>(
       context: context,
       isScrollControlled: true,
-      builder: (sheetContext) => Padding(
-        padding: EdgeInsets.fromLTRB(
-          20,
-          20,
-          20,
-          20 + MediaQuery.viewInsetsOf(sheetContext).bottom,
-        ),
-        child: StatefulBuilder(
-          builder: (sheetContext, setSheetState) => Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                l10n.harvestEditTitle,
-                style: Theme.of(sheetContext).textTheme.titleLarge,
-              ),
-              const SizedBox(height: 18),
-              _SheetLabel(l10n.harvestSpeciesLabel),
-              TextField(controller: nameController),
-              const SizedBox(height: 14),
-              _SheetLabel(l10n.harvestQuantity),
-              Row(
-                children: [
-                  IconButton(
-                    onPressed: () {
-                      if (quantityNotifier.value > 1) {
-                        quantityNotifier.value--;
-                        setSheetState(() {});
-                      }
-                    },
-                    icon: const Icon(Icons.remove),
-                  ),
-                  ValueListenableBuilder<int>(
-                    valueListenable: quantityNotifier,
-                    builder: (context, value, _) => Text(
-                      '×$value',
-                      style: const TextStyle(
-                        fontSize: 18,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.ink,
-                      ),
-                    ),
-                  ),
-                  IconButton(
-                    onPressed: () {
-                      quantityNotifier.value++;
-                      setSheetState(() {});
-                    },
-                    icon: const Icon(Icons.add),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 6),
-              SwitchListTile(
-                contentPadding: EdgeInsets.zero,
-                title: Text(l10n.harvestUncertainLabel),
-                value: uncertainNotifier.value,
-                onChanged: (value) {
-                  uncertainNotifier.value = value;
-                  setSheetState(() {});
-                },
-              ),
-              const SizedBox(height: 10),
-              Row(
-                children: [
-                  Expanded(
-                    child: PrimaryButton(
-                      label: l10n.harvestSave,
-                      onPressed: () => Navigator.pop(sheetContext),
-                    ),
-                  ),
-                  const SizedBox(width: 10),
-                  TextButton(
-                    onPressed: () =>
-                        _confirmDelete(context, sheetContext, repo, entry),
-                    child: Text(
-                      l10n.harvestDelete,
-                      style: const TextStyle(color: AppColors.terraInk),
-                    ),
-                  ),
-                ],
-              ),
-            ],
-          ),
-        ),
-      ),
+      builder: (_) => HarvestEditSheet(entry: entry),
     );
+    if (edit == null || !context.mounted) return;
 
-    final newName = nameController.text.trim();
-    if (newName.isNotEmpty && newName != entry.species.name) {
-      await speciesRepo.rename(entry.species.id, newName);
+    final repo = ref.read(findRepositoryProvider);
+    if (edit.deleted) {
+      await repo.delete(entry.find.id);
+      if (context.mounted) Navigator.of(context).maybePop();
+      return;
+    }
+    final newName = edit.speciesName;
+    if (newName != null && newName != entry.species.name) {
+      await repo.reassignSpecies(entry.find.id, newName);
     }
     await repo.update(
       entry.find.id,
-      quantity: quantityNotifier.value,
-      uncertain: uncertainNotifier.value,
+      quantity: edit.quantity,
+      uncertain: edit.uncertain,
     );
-    quantityNotifier.dispose();
-    uncertainNotifier.dispose();
-    nameController.dispose();
-  }
-
-  Future<void> _confirmDelete(
-    BuildContext context,
-    BuildContext sheetContext,
-    FindRepository repo,
-    FindWithDetails entry,
-  ) async {
-    final l10n = AppLocalizations.of(context);
-    final confirmed = await showDialog<bool>(
-      context: sheetContext,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(l10n.harvestDelete),
-        content: Text(l10n.harvestDeleteConfirm),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(l10n.actionCancel),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(l10n.harvestDelete),
-          ),
-        ],
-      ),
-    );
-    if (confirmed == true) {
-      await repo.delete(entry.find.id);
-      if (sheetContext.mounted) Navigator.pop(sheetContext);
-      if (context.mounted) Navigator.of(context).maybePop();
-    }
   }
 
   Future<void> _addPhoto(BuildContext context, WidgetRef ref) async {
@@ -299,6 +180,161 @@ class HarvestScreen extends ConsumerWidget {
     } catch (_) {
       return;
     }
+  }
+}
+
+class HarvestEdit {
+  const HarvestEdit({
+    required this.quantity,
+    required this.uncertain,
+    this.speciesName,
+    this.deleted = false,
+  });
+
+  final int quantity;
+  final bool uncertain;
+  final String? speciesName;
+  final bool deleted;
+}
+
+class HarvestEditSheet extends StatefulWidget {
+  const HarvestEditSheet({super.key, required this.entry});
+
+  final FindWithDetails entry;
+
+  @override
+  State<HarvestEditSheet> createState() => _HarvestEditSheetState();
+}
+
+class _HarvestEditSheetState extends State<HarvestEditSheet> {
+  late final _quantity = ValueNotifier<int>(widget.entry.find.quantity ?? 1);
+  late final _uncertain = ValueNotifier<bool>(widget.entry.find.uncertain);
+  late final _nameController = TextEditingController(
+    text: widget.entry.species.name,
+  );
+
+  @override
+  void dispose() {
+    _quantity.dispose();
+    _uncertain.dispose();
+    _nameController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _confirmDelete() async {
+    final l10n = AppLocalizations.of(context);
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(l10n.harvestDelete),
+        content: Text(l10n.harvestDeleteConfirm),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: Text(l10n.actionCancel),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: Text(l10n.harvestDelete),
+          ),
+        ],
+      ),
+    );
+    if (confirmed == true && mounted) {
+      Navigator.pop(
+        context,
+        HarvestEdit(
+          quantity: _quantity.value,
+          uncertain: _uncertain.value,
+          deleted: true,
+        ),
+      );
+    }
+  }
+
+  void _save() {
+    final name = _nameController.text.trim();
+    Navigator.pop(
+      context,
+      HarvestEdit(
+        quantity: _quantity.value,
+        uncertain: _uncertain.value,
+        speciesName: name.isEmpty ? null : name,
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return Padding(
+      padding: EdgeInsets.fromLTRB(
+        20,
+        20,
+        20,
+        20 + MediaQuery.viewInsetsOf(context).bottom,
+      ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            l10n.harvestEditTitle,
+            style: Theme.of(context).textTheme.titleLarge,
+          ),
+          const SizedBox(height: 14),
+          _SheetLabel(l10n.harvestSpeciesLabel),
+          TextField(controller: _nameController, onSubmitted: (_) => _save()),
+          const SizedBox(height: 10),
+          _SheetLabel(l10n.harvestQuantity),
+          Row(
+            children: [
+              IconButton(
+                onPressed: _quantity.value > 1 ? () => _quantity.value-- : null,
+                icon: const Icon(Icons.remove),
+              ),
+              ValueListenableBuilder<int>(
+                valueListenable: _quantity,
+                builder: (context, value, _) => Text(
+                  l10n.harvestQuantityValue(value),
+                  style: const TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: AppColors.ink,
+                  ),
+                ),
+              ),
+              IconButton(
+                onPressed: () => _quantity.value++,
+                icon: const Icon(Icons.add),
+              ),
+            ],
+          ),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: Text(l10n.harvestUncertainLabel),
+            value: _uncertain.value,
+            onChanged: (value) => setState(() => _uncertain.value = value),
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              Expanded(
+                child: PrimaryButton(label: l10n.harvestSave, onPressed: _save),
+              ),
+              const SizedBox(width: 10),
+              TextButton(
+                onPressed: _confirmDelete,
+                child: Text(
+                  l10n.harvestDelete,
+                  style: const TextStyle(color: AppColors.terraInk),
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
   }
 }
 
@@ -458,27 +494,12 @@ class EditLocationScreen extends ConsumerStatefulWidget {
 }
 
 class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
-  @override
-  void initState() {
-    super.initState();
-    final initial = widget.initial;
-    if (initial != null) {
-      Future<void>.microtask(() {
-        if (!mounted) return;
-        ref.read(recordControllerProvider.notifier).setPin(initial);
-      });
-    }
-  }
-
   Future<void> _confirm(bool skipLocation) async {
     final draft = ref.read(recordControllerProvider);
     final repo = ref.read(findRepositoryProvider);
-    if (skipLocation || draft.pin == null) {
-      await repo.clearLocation(widget.findId);
-      return;
-    }
+    final geometry = skipLocation ? null : draft.locationGeometry;
+    final center = geometryCenter(geometry);
     String? spotId;
-    final geometry = draft.locationGeometry;
     if (geometry != null) {
       spotId = (await ref.read(spotRepositoryProvider).upsert(geometry))
           .spot
@@ -486,8 +507,8 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
     }
     await repo.updateLocation(
       widget.findId,
-      latitude: draft.pin!.latitude,
-      longitude: draft.pin!.longitude,
+      latitude: center?.latitude,
+      longitude: center?.longitude,
       spotId: spotId,
     );
   }
@@ -504,6 +525,7 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
           onSaved: () => Navigator.of(context).maybePop(),
           onConfirm: _confirm,
           saveLabel: l10n.harvestSave,
+          initialPin: widget.initial,
         ),
       ),
     );

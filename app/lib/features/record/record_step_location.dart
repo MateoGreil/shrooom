@@ -34,12 +34,14 @@ class RecordStepLocation extends ConsumerStatefulWidget {
     required this.onSaved,
     this.onConfirm,
     this.saveLabel,
+    this.initialPin,
   });
 
   final VoidCallback onCancel;
   final VoidCallback onSaved;
   final Future<void> Function(bool skipLocation)? onConfirm;
   final String? saveLabel;
+  final LatLng? initialPin;
 
   @override
   ConsumerState<RecordStepLocation> createState() => _RecordStepLocationState();
@@ -56,6 +58,16 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   @override
   void initState() {
     super.initState();
+    final initialPin = widget.initialPin;
+    if (initialPin != null) {
+      Future.microtask(() {
+        if (!mounted) return;
+        final controller = ref.read(recordControllerProvider.notifier);
+        if (ref.read(recordControllerProvider).pin == null) {
+          controller.setPin(initialPin);
+        }
+      });
+    }
     ref.listenManual<AsyncValue<LatLng?>>(currentLocationProvider, (_, next) {
       if (next.isLoading) return;
       final here = next.value;
@@ -276,7 +288,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   Widget _buildMap(RecordDraft draft, LatLng? userLocation) {
-    final anchor = draft.pin ?? userLocation;
+    final anchor = draft.pin ?? widget.initialPin ?? userLocation;
     return ShroomMap(
       controller: _mapController,
       center: anchor ?? defaultRecordCenter,

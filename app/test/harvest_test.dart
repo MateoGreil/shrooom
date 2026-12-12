@@ -88,4 +88,84 @@ void main() {
       await db.close();
     },
   );
+
+  testWidgets('fermer le sheet sans valider ne modifie rien', (tester) async {
+    final db = AppDatabase.forTesting(
+      DatabaseConnection(
+        NativeDatabase.memory(),
+        closeStreamsSynchronously: true,
+      ),
+    );
+    final tmpDir = Directory.systemTemp.createTempSync('shrooom-harvest');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
+
+    late String findId;
+    await tester.runAsync(() async {
+      final store = PhotoStore(tmpDir);
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, store, speciesRepo);
+      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      final chanterelle = await speciesRepo.getOrCreateByName('Chanterelle');
+      final first = await findRepo.save(
+        FindDraft(speciesId: girolle.id, quantity: 1, foundAt: DateTime(2026, 10, 14, 9)),
+      );
+      await findRepo.save(
+        FindDraft(speciesId: girolle.id, quantity: 3, foundAt: DateTime(2026, 10, 14, 10)),
+      );
+      final saved = await findRepo.save(
+        FindDraft(speciesId: chanterelle.id, quantity: 1, foundAt: DateTime(2026, 10, 14, 11)),
+      );
+      findId = first.id;
+      expect(saved.speciesId, chanterelle.id);
+    });
+
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          photoStoreDirProvider.overrideWithValue(tmpDir),
+        ],
+        child: MaterialApp(
+          localizationsDelegates: const [
+            ...AppLocalizations.localizationsDelegates,
+            ...GlobalMaterialLocalizations.delegates,
+          ],
+          supportedLocales: AppLocalizations.supportedLocales,
+          theme: AppTheme.light(),
+          home: HarvestScreen(findId: findId),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Edit'));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'Chanterelle');
+    await tester.pump();
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    final rows = await tester.runAsync(
+      () => FindRepository(
+        db,
+        PhotoStore(tmpDir),
+        SpeciesRepository(db),
+      ).watchAll().first,
+    );
+    final finds = rows!.map((f) => (f.find.id, f.species.name, f.find.quantity));
+    final edited = finds.where((f) => f.$1 == findId).single;
+    expect(edited.$2, 'Girolle');
+    expect(edited.$3, 1);
+    final species = await tester.runAsync(
+      () => db.select(db.speciesTable).get(),
+    );
+    expect(
+      species!.map((s) => s.name),
+      unorderedEquals(['Girolle', 'Chanterelle']),
+    );
+
+    await tester.pumpWidget(const SizedBox());
+    await tester.pumpAndSettle();
+    await db.close();
+  });
 }

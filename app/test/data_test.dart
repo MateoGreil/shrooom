@@ -439,7 +439,7 @@ void main() {
     );
 
     await findRepo.reassignSpecies(a.id, 'chanterelle');
-    final all = (await findRepo.watchAll().first)!;
+    final all = await findRepo.watchAll().first;
     final byId = {for (final f in all) f.find.id: f};
     expect(byId[a.id]!.species.id, chanterelle.id);
     expect(byId[b.id]!.species.id, girolle.id);
