@@ -3,9 +3,7 @@ import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
-import 'package:geolocator/geolocator.dart';
 
-import '../../data/geolocation.dart';
 
 import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
@@ -282,39 +280,3 @@ final recordControllerProvider =
     NotifierProvider.autoDispose<RecordController, RecordDraft>(
       RecordController.new,
     );
-
-final currentLocationProvider = FutureProvider<LatLng?>((ref) async {
-  final geo = ref.watch(geolocatorProvider);
-  try {
-    if (!await geo.isLocationServiceEnabled()) return null;
-    var permission = await geo.checkPermission();
-    if (permission == LocationPermission.denied) {
-      permission = await geo.requestPermission();
-    }
-    if (permission == LocationPermission.denied ||
-        permission == LocationPermission.deniedForever) {
-      return null;
-    }
-    final pos = await geo.getCurrentPosition(
-      locationSettings: const LocationSettings(
-        accuracy: LocationAccuracy.high,
-        timeLimit: Duration(seconds: 15),
-      ),
-    );
-    return LatLng(pos.latitude, pos.longitude);
-  } on TimeoutException {
-    return _lastKnown(geo);
-  } catch (_) {
-    return _lastKnown(geo);
-  }
-});
-
-Future<LatLng?> _lastKnown(Geolocation geo) async {
-  try {
-    final pos = await geo.getLastKnownPosition();
-    if (pos == null) return null;
-    return LatLng(pos.latitude, pos.longitude);
-  } catch (_) {
-    return null;
-  }
-}

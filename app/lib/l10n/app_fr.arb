@@ -201,5 +201,9 @@
         "type": "int"
       }
     }
+  },
+  "mapLocationUnavailable": "Votre position n'est pas encore disponible. Vérifiez que la localisation est activée pour Shrooom.",
+  "@mapLocationUnavailable": {
+    "description": "Shown when recenter has no position"
   }
 }

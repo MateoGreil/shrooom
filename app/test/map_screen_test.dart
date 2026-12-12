@@ -26,9 +26,14 @@ import 'package:shrooom/features/map/map_screen.dart';
 import 'package:shrooom/features/map/spot_screen.dart';
 import 'package:shrooom/shared/widgets/find_card.dart';
 import 'package:shrooom/features/map/spot_palette.dart';
-import 'package:shrooom/features/record/record_controller.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/shroom_map.dart';
+import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
+
+class _MapTab extends TabIndex {
+  @override
+  int build() => 2;
+}
 
 class _SeededMapFilter extends MapFilter {
   _SeededMapFilter(this.initial);
@@ -67,6 +72,9 @@ class _FakeGeolocation implements Geolocation {
 
   @override
   Future<Position?> getLastKnownPosition() async => null;
+
+  @override
+  Stream<Position> positionStream() => const Stream.empty();
 
   @override
   Future<Position> getCurrentPosition({
@@ -139,8 +147,9 @@ Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
       ),
       geolocatorProvider.overrideWithValue(const _FakeGeolocation()),
       currentLocationProvider.overrideWith(
-        (ref) async => const LatLng(48.405, 2.701),
+        (ref) => Stream.value(const LatLng(48.405, 2.701)),
       ),
+      tabIndexProvider.overrideWith(_MapTab.new),
       if (seededFilter != null)
         mapFilterProvider.overrideWith(() => _SeededMapFilter(seededFilter)),
     ],

@@ -10,6 +10,7 @@ import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/exif_photo.dart';
+import '../../data/geolocation.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
@@ -17,7 +18,6 @@ import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/plus_one_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
-import '../record/record_controller.dart';
 import '../record/record_flow_screen.dart';
 import '../species/species_screen.dart';
 

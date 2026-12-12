@@ -34,6 +34,9 @@ class FakeGeolocation implements Geolocation {
   Future<Position?> getLastKnownPosition() async => null;
 
   @override
+  Stream<Position> positionStream() => const Stream.empty();
+
+  @override
   Future<Position> getCurrentPosition({
     required LocationSettings locationSettings,
   }) async {

@@ -7,6 +7,7 @@ import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/db/database.dart';
+import '../../data/geolocation.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../data/repositories/spot_repository.dart';
@@ -14,7 +15,6 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
-import '../record/record_controller.dart';
 import 'map_overlays.dart';
 import 'spot_screen.dart';
 import 'spot_palette.dart';
@@ -36,8 +36,8 @@ class MapScreen extends ConsumerStatefulWidget {
 }
 
 class _MapScreenState extends ConsumerState<MapScreen> {
-  static const _defaultCenter = LatLng(48.405, 2.701);
-  static const _initialZoom = 14.0;
+  static const _defaultCenter = LatLng(46.6, 2.45);
+  static const _initialZoom = 5.0;
   static const _recenterZoom = 16.0;
 
   static const _gestureSources = {
@@ -56,6 +56,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   };
 
   final MapController _mapController = MapController();
+  bool _everShown = false;
   bool _userMoved = false;
   bool _didFitCamera = false;
   int _fitRetries = 0;
@@ -97,7 +98,9 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     if (!mounted || _didFitCamera) return;
     final spots = ref.read(spotsProvider).value;
     final finds = ref.read(findsProvider).value;
-    final location = ref.read(currentLocationProvider);
+    final location = _isMapTab()
+        ? ref.read(currentLocationProvider)
+        : const AsyncValue<LatLng?>.loading();
     if (spots == null || finds == null) return;
     if (!_hasMapSize()) {
       if (_fitRetries < _maxFitRetries) {
@@ -131,11 +134,21 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     }
   }
 
+  bool _isMapTab() => ref.watch(tabIndexProvider) == 2;
+
   Future<void> _recenter() async {
     ref.invalidate(currentLocationProvider);
     final location = await ref.read(currentLocationProvider.future);
     if (!mounted) return;
-    _mapController.move(location ?? _defaultCenter, _recenterZoom);
+    if (location == null) {
+      ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        SnackBar(
+          content: Text(AppLocalizations.of(context).mapLocationUnavailable),
+        ),
+      );
+      return;
+    }
+    _mapController.move(location, _recenterZoom);
   }
 
   void _removeFilter() {
@@ -382,7 +395,9 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       }
     });
     ref.listen(findsProvider, (_, _) => _maybeFitCamera());
-    ref.listen(currentLocationProvider, (_, _) => _maybeFitCamera());
+    if (_isMapTab()) {
+      ref.listen(currentLocationProvider, (_, _) => _maybeFitCamera());
+    }
     ref.listen(mapFilterProvider, (_, _) {
       _userMoved = false;
       _didFitCamera = false;
@@ -392,7 +407,14 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final spots = ref.watch(spotsProvider).value ?? const <SpotWithParts>[];
     final finds = ref.watch(findsProvider).value ?? const <FindWithDetails>[];
     final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
-    final userLocation = ref.watch(currentLocationProvider).value;
+    final showMap = _isMapTab();
+    if (!showMap && !_everShown) {
+      return const Scaffold(body: SizedBox.expand());
+    }
+    if (showMap) _everShown = true;
+    final userLocation = showMap
+        ? ref.watch(currentLocationProvider).value
+        : null;
 
     final effectiveFilter = ref.watch(mapFilterProvider);
     final dominantBySpot = _dominantSpeciesBySpot(finds);

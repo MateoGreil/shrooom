@@ -8,6 +8,7 @@ import 'package:latlong2/latlong.dart';
 
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
+import '../../data/geolocation.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/spot_repository.dart';
 import '../../core/theme/app_theme.dart';

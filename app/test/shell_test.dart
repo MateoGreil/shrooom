@@ -68,7 +68,7 @@ void main() {
     expect(
       find.byType(ShroomTabBar),
       findsOneWidget,
-      reason: 'the map uses the floating bar, only one instance is visible',
+      reason: 'a single tab bar is visible on the map',
     );
 
     await tester.pumpWidget(const SizedBox());

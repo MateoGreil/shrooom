@@ -382,4 +382,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String locationRadius(int meters) {
     return 'Radius: $meters m';
   }
+
+  @override
+  String get mapLocationUnavailable =>
+      'Your location is not available yet. Check that location is enabled for Shrooom.';
 }

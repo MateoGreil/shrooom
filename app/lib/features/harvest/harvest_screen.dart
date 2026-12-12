@@ -10,6 +10,7 @@ import '../../core/theme/app_spacing.dart';
 import '../../core/utils/exif_photo.dart';
 import '../../data/db/database.dart';
 import '../../data/photo_store.dart';
+import '../../data/geolocation.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 

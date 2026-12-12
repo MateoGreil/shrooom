@@ -201,5 +201,9 @@
         "type": "int"
       }
     }
+  },
+  "mapLocationUnavailable": "Your location is not available yet. Check that location is enabled for Shrooom.",
+  "@mapLocationUnavailable": {
+    "description": "Shown when recenter has no position"
   }
 }

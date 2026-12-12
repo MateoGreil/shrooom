@@ -744,6 +744,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Radius: {meters} m'**
   String locationRadius(int meters);
+
+  /// Shown when recenter has no position
+  ///
+  /// In en, this message translates to:
+  /// **'Your location is not available yet. Check that location is enabled for Shrooom.'**
+  String get mapLocationUnavailable;
 }
 
 class _AppLocalizationsDelegate
