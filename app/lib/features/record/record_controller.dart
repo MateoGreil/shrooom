@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -6,6 +7,7 @@ import 'package:geolocator/geolocator.dart';
 
 import '../../data/geolocation.dart';
 
+import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
@@ -88,12 +90,13 @@ class RecordDraft {
     double? circleRadiusMeters,
     List<LatLng>? polygonPoints,
     bool? locationSkipped,
+    bool clearSelection = false,
   }) {
     return RecordDraft(
       photos: photos ?? this.photos,
       speciesQuery: speciesQuery ?? this.speciesQuery,
-      selectedSpeciesId: selectedSpeciesId ?? this.selectedSpeciesId,
-      selectedSpeciesName: selectedSpeciesName ?? this.selectedSpeciesName,
+      selectedSpeciesId: clearSelection ? null : (selectedSpeciesId ?? this.selectedSpeciesId),
+      selectedSpeciesName: clearSelection ? null : (selectedSpeciesName ?? this.selectedSpeciesName),
       uncertain: uncertain ?? this.uncertain,
       quantity: quantity ?? this.quantity,
       locationMode: locationMode ?? this.locationMode,
@@ -133,7 +136,16 @@ class RecordController extends Notifier<RecordDraft> {
     );
   }
 
-  void setSpeciesQuery(String query) => state = state.copyWith(speciesQuery: query);
+  void setSpeciesQuery(String query) {
+    final selected = state.selectedSpeciesName;
+    final diverged = selected == null || _nameKey(query) != _nameKey(selected);
+    state = state.copyWith(
+      speciesQuery: query,
+      clearSelection: diverged,
+    );
+  }
+
+  static String _nameKey(String name) => name.trim().toLowerCase();
 
   void selectSpecies({required String id, required String name}) {
     state = state.copyWith(selectedSpeciesId: id, selectedSpeciesName: name);
@@ -196,8 +208,8 @@ class RecordController extends Notifier<RecordDraft> {
       FindDraft(
         speciesId: draft.selectedSpeciesId!,
         spotId: spotId,
-        latitude: draft.pin?.latitude,
-        longitude: draft.pin?.longitude,
+        latitude: geometryCenter(geometry)?.latitude,
+        longitude: geometryCenter(geometry)?.longitude,
         quantity: draft.quantity,
         uncertain: draft.uncertain,
         foundAt: DateTime.now(),
@@ -214,14 +226,6 @@ class RecordController extends Notifier<RecordDraft> {
 final recordControllerProvider =
     NotifierProvider.autoDispose<RecordController, RecordDraft>(RecordController.new);
 
-/// Fournit la position actuelle au démarrage du parcours (pré-remplissage du pin).
-final initialPinProvider = FutureProvider<LatLng?>((ref) async {
-  final draft = ref.watch(recordControllerProvider);
-  if (draft.pin != null) return draft.pin;
-  final location = await ref.watch(currentLocationProvider.future);
-  return location;
-});
-
 final currentLocationProvider = FutureProvider<LatLng?>((ref) async {
   final geo = ref.watch(geolocatorProvider);
   try {
@@ -234,9 +238,26 @@ final currentLocationProvider = FutureProvider<LatLng?>((ref) async {
         permission == LocationPermission.deniedForever) {
       return null;
     }
-    final pos = await geo.getCurrentPosition(locationSettings: const LocationSettings(accuracy: LocationAccuracy.high));
+    final pos = await geo.getCurrentPosition(
+      locationSettings: const LocationSettings(
+        accuracy: LocationAccuracy.high,
+        timeLimit: Duration(seconds: 15),
+      ),
+    );
+    return LatLng(pos.latitude, pos.longitude);
+  } on TimeoutException {
+    return _lastKnown(geo);
+  } catch (_) {
+    return _lastKnown(geo);
+  }
+});
+
+Future<LatLng?> _lastKnown(Geolocation geo) async {
+  try {
+    final pos = await geo.getLastKnownPosition();
+    if (pos == null) return null;
     return LatLng(pos.latitude, pos.longitude);
   } catch (_) {
     return null;
   }
-});
+}

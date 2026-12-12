@@ -12,6 +12,7 @@ import 'package:shrooom/core/theme/app_theme.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/geolocation.dart';
 import 'package:shrooom/data/providers.dart';
+import 'package:shrooom/features/record/record_controller.dart';
 import 'package:shrooom/features/record/record_flow_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 
@@ -28,6 +29,9 @@ class FakeGeolocation implements Geolocation {
   @override
   Future<LocationPermission> requestPermission() async =>
       LocationPermission.whileInUse;
+
+  @override
+  Future<Position?> getLastKnownPosition() async => null;
 
   @override
   Future<Position> getCurrentPosition({
@@ -180,6 +184,19 @@ void main() {
     expect(finds, hasLength(1));
     expect(finds!.single.species.name, 'cèpe');
     expect(finds.single.find.spotId, isNotNull);
+    expect(finds.single.find.latitude, closeTo(48.405, 0.0001));
+    expect(finds.single.find.longitude, closeTo(2.701, 0.0001));
+  });
+
+  test('editing the species query clears a previous selection', () {
+    final controller = container.read(recordControllerProvider.notifier);
+    controller.selectSpecies(id: 's1', name: 'girolle');
+    controller.setSpeciesQuery('cepe');
+    expect(container.read(recordControllerProvider).hasSpecies, isFalse);
+
+    controller.selectSpecies(id: 's1', name: 'girolle');
+    controller.setSpeciesQuery(' girolle ');
+    expect(container.read(recordControllerProvider).hasSpecies, isTrue);
   });
 
   testWidgets('cancel discards the draft and closes the flow', (tester) async {

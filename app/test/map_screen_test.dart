@@ -61,6 +61,9 @@ class _FakeGeolocation implements Geolocation {
       LocationPermission.whileInUse;
 
   @override
+  Future<Position?> getLastKnownPosition() async => null;
+
+  @override
   Future<Position> getCurrentPosition({
     required LocationSettings locationSettings,
   }) async => Position(

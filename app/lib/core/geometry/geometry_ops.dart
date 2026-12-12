@@ -169,3 +169,21 @@ double distancePointToSegment(GeoPoint p, GeoPoint a, GeoPoint b) {
   final cy = ay + t * dy;
   return math.sqrt((px - cx) * (px - cx) + (py - cy) * (py - cy));
 }
+
+GeoPoint centroidOf(List<GeoPoint> points) {
+  var lat = 0.0;
+  var lng = 0.0;
+  for (final p in points) {
+    lat += p.latitude;
+    lng += p.longitude;
+  }
+  return GeoPoint(lat / points.length, lng / points.length);
+}
+
+GeoPoint? geometryCenter(SpotGeometry? geometry) {
+  if (geometry == null) return null;
+  return switch (geometry) {
+    SpotPoint(:final center) || SpotCircle(:final center) => center,
+    SpotArea(:final points) => centroidOf(points),
+  };
+}

@@ -9,6 +9,7 @@ abstract class Geolocation {
   Future<Position> getCurrentPosition({
     required LocationSettings locationSettings,
   });
+  Future<Position?> getLastKnownPosition();
 }
 
 class DeviceGeolocation implements Geolocation {
@@ -29,6 +30,9 @@ class DeviceGeolocation implements Geolocation {
   Future<Position> getCurrentPosition({
     required LocationSettings locationSettings,
   }) => Geolocator.getCurrentPosition(locationSettings: locationSettings);
+
+  @override
+  Future<Position?> getLastKnownPosition() => Geolocator.getLastKnownPosition();
 }
 
 final geolocatorProvider = Provider<Geolocation>(

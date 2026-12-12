@@ -33,19 +33,16 @@ Future<ExifPhotoData> readExifPhotoData(List<int> bytes) async {
   }
 }
 
-final _numberPattern = RegExp(r'\d+(?:[.,]\d+)?');
-
 double? _gpsCoordinate(
   Map<String, IfdTag> tags, {
   required String valueTag,
   required String refTag,
   required List<String> negativeRefs,
 }) {
-  final value = tags[valueTag]?.printable;
-  if (value == null || value.isEmpty) return null;
-  final parts =
-      _numberPattern.allMatches(value).map((m) => double.tryParse(m[0]!.replaceAll(',', '.')) ?? 0).toList();
-  if (parts.isEmpty) return null;
+  final values = tags[valueTag]?.values;
+  if (values is! IfdRatios || values.ratios.isEmpty) return null;
+  if (values.ratios.any((r) => r.denominator == 0)) return null;
+  final parts = [for (final r in values.ratios) r.toDouble()];
   var degrees = parts[0];
   if (parts.length > 1) degrees += parts[1] / 60;
   if (parts.length > 2) degrees += parts[2] / 3600;
