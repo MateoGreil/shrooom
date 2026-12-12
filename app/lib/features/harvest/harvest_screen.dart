@@ -6,6 +6,7 @@ import 'package:path/path.dart' as p;
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/photos/photo_capture.dart';
+import '../../data/catalog/catalog_model.dart';
 import '../../data/db/database.dart';
 import '../../data/photo_store.dart';
 import '../../data/geolocation.dart';
@@ -23,7 +24,7 @@ import '../../shared/widgets/shroom_tab_bar.dart';
 import '../../core/geometry/geometry_ops.dart';
 import '../record/record_controller.dart';
 import '../map/spot_screen.dart';
-import '../species/species_screen.dart';
+import '../catalogue/catalogue_screen.dart';
 import '../record/record_step_location.dart';
 
 final harvestProvider = StreamProvider.autoDispose
@@ -70,14 +71,7 @@ class HarvestScreen extends ConsumerWidget {
             ),
             const SizedBox(height: 6),
             InkWell(
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute<void>(
-                  builder: (_) => SpeciesScreen(
-                    speciesId: entry.species.id,
-                    speciesName: entry.species.name,
-                  ),
-                ),
-              ),
+              onTap: () => openSpeciesSheet(context, entry.species.id),
               child: Text(
                 entry.species.name,
                 style: Theme.of(context).textTheme.headlineMedium,
@@ -175,9 +169,9 @@ class HarvestScreen extends ConsumerWidget {
       if (context.mounted) Navigator.of(context).maybePop();
       return;
     }
-    final newName = edit.speciesName;
-    if (newName != null && newName != entry.species.name) {
-      await repo.reassignSpecies(entry.find.id, newName);
+    final newSpecies = edit.species;
+    if (newSpecies != null) {
+      await repo.reassignSpecies(entry.find.id, newSpecies);
     }
     await repo.update(
       entry.find.id,
@@ -214,14 +208,14 @@ class HarvestEdit {
   const HarvestEdit({
     required this.quantity,
     required this.uncertain,
-    this.speciesName,
+    this.species,
     this.foundAt,
     this.deleted = false,
   });
 
   final int quantity;
   final bool uncertain;
-  final String? speciesName;
+  final CatalogSpecies? species;
   final DateTime? foundAt;
   final bool deleted;
 }
@@ -239,16 +233,13 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
   late final _quantity = ValueNotifier<int>(widget.entry.find.count);
   late final _uncertain = ValueNotifier<bool>(widget.entry.find.uncertain);
   late final _foundAt = ValueNotifier<DateTime>(widget.entry.find.foundAt);
-  late final _nameController = TextEditingController(
-    text: widget.entry.species.name,
-  );
+  CatalogSpecies? _species;
 
   @override
   void dispose() {
     _quantity.dispose();
     _uncertain.dispose();
     _foundAt.dispose();
-    _nameController.dispose();
     super.dispose();
   }
 
@@ -309,13 +300,12 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
   }
 
   void _save() {
-    final name = _nameController.text.trim();
     Navigator.pop(
       context,
       HarvestEdit(
         quantity: _quantity.value,
         uncertain: _uncertain.value,
-        speciesName: name.isEmpty ? null : name,
+        species: _species,
         foundAt: _foundAt.value,
       ),
     );
@@ -342,7 +332,10 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
             ),
             const SizedBox(height: 14),
             _SheetLabel(l10n.harvestSpeciesLabel),
-            TextField(controller: _nameController, onSubmitted: (_) => _save()),
+            CatalogSpeciesField(
+              name: _species?.displayName ?? widget.entry.species.name,
+              onSelected: (species) => setState(() => _species = species),
+            ),
             const SizedBox(height: 10),
             _SheetLabel(l10n.harvestDateLabel),
             InkWell(

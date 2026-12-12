@@ -17,7 +17,7 @@ App mobile de suivi des champignons : enregistrer ses trouvailles, ses spots, se
 - **Départ 100 % hors ligne** : toutes les données (trouvailles, spots, photos) stockées localement sur l'appareil, rien en ligne
 - **Montée en ligne progressive** : export de la sauvegarde → sync auto via Nextcloud → backend cloud ; chaque étape doit être facile à brancher — anticipation dès le départ, sans rien implémenter pour l'instant
 - **Carte** : tuiles chargées à la demande au moment de la consultation (réseau requis à ce moment-là) — le plus simple possible ; la donnée des spots, elle, reste locale
-- **Espèces** : au départ, l'utilisateur crée les noms librement, aucune donnée associée sur le champignon ; modèle de données à penser pour faciliter le rattachement au futur catalogue d'espèces
+- **Espèces** : catalogue embarqué en français, généré par un script côté projet puis vérifié avant publication. L'app ne synchronise pas les fiches elle-même.
 
 ---
 
@@ -30,7 +30,7 @@ App mobile de suivi des champignons : enregistrer ses trouvailles, ses spots, se
 Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet ordre :
 
 1. **Photo** *(optionnelle)* — prise depuis l'app ou choisie dans la galerie
-2. **Identification** — l'utilisateur tape librement le nom ; en commençant à taper, on lui propose les noms qu'il a déjà saisis ; si le nom est inconnu, on le crée. Aucune info sur le champignon à ce stade (pas de fiche, pas de comestibilité). Possibilité de marquer « Peut-être » quand on n'est pas sûr
+2. **Identification** — l'utilisateur sélectionne une espèce du catalogue, sans pouvoir en créer. Possibilité de marquer l'identification comme incertaine.
 3. **Lieu** — optionnel, avec **3 modes** : *Pin* (pré-rempli : lieu de la photo ou position actuelle, déplaçable, cercle de précision), *Zone ronde* (poignée pour ajuster le rayon), *Zone à points* (sommets reliés automatiquement) ; possibilité de passer l'étape (trouvaille sans lieu, absente de la carte)
 
 ### 💡 Carte des spots
@@ -43,9 +43,9 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 ### 💡 Journal — Mes champignons
 
-- Liste des trouvailles avec bascule **Par espèces** (une ligne par espèce) / **Par date** (sections par jour avec compteurs)
-- Mention « Peut-être ? » sur les trouvailles incertaines
-- Page espèce : photos des trouvailles groupées par date, accès à la carte filtrée sur l'espèce
+- **Espèces** : catalogue hors ligne, avec recherche et filtres. Chaque fiche affiche les informations disponibles (photo, description, habitat, saison, comestibilité) et leurs sources.
+- **Récoltes** : trouvailles personnelles par date, avec compteurs et mention « Peut-être ? » sur les identifications incertaines.
+- Depuis une fiche, accès à ses récoltes de cette espèce et à la carte filtrée sur l'espèce.
 
 ### 💡 Accueil
 
@@ -59,8 +59,7 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 ### Apprendre les champignons
 
-- **Fiches d'espèces** — catalogue livré avec l'app : photo, description, habitat, saison, comestibilité (comestible / toxique / mortel, mise en avant sans ambiguïté), recherche et filtres, disponible hors ligne
-- **Identification par sélection** *(breaking change)* — l'identification ne se fait plus en tapant librement un nom : l'utilisateur sélectionne parmi les espèces du catalogue, il ne peut plus en créer ; les noms créés librement devront être reliés au catalogue, migration à prévoir
+- **Passage au catalogue** *(changement incompatible)* — à la première mise à jour, les anciennes espèces saisies librement et leurs récoltes sont supprimées, sans rattachement automatique. Les spots nommés sont conservés.
 - **Quiz d'entraînement** — quiz d'identification, révision des espèces du catalogue…
 
 ### Reconnaissance IA

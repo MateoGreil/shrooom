@@ -72,8 +72,8 @@ void main() {
 
 ## l10n
 
-- **New string**: add the key to BOTH `app_en.arb` (template) and `app_fr.arb`, then run `flutter gen-l10n`.
-- **Tests**: the test locale is `en` — assert English strings (`find.text('Home')`, not `'Accueil'`).
+- **New string**: add the key to `app_fr.arb`, then run `flutter gen-l10n`.
+- **Tests**: the app supports only `fr` — assert French strings (`find.text('Accueil')`).
 
 ## Theme
 

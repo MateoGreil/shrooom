@@ -1,0 +1,186 @@
+import 'package:flutter/services.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:shrooom/data/catalog/catalog_model.dart';
+import 'package:shrooom/data/catalog/catalog_repository.dart';
+import 'package:shrooom/data/catalog/catalog_search.dart';
+
+CatalogSpecies species(
+  String id, {
+  String? frenchName,
+  CatalogEdibility edibility = CatalogEdibility.edible,
+  List<String> aliases = const [],
+  List<int> season = const [],
+}) => CatalogSpecies(
+  id: id,
+  scientificName: id.replaceAll('-', ' '),
+  name: CatalogNames(fr: frenchName),
+  aliases: aliases,
+  edibility: edibility,
+  ecology: const [],
+  season: season,
+);
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  group('foldText', () {
+    test('lowercases and strips the accents used in French names', () {
+      expect(foldText('Cèpe de Bordeàux'), 'cepe de bordeaux');
+      expect(foldText('Amanite phalloïde'), 'amanite phalloide');
+      expect(foldText('Œuf'), 'oeuf');
+    });
+  });
+
+  group('filterCatalog', () {
+    final catalogue = [
+      species(
+        'amanita-phalloides',
+        frenchName: 'Amanite phalloïde',
+        aliases: ['Oronge verte'],
+        edibility: CatalogEdibility.deadly,
+        season: [7, 8, 9, 10, 11],
+      ),
+      species(
+        'boletus-edulis',
+        frenchName: 'Cèpe de Bordeaux',
+        season: [6, 7, 8, 9, 10],
+      ),
+      species('boletus-pallidus'),
+    ];
+
+    test('an empty query keeps every species', () {
+      expect(filterCatalog(catalogue, const CatalogQuery(), 1), catalogue);
+    });
+
+    test('search ignores accents and case and matches aliases', () {
+      expect(
+        filterCatalog(
+          catalogue,
+          const CatalogQuery(search: 'CEPE'),
+          1,
+        ).map((entry) => entry.id),
+        ['boletus-edulis'],
+      );
+      expect(
+        filterCatalog(
+          catalogue,
+          const CatalogQuery(search: 'oronge'),
+          1,
+        ).map((entry) => entry.id),
+        ['amanita-phalloides'],
+      );
+    });
+
+    test('search requires every word to match', () {
+      expect(
+        filterCatalog(
+          catalogue,
+          const CatalogQuery(search: 'cepe bordeaux'),
+          1,
+        ).map((entry) => entry.id),
+        ['boletus-edulis'],
+      );
+      expect(
+        filterCatalog(catalogue, const CatalogQuery(search: 'cepe amanite'), 1),
+        isEmpty,
+      );
+    });
+
+    test('filters by edibility and by the current month', () {
+      expect(
+        filterCatalog(
+          catalogue,
+          const CatalogQuery(edibility: CatalogEdibility.deadly),
+          1,
+        ).map((entry) => entry.id),
+        ['amanita-phalloides'],
+      );
+      expect(
+        filterCatalog(
+          catalogue,
+          const CatalogQuery(inSeason: true),
+          7,
+        ).map((entry) => entry.id),
+        ['amanita-phalloides', 'boletus-edulis'],
+      );
+      expect(
+        filterCatalog(catalogue, const CatalogQuery(inSeason: true), 12),
+        isEmpty,
+      );
+    });
+  });
+
+  group('sortCatalog', () {
+    test('orders by display name, accents ignored, then scientific name', () {
+      final sorted = sortCatalog([
+        species('zygo', frenchName: 'Évents'),
+        species('amanita', frenchName: 'Amanite'),
+        species('boletus', frenchName: 'Bolet'),
+      ]);
+      expect(sorted.map((entry) => entry.id), ['amanita', 'boletus', 'zygo']);
+    });
+
+    test('falls back to the scientific name', () {
+      final sorted = sortCatalog([
+        species('clitocybe'),
+        species('amanita', frenchName: 'Amanite'),
+      ]);
+      expect(sorted.map((entry) => entry.id), ['amanita', 'clitocybe']);
+    });
+  });
+
+  group('seasonRanges', () {
+    test('groups consecutive months', () {
+      expect(seasonRanges([7, 8, 9, 10, 11]), [(7, 11)]);
+      expect(seasonRanges([6, 9, 10]), [(6, 6), (9, 10)]);
+      expect(seasonRanges([5]), [(5, 5)]);
+      expect(seasonRanges([]), isEmpty);
+    });
+
+    test('joins a season that continues across the new year', () {
+      expect(seasonRanges([10, 11, 12, 1, 2]), [(10, 2)]);
+      expect(seasonRanges([12, 1, 6, 7]), [(12, 1), (6, 7)]);
+      expect(seasonRanges([1, 2, 3, 11, 12]), [(11, 3)]);
+    });
+  });
+
+  group('bundled catalogue', () {
+    const repository = AssetCatalogRepository();
+
+    test('the index and a sheet load from the app assets', () async {
+      final index = await repository.loadIndex();
+      expect(index, isNotEmpty);
+      expect(index.map((entry) => entry.id).toSet().length, index.length);
+
+      final sheet = await repository.loadSheet('amanita-phalloides');
+      expect(sheet.scientificName, 'Amanita phalloides');
+      expect(sheet.name.fr, 'Amanite phalloïde');
+      expect(sheet.edibility.value, CatalogEdibility.deadly);
+      expect(sheet.edibility.conflict, isFalse);
+      expect(sheet.season?.months, isNotEmpty);
+      expect(sheet.texts['description'], isNotEmpty);
+      expect(
+        sheet.frenchWikipedia?.url,
+        startsWith('https://fr.wikipedia.org/'),
+      );
+      expect(sheet.photo?.license, isNotEmpty);
+    });
+
+    test('every index entry points to a loadable sheet and photo', () async {
+      final index = await repository.loadIndex();
+      final assets = (await AssetManifest.loadFromAssetBundle(rootBundle))
+          .listAssets()
+          .toSet();
+      for (final entry in index) {
+        final sheet = await repository.loadSheet(entry.id);
+        expect(sheet.id, entry.id);
+        expect(sheet.edibility.value, entry.edibility);
+        expect(sheet.photo?.file, entry.photo);
+        if (entry.photo != null) {
+          expect(assets, contains('assets/catalogue/${entry.photo}'));
+        }
+      }
+    });
+  });
+}

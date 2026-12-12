@@ -2,6 +2,7 @@ import 'package:drift/drift.dart';
 
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/utils/new_id.dart';
+import '../catalog/catalog_model.dart';
 import '../db/database.dart';
 import '../photo_store.dart';
 import 'spot_repository.dart';
@@ -195,15 +196,17 @@ class FindRepository {
   });
 
   Future<FindEntry> saveWithSpot(
+    CatalogSpecies species,
     SpotGeometry? geometry,
-    FindDraft Function(String? spotId) build,
+    FindDraft Function(String speciesId, String? spotId) build,
   ) {
     return _db.transaction(() async {
+      await _speciesRepository.rememberCatalogSpecies(species);
       String? spotId;
       if (geometry != null) {
         spotId = (await SpotRepository(_db).upsert(geometry)).spot.id;
       }
-      return save(build(spotId));
+      return save(build(species.id, spotId));
     });
   }
 
@@ -294,21 +297,18 @@ class FindRepository {
     );
   }
 
-  Future<void> reassignSpecies(String findId, String name) async {
-    final species = await _speciesRepository.getOrCreateByName(name);
-    final previous = await (_db.select(
-      _db.findsTable,
-    )..where((t) => t.id.equals(findId))).getSingle();
-    if (previous.speciesId == species.id) return;
+  Future<void> reassignSpecies(String findId, CatalogSpecies species) async {
     await _db.transaction(() async {
+      final previous = await (_db.select(
+        _db.findsTable,
+      )..where((t) => t.id.equals(findId))).getSingle();
+      if (previous.speciesId == species.id) return;
+      await _speciesRepository.rememberCatalogSpecies(species);
       await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
           .write(FindsTableCompanion(speciesId: Value(species.id)));
       await _deleteOrphanSpecies(previous.speciesId);
     });
   }
-
-  Future<void> deleteIfOrphan(String speciesId) =>
-      _deleteOrphanSpecies(speciesId);
 
   Future<void> _deleteOrphanSpecies(String speciesId) async {
     await _db.customUpdate(

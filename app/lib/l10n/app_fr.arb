@@ -31,10 +31,8 @@
   "recordTakePhoto": "Prendre une photo",
   "recordPickFromGallery": "Choisir dans la galerie",
   "recordStep2Title": "Quelle espèce avez-vous trouvée ?",
-  "recordStep2Subtitle": "Tapez librement le nom — vos saisies passées vous sont proposées.",
-  "recordSpeciesHint": "Tapez un nom…",
-  "recordAlreadyRegistered": "Déjà enregistré",
-  "recordCreateSpecies": "Créer « {name} »",
+  "recordStep2Subtitle": "Sélectionnez une espèce du catalogue.",
+  "recordSelectSpecies": "Choisir une espèce",
   "recordNotSure": "Identification à vérifier",
   "recordNotSureHelp": "Le champignon sera marqué « à vérifier » dans votre journal.",
   "recordQuantity": "Combien de champignons ?",
@@ -76,7 +74,6 @@
   "harvestUncertainLabel": "Identification incertaine",
   "harvestNoLocation": "Aucune localisation",
   "harvestAddPhoto": "Ajouter une photo",
-  "speciesEditTitle": "Modifier l’espèce",
   "harvestEditPosition": "Modifier la position",
   "harvestQuantityValue": "×{quantity}",
   "@harvestQuantityValue": {
@@ -135,23 +132,6 @@
   "@editRemoveLocationConfirm": {
     "description": "Location editor in edit mode"
   },
-  "speciesMergeConfirmTitle": "Fusionner les espèces ?",
-  "@speciesMergeConfirmTitle": {
-    "description": "Species rename merge confirmation"
-  },
-  "speciesMergeConfirmBody": "« {name} » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C'est irréversible.",
-  "@speciesMergeConfirmBody": {
-    "description": "Species rename merge confirmation",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "speciesMergeConfirmAction": "Fusionner",
-  "@speciesMergeConfirmAction": {
-    "description": "Species rename merge confirmation"
-  },
   "recordPolygonNeedsMore": "{count, plural, =1{Encore 1 point pour fermer la zone} other{Encore {count} points pour fermer la zone}}",
   "@recordPolygonNeedsMore": {
     "description": "Shown while drawing a point zone with fewer than 3 points",
@@ -160,14 +140,6 @@
         "type": "num"
       }
     }
-  },
-  "speciesDelete": "Supprimer l’espèce",
-  "@speciesDelete": {
-    "description": "Species page, when the species has no harvest"
-  },
-  "speciesDeleteConfirm": "Cette espèce n’a aucune récolte. La supprimer ?",
-  "@speciesDeleteConfirm": {
-    "description": "Species page, when the species has no harvest"
   },
   "actionBack": "Retour",
   "@actionBack": {
@@ -214,5 +186,66 @@
   "journalEmpty": "Pas encore de récolte. Enregistrez votre première trouvaille depuis l’accueil !",
   "@journalEmpty": {
     "description": "Journal empty state"
-  }
+  },
+  "catalogueLoading": "Chargement du catalogue…",
+  "catalogueSearchHint": "Rechercher un nom…",
+  "catalogueFilterAll": "Toutes",
+  "catalogueFilterInSeason": "De saison",
+  "catalogueEmpty": "Aucune espèce ne correspond à la recherche.",
+  "catalogueLoadError": "Le guide des espèces n’a pas pu être chargé.",
+  "edibilityEdible": "Comestible",
+  "edibilityPoisonous": "Toxique",
+  "edibilityDeadly": "Mortel",
+  "edibilityDisputed": "Discutée",
+  "edibilityUnknown": "Non renseignée",
+  "edibilityDisputedExplain": "Les sources ne s’accordent pas sur la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.",
+  "edibilityDeadlyConflictExplain": "Les sources divergent, mais le risque mortel est signalé. Ne pas consommer.",
+  "edibilityUnknownExplain": "Les sources ne permettent pas de confirmer la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.",
+  "edibilityFlagChoice": "Comestible recherché selon les sources",
+  "edibilityFlagRequiresCooking": "Consommation crue déconseillée par les sources",
+  "edibilityFlagCaution": "Précautions signalées par les sources",
+  "edibilityFlagAllergenic": "Peut provoquer des allergies",
+  "sheetSeason": "Saison",
+  "sheetSeasonUnknown": "Saison non renseignée",
+  "sheetSeasonRange": "{from} à {to}",
+  "@sheetSeasonRange": {
+    "placeholders": {
+      "from": {"type": "String"},
+      "to": {"type": "String"}
+    }
+  },
+  "sheetSeasonSource": "D’après {count} observations ({region})",
+  "@sheetSeasonSource": {
+    "placeholders": {
+      "count": {"type": "String"},
+      "region": {"type": "String"}
+    }
+  },
+  "sheetSeasonRegionEurope": "Europe",
+  "sheetSeasonRegionWorld": "monde entier",
+  "sheetEcology": "Écologie",
+  "sheetEcologyMycorrhizal": "Mychorhizien",
+  "sheetEcologySaprotrophic": "Saprotrophe",
+  "sheetEcologyParasitic": "Parasite",
+  "sheetDescription": "Description",
+  "sheetHabitat": "Habitat et répartition",
+  "sheetEdibility": "Comestibilité et toxicité",
+  "sheetLookalikes": "Espèces de confusion",
+  "sheetMyHarvests": "Mes récoltes de cette espèce",
+  "sheetSafetyWarning": "Ne décidez pas de consommer un champignon à partir de cette fiche ou de sa photo. En cas de doute, faites contrôler votre récolte par un spécialiste.",
+  "sheetSources": "Sources et crédits",
+  "sheetSourceTexts": "Textes adaptés de Wikipédia en français (CC BY-SA 4.0)",
+  "sheetEdibilitySourceMnhn": "Risque d’intoxication : Muséum national d’Histoire naturelle",
+  "sheetEdibilitySourceArs": "Risque d’intoxication : ARS Normandie",
+  "sheetEdibilitySourceWikidata": "Comestibilité : références Wikidata",
+  "sheetSourceNames": "Noms : TAXREF (MNHN, CC BY 4.0), Wikidata (CC0) et Wikipédia. Observations : GBIF.",
+  "sheetPhotoCredit": "Photo : {author} · {license} · Wikimedia Commons (redimensionnée)",
+  "@sheetPhotoCredit": {
+    "placeholders": {
+      "author": {"type": "String"},
+      "license": {"type": "String"}
+    }
+  },
+  "sheetLinkError": "Impossible d’ouvrir le lien.",
+  "sheetLoadError": "Cette fiche n’a pas pu être chargée."
 }

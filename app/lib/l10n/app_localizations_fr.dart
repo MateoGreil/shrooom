@@ -121,19 +121,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get recordStep2Title => 'Quelle espèce avez-vous trouvée ?';
 
   @override
-  String get recordStep2Subtitle =>
-      'Tapez librement le nom — vos saisies passées vous sont proposées.';
+  String get recordStep2Subtitle => 'Sélectionnez une espèce du catalogue.';
 
   @override
-  String get recordSpeciesHint => 'Tapez un nom…';
-
-  @override
-  String get recordAlreadyRegistered => 'Déjà enregistré';
-
-  @override
-  String recordCreateSpecies(Object name) {
-    return 'Créer « $name »';
-  }
+  String get recordSelectSpecies => 'Choisir une espèce';
 
   @override
   String get recordNotSure => 'Identification à vérifier';
@@ -274,9 +265,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get harvestAddPhoto => 'Ajouter une photo';
 
   @override
-  String get speciesEditTitle => 'Modifier l’espèce';
-
-  @override
   String get harvestEditPosition => 'Modifier la position';
 
   @override
@@ -323,17 +311,6 @@ class AppLocalizationsFr extends AppLocalizations {
       'Retirer la position de cette récolte ? Elle restera dans le journal.';
 
   @override
-  String get speciesMergeConfirmTitle => 'Fusionner les espèces ?';
-
-  @override
-  String speciesMergeConfirmBody(String name) {
-    return '« $name » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C\'est irréversible.';
-  }
-
-  @override
-  String get speciesMergeConfirmAction => 'Fusionner';
-
-  @override
   String recordPolygonNeedsMore(num count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -343,13 +320,6 @@ class AppLocalizationsFr extends AppLocalizations {
     );
     return '$_temp0';
   }
-
-  @override
-  String get speciesDelete => 'Supprimer l’espèce';
-
-  @override
-  String get speciesDeleteConfirm =>
-      'Cette espèce n’a aucune récolte. La supprimer ?';
 
   @override
   String get actionBack => 'Retour';
@@ -390,4 +360,149 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get journalEmpty =>
       'Pas encore de récolte. Enregistrez votre première trouvaille depuis l’accueil !';
+
+  @override
+  String get catalogueLoading => 'Chargement du catalogue…';
+
+  @override
+  String get catalogueSearchHint => 'Rechercher un nom…';
+
+  @override
+  String get catalogueFilterAll => 'Toutes';
+
+  @override
+  String get catalogueFilterInSeason => 'De saison';
+
+  @override
+  String get catalogueEmpty => 'Aucune espèce ne correspond à la recherche.';
+
+  @override
+  String get catalogueLoadError =>
+      'Le guide des espèces n’a pas pu être chargé.';
+
+  @override
+  String get edibilityEdible => 'Comestible';
+
+  @override
+  String get edibilityPoisonous => 'Toxique';
+
+  @override
+  String get edibilityDeadly => 'Mortel';
+
+  @override
+  String get edibilityDisputed => 'Discutée';
+
+  @override
+  String get edibilityUnknown => 'Non renseignée';
+
+  @override
+  String get edibilityDisputedExplain =>
+      'Les sources ne s’accordent pas sur la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.';
+
+  @override
+  String get edibilityDeadlyConflictExplain =>
+      'Les sources divergent, mais le risque mortel est signalé. Ne pas consommer.';
+
+  @override
+  String get edibilityUnknownExplain =>
+      'Les sources ne permettent pas de confirmer la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.';
+
+  @override
+  String get edibilityFlagChoice => 'Comestible recherché selon les sources';
+
+  @override
+  String get edibilityFlagRequiresCooking =>
+      'Consommation crue déconseillée par les sources';
+
+  @override
+  String get edibilityFlagCaution => 'Précautions signalées par les sources';
+
+  @override
+  String get edibilityFlagAllergenic => 'Peut provoquer des allergies';
+
+  @override
+  String get sheetSeason => 'Saison';
+
+  @override
+  String get sheetSeasonUnknown => 'Saison non renseignée';
+
+  @override
+  String sheetSeasonRange(String from, String to) {
+    return '$from à $to';
+  }
+
+  @override
+  String sheetSeasonSource(String count, String region) {
+    return 'D’après $count observations ($region)';
+  }
+
+  @override
+  String get sheetSeasonRegionEurope => 'Europe';
+
+  @override
+  String get sheetSeasonRegionWorld => 'monde entier';
+
+  @override
+  String get sheetEcology => 'Écologie';
+
+  @override
+  String get sheetEcologyMycorrhizal => 'Mychorhizien';
+
+  @override
+  String get sheetEcologySaprotrophic => 'Saprotrophe';
+
+  @override
+  String get sheetEcologyParasitic => 'Parasite';
+
+  @override
+  String get sheetDescription => 'Description';
+
+  @override
+  String get sheetHabitat => 'Habitat et répartition';
+
+  @override
+  String get sheetEdibility => 'Comestibilité et toxicité';
+
+  @override
+  String get sheetLookalikes => 'Espèces de confusion';
+
+  @override
+  String get sheetMyHarvests => 'Mes récoltes de cette espèce';
+
+  @override
+  String get sheetSafetyWarning =>
+      'Ne décidez pas de consommer un champignon à partir de cette fiche ou de sa photo. En cas de doute, faites contrôler votre récolte par un spécialiste.';
+
+  @override
+  String get sheetSources => 'Sources et crédits';
+
+  @override
+  String get sheetSourceTexts =>
+      'Textes adaptés de Wikipédia en français (CC BY-SA 4.0)';
+
+  @override
+  String get sheetEdibilitySourceMnhn =>
+      'Risque d’intoxication : Muséum national d’Histoire naturelle';
+
+  @override
+  String get sheetEdibilitySourceArs => 'Risque d’intoxication : ARS Normandie';
+
+  @override
+  String get sheetEdibilitySourceWikidata =>
+      'Comestibilité : références Wikidata';
+
+  @override
+  String get sheetSourceNames =>
+      'Noms : TAXREF (MNHN, CC BY 4.0), Wikidata (CC0) et Wikipédia. Observations : GBIF.';
+
+  @override
+  String sheetPhotoCredit(String author, String license) {
+    return 'Photo : $author · $license · Wikimedia Commons (redimensionnée)';
+  }
+
+  @override
+  String get sheetLinkError => 'Impossible d’ouvrir le lien.';
+
+  @override
+  String get sheetLoadError => 'Cette fiche n’a pas pu être chargée.';
 }

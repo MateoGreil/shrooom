@@ -15,6 +15,8 @@ import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/data/repositories/spot_repository.dart';
 
+import 'support/catalog_fixtures.dart';
+
 AppDatabase newDb() => AppDatabase.forTesting(NativeDatabase.memory());
 
 final Uint8List tinyPng = base64Decode(
@@ -101,77 +103,51 @@ void main() {
   });
 
   test(
-    'espèces : création libre et déduplication insensible à la casse',
+    'catalogue slug reuses the existing species even if its name changes',
     () async {
       final db = newDb();
-      final repo = SpeciesRepository(db);
+      addTearDown(db.close);
+      final speciesRepo = SpeciesRepository(db);
+      final dir = await Directory.systemTemp.createTemp('shrooom-species-id');
+      addTearDown(() => dir.delete(recursive: true));
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
 
-      final a = await repo.getOrCreateByName('Cèpe de Bordeaux');
-      final b = await repo.getOrCreateByName('  cèpe de bordeaux ');
-      expect(b.id, a.id, reason: 'même nom normalisé → même espèce');
+      final original = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final find = await findRepo.save(
+        FindDraft(speciesId: original.id, foundAt: DateTime(2026, 10, 1)),
+      );
+      final updated = await speciesRepo.rememberCatalogSpecies(
+        testCatalogSpecies(fixtureCepe.id, fixtureCepe.scientificName, 'Cèpe'),
+      );
 
-      final c = await repo.getOrCreateByName('Girolle');
-      expect(c.id, isNot(a.id));
-
-      final suggestions = await repo.suggest('cèpe').first;
-      expect(suggestions.map((s) => s.name), ['Cèpe de Bordeaux']);
-      await db.close();
+      expect(original.id, fixtureCepe.id);
+      expect(updated.id, original.id);
+      expect(await speciesRepo.watchAll().first, [updated]);
+      final details = await findRepo.watchAll().first;
+      expect(details.single.find.id, find.id);
+      expect(details.single.species.id, fixtureCepe.id);
+      expect(details.single.species.name, 'Cèpe');
     },
   );
 
   test(
-    'espèces : renommage simple, fusion si le nouveau nom existe déjà',
+    'catalogue entries with the same display name keep distinct slugs',
     () async {
       final db = newDb();
-      final speciesRepo = SpeciesRepository(db);
-      final tmpDir = await Directory.systemTemp.createTemp('shrooom-rename');
-      addTearDown(() async => tmpDir.delete(recursive: true));
-      final store = PhotoStore(tmpDir);
-      final findRepo = FindRepository(db, store, SpeciesRepository(db));
+      addTearDown(db.close);
+      final repo = SpeciesRepository(db);
+      final a = testCatalogSpecies('boletus-edulis', 'Boletus edulis', 'Cèpe');
+      final b = testCatalogSpecies('boletus-aereus', 'Boletus aereus', 'Cèpe');
 
-      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
-      final bolet = await speciesRepo.getOrCreateByName('Bolet');
-      await findRepo.save(
-        FindDraft(
-          speciesId: cepe.id,
-          quantity: 1,
-          foundAt: DateTime(2026, 10, 1),
-        ),
-      );
-      await findRepo.save(
-        FindDraft(
-          speciesId: bolet.id,
-          quantity: 2,
-          foundAt: DateTime(2026, 10, 2),
-        ),
-      );
+      await repo.rememberCatalogSpecies(a);
+      await repo.rememberCatalogSpecies(b);
 
-      final sameId = await speciesRepo.rename(cepe.id, 'Cèpe de Bordeaux');
+      final stored = await repo.watchAll().first;
       expect(
-        sameId,
-        cepe.id,
-        reason: 'nouveau nom libre → même espèce renommée',
+        stored.map((species) => species.id),
+        unorderedEquals([a.id, b.id]),
       );
-      final renamed = await speciesRepo.suggest('Cèpe de Bordeaux').first;
-      expect(renamed, hasLength(1));
-      expect(renamed.first.name, 'Cèpe de Bordeaux');
-
-      final mergedId = await speciesRepo.rename(cepe.id, 'bolet');
-      expect(
-        mergedId,
-        bolet.id,
-        reason: 'cible existante → fusion dans l’espèce existante',
-      );
-      final all = await findRepo.watchAll().first;
-      expect(all, hasLength(2));
-      expect(
-        all.every((e) => e.species.id == bolet.id),
-        isTrue,
-        reason: 'les trouvailles suivent la fusion',
-      );
-      final remaining = await speciesRepo.suggest('Cèpe').first;
-      expect(remaining, isEmpty, reason: 'l’ancienne espèce est supprimée');
-      await db.close();
+      expect(stored.map((species) => species.name), ['Cèpe', 'Cèpe']);
     },
   );
 
@@ -248,7 +224,7 @@ void main() {
       const SpotCircle(GeoPoint(48.400, 2.350), 300),
       name: 'Zone cèpes',
     );
-    final species = await speciesRepo.getOrCreateByName('Cèpe de Bordeaux');
+    final species = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
 
     final containing = await spotRepo.spotContainingPoint(48.4005, 2.3505);
     final findId = (await findRepo.save(
@@ -281,7 +257,7 @@ void main() {
       final speciesRepo = SpeciesRepository(db);
       final repo = FindRepository(db, store, SpeciesRepository(db));
 
-      final species = await speciesRepo.getOrCreateByName('Girolle');
+      final species = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
       final file = await store.saveTemporary(tinyPng, fileExtension: 'png');
       final fileName = file.uri.pathSegments.last;
       expect(store.temporaryFile(fileName), isNotNull);
@@ -330,7 +306,7 @@ void main() {
     final speciesRepo = SpeciesRepository(db);
     final spotRepo = SpotRepository(db);
     final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
-    final girolle = await speciesRepo.getOrCreateByName('Girolle');
+    final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
 
     final emissions = <List<SpotWithParts>>[];
     final sub = spotRepo.watchAll().listen(emissions.add);
@@ -353,7 +329,9 @@ void main() {
     );
 
     await findRepo.delete(find.id);
-    final girolleAgain = await speciesRepo.getOrCreateByName('Girolle');
+    final girolleAgain = await speciesRepo.rememberCatalogSpecies(
+      fixtureGirolle,
+    );
     final remaining = await spotRepo.watchAll().first;
     expect(
       remaining,
@@ -419,8 +397,7 @@ void main() {
     final dir = Directory.systemTemp.createTempSync('shrooom_reassign');
     final speciesRepo = SpeciesRepository(db);
     final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
-    final girolle = await speciesRepo.getOrCreateByName('Girolle');
-    final chanterelle = await speciesRepo.getOrCreateByName('Chanterelle');
+    final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
 
     final a = await findRepo.save(
       FindDraft(
@@ -447,20 +424,20 @@ void main() {
       ),
     );
 
-    await findRepo.reassignSpecies(a.id, 'chanterelle');
+    await findRepo.reassignSpecies(a.id, fixtureChanterelle);
     final all = await findRepo.watchAll().first;
     final byId = {for (final f in all) f.find.id: f};
-    expect(byId[a.id]!.species.id, chanterelle.id);
+    expect(byId[a.id]!.species.id, fixtureChanterelle.id);
     expect(byId[b.id]!.species.id, girolle.id);
     final species = await db.select(db.speciesTable).get();
     expect(
-      species.map((s) => s.name),
-      unorderedEquals(['Girolle', 'Chanterelle']),
+      species.map((s) => s.id),
+      unorderedEquals([fixtureGirolle.id, fixtureChanterelle.id]),
     );
 
-    await findRepo.reassignSpecies(b.id, 'chanterelle');
+    await findRepo.reassignSpecies(b.id, fixtureChanterelle);
     final after = await db.select(db.speciesTable).get();
-    expect(after.map((s) => s.name), ['Chanterelle']);
+    expect(after.map((s) => s.id), [fixtureChanterelle.id]);
     await db.close();
     dir.deleteSync(recursive: true);
   });
@@ -470,7 +447,7 @@ void main() {
     final dir = Directory.systemTemp.createTempSync('shrooom_update_date');
     final speciesRepo = SpeciesRepository(db);
     final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
-    final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+    final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
     final saved = await findRepo.save(
       FindDraft(
         speciesId: cepe.id,
@@ -494,7 +471,7 @@ void main() {
     final dir = Directory.systemTemp.createTempSync('shrooom_qty');
     final speciesRepo = SpeciesRepository(db);
     final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
-    final girolle = await speciesRepo.getOrCreateByName('Girolle');
+    final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
     final find = await findRepo.save(
       FindDraft(
         speciesId: girolle.id,
@@ -557,7 +534,7 @@ void main() {
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
       final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
-      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
 
       final spot = await spotRepo.upsert(
         const SpotCircle(GeoPoint(48.4, 2.7), 80),

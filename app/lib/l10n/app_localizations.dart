@@ -5,7 +5,6 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:intl/intl.dart' as intl;
 
-import 'app_localizations_en.dart';
 import 'app_localizations_fr.dart';
 
 // ignore_for_file: type=lint
@@ -93,326 +92,311 @@ abstract class AppLocalizations {
       ];
 
   /// A list of this localizations delegate's supported locales.
-  static const List<Locale> supportedLocales = <Locale>[
-    Locale('en'),
-    Locale('fr'),
-  ];
+  static const List<Locale> supportedLocales = <Locale>[Locale('fr')];
 
   /// No description provided for @appTitle.
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'Shrooom'**
   String get appTitle;
 
   /// No description provided for @tabHome.
   ///
-  /// In en, this message translates to:
-  /// **'Home'**
+  /// In fr, this message translates to:
+  /// **'Accueil'**
   String get tabHome;
 
   /// No description provided for @tabMushrooms.
   ///
-  /// In en, this message translates to:
-  /// **'Mushrooms'**
+  /// In fr, this message translates to:
+  /// **'Champignons'**
   String get tabMushrooms;
 
   /// No description provided for @tabMap.
   ///
-  /// In en, this message translates to:
-  /// **'Map'**
+  /// In fr, this message translates to:
+  /// **'Carte'**
   String get tabMap;
 
   /// No description provided for @mushroomCount.
   ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1 {1 mushroom} other {{count} mushrooms}}'**
+  /// In fr, this message translates to:
+  /// **'{count, plural, =1 {1 champignon} other {{count} champignons}}'**
   String mushroomCount(num count);
 
   /// No description provided for @speciesCount.
   ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1 {1 species} other {{count} species}}'**
+  /// In fr, this message translates to:
+  /// **'{count, plural, =1 {1 espèce} other {{count} espèces}}'**
   String speciesCount(num count);
 
   /// No description provided for @actionCancel.
   ///
-  /// In en, this message translates to:
-  /// **'Cancel'**
+  /// In fr, this message translates to:
+  /// **'Annuler'**
   String get actionCancel;
 
   /// No description provided for @actionContinue.
   ///
-  /// In en, this message translates to:
-  /// **'Continue'**
+  /// In fr, this message translates to:
+  /// **'Continuer'**
   String get actionContinue;
 
   /// No description provided for @semanticsRecenter.
   ///
-  /// In en, this message translates to:
-  /// **'Recenter on my position'**
+  /// In fr, this message translates to:
+  /// **'Recentrer sur ma position'**
   String get semanticsRecenter;
 
   /// No description provided for @semanticsAddPhoto.
   ///
-  /// In en, this message translates to:
-  /// **'Add a photo'**
+  /// In fr, this message translates to:
+  /// **'Ajouter une photo'**
   String get semanticsAddPhoto;
 
   /// No description provided for @semanticsRemovePhoto.
   ///
-  /// In en, this message translates to:
-  /// **'Remove this photo'**
+  /// In fr, this message translates to:
+  /// **'Retirer cette photo'**
   String get semanticsRemovePhoto;
 
   /// No description provided for @semanticsAddPhotoToFind.
   ///
-  /// In en, this message translates to:
-  /// **'Add a photo to this harvest'**
+  /// In fr, this message translates to:
+  /// **'Ajouter une photo à cette récolte'**
   String get semanticsAddPhotoToFind;
 
   /// No description provided for @semanticsPlusOne.
   ///
-  /// In en, this message translates to:
-  /// **'One more mushroom'**
+  /// In fr, this message translates to:
+  /// **'Un champignon de plus'**
   String get semanticsPlusOne;
 
   /// No description provided for @semanticsSeeFindOnMap.
   ///
-  /// In en, this message translates to:
-  /// **'View this harvest on the map'**
+  /// In fr, this message translates to:
+  /// **'Voir cette récolte sur la carte'**
   String get semanticsSeeFindOnMap;
 
   /// No description provided for @homeGreeting.
   ///
-  /// In en, this message translates to:
-  /// **'Hello'**
+  /// In fr, this message translates to:
+  /// **'Bonjour'**
   String get homeGreeting;
 
   /// No description provided for @homeTodaySection.
   ///
-  /// In en, this message translates to:
-  /// **'Today'**
+  /// In fr, this message translates to:
+  /// **'Aujourd\'hui'**
   String get homeTodaySection;
 
   /// No description provided for @homeRecord.
   ///
-  /// In en, this message translates to:
-  /// **'Record a mushroom'**
+  /// In fr, this message translates to:
+  /// **'Enregistrer un champignon'**
   String get homeRecord;
 
   /// No description provided for @homeEmptyToday.
   ///
-  /// In en, this message translates to:
-  /// **'No harvest today — go for a walk!'**
+  /// In fr, this message translates to:
+  /// **'Aucune récolte aujourd’hui — partez vous promener !'**
   String get homeEmptyToday;
 
   /// No description provided for @findsTitle.
   ///
-  /// In en, this message translates to:
-  /// **'My mushrooms'**
+  /// In fr, this message translates to:
+  /// **'Mes champignons'**
   String get findsTitle;
 
   /// No description provided for @findsBySpecies.
   ///
-  /// In en, this message translates to:
-  /// **'Species'**
+  /// In fr, this message translates to:
+  /// **'Espèces'**
   String get findsBySpecies;
 
   /// No description provided for @findsByDate.
   ///
-  /// In en, this message translates to:
-  /// **'Harvest'**
+  /// In fr, this message translates to:
+  /// **'Récoltes'**
   String get findsByDate;
 
   /// No description provided for @findsUncertainChip.
   ///
-  /// In en, this message translates to:
-  /// **'Maybe?'**
+  /// In fr, this message translates to:
+  /// **'Peut-être ?'**
   String get findsUncertainChip;
 
   /// No description provided for @speciesSeeAllFinds.
   ///
-  /// In en, this message translates to:
-  /// **'See all harvests'**
+  /// In fr, this message translates to:
+  /// **'Voir toutes les récoltes'**
   String get speciesSeeAllFinds;
 
   /// No description provided for @recordStepPhoto.
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'Photo'**
   String get recordStepPhoto;
 
   /// No description provided for @recordStepSpecies.
   ///
-  /// In en, this message translates to:
-  /// **'Species'**
+  /// In fr, this message translates to:
+  /// **'Espèce'**
   String get recordStepSpecies;
 
   /// No description provided for @recordStepLocation.
   ///
-  /// In en, this message translates to:
-  /// **'Location'**
+  /// In fr, this message translates to:
+  /// **'Lieu'**
   String get recordStepLocation;
 
   /// No description provided for @recordStep1Title.
   ///
-  /// In en, this message translates to:
-  /// **'Add photos'**
+  /// In fr, this message translates to:
+  /// **'Ajoutez des photos'**
   String get recordStep1Title;
 
   /// No description provided for @recordStep1Subtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Optional — take as many as you like: one per mushroom, or several angles.'**
+  /// In fr, this message translates to:
+  /// **'Optionnelles — prenez-en autant que vous voulez : une par champignon, ou plusieurs angles.'**
   String get recordStep1Subtitle;
 
   /// No description provided for @recordTakePhoto.
   ///
-  /// In en, this message translates to:
-  /// **'Take a photo'**
+  /// In fr, this message translates to:
+  /// **'Prendre une photo'**
   String get recordTakePhoto;
 
   /// No description provided for @recordPickFromGallery.
   ///
-  /// In en, this message translates to:
-  /// **'Choose from gallery'**
+  /// In fr, this message translates to:
+  /// **'Choisir dans la galerie'**
   String get recordPickFromGallery;
 
   /// No description provided for @recordStep2Title.
   ///
-  /// In en, this message translates to:
-  /// **'Which species did you find?'**
+  /// In fr, this message translates to:
+  /// **'Quelle espèce avez-vous trouvée ?'**
   String get recordStep2Title;
 
   /// No description provided for @recordStep2Subtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Type the name freely — your past entries are suggested.'**
+  /// In fr, this message translates to:
+  /// **'Sélectionnez une espèce du catalogue.'**
   String get recordStep2Subtitle;
 
-  /// No description provided for @recordSpeciesHint.
+  /// No description provided for @recordSelectSpecies.
   ///
-  /// In en, this message translates to:
-  /// **'Type a name…'**
-  String get recordSpeciesHint;
-
-  /// No description provided for @recordAlreadyRegistered.
-  ///
-  /// In en, this message translates to:
-  /// **'Already registered'**
-  String get recordAlreadyRegistered;
-
-  /// No description provided for @recordCreateSpecies.
-  ///
-  /// In en, this message translates to:
-  /// **'Create “{name}”'**
-  String recordCreateSpecies(Object name);
+  /// In fr, this message translates to:
+  /// **'Choisir une espèce'**
+  String get recordSelectSpecies;
 
   /// No description provided for @recordNotSure.
   ///
-  /// In en, this message translates to:
-  /// **'I\'m not sure'**
+  /// In fr, this message translates to:
+  /// **'Identification à vérifier'**
   String get recordNotSure;
 
   /// No description provided for @recordNotSureHelp.
   ///
-  /// In en, this message translates to:
-  /// **'The mushroom will be marked “to verify” in your journal.'**
+  /// In fr, this message translates to:
+  /// **'Le champignon sera marqué « à vérifier » dans votre journal.'**
   String get recordNotSureHelp;
 
   /// No description provided for @recordQuantity.
   ///
-  /// In en, this message translates to:
-  /// **'How many mushrooms?'**
+  /// In fr, this message translates to:
+  /// **'Combien de champignons ?'**
   String get recordQuantity;
 
   /// No description provided for @recordStep3Title.
   ///
-  /// In en, this message translates to:
-  /// **'Where did you find it?'**
+  /// In fr, this message translates to:
+  /// **'Où l\'avez-vous trouvée ?'**
   String get recordStep3Title;
 
   /// No description provided for @recordStep3PinSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Optional — the pin is prefilled: the photo\'s location, or your current position. Drag it to adjust, or skip this step to record without a location.'**
+  /// In fr, this message translates to:
+  /// **'Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.'**
   String get recordStep3PinSubtitle;
 
   /// No description provided for @recordStep3CircleSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'A circle around the point, as big as you want — drag the handle to adjust the radius.'**
+  /// In fr, this message translates to:
+  /// **'Un cercle autour du point, de la taille que vous voulez — glissez la poignée pour ajuster le rayon.'**
   String get recordStep3CircleSubtitle;
 
   /// No description provided for @recordStep3PolygonSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Place points on the map — they are connected automatically to outline the zone.'**
+  /// In fr, this message translates to:
+  /// **'Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.'**
   String get recordStep3PolygonSubtitle;
 
   /// No description provided for @locationModePin.
   ///
-  /// In en, this message translates to:
-  /// **'Pin'**
+  /// In fr, this message translates to:
+  /// **'Repère'**
   String get locationModePin;
 
   /// No description provided for @locationModeCircle.
   ///
-  /// In en, this message translates to:
-  /// **'Circle'**
+  /// In fr, this message translates to:
+  /// **'Cercle'**
   String get locationModeCircle;
 
   /// No description provided for @locationModePolygon.
   ///
-  /// In en, this message translates to:
-  /// **'Area'**
+  /// In fr, this message translates to:
+  /// **'Zone'**
   String get locationModePolygon;
 
   /// No description provided for @recordSkipLocation.
   ///
-  /// In en, this message translates to:
-  /// **'Skip this step'**
+  /// In fr, this message translates to:
+  /// **'Passer cette étape'**
   String get recordSkipLocation;
 
   /// No description provided for @recordNoLocationNote.
   ///
-  /// In en, this message translates to:
-  /// **'Without a location, the mushroom is recorded in your journal but won\'t appear on the map.'**
+  /// In fr, this message translates to:
+  /// **'Sans lieu, le champignon sera enregistré dans votre journal, mais n’apparaîtra pas sur la carte.'**
   String get recordNoLocationNote;
 
   /// No description provided for @recordSave.
   ///
-  /// In en, this message translates to:
-  /// **'Save the mushroom'**
+  /// In fr, this message translates to:
+  /// **'Enregistrer le champignon'**
   String get recordSave;
 
   /// No description provided for @recordSaveError.
   ///
-  /// In en, this message translates to:
-  /// **'Couldn\'t save the mushroom. Please try again.'**
+  /// In fr, this message translates to:
+  /// **'Impossible d\'enregistrer le champignon. Réessayez.'**
   String get recordSaveError;
 
   /// No description provided for @recordNoLocationYet.
   ///
-  /// In en, this message translates to:
-  /// **'No location yet'**
+  /// In fr, this message translates to:
+  /// **'Pas encore de lieu'**
   String get recordNoLocationYet;
 
   /// No description provided for @recordLocationUnavailable.
   ///
-  /// In en, this message translates to:
-  /// **'Position unavailable — tap the map to place the pin.'**
+  /// In fr, this message translates to:
+  /// **'Position indisponible — touchez la carte pour placer le pin.'**
   String get recordLocationUnavailable;
 
   /// No description provided for @recordPolygonHint.
   ///
-  /// In en, this message translates to:
-  /// **'Tap the map to add points'**
+  /// In fr, this message translates to:
+  /// **'Touchez la carte pour ajouter des points'**
   String get recordPolygonHint;
 
   /// No description provided for @recordCoordinates.
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'{lat}° {latRef} · {lng}° {lngRef}'**
   String recordCoordinates(
     Object lat,
@@ -423,333 +407,555 @@ abstract class AppLocalizations {
 
   /// No description provided for @compassNorth.
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'N'**
   String get compassNorth;
 
   /// No description provided for @compassSouth.
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'S'**
   String get compassSouth;
 
   /// No description provided for @compassEast.
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'E'**
   String get compassEast;
 
   /// No description provided for @compassWest.
   ///
-  /// In en, this message translates to:
-  /// **'W'**
+  /// In fr, this message translates to:
+  /// **'O'**
   String get compassWest;
 
   /// No description provided for @semanticsClearSearch.
   ///
-  /// In en, this message translates to:
-  /// **'Clear the search'**
+  /// In fr, this message translates to:
+  /// **'Effacer la recherche'**
   String get semanticsClearSearch;
 
   /// No description provided for @semanticsUndoPoint.
   ///
-  /// In en, this message translates to:
-  /// **'Remove the last point'**
+  /// In fr, this message translates to:
+  /// **'Retirer le dernier point'**
   String get semanticsUndoPoint;
 
   /// No description provided for @semanticsQuantityDecrease.
   ///
-  /// In en, this message translates to:
-  /// **'One less'**
+  /// In fr, this message translates to:
+  /// **'Un de moins'**
   String get semanticsQuantityDecrease;
 
   /// No description provided for @semanticsQuantityIncrease.
   ///
-  /// In en, this message translates to:
-  /// **'One more'**
+  /// In fr, this message translates to:
+  /// **'Un de plus'**
   String get semanticsQuantityIncrease;
 
   /// No description provided for @mapSearchHint.
   ///
-  /// In en, this message translates to:
-  /// **'Search a species…'**
+  /// In fr, this message translates to:
+  /// **'Rechercher une espèce…'**
   String get mapSearchHint;
 
   /// No description provided for @mapFilterSpots.
   ///
-  /// In en, this message translates to:
-  /// **'Filter spots'**
+  /// In fr, this message translates to:
+  /// **'Filtrer les spots'**
   String get mapFilterSpots;
 
   /// No description provided for @mapRemoveFilter.
   ///
-  /// In en, this message translates to:
-  /// **'Remove filter'**
+  /// In fr, this message translates to:
+  /// **'Retirer le filtre'**
   String get mapRemoveFilter;
 
   /// No description provided for @mapFilterBySpecies.
   ///
-  /// In en, this message translates to:
-  /// **'Filter by species'**
+  /// In fr, this message translates to:
+  /// **'Filtrer par espèce'**
   String get mapFilterBySpecies;
 
   /// No description provided for @mapFilterAll.
   ///
-  /// In en, this message translates to:
-  /// **'All'**
+  /// In fr, this message translates to:
+  /// **'Toutes'**
   String get mapFilterAll;
 
   /// No description provided for @actionEdit.
   ///
-  /// In en, this message translates to:
-  /// **'Edit'**
+  /// In fr, this message translates to:
+  /// **'Modifier'**
   String get actionEdit;
 
   /// No description provided for @harvestEditTitle.
   ///
-  /// In en, this message translates to:
-  /// **'Edit harvest'**
+  /// In fr, this message translates to:
+  /// **'Modifier la récolte'**
   String get harvestEditTitle;
 
   /// No description provided for @actionSave.
   ///
-  /// In en, this message translates to:
-  /// **'Save'**
+  /// In fr, this message translates to:
+  /// **'Enregistrer'**
   String get actionSave;
 
   /// No description provided for @harvestDelete.
   ///
-  /// In en, this message translates to:
-  /// **'Delete harvest'**
+  /// In fr, this message translates to:
+  /// **'Supprimer la récolte'**
   String get harvestDelete;
 
   /// No description provided for @harvestDeleteConfirm.
   ///
-  /// In en, this message translates to:
-  /// **'Delete this harvest? This cannot be undone.'**
+  /// In fr, this message translates to:
+  /// **'Supprimer cette récolte ? Cette action est définitive.'**
   String get harvestDeleteConfirm;
 
   /// No description provided for @harvestQuantity.
   ///
-  /// In en, this message translates to:
-  /// **'Quantity'**
+  /// In fr, this message translates to:
+  /// **'Quantité'**
   String get harvestQuantity;
 
   /// No description provided for @harvestSpeciesLabel.
   ///
-  /// In en, this message translates to:
-  /// **'Species'**
+  /// In fr, this message translates to:
+  /// **'Espèce'**
   String get harvestSpeciesLabel;
 
   /// No description provided for @harvestUncertainLabel.
   ///
-  /// In en, this message translates to:
-  /// **'Uncertain identification'**
+  /// In fr, this message translates to:
+  /// **'Identification incertaine'**
   String get harvestUncertainLabel;
 
   /// No description provided for @harvestNoLocation.
   ///
-  /// In en, this message translates to:
-  /// **'No location'**
+  /// In fr, this message translates to:
+  /// **'Aucune localisation'**
   String get harvestNoLocation;
 
   /// No description provided for @harvestAddPhoto.
   ///
-  /// In en, this message translates to:
-  /// **'Add a photo'**
+  /// In fr, this message translates to:
+  /// **'Ajouter une photo'**
   String get harvestAddPhoto;
-
-  /// No description provided for @speciesEditTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit species'**
-  String get speciesEditTitle;
 
   /// No description provided for @harvestEditPosition.
   ///
-  /// In en, this message translates to:
-  /// **'Edit position'**
+  /// In fr, this message translates to:
+  /// **'Modifier la position'**
   String get harvestEditPosition;
 
   /// Quantity shown in the harvest edit sheet
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'×{quantity}'**
   String harvestQuantityValue(int quantity);
 
   /// Visible tile attribution required by the OpenStreetMap Foundation tile usage policy
   ///
-  /// In en, this message translates to:
-  /// **'© OpenStreetMap contributors'**
+  /// In fr, this message translates to:
+  /// **'© Contributeurs OpenStreetMap'**
   String get mapAttribution;
 
   /// Shown on the species page when the species has no harvest
   ///
-  /// In en, this message translates to:
-  /// **'No harvest of this species yet.'**
+  /// In fr, this message translates to:
+  /// **'Pas encore de récolte de cette espèce.'**
   String get speciesNoHarvests;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
+  /// In fr, this message translates to:
   /// **'Spot'**
   String get spotPageTitle;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
-  /// **'Harvests'**
+  /// In fr, this message translates to:
+  /// **'Récoltes'**
   String get spotHarvests;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
-  /// **'Nearby spots'**
+  /// In fr, this message translates to:
+  /// **'Spots proches'**
   String get spotNearby;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
-  /// **'Spot name'**
+  /// In fr, this message translates to:
+  /// **'Nom du spot'**
   String get spotRenameLabel;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
-  /// **'Edit spot'**
+  /// In fr, this message translates to:
+  /// **'Modifier le spot'**
   String get spotEditTitle;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
-  /// **'Delete spot'**
+  /// In fr, this message translates to:
+  /// **'Supprimer le spot'**
   String get spotDelete;
 
   /// Spot page
   ///
-  /// In en, this message translates to:
-  /// **'The spot is removed. Its harvests keep their position and stay in the journal.'**
+  /// In fr, this message translates to:
+  /// **'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.'**
   String get spotDeleteConfirm;
 
   /// Label of the date & time picker row (record flow step 2 and harvest edit sheet)
   ///
-  /// In en, this message translates to:
-  /// **'Date & time'**
+  /// In fr, this message translates to:
+  /// **'Date et heure'**
   String get harvestDateLabel;
 
   /// Location editor in edit mode
   ///
-  /// In en, this message translates to:
-  /// **'Remove location'**
+  /// In fr, this message translates to:
+  /// **'Retirer le lieu'**
   String get editRemoveLocation;
 
   /// Location editor in edit mode
   ///
-  /// In en, this message translates to:
-  /// **'Remove this harvest\'s location? The harvest stays in the journal.'**
+  /// In fr, this message translates to:
+  /// **'Retirer la position de cette récolte ? Elle restera dans le journal.'**
   String get editRemoveLocationConfirm;
-
-  /// Species rename merge confirmation
-  ///
-  /// In en, this message translates to:
-  /// **'Merge species?'**
-  String get speciesMergeConfirmTitle;
-
-  /// Species rename merge confirmation
-  ///
-  /// In en, this message translates to:
-  /// **'\"{name}\" already exists. Renaming merges this species into it — all harvests are moved and this name disappears. This cannot be undone.'**
-  String speciesMergeConfirmBody(String name);
-
-  /// Species rename merge confirmation
-  ///
-  /// In en, this message translates to:
-  /// **'Merge'**
-  String get speciesMergeConfirmAction;
 
   /// Shown while drawing a point zone with fewer than 3 points
   ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =1{One more point to close the zone} other{{count} more points to close the zone}}'**
+  /// In fr, this message translates to:
+  /// **'{count, plural, =1{Encore 1 point pour fermer la zone} other{Encore {count} points pour fermer la zone}}'**
   String recordPolygonNeedsMore(num count);
-
-  /// Species page, when the species has no harvest
-  ///
-  /// In en, this message translates to:
-  /// **'Delete species'**
-  String get speciesDelete;
-
-  /// Species page, when the species has no harvest
-  ///
-  /// In en, this message translates to:
-  /// **'This species has no harvest. Delete it?'**
-  String get speciesDeleteConfirm;
 
   /// Record flow navigation and feedback
   ///
-  /// In en, this message translates to:
-  /// **'Back'**
+  /// In fr, this message translates to:
+  /// **'Retour'**
   String get actionBack;
 
   /// Record flow navigation and feedback
   ///
-  /// In en, this message translates to:
-  /// **'Discard this record?'**
+  /// In fr, this message translates to:
+  /// **'Abandonner cet enregistrement ?'**
   String get recordDiscardTitle;
 
   /// Record flow navigation and feedback
   ///
-  /// In en, this message translates to:
-  /// **'Photos, species and location entered so far will be lost.'**
+  /// In fr, this message translates to:
+  /// **'Les photos, l’espèce et le lieu saisis jusqu\'ici seront perdus.'**
   String get recordDiscardConfirm;
 
   /// Record flow navigation and feedback
   ///
-  /// In en, this message translates to:
-  /// **'Discard'**
+  /// In fr, this message translates to:
+  /// **'Abandonner'**
   String get recordDiscardAction;
 
   /// Record flow navigation and feedback
   ///
-  /// In en, this message translates to:
-  /// **'Harvest recorded'**
+  /// In fr, this message translates to:
+  /// **'Récolte enregistrée'**
   String get recordSaved;
 
   /// No description provided for @editLocationSubtitle.
   ///
-  /// In en, this message translates to:
-  /// **'Move the pin or adjust the zone, then save.'**
+  /// In fr, this message translates to:
+  /// **'Déplacez le repère ou ajustez la zone, puis enregistrez.'**
   String get editLocationSubtitle;
 
   /// Location editor
   ///
-  /// In en, this message translates to:
-  /// **'Radius: {meters} m'**
+  /// In fr, this message translates to:
+  /// **'Rayon : {meters} m'**
   String locationRadius(int meters);
 
   /// Shown when recenter has no position
   ///
-  /// In en, this message translates to:
-  /// **'Your location is not available yet. Check that location is enabled for Shrooom.'**
+  /// In fr, this message translates to:
+  /// **'Votre position n\'est pas encore disponible. Vérifiez que la localisation est activée pour Shrooom.'**
   String get mapLocationUnavailable;
 
   /// Shown when picking or taking a photo fails
   ///
-  /// In en, this message translates to:
-  /// **'The photo could not be used. Check that Shrooom may use the camera and the photo library.'**
+  /// In fr, this message translates to:
+  /// **'La photo n’a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l’appareil photo et à la photothèque.'**
   String get photoPickError;
 
   /// Map species search
   ///
-  /// In en, this message translates to:
-  /// **'No matching species'**
+  /// In fr, this message translates to:
+  /// **'Aucune espèce correspondante'**
   String get mapSearchNoResult;
 
   /// Journal empty state
   ///
-  /// In en, this message translates to:
-  /// **'No harvest yet. Record your first find from the home screen!'**
+  /// In fr, this message translates to:
+  /// **'Pas encore de récolte. Enregistrez votre première trouvaille depuis l’accueil !'**
   String get journalEmpty;
+
+  /// No description provided for @catalogueLoading.
+  ///
+  /// In fr, this message translates to:
+  /// **'Chargement du catalogue…'**
+  String get catalogueLoading;
+
+  /// No description provided for @catalogueSearchHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Rechercher un nom…'**
+  String get catalogueSearchHint;
+
+  /// No description provided for @catalogueFilterAll.
+  ///
+  /// In fr, this message translates to:
+  /// **'Toutes'**
+  String get catalogueFilterAll;
+
+  /// No description provided for @catalogueFilterInSeason.
+  ///
+  /// In fr, this message translates to:
+  /// **'De saison'**
+  String get catalogueFilterInSeason;
+
+  /// No description provided for @catalogueEmpty.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune espèce ne correspond à la recherche.'**
+  String get catalogueEmpty;
+
+  /// No description provided for @catalogueLoadError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le guide des espèces n’a pas pu être chargé.'**
+  String get catalogueLoadError;
+
+  /// No description provided for @edibilityEdible.
+  ///
+  /// In fr, this message translates to:
+  /// **'Comestible'**
+  String get edibilityEdible;
+
+  /// No description provided for @edibilityPoisonous.
+  ///
+  /// In fr, this message translates to:
+  /// **'Toxique'**
+  String get edibilityPoisonous;
+
+  /// No description provided for @edibilityDeadly.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mortel'**
+  String get edibilityDeadly;
+
+  /// No description provided for @edibilityDisputed.
+  ///
+  /// In fr, this message translates to:
+  /// **'Discutée'**
+  String get edibilityDisputed;
+
+  /// No description provided for @edibilityUnknown.
+  ///
+  /// In fr, this message translates to:
+  /// **'Non renseignée'**
+  String get edibilityUnknown;
+
+  /// No description provided for @edibilityDisputedExplain.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les sources ne s’accordent pas sur la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.'**
+  String get edibilityDisputedExplain;
+
+  /// No description provided for @edibilityDeadlyConflictExplain.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les sources divergent, mais le risque mortel est signalé. Ne pas consommer.'**
+  String get edibilityDeadlyConflictExplain;
+
+  /// No description provided for @edibilityUnknownExplain.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les sources ne permettent pas de confirmer la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.'**
+  String get edibilityUnknownExplain;
+
+  /// No description provided for @edibilityFlagChoice.
+  ///
+  /// In fr, this message translates to:
+  /// **'Comestible recherché selon les sources'**
+  String get edibilityFlagChoice;
+
+  /// No description provided for @edibilityFlagRequiresCooking.
+  ///
+  /// In fr, this message translates to:
+  /// **'Consommation crue déconseillée par les sources'**
+  String get edibilityFlagRequiresCooking;
+
+  /// No description provided for @edibilityFlagCaution.
+  ///
+  /// In fr, this message translates to:
+  /// **'Précautions signalées par les sources'**
+  String get edibilityFlagCaution;
+
+  /// No description provided for @edibilityFlagAllergenic.
+  ///
+  /// In fr, this message translates to:
+  /// **'Peut provoquer des allergies'**
+  String get edibilityFlagAllergenic;
+
+  /// No description provided for @sheetSeason.
+  ///
+  /// In fr, this message translates to:
+  /// **'Saison'**
+  String get sheetSeason;
+
+  /// No description provided for @sheetSeasonUnknown.
+  ///
+  /// In fr, this message translates to:
+  /// **'Saison non renseignée'**
+  String get sheetSeasonUnknown;
+
+  /// No description provided for @sheetSeasonRange.
+  ///
+  /// In fr, this message translates to:
+  /// **'{from} à {to}'**
+  String sheetSeasonRange(String from, String to);
+
+  /// No description provided for @sheetSeasonSource.
+  ///
+  /// In fr, this message translates to:
+  /// **'D’après {count} observations ({region})'**
+  String sheetSeasonSource(String count, String region);
+
+  /// No description provided for @sheetSeasonRegionEurope.
+  ///
+  /// In fr, this message translates to:
+  /// **'Europe'**
+  String get sheetSeasonRegionEurope;
+
+  /// No description provided for @sheetSeasonRegionWorld.
+  ///
+  /// In fr, this message translates to:
+  /// **'monde entier'**
+  String get sheetSeasonRegionWorld;
+
+  /// No description provided for @sheetEcology.
+  ///
+  /// In fr, this message translates to:
+  /// **'Écologie'**
+  String get sheetEcology;
+
+  /// No description provided for @sheetEcologyMycorrhizal.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mychorhizien'**
+  String get sheetEcologyMycorrhizal;
+
+  /// No description provided for @sheetEcologySaprotrophic.
+  ///
+  /// In fr, this message translates to:
+  /// **'Saprotrophe'**
+  String get sheetEcologySaprotrophic;
+
+  /// No description provided for @sheetEcologyParasitic.
+  ///
+  /// In fr, this message translates to:
+  /// **'Parasite'**
+  String get sheetEcologyParasitic;
+
+  /// No description provided for @sheetDescription.
+  ///
+  /// In fr, this message translates to:
+  /// **'Description'**
+  String get sheetDescription;
+
+  /// No description provided for @sheetHabitat.
+  ///
+  /// In fr, this message translates to:
+  /// **'Habitat et répartition'**
+  String get sheetHabitat;
+
+  /// No description provided for @sheetEdibility.
+  ///
+  /// In fr, this message translates to:
+  /// **'Comestibilité et toxicité'**
+  String get sheetEdibility;
+
+  /// No description provided for @sheetLookalikes.
+  ///
+  /// In fr, this message translates to:
+  /// **'Espèces de confusion'**
+  String get sheetLookalikes;
+
+  /// No description provided for @sheetMyHarvests.
+  ///
+  /// In fr, this message translates to:
+  /// **'Mes récoltes de cette espèce'**
+  String get sheetMyHarvests;
+
+  /// No description provided for @sheetSafetyWarning.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ne décidez pas de consommer un champignon à partir de cette fiche ou de sa photo. En cas de doute, faites contrôler votre récolte par un spécialiste.'**
+  String get sheetSafetyWarning;
+
+  /// No description provided for @sheetSources.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sources et crédits'**
+  String get sheetSources;
+
+  /// No description provided for @sheetSourceTexts.
+  ///
+  /// In fr, this message translates to:
+  /// **'Textes adaptés de Wikipédia en français (CC BY-SA 4.0)'**
+  String get sheetSourceTexts;
+
+  /// No description provided for @sheetEdibilitySourceMnhn.
+  ///
+  /// In fr, this message translates to:
+  /// **'Risque d’intoxication : Muséum national d’Histoire naturelle'**
+  String get sheetEdibilitySourceMnhn;
+
+  /// No description provided for @sheetEdibilitySourceArs.
+  ///
+  /// In fr, this message translates to:
+  /// **'Risque d’intoxication : ARS Normandie'**
+  String get sheetEdibilitySourceArs;
+
+  /// No description provided for @sheetEdibilitySourceWikidata.
+  ///
+  /// In fr, this message translates to:
+  /// **'Comestibilité : références Wikidata'**
+  String get sheetEdibilitySourceWikidata;
+
+  /// No description provided for @sheetSourceNames.
+  ///
+  /// In fr, this message translates to:
+  /// **'Noms : TAXREF (MNHN, CC BY 4.0), Wikidata (CC0) et Wikipédia. Observations : GBIF.'**
+  String get sheetSourceNames;
+
+  /// No description provided for @sheetPhotoCredit.
+  ///
+  /// In fr, this message translates to:
+  /// **'Photo : {author} · {license} · Wikimedia Commons (redimensionnée)'**
+  String sheetPhotoCredit(String author, String license);
+
+  /// No description provided for @sheetLinkError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Impossible d’ouvrir le lien.'**
+  String get sheetLinkError;
+
+  /// No description provided for @sheetLoadError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Cette fiche n’a pas pu être chargée.'**
+  String get sheetLoadError;
 }
 
 class _AppLocalizationsDelegate
@@ -763,7 +969,7 @@ class _AppLocalizationsDelegate
 
   @override
   bool isSupported(Locale locale) =>
-      <String>['en', 'fr'].contains(locale.languageCode);
+      <String>['fr'].contains(locale.languageCode);
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
@@ -772,8 +978,6 @@ class _AppLocalizationsDelegate
 AppLocalizations lookupAppLocalizations(Locale locale) {
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'en':
-      return AppLocalizationsEn();
     case 'fr':
       return AppLocalizationsFr();
   }

@@ -1,11 +1,9 @@
 import 'dart:io';
 
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart'
     show MapCamera, MarkerLayer, TileLayer;
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:geolocator/geolocator.dart';
@@ -24,11 +22,14 @@ import 'package:shrooom/data/repositories/spot_repository.dart';
 import 'package:shrooom/features/harvest/harvest_screen.dart';
 import 'package:shrooom/features/map/map_screen.dart';
 import 'package:shrooom/features/map/spot_screen.dart';
-import 'package:shrooom/shared/widgets/find_card.dart';
 import 'package:shrooom/features/map/spot_palette.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
+import 'package:shrooom/shared/widgets/find_card.dart';
 import 'package:shrooom/shared/widgets/shroom_map.dart';
 import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
+
+import 'support/catalog_fixtures.dart';
+import 'support/widget_test_support.dart';
 
 class _MapTab extends TabIndex {
   @override
@@ -42,18 +43,6 @@ class _SeededMapFilter extends MapFilter {
 
   @override
   String? build() => initial;
-}
-
-class _NoNetworkHttpOverrides extends HttpOverrides {
-  @override
-  HttpClient createHttpClient(SecurityContext? context) =>
-      _NoNetworkHttpClient();
-}
-
-class _NoNetworkHttpClient implements HttpClient {
-  @override
-  dynamic noSuchMethod(Invocation invocation) =>
-      throw UnsupportedError('network disabled in widget tests');
 }
 
 class _FakeGeolocation implements Geolocation {
@@ -96,7 +85,7 @@ class _FakeGeolocation implements Geolocation {
 typedef MapTestEnv = ({AppDatabase db, String speciesId, Directory photosDir});
 
 Future<MapTestEnv> _seededEnv() async {
-  final db = AppDatabase.forTesting(NativeDatabase.memory());
+  final db = openTestDatabase();
 
   final speciesRepo = SpeciesRepository(db);
   final spotRepo = SpotRepository(db);
@@ -106,7 +95,7 @@ Future<MapTestEnv> _seededEnv() async {
   addTearDown(() => photosDir.deleteSync(recursive: true));
   final findRepo = FindRepository(db, PhotoStore(photosDir), speciesRepo);
 
-  final species = await speciesRepo.getOrCreateByName('Girolle');
+  final species = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
   final spot = await spotRepo.upsert(
     const SpotCircle(GeoPoint(48.405, 2.701), 300),
     name: 'Zone test',
@@ -152,10 +141,8 @@ Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
         mapFilterProvider.overrideWith(() => _SeededMapFilter(seededFilter)),
     ],
     child: MaterialApp(
-      localizationsDelegates: const [
-        ...AppLocalizations.localizationsDelegates,
-        ...GlobalMaterialLocalizations.delegates,
-      ],
+      locale: const Locale('fr'),
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       theme: AppTheme.light(),
       home: home ?? const MapScreen(),
@@ -165,7 +152,7 @@ Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
-  HttpOverrides.global = _NoNetworkHttpOverrides();
+  HttpOverrides.global = NoNetworkHttpOverrides();
 
   test('SpotPalette : couleur stable par espèce, inconnue en muted', () {
     const amanite = SpeciesEntry(id: 'a', name: 'Amanite', nameKey: 'amanite');
@@ -203,10 +190,10 @@ void main() {
     await tester.pumpWidget(_mapApp(env));
     await tester.pumpAndSettle();
 
-    expect(find.text('Search a species…'), findsOneWidget);
-    expect(find.bySemanticsLabel('Filter spots'), findsOneWidget);
+    expect(find.text('Rechercher une espèce…'), findsOneWidget);
+    expect(find.bySemanticsLabel('Filtrer les spots'), findsOneWidget);
 
-    expect(find.bySemanticsLabel('Remove filter'), findsNothing);
+    expect(find.bySemanticsLabel('Retirer le filtre'), findsNothing);
 
     expect(
       find.text('Zone test'),
@@ -219,7 +206,7 @@ void main() {
       reason: 'la trouvaille sans spot devient un pin terra',
     );
     expect(
-      find.text('© OpenStreetMap contributors'),
+      find.text('© Contributeurs OpenStreetMap'),
       findsOneWidget,
       reason: 'la politique des tuiles OSM impose une attribution visible',
     );
@@ -242,12 +229,12 @@ void main() {
         findsOneWidget,
         reason: 'la puce filtre porte le nom de l’espèce filtrée',
       );
-      expect(find.bySemanticsLabel('Remove filter'), findsOneWidget);
+      expect(find.bySemanticsLabel('Retirer le filtre'), findsOneWidget);
 
-      await tester.tap(find.bySemanticsLabel('Remove filter'));
+      await tester.tap(find.bySemanticsLabel('Retirer le filtre'));
       await tester.pumpAndSettle();
       expect(
-        find.bySemanticsLabel('Remove filter'),
+        find.bySemanticsLabel('Retirer le filtre'),
         findsNothing,
         reason:
             'retirer le filtre vide le filtre et revient à la carte globale',
@@ -262,7 +249,7 @@ void main() {
   testWidgets(
     'filtre espèce : un spot contenant l\'espèce reste visible même si elle est minoritaire',
     (tester) async {
-      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final db = openTestDatabase();
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
       final minorityPhotos = Directory.systemTemp.createTempSync(
@@ -274,8 +261,8 @@ void main() {
         PhotoStore(minorityPhotos),
         speciesRepo,
       );
-      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
-      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
       final spot = await spotRepo.upsert(
         const SpotCircle(GeoPoint(48.405, 2.701), 300),
         name: 'Zone mixte',
@@ -318,7 +305,7 @@ void main() {
   testWidgets(
     'libellé de spot : centré sur toutes les formes, pas sur la première',
     (tester) async {
-      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final db = openTestDatabase();
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
       final labelPhotos = Directory.systemTemp.createTempSync(
@@ -326,7 +313,7 @@ void main() {
       );
       addTearDown(() => labelPhotos.deleteSync(recursive: true));
       final findRepo = FindRepository(db, PhotoStore(labelPhotos), speciesRepo);
-      final girolle = await speciesRepo.getOrCreateByName('Girolle');
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
       const center = GeoPoint(48.4, 2.7);
       final circle = await spotRepo.upsert(SpotCircle(center, 80));
       await spotRepo.upsert(
@@ -379,7 +366,7 @@ void main() {
   testWidgets(
     'page spot : récoltes, spot voisin, suppression détache les récoltes',
     (tester) async {
-      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final db = openTestDatabase();
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
       final spotPagePhotos = Directory.systemTemp.createTempSync(
@@ -391,8 +378,10 @@ void main() {
         PhotoStore(spotPagePhotos),
         speciesRepo,
       );
-      final girolle = await speciesRepo.getOrCreateByName('Girolle');
-      final chanterelle = await speciesRepo.getOrCreateByName('Chanterelle');
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      final chanterelle = await speciesRepo.rememberCatalogSpecies(
+        fixtureChanterelle,
+      );
       final spotA = await spotRepo.upsert(
         const SpotCircle(GeoPoint(48.4, 2.7), 80),
       );
@@ -436,13 +425,13 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.byType(SpotScreen), findsOneWidget);
-      expect(find.text('Harvests'), findsOneWidget);
+      expect(find.text('Récoltes'), findsOneWidget);
       expect(
         find.widgetWithText(FindCard, 'Girolle'),
         findsNWidgets(2),
         reason: 'les récoltes du spot sont listées',
       );
-      expect(find.text('Nearby spots'), findsOneWidget);
+      expect(find.text('Spots proches'), findsOneWidget);
       expect(
         find.widgetWithText(FindCard, 'Chanterelle'),
         findsOneWidget,
@@ -450,11 +439,13 @@ void main() {
       );
       expect(find.textContaining(RegExp(r'^\d{3} m$')), findsOneWidget);
 
-      await tester.tap(find.text('Edit'));
+      await tester.tap(find.text('Modifier'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(TextButton, 'Delete spot'));
+      await tester.tap(find.widgetWithText(TextButton, 'Supprimer le spot'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(TextButton, 'Delete spot').last);
+      await tester.tap(
+        find.widgetWithText(TextButton, 'Supprimer le spot').last,
+      );
       await tester.pumpAndSettle();
 
       expect(find.byType(SpotScreen), findsNothing);
@@ -489,11 +480,13 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.byType(HarvestScreen), findsOneWidget);
 
-      await tester.tap(find.text('Edit'));
+      await tester.tap(find.text('Modifier'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(TextButton, 'Delete harvest'));
+      await tester.tap(find.widgetWithText(TextButton, 'Supprimer la récolte'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(TextButton, 'Delete harvest').last);
+      await tester.tap(
+        find.widgetWithText(TextButton, 'Supprimer la récolte').last,
+      );
       await tester.pumpAndSettle();
 
       expect(
@@ -525,7 +518,7 @@ void main() {
   testWidgets(
     'un spot réduit à un point affiche un pin et son libellé au-dessus',
     (tester) async {
-      final db = AppDatabase.forTesting(NativeDatabase.memory());
+      final db = openTestDatabase();
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
       final pointSpotPhotos = Directory.systemTemp.createTempSync(
@@ -537,7 +530,9 @@ void main() {
         PhotoStore(pointSpotPhotos),
         speciesRepo,
       );
-      final pleurote = await speciesRepo.getOrCreateByName('Pleurote');
+      final pleurote = await speciesRepo.rememberCatalogSpecies(
+        fixturePleurote,
+      );
       final spot = await spotRepo.upsert(
         const SpotPoint(GeoPoint(48.405, 2.701)),
       );
@@ -591,7 +586,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.byType(HarvestScreen), findsOneWidget);
-    expect(find.textContaining('13 October'), findsOneWidget);
+    expect(find.textContaining('13 octobre'), findsOneWidget);
 
     await _disposeApp(tester, env.db);
   });
@@ -610,7 +605,7 @@ void main() {
     await tester.tap(find.text('Girolle').last);
     await tester.pumpAndSettle();
 
-    expect(find.bySemanticsLabel('Remove filter'), findsOneWidget);
+    expect(find.bySemanticsLabel('Retirer le filtre'), findsOneWidget);
 
     await _disposeApp(tester, env.db);
   });
@@ -624,10 +619,10 @@ void main() {
     await tester.pumpWidget(_mapApp(env));
     await tester.pumpAndSettle();
 
-    await tester.tap(find.bySemanticsLabel('Filter spots'));
+    await tester.tap(find.bySemanticsLabel('Filtrer les spots'));
     await tester.pumpAndSettle();
-    expect(find.text('Filter by species'), findsOneWidget);
-    expect(find.text('All'), findsOneWidget);
+    expect(find.text('Filtrer par espèce'), findsOneWidget);
+    expect(find.text('Toutes'), findsOneWidget);
     expect(find.text('Girolle'), findsOneWidget);
 
     await tester.tap(find.text('Girolle'));
@@ -637,11 +632,11 @@ void main() {
       findsOneWidget,
       reason: 'la puce filtre locale remplace le sheet',
     );
-    expect(find.bySemanticsLabel('Remove filter'), findsOneWidget);
+    expect(find.bySemanticsLabel('Retirer le filtre'), findsOneWidget);
 
-    await tester.tap(find.bySemanticsLabel('Remove filter'));
+    await tester.tap(find.bySemanticsLabel('Retirer le filtre'));
     await tester.pumpAndSettle();
-    expect(find.bySemanticsLabel('Remove filter'), findsNothing);
+    expect(find.bySemanticsLabel('Retirer le filtre'), findsNothing);
 
     await _disposeApp(tester, env.db);
     semanticsHandle.dispose();

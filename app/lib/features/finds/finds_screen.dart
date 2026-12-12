@@ -11,8 +11,8 @@ import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/segmented_control.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../catalogue/catalogue_screen.dart';
 import '../harvest/harvest_screen.dart';
-import '../species/species_screen.dart';
 
 class FindsListMode extends Notifier<int> {
   @override
@@ -29,43 +29,12 @@ final allFindsProvider = StreamProvider<List<FindWithDetails>>(
   (ref) => ref.watch(findRepositoryProvider).watchAll(),
 );
 
-class _SpeciesRow {
-  _SpeciesRow(this.species);
-
-  final SpeciesEntry species;
-  String? photoFileName;
-  int total = 0;
-}
-
 class _DaySection {
   _DaySection(this.day);
 
   final DateTime day;
   final List<FindWithDetails> finds = [];
   int total = 0;
-}
-
-List<_SpeciesRow> _groupedBySpecies(
-  List<FindWithDetails> finds,
-  List<SpeciesEntry> species,
-) {
-  final rows = <String, _SpeciesRow>{};
-  for (final entry in finds) {
-    final row = rows.putIfAbsent(
-      entry.species.id,
-      () => _SpeciesRow(entry.species),
-    );
-    row.total += entry.find.count;
-    row.photoFileName ??= entry.photos.isEmpty
-        ? null
-        : entry.photos.first.fileName;
-  }
-  final grouped = rows.values.toList();
-  for (final entry in species) {
-    if (rows.containsKey(entry.id)) continue;
-    grouped.add(_SpeciesRow(entry));
-  }
-  return grouped;
 }
 
 List<_DaySection> _groupedByDay(List<FindWithDetails> finds) {
@@ -83,16 +52,6 @@ List<_DaySection> _groupedByDay(List<FindWithDetails> finds) {
   return sections;
 }
 
-void _openSpecies(BuildContext context, SpeciesEntry species) {
-  Navigator.push(
-    context,
-    MaterialPageRoute(
-      builder: (_) =>
-          SpeciesScreen(speciesId: species.id, speciesName: species.name),
-    ),
-  );
-}
-
 class FindsScreen extends ConsumerWidget {
   const FindsScreen({super.key});
 
@@ -101,9 +60,7 @@ class FindsScreen extends ConsumerWidget {
     final l10n = AppLocalizations.of(context);
     final finds =
         ref.watch(allFindsProvider).value ?? const <FindWithDetails>[];
-    final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
     final mode = ref.watch(findsListModeProvider);
-    final rows = _groupedBySpecies(finds, species);
 
     return Scaffold(
       body: SafeArea(
@@ -111,13 +68,16 @@ class FindsScreen extends ConsumerWidget {
         child: Column(
           children: [
             _FindsHeader(
-              speciesCount: rows.length,
               mode: mode,
-              onModeSelected: (next) =>
-                  ref.read(findsListModeProvider.notifier).select(next),
+              onModeSelected: (next) {
+                FocusScope.of(context).unfocus();
+                ref.read(findsListModeProvider.notifier).select(next);
+              },
             ),
             Expanded(
-              child: species.isEmpty && finds.isEmpty
+              child: mode == 0
+                  ? const CatalogueBrowser()
+                  : finds.isEmpty
                   ? Padding(
                       padding: const EdgeInsets.fromLTRB(16, 40, 16, 24),
                       child: Text(
@@ -130,8 +90,6 @@ class FindsScreen extends ConsumerWidget {
                         ),
                       ),
                     )
-                  : mode == 0
-                  ? _SpeciesListView(rows: rows)
                   : _DateListView(sections: _groupedByDay(finds)),
             ),
           ],
@@ -143,13 +101,8 @@ class FindsScreen extends ConsumerWidget {
 }
 
 class _FindsHeader extends StatelessWidget {
-  const _FindsHeader({
-    required this.speciesCount,
-    required this.mode,
-    required this.onModeSelected,
-  });
+  const _FindsHeader({required this.mode, required this.onModeSelected});
 
-  final int speciesCount;
   final int mode;
   final ValueChanged<int> onModeSelected;
 
@@ -176,15 +129,6 @@ class _FindsHeader extends StatelessWidget {
                     height: 1.08,
                   ),
                 ),
-                const SizedBox(height: 3),
-                Text(
-                  l10n.speciesCount(speciesCount),
-                  style: const TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.w400,
-                    color: AppColors.muted,
-                  ),
-                ),
               ],
             ),
           ),
@@ -199,31 +143,6 @@ class _FindsHeader extends StatelessWidget {
           ),
         ],
       ),
-    );
-  }
-}
-
-class _SpeciesListView extends StatelessWidget {
-  const _SpeciesListView({required this.rows});
-
-  final List<_SpeciesRow> rows;
-
-  @override
-  Widget build(BuildContext context) {
-    return ListView.separated(
-      padding: const EdgeInsets.fromLTRB(16, 2, 16, 24),
-      itemCount: rows.length,
-      separatorBuilder: (_, _) => const SizedBox(height: 10),
-      itemBuilder: (context, index) {
-        final row = rows[index];
-        return FindCard(
-          photoFileName: row.photoFileName,
-          speciesName: row.species.name,
-          count: row.total > 0 ? row.total : null,
-          countChip: true,
-          onTap: () => _openSpecies(context, row.species),
-        );
-      },
     );
   }
 }

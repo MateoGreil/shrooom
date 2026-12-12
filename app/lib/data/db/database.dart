@@ -6,6 +6,8 @@ import 'package:meta/meta.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 
+import '../photo_store.dart';
+
 part 'database.g.dart';
 
 @DataClassName('SpeciesEntry')
@@ -98,20 +100,56 @@ class FindPhotosTable extends Table {
   ],
 )
 class AppDatabase extends _$AppDatabase {
-  AppDatabase() : super(_openConnection());
+  AppDatabase({this.photoStore}) : super(_openConnection());
 
   @visibleForTesting
-  AppDatabase.forTesting(super.e);
+  AppDatabase.forTesting(super.e, {this.photoStore});
+
+  final PhotoStore? photoStore;
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
+    onUpgrade: (migrator, from, to) async {
+      if (from < 2) await transaction(_purgeLegacySpecies);
+    },
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
+      final store = photoStore;
+      if (store != null) {
+        final query = selectOnly(findPhotosTable)
+          ..addColumns([findPhotosTable.fileName]);
+        final rows = await query.get();
+        await store.purgeUnreferenced({
+          for (final row in rows) row.read(findPhotosTable.fileName)!,
+        });
+      }
     },
   );
+
+  Future<void> _purgeLegacySpecies() async {
+    final legacySpots = await customSelect(
+      'SELECT id FROM spots_table WHERE name IS NULL AND '
+      'EXISTS (SELECT 1 FROM finds_table WHERE spot_id = spots_table.id)',
+    ).map((row) => row.read<String>('id')).get();
+    await delete(findPhotosTable).go();
+    await delete(findsTable).go();
+    await delete(speciesTable).go();
+    for (final id in legacySpots) {
+      final parts = selectOnly(spotPartsTable)
+        ..addColumns([spotPartsTable.id])
+        ..where(spotPartsTable.spotId.equals(id));
+      await (delete(
+        spotPartVerticesTable,
+      )..where((vertex) => vertex.partId.isInQuery(parts))).go();
+      await (delete(
+        spotPartsTable,
+      )..where((part) => part.spotId.equals(id))).go();
+      await (delete(spotsTable)..where((spot) => spot.id.equals(id))).go();
+    }
+  }
 
   static LazyDatabase _openConnection() => LazyDatabase(() async {
     final dir = await getApplicationDocumentsDirectory();

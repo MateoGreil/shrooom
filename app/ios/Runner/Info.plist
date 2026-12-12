@@ -27,14 +27,13 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>Shrooom uses the camera to photograph the mushrooms you find.</string>
+	<string>Shrooom utilise l’appareil photo pour photographier les champignons que vous trouvez.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Shrooom accesses your photo library to import mushroom photos.</string>
+	<string>Shrooom accède à votre photothèque pour importer des photos de champignons.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Shrooom uses your location to place your foraging spots on the map.</string>
+	<string>Shrooom utilise votre position pour placer vos lieux de cueillette sur la carte.</string>
 	<key>CFBundleLocalizations</key>
 	<array>
-		<string>en</string>
 		<string>fr</string>
 	</array>
 	<key>UIApplicationSceneManifest</key>

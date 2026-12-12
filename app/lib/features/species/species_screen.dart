@@ -94,116 +94,10 @@ class SpeciesScreen extends ConsumerWidget {
       entry.find.spotId != null ||
       (entry.find.latitude != null && entry.find.longitude != null);
 
-  Future<void> _confirmDelete(BuildContext context, WidgetRef ref) async {
-    final l10n = AppLocalizations.of(context);
-    final confirmed = await showDialog<bool>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(l10n.speciesDelete),
-        content: Text(l10n.speciesDeleteConfirm),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, false),
-            child: Text(l10n.actionCancel),
-          ),
-          TextButton(
-            style: TextButton.styleFrom(foregroundColor: AppColors.terraInk),
-            onPressed: () => Navigator.pop(dialogContext, true),
-            child: Text(l10n.speciesDelete),
-          ),
-        ],
-      ),
-    );
-    if (confirmed != true || !context.mounted) return;
-    await ref.read(speciesRepositoryProvider).deleteIfUnused(speciesId);
-    if (context.mounted) Navigator.of(context).maybePop();
-  }
-
   void _openMap(BuildContext context, WidgetRef ref) {
     ref.read(mapFilterProvider.notifier).set(speciesId);
     ref.read(tabIndexProvider.notifier).select(2);
-    Navigator.of(context).pop();
-  }
-
-  Future<void> _openRenameDialog(BuildContext context, WidgetRef ref) async {
-    final l10n = AppLocalizations.of(context);
-    final controller = TextEditingController(
-      text:
-          ref
-              .read(speciesProvider)
-              .value
-              ?.where((e) => e.id == speciesId)
-              .firstOrNull
-              ?.name ??
-          speciesName,
-    );
-    final newName = await showDialog<String>(
-      context: context,
-      builder: (dialogContext) => AlertDialog(
-        title: Text(l10n.speciesEditTitle),
-        content: TextField(
-          controller: controller,
-          autofocus: true,
-          onSubmitted: (value) => Navigator.pop(dialogContext, value),
-        ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext),
-            child: Text(l10n.actionCancel),
-          ),
-          TextButton(
-            onPressed: () => Navigator.pop(dialogContext, controller.text),
-            child: Text(l10n.actionSave),
-          ),
-        ],
-      ),
-    );
-    final trimmed = newName?.trim();
-    if (trimmed == null ||
-        trimmed.isEmpty ||
-        trimmed ==
-            (ref
-                    .read(speciesProvider)
-                    .value
-                    ?.where((e) => e.id == speciesId)
-                    .firstOrNull
-                    ?.name ??
-                speciesName)) {
-      return;
-    }
-    final repo = ref.read(speciesRepositoryProvider);
-    final existing = ref.read(speciesProvider).value ?? const <SpeciesEntry>[];
-    final clashes = existing.any(
-      (entry) =>
-          entry.name.toLowerCase() == trimmed.toLowerCase() &&
-          entry.id != speciesId,
-    );
-    if (clashes) {
-      if (!context.mounted) return;
-      final confirmed = await showDialog<bool>(
-        context: context,
-        builder: (dialogContext) => AlertDialog(
-          title: Text(l10n.speciesMergeConfirmTitle),
-          content: Text(l10n.speciesMergeConfirmBody(trimmed)),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(dialogContext, false),
-              child: Text(l10n.actionCancel),
-            ),
-            TextButton(
-              onPressed: () => Navigator.pop(dialogContext, true),
-              child: Text(l10n.speciesMergeConfirmAction),
-            ),
-          ],
-        ),
-      );
-      if (confirmed != true || !context.mounted) return;
-    }
-    final effectiveId = await repo.rename(speciesId, trimmed);
-    if (!context.mounted) return;
-    if (effectiveId != speciesId) {
-      Navigator.of(context).maybePop();
-    }
+    Navigator.of(context).popUntil((route) => route.isFirst);
   }
 
   @override
@@ -236,16 +130,7 @@ class SpeciesScreen extends ConsumerWidget {
             30,
           ),
           children: [
-            Row(
-              children: [
-                const ShroomBackButton(),
-                const Spacer(),
-                TextButton(
-                  onPressed: () => _openRenameDialog(context, ref),
-                  child: Text(l10n.actionEdit),
-                ),
-              ],
-            ),
+            const Row(children: [ShroomBackButton()]),
             const SizedBox(height: 15),
             Text(currentName, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 15),
@@ -269,17 +154,6 @@ class SpeciesScreen extends ConsumerWidget {
                   fontWeight: FontWeight.w400,
                   color: AppColors.muted,
                   height: 1.5,
-                ),
-              ),
-              const SizedBox(height: 15),
-              Align(
-                alignment: Alignment.centerLeft,
-                child: TextButton(
-                  onPressed: () => _confirmDelete(context, ref),
-                  style: TextButton.styleFrom(
-                    foregroundColor: AppColors.terraInk,
-                  ),
-                  child: Text(l10n.speciesDelete),
                 ),
               ),
             ],

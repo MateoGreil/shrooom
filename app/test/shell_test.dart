@@ -6,6 +6,8 @@ import 'package:flutter/widgets.dart' show SizedBox;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:shrooom/data/catalog/catalog_model.dart';
+import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/main.dart';
@@ -23,11 +25,20 @@ class _NoNetworkHttpClient implements HttpClient {
       throw UnsupportedError('network disabled in widget tests');
 }
 
+class _EmptyCatalog implements CatalogRepository {
+  @override
+  Future<List<CatalogSpecies>> loadIndex() async => const [];
+
+  @override
+  Future<SpeciesSheet> loadSheet(String id) async =>
+      throw UnsupportedError('no sheet in an empty catalogue');
+}
+
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
   HttpOverrides.global = _NoNetworkHttpOverrides();
 
-  testWidgets('the shell shows 3 tabs and switches between them', (
+  testWidgets('the shell shows three tabs and switches between them', (
     tester,
   ) async {
     final db = AppDatabase.forTesting(
@@ -44,23 +55,26 @@ void main() {
         overrides: [
           databaseProvider.overrideWithValue(db),
           photoStoreDirProvider.overrideWithValue(tmpDir),
+          catalogRepositoryProvider.overrideWithValue(_EmptyCatalog()),
         ],
         child: const ShrooomApp(),
       ),
     );
 
-    expect(find.text('Home'), findsOneWidget);
-    expect(find.text('Mushrooms'), findsOneWidget);
-    expect(find.text('Map'), findsOneWidget);
+    expect(find.text('Accueil'), findsOneWidget);
+    expect(find.text('Champignons'), findsOneWidget);
+    expect(find.text('Carte'), findsOneWidget);
+    expect(find.text('Guide'), findsNothing);
 
-    await tester.tap(find.text('Mushrooms'));
+    await tester.tap(find.text('Champignons'));
     await tester.pumpAndSettle();
-    expect(find.text('My mushrooms'), findsOneWidget);
+    expect(find.text('Mes champignons'), findsOneWidget);
+    expect(find.text('Rechercher un nom…'), findsOneWidget);
 
-    await tester.tap(find.text('Map'));
+    await tester.tap(find.text('Carte'));
     await tester.pumpAndSettle();
     expect(
-      find.text('Search a species…'),
+      find.text('Rechercher une espèce…'),
       findsOneWidget,
       reason: 'the Map tab shows the spots map',
     );

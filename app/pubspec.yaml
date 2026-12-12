@@ -48,6 +48,7 @@ dependencies:
   flutter_svg: ^2.6.0
   flutter_localizations:
     sdk: flutter
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:
@@ -73,6 +74,9 @@ flutter:
     - assets/branding/app-icon-badge.png
     - assets/fonts/
     - assets/icons/
+    - assets/catalogue/catalogue.json
+    - assets/catalogue/species/
+    - assets/catalogue/photos/
   fonts:
     - family: Fraunces
       fonts:

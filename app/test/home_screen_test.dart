@@ -1,7 +1,6 @@
 import 'dart:io';
 
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -16,24 +15,25 @@ import 'package:shrooom/features/home/home_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
 
+import 'support/catalog_fixtures.dart';
+import 'support/widget_test_support.dart';
+
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
   late AppDatabase db;
   late Directory tmpDir;
 
-  setUp(() async {
-    db = AppDatabase.forTesting(NativeDatabase.memory());
-    tmpDir = await Directory.systemTemp.createTemp('shrooom-home-test');
-  });
-
-  tearDown(() async {
-    await tmpDir.delete(recursive: true);
+  setUp(() {
+    db = openTestDatabase();
+    tmpDir = Directory.systemTemp.createTempSync('shrooom-home-test');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
   });
 
   Widget wrapApp(Widget child) {
     return MaterialApp(
       theme: AppTheme.light(),
+      locale: const Locale('fr'),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       home: child,
@@ -59,39 +59,45 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Shrooom'), findsOneWidget);
-    expect(find.text('Hello'), findsOneWidget);
-    expect(find.text('Record a mushroom'), findsOneWidget);
-    expect(find.text('No harvest today — go for a walk!'), findsOneWidget);
-    expect(find.text('Today'), findsNothing);
+    expect(find.text('Bonjour'), findsOneWidget);
+    expect(find.text('Enregistrer un champignon'), findsOneWidget);
+    expect(
+      find.text('Aucune récolte aujourd’hui — partez vous promener\u00a0!'),
+      findsOneWidget,
+    );
+    expect(find.text("Aujourd'hui"), findsNothing);
 
-    await db.close();
+    await closeTestApp(tester, db);
   });
 
   testWidgets('today find shows card, count and +1 increments quantity', (
     tester,
   ) async {
-    final species = await SpeciesRepository(db)
-        .getOrCreateByName('Cèpe de Bordeaux');
-    await FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db)).save(
+    final speciesRepo = SpeciesRepository(db);
+    final species = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+    await FindRepository(db, PhotoStore(tmpDir), speciesRepo).save(
       FindDraft(speciesId: species.id, quantity: 1, foundAt: DateTime.now()),
     );
 
     await pumpHome(tester);
     await tester.pumpAndSettle();
 
-    expect(find.text('Today'), findsOneWidget);
-    expect(find.text('1 mushroom'), findsOneWidget);
-    expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
+    expect(find.text("Aujourd'hui"), findsOneWidget);
+    expect(find.text('1 champignon'), findsOneWidget);
+    expect(find.text(fixtureCepe.displayName), findsOneWidget);
     expect(find.text('×1'), findsOneWidget);
-    expect(find.text('No harvest today — go for a walk!'), findsNothing);
+    expect(
+      find.text('Aucune récolte aujourd’hui — partez vous promener\u00a0!'),
+      findsNothing,
+    );
 
     await tester.tap(find.text('+1'));
     await tester.pumpAndSettle();
 
     expect(find.text('×2'), findsOneWidget);
-    expect(find.text('2 mushrooms'), findsOneWidget);
+    expect(find.text('2 champignons'), findsOneWidget);
 
-    await db.close();
+    await closeTestApp(tester, db);
   });
 
   testWidgets(
@@ -103,7 +109,7 @@ void main() {
       await tester.runAsync(() async {
         final speciesRepo = SpeciesRepository(db);
         final findRepo = FindRepository(db, PhotoStore(tmpDir), speciesRepo);
-        final cepe = await speciesRepo.getOrCreateByName('Cèpe');
+        final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
         for (var i = 0; i < 10; i++) {
           await findRepo.save(
             FindDraft(
@@ -118,7 +124,8 @@ void main() {
       await pumpHome(tester);
       await tester.pumpAndSettle();
 
-      final ctaRect = tester.getRect(find.text('Record a mushroom'));
+      final cta = find.text('Enregistrer un champignon');
+      final ctaRect = tester.getRect(cta);
       final tabBarRect = tester.getRect(find.byType(ShroomTabBar));
       expect(
         ctaRect.bottom,
@@ -136,18 +143,19 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(
-        find.text('Record a mushroom'),
+        cta,
         findsOneWidget,
         reason: 'le CTA reste visible après un scroll',
       );
 
-      await db.close();
+      await closeTestApp(tester, db);
     },
   );
 
   testWidgets('a find from another day does not appear today', (tester) async {
-    final species = await SpeciesRepository(db).getOrCreateByName('Girolle');
-    await FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db)).save(
+    final speciesRepo = SpeciesRepository(db);
+    final species = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+    await FindRepository(db, PhotoStore(tmpDir), speciesRepo).save(
       FindDraft(
         speciesId: species.id,
         quantity: 2,
@@ -158,9 +166,12 @@ void main() {
     await pumpHome(tester);
     await tester.pumpAndSettle();
 
-    expect(find.text('Girolle'), findsNothing);
-    expect(find.text('No harvest today — go for a walk!'), findsOneWidget);
+    expect(find.text(fixtureGirolle.displayName), findsNothing);
+    expect(
+      find.text('Aucune récolte aujourd’hui — partez vous promener\u00a0!'),
+      findsOneWidget,
+    );
 
-    await db.close();
+    await closeTestApp(tester, db);
   });
 }

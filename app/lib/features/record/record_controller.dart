@@ -7,6 +7,7 @@ import 'package:latlong2/latlong.dart';
 import '../../core/geometry/geometry_ops.dart';
 import '../../core/photos/photo_capture.dart';
 import '../../core/geometry/spot_geometry.dart';
+import '../../data/catalog/catalog_model.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 
@@ -33,9 +34,7 @@ enum RecordStep { photo, species, location }
 class RecordDraft {
   RecordDraft({
     this.photos = const [],
-    this.speciesQuery = '',
-    this.selectedSpeciesId,
-    this.selectedSpeciesName,
+    this.selectedSpecies,
     this.uncertain = false,
     this.quantity = 1,
     this.locationMode = LocationMode.pin,
@@ -47,9 +46,7 @@ class RecordDraft {
   });
 
   final List<DraftPhotoState> photos;
-  final String speciesQuery;
-  final String? selectedSpeciesId;
-  final String? selectedSpeciesName;
+  final CatalogSpecies? selectedSpecies;
   final bool uncertain;
   final int quantity;
   final LocationMode locationMode;
@@ -59,8 +56,7 @@ class RecordDraft {
   final bool locationSkipped;
   final DateTime? foundAt;
 
-  bool get hasSpecies =>
-      selectedSpeciesName != null && selectedSpeciesName!.trim().isNotEmpty;
+  bool get hasSpecies => selectedSpecies != null;
 
   bool get hasLocation =>
       !locationSkipped &&
@@ -91,9 +87,7 @@ class RecordDraft {
 
   RecordDraft copyWith({
     List<DraftPhotoState>? photos,
-    String? speciesQuery,
-    String? selectedSpeciesId,
-    String? selectedSpeciesName,
+    CatalogSpecies? selectedSpecies,
     bool? uncertain,
     int? quantity,
     LocationMode? locationMode,
@@ -101,18 +95,11 @@ class RecordDraft {
     double? circleRadiusMeters,
     List<LatLng>? polygonPoints,
     bool? locationSkipped,
-    bool clearSelection = false,
     DateTime? foundAt,
   }) {
     return RecordDraft(
       photos: photos ?? this.photos,
-      speciesQuery: speciesQuery ?? this.speciesQuery,
-      selectedSpeciesId: clearSelection
-          ? null
-          : (selectedSpeciesId ?? this.selectedSpeciesId),
-      selectedSpeciesName: clearSelection
-          ? null
-          : (selectedSpeciesName ?? this.selectedSpeciesName),
+      selectedSpecies: selectedSpecies ?? this.selectedSpecies,
       uncertain: uncertain ?? this.uncertain,
       quantity: quantity ?? this.quantity,
       locationMode: locationMode ?? this.locationMode,
@@ -126,8 +113,6 @@ class RecordDraft {
 }
 
 class RecordController extends Notifier<RecordDraft> {
-  String? _createdSpeciesId;
-
   @override
   RecordDraft build() => RecordDraft();
 
@@ -184,30 +169,8 @@ class RecordController extends Notifier<RecordDraft> {
     );
   }
 
-  void setSpeciesQuery(String query) {
-    final selected = state.selectedSpeciesName;
-    final diverged = selected == null || _nameKey(query) != _nameKey(selected);
-    state = state.copyWith(speciesQuery: query, clearSelection: diverged);
-  }
-
-  static String _nameKey(String name) => name.trim().toLowerCase();
-
-  void selectSpecies({required String id, required String name}) {
-    state = state.copyWith(selectedSpeciesId: id, selectedSpeciesName: name);
-  }
-
-  Future<void> createSpeciesFromQuery() async {
-    final query = state.speciesQuery.trim();
-    if (query.isEmpty) return;
-    final repo = ref.read(speciesRepositoryProvider);
-    final existed = await repo.findByName(query) != null;
-    final entry = await repo.getOrCreateByName(query);
-    if (!existed) _createdSpeciesId = entry.id;
-    state = state.copyWith(
-      selectedSpeciesId: entry.id,
-      selectedSpeciesName: entry.name,
-    );
-  }
+  void selectSpecies(CatalogSpecies species) =>
+      state = state.copyWith(selectedSpecies: species);
 
   void setUncertain(bool value) => state = state.copyWith(uncertain: value);
   void setFoundAt(DateTime value) => state = state.copyWith(foundAt: value);
@@ -252,22 +215,19 @@ class RecordController extends Notifier<RecordDraft> {
     for (final photo in state.photos) {
       await store.deleteTemporary(photo.fileName);
     }
-    final created = _createdSpeciesId;
-    if (created != null) {
-      await ref.read(speciesRepositoryProvider).deleteIfUnused(created);
-    }
     ref.invalidateSelf();
   }
 
   Future<void> save() async {
     final draft = state;
-    if (!draft.hasSpecies) throw StateError('Cannot save without a species');
+    final species = draft.selectedSpecies;
+    if (species == null) throw StateError('Cannot save without a species');
 
     final geometry = draft.locationGeometry;
     final findRepo = ref.read(findRepositoryProvider);
-    await findRepo.saveWithSpot(geometry, (spotId) {
+    await findRepo.saveWithSpot(species, geometry, (speciesId, spotId) {
       return FindDraft(
-        speciesId: draft.selectedSpeciesId!,
+        speciesId: speciesId,
         spotId: spotId,
         latitude: geometryCenter(geometry)?.latitude,
         longitude: geometryCenter(geometry)?.longitude,

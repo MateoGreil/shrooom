@@ -9,7 +9,7 @@ import 'repositories/species_repository.dart';
 import 'repositories/spot_repository.dart';
 
 final databaseProvider = Provider<AppDatabase>((ref) {
-  final db = AppDatabase();
+  final db = AppDatabase(photoStore: ref.watch(photoStoreProvider));
   ref.onDispose(db.close);
   return db;
 });

@@ -1,260 +1,113 @@
-import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 
-import 'package:drift/drift.dart' show DatabaseConnection;
+import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-
 import 'package:shrooom/core/theme/app_theme.dart';
+import 'package:shrooom/data/catalog/catalog_model.dart';
+import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/photo_store.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/features/finds/finds_screen.dart';
-import 'package:shrooom/features/species/species_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 
-class _LocalizedApp extends StatelessWidget {
-  const _LocalizedApp({required this.home});
-
-  final Widget home;
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      theme: AppTheme.light(),
-      localizationsDelegates: const [
-        ...AppLocalizations.localizationsDelegates,
-        ...GlobalMaterialLocalizations.delegates,
-      ],
-      supportedLocales: AppLocalizations.supportedLocales,
-      home: home,
-    );
-  }
-}
-
-final Uint8List tinyPng = base64Decode(
-  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==',
+const _girolle = CatalogSpecies(
+  id: 'cantharellus-cibarius',
+  scientificName: 'Cantharellus cibarius',
+  name: CatalogNames(fr: 'Girolle'),
+  aliases: [],
+  edibility: CatalogEdibility.edible,
+  ecology: [],
+  season: [],
 );
-
-AppDatabase newTestDb() => AppDatabase.forTesting(
-  DatabaseConnection(NativeDatabase.memory(), closeStreamsSynchronously: true),
-);
-
-Future<void> drainAndClose(WidgetTester tester, AppDatabase db) async {
-  await tester.pumpWidget(const SizedBox.shrink());
-  await tester.pump();
-  await db.close();
-}
 
 void main() {
-  testWidgets('journal vide : message d\'état au lieu d\'un écran blanc', (
-    tester,
-  ) async {
-    final db = newTestDb();
-    final tmpDir = Directory.systemTemp.createTempSync('shrooom-journal-empty');
-    addTearDown(() => tmpDir.deleteSync(recursive: true));
-    await tester.pumpWidget(
-      ProviderScope(
-        overrides: [
-          databaseProvider.overrideWithValue(db),
-          photoStoreDirProvider.overrideWithValue(tmpDir),
-        ],
-        child: const _LocalizedApp(home: FindsScreen()),
+  driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+
+  late AppDatabase db;
+  late Directory tmpDir;
+
+  setUp(() {
+    db = AppDatabase.forTesting(
+      DatabaseConnection(
+        NativeDatabase.memory(),
+        closeStreamsSynchronously: true,
       ),
     );
-    await tester.pumpAndSettle();
-    expect(
-      find.text('No harvest yet. Record your first find from the home screen!'),
-      findsOneWidget,
-    );
-    await drainAndClose(tester, db);
+    tmpDir = Directory.systemTemp.createTempSync('shrooom-journal');
+    addTearDown(() => tmpDir.deleteSync(recursive: true));
   });
 
-  testWidgets('page espèce : le titre suit le renommage sans quitter la page', (
-    tester,
-  ) async {
-    final db = newTestDb();
-    final tmpDir = Directory.systemTemp.createTempSync('shrooom-rename');
-    addTearDown(() => tmpDir.deleteSync(recursive: true));
-
-    late String cepeId;
-    await tester.runAsync(() async {
-      final store = PhotoStore(tmpDir);
-      final speciesRepo = SpeciesRepository(db);
-      final findRepo = FindRepository(db, store, SpeciesRepository(db));
-      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
-      cepeId = cepe.id;
-      await findRepo.save(
-        FindDraft(
-          speciesId: cepe.id,
-          quantity: 1,
-          foundAt: DateTime(2026, 10, 14, 9, 30),
-        ),
-      );
-    });
-
+  Future<void> showHarvests(WidgetTester tester) async {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
           databaseProvider.overrideWithValue(db),
           photoStoreDirProvider.overrideWithValue(tmpDir),
+          catalogIndexProvider.overrideWith((ref) async => const [_girolle]),
         ],
-        child: _LocalizedApp(
-          home: SpeciesScreen(speciesId: cepeId, speciesName: 'Cèpe'),
+        child: MaterialApp(
+          theme: AppTheme.light(),
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          home: const FindsScreen(),
         ),
       ),
     );
+    await tester.tap(find.text('Récoltes'));
     await tester.pumpAndSettle();
-    expect(find.text('Cèpe'), findsOneWidget);
+  }
 
-    await tester.tap(find.text('Edit'));
+  Future<void> close(WidgetTester tester) async {
+    await tester.pumpWidget(const SizedBox());
     await tester.pumpAndSettle();
-    await tester.enterText(find.byType(TextField), 'Cèpe de Bordeaux');
-    await tester.pumpAndSettle();
-    await tester.tap(find.text('Save'));
-    await tester.pumpAndSettle();
+    await db.close();
+  }
 
-    expect(
-      find.text('Cèpe de Bordeaux'),
-      findsOneWidget,
-      reason: 'le titre de la page reflète le nouveau nom sans la quitter',
-    );
-    expect(find.text('Cèpe'), findsNothing);
-
-    await drainAndClose(tester, db);
+  testWidgets('Récoltes still shows the empty journal message', (tester) async {
+    await showHarvests(tester);
+    expect(find.textContaining('Pas encore de récolte.'), findsOneWidget);
+    await close(tester);
   });
 
-  testWidgets('journal — une espèce sans récolte reste dans la liste', (
+  testWidgets('Récoltes groups personal finds by date and keeps uncertainty', (
     tester,
   ) async {
-    final db = newTestDb();
-    final tmpDir = Directory.systemTemp.createTempSync('shrooom-journal-empty');
-    addTearDown(() => tmpDir.deleteSync(recursive: true));
-
-    await tester.runAsync(() async {
-      final store = PhotoStore(tmpDir);
-      final speciesRepo = SpeciesRepository(db);
-      final findRepo = FindRepository(db, store, SpeciesRepository(db));
-      final cepe = await speciesRepo.getOrCreateByName('Cèpe');
-      await speciesRepo.getOrCreateByName('Chanterelle');
-      await findRepo.save(
-        FindDraft(
-          speciesId: cepe.id,
-          quantity: 2,
-          foundAt: DateTime(2026, 10, 14, 9, 30),
-        ),
-      );
-    });
-
-    await tester.pumpWidget(
-      ProviderScope(
-        overrides: [
-          databaseProvider.overrideWithValue(db),
-          photoStoreDirProvider.overrideWithValue(tmpDir),
-        ],
-        child: const _LocalizedApp(home: FindsScreen()),
+    final repo = FindRepository(db, PhotoStore(tmpDir), SpeciesRepository(db));
+    final year = DateTime.now().year;
+    await repo.saveWithSpot(
+      _girolle,
+      null,
+      (speciesId, _) => FindDraft(
+        speciesId: speciesId,
+        quantity: 2,
+        foundAt: DateTime(year, 10, 14),
       ),
     );
-    await tester.pumpAndSettle();
-
-    expect(find.text('Cèpe'), findsOneWidget);
-    expect(
-      find.text('Chanterelle'),
-      findsOneWidget,
-      reason: 'l\'espèce sans récolte reste visible',
-    );
-    expect(
-      find.text('2 species'),
-      findsOneWidget,
-      reason: 'l\'en-tête compte toutes les espèces',
-    );
-
-    await drainAndClose(tester, db);
-  });
-
-  testWidgets('journal — par espèces agrège une ligne par espèce, '
-      'par date sectionne et montre la pastille incertaine', (tester) async {
-    final db = newTestDb();
-    final tmpDir = Directory.systemTemp.createTempSync('shrooom-journal');
-    addTearDown(() => tmpDir.deleteSync(recursive: true));
-
-    await tester.runAsync(() async {
-      final store = PhotoStore(tmpDir);
-      final speciesRepo = SpeciesRepository(db);
-      final findRepo = FindRepository(db, store, SpeciesRepository(db));
-
-      final cepe = await speciesRepo.getOrCreateByName('Cèpe de Bordeaux');
-      final girolle = await speciesRepo.getOrCreateByName('Girolle');
-
-      final photo = await store.saveTemporary(tinyPng, fileExtension: 'png');
-      final photoName = photo.uri.pathSegments.last;
-
-      await findRepo.save(
-        FindDraft(
-          speciesId: cepe.id,
-          quantity: 2,
-          foundAt: DateTime(2026, 10, 14, 9, 30),
-          photos: [DraftPhoto(fileName: photoName)],
-        ),
-      );
-      await findRepo.save(
-        FindDraft(
-          speciesId: girolle.id,
-          quantity: 2,
-          uncertain: true,
-          foundAt: DateTime(2026, 10, 12, 10, 0),
-        ),
-      );
-      await findRepo.save(
-        FindDraft(
-          speciesId: cepe.id,
-          quantity: 1,
-          foundAt: DateTime(2026, 10, 5, 8, 0),
-        ),
-      );
-    });
-
-    await tester.pumpWidget(
-      ProviderScope(
-        overrides: [
-          databaseProvider.overrideWithValue(db),
-          photoStoreDirProvider.overrideWithValue(tmpDir),
-        ],
-        child: const _LocalizedApp(home: FindsScreen()),
+    await repo.saveWithSpot(
+      _girolle,
+      null,
+      (speciesId, _) => FindDraft(
+        speciesId: speciesId,
+        uncertain: true,
+        foundAt: DateTime(year, 10, 12),
       ),
     );
-    await tester.pumpAndSettle();
 
-    expect(find.text('My mushrooms'), findsOneWidget);
-    expect(find.text('2 species'), findsOneWidget);
-    expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
-    expect(find.text('Girolle'), findsOneWidget);
+    await showHarvests(tester);
+    expect(find.text('14 octobre'), findsOneWidget);
+    expect(find.text('12 octobre'), findsOneWidget);
+    expect(find.text('2 champignons'), findsOneWidget);
+    expect(find.text('1 champignon'), findsOneWidget);
     expect(
-      find.text('×3'),
+      find.textContaining(RegExp('peut-être', caseSensitive: false)),
       findsOneWidget,
-      reason: 'les 2 trouvailles de cèpes totalisent 3 champignons',
     );
-
-    await tester.tap(find.text('Harvest'));
-    await tester.pumpAndSettle();
-
-    expect(find.text('14 October'), findsOneWidget);
-    expect(find.text('12 October'), findsOneWidget);
-    expect(find.text('5 October'), findsOneWidget);
-    expect(find.text('2 mushrooms'), findsNWidgets(2));
-    expect(find.text('1 mushroom'), findsOneWidget);
-    expect(
-      find.textContaining(RegExp('maybe?', caseSensitive: false)),
-      findsOneWidget,
-      reason: 'la trouvaille girolle incertaine porte la pastille',
-    );
-
-    await drainAndClose(tester, db);
+    await close(tester);
   });
 }

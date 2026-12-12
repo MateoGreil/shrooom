@@ -26,7 +26,7 @@ class _RecordFlowScreenState extends ConsumerState<RecordFlowScreen> {
 
   bool get _hasDraftInput {
     final draft = ref.read(recordControllerProvider);
-    return draft.photos.isNotEmpty || draft.speciesQuery.trim().isNotEmpty;
+    return draft.photos.isNotEmpty || draft.hasSpecies;
   }
 
   Future<void> _cancel() async {

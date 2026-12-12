@@ -69,6 +69,19 @@ class PhotoStore {
     if (f.existsSync()) await f.delete();
   }
 
+  Future<void> purgeUnreferenced(Set<String> referencedFiles) async {
+    try {
+      await for (final entity in _permanentDir.list(followLinks: false)) {
+        if (entity is File &&
+            !referencedFiles.contains(p.basename(entity.path))) {
+          await entity.delete();
+        }
+      }
+    } on FileSystemException {
+      return;
+    }
+  }
+
   Future<void> purgeTemporary() async {
     try {
       await for (final entity in _tmpDir.list()) {

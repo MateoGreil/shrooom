@@ -1,8 +1,8 @@
+import 'dart:io';
 import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:latlong2/latlong.dart';
@@ -10,6 +10,8 @@ import 'package:shrooom/core/geometry/spot_geometry.dart';
 import 'package:shrooom/core/theme/app_colors.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/shroom_map.dart';
+
+import 'support/widget_test_support.dart';
 
 const _size = Size(400, 400);
 const _center = LatLng(48.4, 2.7);
@@ -71,6 +73,8 @@ int _maxAlpha(ByteData bytes, Offset at, {int radius = 2}) {
 const _singleFillAlpha = 36;
 
 void main() {
+  HttpOverrides.global = NoNetworkHttpOverrides();
+
   test(
     'les parties d\'un même spot se dessinent comme une seule forme',
     () async {
@@ -175,10 +179,8 @@ void main() {
     (tester) async {
       await tester.pumpWidget(
         MaterialApp(
-          localizationsDelegates: const [
-            ...AppLocalizations.localizationsDelegates,
-            ...GlobalMaterialLocalizations.delegates,
-          ],
+          locale: const Locale('fr'),
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
           home: Scaffold(
             body: ShroomMap(
@@ -187,7 +189,7 @@ void main() {
               spotShapes: const [
                 SpotShape(
                   spotId: 'spot',
-                  label: 'cepe',
+                  label: 'Cèpe',
                   labelAnchor: GeoPoint(48.4, 2.7),
                   geometry: SpotPoint(GeoPoint(48.4, 2.7)),
                 ),
@@ -210,7 +212,7 @@ void main() {
       expect(find.byType(ShroomPin), findsOneWidget);
 
       final pinRect = tester.getRect(find.byType(ShroomPin));
-      final labelRect = tester.getRect(find.text('cepe'));
+      final labelRect = tester.getRect(find.text('Cèpe'));
       expect(
         labelRect.bottom,
         lessThanOrEqualTo(pinRect.top),

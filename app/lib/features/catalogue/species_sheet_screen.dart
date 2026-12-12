@@ -1,0 +1,584 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:intl/intl.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../../core/theme/app_colors.dart';
+import '../../core/theme/app_spacing.dart';
+import '../../data/catalog/catalog_model.dart';
+import '../../data/catalog/catalog_repository.dart';
+import '../../data/catalog/catalog_search.dart';
+import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/shroom_back_button.dart';
+import '../../shared/widgets/shroom_icon.dart';
+import '../species/species_screen.dart';
+import 'edibility_presentation.dart';
+
+class SpeciesSheetScreen extends ConsumerWidget {
+  const SpeciesSheetScreen({super.key, required this.id});
+
+  final String id;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final sheet = ref.watch(speciesSheetProvider(id));
+    return Scaffold(
+      body: SafeArea(
+        bottom: false,
+        child: switch (sheet) {
+          AsyncData(:final value) => _SheetView(
+            sheet: value,
+            hasHarvests:
+                ref.watch(speciesFindsProvider(id)).value?.isNotEmpty ?? false,
+          ),
+          AsyncError() => const _Failure(),
+          _ => const Center(
+            child: CircularProgressIndicator(color: AppColors.forest),
+          ),
+        },
+      ),
+    );
+  }
+}
+
+class _Failure extends StatelessWidget {
+  const _Failure();
+
+  @override
+  Widget build(BuildContext context) {
+    return const Padding(
+      padding: EdgeInsets.all(AppSpacing.screenHorizontal),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [ShroomBackButton(), SizedBox(height: 15), _MessageText()],
+      ),
+    );
+  }
+}
+
+class _MessageText extends StatelessWidget {
+  const _MessageText();
+
+  @override
+  Widget build(BuildContext context) {
+    return Text(
+      AppLocalizations.of(context).sheetLoadError,
+      style: const TextStyle(
+        fontSize: 14.5,
+        fontWeight: FontWeight.w400,
+        color: AppColors.muted,
+        height: 1.5,
+      ),
+    );
+  }
+}
+
+class _SheetView extends StatelessWidget {
+  const _SheetView({required this.sheet, required this.hasHarvests});
+
+  final SpeciesSheet sheet;
+  final bool hasHarvests;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final scientificName = [
+      sheet.scientificName,
+      sheet.scientificNameAuthorship,
+    ].nonNulls.join(' ');
+    final sections = [
+      for (final role in SpeciesSheet.textRoles)
+        if (sheet.texts[role] case final text?)
+          _TextSection(title: _roleTitle(l10n, role), text: text),
+    ];
+
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(
+        AppSpacing.screenHorizontal,
+        8,
+        AppSpacing.screenHorizontal,
+        30,
+      ),
+      children: [
+        const Row(children: [ShroomBackButton()]),
+        const SizedBox(height: 15),
+        Text(
+          sheet.displayName,
+          style: Theme.of(context).textTheme.headlineSmall,
+        ),
+        if (scientificName != sheet.displayName) ...[
+          const SizedBox(height: 4),
+          Text(
+            scientificName,
+            style: const TextStyle(
+              fontSize: 15,
+              fontStyle: FontStyle.italic,
+              color: AppColors.muted,
+            ),
+          ),
+        ],
+        const SizedBox(height: 15),
+        _EdibilityBanner(edibility: sheet.edibility),
+        const SizedBox(height: 10),
+        Text(
+          l10n.sheetSafetyWarning,
+          style: const TextStyle(
+            fontSize: 13.5,
+            fontWeight: FontWeight.w600,
+            color: AppColors.muted,
+            height: 1.45,
+          ),
+        ),
+        const SizedBox(height: 14),
+        _SheetPhoto(photo: sheet.photo),
+        const SizedBox(height: 14),
+        if (hasHarvests) ...[
+          OutlinedButton(
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(
+                builder: (_) => SpeciesScreen(
+                  speciesId: sheet.id,
+                  speciesName: sheet.displayName,
+                ),
+              ),
+            ),
+            child: Text(l10n.sheetMyHarvests),
+          ),
+          const SizedBox(height: 14),
+        ],
+        _FactsCard(sheet: sheet),
+        for (final section in sections) ...[
+          const SizedBox(height: 14),
+          section,
+        ],
+        const SizedBox(height: 14),
+        _SourcesCard(sheet: sheet),
+      ],
+    );
+  }
+}
+
+String? _roleTitle(AppLocalizations l10n, String role) => switch (role) {
+  'description' => l10n.sheetDescription,
+  'habitat' => l10n.sheetHabitat,
+  'edibility' => l10n.sheetEdibility,
+  'lookalikes' => l10n.sheetLookalikes,
+  _ => null,
+};
+
+Future<void> _openLink(BuildContext context, String url) async {
+  final uri = Uri.tryParse(url);
+  final opened =
+      uri != null &&
+      (uri.scheme == 'https' || uri.scheme == 'http') &&
+      await launchUrl(uri, mode: LaunchMode.externalApplication);
+  if (opened || !context.mounted) return;
+  ScaffoldMessenger.of(context).showSnackBar(
+    SnackBar(content: Text(AppLocalizations.of(context).sheetLinkError)),
+  );
+}
+
+class _SheetPhoto extends StatelessWidget {
+  const _SheetPhoto({this.photo});
+
+  final PhotoCredit? photo;
+
+  @override
+  Widget build(BuildContext context) {
+    final photo = this.photo;
+    if (photo == null) {
+      return const _MissingPhoto();
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      spacing: 6,
+      children: [
+        ClipRRect(
+          borderRadius: BorderRadius.circular(AppRadius.lg),
+          child: Image.asset(
+            '${AssetCatalogRepository.assetRoot}/${photo.file}',
+            width: double.infinity,
+            height: 250,
+            fit: BoxFit.contain,
+            cacheWidth:
+                (MediaQuery.sizeOf(context).width *
+                        MediaQuery.devicePixelRatioOf(context))
+                    .round(),
+            errorBuilder: (_, _, _) => const _MissingPhoto(),
+          ),
+        ),
+        _LinkLine(
+          text: AppLocalizations.of(context)
+              .sheetPhotoCredit(photo.author, photo.license),
+          url: photo.source,
+        ),
+      ],
+    );
+  }
+}
+
+class _MissingPhoto extends StatelessWidget {
+  const _MissingPhoto();
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      height: 180,
+      decoration: const BoxDecoration(
+        color: AppColors.surfaceAlt,
+        borderRadius: BorderRadius.all(Radius.circular(AppRadius.lg)),
+      ),
+      child: const Center(
+        child: ShroomIcon('mushroom-large', size: 48, color: AppColors.muted),
+      ),
+    );
+  }
+}
+
+class _LinkLine extends StatelessWidget {
+  const _LinkLine({required this.text, required this.url});
+
+  final String text;
+  final String url;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      link: true,
+      child: InkWell(
+        onTap: () => _openLink(context, url),
+        child: Text(
+          text,
+          style: const TextStyle(
+            fontSize: 13,
+            fontWeight: FontWeight.w600,
+            color: AppColors.muted,
+            height: 1.4,
+            decoration: TextDecoration.underline,
+            decorationColor: AppColors.lineStrong,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _EdibilityBanner extends StatelessWidget {
+  const _EdibilityBanner({required this.edibility});
+
+  final SpeciesEdibility edibility;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final style = edibilityBannerStyle(edibility.value);
+    final explanation = edibilityExplanation(l10n, edibility);
+    final flags = edibility.value == CatalogEdibility.edible
+        ? edibilityFlagLabels(l10n, edibility.flags)
+        : const <String>[];
+    return Semantics(
+      label: edibilityLabel(l10n, edibility.value),
+      child: Container(
+        width: double.infinity,
+        padding: const EdgeInsets.all(16),
+        decoration: BoxDecoration(
+          color: style.background,
+          borderRadius: BorderRadius.circular(AppRadius.lg),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 5,
+          children: [
+            Text(
+              edibilityLabel(l10n, edibility.value).toUpperCase(),
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w800,
+                letterSpacing: 0.6,
+                color: style.foreground,
+              ),
+            ),
+            if (flags.isNotEmpty)
+              Text(
+                flags.join(' · '),
+                style: TextStyle(
+                  fontSize: 14,
+                  fontWeight: FontWeight.w700,
+                  color: style.foreground,
+                ),
+              ),
+            if (explanation != null)
+              Text(
+                explanation,
+                style: TextStyle(
+                  fontSize: 14.5,
+                  fontWeight: FontWeight.w600,
+                  color: style.foreground,
+                  height: 1.4,
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _FactsCard extends StatelessWidget {
+  const _FactsCard({required this.sheet});
+
+  final SpeciesSheet sheet;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final season = sheet.season;
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 10,
+          children: [
+            _FactLabel(l10n.sheetSeason),
+            if (season == null)
+              Text(
+                l10n.sheetSeasonUnknown,
+                style: Theme.of(context).textTheme.bodyMedium,
+              )
+            else ...[
+              _SeasonStrip(months: season.months),
+              Text(
+                _seasonSummary(context, season),
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+            if (sheet.ecology.isNotEmpty) ...[
+              const SizedBox(height: 6),
+              _FactLabel(l10n.sheetEcology),
+              Text(
+                [
+                  for (final ecology in sheet.ecology)
+                    ecologyLabel(l10n, ecology),
+                ].join(' · '),
+                style: Theme.of(context).textTheme.bodyMedium,
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+String _seasonSummary(BuildContext context, SeasonInfo season) {
+  final l10n = AppLocalizations.of(context);
+  final names = [
+    for (var month = 1; month <= 12; month++)
+      DateFormat.MMMM(l10n.localeName).format(DateTime(2024, month)),
+  ];
+  final ranges = [
+    for (final (from, to) in seasonRanges(season.months))
+      from == to
+          ? names[from - 1]
+          : l10n.sheetSeasonRange(names[from - 1], names[to - 1]),
+  ];
+  final total = NumberFormat.decimalPattern(l10n.localeName)
+      .format(season.observations);
+  final region = season.region == 'Europe'
+      ? l10n.sheetSeasonRegionEurope
+      : l10n.sheetSeasonRegionWorld;
+  return '${ranges.join(', ')} · ${l10n.sheetSeasonSource(total, region)}';
+}
+
+class _FactLabel extends StatelessWidget {
+  const _FactLabel(this.label);
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Text(
+      label.toUpperCase(),
+      style: const TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w800,
+        letterSpacing: 0.6,
+        color: AppColors.muted,
+      ),
+    );
+  }
+}
+
+class _SeasonStrip extends StatelessWidget {
+  const _SeasonStrip({required this.months});
+
+  final List<int> months;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return Row(
+      spacing: 3,
+      children: [
+        for (var month = 1; month <= 12; month++)
+          Expanded(
+            child: Container(
+              height: 30,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: months.contains(month)
+                    ? AppColors.forest
+                    : AppColors.surfaceAlt,
+                borderRadius: BorderRadius.circular(6),
+              ),
+              child: Text(
+                DateFormat.MMM(l10n.localeName)
+                    .format(DateTime(2024, month))
+                    .substring(0, 1)
+                    .toUpperCase(),
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  color: months.contains(month)
+                      ? AppColors.onForest
+                      : AppColors.muted,
+                ),
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+class _TextSection extends StatelessWidget {
+  const _TextSection({required this.text, required this.title});
+
+  final String text;
+  final String? title;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 8,
+          children: [
+            if (title != null)
+              Text(
+                title!,
+                style: const TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w800,
+                  color: AppColors.ink,
+                ),
+              ),
+            for (final line
+                in text.split('\n').where((l) => l.trim().isNotEmpty))
+              Text(line.trim(), style: theme.textTheme.bodyMedium),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _SourcesCard extends StatelessWidget {
+  const _SourcesCard({required this.sheet});
+
+  final SpeciesSheet sheet;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final textSource = sheet.frenchWikipedia;
+    final edibilitySources = <String, String>{};
+    for (final vote in sheet.edibility.votes) {
+      final label = switch (vote.source) {
+        'mnhn' => l10n.sheetEdibilitySourceMnhn,
+        'ars-normandie' => l10n.sheetEdibilitySourceArs,
+        'wikidata:P789' => l10n.sheetEdibilitySourceWikidata,
+        _ => null,
+      };
+      final url = vote.sourceUrl;
+      if (label != null && url != null) edibilitySources[label] = url;
+    }
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 10,
+          children: [
+            Text(
+              l10n.sheetSources,
+              style: const TextStyle(
+                fontSize: 16,
+                fontWeight: FontWeight.w800,
+                color: AppColors.ink,
+              ),
+            ),
+            if (textSource != null)
+              _SourceLine(
+                text: '${l10n.sheetSourceTexts} — « ${textSource.title} »',
+                url: textSource.url,
+              )
+            else
+              Text(
+                l10n.sheetSourceTexts,
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            for (final source in edibilitySources.entries)
+              _SourceLine(text: source.key, url: source.value),
+            Text(
+              l10n.sheetSourceNames,
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _SourceLine extends StatelessWidget {
+  const _SourceLine({required this.text, required this.url});
+
+  final String text;
+  final String url;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      link: true,
+      child: InkWell(
+        onTap: () => _openLink(context, url),
+        borderRadius: BorderRadius.circular(6),
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: 2),
+          child: Row(
+            spacing: 6,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: Text(text, style: Theme.of(context).textTheme.bodySmall),
+              ),
+              const Padding(
+                padding: EdgeInsets.only(top: 2),
+                child: ShroomIcon(
+                  'chevron-right',
+                  size: 16,
+                  color: AppColors.muted,
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

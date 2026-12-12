@@ -1,20 +1,22 @@
 import 'dart:io';
 
 import 'package:drift/drift.dart' show driftRuntimeOptions;
-import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:geolocator/geolocator.dart';
 
 import 'package:shrooom/core/theme/app_theme.dart';
+import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/geolocation.dart';
 import 'package:shrooom/data/providers.dart';
-import 'package:shrooom/features/record/record_controller.dart';
+import 'package:shrooom/features/catalogue/catalogue_screen.dart';
 import 'package:shrooom/features/record/record_flow_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
+
+import 'support/catalog_fixtures.dart';
+import 'support/widget_test_support.dart';
 
 class FakeGeolocation implements Geolocation {
   const FakeGeolocation();
@@ -66,7 +68,7 @@ class _Launcher extends StatelessWidget {
           onPressed: () => Navigator.of(context).push(
             MaterialPageRoute<void>(builder: (_) => const RecordFlowScreen()),
           ),
-          child: const Text('open'),
+          child: Text(AppLocalizations.of(context).homeRecord),
         ),
       ),
     );
@@ -75,27 +77,23 @@ class _Launcher extends StatelessWidget {
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+  HttpOverrides.global = NoNetworkHttpOverrides();
 
   late AppDatabase db;
   late Directory tempDir;
-  late ProviderContainer container;
+  final l10n = lookupAppLocalizations(const Locale('fr'));
+  final browser = find.byType(CatalogueBrowser);
+  final search = find.descendant(of: browser, matching: find.byType(TextField));
+  final chooseSpecies = find.widgetWithText(
+    OutlinedButton,
+    'Choisir une espèce',
+  );
+  final continueButton = find.widgetWithText(FilledButton, l10n.actionContinue);
 
   setUp(() {
-    db = AppDatabase.forTesting(NativeDatabase.memory());
+    db = openTestDatabase();
     tempDir = Directory.systemTemp.createTempSync('shrooom_record_test');
-    container = ProviderContainer(
-      overrides: [
-        databaseProvider.overrideWithValue(db),
-        photoStoreDirProvider.overrideWithValue(tempDir),
-        geolocatorProvider.overrideWithValue(const FakeGeolocation()),
-      ],
-    );
-  });
-
-  tearDown(() async {
-    container.dispose();
-    await db.close();
-    tempDir.deleteSync(recursive: true);
+    addTearDown(() => tempDir.deleteSync(recursive: true));
   });
 
   Future<void> pumpFlow(
@@ -105,174 +103,206 @@ void main() {
     await tester.binding.setSurfaceSize(surface);
     addTearDown(() => tester.binding.setSurfaceSize(null));
     await tester.pumpWidget(
-      UncontrolledProviderScope(
-        container: container,
+      ProviderScope(
+        overrides: [
+          databaseProvider.overrideWithValue(db),
+          photoStoreDirProvider.overrideWithValue(tempDir),
+          geolocatorProvider.overrideWithValue(const FakeGeolocation()),
+          catalogIndexProvider.overrideWith((ref) async => fixtureCatalog),
+        ],
         child: MaterialApp(
           theme: AppTheme.light(),
-          localizationsDelegates: const [
-            ...AppLocalizations.localizationsDelegates,
-            ...GlobalMaterialLocalizations.delegates,
-          ],
+          locale: const Locale('fr'),
+          localizationsDelegates: AppLocalizations.localizationsDelegates,
           supportedLocales: AppLocalizations.supportedLocales,
           home: const _Launcher(),
         ),
       ),
     );
-    await tester.tap(find.text('open'));
+    await tester.tap(find.text(l10n.homeRecord));
     await tester.pumpAndSettle();
   }
 
-  FilledButton footerButton(WidgetTester tester, String label) {
-    return tester.widget<FilledButton>(
-      find.ancestor(of: find.text(label), matching: find.byType(FilledButton)),
-    );
-  }
-
-  Future<void> goToLocationStepWithNewSpecies(
-    WidgetTester tester,
-    AppLocalizations l10n,
-  ) async {
+  Future<void> goToSpeciesStep(WidgetTester tester) async {
     expect(find.text(l10n.recordStep1Title), findsOneWidget);
-
-    await tester.tap(find.text(l10n.actionContinue));
+    await tester.tap(continueButton);
     await tester.pumpAndSettle();
     expect(find.text(l10n.recordStep2Title), findsOneWidget);
-    expect(footerButton(tester, l10n.actionContinue).onPressed, isNull);
+    expect(tester.widget<FilledButton>(continueButton).onPressed, isNull);
+  }
 
-    await tester.enterText(find.byType(TextField), 'cèpe');
+  Future<void> selectCepe(WidgetTester tester) async {
+    await tester.tap(chooseSpecies);
     await tester.pumpAndSettle();
-    await tester.tap(find.text(l10n.recordCreateSpecies('cèpe')));
+    expect(find.text('Rechercher un nom…'), findsOneWidget);
+    await tester.enterText(search, 'cepe');
     await tester.pumpAndSettle();
-    expect(footerButton(tester, l10n.actionContinue).onPressed, isNotNull);
-    expect(find.text(l10n.recordCreateSpecies('cèpe')), findsNothing);
 
-    await tester.tap(find.text(l10n.actionContinue));
+    await tester.tap(find.text(fixtureCepe.displayName));
+    await tester.pumpAndSettle();
+    expect(browser, findsNothing);
+    expect(
+      find.widgetWithText(OutlinedButton, fixtureCepe.displayName),
+      findsOneWidget,
+    );
+    expect(tester.widget<FilledButton>(continueButton).onPressed, isNotNull);
+  }
+
+  Future<void> goToLocationStep(WidgetTester tester) async {
+    await tester.tap(continueButton);
     await tester.pumpAndSettle();
     expect(find.text(l10n.recordStep3Title), findsOneWidget);
   }
 
-  testWidgets('records a find without location through the 3 steps', (
-    tester,
-  ) async {
-    await pumpFlow(tester);
-    final l10n = lookupAppLocalizations(const Locale('en'));
+  Future<FindEntry> savedFind(WidgetTester tester) async {
+    final rows = await tester.runAsync(() => db.select(db.findsTable).get());
+    return rows!.single;
+  }
 
-    await goToLocationStepWithNewSpecies(tester, l10n);
+  Future<void> expectEmptyDatabase(WidgetTester tester) async {
+    final species = await tester.runAsync(
+      () => db.select(db.speciesTable).get(),
+    );
+    final finds = await tester.runAsync(() => db.select(db.findsTable).get());
+    expect(species, isEmpty);
+    expect(finds, isEmpty);
+  }
+
+  testWidgets('records a catalogue species without location', (tester) async {
+    await pumpFlow(tester);
+    await goToSpeciesStep(tester);
+    await selectCepe(tester);
+    await goToLocationStep(tester);
+    await expectEmptyDatabase(tester);
 
     await tester.tap(find.text(l10n.recordSkipLocation));
     await tester.pumpAndSettle();
 
     expect(find.byType(RecordFlowScreen), findsNothing);
-    expect(find.text('open'), findsOneWidget);
-
-    final finds = await tester.runAsync(
-      () => container.read(findRepositoryProvider).watchAll().first,
+    final saved = await savedFind(tester);
+    expect(saved.speciesId, fixtureCepe.id);
+    expect(saved.spotId, isNull);
+    final species = await tester.runAsync(
+      () => db.select(db.speciesTable).get(),
     );
-    expect(finds, hasLength(1));
-    expect(finds!.single.species.name, 'cèpe');
-    expect(finds.single.find.spotId, isNull);
+    expect(species!.single.name, fixtureCepe.displayName);
+
+    await closeTestApp(tester, db);
   });
 
   testWidgets('saves the prefilled pin as the find location', (tester) async {
     await pumpFlow(tester);
-    final l10n = lookupAppLocalizations(const Locale('en'));
-
-    await goToLocationStepWithNewSpecies(tester, l10n);
-    expect(find.text('48.405° N · 2.701° E'), findsOneWidget);
+    await goToSpeciesStep(tester);
+    await selectCepe(tester);
+    await goToLocationStep(tester);
+    expect(find.text('48,405° N · 2,701° E'), findsOneWidget);
 
     await tester.tap(find.text(l10n.recordSave));
     await tester.pumpAndSettle();
 
     expect(find.byType(RecordFlowScreen), findsNothing);
-    final finds = await tester.runAsync(
-      () => container.read(findRepositoryProvider).watchAll().first,
-    );
-    expect(finds, hasLength(1));
-    expect(finds!.single.species.name, 'cèpe');
-    expect(finds.single.find.spotId, isNotNull);
-    expect(finds.single.find.latitude, closeTo(48.405, 0.0001));
-    expect(finds.single.find.longitude, closeTo(2.701, 0.0001));
+    final saved = await savedFind(tester);
+    expect(saved.speciesId, fixtureCepe.id);
+    expect(saved.spotId, isNotNull);
+    expect(saved.latitude, closeTo(48.405, 0.0001));
+    expect(saved.longitude, closeTo(2.701, 0.0001));
+
+    await closeTestApp(tester, db);
   });
 
   testWidgets('the found date can be changed in step 2', (tester) async {
     await pumpFlow(tester, surface: const Size(800, 600));
-    final l10n = lookupAppLocalizations(const Locale('en'));
+    await goToSpeciesStep(tester);
+    await selectCepe(tester);
 
-    expect(find.text(l10n.recordStep1Title), findsOneWidget);
-    await tester.tap(find.text(l10n.actionContinue));
+    final label = find.text(l10n.harvestDateLabel);
+    final material = MaterialLocalizations.of(tester.element(label));
+    await tester.ensureVisible(label);
     await tester.pumpAndSettle();
-    await tester.enterText(find.byType(TextField), 'cèpe');
-    await tester.pumpAndSettle();
-    await tester.tap(find.text(l10n.recordCreateSpecies('cèpe')));
+    await tester.tap(label);
     await tester.pumpAndSettle();
 
-    await tester.ensureVisible(find.text(l10n.harvestDateLabel));
-    await tester.pumpAndSettle();
-    await tester.tap(find.text(l10n.harvestDateLabel));
-    await tester.pumpAndSettle();
     final now = DateTime.now();
-    final day = now.day > 15 ? 5 : 1;
-    final dayCell = find.descendant(
-      of: find.byType(Dialog),
-      matching: find.text('$day'),
+    final selected = DateTime(now.year, now.month - 1, 5);
+    await tester.tap(find.byTooltip(material.previousMonthTooltip));
+    await tester.pumpAndSettle();
+    await tester.tap(
+      find.descendant(
+        of: find.byType(DatePickerDialog),
+        matching: find.text('5'),
+      ),
     );
-    await tester.tap(dayCell.first);
     await tester.pumpAndSettle();
 
-    await tester.tap(find.text('OK'));
+    await tester.tap(find.text(material.okButtonLabel));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('OK'));
+    await tester.tap(find.text(material.okButtonLabel));
     await tester.pumpAndSettle();
 
-    await tester.tap(find.text(l10n.actionContinue));
-    await tester.pumpAndSettle();
-    expect(find.text(l10n.recordStep3Title), findsOneWidget);
+    await goToLocationStep(tester);
     await tester.tap(find.text(l10n.recordSave));
     await tester.pumpAndSettle();
 
-    final finds = await tester.runAsync(
-      () => container.read(findRepositoryProvider).watchAll().first,
-    );
-    expect(finds, hasLength(1));
-    expect(finds!.single.find.foundAt.day, day);
-    expect(finds.single.find.foundAt.month, now.month);
+    final saved = await savedFind(tester);
+    expect(DateUtils.dateOnly(saved.foundAt), selected);
+
+    await closeTestApp(tester, db);
   });
 
-  test(
-    'discarding the draft removes a species created from the query',
-    () async {
-      final repo = container.read(speciesRepositoryProvider);
-      await repo.getOrCreateByName('Girolle');
-      final controller = container.read(recordControllerProvider.notifier);
-      container.read(recordControllerProvider);
-      controller.setSpeciesQuery('cèpe de borde');
-      await controller.createSpeciesFromQuery();
-      await controller.discard();
-      final names = (await repo.watchAll().first).map((e) => e.name);
-      expect(names, [
-        'Girolle',
-      ], reason: 'l\'espèce créée puis annulée disparaît');
-    },
-  );
-
-  test('editing the species query clears a previous selection', () {
-    final controller = container.read(recordControllerProvider.notifier);
-    controller.selectSpecies(id: 's1', name: 'girolle');
-    controller.setSpeciesQuery('cepe');
-    expect(container.read(recordControllerProvider).hasSpecies, isFalse);
-
-    controller.selectSpecies(id: 's1', name: 'girolle');
-    controller.setSpeciesQuery(' girolle ');
-    expect(container.read(recordControllerProvider).hasSpecies, isTrue);
-  });
-
-  testWidgets('cancel discards the draft and closes the flow', (tester) async {
+  testWidgets('an unknown name cannot be selected or recorded', (tester) async {
     await pumpFlow(tester);
-    final l10n = lookupAppLocalizations(const Locale('en'));
+    await goToSpeciesStep(tester);
+    await tester.tap(chooseSpecies);
+    await tester.pumpAndSettle();
 
+    await tester.enterText(search, 'Espèce qui ne figure pas au catalogue');
+    await tester.testTextInput.receiveAction(TextInputAction.search);
+    await tester.pumpAndSettle();
+    expect(browser, findsOneWidget);
+    expect(find.text(l10n.catalogueEmpty), findsOneWidget);
+    expect(find.text(fixtureCepe.displayName), findsNothing);
+
+    await tester.tap(find.text('Choisir une espèce'));
+    await tester.pumpAndSettle();
+    expect(browser, findsNothing);
+    expect(chooseSpecies, findsOneWidget);
+    expect(tester.widget<FilledButton>(continueButton).onPressed, isNull);
+    await expectEmptyDatabase(tester);
+
+    await closeTestApp(tester, db);
+  });
+
+  testWidgets('cancelling an empty draft closes the flow immediately', (
+    tester,
+  ) async {
+    await pumpFlow(tester);
     await tester.tap(find.text(l10n.actionCancel));
     await tester.pumpAndSettle();
 
     expect(find.byType(RecordFlowScreen), findsNothing);
+    expect(find.text(l10n.homeRecord), findsOneWidget);
+
+    await closeTestApp(tester, db);
+  });
+
+  testWidgets('cancelling after selection does not persist the draft', (
+    tester,
+  ) async {
+    await pumpFlow(tester);
+    await goToSpeciesStep(tester);
+    await selectCepe(tester);
+    await expectEmptyDatabase(tester);
+
+    await tester.tap(find.text(l10n.actionBack));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(l10n.actionCancel));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(l10n.recordDiscardAction));
+    await tester.pumpAndSettle();
+
+    expect(find.byType(RecordFlowScreen), findsNothing);
+    await expectEmptyDatabase(tester);
+
+    await closeTestApp(tester, db);
   });
 }
