@@ -1,29 +1,17 @@
 import 'dart:io';
 
-import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
-import 'package:drift/native.dart';
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter/widgets.dart' show SizedBox;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'support/widget_test_support.dart';
+
 import 'package:shrooom/data/catalog/catalog_model.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
-import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/main.dart';
 import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
-
-class _NoNetworkHttpOverrides extends HttpOverrides {
-  @override
-  HttpClient createHttpClient(SecurityContext? context) =>
-      _NoNetworkHttpClient();
-}
-
-class _NoNetworkHttpClient implements HttpClient {
-  @override
-  dynamic noSuchMethod(Invocation invocation) =>
-      throw UnsupportedError('network disabled in widget tests');
-}
 
 class _EmptyCatalog implements CatalogRepository {
   @override
@@ -36,17 +24,12 @@ class _EmptyCatalog implements CatalogRepository {
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
-  HttpOverrides.global = _NoNetworkHttpOverrides();
+  HttpOverrides.global = NoNetworkHttpOverrides();
 
   testWidgets('the shell shows three tabs and switches between them', (
     tester,
   ) async {
-    final db = AppDatabase.forTesting(
-      DatabaseConnection(
-        NativeDatabase.memory(),
-        closeStreamsSynchronously: true,
-      ),
-    );
+    final db = openTestDatabase();
     final tmpDir = Directory.systemTemp.createTempSync('shrooom-photos');
     addTearDown(() => tmpDir.deleteSync(recursive: true));
 

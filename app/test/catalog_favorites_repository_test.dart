@@ -1,19 +1,18 @@
 import 'dart:async';
 import 'dart:io';
 
-import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+
+import 'support/widget_test_support.dart';
+
 import 'package:shrooom/data/catalog/catalog_favorites_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/providers.dart';
 
 import 'support/catalog_fixtures.dart';
-
-AppDatabase _memoryDatabase() => AppDatabase.forTesting(
-  DatabaseConnection(NativeDatabase.memory(), closeStreamsSynchronously: true),
-);
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
@@ -21,7 +20,7 @@ void main() {
   test(
     'watchIds emits added and removed favorites without logged finds',
     () async {
-      final db = _memoryDatabase();
+      final db = openTestDatabase();
       addTearDown(db.close);
       final favorites = CatalogFavoritesRepository(db);
       final ids = StreamIterator(favorites.watchIds());
@@ -71,7 +70,7 @@ void main() {
   });
 
   test('concurrent toggles of one id apply every toggle', () async {
-    final db = _memoryDatabase();
+    final db = openTestDatabase();
     addTearDown(db.close);
     final favorites = CatalogFavoritesRepository(db);
     final speciesId = fixtureGirolle.id;

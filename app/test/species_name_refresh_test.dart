@@ -1,8 +1,10 @@
 import 'dart:io';
 
-import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
-import 'package:drift/native.dart';
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter_test/flutter_test.dart';
+
+import 'support/widget_test_support.dart';
+
 import 'package:shrooom/data/catalog/catalog_favorites_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/photo_store.dart';
@@ -12,12 +14,7 @@ import 'package:shrooom/data/repositories/species_repository.dart';
 import 'support/catalog_fixtures.dart';
 
 AppDatabase _openDatabase() {
-  final db = AppDatabase.forTesting(
-    DatabaseConnection(
-      NativeDatabase.memory(),
-      closeStreamsSynchronously: true,
-    ),
-  );
+  final db = openTestDatabase();
   addTearDown(db.close);
   return db;
 }

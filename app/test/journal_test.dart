@@ -1,10 +1,12 @@
 import 'dart:io';
 
-import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
-import 'package:drift/native.dart';
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+
+import 'support/widget_test_support.dart';
+
 import 'package:shrooom/core/theme/app_theme.dart';
 import 'package:shrooom/data/catalog/catalog_model.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
@@ -33,12 +35,7 @@ void main() {
   late Directory tmpDir;
 
   setUp(() {
-    db = AppDatabase.forTesting(
-      DatabaseConnection(
-        NativeDatabase.memory(),
-        closeStreamsSynchronously: true,
-      ),
-    );
+    db = openTestDatabase();
     tmpDir = Directory.systemTemp.createTempSync('shrooom-journal');
     addTearDown(() => tmpDir.deleteSync(recursive: true));
   });

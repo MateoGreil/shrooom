@@ -1,7 +1,6 @@
 import 'dart:io';
 
-import 'package:drift/drift.dart' show DatabaseConnection, driftRuntimeOptions;
-import 'package:drift/native.dart';
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -13,11 +12,7 @@ import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/main.dart';
 
-class _NoNetwork extends HttpOverrides {
-  @override
-  HttpClient createHttpClient(SecurityContext? context) =>
-      throw UnsupportedError('network disabled in widget tests');
-}
+import 'support/widget_test_support.dart';
 
 class _PhotoFixtureBundle extends CachingAssetBundle {
   @override
@@ -119,18 +114,13 @@ TextStyle? _renderedStyle(String substring) {
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
-  HttpOverrides.global = _NoNetwork();
+  HttpOverrides.global = NoNetworkHttpOverrides();
 
   late AppDatabase db;
   late Directory tmpDir;
 
   setUp(() {
-    db = AppDatabase.forTesting(
-      DatabaseConnection(
-        NativeDatabase.memory(),
-        closeStreamsSynchronously: true,
-      ),
-    );
+    db = openTestDatabase();
     tmpDir = Directory.systemTemp.createTempSync('shrooom-catalogue-test');
     addTearDown(() => tmpDir.deleteSync(recursive: true));
   });
@@ -275,10 +265,7 @@ void main() {
     );
 
     expect(attempts, 1);
-    expect(
-      find.text('Le catalogue n’a pas pu être chargé.'),
-      findsOneWidget,
-    );
+    expect(find.text('Le catalogue n’a pas pu être chargé.'), findsOneWidget);
     expect(find.text('Réessayer'), findsOneWidget);
     expect(find.text('Amanite phalloïde'), findsNothing);
 
@@ -288,10 +275,7 @@ void main() {
     expect(attempts, 2);
     expect(find.text('2 espèces'), findsOneWidget);
     expect(find.text('Amanite phalloïde'), findsOneWidget);
-    expect(
-      find.text('Le catalogue n’a pas pu être chargé.'),
-      findsNothing,
-    );
+    expect(find.text('Le catalogue n’a pas pu être chargé.'), findsNothing);
 
     await close(tester);
   });
