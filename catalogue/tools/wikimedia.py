@@ -1,14 +1,16 @@
 from __future__ import annotations
 
 import urllib.parse
+from collections.abc import Iterator
 
-from http_cache import Fetcher, NotFoundError
+from http_cache import FetchError, Fetcher, NotFoundError
 from rules import clean_author
 from wikihtml import strip_tags
 
 TAXON_NAME = "P225"
 TAXON_RANK = "P105"
 IMAGE = "P18"
+COMMONS_CATEGORY = "P373"
 EDIBILITY = "P789"
 COMMON_NAME = "P1843"
 SPECIES_RANKS = {"Q7432", "Q68947"}
@@ -18,6 +20,8 @@ WIKIDATA_HOST = "www.wikidata.org"
 COMMONS_HOST = "commons.wikimedia.org"
 COMMONS_URL = "https://commons.wikimedia.org/wiki/"
 MAX_TITLES_PER_QUERY = 50
+COMMONS_IMAGE_BATCH = 50
+
 
 def chunks(items: list, size: int) -> list[list]:
     return [items[start : start + size] for start in range(0, len(items), size)]
@@ -157,29 +161,52 @@ def _has_independent_source(snaks: dict) -> bool:
     return False
 
 
+def _commons_query(fetcher: Fetcher, **params) -> dict:
+    result = get(fetcher, COMMONS_HOST, action="query", **params)
+    if error := result.get("error"):
+        raise FetchError(f"Wikimedia Commons: {error.get('code')}: {error.get('info')}")
+    return result
+
+
+def _image_query(fetcher: Fetcher, thumb_width: int, **params) -> dict:
+    return _commons_query(
+        fetcher, prop="imageinfo", iiprop="url|size|mime|sha1|extmetadata",
+        iiextmetadatafilter="LicenseShortName|LicenseUrl|Attribution|Artist|Credit",
+        iiurlwidth=str(thumb_width), iilimit=1, **params,
+    )
+
+
 def image_info(fetcher: Fetcher, title: str, thumb_width: int) -> dict | None:
     try:
-        data = get(fetcher, COMMONS_HOST, action="query", titles=title, prop="imageinfo",
-                   iiprop="url|size|mime|extmetadata", iiurlwidth=str(thumb_width))
+        data = _image_query(fetcher, thumb_width, titles=title, redirects=1)
     except NotFoundError:
         return None
-    pages = data.get("query", {}).get("pages", [])
-    if not pages or "imageinfo" not in pages[0]:
-        return None
-    return _image_summary(pages[0])
+    return next(_images(data), None)
 
 
-def category_images(fetcher: Fetcher, category_name: str, thumb_width: int, limit: int = 50) -> list[dict]:
-    data = get(fetcher, COMMONS_HOST, action="query", titles=f"Category:{category_name}",
-               redirects=1, prop="categoryinfo")
+def category_images(fetcher: Fetcher, category_name: str, thumb_width: int) -> Iterator[dict]:
+    title = category_name if category_name.startswith("Category:") else f"Category:{category_name}"
+    data = _commons_query(fetcher, titles=title, redirects=1, prop="categoryinfo")
     pages = data.get("query", {}).get("pages", [])
     if not pages or pages[0].get("missing"):
-        return []
-    data = get(fetcher, COMMONS_HOST, action="query", generator="categorymembers",
-               gcmtitle=pages[0]["title"], gcmtype="file", gcmlimit=str(limit),
-               prop="imageinfo", iiprop="url|size|mime|extmetadata", iiurlwidth=str(thumb_width))
-    return [_image_summary(page) for page in data.get("query", {}).get("pages", [])
-            if "imageinfo" in page]
+        return
+    continuation = {}
+    while True:
+        data = _image_query(
+            fetcher, thumb_width, generator="categorymembers", gcmtitle=pages[0]["title"],
+            gcmtype="file", gcmlimit=COMMONS_IMAGE_BATCH, **continuation,
+        )
+        yield from _images(data)
+        if "continue" not in data:
+            return
+        continuation = data["continue"]
+
+
+def _images(result: dict) -> Iterator[dict]:
+    pages = result.get("query", {}).get("pages", [])
+    for page in sorted(pages, key=lambda page: page.get("index", 0)):
+        if page.get("imageinfo"):
+            yield _image_summary(page)
 
 
 def _image_summary(page: dict) -> dict:
@@ -191,6 +218,8 @@ def _image_summary(page: dict) -> dict:
 
     return {
         "title": page["title"],
+        "pageId": page["pageid"],
+        "sha1": info.get("sha1"),
         "url": info["url"],
         "thumbUrl": info.get("thumburl") or info["url"],
         "width": info["width"],

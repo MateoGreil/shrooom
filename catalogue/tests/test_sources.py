@@ -9,8 +9,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import sync_catalogue
 import toxicity
 import wikimedia
+from gallery import is_acceptable_photo
 from http_cache import FetchError
-from sync_catalogue import Candidate, add_synonyms, authorship, build_names, is_acceptable_photo
+from sync_catalogue import Candidate, add_synonyms, authorship, build_names
 
 
 def statement(value, rank="normal", **details):
@@ -235,8 +236,9 @@ class SheetPartsTest(unittest.TestCase):
         self.assertFalse(is_acceptable_photo({**photo, "author": ""}))
         self.assertTrue(is_acceptable_photo({**photo, "author": "", "license": "CC0"}))
         self.assertFalse(is_acceptable_photo({**photo, "license": "CC BY-NC 4.0"}))
-        self.assertFalse(is_acceptable_photo({**photo, "mime": "image/png"}))
-        self.assertFalse(is_acceptable_photo({**photo, "width": 300}))
+        self.assertTrue(is_acceptable_photo({**photo, "mime": "image/png"}))
+        self.assertFalse(is_acceptable_photo({**photo, "mime": "image/svg+xml"}))
+        self.assertFalse(is_acceptable_photo({**photo, "width": 180}))
         self.assertFalse(is_acceptable_photo({**photo, "width": 6000, "height": 400}))
         self.assertFalse(is_acceptable_photo(None))
 

@@ -149,6 +149,8 @@ class PhotoCredit {
     required this.license,
     required this.source,
     this.licenseUrl,
+    this.selectedBy,
+    this.modified = false,
   });
 
   final String file;
@@ -156,6 +158,8 @@ class PhotoCredit {
   final String author;
   final String license;
   final String? licenseUrl;
+  final String? selectedBy;
+  final bool modified;
 
   factory PhotoCredit.fromJson(Map<String, dynamic> json) => PhotoCredit(
     file: json['file'] as String,
@@ -163,6 +167,8 @@ class PhotoCredit {
     license: json['license'] as String,
     licenseUrl: json['licenseUrl'] as String?,
     source: json['source'] as String,
+    selectedBy: json['selectedBy'] as String?,
+    modified: json['modified'] as bool? ?? false,
   );
 }
 
@@ -188,7 +194,7 @@ class SpeciesSheet {
     this.scientificNameAuthorship,
     this.family,
     this.season,
-    this.photo,
+    this.photos = const [],
     this.frenchWikipedia,
   });
 
@@ -200,7 +206,7 @@ class SpeciesSheet {
   final SpeciesEdibility edibility;
   final List<CatalogEcology> ecology;
   final SeasonInfo? season;
-  final PhotoCredit? photo;
+  final List<PhotoCredit> photos;
   final TextSource? frenchWikipedia;
   final List<String> warnings;
   final Map<String, String> texts;
@@ -217,6 +223,8 @@ class SpeciesSheet {
     final sources = json['sources'] as Map<String, dynamic>? ?? {};
     final quality = json['quality'] as Map<String, dynamic>? ?? {};
     final texts = json['text'] as Map<String, dynamic>? ?? {};
+    final photos = json['photos'] as List<dynamic>?;
+    final legacyPhoto = json['photo'] as Map<String, dynamic>?;
     return SpeciesSheet(
       id: json['id'] as String,
       scientificName: json['scientificName'] as String,
@@ -233,9 +241,13 @@ class SpeciesSheet {
       season: json['season'] == null
           ? null
           : SeasonInfo.fromJson(json['season'] as Map<String, dynamic>),
-      photo: json['photo'] == null
-          ? null
-          : PhotoCredit.fromJson(json['photo'] as Map<String, dynamic>),
+      photos: List.unmodifiable([
+        if (photos != null)
+          for (final photo in photos)
+            PhotoCredit.fromJson(photo as Map<String, dynamic>)
+        else if (legacyPhoto != null)
+          PhotoCredit.fromJson(legacyPhoto),
+      ]),
       frenchWikipedia: sources['frenchWikipedia'] == null
           ? null
           : TextSource.fromJson(
@@ -248,6 +260,8 @@ class SpeciesSheet {
       texts: Map<String, String>.from(texts['fr'] as Map? ?? const {}),
     );
   }
+
+  PhotoCredit? get photo => photos.firstOrNull;
 
   String get displayName => name.displayName(scientificName);
 }

@@ -900,7 +900,7 @@ abstract class AppLocalizations {
   /// No description provided for @sheetSafetyWarning.
   ///
   /// In fr, this message translates to:
-  /// **'Ne décidez pas de consommer un champignon à partir de cette fiche ou de sa photo. En cas de doute, faites contrôler votre récolte par un spécialiste.'**
+  /// **'Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.'**
   String get sheetSafetyWarning;
 
   /// No description provided for @sheetSources.
@@ -939,11 +939,35 @@ abstract class AppLocalizations {
   /// **'Noms : TAXREF (MNHN, CC BY 4.0), Wikidata (CC0) et Wikipédia. Observations : GBIF.'**
   String get sheetSourceNames;
 
+  /// No description provided for @sheetPhotoCount.
+  ///
+  /// In fr, this message translates to:
+  /// **'Photo {current} sur {total}'**
+  String sheetPhotoCount(int current, int total);
+
+  /// No description provided for @sheetPhotoPrevious.
+  ///
+  /// In fr, this message translates to:
+  /// **'Photo précédente'**
+  String get sheetPhotoPrevious;
+
+  /// No description provided for @sheetPhotoNext.
+  ///
+  /// In fr, this message translates to:
+  /// **'Photo suivante'**
+  String get sheetPhotoNext;
+
+  /// No description provided for @sheetPhotoMissing.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucune photo disponible'**
+  String get sheetPhotoMissing;
+
   /// No description provided for @sheetPhotoCredit.
   ///
   /// In fr, this message translates to:
-  /// **'Photo : {author} · {license} · Wikimedia Commons (redimensionnée)'**
-  String sheetPhotoCredit(String author, String license);
+  /// **'Photo : {author} · {license} · Wikimedia Commons{modified, select, yes{ (redimensionnée)} other{}}'**
+  String sheetPhotoCredit(String author, String license, String modified);
 
   /// No description provided for @sheetLinkError.
   ///

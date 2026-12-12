@@ -2,7 +2,6 @@ from __future__ import annotations
 
 import hashlib
 import json
-import shutil
 from pathlib import Path
 
 from toxicity import ARS_URL, MNHN_URL
@@ -42,22 +41,22 @@ def index_entry(sheet: dict) -> dict:
     }
 
 
-def write_bundle(output_dir: Path, sheets: list[dict], photos: dict[str, bytes], generated_on: str) -> dict:
-    species_dir = output_dir / "species"
-    photos_dir = output_dir / "photos"
-    for directory in (species_dir, photos_dir):
-        if directory.exists():
-            shutil.rmtree(directory)
-        directory.mkdir(parents=True)
+def read_sheets(bundle_dir: Path) -> list[dict]:
+    index = json.loads((bundle_dir / "catalogue.json").read_text(encoding="utf-8"))
+    if index["schemaVersion"] != SCHEMA_VERSION:
+        raise ValueError("Unsupported catalogue schema")
+    return [json.loads((bundle_dir / entry["sheet"]).read_text(encoding="utf-8")) for entry in index["species"]]
 
+
+def write_bundle(staging: Path, sheets: list[dict], generated_on: str) -> dict:
+    species_dir = staging / "species"
+    species_dir.mkdir()
     digest = hashlib.sha256()
     entries = []
     for sheet in sheets:
         sheet_text = json.dumps(sheet, ensure_ascii=False, indent=1) + "\n"
         (species_dir / f"{sheet['id']}.json").write_text(sheet_text, encoding="utf-8")
         digest.update(sheet_text.encode("utf-8"))
-        if sheet["id"] in photos:
-            (photos_dir / f"{sheet['id']}.webp").write_bytes(photos[sheet["id"]])
         entries.append(index_entry(sheet))
 
     index = {
@@ -68,5 +67,20 @@ def write_bundle(output_dir: Path, sheets: list[dict], photos: dict[str, bytes],
         "sources": SOURCES,
         "species": entries,
     }
-    (output_dir / "catalogue.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (staging / "catalogue.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return index
+
+
+def replace_bundle(staging: Path, output_dir: Path) -> None:
+    previous = staging.parent / "previous"
+    if output_dir.exists():
+        unexpected = set(path.name for path in output_dir.iterdir()) - {"catalogue.json", "species", "photos"}
+        if unexpected:
+            raise ValueError(f"Refusing to replace non-catalogue files in {output_dir}")
+        output_dir.rename(previous)
+    try:
+        staging.rename(output_dir)
+    except OSError:
+        if previous.exists():
+            previous.rename(output_dir)
+        raise

@@ -471,7 +471,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get sheetSafetyWarning =>
-      'Ne décidez pas de consommer un champignon à partir de cette fiche ou de sa photo. En cas de doute, faites contrôler votre récolte par un spécialiste.';
+      'Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.';
 
   @override
   String get sheetSources => 'Sources et crédits';
@@ -496,8 +496,26 @@ class AppLocalizationsFr extends AppLocalizations {
       'Noms : TAXREF (MNHN, CC BY 4.0), Wikidata (CC0) et Wikipédia. Observations : GBIF.';
 
   @override
-  String sheetPhotoCredit(String author, String license) {
-    return 'Photo : $author · $license · Wikimedia Commons (redimensionnée)';
+  String sheetPhotoCount(int current, int total) {
+    return 'Photo $current sur $total';
+  }
+
+  @override
+  String get sheetPhotoPrevious => 'Photo précédente';
+
+  @override
+  String get sheetPhotoNext => 'Photo suivante';
+
+  @override
+  String get sheetPhotoMissing => 'Aucune photo disponible';
+
+  @override
+  String sheetPhotoCredit(String author, String license, String modified) {
+    String _temp0 = intl.Intl.selectLogic(modified, {
+      'yes': ' (redimensionnée)',
+      'other': '',
+    });
+    return 'Photo : $author · $license · Wikimedia Commons$_temp0';
   }
 
   @override

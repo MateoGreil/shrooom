@@ -17,8 +17,7 @@ class BundleTest(unittest.TestCase):
         self.assertEqual(len(self.entries), len(self.index["species"]))
         self.assertEqual({path.name for path in (ASSETS / "species").glob("*.json")},
                          {f"{species}.json" for species in self.entries})
-        photos = {entry["photo"] for entry in self.entries.values() if entry["photo"]}
-        self.assertEqual({path.relative_to(ASSETS).as_posix() for path in (ASSETS / "photos").glob("*.webp")}, photos)
+        photos = set()
         digest = hashlib.sha256()
         for entry in self.entries.values():
             with self.subTest(species=entry["id"]):
@@ -32,17 +31,24 @@ class BundleTest(unittest.TestCase):
                 self.assertEqual(sheet["text"].keys(), {"fr"})
                 self.assertEqual(sheet["sources"].keys(), {"frenchWikipedia"})
                 self.assertTrue(sheet["sources"]["frenchWikipedia"]["url"].startswith("https://fr.wikipedia.org/"))
-                if sheet["photo"]:
-                    self.assertTrue(sheet["photo"]["source"].startswith("https://commons.wikimedia.org/"))
-                    self.assertTrue(sheet["photo"]["author"])
-                    self.assertTrue(sheet["photo"]["license"])
-                    self.assertNotIn("English Wikipedia", sheet["photo"]["author"])
+                primary = sheet["photo"]
+                gallery = sheet.get("photos", [primary] if primary else [])
+                self.assertEqual(primary, gallery[0] if gallery else None)
+                self.assertEqual(entry["photo"], primary["file"] if primary else None)
+                self.assertEqual(len({photo["file"] for photo in gallery}), len(gallery))
+                for photo in gallery:
+                    photos.add(photo["file"])
+                    self.assertTrue(photo["source"].startswith("https://commons.wikimedia.org/"))
+                    self.assertTrue(photo["author"])
+                    self.assertTrue(photo["license"])
+                    self.assertNotIn("English Wikipedia", photo["author"])
                 for vote in sheet["edibility"]["votes"]:
                     if vote["source"] == "wikidata:P789":
                         self.assertIn(vote["rank"], {"normal", "preferred"})
                         self.assertTrue(vote["statement"].startswith(sheet["taxon"]["wikidataId"] + "$"))
                         self.assertTrue(vote["references"])
         self.assertEqual(digest.hexdigest()[:12], self.index["contentHash"])
+        self.assertEqual({path.relative_to(ASSETS).as_posix() for path in (ASSETS / "photos").glob("*.webp")}, photos)
 
     def test_lepiota_castanea_keeps_the_lethal_ars_warning(self):
         entry = self.entries["lepiota-castanea"]

@@ -145,6 +145,69 @@ void main() {
     });
   });
 
+  group('SpeciesSheet photos', () {
+    const base = {
+      'id': 'amanita-phalloides',
+      'scientificName': 'Amanita phalloides',
+      'edibility': {'value': 'deadly', 'conflict': false},
+    };
+    const cover = {
+      'file': 'photos/cover.webp',
+      'author': 'Archenzo',
+      'license': 'CC BY-SA 3.0',
+      'source': 'https://commons.wikimedia.org/wiki/File:Cover.jpg',
+    };
+    const detail = {
+      'file': 'photos/detail.webp',
+      'author': 'Jane Doe',
+      'license': 'CC BY 4.0',
+      'licenseUrl': 'https://creativecommons.org/licenses/by/4.0/',
+      'source': 'https://commons.wikimedia.org/wiki/File:Detail.jpg',
+      'selectedBy': 'commons:category',
+      'modified': true,
+    };
+
+    test('preserves gallery order and reads each photo’s credits', () {
+      final sheet = SpeciesSheet.fromJson({
+        ...base,
+        'photo': detail,
+        'photos': [cover, detail],
+      });
+
+      expect(sheet.photos.map((photo) => photo.file), [
+        'photos/cover.webp',
+        'photos/detail.webp',
+      ]);
+      expect(sheet.photo, same(sheet.photos.first));
+      final secondPhoto = sheet.photos.last;
+      expect(secondPhoto.author, detail['author']);
+      expect(secondPhoto.license, detail['license']);
+      expect(secondPhoto.licenseUrl, detail['licenseUrl']);
+      expect(secondPhoto.source, detail['source']);
+      expect(secondPhoto.selectedBy, detail['selectedBy']);
+      expect(secondPhoto.modified, isTrue);
+    });
+
+    test('falls back to a legacy single photo when the gallery is missing', () {
+      final sheet = SpeciesSheet.fromJson({...base, 'photo': cover});
+
+      expect(sheet.photos, hasLength(1));
+      expect(sheet.photo?.file, cover['file']);
+      expect(sheet.photo?.modified, isFalse);
+    });
+
+    test('supports missing and explicitly empty galleries', () {
+      expect(SpeciesSheet.fromJson(base).photos, isEmpty);
+      final sheet = SpeciesSheet.fromJson({
+        ...base,
+        'photo': cover,
+        'photos': [],
+      });
+      expect(sheet.photos, isEmpty);
+      expect(sheet.photo, isNull);
+    });
+  });
+
   group('bundled catalogue', () {
     const repository = AssetCatalogRepository();
 
@@ -167,7 +230,7 @@ void main() {
       expect(sheet.photo?.license, isNotEmpty);
     });
 
-    test('every index entry points to a loadable sheet and photo', () async {
+    test('every sheet and all its photos are bundled', () async {
       final index = await repository.loadIndex();
       final assets = (await AssetManifest.loadFromAssetBundle(rootBundle))
           .listAssets()
@@ -177,8 +240,12 @@ void main() {
         expect(sheet.id, entry.id);
         expect(sheet.edibility.value, entry.edibility);
         expect(sheet.photo?.file, entry.photo);
-        if (entry.photo != null) {
-          expect(assets, contains('assets/catalogue/${entry.photo}'));
+        for (final photo in sheet.photos) {
+          expect(
+            assets,
+            contains('${AssetCatalogRepository.assetRoot}/${photo.file}'),
+            reason: 'Missing photo asset for ${entry.id}',
+          );
         }
       }
     });

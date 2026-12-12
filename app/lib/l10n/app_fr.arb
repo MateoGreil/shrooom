@@ -232,18 +232,29 @@
   "sheetEdibility": "Comestibilité et toxicité",
   "sheetLookalikes": "Espèces de confusion",
   "sheetMyHarvests": "Mes récoltes de cette espèce",
-  "sheetSafetyWarning": "Ne décidez pas de consommer un champignon à partir de cette fiche ou de sa photo. En cas de doute, faites contrôler votre récolte par un spécialiste.",
+  "sheetSafetyWarning": "Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.",
   "sheetSources": "Sources et crédits",
   "sheetSourceTexts": "Textes adaptés de Wikipédia en français (CC BY-SA 4.0)",
   "sheetEdibilitySourceMnhn": "Risque d’intoxication : Muséum national d’Histoire naturelle",
   "sheetEdibilitySourceArs": "Risque d’intoxication : ARS Normandie",
   "sheetEdibilitySourceWikidata": "Comestibilité : références Wikidata",
   "sheetSourceNames": "Noms : TAXREF (MNHN, CC BY 4.0), Wikidata (CC0) et Wikipédia. Observations : GBIF.",
-  "sheetPhotoCredit": "Photo : {author} · {license} · Wikimedia Commons (redimensionnée)",
+  "sheetPhotoCount": "Photo {current} sur {total}",
+  "@sheetPhotoCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "total": {"type": "int"}
+    }
+  },
+  "sheetPhotoPrevious": "Photo précédente",
+  "sheetPhotoNext": "Photo suivante",
+  "sheetPhotoMissing": "Aucune photo disponible",
+  "sheetPhotoCredit": "Photo : {author} · {license} · Wikimedia Commons{modified, select, yes{ (redimensionnée)} other{}}",
   "@sheetPhotoCredit": {
     "placeholders": {
       "author": {"type": "String"},
-      "license": {"type": "String"}
+      "license": {"type": "String"},
+      "modified": {"type": "String"}
     }
   },
   "sheetLinkError": "Impossible d’ouvrir le lien.",

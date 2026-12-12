@@ -14,7 +14,7 @@ The sync discovers species from the French Wikipedia categories *Champignon come
 | Season | GBIF human observations by month, in Europe or worldwide when European coverage is too sparse | Aggregate counts only |
 | Scientific name, synonyms, family | Wikidata and GBIF | CC0, CC BY 4.0 |
 | French names | TAXREF (MNHN) first via GBIF, then other French-tagged GBIF or Wikidata metadata and the French Wikipedia title | CC BY 4.0, CC0, CC BY-SA 4.0 |
-| Photo | Wikimedia Commons: the Wikidata main image, otherwise the first suitable file in the species category | Per photo, with the author, licence and Commons file URI on each sheet |
+| Photos | Wikimedia Commons: Wikidata `P18` images first, then files directly in the species categories | Per photo, with the author, licence and Commons file URI on each sheet |
 
 ## Edibility rules
 
@@ -31,10 +31,10 @@ The sync discovers species from the French Wikipedia categories *Champignon come
 app/assets/catalogue/
 ├── catalogue.json     # index: licence notice, sources, one short entry per species
 ├── species/<id>.json  # one sheet per species
-└── photos/<id>.webp   # licensed photos, longest side at most 800 px
+└── photos/            # cover and gallery photos, WebP, longest side at most 640 px by default
 ```
 
-The index holds the fields needed for lists and search. `name` and `text` contain only the `fr` key. A missing French vernacular name is `null`; the app can display the scientific name. Aliases also include scientific synonyms. `text.fr` contains only roles found in the article, and the exact article revision is stored as `sources.frenchWikipedia`. `ecology` is an empty list. Photo attribution, season coverage, and quality warnings are kept separately.
+The index holds the fields needed for lists and search. `name` and `text` contain only the `fr` key. A missing French vernacular name is `null`; the app can display the scientific name. Aliases also include scientific synonyms. `text.fr` contains only roles found in the article, and the exact article revision is stored as `sources.frenchWikipedia`. `ecology` is an empty list. Each sheet stores its ordered credits in `photos` and keeps the first in `photo` for compatibility. The index points to the same cover. A gallery contains directly categorised JPEG, PNG, and WebP files with an eligible licence, sufficient dimensions, and usable attribution; duplicate files are skipped. The sync does not recurse into subcategories, which can contain look-alikes, illustrations, or other taxa.
 
 The species `id` is derived from the scientific name. If a species is renamed, add its old id to the app's migration rather than relying on ids never to change.
 
@@ -47,7 +47,7 @@ python3 -m pip install -r catalogue/requirements.txt
 python3 catalogue/tools/sync_catalogue.py
 ```
 
-An initial run can take several minutes. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists the selection counts, warnings, conflicts, and errors.
+A full gallery import has no photo cap and can take hours. Test the size on a separate output before replacing the app bundle. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists counts, warnings, conflicts, and files that could not be downloaded or decoded.
 
 | Option | Effect |
 |---|---|
@@ -57,8 +57,19 @@ An initial run can take several minutes. HTTP responses are cached in `catalogue
 | `--refresh` | Ignore the response cache |
 | `--ttl-days 3650` | Reuse an older local cache snapshot |
 | `--out DIR` | Write the bundle somewhere else |
+| `--from-bundle DIR` | Reuse the existing sheets and refresh only their photos |
+| `--photo-limit N` | Keep up to N photos per species for a deliberate size-limited preview; omitted means no cap |
+| `--photo-size PX` | Maximum side length of the exported images in pixels |
 
-Use `--dry-run` or `--out` with `--only` or `--limit` to inspect a sample without replacing the bundled assets.
+For a real sample of the uncapped gallery without replacing the app bundle:
+
+```bash
+python3 catalogue/tools/sync_catalogue.py \
+  --from-bundle app/assets/catalogue \
+  --only 'Boletus reticulatus' --out /tmp/shrooom-gallery-preview
+```
+
+`--only` and `--limit` require `--out` or `--dry-run`. `--dry-run` still downloads and encodes selected photos to measure their size.
 
 ## Adding or removing species
 

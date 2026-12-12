@@ -1,19 +1,19 @@
 from __future__ import annotations
 
 import argparse
-import io
 import json
 import re
 import sys
 import time
 from collections import Counter
+from collections.abc import Iterator
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
-
-from PIL import Image
+from tempfile import TemporaryDirectory
 
 import bundle
+import gallery
 import gbif
 import rules
 import toxicity
@@ -28,11 +28,6 @@ DEFAULT_CACHE = REPO_ROOT / "catalogue" / ".cache"
 INCLUDE_FILE = REPO_ROOT / "catalogue" / "species_include.txt"
 EXCLUDE_FILE = REPO_ROOT / "catalogue" / "species_exclude.txt"
 USER_AGENT = "ShrooomCatalogueSync/0.1 (https://git.greil.fr/mat/shrooom)"
-
-PHOTO_THUMB_WIDTH = 1200
-PHOTO_QUALITY = 75
-MIN_PHOTO_SIDE = 500
-MAX_PHOTO_RATIO = 3
 
 FRENCH_WIKIPEDIA = "fr.wikipedia"
 SCOPE_CATEGORIES = {
@@ -72,6 +67,7 @@ class Report:
     conflicts: list[dict] = field(default_factory=list)
     unmapped: Counter = field(default_factory=Counter)
     errors: list[str] = field(default_factory=list)
+    photo_errors: list[str] = field(default_factory=list)
 
 
 def read_names(path: Path) -> list[str]:
@@ -121,7 +117,7 @@ def select_species(fetcher: Fetcher, include_names: list[str], exclude_names: se
     return sorted(candidates, key=lambda candidate: candidate.scientific_name.casefold())
 
 
-def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_size: int) -> tuple[dict, bytes | None]:
+def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
     warnings: list[str] = []
     taxon = _guarded(warnings, "gbifMatchFailed", None, lambda: gbif.match_species(fetcher, candidate.scientific_name))
     if taxon is None:
@@ -146,8 +142,6 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_si
     accepted = _guarded(warnings, "gbifAcceptedNameFailed", None, lambda: _accepted_name(fetcher, taxon))
     aliases = add_synonyms(aliases, synonyms, accepted)
     season = _guarded(warnings, "gbifSeasonFailed", None, lambda: build_season(fetcher, taxon))
-    photo, photo_bytes = _guarded(warnings, "photoLookupFailed", (None, None),
-                                  lambda: build_photo(fetcher, candidate, warnings, photo_size))
 
     sheet = {
         "id": rules.slugify(candidate.scientific_name),
@@ -160,7 +154,6 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_si
         "ecology": [],
         "season": season,
         "text": text,
-        "photo": photo,
         "taxon": {
             "wikidataId": candidate.qid,
             "gbifTaxonKey": taxon["taxonKey"] if taxon else None,
@@ -173,11 +166,8 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, photo_si
         "quality": {"warnings": sorted(set(warnings))},
     }
     report.sheets[f"edibility:{edibility['value']}"] += 1
-    report.sheets["withPhoto"] += 1 if photo else 0
     report.sheets["withFrenchDescription"] += 1 if text["fr"].get("description") else 0
-    for warning in sorted(set(warnings)):
-        report.sheets[f"warning:{warning}"] += 1
-    return sheet, photo_bytes
+    return sheet
 
 
 def _guarded(warnings: list[str], failure: str, default, action):
@@ -315,56 +305,6 @@ def build_season(fetcher: Fetcher, taxon: dict | None) -> dict | None:
     return {"months": months, "region": region, "observations": {"total": total, "byMonth": counts}}
 
 
-def build_photo(fetcher: Fetcher, candidate: Candidate, warnings: list[str], photo_size: int) -> tuple[dict | None, bytes | None]:
-    sheet_id = rules.slugify(candidate.scientific_name)
-    for title in wikimedia.claim_texts(candidate.entity, wikimedia.IMAGE)[:1]:
-        info = wikimedia.image_info(fetcher, _file_title(title), PHOTO_THUMB_WIDTH)
-        if is_acceptable_photo(info):
-            return photo_credit(info, "wikidata:P18", sheet_id), photo_bytes(fetcher, info, photo_size)
-    for image in wikimedia.category_images(fetcher, candidate.scientific_name, PHOTO_THUMB_WIDTH):
-        if is_acceptable_photo(image):
-            return photo_credit(image, "commons:category", sheet_id), photo_bytes(fetcher, image, photo_size)
-    warnings.append("noPhoto")
-    return None, None
-
-
-def _file_title(title: str) -> str:
-    return title if title.lower().startswith("file:") else f"File:{title}"
-
-
-def is_acceptable_photo(info: dict | None) -> bool:
-    if not info or not rules.is_allowed_license(info["license"]):
-        return False
-    if re.match(r"cc[ -]by", info["license"], re.IGNORECASE):
-        author = info["author"].casefold()
-        if not author or author.startswith("contributeur anonyme") or author in {"own work", "moi-même", "travail personnel"}:
-            return False
-    if info["mime"] != "image/jpeg" or min(info["width"], info["height"]) < MIN_PHOTO_SIDE:
-        return False
-    return max(info["width"], info["height"]) / min(info["width"], info["height"]) <= MAX_PHOTO_RATIO
-
-
-def photo_credit(info: dict, selector: str, sheet_id: str) -> dict:
-    return {
-        "file": f"photos/{sheet_id}.webp",
-        "author": info["author"] or "Auteur inconnu",
-        "license": "Domaine public" if info["license"].lower() == "public domain" else info["license"],
-        "licenseUrl": re.sub(r"/deed\.[\w-]+$", "/deed.fr", info["licenseUrl"]) if info["licenseUrl"] else None,
-        "source": info["pageUrl"],
-        "selectedBy": selector,
-        "modified": True,
-    }
-
-
-def photo_bytes(fetcher: Fetcher, info: dict, photo_size: int) -> bytes:
-    image = Image.open(io.BytesIO(fetcher.get(info["thumbUrl"])))
-    image = image.convert("RGB")
-    image.thumbnail((photo_size, photo_size), Image.Resampling.LANCZOS)
-    output = io.BytesIO()
-    image.save(output, "WEBP", quality=PHOTO_QUALITY, method=6)
-    return output.getvalue()
-
-
 def wikipedia_source(page: dict | None) -> dict | None:
     if not page:
         return None
@@ -398,39 +338,54 @@ def print_report(report: Report, index: dict, photo_bytes_total: int, sheets_byt
         print(f"ERROR {error}")
 
 
-def run(args: argparse.Namespace) -> dict:
-    started = time.monotonic()
-    fetcher = Fetcher(str(args.cache / "http"), USER_AGENT, args.ttl_days * 86400, refresh=args.refresh)
-    report = Report()
+def targets(fetcher: Fetcher, args: argparse.Namespace, report: Report) -> Iterator[tuple[dict, dict]]:
+    if args.from_bundle:
+        sheets = bundle.read_sheets(args.from_bundle)
+        if args.only:
+            wanted = {name.strip().casefold() for name in args.only.split(",")}
+            sheets = [sheet for sheet in sheets if wanted.intersection({
+                sheet["scientificName"].casefold(),
+                (sheet["name"]["fr"] or "").casefold(),
+            })]
+        if args.limit:
+            sheets = sheets[: args.limit]
+        report.selection["selected"] = len(sheets)
+        entities = wikimedia.entities(fetcher, [sheet["taxon"]["wikidataId"] for sheet in sheets])
+        for sheet in sheets:
+            qid = sheet["taxon"]["wikidataId"]
+            if qid not in entities:
+                report.errors.append(f"Missing Wikidata item {qid} for {sheet['id']}")
+            else:
+                yield sheet, entities[qid]
+        return
     exclude = {name.casefold() for name in read_names(args.exclude)}
-    candidates = filter_candidates(select_species(fetcher, read_names(args.include), exclude, report.selection), args.only, args.limit)
-
-    sheets: list[dict] = []
-    photos: dict[str, bytes] = {}
-    sheet_ids: set[str] = set()
-    for position, candidate in enumerate(candidates, start=1):
-        print(f"[{position}/{len(candidates)}] {candidate.scientific_name}", file=sys.stderr)
+    selected = select_species(fetcher, read_names(args.include), exclude, report.selection)
+    for candidate in filter_candidates(selected, args.only, args.limit):
         try:
-            sheet, photo_bytes = build_sheet(fetcher, candidate, report, args.photo_size)
+            yield build_sheet(fetcher, candidate, report), candidate.entity
         except FetchError as error:
             report.errors.append(f"{candidate.scientific_name}: {error}")
-            print(f"  ERROR {candidate.scientific_name}: {error}", file=sys.stderr)
-            continue
-        if sheet["id"] in sheet_ids:
-            report.errors.append(f"{candidate.scientific_name}: duplicate id {sheet['id']}")
-            continue
-        sheet_ids.add(sheet["id"])
-        sheets.append(sheet)
-        if photo_bytes:
-            photos[sheet["id"]] = photo_bytes
 
-    generated_on = datetime.now(timezone.utc).date().isoformat()
-    if args.dry_run:
-        index = {"species": [bundle.index_entry(sheet) for sheet in sheets], "contentHash": "dry-run"}
-    else:
-        index = bundle.write_bundle(args.out, sheets, photos, generated_on)
-    photo_bytes_total = sum(len(data) for data in photos.values())
-    sheets_bytes_total = sum(len(json.dumps(sheet, ensure_ascii=False)) for sheet in sheets)
+
+def attach_gallery(sheet: dict, result: gallery.GalleryResult, report: Report) -> None:
+    credits = result.credits
+    sheet["photos"] = credits
+    sheet["photo"] = credits[0] if credits else None
+    warnings = set(sheet["quality"]["warnings"]) - {"noPhoto", "photoLookupFailed", "photoDownloadFailed"}
+    if not credits:
+        warnings.add("noPhoto")
+    if result.failures:
+        warnings.add("photoDownloadFailed")
+    sheet["quality"]["warnings"] = sorted(warnings)
+    report.sheets["photos"] += len(credits)
+    report.sheets["withPhoto"] += bool(credits)
+    report.sheets["withGallery"] += len(credits) > 1
+    report.photo_errors.extend(result.failures)
+    for warning in warnings:
+        report.sheets[f"warning:{warning}"] += 1
+
+
+def write_report(report: Report, args: argparse.Namespace, generated_on: str) -> None:
     report_path = args.cache / "report.json"
     report_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.write_text(json.dumps({
@@ -440,14 +395,58 @@ def run(args: argparse.Namespace) -> dict:
         "conflicts": report.conflicts,
         "unmapped": dict(report.unmapped),
         "errors": report.errors,
-    }, ensure_ascii=False, indent=1), encoding="utf-8")
-    print_report(report, index, photo_bytes_total, sheets_bytes_total, time.monotonic() - started)
-    return index
+        "photoErrors": report.photo_errors,
+    }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def run(args: argparse.Namespace) -> dict:
+    started = time.monotonic()
+    fetcher = Fetcher(str(args.cache / "http"), USER_AGENT, args.ttl_days * 86400, refresh=args.refresh)
+    report = Report()
+    sheets: list[dict] = []
+    sheet_ids: set[str] = set()
+    if not args.dry_run:
+        args.out.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(prefix=".catalogue-", dir=None if args.dry_run else args.out.parent) as temp:
+        staging = Path(temp) / "bundle"
+        (staging / "photos").mkdir(parents=True)
+        for sheet, entity in targets(fetcher, args, report):
+            sheet_id = sheet["id"]
+            name = sheet["scientificName"]
+            print(f"[{len(sheets) + 1}] {name}", file=sys.stderr)
+            if sheet_id in sheet_ids:
+                report.errors.append(f"{name}: duplicate id {sheet_id}")
+                continue
+            try:
+                result = gallery.download_gallery(fetcher, sheet_id, name, entity, staging, args.photo_size, args.photo_limit)
+            except FetchError as error:
+                report.errors.append(f"{name}: {error}")
+                continue
+            attach_gallery(sheet, result, report)
+            sheet_ids.add(sheet_id)
+            sheets.append(sheet)
+
+        generated_on = datetime.now(timezone.utc).date().isoformat()
+        write_report(report, args, generated_on)
+        photo_bytes_total = sum(path.stat().st_size for path in (staging / "photos").iterdir())
+        sheets_bytes_total = sum(len(json.dumps(sheet, ensure_ascii=False)) for sheet in sheets)
+        if args.dry_run or report.errors or not sheets:
+            index = {"species": [bundle.index_entry(sheet) for sheet in sheets], "contentHash": "not written"}
+        else:
+            index = bundle.write_bundle(staging, sheets, generated_on)
+            bundle.replace_bundle(staging, args.out)
+        print_report(report, index, photo_bytes_total, sheets_bytes_total, time.monotonic() - started)
+        if report.photo_errors:
+            print(f"{len(report.photo_errors)} files could not be downloaded or decoded: {args.cache / 'report.json'}")
+        if report.errors or not sheets:
+            raise SystemExit("No bundle replaced; check the sync report.")
+        return index
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build the Shrooom species catalogue from open sources.")
-    parser.add_argument("--out", type=Path, default=DEFAULT_OUTPUT)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--from-bundle", type=Path, help="refresh only photos using the species in an existing bundle")
     parser.add_argument("--cache", type=Path, default=DEFAULT_CACHE)
     parser.add_argument("--include", type=Path, default=INCLUDE_FILE)
     parser.add_argument("--exclude", type=Path, default=EXCLUDE_FILE)
@@ -456,8 +455,20 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--refresh", action="store_true", help="ignore the HTTP cache")
     parser.add_argument("--dry-run", action="store_true", help="fetch and report without writing the bundle")
     parser.add_argument("--ttl-days", type=int, default=7)
-    parser.add_argument("--photo-size", type=int, default=800)
-    return parser.parse_args(argv)
+    parser.add_argument("--photo-size", type=positive_integer, default=640)
+    parser.add_argument("--photo-limit", type=positive_integer, help="cap photos per species; omitted means all eligible photos")
+    args = parser.parse_args(argv)
+    if (args.only or args.limit) and not (args.out or args.dry_run):
+        parser.error("sample selection requires --out or --dry-run")
+    args.out = args.out or DEFAULT_OUTPUT
+    return args
+
+
+def positive_integer(value: str) -> int:
+    number = int(value)
+    if number < 1:
+        raise argparse.ArgumentTypeError("expected a positive integer")
+    return number
 
 
 if __name__ == "__main__":

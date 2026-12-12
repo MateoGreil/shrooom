@@ -130,7 +130,7 @@ class _SheetView extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 14),
-        _SheetPhoto(photo: sheet.photo),
+        _PhotoGallery(key: ObjectKey(sheet.photos), photos: sheet.photos),
         const SizedBox(height: 14),
         if (hasHarvests) ...[
           OutlinedButton(
@@ -178,41 +178,129 @@ Future<void> _openLink(BuildContext context, String url) async {
   );
 }
 
-class _SheetPhoto extends StatelessWidget {
-  const _SheetPhoto({this.photo});
+class _PhotoGallery extends StatefulWidget {
+  const _PhotoGallery({super.key, required this.photos});
 
-  final PhotoCredit? photo;
+  final List<PhotoCredit> photos;
+
+  @override
+  State<_PhotoGallery> createState() => _PhotoGalleryState();
+}
+
+class _PhotoGalleryState extends State<_PhotoGallery>
+    with AutomaticKeepAliveClientMixin<_PhotoGallery> {
+  final _controller = PageController(keepPage: false);
+  var _index = 0;
+
+  @override
+  bool get wantKeepAlive => true;
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  void _goTo(int index) {
+    _controller.animateToPage(
+      index,
+      duration: const Duration(milliseconds: 220),
+      curve: Curves.easeOutCubic,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
-    final photo = this.photo;
-    if (photo == null) {
-      return const _MissingPhoto();
-    }
+    super.build(context);
+    final photos = widget.photos;
+    if (photos.isEmpty) return const _MissingPhoto();
+
+    final l10n = AppLocalizations.of(context);
+    final current = photos[_index];
+    final hasMultiple = photos.length > 1;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       spacing: 6,
       children: [
         ClipRRect(
           borderRadius: BorderRadius.circular(AppRadius.lg),
-          child: Image.asset(
-            '${AssetCatalogRepository.assetRoot}/${photo.file}',
-            width: double.infinity,
-            height: 250,
-            fit: BoxFit.contain,
-            cacheWidth:
-                (MediaQuery.sizeOf(context).width *
-                        MediaQuery.devicePixelRatioOf(context))
-                    .round(),
-            errorBuilder: (_, _, _) => const _MissingPhoto(),
+          child: ColoredBox(
+            color: AppColors.surfaceAlt,
+            child: SizedBox(
+              width: double.infinity,
+              height: 250,
+              child: hasMultiple
+                  ? PageView.builder(
+                      controller: _controller,
+                      itemCount: photos.length,
+                      onPageChanged: (index) => setState(() => _index = index),
+                      itemBuilder: (_, index) =>
+                          _SheetPhoto(photo: photos[index]),
+                    )
+                  : _SheetPhoto(photo: current),
+            ),
           ),
         ),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          spacing: 8,
+          children: [
+            if (hasMultiple)
+              IconButton(
+                tooltip: l10n.sheetPhotoPrevious,
+                color: AppColors.forest,
+                onPressed: _index == 0 ? null : () => _goTo(_index - 1),
+                icon: const Icon(Icons.chevron_left),
+              ),
+            Flexible(
+              child: Semantics(
+                liveRegion: hasMultiple,
+                child: Text(
+                  l10n.sheetPhotoCount(_index + 1, photos.length),
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.bodySmall,
+                ),
+              ),
+            ),
+            if (hasMultiple)
+              IconButton(
+                tooltip: l10n.sheetPhotoNext,
+                color: AppColors.forest,
+                onPressed: _index == photos.length - 1
+                    ? null
+                    : () => _goTo(_index + 1),
+                icon: const Icon(Icons.chevron_right),
+              ),
+          ],
+        ),
         _LinkLine(
-          text: AppLocalizations.of(context)
-              .sheetPhotoCredit(photo.author, photo.license),
-          url: photo.source,
+          text: l10n.sheetPhotoCredit(
+            current.author,
+            current.license,
+            current.modified ? 'yes' : 'no',
+          ),
+          url: current.source,
         ),
       ],
+    );
+  }
+}
+
+class _SheetPhoto extends StatelessWidget {
+  const _SheetPhoto({required this.photo});
+
+  final PhotoCredit photo;
+
+  @override
+  Widget build(BuildContext context) {
+    return Image.asset(
+      '${AssetCatalogRepository.assetRoot}/${photo.file}',
+      fit: BoxFit.contain,
+      cacheWidth:
+          (MediaQuery.sizeOf(context).width *
+                  MediaQuery.devicePixelRatioOf(context))
+              .round(),
+      errorBuilder: (_, _, _) => const _MissingPhoto(),
     );
   }
 }
@@ -222,14 +310,17 @@ class _MissingPhoto extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      height: 180,
-      decoration: const BoxDecoration(
-        color: AppColors.surfaceAlt,
-        borderRadius: BorderRadius.all(Radius.circular(AppRadius.lg)),
-      ),
-      child: const Center(
-        child: ShroomIcon('mushroom-large', size: 48, color: AppColors.muted),
+    return Semantics(
+      label: AppLocalizations.of(context).sheetPhotoMissing,
+      child: Container(
+        height: 180,
+        decoration: const BoxDecoration(
+          color: AppColors.surfaceAlt,
+          borderRadius: BorderRadius.all(Radius.circular(AppRadius.lg)),
+        ),
+        child: const Center(
+          child: ShroomIcon('mushroom-large', size: 48, color: AppColors.muted),
+        ),
       ),
     );
   }
