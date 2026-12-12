@@ -316,6 +316,16 @@ class AppLocalizationsFr extends AppLocalizations {
       'Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.';
 
   @override
+  String get spotShapeReplaceTitle => 'Remplacer la forme ?';
+
+  @override
+  String get spotShapeReplaceConfirm =>
+      'Ce spot regroupe plusieurs parties. La nouvelle forme remplacera l’ensemble.';
+
+  @override
+  String get spotShapeReplaceAction => 'Remplacer';
+
+  @override
   String get spotShapeSaveError =>
       'Impossible d\'enregistrer le spot. Réessayez.';
 

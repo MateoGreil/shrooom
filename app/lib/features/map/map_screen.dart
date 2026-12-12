@@ -4,7 +4,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../../core/geometry/geometry_ops.dart';
-import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/catalog/catalog_favorites_repository.dart';
 
@@ -25,6 +24,52 @@ import 'map_filters.dart';
 import 'map_overlays.dart';
 import 'spot_screen.dart';
 import 'spot_palette.dart';
+
+class SpotSpeciesIndex {
+  const SpotSpeciesIndex({
+    required this.speciesBySpot,
+    required this.dominantBySpot,
+  });
+
+  final Map<String, Set<String>> speciesBySpot;
+  final Map<String, String> dominantBySpot;
+}
+
+final spotSpeciesIndexProvider = Provider<SpotSpeciesIndex>((ref) {
+  final finds = ref.watch(findsProvider).value ?? const <FindWithDetails>[];
+  final speciesBySpot = <String, Set<String>>{};
+  final counts = <String, Map<String, int>>{};
+  final best = <String, int>{};
+  final dominantBySpot = <String, String>{};
+  for (final item in finds) {
+    final spotId = item.find.spotId;
+    if (spotId == null) continue;
+    (speciesBySpot[spotId] ??= <String>{}).add(item.find.speciesId);
+    final spotCounts = counts[spotId] ??= <String, int>{};
+    final count = spotCounts[item.find.speciesId] =
+        (spotCounts[item.find.speciesId] ?? 0) + 1;
+    if (count > (best[spotId] ?? 0)) {
+      best[spotId] = count;
+      dominantBySpot[spotId] = item.find.speciesId;
+    }
+  }
+  return SpotSpeciesIndex(
+    speciesBySpot: speciesBySpot,
+    dominantBySpot: dominantBySpot,
+  );
+});
+
+bool _spotVisible(
+  SpotWithParts spot,
+  Set<String>? allowed,
+  Map<String, Set<String>> speciesBySpot,
+) => speciesAllowed(allowed, speciesBySpot[spot.spot.id] ?? const <String>{});
+
+bool _isolatedFindVisible(FindWithDetails item, Set<String>? allowed) =>
+    item.find.spotId == null &&
+    item.find.latitude != null &&
+    item.find.longitude != null &&
+    speciesAllowed(allowed, [item.find.speciesId]);
 
 class MapScreen extends ConsumerStatefulWidget {
   const MapScreen({super.key});
@@ -116,6 +161,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       spots: spots,
       finds: finds,
       allowed: _allowedSpecies(),
+      speciesBySpot: ref.read(spotSpeciesIndexProvider).speciesBySpot,
     );
     if (visiblePoints.isNotEmpty) {
       _didFitCamera = true;
@@ -161,15 +207,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final finds = ref.read(findsProvider).value;
     if (spots == null || finds == null) return;
     final allowed = _allowedSpecies();
-    final speciesBySpot = _speciesBySpot(finds);
+    final speciesBySpot = ref.read(spotSpeciesIndexProvider).speciesBySpot;
     final tapped = toGeoPoint(point);
     for (final spot in spots) {
-      if (!speciesAllowed(
-        allowed,
-        speciesBySpot[spot.spot.id] ?? const <String>{},
-      )) {
-        continue;
-      }
+      if (!_spotVisible(spot, allowed, speciesBySpot)) continue;
       if (spot.parts.any((part) => geometryContains(part.geometry, tapped))) {
         await _openSpot(spot.spot.id);
         return;
@@ -214,30 +255,6 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     );
   }
 
-  Map<String, Set<String>> _speciesBySpot(List<FindWithDetails> finds) {
-    final bySpot = <String, Set<String>>{};
-    for (final item in finds) {
-      final spotId = item.find.spotId;
-      if (spotId == null) continue;
-      (bySpot[spotId] ??= <String>{}).add(item.find.speciesId);
-    }
-    return bySpot;
-  }
-
-  Map<String, String> _dominantSpeciesBySpot(List<FindWithDetails> finds) {
-    final dominant = <String, String>{};
-    for (final spotId in _spotIds(finds)) {
-      final speciesId = SpotPalette.dominantSpeciesId(spotId, finds);
-      if (speciesId != null) dominant[spotId] = speciesId;
-    }
-    return dominant;
-  }
-
-  Set<String> _spotIds(List<FindWithDetails> finds) => {
-    for (final item in finds)
-      if (item.find.spotId != null) item.find.spotId!,
-  };
-
   List<SpotShape> _spotShapes({
     required List<SpotWithParts> spots,
     required Map<String, String> dominantBySpot,
@@ -249,14 +266,9 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final shapes = <SpotShape>[];
     for (final spot in spots) {
       final speciesId = dominantBySpot[spot.spot.id];
-      if (!speciesAllowed(
-        allowed,
-        speciesBySpot[spot.spot.id] ?? const <String>{},
-      )) {
-        continue;
-      }
-      final speciesEntry = SpotPalette.speciesById(species, speciesId);
-      final color = SpotPalette.colorFor(speciesId ?? '', species);
+      if (!_spotVisible(spot, allowed, speciesBySpot)) continue;
+      final speciesEntry = speciesById(species, speciesId);
+      final color = colorFor(speciesId, species);
       final label = spotLabel(l10n, spot, speciesEntry);
       final labelAnchor = boundingBoxCenter(
         spot.parts.map((part) => part.geometry).toList(),
@@ -283,10 +295,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   }) {
     return [
       for (final item in finds)
-        if (item.find.spotId == null &&
-            item.find.latitude != null &&
-            item.find.longitude != null &&
-            speciesAllowed(allowed, [item.find.speciesId]))
+        if (_isolatedFindVisible(item, allowed))
           Marker(
             point: LatLng(item.find.latitude!, item.find.longitude!),
             width: 32,
@@ -304,35 +313,19 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     required List<SpotWithParts> spots,
     required List<FindWithDetails> finds,
     required Set<String>? allowed,
+    required Map<String, Set<String>> speciesBySpot,
   }) {
-    final speciesBySpot = _speciesBySpot(finds);
     final points = <LatLng>[];
     for (final spot in spots) {
-      if (!speciesAllowed(
-        allowed,
-        speciesBySpot[spot.spot.id] ?? const <String>{},
-      )) {
-        continue;
-      }
+      if (!_spotVisible(spot, allowed, speciesBySpot)) continue;
       for (final part in spot.parts) {
-        switch (part.geometry) {
-          case SpotPoint(:final center):
-            points.add(LatLng(center.latitude, center.longitude));
-          case SpotCircle(:final center):
-            points.add(LatLng(center.latitude, center.longitude));
-          case SpotArea(points: final vertices):
-            points.addAll([
-              for (final vertex in vertices)
-                LatLng(vertex.latitude, vertex.longitude),
-            ]);
-        }
+        points.addAll([
+          for (final point in geometryOutline(part.geometry)) toLatLng(point),
+        ]);
       }
     }
     for (final item in finds) {
-      if (item.find.spotId == null &&
-          item.find.latitude != null &&
-          item.find.longitude != null &&
-          speciesAllowed(allowed, [item.find.speciesId])) {
+      if (_isolatedFindVisible(item, allowed)) {
         points.add(LatLng(item.find.latitude!, item.find.longitude!));
       }
     }
@@ -384,9 +377,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       favoriteIds: favoriteIds,
       month: month,
     );
-    final dominantBySpot = _dominantSpeciesBySpot(finds);
-    final speciesBySpot = _speciesBySpot(finds);
-    final filterSpecies = SpotPalette.speciesById(species, filters.speciesId);
+    final spotIndex = ref.watch(spotSpeciesIndexProvider);
+    final dominantBySpot = spotIndex.dominantBySpot;
+    final speciesBySpot = spotIndex.speciesBySpot;
+    final filterSpecies = speciesById(species, filters.speciesId);
     final l10n = AppLocalizations.of(context);
     final controller = ref.read(mapFiltersProvider.notifier);
     final activeFilters = <MapFilterChipData>[
@@ -581,7 +575,7 @@ class _MapFilterSheet extends ConsumerWidget {
             if (locatedSpecies.contains(entry.id))
               _SpeciesSheetOption(
                 label: entry.name,
-                color: SpotPalette.colorFor(entry.id, species),
+                color: colorFor(entry.id, species),
                 selected: entry.id == filters.speciesId,
                 onTap: () {
                   Navigator.pop(context);

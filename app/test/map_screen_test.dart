@@ -275,18 +275,18 @@ void main() {
     const girolle = SpeciesEntry(id: 'g', name: 'Girolle', nameKey: 'girolle');
     const ordered = [amanite, cepe, girolle];
 
-    expect(SpotPalette.colorFor(amanite.id, ordered), AppColors.forest);
-    expect(SpotPalette.colorFor(cepe.id, ordered), AppColors.ocre);
-    expect(SpotPalette.colorFor(girolle.id, ordered), AppColors.terra);
-    expect(SpotPalette.colorFor('unknown', ordered), AppColors.muted);
+    expect(colorFor(amanite.id, ordered), AppColors.forest);
+    expect(colorFor(cepe.id, ordered), AppColors.ocre);
+    expect(colorFor(girolle.id, ordered), AppColors.terra);
+    expect(colorFor('unknown', ordered), AppColors.muted);
 
     final longOrder = List.generate(
       12,
       (i) => SpeciesEntry(id: 's$i', name: 'Espèce $i', nameKey: 'espèce $i'),
     );
-    expect(SpotPalette.colorFor('s0', longOrder), AppColors.forest);
+    expect(colorFor('s0', longOrder), AppColors.forest);
     expect(
-      SpotPalette.colorFor('s10', longOrder),
+      colorFor('s10', longOrder),
       AppColors.forest,
       reason: 'la palette boucle via modulo',
     );
@@ -806,8 +806,22 @@ void main() {
       );
       expect(
         find.text('Modifier le spot'),
+        findsOneWidget,
+        reason: 'la feuille de modification attend la validation globale',
+      );
+      expect(
+        find.text('Repère'),
+        findsOneWidget,
+        reason: 'la nouvelle forme est visible dans la feuille',
+      );
+      final unchanged = (await SpotRepository(env.db).watchAll().first).single;
+      expect(unchanged.parts.single.geometry, isA<SpotCircle>());
+      await tester.tap(find.widgetWithText(PrimaryButton, 'Enregistrer'));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Modifier le spot'),
         findsNothing,
-        reason: 'la feuille de modification se referme avec lui',
+        reason: 'la feuille de modification se referme après l\'enregistrement',
       );
       expect(find.byType(SpotScreen), findsOneWidget);
       final spot = (await SpotRepository(env.db).watchAll().first).single;

@@ -137,10 +137,7 @@ class SpotRepository {
   Future<SpotWithParts> upsert(SpotGeometry geometry, {String? name}) {
     return _db.transaction(() async {
       final all = await _loadAll();
-      final overlapping = all.where(
-        (s) =>
-            s.parts.any((part) => geometriesOverlap(part.geometry, geometry)),
-      );
+      final overlapping = _overlappingSpots(all, geometry);
 
       String targetId;
       if (overlapping.isEmpty) {
@@ -175,18 +172,26 @@ class SpotRepository {
         await upsert(geometry);
         return;
       }
-      final overlapping = all.where((s) {
-        if (s.spot.id == spotId) return false;
-        return s.parts.any(
-          (part) => geometriesOverlap(part.geometry, geometry),
-        );
-      });
+      final overlapping = _overlappingSpots(all, geometry, excludingId: spotId);
       await (_db.delete(
         _db.spotPartsTable,
       )..where((t) => t.spotId.equals(spotId))).go();
       await _insertPart(spotId: spotId, geometry: geometry);
       await _absorbInto(current, overlapping);
       await _simplify(spotId);
+    });
+  }
+
+  Iterable<SpotWithParts> _overlappingSpots(
+    List<SpotWithParts> all,
+    SpotGeometry geometry, {
+    String? excludingId,
+  }) {
+    return all.where((spot) {
+      if (spot.spot.id == excludingId) return false;
+      return spot.parts.any(
+        (part) => geometriesOverlap(part.geometry, geometry),
+      );
     });
   }
 

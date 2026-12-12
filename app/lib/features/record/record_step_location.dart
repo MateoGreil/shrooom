@@ -29,7 +29,6 @@ const double _locatedZoom = 16;
 const double _defaultZoom = 13;
 const double _precisionCircleSize = 92;
 const double _handleHitRadius = 28;
-const double _metersPerDegreeLatitude = 111320;
 
 class RecordStepLocation extends ConsumerStatefulWidget {
   const RecordStepLocation({
@@ -126,7 +125,9 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     }
     _mapController.fitCamera(
       CameraFit.coordinates(
-        coordinates: _outlineOf(geometry),
+        coordinates: [
+          for (final point in geometryOutline(geometry)) toLatLng(point),
+        ],
         padding: const EdgeInsets.all(60),
         maxZoom: _locatedZoom,
       ),
@@ -412,43 +413,13 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     );
   }
 
-  double _metersPerDegreeLongitude(double latitude) =>
-      _metersPerDegreeLatitude * math.cos(latitude * math.pi / 180);
-
   LatLng _radiusHandlePoint(LatLng center, double radiusMeters) {
     return LatLng(
       center.latitude,
       center.longitude +
-          radiusMeters / _metersPerDegreeLongitude(center.latitude),
+          radiusMeters / metersPerDegreeLongitude(center.latitude),
     );
   }
-
-  List<LatLng> _outlineOf(SpotGeometry geometry) => switch (geometry) {
-    SpotPoint(:final center) => [LatLng(center.latitude, center.longitude)],
-    SpotCircle(:final center, :final radiusMeters) => [
-      LatLng(
-        center.latitude + radiusMeters / _metersPerDegreeLatitude,
-        center.longitude,
-      ),
-      LatLng(
-        center.latitude - radiusMeters / _metersPerDegreeLatitude,
-        center.longitude,
-      ),
-      LatLng(
-        center.latitude,
-        center.longitude +
-            radiusMeters / _metersPerDegreeLongitude(center.latitude),
-      ),
-      LatLng(
-        center.latitude,
-        center.longitude -
-            radiusMeters / _metersPerDegreeLongitude(center.latitude),
-      ),
-    ],
-    SpotArea(:final points) => [
-      for (final p in points) LatLng(p.latitude, p.longitude),
-    ],
-  };
 
   List<SpotShape> _spotShapes(RecordDraft draft) {
     final pin = draft.pin;

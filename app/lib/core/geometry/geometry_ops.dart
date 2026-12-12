@@ -218,7 +218,35 @@ GeoPoint? geometryCenter(SpotGeometry? geometry) {
   };
 }
 
-const _metersPerDegreeLatitude = 111320;
+const metersPerDegreeLatitude = 111320;
+
+double metersPerDegreeLongitude(double latitude) =>
+    metersPerDegreeLatitude * math.cos(latitude * math.pi / 180);
+
+List<GeoPoint> geometryOutline(SpotGeometry geometry) => switch (geometry) {
+  SpotPoint(:final center) => [center],
+  SpotCircle(:final center, :final radiusMeters) => [
+    GeoPoint(
+      center.latitude + radiusMeters / metersPerDegreeLatitude,
+      center.longitude,
+    ),
+    GeoPoint(
+      center.latitude - radiusMeters / metersPerDegreeLatitude,
+      center.longitude,
+    ),
+    GeoPoint(
+      center.latitude,
+      center.longitude +
+          radiusMeters / metersPerDegreeLongitude(center.latitude),
+    ),
+    GeoPoint(
+      center.latitude,
+      center.longitude -
+          radiusMeters / metersPerDegreeLongitude(center.latitude),
+    ),
+  ],
+  SpotArea(:final points) => points,
+};
 
 GeoPoint boundingBoxCenter(List<SpotGeometry> geometries) {
   var minLat = double.infinity;
@@ -226,24 +254,16 @@ GeoPoint boundingBoxCenter(List<SpotGeometry> geometries) {
   var minLng = double.infinity;
   var maxLng = double.negativeInfinity;
   void extend(double lat, double lng, double radiusMeters) {
-    minLat = math.min(minLat, lat - radiusMeters / _metersPerDegreeLatitude);
-    maxLat = math.max(maxLat, lat + radiusMeters / _metersPerDegreeLatitude);
-    final metersPerDegreeLongitude =
-        _metersPerDegreeLatitude * math.cos(lat * math.pi / 180);
-    minLng = math.min(minLng, lng - radiusMeters / metersPerDegreeLongitude);
-    maxLng = math.max(maxLng, lng + radiusMeters / metersPerDegreeLongitude);
+    minLat = math.min(minLat, lat - radiusMeters / metersPerDegreeLatitude);
+    maxLat = math.max(maxLat, lat + radiusMeters / metersPerDegreeLatitude);
+    final longitudeSpan = radiusMeters / metersPerDegreeLongitude(lat);
+    minLng = math.min(minLng, lng - longitudeSpan);
+    maxLng = math.max(maxLng, lng + longitudeSpan);
   }
 
   for (final geometry in geometries) {
-    switch (geometry) {
-      case SpotPoint(:final center):
-        extend(center.latitude, center.longitude, 0);
-      case SpotCircle(:final center, :final radiusMeters):
-        extend(center.latitude, center.longitude, radiusMeters);
-      case SpotArea(:final points):
-        for (final vertex in points) {
-          extend(vertex.latitude, vertex.longitude, 0);
-        }
+    for (final point in geometryOutline(geometry)) {
+      extend(point.latitude, point.longitude, 0);
     }
   }
   return GeoPoint((minLat + maxLat) / 2, (minLng + maxLng) / 2);

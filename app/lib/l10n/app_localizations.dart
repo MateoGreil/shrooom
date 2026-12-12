@@ -633,6 +633,24 @@ abstract class AppLocalizations {
   /// **'Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.'**
   String get spotShapeSubtitle;
 
+  /// Titre de la confirmation avant de redessiner un spot composé de plusieurs parties.
+  ///
+  /// In fr, this message translates to:
+  /// **'Remplacer la forme ?'**
+  String get spotShapeReplaceTitle;
+
+  /// Corps de la confirmation avant de redessiner un spot composé de plusieurs parties.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce spot regroupe plusieurs parties. La nouvelle forme remplacera l’ensemble.'**
+  String get spotShapeReplaceConfirm;
+
+  /// Action de confirmation du remplacement de la forme d’un spot multi-parties.
+  ///
+  /// In fr, this message translates to:
+  /// **'Remplacer'**
+  String get spotShapeReplaceAction;
+
   /// Spot shape editor, when saving fails
   ///
   /// In fr, this message translates to:

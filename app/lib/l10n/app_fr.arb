@@ -134,6 +134,18 @@
     "description": "Spot page: shape row of the edit sheet, then title of the shape editor"
   },
   "spotShapeSubtitle": "Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.",
+  "spotShapeReplaceTitle": "Remplacer la forme ?",
+  "@spotShapeReplaceTitle": {
+    "description": "Titre de la confirmation avant de redessiner un spot composé de plusieurs parties."
+  },
+  "spotShapeReplaceConfirm": "Ce spot regroupe plusieurs parties. La nouvelle forme remplacera l’ensemble.",
+  "@spotShapeReplaceConfirm": {
+    "description": "Corps de la confirmation avant de redessiner un spot composé de plusieurs parties."
+  },
+  "spotShapeReplaceAction": "Remplacer",
+  "@spotShapeReplaceAction": {
+    "description": "Action de confirmation du remplacement de la forme d’un spot multi-parties."
+  },
   "@spotShapeSubtitle": {
     "description": "Spot shape editor"
   },

@@ -100,7 +100,12 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
             ),
             const SizedBox(height: 15),
             Text(
-              _labelForSpot(spot, finds, species, l10n).$1,
+              spotAppearance(
+                l10n: l10n,
+                spot: spot,
+                finds: finds,
+                species: species,
+              ).label,
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 15),
@@ -138,7 +143,12 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
                 if (i > 0) const SizedBox(height: 10),
                 _NearbySpotRow(
                   nearby: nearby[i],
-                  label: _labelForSpot(nearby[i].$1, finds, species, l10n),
+                  label: spotAppearance(
+                    l10n: l10n,
+                    spot: nearby[i].$1,
+                    finds: finds,
+                    species: species,
+                  ),
                   onTap: () => Navigator.of(context).push(
                     MaterialPageRoute<void>(
                       builder: (_) => SpotScreen(spotId: nearby[i].$1.spot.id),
@@ -192,23 +202,6 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     return boundingBoxCenter(spot.parts.map((part) => part.geometry).toList());
   }
 
-  (String, Color) _labelForSpot(
-    SpotWithParts spot,
-    List<FindWithDetails> finds,
-    List<SpeciesEntry> species,
-    AppLocalizations l10n,
-  ) {
-    final dominantId = SpotPalette.dominantSpeciesId(spot.spot.id, finds);
-    return (
-      spotLabel(
-        l10n,
-        spot,
-        SpotPalette.speciesById(species, dominantId),
-      ),
-      SpotPalette.colorFor(dominantId ?? '', species),
-    );
-  }
-
   Future<void> _openEditSheet(
     BuildContext context,
     WidgetRef ref,
@@ -230,13 +223,20 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     if (name != null && name != spot.spot.name) {
       await ref.read(spotRepositoryProvider).rename(spot.spot.id, name);
     }
+    final geometry = edit.geometry;
+    if (geometry != null) {
+      await ref
+          .read(spotRepositoryProvider)
+          .replaceGeometry(spot.spot.id, geometry);
+    }
   }
 }
 
 class SpotEdit {
-  const SpotEdit({this.name, this.deleted = false});
+  const SpotEdit({this.name, this.geometry, this.deleted = false});
 
   final String? name;
+  final SpotGeometry? geometry;
   final bool deleted;
 }
 
@@ -253,6 +253,7 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
   late final _nameController = TextEditingController(
     text: widget.spot.spot.name ?? '',
   );
+  SpotGeometry? _pendingGeometry;
 
   @override
   void dispose() {
@@ -291,17 +292,48 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
       : _nameController.text;
 
   void _save() {
-    Navigator.pop(context, SpotEdit(name: _pendingName));
+    Navigator.pop(
+      context,
+      SpotEdit(name: _pendingName, geometry: _pendingGeometry),
+    );
+  }
+
+  Future<bool> _confirmReplaceAllParts() async {
+    if (widget.spot.parts.length <= 1) return true;
+    final l10n = AppLocalizations.of(context);
+    return await showDialog<bool>(
+          context: context,
+          builder: (dialogContext) => AlertDialog(
+            title: Text(l10n.spotShapeReplaceTitle),
+            content: Text(l10n.spotShapeReplaceConfirm),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(dialogContext, false),
+                child: Text(l10n.actionCancel),
+              ),
+              TextButton(
+                style: TextButton.styleFrom(
+                  foregroundColor: AppColors.terraInk,
+                ),
+                onPressed: () => Navigator.pop(dialogContext, true),
+                child: Text(l10n.spotShapeReplaceAction),
+              ),
+            ],
+          ),
+        ) ==
+        true;
   }
 
   Future<void> _editShape() async {
-    final saved = await Navigator.of(context).push<bool>(
-      MaterialPageRoute<bool>(
+    if (!await _confirmReplaceAllParts()) return;
+    if (!mounted) return;
+    final geometry = await Navigator.of(context).push<SpotGeometry>(
+      MaterialPageRoute<SpotGeometry>(
         builder: (_) => SpotShapeScreen(spot: widget.spot),
       ),
     );
-    if (saved != true || !mounted) return;
-    Navigator.pop(context, SpotEdit(name: _pendingName));
+    if (geometry == null || !mounted) return;
+    setState(() => _pendingGeometry = geometry);
   }
 
   @override
@@ -329,7 +361,10 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
             const SizedBox(height: 10),
             _SheetLabel(l10n.spotShapeLabel),
             _ShapeField(
-              value: _shapeKindLabel(l10n, widget.spot.parts.first.geometry),
+              value: _shapeKindLabel(
+                l10n,
+                _pendingGeometry ?? widget.spot.parts.first.geometry,
+              ),
               onTap: _editShape,
             ),
             const SizedBox(height: 14),
@@ -368,14 +403,14 @@ class SpotShapeScreen extends ConsumerStatefulWidget {
 }
 
 class _SpotShapeScreenState extends ConsumerState<SpotShapeScreen> {
+  SpotGeometry? _savedGeometry;
+
   Future<void> _confirm(bool _) async {
     final geometry = ref.read(recordControllerProvider).locationGeometry;
     if (geometry == null) {
       throw StateError('Cannot save a spot without a shape');
     }
-    await ref
-        .read(spotRepositoryProvider)
-        .replaceGeometry(widget.spot.spot.id, geometry);
+    _savedGeometry = geometry;
   }
 
   @override
@@ -387,7 +422,7 @@ class _SpotShapeScreenState extends ConsumerState<SpotShapeScreen> {
         bottom: false,
         child: RecordStepLocation(
           onCancel: () => Navigator.of(context).maybePop(),
-          onSaved: () => Navigator.of(context).pop(true),
+          onSaved: () => Navigator.of(context).pop(_savedGeometry),
           onConfirm: _confirm,
           saveLabel: l10n.actionSave,
           saveErrorLabel: l10n.spotShapeSaveError,
@@ -484,7 +519,7 @@ class _NearbySpotRow extends StatelessWidget {
   });
 
   final (SpotWithParts, double) nearby;
-  final (String, Color) label;
+  final SpotAppearance label;
   final VoidCallback onTap;
 
   @override
@@ -493,9 +528,9 @@ class _NearbySpotRow extends StatelessWidget {
       leading: Container(
         width: 14,
         height: 14,
-        decoration: BoxDecoration(color: label.$2, shape: BoxShape.circle),
+        decoration: BoxDecoration(color: label.color, shape: BoxShape.circle),
       ),
-      speciesName: label.$1,
+      speciesName: label.label,
       trailing: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
