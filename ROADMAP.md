@@ -45,7 +45,7 @@ The flow for recording a mushroom you have just found, in this order:
 
 ### ✅ Journal — « Mes champignons »
 
-- **« Espèces »**: offline catalogue, with search and filters. Species can be marked as favorites and found again with the **« Favoris »** filter, including when entering a harvest. Each sheet shows the available information (photos, description, habitat, season, edibility) and its sources. Wikipedia excerpts keep their editorial formatting and their links; linked pages open in the browser.
+- **« Espèces »**: offline catalogue, with search and filters. Species can be marked as favorites and found again with the **« Favoris »** filter, including when entering a harvest; the page opens with « Favoris » checked. Each sheet shows the available information (photos, description, habitat, season, edibility) and its sources. Wikipedia excerpts keep their editorial formatting and their links; linked pages open in the browser.
 - **« Récoltes »**: personal finds by date, with counters and the « Peut-être ? » mention on uncertain identifications.
 - From a sheet, access to your harvests of that species and to the map filtered on the species.
 - The picker deliberately limits itself to the species of the catalogue, with no free creation and no generic entry. The catalogue is not exhaustive.

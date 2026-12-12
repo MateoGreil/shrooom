@@ -141,6 +141,7 @@ void main() {
     SpeciesSheet? sheet,
     Future<List<CatalogSpecies>> Function()? loadIndex,
     Stream<Set<String>>? favorites,
+    bool showAll = true,
   }) async {
     await tester.pumpWidget(
       ProviderScope(
@@ -164,6 +165,10 @@ void main() {
     );
     await tester.tap(find.text('Champignons'));
     await tester.pumpAndSettle();
+    if (showAll) {
+      await tester.tap(find.widgetWithText(FilterChip, 'Favoris'));
+      await tester.pumpAndSettle();
+    }
   }
 
   Future<void> close(WidgetTester tester) async {
@@ -193,6 +198,33 @@ void main() {
       expect(find.text('Amanite phalloïde'), findsOneWidget);
       expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
       expect(find.text('Nom libre'), findsNothing);
+
+      await close(tester);
+    },
+  );
+
+  testWidgets(
+    'Espèces opens with the Favoris filter checked, even after leaving the tab',
+    (tester) async {
+      await openCatalogue(tester, showAll: false);
+      final favorites = find.widgetWithText(FilterChip, 'Favoris');
+
+      expect(tester.widget<FilterChip>(favorites).selected, isTrue);
+      expect(find.text('Amanite phalloïde'), findsNothing);
+      expect(find.textContaining('Aucun favori'), findsOneWidget);
+
+      await tester.tap(favorites);
+      await tester.pumpAndSettle();
+      expect(tester.widget<FilterChip>(favorites).selected, isFalse);
+      expect(find.text('Amanite phalloïde'), findsOneWidget);
+      expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
+
+      await tester.tap(find.text('Accueil'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Champignons'));
+      await tester.pumpAndSettle();
+      expect(tester.widget<FilterChip>(favorites).selected, isTrue);
+      expect(find.textContaining('Aucun favori'), findsOneWidget);
 
       await close(tester);
     },
@@ -374,11 +406,9 @@ void main() {
   testWidgets(
     'stars in the list combine with the favorites filter and search',
     (tester) async {
-      await openCatalogue(tester);
+      await openCatalogue(tester, showAll: false);
       final favorites = find.widgetWithText(FilterChip, 'Favoris');
 
-      await tester.tap(favorites);
-      await tester.pumpAndSettle();
       expect(find.textContaining('Aucun favori'), findsOneWidget);
 
       await tester.tap(favorites);

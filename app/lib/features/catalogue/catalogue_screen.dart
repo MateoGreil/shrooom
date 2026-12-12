@@ -116,8 +116,8 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
     final index = ref.watch(catalogIndexProvider);
     final month = ref.watch(currentMonthProvider);
     final query = ref.watch(catalogueFiltersProvider);
-    final favorites = ref.watch(catalogFavoriteIdsProvider).value;
-    final favoriteIds = favorites ?? const <String>{};
+    final favoritesAsync = ref.watch(catalogFavoriteIdsProvider);
+    final favoriteIds = favoritesAsync.value ?? const <String>{};
     final filters = ref.read(catalogueFiltersProvider.notifier);
     return Column(
       children: [
@@ -130,7 +130,9 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
           query: query,
           onEdibility: filters.selectEdibility,
           onInSeason: filters.toggleInSeason,
-          onFavorites: favorites == null ? null : filters.selectFavoritesOnly,
+          onFavorites: favoritesAsync.isLoading
+              ? null
+              : filters.selectFavoritesOnly,
         ),
         Expanded(
           child: switch (index) {

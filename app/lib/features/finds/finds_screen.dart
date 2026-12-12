@@ -58,6 +58,11 @@ class FindsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
+    ref.listen(tabIndexProvider, (previous, next) {
+      if (previous != 1 && next == 1) {
+        ref.read(catalogueFiltersProvider.notifier).selectFavoritesOnly(true);
+      }
+    });
     final finds =
         ref.watch(allFindsProvider).value ?? const <FindWithDetails>[];
     final mode = ref.watch(findsListModeProvider);
