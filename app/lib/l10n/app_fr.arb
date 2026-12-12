@@ -61,7 +61,7 @@
   "semanticsUndoPoint": "Retirer le dernier point",
   "semanticsQuantityDecrease": "Un de moins",
   "semanticsQuantityIncrease": "Un de plus",
-  "mapSearchHint": "Rechercher un lieu, une espèce…",
+  "mapSearchHint": "Rechercher une espèce…",
   "mapFilterSpots": "Filtrer les spots",
   "mapRemoveFilter": "Retirer le filtre",
   "mapFilterBySpecies": "Filtrer par espèce",
@@ -205,5 +205,13 @@
   "mapLocationUnavailable": "Votre position n'est pas encore disponible. Vérifiez que la localisation est activée pour Shrooom.",
   "@mapLocationUnavailable": {
     "description": "Shown when recenter has no position"
+  },
+  "photoPickError": "La photo n'a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l'appareil photo et à la photothèque.",
+  "@photoPickError": {
+    "description": "Shown when picking or taking a photo fails"
+  },
+  "mapSearchNoResult": "Aucune espèce correspondante",
+  "@mapSearchNoResult": {
+    "description": "Map species search"
   }
 }

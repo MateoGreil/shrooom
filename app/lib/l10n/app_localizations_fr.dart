@@ -228,7 +228,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get semanticsQuantityIncrease => 'Un de plus';
 
   @override
-  String get mapSearchHint => 'Rechercher un lieu, une espèce…';
+  String get mapSearchHint => 'Rechercher une espèce…';
 
   @override
   String get mapFilterSpots => 'Filtrer les spots';
@@ -388,4 +388,11 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get mapLocationUnavailable =>
       'Votre position n\'est pas encore disponible. Vérifiez que la localisation est activée pour Shrooom.';
+
+  @override
+  String get photoPickError =>
+      'La photo n\'a pas pu être utilisée. Vérifiez que Shrooom peut accéder à l\'appareil photo et à la photothèque.';
+
+  @override
+  String get mapSearchNoResult => 'Aucune espèce correspondante';
 }

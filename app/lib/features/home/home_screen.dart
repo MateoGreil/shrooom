@@ -2,14 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart' show DateFormat;
 import 'package:path/path.dart' as p;
 
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
-import '../../core/utils/exif_photo.dart';
+import '../../core/photos/photo_capture.dart';
 import '../../data/geolocation.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
@@ -308,7 +307,7 @@ class _TodayFindCard extends ConsumerWidget {
         mainAxisSize: MainAxisSize.min,
         spacing: 6,
         children: [
-          _CameraIconButton(onPressed: () => _addPhotoToFind(ref)),
+          _CameraIconButton(onPressed: () => _addPhotoToFind(context, ref)),
           PlusOneButton(
             onPressed: () => ref
                 .read(findRepositoryProvider)
@@ -330,38 +329,25 @@ class _TodayFindCard extends ConsumerWidget {
     );
   }
 
-  Future<void> _addPhotoToFind(WidgetRef ref) async {
+  Future<void> _addPhotoToFind(BuildContext context, WidgetRef ref) async {
+    final source = await pickPhotoSource(context);
+    if (source == null || !context.mounted) return;
     try {
-      final picked = await ImagePicker().pickImage(
-        source: ImageSource.camera,
-        maxWidth: 2048,
-        imageQuality: 85,
-      );
-      if (picked == null) return;
-      final bytes = await picked.readAsBytes();
-      final extension = p
-          .extension(picked.name)
-          .replaceFirst('.', '')
-          .toLowerCase();
-      final store = ref.read(photoStoreProvider);
-      final file = await store.saveTemporary(
-        bytes,
-        fileExtension: extension.isEmpty ? 'jpg' : extension,
-      );
-      final exif = await readExifPhotoData(bytes);
+      final photo = await capturePhoto(ref.read(photoStoreProvider), source);
+      if (photo == null) return;
       await ref
           .read(findRepositoryProvider)
           .addPhoto(
             entries.first.find.id,
             DraftPhoto(
-              fileName: p.basename(file.path),
-              latitude: exif.latitude,
-              longitude: exif.longitude,
-              takenAt: exif.takenAt,
+              fileName: p.basename(photo.file.path),
+              latitude: photo.latitude,
+              longitude: photo.longitude,
+              takenAt: photo.takenAt,
             ),
           );
-    } catch (_) {
-      return;
+    } on PhotoCaptureFailure {
+      if (context.mounted) showPhotoError(context);
     }
   }
 }

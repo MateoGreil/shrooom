@@ -472,7 +472,7 @@ abstract class AppLocalizations {
   /// No description provided for @mapSearchHint.
   ///
   /// In en, this message translates to:
-  /// **'Search a place, a species…'**
+  /// **'Search a species…'**
   String get mapSearchHint;
 
   /// No description provided for @mapFilterSpots.
@@ -750,6 +750,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your location is not available yet. Check that location is enabled for Shrooom.'**
   String get mapLocationUnavailable;
+
+  /// Shown when picking or taking a photo fails
+  ///
+  /// In en, this message translates to:
+  /// **'The photo could not be used. Check that Shrooom may use the camera and the photo library.'**
+  String get photoPickError;
+
+  /// Map species search
+  ///
+  /// In en, this message translates to:
+  /// **'No matching species'**
+  String get mapSearchNoResult;
 }
 
 class _AppLocalizationsDelegate

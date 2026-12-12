@@ -12,6 +12,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../data/repositories/spot_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
@@ -190,6 +191,13 @@ class _MapScreenState extends ConsumerState<MapScreen> {
 
   Future<void> _openFilterSheet() async {
     final species = ref.read(speciesProvider).value ?? const <SpeciesEntry>[];
+    final finds = ref.read(findsProvider).value ?? const <FindWithDetails>[];
+    final locatedSpecies = {
+      for (final item in finds)
+        if (item.find.spotId != null ||
+            (item.find.latitude != null && item.find.longitude != null))
+          item.find.speciesId,
+    };
     final l10n = AppLocalizations.of(context);
     await showModalBottomSheet<void>(
       context: context,
@@ -218,20 +226,23 @@ class _MapScreenState extends ConsumerState<MapScreen> {
                     _SpeciesSheetOption(
                       label: l10n.mapFilterAll,
                       color: null,
+                      selected: ref.read(mapFilterProvider) == null,
                       onTap: () {
                         Navigator.pop(sheetContext);
                         ref.read(mapFilterProvider.notifier).set(null);
                       },
                     ),
                     for (final entry in species)
-                      _SpeciesSheetOption(
-                        label: entry.name,
-                        color: SpotPalette.colorFor(entry.id, species),
-                        onTap: () {
-                          Navigator.pop(sheetContext);
-                          ref.read(mapFilterProvider.notifier).set(entry.id);
-                        },
-                      ),
+                      if (locatedSpecies.contains(entry.id))
+                        _SpeciesSheetOption(
+                          label: entry.name,
+                          color: SpotPalette.colorFor(entry.id, species),
+                          selected: entry.id == ref.read(mapFilterProvider),
+                          onTap: () {
+                            Navigator.pop(sheetContext);
+                            ref.read(mapFilterProvider.notifier).set(entry.id);
+                          },
+                        ),
                   ],
                 ),
               ),
@@ -446,6 +457,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             onTap: _openSpotAt,
           ),
           MapOverlays(
+            species: species,
             activeFilterLabel: filterSpecies?.name,
             onOpenFilters: _openFilterSheet,
             onRemoveFilter: _removeFilter,
@@ -462,11 +474,13 @@ class _SpeciesSheetOption extends StatelessWidget {
     required this.label,
     required this.color,
     required this.onTap,
+    this.selected = false,
   });
 
   final String label;
   final Color? color;
   final VoidCallback onTap;
+  final bool selected;
 
   @override
   Widget build(BuildContext context) {
@@ -494,13 +508,15 @@ class _SpeciesSheetOption extends StatelessWidget {
             Expanded(
               child: Text(
                 label,
-                style: const TextStyle(
+                style: TextStyle(
                   fontSize: 16,
                   fontWeight: FontWeight.w700,
-                  color: AppColors.ink,
+                  color: selected ? AppColors.forest : AppColors.ink,
                 ),
               ),
             ),
+            if (selected)
+              const ShroomIcon('check', size: 20, color: AppColors.forest),
           ],
         ),
       ),

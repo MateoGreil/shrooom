@@ -22,7 +22,7 @@ class CountChip extends StatelessWidget {
         borderRadius: BorderRadius.all(Radius.circular(999)),
       ),
       child: Text(
-        '×$count',
+        AppLocalizations.of(context).harvestQuantityValue(count),
         style: const TextStyle(
           fontSize: 13.5,
           fontWeight: FontWeight.w800,
@@ -50,6 +50,8 @@ class UncertainChip extends StatelessWidget {
         ),
         child: Text(
           label.toUpperCase(),
+          softWrap: false,
+          maxLines: 1,
           style: const TextStyle(
             fontSize: 12,
             fontWeight: FontWeight.w800,
@@ -147,7 +149,7 @@ class FindCard extends ConsumerWidget {
                   children: [
                     Text(
                       speciesName,
-                      maxLines: 1,
+                      maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                       style: const TextStyle(
                         fontSize: 17.5,

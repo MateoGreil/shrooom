@@ -13,6 +13,7 @@ import '../../data/repositories/spot_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
@@ -86,10 +87,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
           children: [
             Row(
               children: [
-                IconButton(
-                  onPressed: () => Navigator.of(context).maybePop(),
-                  icon: const ShroomIcon('chevron-left', size: 22),
-                ),
+                const ShroomBackButton(),
                 const Spacer(),
                 TextButton(
                   onPressed: () => _openEditSheet(context, ref, spot),

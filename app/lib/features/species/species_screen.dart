@@ -9,6 +9,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
@@ -237,7 +238,7 @@ class SpeciesScreen extends ConsumerWidget {
           children: [
             Row(
               children: [
-                const _BackButton(),
+                const ShroomBackButton(),
                 const Spacer(),
                 TextButton(
                   onPressed: () => _openRenameDialog(context, ref),
@@ -314,43 +315,6 @@ class SpeciesScreen extends ConsumerWidget {
       bottomNavigationBar: ShroomTabBar(
         onTabTap: () =>
             Navigator.of(context).popUntil((route) => route.isFirst),
-      ),
-    );
-  }
-}
-
-class _BackButton extends StatelessWidget {
-  const _BackButton();
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    return SizedBox(
-      height: 44,
-      child: InkWell(
-        onTap: () => Navigator.maybePop(context),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(4, 8, 12, 8),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            spacing: 4,
-            children: [
-              const ShroomIcon(
-                'chevron-left',
-                size: 19,
-                color: AppColors.forest,
-              ),
-              Text(
-                l10n.findsTitle,
-                style: const TextStyle(
-                  fontSize: 15,
-                  fontWeight: FontWeight.w700,
-                  color: AppColors.forest,
-                ),
-              ),
-            ],
-          ),
-        ),
       ),
     );
   }

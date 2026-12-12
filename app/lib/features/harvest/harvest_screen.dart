@@ -1,13 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:path/path.dart' as p;
 
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_spacing.dart';
-import '../../core/utils/exif_photo.dart';
+import '../../core/photos/photo_capture.dart';
 import '../../data/db/database.dart';
 import '../../data/photo_store.dart';
 import '../../data/geolocation.dart';
@@ -18,9 +17,13 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/quantity_stepper.dart';
+import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
+import '../../shared/widgets/shroom_tab_bar.dart';
 import '../../core/geometry/geometry_ops.dart';
 import '../record/record_controller.dart';
+import '../map/spot_screen.dart';
+import '../species/species_screen.dart';
 import '../record/record_step_location.dart';
 
 final harvestProvider = StreamProvider.autoDispose
@@ -57,10 +60,7 @@ class HarvestScreen extends ConsumerWidget {
           children: [
             Row(
               children: [
-                IconButton(
-                  onPressed: () => Navigator.of(context).maybePop(),
-                  icon: const ShroomIcon('chevron-left', size: 22),
-                ),
+                const ShroomBackButton(),
                 const Spacer(),
                 TextButton(
                   onPressed: () => _openEditSheet(context, ref, entry),
@@ -69,9 +69,19 @@ class HarvestScreen extends ConsumerWidget {
               ],
             ),
             const SizedBox(height: 6),
-            Text(
-              entry.species.name,
-              style: Theme.of(context).textTheme.headlineMedium,
+            InkWell(
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => SpeciesScreen(
+                    speciesId: entry.species.id,
+                    speciesName: entry.species.name,
+                  ),
+                ),
+              ),
+              child: Text(
+                entry.species.name,
+                style: Theme.of(context).textTheme.headlineMedium,
+              ),
             ),
             const SizedBox(height: 6),
             Wrap(
@@ -101,6 +111,27 @@ class HarvestScreen extends ConsumerWidget {
               onAddPhoto: () => _addPhoto(context, ref),
             ),
             const SizedBox(height: 18),
+            if (entry.find.spotId != null) ...[
+              FindCard(
+                leading: const ShroomIcon(
+                  'mushroom',
+                  size: 22,
+                  color: AppColors.forest,
+                ),
+                speciesName: l10n.spotPageTitle,
+                onTap: () => Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => SpotScreen(spotId: entry.find.spotId!),
+                  ),
+                ),
+                trailing: const ShroomIcon(
+                  'chevron-right',
+                  size: 20,
+                  color: AppColors.muted,
+                ),
+              ),
+              const SizedBox(height: 10),
+            ],
             _LocationRow(
               entry: entry,
               onTap: () {
@@ -121,6 +152,10 @@ class HarvestScreen extends ConsumerWidget {
             ),
           ],
         ),
+      ),
+      bottomNavigationBar: ShroomTabBar(
+        onTabTap: () =>
+            Navigator.of(context).popUntil((route) => route.isFirst),
       ),
     );
   }
@@ -156,37 +191,24 @@ class HarvestScreen extends ConsumerWidget {
   }
 
   Future<void> _addPhoto(BuildContext context, WidgetRef ref) async {
+    final source = await pickPhotoSource(context);
+    if (source == null || !context.mounted) return;
     try {
-      final picked = await ImagePicker().pickImage(
-        source: ImageSource.camera,
-        maxWidth: 2048,
-        imageQuality: 85,
-      );
-      if (picked == null) return;
-      final bytes = await picked.readAsBytes();
-      final extension = p
-          .extension(picked.name)
-          .replaceFirst('.', '')
-          .toLowerCase();
-      final store = ref.read(photoStoreProvider);
-      final file = await store.saveTemporary(
-        bytes,
-        fileExtension: extension.isEmpty ? 'jpg' : extension,
-      );
-      final exif = await readExifPhotoData(bytes);
+      final photo = await capturePhoto(ref.read(photoStoreProvider), source);
+      if (photo == null) return;
       await ref
           .read(findRepositoryProvider)
           .addPhoto(
             findId,
             DraftPhoto(
-              fileName: p.basename(file.path),
-              latitude: exif.latitude,
-              longitude: exif.longitude,
-              takenAt: exif.takenAt,
+              fileName: p.basename(photo.file.path),
+              latitude: photo.latitude,
+              longitude: photo.longitude,
+              takenAt: photo.takenAt,
             ),
           );
-    } catch (_) {
-      return;
+    } on PhotoCaptureFailure {
+      if (context.mounted) showPhotoError(context);
     }
   }
 }

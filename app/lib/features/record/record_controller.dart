@@ -4,8 +4,8 @@ import 'dart:typed_data';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
-
 import '../../core/geometry/geometry_ops.dart';
+import '../../core/photos/photo_capture.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
@@ -132,6 +132,23 @@ class RecordController extends Notifier<RecordDraft> {
 
   @override
   RecordDraft build() => RecordDraft();
+
+  Future<void> addPhotoWithExif(CapturedPhoto photo) async {
+    final fileName = photo.file.uri.pathSegments.last;
+    final bytes = await photo.file.readAsBytes();
+    state = state.copyWith(
+      photos: [
+        ...state.photos,
+        DraftPhotoState(
+          fileName: fileName,
+          thumbnail: bytes,
+          latitude: photo.latitude,
+          longitude: photo.longitude,
+          takenAt: photo.takenAt,
+        ),
+      ],
+    );
+  }
 
   Future<void> addPhoto(
     Uint8List bytes, {

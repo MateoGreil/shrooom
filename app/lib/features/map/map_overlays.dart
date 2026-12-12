@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../data/db/database.dart';
+import 'map_screen.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_icon.dart';
 
@@ -11,9 +14,11 @@ class MapOverlays extends StatelessWidget {
     this.onOpenFilters,
     this.onRemoveFilter,
     required this.onRecenter,
+    required this.species,
   });
 
   final String? activeFilterLabel;
+  final List<SpeciesEntry> species;
   final VoidCallback? onOpenFilters;
   final VoidCallback? onRemoveFilter;
   final VoidCallback onRecenter;
@@ -37,7 +42,7 @@ class MapOverlays extends StatelessWidget {
                 Row(
                   spacing: 10,
                   children: [
-                    const Expanded(child: MapSearchField()),
+                    Expanded(child: MapSearchField(species: species)),
                     MapFilterButton(onTap: onOpenFilters),
                   ],
                 ),
@@ -64,38 +69,142 @@ class MapOverlays extends StatelessWidget {
   }
 }
 
-class MapSearchField extends StatelessWidget {
-  const MapSearchField({super.key});
+class MapSearchField extends ConsumerStatefulWidget {
+  const MapSearchField({super.key, required this.species});
+
+  final List<SpeciesEntry> species;
+
+  @override
+  ConsumerState<MapSearchField> createState() => _MapSearchFieldState();
+}
+
+class _MapSearchFieldState extends ConsumerState<MapSearchField> {
+  final _controller = TextEditingController();
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return Container(
-      height: 46,
-      decoration: BoxDecoration(
-        color: AppColors.surface,
-        borderRadius: BorderRadius.circular(AppRadius.md),
-        boxShadow: AppColors.cardShadow,
-      ),
-      child: TextField(
-        style: const TextStyle(fontSize: 16.5, color: AppColors.muted),
-        decoration: InputDecoration(
-          hintText: l10n.mapSearchHint,
-          hintStyle: const TextStyle(fontSize: 16.5, color: AppColors.muted),
-          prefixIcon: const Padding(
-            padding: EdgeInsets.only(left: 14, right: 10),
-            child: ShroomIcon('search', size: 18, color: AppColors.muted),
+    final query = _controller.text.trim().toLowerCase();
+    final matches = query.isEmpty
+        ? const <SpeciesEntry>[]
+        : widget.species
+              .where((entry) => entry.name.toLowerCase().contains(query))
+              .take(4)
+              .toList();
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          height: 46,
+          decoration: BoxDecoration(
+            color: AppColors.surface,
+            borderRadius: BorderRadius.circular(AppRadius.md),
+            boxShadow: AppColors.cardShadow,
           ),
-          prefixIconConstraints: const BoxConstraints(
-            minWidth: 0,
-            minHeight: 0,
+          child: TextField(
+            controller: _controller,
+            style: const TextStyle(fontSize: 16.5, color: AppColors.ink),
+            textInputAction: TextInputAction.search,
+            onChanged: (_) => setState(() {}),
+            onSubmitted: (_) {
+              if (matches.isNotEmpty) _apply(matches.first);
+            },
+            decoration: InputDecoration(
+              hintText: l10n.mapSearchHint,
+              hintStyle: const TextStyle(
+                fontSize: 16.5,
+                color: AppColors.muted,
+              ),
+              prefixIcon: const Padding(
+                padding: EdgeInsets.only(left: 14, right: 10),
+                child: ShroomIcon('search', size: 18, color: AppColors.muted),
+              ),
+              prefixIconConstraints: const BoxConstraints(
+                minWidth: 0,
+                minHeight: 0,
+              ),
+              suffixIcon: query.isEmpty
+                  ? null
+                  : IconButton(
+                      tooltip: l10n.semanticsClearSearch,
+                      onPressed: () => setState(_controller.clear),
+                      icon: const ShroomIcon(
+                        'x',
+                        size: 18,
+                        color: AppColors.muted,
+                      ),
+                    ),
+              contentPadding: const EdgeInsets.fromLTRB(0, 11, 14, 11),
+              isDense: true,
+              border: InputBorder.none,
+            ),
           ),
-          contentPadding: const EdgeInsets.fromLTRB(0, 11, 14, 11),
-          isDense: true,
-          border: InputBorder.none,
         ),
-      ),
+        if (query.isNotEmpty) ...[
+          const SizedBox(height: 8),
+          Container(
+            decoration: BoxDecoration(
+              color: AppColors.surface,
+              borderRadius: BorderRadius.circular(AppRadius.md),
+              boxShadow: AppColors.cardShadow,
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: matches.isEmpty
+                  ? [
+                      Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 14,
+                          vertical: 12,
+                        ),
+                        child: Text(
+                          l10n.mapSearchNoResult,
+                          style: const TextStyle(
+                            fontSize: 15,
+                            color: AppColors.muted,
+                          ),
+                        ),
+                      ),
+                    ]
+                  : [
+                      for (final entry in matches)
+                        InkWell(
+                          onTap: () => _apply(entry),
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 14,
+                              vertical: 12,
+                            ),
+                            child: Text(
+                              entry.name,
+                              style: const TextStyle(
+                                fontSize: 16,
+                                fontWeight: FontWeight.w700,
+                                color: AppColors.ink,
+                              ),
+                            ),
+                          ),
+                        ),
+                    ],
+            ),
+          ),
+        ],
+      ],
     );
+  }
+
+  void _apply(SpeciesEntry entry) {
+    FocusScope.of(context).unfocus();
+    ref.read(mapFilterProvider.notifier).set(entry.id);
+    setState(_controller.clear);
   }
 }
 

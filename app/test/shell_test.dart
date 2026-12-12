@@ -60,7 +60,7 @@ void main() {
     await tester.tap(find.text('Map'));
     await tester.pumpAndSettle();
     expect(
-      find.text('Search a place, a species…'),
+      find.text('Search a species…'),
       findsOneWidget,
       reason: 'the Map tab shows the spots map',
     );

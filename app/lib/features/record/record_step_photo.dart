@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:image_picker/image_picker.dart';
+import 'package:image_picker/image_picker.dart' show ImageSource;
 import 'package:latlong2/latlong.dart';
 
 import '../../core/theme/app_colors.dart';
-import '../../core/utils/exif_photo.dart';
+import '../../core/photos/photo_capture.dart';
+import '../../data/providers.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/flow_footer.dart';
@@ -38,74 +38,24 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
     if (_picking) return;
     setState(() => _picking = true);
     try {
-      final file = await ImagePicker().pickImage(
-        source: source,
-        imageQuality: 85,
-        maxWidth: 2048,
-      );
-      if (file == null) return;
-      final bytes = await file.readAsBytes();
+      final photo = await capturePhoto(ref.read(photoStoreProvider), source);
+      if (photo == null) return;
       final controller = ref.read(recordControllerProvider.notifier);
-      final exif = await readExifPhotoData(bytes);
-      await controller.addPhoto(
-        bytes,
-        fileExtension: _extensionOf(file.name),
-        latitude: exif.latitude,
-        longitude: exif.longitude,
-        takenAt: exif.takenAt,
-      );
-      final lat = exif.latitude;
-      final lng = exif.longitude;
-      if (lat != null &&
-          lng != null &&
-          ref.read(recordControllerProvider).pin == null) {
-        controller.setPin(LatLng(lat, lng));
+      final draft = ref.read(recordControllerProvider);
+      if (photo.latitude != null &&
+          photo.longitude != null &&
+          draft.pin == null) {
+        controller.setPin(LatLng(photo.latitude!, photo.longitude!));
       }
-      final takenAt = exif.takenAt;
-      if (takenAt != null &&
-          ref.read(recordControllerProvider).foundAt == null) {
-        controller.setFoundAt(takenAt);
+      if (photo.takenAt != null && draft.foundAt == null) {
+        controller.setFoundAt(photo.takenAt!);
       }
-    } on PlatformException {
-      return;
+      await controller.addPhotoWithExif(photo);
+    } on PhotoCaptureFailure {
+      if (mounted) showPhotoError(context);
     } finally {
       if (mounted) setState(() => _picking = false);
     }
-  }
-
-  String _extensionOf(String name) {
-    final dot = name.lastIndexOf('.');
-    if (dot < 0 || dot == name.length - 1) return 'jpg';
-    return name.substring(dot + 1).toLowerCase();
-  }
-
-  Future<void> _chooseSource() async {
-    final l10n = AppLocalizations.of(context);
-    final source = await showModalBottomSheet<ImageSource>(
-      context: context,
-      builder: (context) => SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              PrimaryButton(
-                label: l10n.recordTakePhoto,
-                icon: 'camera',
-                onPressed: () => Navigator.pop(context, ImageSource.camera),
-              ),
-              const SizedBox(height: 10),
-              SecondaryButton(
-                label: l10n.recordPickFromGallery,
-                icon: 'image',
-                onPressed: () => Navigator.pop(context, ImageSource.gallery),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-    if (source != null) await _pick(source);
   }
 
   @override
@@ -140,7 +90,7 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
             if (photos.length < maxRecordPhotos)
               PhotoAddTile(
                 semanticLabel: l10n.semanticsAddPhoto,
-                onTap: canAdd ? _chooseSource : () {},
+                onTap: canAdd ? () => _pick(ImageSource.camera) : () {},
               ),
           ],
         ),

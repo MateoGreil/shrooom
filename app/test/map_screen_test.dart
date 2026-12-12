@@ -205,7 +205,7 @@ void main() {
     await tester.pumpWidget(_mapApp(env));
     await tester.pumpAndSettle();
 
-    expect(find.text('Search a place, a species…'), findsOneWidget);
+    expect(find.text('Search a species…'), findsOneWidget);
     expect(find.bySemanticsLabel('Filter spots'), findsOneWidget);
 
     expect(find.bySemanticsLabel('Remove filter'), findsNothing);
@@ -582,6 +582,25 @@ void main() {
 
     expect(find.byType(HarvestScreen), findsOneWidget);
     expect(find.textContaining('13 October'), findsOneWidget);
+
+    await _disposeApp(tester, env.db);
+  });
+
+  testWidgets('la recherche de la carte filtre sur une espèce locale', (
+    tester,
+  ) async {
+    final env = await _seededEnv();
+    await tester.pumpWidget(_mapApp(env));
+    await tester.pumpAndSettle();
+
+    await tester.enterText(find.byType(TextField), 'giro');
+    await tester.pumpAndSettle();
+    expect(find.text('Girolle'), findsWidgets);
+
+    await tester.tap(find.text('Girolle').last);
+    await tester.pumpAndSettle();
+
+    expect(find.bySemanticsLabel('Remove filter'), findsOneWidget);
 
     await _disposeApp(tester, env.db);
   });
