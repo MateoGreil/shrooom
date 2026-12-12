@@ -48,7 +48,7 @@ The sheet scrolls without a tab bar: back and star, name and scientific name, st
 2. **Species**: mandatory selection from the catalogue. The identification can be marked « Identification à vérifier ». The quantity, date and time are editable.
 3. **Location**: pin, adjustable circle or an area of at least three points. The area lets you remove the last point. A location can be pre-filled from the photo or the current position. Saving without a location is possible; the harvest then stays in the journal. The form's modes are not tools for direct creation from the Map tab.
 
-The map shows harvests and spots, lets you filter by species and recenter on the user's position. The basemap drawn in the board is a static illustration; the OpenStreetMap credit stands for the one in the app's tiles. The demo simulates the main actions without accessing the camera, location or a database.
+The map shows harvests and spots, lets you recenter on the user's position, and filters spots the way the species page filters the catalogue. « Filtrer les spots » opens a sheet with the same rail — « Favoris », one status at a time among « Toutes », « Comestible », « Toxique », « Mortel », « Discuté », « Non renseigné », plus « De saison » — next to the single-species filter. A species must satisfy every active filter, and a spot stays visible when at least one of its species does; active filters appear as removable chips above the map. The basemap drawn in the board is a static illustration; the OpenStreetMap credit stands for the one in the app's tiles. The demo simulates the main actions without accessing the camera, location or a database.
 
 ## Visual system and board files
 

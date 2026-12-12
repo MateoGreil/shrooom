@@ -6,6 +6,9 @@ import 'package:latlong2/latlong.dart';
 import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
+import '../../data/catalog/catalog_favorites_repository.dart';
+import '../../data/catalog/catalog_model.dart';
+import '../../data/catalog/catalog_repository.dart';
 import '../../data/db/database.dart';
 import '../../data/geolocation.dart';
 import '../../data/providers.dart';
@@ -15,19 +18,12 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../catalogue/edibility_presentation.dart';
 import '../harvest/harvest_screen.dart';
+import 'map_filters.dart';
 import 'map_overlays.dart';
 import 'spot_screen.dart';
 import 'spot_palette.dart';
-
-class MapFilter extends Notifier<String?> {
-  @override
-  String? build() => null;
-
-  void set(String? value) => state = value;
-}
-
-final mapFilterProvider = NotifierProvider<MapFilter, String?>(MapFilter.new);
 
 class MapScreen extends ConsumerStatefulWidget {
   const MapScreen({super.key});
@@ -118,7 +114,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final visiblePoints = _visiblePoints(
       spots: spots,
       finds: finds,
-      filter: ref.read(mapFilterProvider),
+      allowed: _allowedSpecies(),
     );
     if (visiblePoints.isNotEmpty) {
       _didFitCamera = true;
@@ -152,22 +148,27 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     _mapController.move(location, _recenterZoom);
   }
 
-  void _removeFilter() {
-    ref.read(mapFilterProvider.notifier).set(null);
-  }
+  Set<String>? _allowedSpecies() => allowedSpeciesIds(
+    filters: ref.read(mapFiltersProvider),
+    catalog: ref.read(catalogIndexProvider).value,
+    favoriteIds: ref.read(catalogFavoriteIdsProvider).value ?? const <String>{},
+    month: ref.read(currentMonthProvider),
+  );
 
   Future<void> _openSpotAt(LatLng point) async {
     final spots = ref.read(spotsProvider).value;
     final finds = ref.read(findsProvider).value;
     if (spots == null || finds == null) return;
-    final filter = ref.read(mapFilterProvider);
+    final allowed = _allowedSpecies();
     final speciesBySpot = _speciesBySpot(finds);
     final tapped = toGeoPoint(point);
     for (final spot in spots) {
-      final visible =
-          filter == null ||
-          (speciesBySpot[spot.spot.id]?.contains(filter) ?? false);
-      if (!visible) continue;
+      if (!speciesAllowed(
+        allowed,
+        speciesBySpot[spot.spot.id] ?? const <String>{},
+      )) {
+        continue;
+      }
       if (spot.parts.any((part) => geometryContains(part.geometry, tapped))) {
         await _openSpot(spot.spot.id);
         return;
@@ -198,56 +199,15 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             (item.find.latitude != null && item.find.longitude != null))
           item.find.speciesId,
     };
-    final l10n = AppLocalizations.of(context);
     await showModalBottomSheet<void>(
       context: context,
+      isScrollControlled: true,
       builder: (sheetContext) {
-        return SafeArea(
-          top: false,
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 12, 20, 4),
-                child: Text(
-                  l10n.mapFilterBySpecies,
-                  style: const TextStyle(
-                    fontSize: 16.5,
-                    fontWeight: FontWeight.w800,
-                    color: AppColors.ink,
-                  ),
-                ),
-              ),
-              Flexible(
-                child: ListView(
-                  shrinkWrap: true,
-                  children: [
-                    _SpeciesSheetOption(
-                      label: l10n.mapFilterAll,
-                      color: null,
-                      selected: ref.read(mapFilterProvider) == null,
-                      onTap: () {
-                        Navigator.pop(sheetContext);
-                        ref.read(mapFilterProvider.notifier).set(null);
-                      },
-                    ),
-                    for (final entry in species)
-                      if (locatedSpecies.contains(entry.id))
-                        _SpeciesSheetOption(
-                          label: entry.name,
-                          color: SpotPalette.colorFor(entry.id, species),
-                          selected: entry.id == ref.read(mapFilterProvider),
-                          onTap: () {
-                            Navigator.pop(sheetContext);
-                            ref.read(mapFilterProvider.notifier).set(entry.id);
-                          },
-                        ),
-                  ],
-                ),
-              ),
-            ],
-          ),
+        return _MapFilterSheet(
+          species: species,
+          locatedSpecies: locatedSpecies,
+          catalogLoaded: ref.read(catalogIndexProvider).hasValue,
+          favoritesLoaded: ref.read(catalogFavoriteIdsProvider).hasValue,
         );
       },
     );
@@ -282,14 +242,16 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     required Map<String, String> dominantBySpot,
     required Map<String, Set<String>> speciesBySpot,
     required List<SpeciesEntry> species,
-    required String? filter,
+    required Set<String>? allowed,
     required AppLocalizations l10n,
   }) {
     final shapes = <SpotShape>[];
     for (final spot in spots) {
       final speciesId = dominantBySpot[spot.spot.id];
-      if (filter != null &&
-          !(speciesBySpot[spot.spot.id]?.contains(filter) ?? false)) {
+      if (!speciesAllowed(
+        allowed,
+        speciesBySpot[spot.spot.id] ?? const <String>{},
+      )) {
         continue;
       }
       final speciesEntry = SpotPalette.speciesById(species, speciesId);
@@ -316,14 +278,14 @@ class _MapScreenState extends ConsumerState<MapScreen> {
 
   List<Marker> _isolatedFindMarkers({
     required List<FindWithDetails> finds,
-    required String? filter,
+    required Set<String>? allowed,
   }) {
     return [
       for (final item in finds)
         if (item.find.spotId == null &&
             item.find.latitude != null &&
             item.find.longitude != null &&
-            (filter == null || item.find.speciesId == filter))
+            speciesAllowed(allowed, [item.find.speciesId]))
           Marker(
             point: LatLng(item.find.latitude!, item.find.longitude!),
             width: 32,
@@ -340,13 +302,15 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   List<LatLng> _visiblePoints({
     required List<SpotWithParts> spots,
     required List<FindWithDetails> finds,
-    required String? filter,
+    required Set<String>? allowed,
   }) {
     final speciesBySpot = _speciesBySpot(finds);
     final points = <LatLng>[];
     for (final spot in spots) {
-      if (filter != null &&
-          !(speciesBySpot[spot.spot.id]?.contains(filter) ?? false)) {
+      if (!speciesAllowed(
+        allowed,
+        speciesBySpot[spot.spot.id] ?? const <String>{},
+      )) {
         continue;
       }
       for (final part in spot.parts) {
@@ -367,7 +331,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       if (item.find.spotId == null &&
           item.find.latitude != null &&
           item.find.longitude != null &&
-          (filter == null || item.find.speciesId == filter)) {
+          speciesAllowed(allowed, [item.find.speciesId])) {
         points.add(LatLng(item.find.latitude!, item.find.longitude!));
       }
     }
@@ -378,19 +342,19 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   Widget build(BuildContext context) {
     ref.listen(spotsProvider, (_, _) => _maybeFitCamera());
     ref.listen(speciesProvider, (_, next) {
-      final filter = ref.read(mapFilterProvider);
+      final speciesId = ref.read(mapFiltersProvider).speciesId;
       final species = next.value;
-      if (filter != null &&
+      if (speciesId != null &&
           species != null &&
-          !species.any((entry) => entry.id == filter)) {
-        ref.read(mapFilterProvider.notifier).set(null);
+          !species.any((entry) => entry.id == speciesId)) {
+        ref.read(mapFiltersProvider.notifier).selectSpecies(null);
       }
     });
     ref.listen(findsProvider, (_, _) => _maybeFitCamera());
     if (_isMapTab()) {
       ref.listen(currentLocationProvider, (_, _) => _maybeFitCamera());
     }
-    ref.listen(mapFilterProvider, (_, _) {
+    ref.listen(mapFiltersProvider, (_, _) {
       _userMoved = false;
       _didFitCamera = false;
       _maybeFitCamera();
@@ -408,11 +372,54 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         ? ref.watch(currentLocationProvider).value
         : null;
 
-    final effectiveFilter = ref.watch(mapFilterProvider);
+    final filters = ref.watch(mapFiltersProvider);
+    final catalog = ref.watch(catalogIndexProvider).value;
+    final favoriteIds =
+        ref.watch(catalogFavoriteIdsProvider).value ?? const <String>{};
+    final month = ref.watch(currentMonthProvider);
+    final allowed = allowedSpeciesIds(
+      filters: filters,
+      catalog: catalog,
+      favoriteIds: favoriteIds,
+      month: month,
+    );
     final dominantBySpot = _dominantSpeciesBySpot(finds);
     final speciesBySpot = _speciesBySpot(finds);
-    final filterSpecies = SpotPalette.speciesById(species, effectiveFilter);
+    final filterSpecies = SpotPalette.speciesById(species, filters.speciesId);
     final l10n = AppLocalizations.of(context);
+    final controller = ref.read(mapFiltersProvider.notifier);
+    final activeFilters = <MapFilterChipData>[
+      if (filterSpecies != null)
+        MapFilterChipData(
+          label: filterSpecies.name,
+          leading: const ShroomIcon(
+            'mushroom',
+            size: 17,
+            color: AppColors.forest,
+          ),
+          onRemove: () => controller.selectSpecies(null),
+        ),
+      if (filters.favoritesOnly)
+        MapFilterChipData(
+          label: l10n.catalogueFilterFavorites,
+          leading: const Icon(
+            Icons.star_rounded,
+            size: 17,
+            color: AppColors.ocreInk,
+          ),
+          onRemove: () => controller.selectFavoritesOnly(false),
+        ),
+      if (filters.edibility case final edibility?)
+        MapFilterChipData(
+          label: edibilityLabel(l10n, edibility),
+          onRemove: () => controller.selectEdibility(null),
+        ),
+      if (filters.inSeason)
+        MapFilterChipData(
+          label: l10n.catalogueFilterInSeason,
+          onRemove: controller.toggleInSeason,
+        ),
+    ];
 
     return Scaffold(
       bottomNavigationBar: const ShroomTabBar(),
@@ -427,21 +434,17 @@ class _MapScreenState extends ConsumerState<MapScreen> {
               dominantBySpot: dominantBySpot,
               speciesBySpot: speciesBySpot,
               species: species,
-              filter: effectiveFilter,
+              allowed: allowed,
               l10n: l10n,
             ),
-            markers: _isolatedFindMarkers(
-              finds: finds,
-              filter: effectiveFilter,
-            ),
+            markers: _isolatedFindMarkers(finds: finds, allowed: allowed),
             userLocation: userLocation,
             onTap: _openSpotAt,
           ),
           MapOverlays(
             species: species,
-            activeFilterLabel: filterSpecies?.name,
+            activeFilters: activeFilters,
             onOpenFilters: _openFilterSheet,
-            onRemoveFilter: _removeFilter,
             onRecenter: _recenter,
           ),
         ],
@@ -501,6 +504,145 @@ class _SpeciesSheetOption extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+class _MapFilterSheet extends ConsumerWidget {
+  const _MapFilterSheet({
+    required this.species,
+    required this.locatedSpecies,
+    required this.catalogLoaded,
+    required this.favoritesLoaded,
+  });
+
+  final List<SpeciesEntry> species;
+  final Set<String> locatedSpecies;
+  final bool catalogLoaded;
+  final bool favoritesLoaded;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final filters = ref.watch(mapFiltersProvider);
+    final controller = ref.read(mapFiltersProvider.notifier);
+    return SafeArea(
+      top: false,
+      child: ListView(
+        shrinkWrap: true,
+        padding: const EdgeInsets.only(top: 14, bottom: 8),
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 4),
+            child: Text(
+              l10n.mapFilterByStatus,
+              style: const TextStyle(
+                fontSize: 16.5,
+                fontWeight: FontWeight.w800,
+                color: AppColors.ink,
+              ),
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
+            child: _StatusChips(
+              filters: filters,
+              catalogLoaded: catalogLoaded,
+              onEdibility: controller.selectEdibility,
+              onInSeason: controller.toggleInSeason,
+              onFavorites: favoritesLoaded
+                  ? controller.selectFavoritesOnly
+                  : null,
+            ),
+          ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
+            child: Text(
+              l10n.mapFilterBySpecies,
+              style: const TextStyle(
+                fontSize: 16.5,
+                fontWeight: FontWeight.w800,
+                color: AppColors.ink,
+              ),
+            ),
+          ),
+          _SpeciesSheetOption(
+            label: l10n.mapFilterAll,
+            color: null,
+            selected: filters.speciesId == null,
+            onTap: () {
+              Navigator.pop(context);
+              controller.selectSpecies(null);
+            },
+          ),
+          for (final entry in species)
+            if (locatedSpecies.contains(entry.id))
+              _SpeciesSheetOption(
+                label: entry.name,
+                color: SpotPalette.colorFor(entry.id, species),
+                selected: entry.id == filters.speciesId,
+                onTap: () {
+                  Navigator.pop(context);
+                  controller.selectSpecies(entry.id);
+                },
+              ),
+        ],
+      ),
+    );
+  }
+}
+
+class _StatusChips extends StatelessWidget {
+  const _StatusChips({
+    required this.filters,
+    required this.catalogLoaded,
+    required this.onEdibility,
+    required this.onInSeason,
+    this.onFavorites,
+  });
+
+  final MapFilters filters;
+  final bool catalogLoaded;
+  final ValueChanged<CatalogEdibility?> onEdibility;
+  final VoidCallback onInSeason;
+  final ValueChanged<bool>? onFavorites;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final chips = [
+      (null, l10n.catalogueFilterAll),
+      (CatalogEdibility.edible, l10n.edibilityEdible),
+      (CatalogEdibility.poisonous, l10n.edibilityPoisonous),
+      (CatalogEdibility.deadly, l10n.edibilityDeadly),
+      (CatalogEdibility.disputed, l10n.edibilityDisputed),
+      (CatalogEdibility.unknown, l10n.edibilityUnknown),
+    ];
+    return Wrap(
+      spacing: 8,
+      runSpacing: 8,
+      children: [
+        FilterChip(
+          avatar: const Icon(Icons.star_outline_rounded, size: 18),
+          label: Text(l10n.catalogueFilterFavorites),
+          selected: filters.favoritesOnly,
+          showCheckmark: false,
+          onSelected: onFavorites,
+        ),
+        for (final (edibility, label) in chips)
+          FilterChip(
+            label: Text(label),
+            selected: filters.edibility == edibility,
+            showCheckmark: false,
+            onSelected: catalogLoaded ? (_) => onEdibility(edibility) : null,
+          ),
+        FilterChip(
+          label: Text(l10n.catalogueFilterInSeason),
+          selected: filters.inSeason,
+          showCheckmark: false,
+          onSelected: catalogLoaded ? (_) => onInSeason() : null,
+        ),
+      ],
     );
   }
 }

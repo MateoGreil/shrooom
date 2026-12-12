@@ -477,6 +477,12 @@ abstract class AppLocalizations {
   /// **'Filtrer par espèce'**
   String get mapFilterBySpecies;
 
+  /// No description provided for @mapFilterByStatus.
+  ///
+  /// In fr, this message translates to:
+  /// **'Filtrer par statut'**
+  String get mapFilterByStatus;
+
   /// No description provided for @mapFilterAll.
   ///
   /// In fr, this message translates to:

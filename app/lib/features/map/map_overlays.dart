@@ -3,24 +3,34 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../data/db/database.dart';
-import 'map_screen.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_icon.dart';
+import 'map_filters.dart';
+
+class MapFilterChipData {
+  const MapFilterChipData({
+    required this.label,
+    required this.onRemove,
+    this.leading,
+  });
+
+  final String label;
+  final VoidCallback onRemove;
+  final Widget? leading;
+}
 
 class MapOverlays extends StatelessWidget {
   const MapOverlays({
     super.key,
-    this.activeFilterLabel,
-    this.onOpenFilters,
-    this.onRemoveFilter,
+    required this.activeFilters,
     required this.onRecenter,
     required this.species,
+    this.onOpenFilters,
   });
 
-  final String? activeFilterLabel;
+  final List<MapFilterChipData> activeFilters;
   final List<SpeciesEntry> species;
   final VoidCallback? onOpenFilters;
-  final VoidCallback? onRemoveFilter;
   final VoidCallback onRecenter;
 
   @override
@@ -46,10 +56,18 @@ class MapOverlays extends StatelessWidget {
                     MapFilterButton(onTap: onOpenFilters),
                   ],
                 ),
-                if (activeFilterLabel != null)
-                  MapFilterChip(
-                    label: activeFilterLabel!,
-                    onRemove: onRemoveFilter,
+                if (activeFilters.isNotEmpty)
+                  Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    children: [
+                      for (final filter in activeFilters)
+                        MapFilterChip(
+                          label: filter.label,
+                          leading: filter.leading,
+                          onRemove: filter.onRemove,
+                        ),
+                    ],
                   ),
               ],
             ),
@@ -203,7 +221,7 @@ class _MapSearchFieldState extends ConsumerState<MapSearchField> {
 
   void _apply(SpeciesEntry entry) {
     FocusScope.of(context).unfocus();
-    ref.read(mapFilterProvider.notifier).set(entry.id);
+    ref.read(mapFiltersProvider.notifier).selectSpecies(entry.id);
     setState(_controller.clear);
   }
 }
@@ -245,9 +263,15 @@ class MapFilterButton extends StatelessWidget {
 }
 
 class MapFilterChip extends StatelessWidget {
-  const MapFilterChip({super.key, required this.label, this.onRemove});
+  const MapFilterChip({
+    super.key,
+    required this.label,
+    this.leading,
+    this.onRemove,
+  });
 
   final String label;
+  final Widget? leading;
   final VoidCallback? onRemove;
 
   @override
@@ -265,7 +289,7 @@ class MapFilterChip extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           spacing: 8,
           children: [
-            const ShroomIcon('mushroom', size: 17, color: AppColors.forest),
+            ?leading,
             Text(
               label,
               style: const TextStyle(

@@ -13,7 +13,7 @@ import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
-import '../map/map_screen.dart';
+import '../map/map_filters.dart';
 
 final speciesFindsProvider = StreamProvider.autoDispose
     .family<List<FindWithDetails>, String>(
@@ -95,7 +95,7 @@ class SpeciesScreen extends ConsumerWidget {
       (entry.find.latitude != null && entry.find.longitude != null);
 
   void _openMap(BuildContext context, WidgetRef ref) {
-    ref.read(mapFilterProvider.notifier).set(speciesId);
+    ref.read(mapFiltersProvider.notifier).selectSpecies(speciesId);
     ref.read(tabIndexProvider.notifier).select(2);
     Navigator.of(context).popUntil((route) => route.isFirst);
   }

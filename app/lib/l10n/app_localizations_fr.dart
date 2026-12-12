@@ -231,6 +231,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get mapFilterBySpecies => 'Filtrer par espèce';
 
   @override
+  String get mapFilterByStatus => 'Filtrer par statut';
+
+  @override
   String get mapFilterAll => 'Toutes';
 
   @override

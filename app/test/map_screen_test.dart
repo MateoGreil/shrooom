@@ -12,6 +12,9 @@ import 'package:latlong2/latlong.dart';
 import 'package:shrooom/core/geometry/spot_geometry.dart';
 import 'package:shrooom/core/theme/app_colors.dart';
 import 'package:shrooom/core/theme/app_theme.dart';
+import 'package:shrooom/data/catalog/catalog_favorites_repository.dart';
+import 'package:shrooom/data/catalog/catalog_model.dart';
+import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/geolocation.dart';
 import 'package:shrooom/data/photo_store.dart';
@@ -20,6 +23,8 @@ import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/data/repositories/spot_repository.dart';
 import 'package:shrooom/features/harvest/harvest_screen.dart';
+import 'package:shrooom/features/map/map_filters.dart';
+import 'package:shrooom/features/map/map_overlays.dart';
 import 'package:shrooom/features/map/map_screen.dart';
 import 'package:shrooom/features/map/spot_screen.dart';
 import 'package:shrooom/features/map/spot_palette.dart';
@@ -38,13 +43,13 @@ class _MapTab extends TabIndex {
   int build() => 2;
 }
 
-class _SeededMapFilter extends MapFilter {
-  _SeededMapFilter(this.initial);
+class _SeededMapFilters extends MapFiltersController {
+  _SeededMapFilters(this.initial);
 
-  final String? initial;
+  final MapFilters initial;
 
   @override
-  String? build() => initial;
+  MapFilters build() => initial;
 }
 
 class _FakeGeolocation implements Geolocation {
@@ -83,6 +88,36 @@ class _FakeGeolocation implements Geolocation {
     speedAccuracy: 0,
   );
 }
+
+const _girolleEdible = CatalogSpecies(
+  id: 'cantharellus-cibarius',
+  scientificName: 'Cantharellus cibarius',
+  name: CatalogNames(fr: 'Girolle'),
+  aliases: [],
+  edibility: CatalogEdibility.edible,
+  ecology: [],
+  season: [10],
+);
+
+const _amaniteDeadly = CatalogSpecies(
+  id: 'amanita-phalloides',
+  scientificName: 'Amanita phalloides',
+  name: CatalogNames(fr: 'Amanite phalloïde'),
+  aliases: [],
+  edibility: CatalogEdibility.deadly,
+  ecology: [],
+  season: [10],
+);
+
+const _pleuroteHorsSaison = CatalogSpecies(
+  id: 'pleurotus-ostreatus',
+  scientificName: 'Pleurotus ostreatus',
+  name: CatalogNames(fr: 'Pleurote en huître'),
+  aliases: [],
+  edibility: CatalogEdibility.edible,
+  ecology: [],
+  season: [1],
+);
 
 typedef MapTestEnv = ({AppDatabase db, String speciesId, Directory photosDir});
 
@@ -123,13 +158,84 @@ Future<MapTestEnv> _seededEnv() async {
   return (db: db, speciesId: species.id, photosDir: photosDir);
 }
 
+typedef _FilterTestEnv = ({
+  AppDatabase db,
+  String girolleId,
+  String amaniteId,
+  Directory photosDir,
+});
+
+Future<_FilterTestEnv> _seededFilterEnv() async {
+  final db = openTestDatabase();
+  final speciesRepo = SpeciesRepository(db);
+  final spotRepo = SpotRepository(db);
+  final photosDir = Directory.systemTemp.createTempSync(
+    'shrooom-map-filter-photos',
+  );
+  addTearDown(() => photosDir.deleteSync(recursive: true));
+  final findRepo = FindRepository(db, PhotoStore(photosDir), speciesRepo);
+
+  final girolle = await speciesRepo.rememberCatalogSpecies(_girolleEdible);
+  final amanite = await speciesRepo.rememberCatalogSpecies(_amaniteDeadly);
+  final pleurote = await speciesRepo.rememberCatalogSpecies(
+    _pleuroteHorsSaison,
+  );
+  final spotGirolle = await spotRepo.upsert(
+    const SpotCircle(GeoPoint(48.405, 2.701), 300),
+    name: 'Zone girolle',
+  );
+  final spotPleurote = await spotRepo.upsert(
+    const SpotCircle(GeoPoint(48.415, 2.72), 300),
+    name: 'Zone pleurote',
+  );
+  await findRepo.save(
+    FindDraft(
+      speciesId: girolle.id,
+      spotId: spotGirolle.spot.id,
+      latitude: 48.405,
+      longitude: 2.701,
+      foundAt: DateTime(2026, 10, 14),
+    ),
+  );
+  await findRepo.save(
+    FindDraft(
+      speciesId: pleurote.id,
+      spotId: spotPleurote.spot.id,
+      latitude: 48.415,
+      longitude: 2.72,
+      foundAt: DateTime(2026, 10, 14),
+    ),
+  );
+  await findRepo.save(
+    FindDraft(
+      speciesId: amanite.id,
+      latitude: 48.408,
+      longitude: 2.706,
+      foundAt: DateTime(2026, 10, 13),
+    ),
+  );
+
+  return (
+    db: db,
+    girolleId: girolle.id,
+    amaniteId: amanite.id,
+    photosDir: photosDir,
+  );
+}
+
 Future<void> _disposeApp(WidgetTester tester, AppDatabase db) async {
   await tester.pumpWidget(const SizedBox());
   await tester.pumpAndSettle();
   await db.close();
 }
 
-Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
+Widget _mapApp(
+  MapTestEnv env, {
+  Widget? home,
+  MapFilters? seededFilters,
+  List<CatalogSpecies>? catalog,
+  int? month,
+}) {
   return ProviderScope(
     overrides: [
       databaseProvider.overrideWithValue(env.db),
@@ -139,8 +245,11 @@ Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
         (ref) => Stream.value(const LatLng(48.405, 2.701)),
       ),
       tabIndexProvider.overrideWith(_MapTab.new),
-      if (seededFilter != null)
-        mapFilterProvider.overrideWith(() => _SeededMapFilter(seededFilter)),
+      if (seededFilters != null)
+        mapFiltersProvider.overrideWith(() => _SeededMapFilters(seededFilters)),
+      if (catalog != null)
+        catalogIndexProvider.overrideWith((ref) async => catalog),
+      if (month != null) currentMonthProvider.overrideWithValue(month),
     ],
     child: MaterialApp(
       locale: const Locale('fr'),
@@ -183,6 +292,120 @@ void main() {
     );
   });
 
+  test('allowedSpeciesIds : intersection des filtres actifs', () {
+    const catalog = [_girolleEdible, _amaniteDeadly, _pleuroteHorsSaison];
+
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(),
+        catalog: catalog,
+        favoriteIds: const {},
+        month: 10,
+      ),
+      isNull,
+    );
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(speciesId: 'cantharellus-cibarius'),
+        catalog: catalog,
+        favoriteIds: const {},
+        month: 10,
+      ),
+      {'cantharellus-cibarius'},
+    );
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(edibility: CatalogEdibility.edible),
+        catalog: catalog,
+        favoriteIds: const {},
+        month: 10,
+      ),
+      {'cantharellus-cibarius', 'pleurotus-ostreatus'},
+    );
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(inSeason: true),
+        catalog: catalog,
+        favoriteIds: const {},
+        month: 10,
+      ),
+      {'cantharellus-cibarius', 'amanita-phalloides'},
+      reason: 'la pleurote n’est pas de saison en octobre',
+    );
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(
+          edibility: CatalogEdibility.edible,
+          inSeason: true,
+          favoritesOnly: true,
+        ),
+        catalog: catalog,
+        favoriteIds: const {'cantharellus-cibarius', 'amanita-phalloides'},
+        month: 10,
+      ),
+      {'cantharellus-cibarius'},
+      reason: 'favori, comestible et de saison à la fois',
+    );
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(
+          speciesId: 'amanita-phalloides',
+          edibility: CatalogEdibility.edible,
+        ),
+        catalog: catalog,
+        favoriteIds: const {},
+        month: 10,
+      ),
+      isEmpty,
+      reason: 'l’espèce filtrée doit aussi satisfaire le statut',
+    );
+    expect(
+      allowedSpeciesIds(
+        filters: const MapFilters(edibility: CatalogEdibility.edible),
+        catalog: null,
+        favoriteIds: const {},
+        month: 10,
+      ),
+      isNull,
+      reason: 'sans catalogue chargé, les filtres statut ne restreignent pas',
+    );
+  });
+
+  test('MapFiltersController : un statut à la fois, Favoris et De saison cumulables', () {
+    final container = ProviderContainer();
+    addTearDown(container.dispose);
+    final controller = container.read(mapFiltersProvider.notifier);
+
+    controller.selectEdibility(CatalogEdibility.edible);
+    controller.selectEdibility(CatalogEdibility.deadly);
+    expect(
+      container.read(mapFiltersProvider).edibility,
+      CatalogEdibility.deadly,
+      reason: 'un seul statut actif à la fois',
+    );
+    controller.selectEdibility(CatalogEdibility.deadly);
+    expect(
+      container.read(mapFiltersProvider).edibility,
+      isNull,
+      reason: 'retoucher le statut actif le retire',
+    );
+
+    controller.selectFavoritesOnly(true);
+    controller.toggleInSeason();
+    controller.selectSpecies('cantharellus-cibarius');
+    final combined = container.read(mapFiltersProvider);
+    expect(combined.speciesId, 'cantharellus-cibarius');
+    expect(combined.favoritesOnly, isTrue);
+    expect(combined.inSeason, isTrue);
+    expect(combined.edibility, isNull);
+
+    controller.selectSpecies(null);
+    final withoutSpecies = container.read(mapFiltersProvider);
+    expect(withoutSpecies.speciesId, isNull);
+    expect(withoutSpecies.favoritesOnly, isTrue);
+    expect(withoutSpecies.inSeason, isTrue);
+  });
+
   testWidgets('carte globale : overlays, label de zone, pin isolé', (
     tester,
   ) async {
@@ -223,7 +446,9 @@ void main() {
       final semanticsHandle = tester.ensureSemantics();
       final env = await _seededEnv();
 
-      await tester.pumpWidget(_mapApp(env, seededFilter: env.speciesId));
+      await tester.pumpWidget(
+        _mapApp(env, seededFilters: MapFilters(speciesId: env.speciesId)),
+      );
       await tester.pumpAndSettle();
 
       expect(
@@ -291,7 +516,9 @@ void main() {
       );
       final env = (db: db, speciesId: girolle.id, photosDir: minorityPhotos);
 
-      await tester.pumpWidget(_mapApp(env, seededFilter: env.speciesId));
+      await tester.pumpWidget(
+        _mapApp(env, seededFilters: MapFilters(speciesId: env.speciesId)),
+      );
       await tester.pumpAndSettle();
 
       expect(
@@ -751,8 +978,13 @@ void main() {
 
     await tester.tap(find.bySemanticsLabel('Filtrer les spots'));
     await tester.pumpAndSettle();
+    expect(find.text('Filtrer par statut'), findsOneWidget);
     expect(find.text('Filtrer par espèce'), findsOneWidget);
-    expect(find.text('Toutes'), findsOneWidget);
+    expect(
+      find.text('Toutes'),
+      findsNWidgets(2),
+      reason: 'une puce statut « Toutes » et une option espèce « Toutes »',
+    );
     expect(find.text('Girolle'), findsOneWidget);
 
     await tester.tap(find.text('Girolle'));
@@ -770,6 +1002,205 @@ void main() {
 
     await _disposeApp(tester, env.db);
     semanticsHandle.dispose();
+  });
+
+  testWidgets('filtre Favoris : seules les espèces favorites restent', (
+    tester,
+  ) async {
+    final env = await _seededFilterEnv();
+    await CatalogFavoritesRepository(env.db).toggle(env.girolleId);
+    final appEnv = (
+      db: env.db,
+      speciesId: env.girolleId,
+      photosDir: env.photosDir,
+    );
+
+    await tester.pumpWidget(
+      _mapApp(
+        appEnv,
+        catalog: const [_girolleEdible, _amaniteDeadly, _pleuroteHorsSaison],
+        month: 10,
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Zone girolle (Girolle)'), findsOneWidget);
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsOneWidget);
+    expect(
+      find.byType(ShroomPin),
+      findsOneWidget,
+      reason: 'l’amanite est un pin isolé',
+    );
+
+    await tester.tap(find.bySemanticsLabel('Filtrer les spots'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Favoris'));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Filtrer par statut'),
+      findsOneWidget,
+      reason: 'toucher une puce statut ne ferme pas le sheet',
+    );
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Zone girolle (Girolle)'), findsOneWidget);
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsNothing);
+    expect(
+      find.byType(ShroomPin),
+      findsNothing,
+      reason: 'l’amanite n’est pas favorite',
+    );
+    expect(
+      find.text('Favoris'),
+      findsOneWidget,
+      reason: 'la puce Favoris reste sur la carte',
+    );
+
+    await tester.tap(find.bySemanticsLabel('Retirer le filtre'));
+    await tester.pumpAndSettle();
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsOneWidget);
+    expect(find.byType(ShroomPin), findsOneWidget);
+    expect(find.text('Favoris'), findsNothing);
+
+    await _disposeApp(tester, env.db);
+  });
+
+  testWidgets('filtre statut : Comestible puis Mortel, un statut à la fois', (
+    tester,
+  ) async {
+    final env = await _seededFilterEnv();
+    final appEnv = (
+      db: env.db,
+      speciesId: env.girolleId,
+      photosDir: env.photosDir,
+    );
+
+    await tester.pumpWidget(
+      _mapApp(
+        appEnv,
+        catalog: const [_girolleEdible, _amaniteDeadly, _pleuroteHorsSaison],
+        month: 10,
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.bySemanticsLabel('Filtrer les spots'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Comestible'));
+    await tester.pumpAndSettle();
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Zone girolle (Girolle)'), findsOneWidget);
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsOneWidget);
+    expect(
+      find.byType(ShroomPin),
+      findsNothing,
+      reason: 'l’amanite mortelle est masquée',
+    );
+    expect(
+      find.text('Comestible'),
+      findsOneWidget,
+      reason: 'la puce statut est sur la carte',
+    );
+
+    await tester.tap(find.bySemanticsLabel('Filtrer les spots'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Mortel'));
+    await tester.pumpAndSettle();
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Zone girolle (Girolle)'), findsNothing);
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsNothing);
+    expect(
+      find.byType(ShroomPin),
+      findsOneWidget,
+      reason: 'seule l’amanite mortelle reste',
+    );
+    expect(find.text('Mortel'), findsOneWidget);
+
+    await tester.tap(find.bySemanticsLabel('Retirer le filtre'));
+    await tester.pumpAndSettle();
+    expect(find.text('Zone girolle (Girolle)'), findsOneWidget);
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsOneWidget);
+    expect(find.byType(ShroomPin), findsOneWidget);
+
+    await _disposeApp(tester, env.db);
+  });
+
+  testWidgets('filtre De saison : cumul avec le statut Comestible', (
+    tester,
+  ) async {
+    final env = await _seededFilterEnv();
+    final appEnv = (
+      db: env.db,
+      speciesId: env.girolleId,
+      photosDir: env.photosDir,
+    );
+
+    await tester.pumpWidget(
+      _mapApp(
+        appEnv,
+        catalog: const [_girolleEdible, _amaniteDeadly, _pleuroteHorsSaison],
+        month: 10,
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.bySemanticsLabel('Filtrer les spots'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('De saison'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Comestible'));
+    await tester.pumpAndSettle();
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.text('Zone girolle (Girolle)'),
+      findsOneWidget,
+      reason: 'comestible et de saison',
+    );
+    expect(
+      find.text('Zone pleurote (Pleurote en huître)'),
+      findsNothing,
+      reason: 'comestible mais hors saison',
+    );
+    expect(
+      find.byType(ShroomPin),
+      findsNothing,
+      reason: 'de saison mais mortelle',
+    );
+
+    final comestibleChip = find.ancestor(
+      of: find.text('Comestible'),
+      matching: find.byType(MapFilterChip),
+    );
+    await tester.tap(
+      find.descendant(
+        of: comestibleChip,
+        matching: find.bySemanticsLabel('Retirer le filtre'),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(
+      find.byType(ShroomPin),
+      findsOneWidget,
+      reason: 'l’amanite de saison revient sans le statut Comestible',
+    );
+    expect(
+      find.text('Zone pleurote (Pleurote en huître)'),
+      findsNothing,
+      reason: 'De saison est toujours actif',
+    );
+
+    await tester.tap(find.bySemanticsLabel('Retirer le filtre'));
+    await tester.pumpAndSettle();
+    expect(find.text('Zone pleurote (Pleurote en huître)'), findsOneWidget);
+
+    await _disposeApp(tester, env.db);
   });
 
   testWidgets('un spot nommé sans récolte affiche quand même son nom', (
