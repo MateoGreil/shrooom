@@ -10,14 +10,12 @@ class MapOverlays extends StatelessWidget {
     this.activeFilterLabel,
     this.onOpenFilters,
     this.onRemoveFilter,
-    required this.onMarkZone,
     required this.onRecenter,
   });
 
   final String? activeFilterLabel;
   final VoidCallback? onOpenFilters;
   final VoidCallback? onRemoveFilter;
-  final VoidCallback onMarkZone;
   final VoidCallback onRecenter;
 
   @override
@@ -49,15 +47,6 @@ class MapOverlays extends StatelessWidget {
                     onRemove: onRemoveFilter,
                   ),
               ],
-            ),
-          ),
-          Positioned(
-            right: 16,
-            bottom: 336,
-            child: MapFab(
-              icon: 'zone',
-              semanticLabel: l10n.mapMarkZone,
-              onTap: onMarkZone,
             ),
           ),
           Positioned(

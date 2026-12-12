@@ -203,11 +203,6 @@ class AppLocalizationsEn extends AppLocalizations {
   }
 
   @override
-  String recordCoordinatesDetail(Object lat, Object lng) {
-    return 'Lat $lat · Lng $lng';
-  }
-
-  @override
   String get compassNorth => 'N';
 
   @override
@@ -245,7 +240,4 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get mapFilterAll => 'All';
-
-  @override
-  String get mapMarkZone => 'Mark a foraging zone';
 }

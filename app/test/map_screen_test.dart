@@ -222,7 +222,7 @@ void main() {
 
     expect(find.text('Search a place, a species…'), findsOneWidget);
     expect(find.bySemanticsLabel('Filter spots'), findsOneWidget);
-    expect(find.bySemanticsLabel('Mark a foraging zone'), findsOneWidget);
+
     expect(find.bySemanticsLabel('Recenter on my position'), findsOneWidget);
     expect(find.bySemanticsLabel('Remove filter'), findsNothing);
 

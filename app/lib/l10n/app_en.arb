@@ -65,6 +65,5 @@
   "mapFilterSpots": "Filter spots",
   "mapRemoveFilter": "Remove filter",
   "mapFilterBySpecies": "Filter by species",
-  "mapFilterAll": "All",
-  "mapMarkZone": "Mark a foraging zone"
+  "mapFilterAll": "All"
 }

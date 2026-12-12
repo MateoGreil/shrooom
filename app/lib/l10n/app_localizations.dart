@@ -498,12 +498,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All'**
   String get mapFilterAll;
-
-  /// No description provided for @mapMarkZone.
-  ///
-  /// In en, this message translates to:
-  /// **'Mark a foraging zone'**
-  String get mapMarkZone;
 }
 
 class _AppLocalizationsDelegate

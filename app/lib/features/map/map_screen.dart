@@ -13,7 +13,6 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../record/record_controller.dart';
-import '../record/record_flow_screen.dart';
 import 'map_overlays.dart';
 import 'spot_palette.dart';
 
@@ -113,12 +112,6 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   void _recenter() {
     final location = ref.read(currentLocationProvider).value;
     _mapController.move(location ?? _defaultCenter, _recenterZoom);
-  }
-
-  void _openRecordFlow() {
-    Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (_) => const RecordFlowScreen()));
   }
 
   void _removeFilter() {
@@ -338,7 +331,6 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             activeFilterLabel: filterSpecies?.name,
             onOpenFilters: _openFilterSheet,
             onRemoveFilter: _removeFilter,
-            onMarkZone: _openRecordFlow,
             onRecenter: _recenter,
           ),
           const Positioned(left: 0, right: 0, bottom: 0, child: ShroomTabBar()),
