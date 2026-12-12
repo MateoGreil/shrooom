@@ -1,3 +1,4 @@
+import _bootstrap
 import hashlib
 import json
 import sys
@@ -8,7 +9,6 @@ from urllib.parse import unquote, urlsplit
 
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 from gallery import CatalogTaxa
 from sync_catalogue import check_safety_regression

@@ -25,33 +25,33 @@ A mobile app for tracking mushrooms: record your finds, your spots, your photos 
 
 > The foundation needed to start using the app. This is what we build first.
 
-### 💡 Record a find
+### ✅ Record a find
 
 The flow for recording a mushroom you have just found, in this order:
 
-1. **Photo** *(optional)* — taken from the app or picked from the gallery
-2. **Identification** — the user picks a species from the catalogue and cannot create one. The identification can be marked as uncertain.
+1. **Photos** *(optional, up to six)* — taken from the app or picked from the gallery, several at once
+2. **Identification** — the user picks a species from the catalogue and cannot create one. The identification can be marked as uncertain (« à vérifier »).
 3. **Location** — optional, with **3 modes**: *Pin* (pre-filled with the photo's location or the current position, draggable, accuracy circle), *Round area* (handle to adjust the radius), *Point area* (vertices joined automatically); the step can be skipped (a find without a location, absent from the map)
 
-### 💡 Spot map
+### ✅ Spot map
 
 - A map showing all the mushroom spots around you
 - **Filters**: the sheet offers the same filters as the species page — favorites, one edibility status at a time, « De saison » — next to the single-species filter; a spot stays visible when at least one of its species satisfies every active filter
 - **A spot is a geometric shape**: a point, a circle or an area — and it can combine several parts (e.g. circle + area)
 - **Automatic merging**: when a geometry is saved, if it overlaps an existing spot (partly or entirely) it is merged into it (as a new part of the same spot); if it overlaps several spots, they are merged into one; otherwise a new spot is created
 - **Simplification on every save**: any part entirely covered by another is removed (e.g. a circle covered by an area disappears)
-- **Editing a spot**: from its page, a spot can be renamed, deleted, or reshaped — the editor of the record flow lets you redraw it as a pin, a circle or an area, and the new shape replaces the current one (a spot touched by the new shape is merged into it, as when saving a geometry)
+- **Editing a spot**: from its page, a spot can be renamed, deleted, or reshaped — the editor of the record flow lets you redraw it as a pin, a circle or an area, and the new shape replaces the current one; a multi-part spot is replaced as a whole, after an explicit confirmation (a spot touched by the new shape is merged into it, as when saving a geometry)
 - Exact rendering of spots on the map: to be defined
 
 ### ✅ Journal — « Mes champignons »
 
-- **« Espèces »**: offline catalogue, with search and filters. Species can be marked as favorites and found again with the **« Favoris »** filter, including when entering a harvest; the page opens with « Favoris » checked. Each sheet shows the available information (photos, description, habitat, season, edibility) and its sources. Wikipedia excerpts keep their editorial formatting and their links; linked pages open in the browser.
+- **« Espèces »**: offline catalogue, with search and filters. Species can be marked as favorites and found again with the **« Favoris »** filter, including when entering a harvest; arriving on the page checks « Favoris » when the user has favorites, and the picker keeps its own filter state. Each sheet shows the available information (photos, description, habitat, season, edibility) and its sources. Wikipedia excerpts keep their editorial formatting and their links; linked pages open in the browser.
 - **« Récoltes »**: personal finds by date, with counters and the « Peut-être ? » mention on uncertain identifications.
 - From a sheet, access to your harvests of that species and to the map filtered on the species.
 - The picker deliberately limits itself to the species of the catalogue, with no free creation and no generic entry. The catalogue is not exhaustive.
 - **Migration to the catalogue** *(breaking change)*: upgrading from the old schema deletes the free-text species, their harvests and their photos. Named spots stay in place.
 
-### 💡 « Accueil »
+### ✅ « Accueil »
 
 - Finds of the day with **+1** and quick photo upload, and the « Enregistrer un champignon » button
 
@@ -94,6 +94,16 @@ To be defined:
 
 - Extra fields on a find (quantity, notes, weather…)
 - Visit history per spot, productivity index
+
+### Review follow-ups
+
+- **Edibility statuses**: the merge rules demote informed edible sheets to « Non renseigné » — add a « Comestible avec précautions » status and re-audit the catalogue (needs a full regeneration and review)
+- **Catalogue editorial criteria**: inclusion list to review (exotic species, missing French names, missing classic toxic species, species without photos)
+- **Wikipedia pipelines**: derive the plain text from the formatted-tree parser instead of a second regex pipeline, so both always agree on what is hidden
+- **Spot data after a reshape**: harvests stay attached to a spot whose new shape no longer covers them, and a spot page pin cannot show it on the map
+- **Photo intake everywhere**: multi-select with the six-photo cap only exists in the record flow — extend it to the harvest page and « Accueil »
+- **Per-harvest map focus**: the map pin of a harvest filters by species rather than focusing on that harvest
+- **Species dropped from the catalogue**: harvests and favorites of a retired species hit a dead-end sheet — keep a minimal sheet for stored species
 
 ---
 

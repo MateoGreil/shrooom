@@ -1,3 +1,4 @@
+import _bootstrap
 import hashlib
 import io
 import json
@@ -15,7 +16,6 @@ from unittest.mock import Mock, call, patch
 from urllib.error import HTTPError
 from urllib.parse import parse_qs, urlsplit
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import http_cache
 import wikimedia

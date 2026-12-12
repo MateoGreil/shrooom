@@ -1,10 +1,10 @@
+import _bootstrap
 import sys
 import unittest
 from pathlib import Path
 from unittest.mock import Mock, patch
 from urllib.parse import parse_qs, urlsplit
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import sync_catalogue
 import toxicity

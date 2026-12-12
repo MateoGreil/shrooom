@@ -92,13 +92,13 @@ The Forgejo push mirror (SSH deploy key, sync on commit + every 8h) copies branc
 
 Maintainers can drive this whole list with the `/skill:release` skill; `tools/release/publish_release.py` automates the build wait, APK verification, publish, mirror and F-Droid index check.
 
-Before tagging a catalogue update, run the quality gates and review changes to safety statuses, credits and gallery photos. Mention destructive migrations in both the release notes and the corresponding F-Droid changelog.
+Before tagging, run the quality gates (`(cd app && flutter analyze --fatal-infos && flutter test)` and `python3 -m unittest discover -s catalogue/tests`). After a catalogue update, review changes to safety statuses, credits and gallery photos. Mention destructive migrations in both the release notes and the corresponding F-Droid changelog.
 
-1. Bump `version:` in `app/pubspec.yaml` — **both** the name and the build number, e.g. `1.0.0+1` → `1.0.1+2`. The build number is the Android `versionCode`: F-Droid only offers an update when it increases
-2. Commit, then tag with the matching name and push: `git tag v1.0.1 && git push origin v1.0.1`
-3. Review the draft release on Forgejo, then publish it
-4. Run **Mirror release** on Forgejo (Actions → *Mirror release to GitHub* → Run workflow, `tag` = `v1.0.1`)
-5. Check the *Publish F-Droid repo* run on GitHub; the F-Droid client picks up the update on its next refresh
+1. Update the F-Droid metadata in `.github/workflows/publish-fdroid.yml` — `CurrentVersion`, `CurrentVersionCode`, the `Builds` entry, and `metadata/.../changelogs/<build>.txt` (the changelog is the *What's new* text the F-Droid client shows). Read `docs/ci-gotchas.md` first; the GitHub mirror must carry the edit before the mirror run
+2. Bump `version:` in `app/pubspec.yaml` — **both** the name and the build number, e.g. `1.0.0+1` → `1.0.1+2`. The build number is the Android `versionCode`: F-Droid only offers an update when it increases
+3. Commit, then tag with the matching name and push: `git tag v1.0.1 && git push origin v1.0.1` — the release build starts
+4. Review the release notes (English, the app's French labels quoted verbatim), then launch `tools/release/publish_release.py --tag v1.0.1 --notes-file <notes>`; it waits for the build, verifies the APK, publishes the Forgejo release, dispatches the mirror to GitHub and checks the F-Droid index (`versionCode`, APK SHA-256, `whatsNew`). The script is idempotent — safe to re-run after an interruption
+5. The *Publish F-Droid repo* run on GitHub is the last milestone; the F-Droid client picks up the update on its next refresh
 
 ### Signing keys
 

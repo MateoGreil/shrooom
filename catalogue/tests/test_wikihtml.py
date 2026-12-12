@@ -1,8 +1,8 @@
+import _bootstrap
 import sys
 from pathlib import Path
 import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 from wikihtml import claim_role, html_to_text, lead_text, section_text, split_sections
 

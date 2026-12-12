@@ -1,3 +1,4 @@
+import _bootstrap
 import io
 import sys
 import unittest
@@ -8,7 +9,6 @@ from urllib.parse import parse_qs, urlsplit
 
 from PIL import Image, ImageDraw
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import gallery
 import wikimedia
