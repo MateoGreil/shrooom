@@ -13,6 +13,7 @@ import '../../data/repositories/spot_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../harvest/harvest_screen.dart';
 import '../record/record_controller.dart';
 import 'map_overlays.dart';
 import 'spot_palette.dart';
@@ -152,6 +153,43 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     ref.read(mapFilterProvider.notifier).set(null);
   }
 
+  Future<void> _openHarvestAt(LatLng point) async {
+    final spots = ref.read(spotsProvider).value;
+    final finds = ref.read(findsProvider).value;
+    if (spots == null || finds == null) return;
+    final filter = ref.read(mapFilterProvider);
+    final speciesBySpot = _speciesBySpot(finds);
+    final tapped = toGeoPoint(point);
+    for (final spot in spots) {
+      final visible =
+          filter == null ||
+          (speciesBySpot[spot.spot.id]?.contains(filter) ?? false);
+      if (!visible) continue;
+      if (spot.parts.any((part) => geometryContains(part.geometry, tapped))) {
+        await _openLatestHarvestOf(spot.spot.id);
+        return;
+      }
+    }
+  }
+
+  Future<void> _openLatestHarvestOf(String spotId) async {
+    final finds = ref.read(findsProvider).value;
+    if (finds == null) return;
+    final harvests = [
+      for (final item in finds)
+        if (item.find.spotId == spotId) item,
+    ]..sort((a, b) => b.find.foundAt.compareTo(a.find.foundAt));
+    if (harvests.isEmpty) return;
+    await _openHarvest(harvests.first.find.id);
+  }
+
+  Future<void> _openHarvest(String findId) async {
+    if (!mounted) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(builder: (_) => HarvestScreen(findId: findId)),
+    );
+  }
+
   Future<void> _openFilterSheet() async {
     final species = ref.read(speciesProvider).value ?? const <SpeciesEntry>[];
     final l10n = AppLocalizations.of(context);
@@ -277,6 +315,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             color: color,
             label: i == 0 ? label : null,
             labelAnchor: labelAnchor,
+            onTap: i == 0 ? () => _openLatestHarvestOf(spot.spot.id) : null,
             spotId: spot.spot.id,
           ),
         );
@@ -299,7 +338,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             point: LatLng(item.find.latitude!, item.find.longitude!),
             width: 36,
             height: 36,
-            child: const ShroomPin(color: AppColors.terra, size: 32),
+            child: GestureDetector(
+              onTap: () => _openHarvest(item.find.id),
+              child: const ShroomPin(color: AppColors.terra, size: 32),
+            ),
           ),
     ];
   }
@@ -384,6 +426,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
               filter: effectiveFilter,
             ),
             userLocation: userLocation,
+            onTap: _openHarvestAt,
           ),
           MapOverlays(
             activeFilterLabel: filterSpecies?.name,

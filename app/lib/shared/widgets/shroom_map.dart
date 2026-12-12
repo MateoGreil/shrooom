@@ -26,6 +26,7 @@ class SpotShape {
     this.label,
     this.spotId,
     this.labelAnchor,
+    this.onTap,
   });
 
   final SpotGeometry geometry;
@@ -33,6 +34,7 @@ class SpotShape {
   final String? label;
   final String? spotId;
   final GeoPoint? labelAnchor;
+  final VoidCallback? onTap;
 }
 
 /// Carte de base de l'app : tuiles OSM chargées à la demande, marqueurs,
@@ -184,7 +186,12 @@ class _ShroomMapState extends State<ShroomMap> {
                     width: 240,
                     height: 32,
                     alignment: Alignment.center,
-                    child: Center(child: _SpotLabel(shape.label!, shape.color)),
+                    child: Center(
+                      child: GestureDetector(
+                        onTap: shape.onTap,
+                        child: _SpotLabel(shape.label!, shape.color),
+                      ),
+                    ),
                   ),
             ],
           ),
@@ -212,7 +219,12 @@ class _ShroomMapState extends State<ShroomMap> {
     final here = widget.userLocation!;
     return MarkerLayer(
       markers: [
-        Marker(point: here, width: 28, height: 28, child: const _UserDot()),
+        Marker(
+          point: here,
+          width: 28,
+          height: 28,
+          child: const IgnorePointer(child: _UserDot()),
+        ),
       ],
     );
   }

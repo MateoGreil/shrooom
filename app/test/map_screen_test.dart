@@ -3,7 +3,8 @@ import 'dart:io';
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_map/flutter_map.dart' show MarkerLayer;
+import 'package:flutter_map/flutter_map.dart'
+    show MapCamera, MarkerLayer, TileLayer;
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -20,6 +21,7 @@ import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/data/repositories/spot_repository.dart';
+import 'package:shrooom/features/harvest/harvest_screen.dart';
 import 'package:shrooom/features/map/map_screen.dart';
 import 'package:shrooom/features/map/spot_palette.dart';
 import 'package:shrooom/features/record/record_controller.dart';
@@ -394,6 +396,58 @@ void main() {
       await _disposeApp(tester, env.db);
     },
   );
+
+  testWidgets('tap sur une zone → fiche récolte, suppression depuis la carte', (
+    tester,
+  ) async {
+    final env = await _seededEnv();
+    await tester.pumpWidget(_mapApp(env));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('Girolles'));
+    await tester.pumpAndSettle();
+
+    expect(find.byType(HarvestScreen), findsOneWidget);
+    expect(
+      find.text('Girolle'),
+      findsOneWidget,
+      reason: 'la récolte rattachée au spot est ouverte',
+    );
+
+    await tester.tap(find.text('Edit'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(TextButton, 'Delete harvest'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(TextButton, 'Delete harvest').last);
+    await tester.pumpAndSettle();
+
+    expect(find.byType(HarvestScreen), findsNothing);
+    expect(
+      find.text('Girolles'),
+      findsNothing,
+      reason: 'le spot orphelin a disparu de la carte',
+    );
+
+    await _disposeApp(tester, env.db);
+  });
+
+  testWidgets('tap sur une zone de spot ouvre sa page récolte', (tester) async {
+    final env = await _seededEnv();
+    await tester.pumpWidget(_mapApp(env));
+    await tester.pumpAndSettle();
+
+    final camera = MapCamera.of(tester.element(find.byType(TileLayer)));
+    final insideZone = camera.latLngToScreenOffset(
+      const LatLng(48.4068, 2.701),
+    );
+    await tester.tapAt(insideZone);
+    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pumpAndSettle();
+
+    expect(find.byType(HarvestScreen), findsOneWidget);
+
+    await _disposeApp(tester, env.db);
+  });
 
   testWidgets('sheet de filtre : sélection et retrait du filtre local', (
     tester,
