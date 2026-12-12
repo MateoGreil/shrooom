@@ -74,10 +74,24 @@ The flow for recording a mushroom you have just found, in this order:
 2. **Auto-sync via Nextcloud** — automatic synchronization of the backup with a personal Nextcloud
 3. **Cloud backend** — a real online backend: the backup is no longer local
 
+### Share spots
+
+Share all of your spots, or a selection of them, with other people — three modes, for one spot or several at once:
+
+- **Coordinates** — the coordinates of the centre of the zone, as text to copy or send
+- **Maps link** — a link opening the centre of the zone in a maps app (Google Maps, Apple Maps…), to open it right away or to send it
+- **File** — an importable file carrying, for each shared spot, its exact shapes (every part with its vertices), its name and the species found there. Several spots travel in one file: the recipient opens the app, runs the import, picks the file and gets all the sender's spots
+
+To be defined:
+
+- The file format — it could be the one of the backup export, restricted to spots
+- Import of a spot overlapping one already present: merged as when saving a geometry, or kept separate
+- Whether the sender's harvests travel with their spots or only the list of species
+
 ### First batch extensions
 
 - Extra fields on a find (quantity, notes, weather…)
-- Visit history per spot, productivity index, shared spots
+- Visit history per spot, productivity index
 
 ---
 
