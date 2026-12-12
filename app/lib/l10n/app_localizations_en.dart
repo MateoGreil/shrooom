@@ -340,4 +340,21 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get speciesMergeConfirmAction => 'Merge';
+
+  @override
+  String recordPolygonNeedsMore(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count more points to close the zone',
+      one: 'One more point to close the zone',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get speciesDelete => 'Delete species';
+
+  @override
+  String get speciesDeleteConfirm => 'This species has no harvest. Delete it?';
 }

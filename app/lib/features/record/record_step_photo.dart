@@ -53,6 +53,11 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
           ref.read(recordControllerProvider).pin == null) {
         controller.setPin(LatLng(lat, lng));
       }
+      final takenAt = exif.takenAt;
+      if (takenAt != null &&
+          ref.read(recordControllerProvider).foundAt == null) {
+        controller.setFoundAt(takenAt);
+      }
     } on PlatformException {
       return;
     } finally {

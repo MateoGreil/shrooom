@@ -89,6 +89,35 @@ class SpeciesScreen extends ConsumerWidget {
   final String speciesId;
   final String speciesName;
 
+  static bool _isLocated(FindWithDetails entry) =>
+      entry.find.spotId != null ||
+      (entry.find.latitude != null && entry.find.longitude != null);
+
+  Future<void> _confirmDelete(BuildContext context, WidgetRef ref) async {
+    final l10n = AppLocalizations.of(context);
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(l10n.speciesDelete),
+        content: Text(l10n.speciesDeleteConfirm),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: Text(l10n.actionCancel),
+          ),
+          TextButton(
+            style: TextButton.styleFrom(foregroundColor: AppColors.terraInk),
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: Text(l10n.speciesDelete),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true || !context.mounted) return;
+    await ref.read(speciesRepositoryProvider).deleteIfUnused(speciesId);
+    if (context.mounted) Navigator.of(context).maybePop();
+  }
+
   void _openMap(BuildContext context, WidgetRef ref) {
     ref.read(mapFilterProvider.notifier).set(speciesId);
     ref.read(tabIndexProvider.notifier).select(2);
@@ -219,16 +248,17 @@ class SpeciesScreen extends ConsumerWidget {
             const SizedBox(height: 15),
             Text(currentName, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 15),
-            FindCard(
-              leading: const _LocationIcon(),
-              speciesName: l10n.speciesSeeAllFinds,
-              onTap: () => _openMap(context, ref),
-              trailing: const ShroomIcon(
-                'chevron-right',
-                size: 20,
-                color: AppColors.muted,
+            if (finds.any(_isLocated))
+              FindCard(
+                leading: const _LocationIcon(),
+                speciesName: l10n.speciesSeeAllFinds,
+                onTap: () => _openMap(context, ref),
+                trailing: const ShroomIcon(
+                  'chevron-right',
+                  size: 20,
+                  color: AppColors.muted,
+                ),
               ),
-            ),
             if (days.isEmpty) ...[
               const SizedBox(height: 15),
               Text(
@@ -238,6 +268,17 @@ class SpeciesScreen extends ConsumerWidget {
                   fontWeight: FontWeight.w400,
                   color: AppColors.muted,
                   height: 1.5,
+                ),
+              ),
+              const SizedBox(height: 15),
+              Align(
+                alignment: Alignment.centerLeft,
+                child: TextButton(
+                  onPressed: () => _confirmDelete(context, ref),
+                  style: TextButton.styleFrom(
+                    foregroundColor: AppColors.terraInk,
+                  ),
+                  child: Text(l10n.speciesDelete),
                 ),
               ),
             ],

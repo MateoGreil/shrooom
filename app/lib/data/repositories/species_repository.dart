@@ -20,10 +20,27 @@ class SpeciesRepository {
     final key = _keyFor(query);
     if (key.isEmpty) return watchAll().map((list) => list.take(limit).toList());
     return (_db.select(_db.speciesTable)
-          ..where((t) => t.nameKey.like('$key%'))
+          ..where((t) => t.nameKey.like('$key%') | t.nameKey.like('% $key%'))
           ..orderBy([(t) => OrderingTerm(expression: t.name)])
           ..limit(limit))
         .watch();
+  }
+
+  Future<SpeciesEntry?> findByName(String name) async {
+    final key = _keyFor(name);
+    return (_db.select(_db.speciesTable)
+          ..where((t) => t.nameKey.equals(key))
+          ..limit(1))
+        .getSingleOrNull();
+  }
+
+  Future<void> deleteIfUnused(String id) async {
+    await _db.customUpdate(
+      'DELETE FROM species_table WHERE id = ? '
+      'AND NOT EXISTS (SELECT 1 FROM finds_table WHERE species_id = ?)',
+      variables: [Variable.withString(id), Variable.withString(id)],
+      updates: {_db.speciesTable},
+    );
   }
 
   Future<SpeciesEntry> getOrCreateByName(String name) async {

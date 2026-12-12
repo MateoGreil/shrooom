@@ -154,5 +154,22 @@
   "speciesMergeConfirmAction": "Fusionner",
   "@speciesMergeConfirmAction": {
     "description": "Species rename merge confirmation"
+  },
+  "recordPolygonNeedsMore": "{count, plural, =1{Encore 1 point pour fermer la zone} other{Encore {count} points pour fermer la zone}}",
+  "@recordPolygonNeedsMore": {
+    "description": "Shown while drawing a point zone with fewer than 3 points",
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "speciesDelete": "Supprimer l'espèce",
+  "@speciesDelete": {
+    "description": "Species page, when the species has no harvest"
+  },
+  "speciesDeleteConfirm": "Cette espèce n'a aucune récolte. La supprimer ?",
+  "@speciesDeleteConfirm": {
+    "description": "Species page, when the species has no harvest"
   }
 }

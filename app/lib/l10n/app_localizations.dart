@@ -684,6 +684,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Merge'**
   String get speciesMergeConfirmAction;
+
+  /// Shown while drawing a point zone with fewer than 3 points
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{One more point to close the zone} other{{count} more points to close the zone}}'**
+  String recordPolygonNeedsMore(num count);
+
+  /// Species page, when the species has no harvest
+  ///
+  /// In en, this message translates to:
+  /// **'Delete species'**
+  String get speciesDelete;
+
+  /// Species page, when the species has no harvest
+  ///
+  /// In en, this message translates to:
+  /// **'This species has no harvest. Delete it?'**
+  String get speciesDeleteConfirm;
 }
 
 class _AppLocalizationsDelegate

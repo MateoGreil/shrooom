@@ -121,6 +121,8 @@ class RecordDraft {
 }
 
 class RecordController extends Notifier<RecordDraft> {
+  String? _createdSpeciesId;
+
   @override
   RecordDraft build() => RecordDraft();
 
@@ -164,7 +166,9 @@ class RecordController extends Notifier<RecordDraft> {
     final query = state.speciesQuery.trim();
     if (query.isEmpty) return;
     final repo = ref.read(speciesRepositoryProvider);
+    final existed = await repo.findByName(query) != null;
     final entry = await repo.getOrCreateByName(query);
+    if (!existed) _createdSpeciesId = entry.id;
     state = state.copyWith(
       selectedSpeciesId: entry.id,
       selectedSpeciesName: entry.name,
@@ -203,6 +207,10 @@ class RecordController extends Notifier<RecordDraft> {
     final store = ref.read(photoStoreProvider);
     for (final photo in state.photos) {
       await store.deleteTemporary(photo.fileName);
+    }
+    final created = _createdSpeciesId;
+    if (created != null) {
+      await ref.read(speciesRepositoryProvider).deleteIfUnused(created);
     }
     ref.invalidateSelf();
   }

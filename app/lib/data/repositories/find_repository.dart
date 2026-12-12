@@ -301,6 +301,9 @@ class FindRepository {
     });
   }
 
+  Future<void> deleteIfOrphan(String speciesId) =>
+      _deleteOrphanSpecies(speciesId);
+
   Future<void> _deleteOrphanSpecies(String speciesId) async {
     await _db.customUpdate(
       'DELETE FROM species_table WHERE id = ? '

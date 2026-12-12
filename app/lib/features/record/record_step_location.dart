@@ -205,6 +205,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final draft = ref.watch(recordControllerProvider);
+    final draftReady = draft.hasLocation || draft.locationSkipped;
     final locationAsync = ref.watch(currentLocationProvider);
     final userLocation = locationAsync.value;
     final waitingForLocation = locationAsync.isLoading && draft.pin == null;
@@ -218,7 +219,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       footer: FlowFooter(
         label: widget.saveLabel ?? l10n.recordSave,
         icon: 'check',
-        onPressed: _saving ? null : _save,
+        onPressed: _saving || !draftReady ? null : _save,
       ),
       children: [
         SegmentedControl<LocationMode>(
@@ -481,6 +482,10 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       subtitle = draft.locationMode == LocationMode.polygon
           ? l10n.recordPolygonHint
           : l10n.recordLocationUnavailable;
+    } else if (draft.locationMode == LocationMode.polygon &&
+        draft.polygonPoints.length < 3) {
+      title = _formatCoordinates(l10n, point);
+      subtitle = l10n.recordPolygonNeedsMore(3 - draft.polygonPoints.length);
     } else {
       title = _formatCoordinates(l10n, point);
       subtitle = null;
