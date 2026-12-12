@@ -93,11 +93,11 @@ jobs:
           Description: |-
             Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
             gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
-          CurrentVersion: 1.2.0
-          CurrentVersionCode: 9
+          CurrentVersion: 1.3.0
+          CurrentVersionCode: 10
           Builds:
-            - versionName: 1.2.0
-              versionCode: 9
+            - versionName: 1.3.0
+              versionCode: 10
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
@@ -110,6 +110,9 @@ jobs:
           EOF
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/9.txt <<'EOF'
           Several photos can be picked at once from the gallery when recording a find: "Choisir dans la galerie" selects them in one go, within the limit of six photos per record. The place and the date are prefilled from the first selected photo that carries them.
+          EOF
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/10.txt <<'EOF'
+          Spots can be renamed and reshaped from their page (« Modifier le spot »): the shape is saved with the name on « Enregistrer », with a confirmation before replacing a spot made of several parts. The map filters spots like the species page — « Favoris », edibility, « De saison », one species — with removable chips. « Mes champignons → Espèces » opens with « Favoris » checked when you have favorites, and the species picker keeps its own filters. Leaving a species page during a recording asks before discarding the draft. Faster start and map, and several wording fixes.
           EOF
       - name: Extract app icon from the APK
         run: |
