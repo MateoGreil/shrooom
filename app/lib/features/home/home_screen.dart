@@ -10,6 +10,7 @@ import '../../core/theme/app_spacing.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/photos/photo_capture.dart';
 import '../../data/geolocation.dart';
+import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
@@ -226,10 +227,7 @@ class _TodaySection extends ConsumerWidget {
       );
     }
 
-    final total = entries.fold(
-      0,
-      (sum, entry) => sum + (entry.find.quantity ?? 1),
-    );
+    final total = entries.fold(0, (sum, entry) => sum + entry.find.count);
     final groups = _grouped(entries);
 
     return Column(
@@ -291,10 +289,7 @@ class _TodayFindCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final latest = entries.first;
-    final count = entries.fold(
-      0,
-      (sum, entry) => sum + (entry.find.quantity ?? 1),
-    );
+    final count = entries.fold(0, (sum, entry) => sum + entry.find.count);
     return FindCard(
       speciesName: latest.species.name,
       photoFileName: latest.photos.isEmpty

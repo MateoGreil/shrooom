@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "Shrooom uses the camera to photograph the mushrooms you find.";
+"NSPhotoLibraryUsageDescription" = "Shrooom accesses your photo library to import mushroom photos.";
+"NSLocationWhenInUseUsageDescription" = "Shrooom uses your location to place your foraging spots on the map.";

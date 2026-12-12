@@ -91,7 +91,8 @@ bool geometryCovers(SpotGeometry cover, SpotGeometry covered) {
     case SpotArea(:final points):
       switch (cover) {
         case SpotArea(points: final outer):
-          return points.every((v) => pointInPolygon(v, outer));
+          return points.every((v) => pointInPolygon(v, outer)) &&
+              !polygonsEdgesCross(points, outer);
         case SpotCircle():
         case SpotPoint():
           return false;
@@ -246,4 +247,15 @@ GeoPoint boundingBoxCenter(List<SpotGeometry> geometries) {
     }
   }
   return GeoPoint((minLat + maxLat) / 2, (minLng + maxLng) / 2);
+}
+
+bool polygonsEdgesCross(List<GeoPoint> a, List<GeoPoint> b) {
+  for (var i = 0; i < a.length; i++) {
+    final a1 = a[i];
+    final a2 = a[(i + 1) % a.length];
+    for (var j = 0; j < b.length; j++) {
+      if (segmentsIntersect(a1, a2, b[j], b[(j + 1) % b.length])) return true;
+    }
+  }
+  return false;
 }

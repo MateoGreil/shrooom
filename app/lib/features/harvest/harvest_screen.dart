@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:intl/intl.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:path/path.dart' as p;
 
@@ -46,7 +45,7 @@ class HarvestScreen extends ConsumerWidget {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
 
-    final quantity = entry.find.quantity ?? 1;
+    final quantity = entry.find.count;
 
     return Scaffold(
       body: SafeArea(
@@ -237,7 +236,7 @@ class HarvestEditSheet extends StatefulWidget {
 }
 
 class _HarvestEditSheetState extends State<HarvestEditSheet> {
-  late final _quantity = ValueNotifier<int>(widget.entry.find.quantity ?? 1);
+  late final _quantity = ValueNotifier<int>(widget.entry.find.count);
   late final _uncertain = ValueNotifier<bool>(widget.entry.find.uncertain);
   late final _foundAt = ValueNotifier<DateTime>(widget.entry.find.foundAt);
   late final _nameController = TextEditingController(
@@ -259,7 +258,7 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
       context: context,
       initialDate: current,
       firstDate: DateTime(2000),
-      lastDate: DateTime.now().add(const Duration(days: 1)),
+      lastDate: DateTime.now(),
     );
     if (date == null || !mounted) return;
     final time = await showTimePicker(
@@ -536,7 +535,14 @@ class _LocationRow extends StatelessWidget {
                             color: AppColors.muted,
                           ),
                         )
-                      : _coordinates(l10n, latitude, longitude),
+                      : Text(
+                          formatCoordinates(l10n, latitude, longitude),
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w700,
+                            color: AppColors.ink,
+                          ),
+                        ),
                 ),
                 const ShroomIcon(
                   'chevron-right',
@@ -547,22 +553,6 @@ class _LocationRow extends StatelessWidget {
             ),
           ),
         ),
-      ),
-    );
-  }
-
-  Text _coordinates(AppLocalizations l10n, double latitude, double longitude) {
-    final format = NumberFormat.decimalPatternDigits(
-      locale: l10n.localeName,
-      decimalDigits: 3,
-    );
-    return Text(
-      '${format.format(latitude.abs())}° ${latitude >= 0 ? l10n.compassNorth : l10n.compassSouth}'
-      ' · ${format.format(longitude.abs())}° ${longitude >= 0 ? l10n.compassEast : l10n.compassWest}',
-      style: const TextStyle(
-        fontSize: 14,
-        fontWeight: FontWeight.w700,
-        color: AppColors.ink,
       ),
     );
   }

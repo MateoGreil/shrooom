@@ -43,7 +43,7 @@ abstract final class AppTheme {
         .copyWith(
           displaySmall: TextStyle(
             fontFamily: displayFont,
-            fontSize: 34,
+            fontSize: 32,
             fontWeight: FontWeight.w700,
             color: AppColors.ink,
             height: 1.1,
@@ -57,17 +57,17 @@ abstract final class AppTheme {
           ),
           headlineMedium: TextStyle(
             fontFamily: displayFont,
-            fontSize: 26,
+            fontSize: 27,
             fontWeight: FontWeight.w700,
             color: AppColors.ink,
-            height: 1.15,
+            height: 1.1,
           ),
           headlineSmall: TextStyle(
             fontFamily: displayFont,
-            fontSize: 23,
+            fontSize: 26,
             fontWeight: FontWeight.w700,
             color: AppColors.ink,
-            height: 1.2,
+            height: 1.12,
           ),
           titleLarge: TextStyle(
             fontFamily: displayFont,

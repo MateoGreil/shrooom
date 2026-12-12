@@ -3,7 +3,6 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:intl/intl.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../../core/geometry/spot_geometry.dart';
@@ -14,6 +13,7 @@ import '../../data/repositories/spot_repository.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/geo_utils.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/dashed_border.dart';
 import '../../shared/widgets/flow_footer.dart';
 import '../../shared/widgets/location_card.dart';
@@ -148,7 +148,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   Future<void> _recenter() async {
     ref.invalidate(currentLocationProvider);
     var here = await ref.read(currentLocationProvider.future);
-    if (here == null) return;
+    if (here == null || !mounted) return;
     _mapController.move(
       here,
       math.max(_mapController.camera.zoom, _locatedZoom),
@@ -500,10 +500,10 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
           : l10n.recordLocationUnavailable;
     } else if (draft.locationMode == LocationMode.polygon &&
         draft.polygonPoints.length < 3) {
-      title = _formatCoordinates(l10n, point);
+      title = formatCoordinates(l10n, point.latitude, point.longitude);
       subtitle = l10n.recordPolygonNeedsMore(3 - draft.polygonPoints.length);
     } else {
-      title = _formatCoordinates(l10n, point);
+      title = formatCoordinates(l10n, point.latitude, point.longitude);
       subtitle = draft.locationMode == LocationMode.circle
           ? l10n.locationRadius(draft.circleRadiusMeters.round())
           : null;
@@ -526,19 +526,6 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     }
     return LatLng(lat / points.length, lng / points.length);
   }
-}
-
-String _formatCoordinates(AppLocalizations l10n, LatLng point) {
-  final format = NumberFormat.decimalPatternDigits(
-    locale: l10n.localeName,
-    decimalDigits: 3,
-  );
-  return l10n.recordCoordinates(
-    format.format(point.latitude.abs()),
-    point.latitude >= 0 ? l10n.compassNorth : l10n.compassSouth,
-    format.format(point.longitude.abs()),
-    point.longitude >= 0 ? l10n.compassEast : l10n.compassWest,
-  );
 }
 
 class _MapFrame extends StatelessWidget {

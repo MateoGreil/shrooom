@@ -2,12 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../core/theme/app_theme.dart';
 import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/segmented_control.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
 import '../species/species_screen.dart';
@@ -53,7 +55,7 @@ List<_SpeciesRow> _groupedBySpecies(
       entry.species.id,
       () => _SpeciesRow(entry.species),
     );
-    row.total += entry.find.quantity ?? 1;
+    row.total += entry.find.count;
     row.photoFileName ??= entry.photos.isEmpty
         ? null
         : entry.photos.first.fileName;
@@ -76,7 +78,7 @@ List<_DaySection> _groupedByDay(List<FindWithDetails> finds) {
     }
     final section = sections.last;
     section.finds.add(entry);
-    section.total += entry.find.quantity ?? 1;
+    section.total += entry.find.count;
   }
   return sections;
 }
@@ -166,7 +168,13 @@ class _FindsHeader extends StatelessWidget {
               children: [
                 Text(
                   l10n.findsTitle,
-                  style: Theme.of(context).textTheme.headlineMedium,
+                  style: const TextStyle(
+                    fontFamily: AppTheme.displayFont,
+                    fontSize: 30,
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.ink,
+                    height: 1.08,
+                  ),
                 ),
                 const SizedBox(height: 3),
                 Text(
@@ -181,86 +189,15 @@ class _FindsHeader extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 13),
-          _SegmentedControl(mode: mode, onModeSelected: onModeSelected),
-        ],
-      ),
-    );
-  }
-}
-
-class _SegmentedControl extends StatelessWidget {
-  const _SegmentedControl({required this.mode, required this.onModeSelected});
-
-  final int mode;
-  final ValueChanged<int> onModeSelected;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    return Container(
-      decoration: const BoxDecoration(
-        color: AppColors.surfaceAlt,
-        borderRadius: BorderRadius.all(Radius.circular(12)),
-      ),
-      padding: const EdgeInsets.all(3),
-      child: Row(
-        children: [
-          Expanded(
-            child: _Segment(
-              label: l10n.findsBySpecies,
-              active: mode == 0,
-              onTap: () => onModeSelected(0),
-            ),
-          ),
-          Expanded(
-            child: _Segment(
-              label: l10n.findsByDate,
-              active: mode == 1,
-              onTap: () => onModeSelected(1),
-            ),
+          SegmentedControl<int>(
+            segments: [
+              Segment(value: 0, label: l10n.findsBySpecies),
+              Segment(value: 1, label: l10n.findsByDate),
+            ],
+            selected: mode,
+            onChanged: onModeSelected,
           ),
         ],
-      ),
-    );
-  }
-}
-
-class _Segment extends StatelessWidget {
-  const _Segment({
-    required this.label,
-    required this.active,
-    required this.onTap,
-  });
-
-  final String label;
-  final bool active;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      button: true,
-      selected: active,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(10),
-        child: Container(
-          padding: const EdgeInsets.symmetric(vertical: 8),
-          decoration: BoxDecoration(
-            color: active ? AppColors.surface : AppColors.clear,
-            borderRadius: BorderRadius.circular(10),
-            boxShadow: active ? AppColors.segmentShadow : null,
-          ),
-          child: Text(
-            label,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontSize: 15,
-              fontWeight: FontWeight.w800,
-              color: active ? AppColors.ink : AppColors.muted,
-            ),
-          ),
-        ),
       ),
     );
   }
@@ -322,7 +259,7 @@ Widget _findCard(BuildContext context, FindWithDetails entry) {
   return FindCard(
     photoFileName: entry.photos.isEmpty ? null : entry.photos.first.fileName,
     speciesName: entry.species.name,
-    count: entry.find.quantity ?? 1,
+    count: entry.find.count,
     countChip: true,
     uncertain: entry.find.uncertain,
     onTap: () => Navigator.of(context).push(

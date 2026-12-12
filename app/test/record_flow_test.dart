@@ -210,7 +210,13 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text(l10n.harvestDateLabel));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('5'));
+    final now = DateTime.now();
+    final day = now.day > 15 ? 5 : 1;
+    final dayCell = find.descendant(
+      of: find.byType(Dialog),
+      matching: find.text('$day'),
+    );
+    await tester.tap(dayCell.first);
     await tester.pumpAndSettle();
 
     await tester.tap(find.text('OK'));
@@ -228,7 +234,8 @@ void main() {
       () => container.read(findRepositoryProvider).watchAll().first,
     );
     expect(finds, hasLength(1));
-    expect(finds!.single.find.foundAt.day, 5);
+    expect(finds!.single.find.foundAt.day, day);
+    expect(finds.single.find.foundAt.month, now.month);
   });
 
   test(

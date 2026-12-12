@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../l10n/app_localizations.dart';
@@ -7,6 +8,11 @@ class PlusOneButton extends StatelessWidget {
   const PlusOneButton({super.key, this.onPressed});
 
   final VoidCallback? onPressed;
+
+  void _tap() {
+    HapticFeedback.lightImpact();
+    onPressed?.call();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -18,7 +24,7 @@ class PlusOneButton extends StatelessWidget {
         clipBehavior: Clip.antiAlias,
         borderRadius: BorderRadius.circular(AppRadius.md),
         child: InkWell(
-          onTap: onPressed,
+          onTap: onPressed == null ? null : _tap,
           child: const SizedBox(
             width: 46,
             height: 46,

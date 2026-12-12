@@ -158,7 +158,10 @@ class SpotRepository {
             .map((s) => s.spot.id)
             .toList();
         if (otherSpots.isNotEmpty) {
-          final targetName = target.spot.name ?? name;
+          final otherNames = overlapping
+              .where((s) => s.spot.id != targetId && s.spot.name != null)
+              .map((s) => s.spot.name);
+          final targetName = target.spot.name ?? otherNames.firstOrNull ?? name;
           if (targetName != null) {
             await (_db.update(_db.spotsTable)
                   ..where((t) => t.id.equals(targetId)))

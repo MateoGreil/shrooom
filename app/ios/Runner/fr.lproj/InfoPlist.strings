@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "Shrooom utilise la caméra pour photographier les champignons que vous trouvez.";
+"NSPhotoLibraryUsageDescription" = "Shrooom accède à votre galerie pour importer des photos de champignons.";
+"NSLocationWhenInUseUsageDescription" = "Shrooom utilise votre position pour localiser vos spots de cueillette.";

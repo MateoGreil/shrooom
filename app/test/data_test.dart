@@ -636,6 +636,33 @@ void main() {
     await db.close();
   });
 
+  test('recouvrement : une zone concave ne couvre pas une zone qui traverse son échancrure', () {
+    final u = [
+      const GeoPoint(48.400, 2.700),
+      const GeoPoint(48.402, 2.700),
+      const GeoPoint(48.402, 2.704),
+      const GeoPoint(48.400, 2.704),
+      const GeoPoint(48.400, 2.703),
+      const GeoPoint(48.401, 2.703),
+      const GeoPoint(48.401, 2.701),
+      const GeoPoint(48.400, 2.701),
+    ];
+    final bar = [
+      const GeoPoint(48.4005, 2.7005),
+      const GeoPoint(48.4015, 2.7005),
+      const GeoPoint(48.4015, 2.7035),
+      const GeoPoint(48.4005, 2.7035),
+    ];
+    final inside = [
+      const GeoPoint(48.4012, 2.7002),
+      const GeoPoint(48.4018, 2.7002),
+      const GeoPoint(48.4018, 2.7038),
+      const GeoPoint(48.4012, 2.7038),
+    ];
+    expect(geometryCovers(SpotArea(u), SpotArea(bar)), isFalse);
+    expect(geometryCovers(SpotArea(u), SpotArea(inside)), isTrue);
+  });
+
   test('distance haversine : ordre de grandeur contrôlé', () {
     final d = distanceMeters(48.40, 2.35, 48.401, 2.351);
     expect(d, greaterThan(70), reason: '~130 m attendu');

@@ -70,7 +70,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     ]..sort((a, b) => b.find.foundAt.compareTo(a.find.foundAt));
     final total = harvests.fold<int>(
       0,
-      (sum, entry) => sum + (entry.find.quantity ?? 1),
+      (sum, entry) => sum + (entry.find.count),
     );
 
     final nearby = _nearbySpots(spot, allSpots);
@@ -99,7 +99,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
             const SizedBox(height: 15),
             Text(
               spot.spot.name ?? _labelForSpot(spot, harvests, species, l10n).$1,
-              style: Theme.of(context).textTheme.headlineSmall,
+              style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 15),
             FindSectionTitle(label: l10n.spotHarvests, count: total),
@@ -111,7 +111,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
                     ? null
                     : harvests[i].photos.first.fileName,
                 speciesName: harvests[i].species.name,
-                count: harvests[i].find.quantity ?? 1,
+                count: harvests[i].find.count,
                 countChip: true,
                 uncertain: harvests[i].find.uncertain,
                 onTap: () => Navigator.of(context).push(

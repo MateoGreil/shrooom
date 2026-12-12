@@ -83,7 +83,7 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
       context: context,
       initialDate: current,
       firstDate: DateTime(2000),
-      lastDate: DateTime.now().add(const Duration(days: 1)),
+      lastDate: DateTime.now(),
     );
     if (date == null || !mounted) return;
     final time = await showTimePicker(

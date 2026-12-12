@@ -93,18 +93,18 @@ class _FakeGeolocation implements Geolocation {
   );
 }
 
-typedef MapTestEnv = ({AppDatabase db, String speciesId});
+typedef MapTestEnv = ({AppDatabase db, String speciesId, Directory photosDir});
 
 Future<MapTestEnv> _seededEnv() async {
   final db = AppDatabase.forTesting(NativeDatabase.memory());
 
   final speciesRepo = SpeciesRepository(db);
   final spotRepo = SpotRepository(db);
-  final findRepo = FindRepository(
-    db,
-    PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-test-photos')),
-    speciesRepo,
+  final photosDir = Directory.systemTemp.createTempSync(
+    'shrooom-map-test-photos',
   );
+  addTearDown(() => photosDir.deleteSync(recursive: true));
+  final findRepo = FindRepository(db, PhotoStore(photosDir), speciesRepo);
 
   final species = await speciesRepo.getOrCreateByName('Girolle');
   final spot = await spotRepo.upsert(
@@ -129,7 +129,7 @@ Future<MapTestEnv> _seededEnv() async {
     ),
   );
 
-  return (db: db, speciesId: species.id);
+  return (db: db, speciesId: species.id, photosDir: photosDir);
 }
 
 Future<void> _disposeApp(WidgetTester tester, AppDatabase db) async {
@@ -142,9 +142,7 @@ Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
   return ProviderScope(
     overrides: [
       databaseProvider.overrideWithValue(env.db),
-      photoStoreDirProvider.overrideWithValue(
-        Directory('shrooom-map-test-photos'),
-      ),
+      photoStoreDirProvider.overrideWithValue(env.photosDir),
       geolocatorProvider.overrideWithValue(const _FakeGeolocation()),
       currentLocationProvider.overrideWith(
         (ref) => Stream.value(const LatLng(48.405, 2.701)),
@@ -267,9 +265,13 @@ void main() {
       final db = AppDatabase.forTesting(NativeDatabase.memory());
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
+      final minorityPhotos = Directory.systemTemp.createTempSync(
+        'shrooom-map-minority',
+      );
+      addTearDown(() => minorityPhotos.deleteSync(recursive: true));
       final findRepo = FindRepository(
         db,
-        PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-minority')),
+        PhotoStore(minorityPhotos),
         speciesRepo,
       );
       final cepe = await speciesRepo.getOrCreateByName('Cèpe');
@@ -298,7 +300,7 @@ void main() {
           foundAt: DateTime(2026, 10, 13),
         ),
       );
-      final env = (db: db, speciesId: girolle.id);
+      final env = (db: db, speciesId: girolle.id, photosDir: minorityPhotos);
 
       await tester.pumpWidget(_mapApp(env, seededFilter: env.speciesId));
       await tester.pumpAndSettle();
@@ -319,11 +321,11 @@ void main() {
       final db = AppDatabase.forTesting(NativeDatabase.memory());
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
-      final findRepo = FindRepository(
-        db,
-        PhotoStore(Directory.systemTemp.createTempSync('shrooom-map-label')),
-        speciesRepo,
+      final labelPhotos = Directory.systemTemp.createTempSync(
+        'shrooom-map-label',
       );
+      addTearDown(() => labelPhotos.deleteSync(recursive: true));
+      final findRepo = FindRepository(db, PhotoStore(labelPhotos), speciesRepo);
       final girolle = await speciesRepo.getOrCreateByName('Girolle');
       const center = GeoPoint(48.4, 2.7);
       final circle = await spotRepo.upsert(SpotCircle(center, 80));
@@ -349,7 +351,7 @@ void main() {
           foundAt: DateTime(2026, 10, 14),
         ),
       );
-      final env = (db: db, speciesId: girolle.id);
+      final env = (db: db, speciesId: girolle.id, photosDir: labelPhotos);
 
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();
@@ -380,9 +382,13 @@ void main() {
       final db = AppDatabase.forTesting(NativeDatabase.memory());
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
+      final spotPagePhotos = Directory.systemTemp.createTempSync(
+        'shrooom-spot-page',
+      );
+      addTearDown(() => spotPagePhotos.deleteSync(recursive: true));
       final findRepo = FindRepository(
         db,
-        PhotoStore(Directory.systemTemp.createTempSync('shrooom-spot-page')),
+        PhotoStore(spotPagePhotos),
         speciesRepo,
       );
       final girolle = await speciesRepo.getOrCreateByName('Girolle');
@@ -421,7 +427,7 @@ void main() {
           foundAt: DateTime(2026, 10, 12, 9),
         ),
       );
-      final env = (db: db, speciesId: girolle.id);
+      final env = (db: db, speciesId: girolle.id, photosDir: spotPagePhotos);
 
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();
@@ -522,9 +528,13 @@ void main() {
       final db = AppDatabase.forTesting(NativeDatabase.memory());
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
+      final pointSpotPhotos = Directory.systemTemp.createTempSync(
+        'shrooom-point-spot',
+      );
+      addTearDown(() => pointSpotPhotos.deleteSync(recursive: true));
       final findRepo = FindRepository(
         db,
-        PhotoStore(Directory.systemTemp.createTempSync('shrooom-point-spot')),
+        PhotoStore(pointSpotPhotos),
         speciesRepo,
       );
       final pleurote = await speciesRepo.getOrCreateByName('Pleurote');
@@ -540,7 +550,7 @@ void main() {
           foundAt: DateTime(2026, 10, 14),
         ),
       );
-      final env = (db: db, speciesId: pleurote.id);
+      final env = (db: db, speciesId: pleurote.id, photosDir: pointSpotPhotos);
 
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();

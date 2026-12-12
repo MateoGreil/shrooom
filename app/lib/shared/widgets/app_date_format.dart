@@ -35,3 +35,20 @@ String formatDistance(BuildContext context, double meters) {
   }
   return '${NumberFormat.decimalPattern(l10n.localeName).format(meters / 1000)} km';
 }
+
+String formatCoordinates(
+  AppLocalizations l10n,
+  double latitude,
+  double longitude,
+) {
+  final format = NumberFormat.decimalPatternDigits(
+    locale: l10n.localeName,
+    decimalDigits: 3,
+  );
+  return l10n.recordCoordinates(
+    format.format(latitude.abs()),
+    latitude >= 0 ? l10n.compassNorth : l10n.compassSouth,
+    format.format(longitude.abs()),
+    longitude >= 0 ? l10n.compassEast : l10n.compassWest,
+  );
+}

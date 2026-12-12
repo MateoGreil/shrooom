@@ -52,7 +52,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
       days.add(_DayPhotos(day));
     }
     final current = days.last;
-    current.total += entry.find.quantity ?? 1;
+    current.total += entry.find.count;
     if (entry.photos.isEmpty) {
       current.tiles.add(
         _SpeciesTile(

@@ -462,3 +462,18 @@ Tout le contenu est démonstratif et doit venir de la base locale :
 - Après enregistrement, la démo ouvre 02 ; un retour à l'accueil ou un toast de confirmation pourrait être préféré — à décider.
 - Accessibilité : la maquette fournit des libellés aria (à reprendre en `Semantics`), cibles tactiles ≥ 44 px respectées (boutons 44–48).
 - Thème sombre : non dessiné.
+
+## 5. Écarts assumés par rapport à la planche
+
+Décisions prises en implémentation, validées par le mainteneur. Ils ne sont pas des bugs à corriger ; modifier cette liste avant de changer le comportement correspondant.
+
+- **Barre d'onglets** : l'onglet actif est une pilule vert forêt pleine (icône et libellé crème) ; la planche colore seulement le texte et l'icône. Sur la carte, la barre est ancrée sous la carte (`bottomNavigationBar`) et non flottante, pour laisser l'attribution OpenStreetMap visible.
+- **Accueil** : le bouton « Enregistrer un champignon » est ancré au-dessus de la barre d'onglets, avec un fondu crème, au lieu d'être centré dans l'espace restant. La marque affiche un badge vert forêt reprenant l'icône de l'app.
+- **Journal** : onglets « Espèces / Récoltes » au lieu de « Par espèces / Par date ». Les lignes du mode Espèces portent une pastille ×N. Toutes les espèces enregistrées sont listées, même sans récolte.
+- **Libellés des spots** : le nom du spot prime ; sinon le nom de l'espèce dominante, sans pluriel automatique. La couleur d'un spot dérive d'un hash stable de l'identifiant de l'espèce, pas de son rang alphabétique.
+- **Étape 2 (Espèce)** : une carte « Date et heure » permet de choisir le moment de la récolte ; par défaut c'est la date EXIF de la photo, sinon maintenant.
+- **Étape 3 (Lieu)** : la carte affiche les spots existants en gris ; l'enregistrement est bloqué tant qu'une zone à points compte moins de trois points ; le rayon du cercle est affiché ; les modes s'appellent « Repère / Cercle / Zone ».
+- **Écrans ajoutés hors planche** : page récolte (édition, date, suppression), page spot (récoltes du spot, spots proches, renommage, suppression qui détache les récoltes), feuilles d'édition, sélecteur de source photo (caméra ou galerie).
+- **Carte** : le champ de recherche cherche une espèce enregistrée et filtre la carte (pas de géocodage, l'app est hors ligne). Le bouton « Marquer une zone de cueillette » est absent : l'enregistrement passe par l'accueil. Pas d'échelle ni d'indicateur nord.
+- **Navigation** : un retour partagé (« ‹ ») sur les pages espèce, récolte et spot ; taper un onglet depuis une page empilée revient à la racine ; le retour Android depuis Journal ou Carte revient à l'accueil.
+- **Localisation** : demandée seulement à l'ouverture de l'onglet Carte ou de l'étape Lieu, jamais au lancement ; sans position, « Recentrer » affiche un message au lieu de sauter sur un lieu de démonstration.

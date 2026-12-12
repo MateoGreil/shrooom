@@ -119,3 +119,7 @@ class AppDatabase extends _$AppDatabase {
     return NativeDatabase(file);
   });
 }
+
+extension FindQuantity on FindEntry {
+  int get count => quantity ?? 1;
+}
