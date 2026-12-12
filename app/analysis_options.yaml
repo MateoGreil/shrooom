@@ -14,6 +14,7 @@ analyzer:
     - build/**
     - android/**
     - ios/**
+    - macos/**
   errors:
     deprecated_member_use: ignore
 
