@@ -1,0 +1,4 @@
+# Species left out of the catalogue, one scientific name per line.
+#
+# Example:
+# Amanita muscaria

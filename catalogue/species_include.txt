@@ -1,0 +1,5 @@
+# Extra species, one scientific name per line. They are added to the catalogue
+# when they have a French Wikipedia article.
+#
+# Example:
+# Boletus pinophilus
