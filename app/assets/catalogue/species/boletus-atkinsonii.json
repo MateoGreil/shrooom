@@ -87,5 +87,43 @@
    "lookalikes": "<h2>Confusion possible</h2>\n<p><i><a title=\"Boletus nobilissimus\" href=\"https://fr.wikipedia.org/wiki/Boletus_nobilissimus\">Boletus nobilissimus</a></i>, récemment décrit, paraît être à peu près identique à <i>Boletus atkinsonii</i>.\n</p><p><i><a title=\"Boletus variipes\" href=\"https://fr.wikipedia.org/wiki/Boletus_variipes\">Boletus variipes</a></i>, proche, diffère par une stature moins élancée et un stipe avec des <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulations</a> plus évidentes.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Peck Ch, <i>in</i>: Bull. N.Y. State Museum 94: 20, Rept, 58, 1905.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_ref-2\">↑</a> Alexander H. Smith and Harry D. Thiers:  <i>The boletes of Michigan</i>, University of Michigan Herbarium Fungus Monographs, An Harbor, 1971, p. 368\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-atkinsonii.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_347687.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-atkinsonii-66414916.webp",
+   "author": "Tim Shew (Timothy S.) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_687057.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-atkinsonii-66415138.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_630276.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-atkinsonii-66415159.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_630278.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

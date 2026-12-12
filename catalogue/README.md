@@ -38,7 +38,7 @@ The index holds the fields needed for lists and search. `name`, `text`, and `for
 
 The rich excerpts keep original headings and subsections in the selected roles, emphasis, quotes, citation markers, reference lists, tables, and meaningful captions. In-article anchors (including citation and backlink anchors) target the pinned revision; relative Wiki and protocol-relative links become HTTPS links. External HTTP(S) text links are retained. Media and image-only links, embedded or active content, page navigation, and source stylesheets are not bundled. Inline CSS is restricted to text formatting such as font weight, italics, and underlining. No HTML in the excerpts loads an external resource on render.
 
-`ecology` is an empty list. Each sheet stores its ordered credits in `photos` and keeps the first in `photo` for compatibility. The index points to the same cover. A gallery contains directly categorised JPEG, PNG, and WebP files with an eligible licence, sufficient dimensions, and usable attribution; duplicate files are skipped. The sync does not recurse into subcategories, which can contain look-alikes, illustrations, or other taxa.
+`ecology` is an empty list. Each sheet stores its ordered credits in `photos` and keeps the first in `photo` for compatibility. The index points to the same cover. A gallery contains directly categorised JPEG, PNG, and WebP files with an eligible licence, sufficient dimensions, and usable attribution; exact and near-duplicate files are skipped. The sync does not recurse into subcategories, which can contain look-alikes, illustrations, or other taxa.
 
 The species `id` is derived from the scientific name. If a species is renamed, add its old id to the app's migration rather than relying on ids never to change.
 
@@ -51,7 +51,7 @@ python3 -m pip install -r catalogue/requirements.txt
 python3 catalogue/tools/sync_catalogue.py
 ```
 
-A full gallery import has no photo cap and can take hours. Test the size on a separate output before replacing the app bundle. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists counts, warnings, conflicts, and files that could not be downloaded or decoded.
+A gallery import keeps at most ten photos per species: Wikidata primary images first, then files from the species categories. Exact and near-duplicate images (recompressions, resizes, rotations, mirrors) are skipped before counting towards the cap. A full run over the 213 species takes a while; use `--photo-jobs` to download several galleries in parallel. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists counts, warnings, conflicts, and files that could not be downloaded or decoded.
 
 | Option | Effect |
 |---|---|
@@ -62,10 +62,11 @@ A full gallery import has no photo cap and can take hours. Test the size on a se
 | `--ttl-days 3650` | Reuse an older local cache snapshot |
 | `--out DIR` | Write the bundle somewhere else |
 | `--from-bundle DIR` | Reuse the existing sheets and refresh only their photos |
-| `--photo-limit N` | Keep up to N photos per species for a deliberate size-limited preview; omitted means no cap |
+| `--photo-limit N` | Cap photos per species, up to 10 (default 10) |
 | `--photo-size PX` | Maximum side length of the exported images in pixels |
+| `--photo-jobs N` | Download up to 4 galleries in parallel (default 1) |
 
-For a real sample of the uncapped gallery without replacing the app bundle:
+For a real sample of the capped gallery without replacing the app bundle:
 
 ```bash
 python3 catalogue/tools/sync_catalogue.py \

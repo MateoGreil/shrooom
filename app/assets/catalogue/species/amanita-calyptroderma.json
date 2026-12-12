@@ -84,5 +84,43 @@
    "habitat": "<h2>Habitat et répartition</h2>\n<figure><figcaption><i>Amanita calyptroderma</i> à Oakland, Californie.</figcaption></figure>\n<p>Ce champignon forme des <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">mycorhizes</a> avec l'<a title=\"Arbousier d&#x27;Amérique\" href=\"https://fr.wikipedia.org/wiki/Arbousier_d%27Am%C3%A9rique\">arbousier d'Amérique</a> (<i>Arbutus menziesii)</i> dans son aire méridionale (Californie centrale jusqu'à l'état de Washington). Pourtant, dans la partie septentrionale de son aire (Washington jusqu'au sud de Canada), son allié préféré est le Sapin de Douglas (<i><a title=\"Pseudotsuga menziesii\" href=\"https://fr.wikipedia.org/wiki/Pseudotsuga_menziesii\">Pseudotsuga menziesii</a></i>).\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est comestible, mais il faut prendre des précautions en ramassant <i>Amanita capyotroderma</i>, car il se confond facilement avec d'autres espèces du genre <i>Amanita</i> qui comprend quelques-uns des champignons les plus vénéneux, notamment <i><a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">Amanita  phalloides</a></i> et <i><a title=\"Amanita ocreata\" href=\"https://fr.wikipedia.org/wiki/Amanita_ocreata\">Amanita ocreata</a></i>.\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/amanita-calyptroderma.webp",
+   "author": "Alan Rockefeller",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_capyotroderma_group_Oakland.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-calyptroderma-37473184.webp",
+   "author": "Alan Rockefeller",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_calyptroderma_Oakland.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-calyptroderma-71594132.webp",
+   "author": "Ted Melvin (Mycelium Melvin ) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_calyptroderma_G.F._Atk._%26_V.G._Ballen_728029.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-calyptroderma-73791800.webp",
+   "author": "Ben Anderson (btanderson) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_calyptroderma_G.F._Atk._%26_V.G._Ballen_701615.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

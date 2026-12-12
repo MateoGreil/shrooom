@@ -98,5 +98,97 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Très bon comestible<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241670707#cite_note-4\">[4]</a></sup>.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241670707#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=17424\"><i>Cyclocybe</i> </a> (<small><a href=\"http://www.speciesfungorum.org/Names/Names.asp?strGenus=Cyclocybe\">+ liste espèces</a></small>) (<a href=\"http://www.mycobank.org/MycoTaxo.aspx?Link=T&amp;Rec=17424\">+ MycoBank</a>)\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241670707#cite_ref-maublanc_2-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=241670707#cite_ref-maublanc_2-1\">b</a></sup> <a title=\"André Maublanc\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Maublanc\">Maublanc, A.</a>, <i>Champignons comestibles et vénéneux</i>, Sixième édition (1971), revue par <a title=\"Georges Viennot-Bourgin\" href=\"https://fr.wikipedia.org/wiki/Georges_Viennot-Bourgin\">G. Viennot-Bourgin</a>, Ed. Lechevalier. Vol. 2 (texte), page et planche 39\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241670707#cite_ref-3\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> « <a href=\"http://www.speciesfungorum.org/Names/GSDSpecies.asp?RecordID=550610\"><cite style=\"font-style:normal\" lang=\"en\">Species Fungorum, <i>Cyclocybe aegerita (V. Brig.) Vizzini</i></cite></a> », sur <i>Species Fungorum</i>.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241670707#cite_ref-4\">↑</a> « <a href=\"https://web.archive.org/web/20210513161838/https://champyves.pagesperso-orange.fr/champignons/fichier_htm/lames/Agrocybe_cylindracea.html\"><cite style=\"font-style:normal\">Agrocybe cylindracea, Pholiote du peupliers, A.aegerita.</cite></a> » <small>[archive du <time>13 mai 2021</time>]</small>, sur <i>champyves.pagesperso-orange.fr</i> via <a title=\"Internet Archive\" href=\"https://fr.wikipedia.org/wiki/Internet_Archive\">Internet Archive</a> <small>(consulté le <time>2 mars 2020</time>)</small>.\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/cyclocybe-aegerita.webp",
+   "author": "Ramiro Barreiro",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybe_aegerita.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179831.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179846.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179856.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerit3.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179881.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita5.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179900.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerit6.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179904.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita7.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179911.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita8.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179921.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita9.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cyclocybe-aegerita-2179944.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agrocybeaegerita10.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

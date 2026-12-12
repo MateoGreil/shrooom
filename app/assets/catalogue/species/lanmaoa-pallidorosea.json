@@ -86,5 +86,97 @@
    "habitat": "<h3>Habitat</h3>\n<p>Mycorhiziens avec les feuillus - peut-être exclusivement de chênes; seul ou dispersés, parfois grégaire. \nConnu dans les états de New York, en Virginie occidentale, Caroline du Nord, et dans l'Illinois.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_ref-1\">↑</a> Selon Bessette et collaborateurs (2000)\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_ref-2\">↑</a> Ernst Both (1998)\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/lanmaoa-pallidorosea.webp",
+   "author": "I. G. Safonov (IGSafonov) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_245628.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-66113337.webp",
+   "author": "dario.z (dario13) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_774451.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-66113461.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_643750.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-66113540.webp",
+   "author": "I. G. Safonov (IGSafonov) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_762874.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-69185142.webp",
+   "author": "I. G. Safonov (IGSafonov) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_Both_245634.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-69185144.webp",
+   "author": "I. G. Safonov (IGSafonov) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_Both_245633.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-135064054.webp",
+   "author": "Nova Patch (they/them)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanmaoa_pallidorosea_23155772.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-135064958.webp",
+   "author": "Richard Jacob",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanmaoa_pallidorosea_87057489.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-135064999.webp",
+   "author": "Nova Patch (they/them)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanmaoa_pallidorosea_23155784.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lanmaoa-pallidorosea-135065007.webp",
+   "author": "Nova Patch (they/them)",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lanmaoa_pallidorosea_23389191.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

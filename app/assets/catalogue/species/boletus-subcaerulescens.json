@@ -59,7 +59,15 @@
    "edibility": "excellent comestible, proche de boletus edulis européen."
   }
  },
- "photo": null,
+ "photo": {
+  "file": "photos/boletus-subcaerulescens.webp",
+  "author": "Dave in NE PA (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_subcaerulescens_35861.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
  "taxon": {
   "wikidataId": "Q2909374",
   "gbifTaxonKey": 6015325,
@@ -73,9 +81,7 @@
   }
  },
  "quality": {
-  "warnings": [
-   "noPhoto"
-  ]
+  "warnings": []
  },
  "formattedText": {
   "fr": {
@@ -85,5 +91,16 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-1\">↑</a> North American Boletes, A Color Guide to the Fleshy Pored Mushrooms (Syracuse): 161, 2000.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-2\">↑</a> Lamoureux Yves &amp; Després Jean, <i>Champignons du Québec</i>, Tome 1, Les bolets, Cercle des mycologues de Montréal inc., Montréal 1997. \n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-subcaerulescens.webp",
+   "author": "Dave in NE PA (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_subcaerulescens_35861.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  }
+ ]
 }

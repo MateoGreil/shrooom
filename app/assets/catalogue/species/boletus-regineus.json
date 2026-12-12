@@ -85,5 +85,16 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr>|Arora, <i>Three new taxa ...</i>; 2008: Etymology: regineus, with the quality of a queen; queenly\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-2\">↑</a> Arora, Economic Botany 63(3): 374. 2008. \n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-3\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-4\">↑</a> Dentinger, Bryn T.M. et. al,  <i>Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</i>. Molecular Phylogenetics and Evolution 57: 1276–1292. 2010\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-5\">↑</a> Arora, D. (2008). California Porcini: Three New Taxa, Observations on Their Harvest, and the Tragedy of No Commons. Economic Botany 62(3): 356-375\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-regineus.webp",
+   "author": "Ryane Snow",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_regineus_28082.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  }
+ ]
 }

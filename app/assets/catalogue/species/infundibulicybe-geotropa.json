@@ -113,5 +113,97 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>C'est un comestible de valeur moyenne, dont le pied fibreux et généralement rejeté, devient assez coriace s'il n'est pas dégusté à l'état juvénile.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-1\">↑</a> Species Fungorum, 9.0, Sep 2010\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>2 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>\n<h2>Bibliographie</h2>\n<ul><li>Régis Courtecuisse et Bernard Duhem : <i>Guide des champignons de France et d'Europe</i> (Delachaux &amp; Niestlé, 1994), <abbr title=\"page\">p.</abbr> 172.</li></ul>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/infundibulicybe-geotropa.webp",
+   "author": "© Achim Lammerts (Syntaxys) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2025-10-26_D500-1240_Achim-Lammerts_Infundibulicybe-geotropa.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-1090217.webp",
+   "author": "Pau Cabot",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_geotropa.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-3212941.webp",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_geotropa_JPG1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-4394211.webp",
+   "author": "James Sowerby",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Coloured_Figures_of_English_Fungi_or_Mushrooms_-_t._61.png",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-8469767.webp",
+   "author": "Charles Sommer",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Group_of_mature_Clitocybe_geotropa.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-8469815.webp",
+   "author": "Charles Sommer",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Adolesent_Clitocybe_geotropa.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-8469830.webp",
+   "author": "Charles Sommer",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:2Clitocybe_geotropa.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-12291692.webp",
+   "author": "ceridwen",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%27Fairy_ring%27_in_the_forest_-_geograph.org.uk_-_274456.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-14178117.webp",
+   "author": "Alan Murray-Rust",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fine_fungus_-_geograph.org.uk_-_1432670.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-geotropa-14313150.webp",
+   "author": "M J Richardson",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_geotropa_-_geograph.org.uk_-_1568108.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

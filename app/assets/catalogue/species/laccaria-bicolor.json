@@ -89,5 +89,97 @@
    "description": "<h2>Description</h2>\n<p>Le chapeau de 3 à 7 cm, hémisphérique devient vite convexe puis étalé et mamelonné, à <a title=\"Cuticule\" href=\"https://fr.wikipedia.org/wiki/Cuticule\">cuticule</a> glabre ou finement duveteuse, à marge très ondulée et irrégulière en vieillissant, de couleur brun-rose à ocre.\n</p><p>Les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> adnées à échancrées sont espacées, doublées de lamelles et de lamellules, de couleur lilas clair ou rose lilacin mais parfois plus foncées.\n</p><p>Pas d'anneau.\n</p><p>Le pied est long, souvent flexueux ou tordu, de même couleur ou un peu plus foncé que le chapeau, de couleur lilas à violet à la base.\n</p><p>L'odeur est faiblement fruitée.\n</p><p>Période de cueillette : à partir de la fin du printemps et jusqu'à la fin de l'automne.\n</p><p><a title=\"Biotope\" href=\"https://fr.wikipedia.org/wiki/Biotope\">Biotopes</a> : lisières, clairières et bords des chemins des bois de <a title=\"Conifère\" href=\"https://fr.wikipedia.org/wiki/Conif%C3%A8re\">conifères</a> mais aussi des bois de <a title=\"Feuillu\" href=\"https://fr.wikipedia.org/wiki/Feuillu\">feuillus</a>, bois de feuillus où il apprécie la présence des <a title=\"Chêne\" href=\"https://fr.wikipedia.org/wiki/Ch%C3%AAne\">chênes</a> et des <a title=\"Hêtre commun\" href=\"https://fr.wikipedia.org/wiki/H%C3%AAtre_commun\">hêtres</a>.\n</p><p>Ce champignon se développe le plus souvent en groupes de quelques individus disséminés. Quoique moins apprécié que son cousin, le « laqué », il est parfaitement comestible.\n</p>",
    "lookalikes": "<h3>Confusions possibles</h3>\n<p>On peut le confondre avec le <a title=\"Laccaire laqué\" href=\"https://fr.wikipedia.org/wiki/Laccaire_laqu%C3%A9\">laccaire laqué</a> (<i>Laccaria laccata</i>) et le <a title=\"Laccaire farineux (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Laccaire_farineux&amp;action=edit&amp;redlink=1\">laccaire farineux</a> ou encore avec <i>Laccaria laccata var.pseudobicolor</i> dont la base du pied n'est pas violette.\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/laccaria-bicolor.webp",
+   "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-09-22_Laccaria_bicolor_(Maire)_P.D._Orton_270921_crop.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-17468999.webp",
+   "author": "Ryane Snow (snowman) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-11-23_Laccaria_bicolor_(Maire)_P.D._Orton_184171.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-17469007.webp",
+   "author": "Ryane Snow (snowman) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-11-23_Laccaria_bicolor_(Maire)_P.D._Orton_184170.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-21998112.webp",
+   "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-09-22_Laccaria_bicolor_(Maire)_P.D._Orton_270922.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-21998118.webp",
+   "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-10-10_Laccaria_bicolor_(Maire)_P.D._Orton_270798.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-21998126.webp",
+   "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-10-10_Laccaria_bicolor_(Maire)_P.D._Orton_270796.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-21998137.webp",
+   "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-09-22_Laccaria_bicolor_(Maire)_P.D._Orton_270921.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-30182889.webp",
+   "author": "Ian Kirk from Broadstone, Dorset, UK",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fungi_(10100479656).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-45021749.webp",
+   "author": "C.P",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fungal_mineral_weathering.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-bicolor-61916780.webp",
+   "author": "Dick Culbert from Gibsons, B.C., Canada",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Laccaria_bicolor_(32942930782).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

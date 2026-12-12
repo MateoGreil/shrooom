@@ -115,5 +115,97 @@
    "lookalikes": "<h2>Confusion</h2>\n<p>La pézize orangée peut être confondu avec la pézize écarlate (<a title=\"Sarcoscypha coccinea\" href=\"https://fr.wikipedia.org/wiki/Sarcoscypha_coccinea\">Sarcoscypha coccinea</a>)<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_note-:0-1\">[1]</a></sup>. Cette dernière est de couleur rouge-orangé. Elle a un court stipe et pousse sur du bois.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:0_1-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:0_1-1\">b</a></sup> « <a href=\"http://mycorance.free.fr/valchamp/aleuria_aurantia.htm\"><cite style=\"font-style:normal\">Pézize orangée</cite></a> », sur <i>Memento des champignons</i> <small>(consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:1_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:1_2-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:1_2-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:1_2-3\">d</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-:1_2-4\">e</a></sup> « <a href=\"https://smartchampi.univ-rouen.fr/champignons/aleuria-aurantia.html\"><cite style=\"font-style:normal\">Aleuria aurantia</cite></a> », sur <i>Smartchampi</i> <small>(consulté le <time>24 février 2026</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-3\">↑</a> « <a href=\"https://www.guidedeschampignons.com/produit/pezize-orangee-aleuria-aurantia-comestible-mediocre/\"><cite style=\"font-style:normal\">PÉZIZE ORANGÉE</cite></a> », sur <i>Le guide des champignons</i> <small>(consulté le <time>24 février 2026</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=242034810#cite_ref-4\">↑</a> « <a href=\"https://web.archive.org/web/20260722204639/https://www.aujardin.info/champignons/aleuria-aurantia.php\">Pezize orangée</a> », sur <i>Aujardin.info</i>, <time>25 juin 2018</time> <small>(version du <time>22 juillet 2026</time> sur <a title=\"Internet Archive\" href=\"https://fr.wikipedia.org/wiki/Internet_Archive\">archive.org</a>)</small>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/aleuria-aurantia.webp",
+   "author": "The High Fin Sperm Whale",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_(Orange_Peel_Fungus).JPG",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-744844.webp",
+   "author": "Auteur inconnu",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_(Pers.)_Fuckel_1870.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-9585794.webp",
+   "author": "Traumrune",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_01.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-9585869.webp",
+   "author": "Traumrune",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_03.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-11759179.webp",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_-_St-Hubert_1.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-12209650.webp",
+   "author": "Aiwok",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-13677036.webp",
+   "author": "Lairich Rig",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_fungus_-_Coprobia_granulata_-_geograph.org.uk_-_989043.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-16548708.webp",
+   "author": "RussianSpy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_(September_2011)_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-16548709.webp",
+   "author": "RussianSpy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Aleuria_aurantia_(September_2011)_02.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/aleuria-aurantia-20143231.webp",
+   "author": "born1945 from Hillsboro, Oregon, USA",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-11-15_Aleuria_aurantia_6364528013_1a6a132e3e_o.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

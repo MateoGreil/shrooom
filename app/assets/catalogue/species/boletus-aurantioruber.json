@@ -65,5 +65,34 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=207923950#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> BTM Dentinger <i><abbr title=\"et alii (et d’autres)\">et al.</abbr></i>, « <cite style=\"font-style:normal\" lang=\"en\">Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</cite> », <i><span lang=\"en\">Molecular Phylogenetics and Evolution</span></i>, <abbr title=\"volume\">vol.</abbr> 57, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>2010</time>, <abbr title=\"pages\">p.</abbr> 1276–1292 <small>(<a href=\"http://www.sciencedirect.com/science/article/pii/S1055790310004100\">lire en ligne</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=207923950#cite_ref-2\">↑</a> Bessette, A.R.; Bessette, A.E.; Neill, W.J.\n<i>Mushrooms of Cape Cod and the National Seashore</i>, pp 1-177, 2001\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=207923950#cite_ref-3\">↑</a> Université du Michigan, <i><a title=\"Herbier mycologique\" href=\"https://fr.wikipedia.org/wiki/Herbier_mycologique\">fungarium</a></i>, récolté à Harlow Creek area, road 550, Marquette Co., MI, USA\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-aurantioruber.webp",
+   "author": "Murmansk2020",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_aurantioruber.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-aurantioruber-113430713.webp",
+   "author": "We are the champignons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_aurantioruber_(Massachusetts,_USA)_2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-aurantioruber-113430714.webp",
+   "author": "We are the champignons",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_aurantioruber_(Massachusetts,_USA)_1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

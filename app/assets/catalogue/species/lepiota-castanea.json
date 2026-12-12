@@ -96,5 +96,88 @@
   "fr": {
    "intro": "<p><i><b>Lepiota castanea</b></i>, la <b>lépiote châtain</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p><p>Moyennement toxique, il est préférable de ne pas la consommer.\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/lepiota-castanea.webp",
+   "author": "Ryane Snow (snowman) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_70848.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-28045681.webp",
+   "author": "J.E.Lange",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Jakob_E._Lange-_Flora_agaricina_Danica._Vol._1-_TAB._12.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-63553330.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eichhof_06.08.2017_Chestnut_Dapperling_-_Lepiota_castanea_(37225736221).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-63553334.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eichhof_06.08.2017_Chestnut_Dapperling_-_Lepiota_castanea_(37225736491).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-63553345.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eichhof_06.08.2017_Chestnut_Dapperling_-_Lepiota_castanea_(37225736091).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-75369252.webp",
+   "author": "jacilluch",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_-_Lepiota_casta%C3%B1a_(8288009737).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-83210867.webp",
+   "author": "Dominicus Johannes Bergsma",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kastanjeparasolzwam_(Lepiota_castanea)_(d.j.b.)_02.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-83210868.webp",
+   "author": "Dominicus Johannes Bergsma",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kastanjeparasolzwam_(Lepiota_castanea)_(d.j.b.)_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lepiota-castanea-93013793.webp",
+   "author": "Jakob Emanuel Lange",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Lange_-_Lepiota_castanea.png",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

@@ -89,5 +89,97 @@
    "intro": "<p><i>Russula brevipes</i></p>\n\n<p><i><b>Russula brevipes</b></i>, la <b>Russule à pied court</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Russulacée\" href=\"https://fr.wikipedia.org/wiki/Russulac%C3%A9e\">Russulacées</a>.\nC'est un comestible très médiocre.\n</p>",
    "references": "<h2>Références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-2\">c</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-MycoBank3_d%C3%A9cembre_2023_1-3\">d</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#cite_ref-OEPP3_d%C3%A9cembre_2023_2-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=231928157#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/russula-brevipes.webp",
+   "author": "Joseph O'Brien, USDA Forest Service, Bugwood.org",
+   "license": "CC BY 3.0 us",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_5058053.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-12035032.webp",
+   "author": "The High Fin Sperm Whale",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes.JPG",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-31578863.webp",
+   "author": "Randy (Randy L.)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_380443.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-48673873.webp",
+   "author": "USFWS - Pacific Region",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_(23822397866).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-125143982.webp",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_-_Mendocino_Coast_Botanical_Gardens_-_November_2022_-_Sarah_Stierch.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-126694991.webp",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_-_December_2022_-_Sarah_Stierch_02.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-126694992.webp",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_-_December_2022_-_Sarah_Stierch_03.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-126695024.webp",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_-_December_2022_-_Sarah_Stierch_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-126870046.webp",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_-_December_16_2022_-_Sarah_Stierch_02.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-brevipes-126870047.webp",
+   "author": "Missvain",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_brevipes_-_December_16_2022_-_Sarah_Stierch_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

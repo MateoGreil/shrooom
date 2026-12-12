@@ -87,5 +87,25 @@
    "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>Souvent vendu hors de Chine comme <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> séché.\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-gertrudiae.webp",
+   "author": "Bill (boletebill)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96343.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-gertrudiae-12561427.webp",
+   "author": "Bill (boletebill) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96342.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

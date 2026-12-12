@@ -94,5 +94,61 @@
    "description": "<h2>Description</h2>\n<ul><li>Chapeau d'un diamètre de 4 à 12 <abbr title=\"centimètre\">cm</abbr>, convexe puis étalé et légèrement déprimé, orangé, couvert d'une <a title=\"Pruine\" href=\"https://fr.wikipedia.org/wiki/Pruine\">pruine</a> blanchâtre par temps sec.</li>\n<li><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a> serrées, inégales, fourchues, orangées, <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">sporée</a> jaune pâle.</li>\n<li><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Pied</a> de 4 à 7 <abbr title=\"centimètre\">cm</abbr>, farci puis creux, de la couleur des lames et couvert de <a title=\"Glossaire botanique\" href=\"https://fr.wikipedia.org/wiki/Glossaire_botanique#S\">scrobicules</a> plus foncés.</li>\n<li>Chair cassante, blanchâtre, à l'odeur aigre ; <a title=\"Latex (botanique)\" href=\"https://fr.wikipedia.org/wiki/Latex_(botanique)\">latex</a> assez abondant, blanchâtre.</li></ul>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=200505539#cite_ref-Hesler1960_1-0\">↑</a> Hesler LR, Smith AH., « <cite style=\"font-style:normal\">Studies of <i>Lactarius</i> – II. The N.A. Species of Sections <i>Scrobiculus</i>, <i>Crocei</i>, <i>Theiogali</i> and <i>Vellus</i></cite> », <i>Brittonia</i>, <abbr title=\"volume\">vol.</abbr> 12, <abbr title=\"numéro\">n<sup>o</sup></abbr> 4,‎ <time>1960</time>, <abbr title=\"pages\">p.</abbr> 305–60 <small>(<a title=\"JSTOR\" href=\"https://fr.wikipedia.org/wiki/JSTOR\">JSTOR</a> <a href=\"https://jstor.org/stable/2805123\">2805123</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=200505539#cite_ref-H&amp;S_pp._317-19_2-0\">↑</a> Hesler and Smith (1979), pp. 317–19.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=200505539#cite_ref-MycoBank16_janvier_2023_3-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=200505539#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>16 janvier 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/lactarius-vinaceorufescens.webp",
+   "author": "Herbert Baker (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vinaceorufescens_58725.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vinaceorufescens-11294715.webp",
+   "author": "Herbert Baker (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vinaceorufescens_58726.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vinaceorufescens-11294737.webp",
+   "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vinaceorufescens_62303.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vinaceorufescens-44458226.webp",
+   "author": "natureluvr01",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vinaceorufescens_(7996933207).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vinaceorufescens-44458316.webp",
+   "author": "natureluvr01",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vinaceorufescens_(7986139301).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vinaceorufescens-44458336.webp",
+   "author": "natureluvr01",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vinaceorufescens_(7986138753).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

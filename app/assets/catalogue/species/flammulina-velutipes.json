@@ -153,5 +153,97 @@
    "habitat": "<h2>Habitat</h2>\n<p>Sur bois mort de feuillus (en particulier de <i><a title=\"Salix\" href=\"https://fr.wikipedia.org/wiki/Salix\">Salix</a></i>, <i><a title=\"Fagus\" href=\"https://fr.wikipedia.org/wiki/Fagus\">Fagus</a></i> et <i><a title=\"Alnus\" href=\"https://fr.wikipedia.org/wiki/Alnus\">Alnus</a></i>), parfois sur arbres vivants et affaiblis, en hiver. En bouquets.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=237949547#cite_ref-:0_1-0\">↑</a> Philippe Silar et Fabienne Malagnac, <cite>Les champignons redécouverts</cite>, Paris, <a title=\"Éditions Belin\" href=\"https://fr.wikipedia.org/wiki/%C3%89ditions_Belin\">Belin</a>, <time>2013</time>, 232 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-7011-5902-7\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-7011-5902-7\">978-2-7011-5902-7</a>)</small>, <abbr title=\"chapitre(s)\">chap.</abbr> 9 (« Champignons et alimentation »), <abbr title=\"page\">p.</abbr> 160\n</li>\n</ol></div>\n</div>\n<h2>Références externes</h2>\n<ul><li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=330940\"><i>Flammulina velutipes</i> </a></li>\n<li><abbr title=\"Langue : anglais\">(en)</abbr> <i><span lang=\"en\"><a title=\"Catalogue of Life\" href=\"https://fr.wikipedia.org/wiki/Catalogue_of_Life\">Catalogue of Life</a></span></i> : <a href=\"https://www.catalogueoflife.org/data/taxon/6J82Y\"><i>Flammulina velutipes</i> (Curtis) Singer</a> <small>(consulté le <time>17 décembre 2020</time>)</small></li>\n<li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"National Center for Biotechnology Information\" href=\"https://fr.wikipedia.org/wiki/National_Center_for_Biotechnology_Information\">NCBI</a></i> : <a href=\"https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&amp;id=38945\"><i>Flammulina velutipes</i></a> (<a href=\"http://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?lin=s&amp;p=has_linkout&amp;id=38945\">taxons inclus</a>)</li>\n<li><a href=\"http://www.mycomontreal.qc.ca/portraits/collybie.htm\">La Collybie à pied velouté</a></li>\n<li><a href=\"http://pagesperso-orange.fr/champyves/champignons/fichier_htm/lames/collybie_pied_veloute.htm\">Le site aux mille champignons</a></li>\n<li><a href=\"http://www.world-mushroom.com/enoki/e_enokitake.htm\"><i>Cultivation of Flammulina velutipes</i></a></li></ul>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/flammulina-velutipes.webp",
+   "author": "Eric Steinert",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_04.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056069.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_004_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056075.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_002_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056079.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_001_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056083.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_003_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056085.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_006_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056088.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_007_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-7056090.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Flammulina_005_pl.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-10542525.webp",
+   "author": "Luridiformis",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Flam.vel.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/flammulina-velutipes-18092285.webp",
+   "author": "4028mdk09",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Baumstamm_mit_Flammulina_velutipes.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

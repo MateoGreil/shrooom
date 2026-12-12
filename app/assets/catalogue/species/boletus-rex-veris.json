@@ -85,5 +85,52 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Boletus rex-veris est comestible et délicieux. Il a une valeur commerciale dans les zones où il est prolifique. Boletus rex-veris est comestible et peut être conservé et cuit.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-1\">↑</a> Arora, D.. California Porcini: Three New Taxa, Observations on Their Harvest, and the Tragedy of No Commons. Economic Botany 62(3): 356-375, 2008\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-2\">↑</a> USA: Spring king bolete.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-3\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-4\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> BTM Dentinger <i><abbr title=\"et alii (et d’autres)\">et al.</abbr></i>, « <cite style=\"font-style:normal\" lang=\"en\">Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</cite> », <i><span lang=\"en\">Molecular Phylogenetics and Evolution</span></i>, <abbr title=\"volume\">vol.</abbr> 57, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>2010</time>, <abbr title=\"pages\">p.</abbr> 1276–1292 <small>(<a href=\"http://www.sciencedirect.com/science/article/pii/S1055790310004100\">lire en ligne</a>)</small>\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-rex-veris.webp",
+   "author": "Ron Pastorino",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_rex-veris_42967.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-rex-veris-15566306.webp",
+   "author": "Leyo",
+   "license": "CC BY-SA 2.5 ch",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ch/deed.fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Fichtensteinpilz_Rocky_Mountain_National_Park.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-rex-veris-43571533.webp",
+   "author": "Alan Rockefeller",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus.rex-veris.ar.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-rex-veris-71269873.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_rex-veris_D._Arora_%26_Simonini_148031.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-rex-veris-90142466.webp",
+   "author": "Alan Rockefeller",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rexveris.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

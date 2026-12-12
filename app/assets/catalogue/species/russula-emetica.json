@@ -170,5 +170,97 @@
    "edibility": "<h2>Intoxication / Symptômes</h2>\n<p>La Russule émétique est un <a title=\"Champignon toxique\" href=\"https://fr.wikipedia.org/wiki/Champignon_toxique\">champignon toxique</a> qui peut créer des troubles gastro-intestinaux. Le symptôme le plus connu est le vomissement. En général, il apparaît très rapidement après ingestion<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_note-mucomicmac-4\">[4]</a></sup>.\n</p>",
    "references": "<h2>Bibliographie</h2>\n<ul><li>Les Champignons, Roger Phillips, éditions Solar,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-00640-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-00640-0\">2-263-00640-0</a>)</small></li>\n<li>Champignons du Nord et du Midi, <a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, tome V / IX, Hachette,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-499-0649-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-499-0649-0\">84-499-0649-0</a>)</small></li>\n<li>Champignons, Jakob Schlitter &amp; Fred Waldvogel, Editions Silva, Zürich 1972</li></ul>\n<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-INPN29_novembre_2022_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#INPN\">MNHN &amp; OFB [Ed]. 2003-présent. <i>Inventaire national du patrimoine naturel</i> (INPN), Site web : https://inpn.mnhn.fr, consulté le <time>29 novembre 2022</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-OEPP29_novembre_2022_2-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>29 novembre 2022</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-mycoquebec_3-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-mycoquebec_3-1\">b</a></sup> « <a href=\"https://www.mycoquebec.org/\"><cite style=\"font-style:normal\">Les champignons du Québec</cite></a> », sur <i>www.mycoquebec.org</i> <small>(consulté le <time>18 novembre 2022</time>)</small>.\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-mucomicmac_4-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-mucomicmac_4-1\">b</a></sup> « <a href=\"https://www.mycomicmac.com/champignon/russule-emetique.php\"><cite style=\"font-style:normal\">Russule Émétique</cite></a> », sur <i>www.mycomicmac.com</i> <small>(consulté le <time>29 novembre 2022</time>)</small>.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#cite_ref-GBIF29_novembre_2022_5-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=206646941#GBIF\">GBIF Secretariat. GBIF Backbone Taxonomy. Checklist dataset https://doi.org/10.15468/39omei accessed via GBIF.org, consulté le <time>29 novembre 2022</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/russula-emetica.webp",
+   "author": "Bob (Bobzimmer) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_emetica_117475.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-3554810.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_emetica_-_Lindsey_3a.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-3554812.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_emetica_-_Lindsey_3b.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-3554819.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_emetica_-_Lindsey_4a.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-3554822.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_emetica_-_Lindsey_4b.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-4863345.webp",
+   "author": "Dohduhdah",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom-IMG_3269.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-4863351.webp",
+   "author": "Dohduhdah",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom-IMG_3300.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-4863355.webp",
+   "author": "Dohduhdah",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom-IMG_3303.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-4863360.webp",
+   "author": "Dohduhdah",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom-IMG_3304.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-emetica-4863805.webp",
+   "author": "Dohduhdah",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Mushroom-IMG_4384.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

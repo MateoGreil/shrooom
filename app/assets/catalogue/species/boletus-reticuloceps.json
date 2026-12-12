@@ -67,5 +67,16 @@
    "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> est brun fortement réticulé à crêtes blanches. <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a> : pied blanc et réticulé.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>18 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-reticuloceps.webp",
+   "author": "Alok Mahendroo (alok)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_reticuloceps_112289.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  }
+ ]
 }

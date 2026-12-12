@@ -90,5 +90,61 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=197383963#cite_ref-1\">↑</a> Persoonia 7(2): 366, 1973.\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-chippewaensis.webp",
+   "author": "Erlon (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_371997.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-chippewaensis-66433937.webp",
+   "author": "Erlon (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_532828.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-chippewaensis-66434389.webp",
+   "author": "Robert(the 3 foragers) (the3foragers) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_745106.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-chippewaensis-71267285.webp",
+   "author": "Erlon (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_A.H._Sm._%26_Thiers_900295.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-chippewaensis-73848580.webp",
+   "author": "Erlon (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_A.H._Sm._%26_Thiers_948981.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-chippewaensis-73921369.webp",
+   "author": "Erlon (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_A.H._Sm._%26_Thiers_948984.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

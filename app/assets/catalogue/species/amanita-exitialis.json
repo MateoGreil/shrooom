@@ -35,7 +35,15 @@
    "edibility": "Amabita exitialis est très toxique. Huit personnes ont été mortellement empoisonnées en Chine après avoir consommé son carpophore en 2000, et entre cette date et 2010, vingt autres l'ont également été."
   }
  },
- "photo": null,
+ "photo": {
+  "file": "photos/amanita-exitialis.webp",
+  "author": "Pieria (Uploader and Photographer)",
+  "license": "Domaine public",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_verna-02.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
  "taxon": {
   "wikidataId": "Q2841084",
   "gbifTaxonKey": 5452714,
@@ -49,9 +57,7 @@
   }
  },
  "quality": {
-  "warnings": [
-   "noPhoto"
-  ]
+  "warnings": []
  },
  "formattedText": {
   "fr": {
@@ -61,5 +67,25 @@
    "edibility": "<h2>Toxicité</h2>\n<p><i>Amabita exitialis</i> est très <a title=\"Mycotoxicologie\" href=\"https://fr.wikipedia.org/wiki/Mycotoxicologie\">toxique</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=207907469#cite_note-1\">[1]</a></sup>. Huit personnes ont été mortellement empoisonnées en Chine après avoir consommé son <a title=\"Sporophore\" href=\"https://fr.wikipedia.org/wiki/Sporophore\">carpophore</a> en 2000, et entre cette date et 2010, vingt autres l'ont également été.<sup><a title=\"Aide:Référence nécessaire\" href=\"https://fr.wikipedia.org/wiki/Aide:R%C3%A9f%C3%A9rence_n%C3%A9cessaire\"><span title=\"Ce passage nécessite une référence ; voir l&#x27;aide.\">[réf. nécessaire]</span></a></sup> \n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=207907469#cite_ref-1\">↑</a> « <a href=\"http://www.cybertruffle.org.uk/cyberliber/59575/0078/0439.htm\"><cite style=\"font-style:normal\">Mycotaxon 78 : 439, 2001</cite></a> », sur <i>cybertruffle.org.uk</i> <small>(consulté le <time>15 avril 2023</time>)</small>.\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/amanita-exitialis.webp",
+   "author": "Pieria (Uploader and Photographer)",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_verna-02.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-exitialis-5330289.webp",
+   "author": "Edgar181",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Phallacidin.png",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  }
+ ]
 }

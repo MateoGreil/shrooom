@@ -115,5 +115,97 @@
    "intro": "<p><i><b>Volvariella bombycina</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la famille des <i><a title=\"Pluteaceae\" href=\"https://fr.wikipedia.org/wiki/Pluteaceae\">Pluteaceae</a></i>.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=208173425#cite_ref-CatalogueofLife23_mars_2014_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=208173425#CatalogueofLife\"><i>Catalogue of Life Checklist</i>, consulté le <time>23 mars 2014</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/volvariella-bombycina.webp",
+   "author": "Hagen Graebner",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina1.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-10498204.webp",
+   "author": "Dave in NE PA (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_(gills)_mo56625.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-10498241.webp",
+   "author": "Dave in NE PA (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_(spore)_mo57841.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-18926249.webp",
+   "author": "Jan Kops",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v19.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-20288691.webp",
+   "author": "Cartread",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Silky_Rosegill,_maple_tree_of_Vermont,_USA,_July_2012.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-22079215.webp",
+   "author": "Richard Kneal (bloodworm)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_240767.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-22080530.webp",
+   "author": "Richard Kneal (bloodworm)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_210891.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-22121297.webp",
+   "author": "Angelos Papadimitriou (Aggelos(Xanthi))",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_125410.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-31582379.webp",
+   "author": "Thomas Pruß",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scheidling_Wolliger001.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-31582389.webp",
+   "author": "Thomas Pruß",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Scheidling_Wolliger002_(1).JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

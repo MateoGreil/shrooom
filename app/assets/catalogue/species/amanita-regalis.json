@@ -96,5 +96,97 @@
    "intro": "<p><i><b>Amanita regalis</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> du genre <i><a title=\"Amanita\" href=\"https://fr.wikipedia.org/wiki/Amanita\">Amanita</a></i> que l'on trouve en <a title=\"Scandinavie\" href=\"https://fr.wikipedia.org/wiki/Scandinavie\">Scandinavie</a>, dans l'<a title=\"Europe de l&#x27;Est\" href=\"https://fr.wikipedia.org/wiki/Europe_de_l%27Est\">Europe de l'Est</a> et en <a title=\"Alaska\" href=\"https://fr.wikipedia.org/wiki/Alaska\">Alaska</a>. Ressemblant à l'<a title=\"Amanite tue-mouches\" href=\"https://fr.wikipedia.org/wiki/Amanite_tue-mouches\">amanite tue-mouches</a> mais sans sa couleur, il est également toxique.\n</p>",
    "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#cite_ref-MycoBank26_juin_2020_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>26 juin 2020</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#cite_ref-GBIF28_avril_2026_2-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#cite_ref-GBIF28_avril_2026_2-1\">b</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=238406028#GBIF\">GBIF Secretariat. GBIF Backbone Taxonomy. Checklist dataset https://doi.org/10.15468/39omei accessed via GBIF.org, consulté le <time>28 avril 2026</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/amanita-regalis.webp",
+   "author": "Deutsche Gesellschaft für Mykologie",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_regalis.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-5494242.webp",
+   "author": "Arthur Chapman",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_regalis_young.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-8895771.webp",
+   "author": "Mikael (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_regalis_52330.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-10771641.webp",
+   "author": "Roland zh",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Z%C3%BCrichberg_-_Adlisberg_2010-06-30_20-44-54.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-15299078.webp",
+   "author": "Deutsche Gesellschaft für Mykologie ; modifiée par Ak ccm",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2000_Amanita_regalis_cropped.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-15299139.webp",
+   "author": "Irene Andersson (irenea) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_regalis_Pileus_96109.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-15299192.webp",
+   "author": "Irene Andersson (irenea) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-08-01_Amanita_regalis_Spores_49440.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-18058038.webp",
+   "author": "4028mdk09",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pilz_mit_Punkten_Rheininsel_Ketsch_2011.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-41273599.webp",
+   "author": "Bjoertvedt",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_regalis_NO_brun_fluesopp_IMG_4189_ersvika.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-regalis-41273600.webp",
+   "author": "Bjoertvedt",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_regalis_NO_brun_fluesopp_IMG_4192_ersvika.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

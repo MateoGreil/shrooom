@@ -117,5 +117,97 @@
    "lookalikes": "<h2>Espèces proches et confusions possibles</h2>\n<p>Ce champignon peut par sa couleur évoquer certains <a title=\"Hebeloma\" href=\"https://fr.wikipedia.org/wiki/Hebeloma\">hébélomes</a> (de taille généralement plus modeste) et par son port certains <a title=\"Cortinarius\" href=\"https://fr.wikipedia.org/wiki/Cortinarius\">cortinaires</a> massifs, des <a title=\"Agaricus\" href=\"https://fr.wikipedia.org/wiki/Agaricus\">agarics</a>, des <a title=\"Leucoagaricus\" href=\"https://fr.wikipedia.org/wiki/Leucoagaricus\">leucoagarics</a> ou des <a title=\"Phaeolepiota (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Phaeolepiota&amp;action=edit&amp;redlink=1\">phaeolépiotes</a>, mais ne ressemble en fait qu'à lui-même: les rides de ses bords, la couleur claire de son voile de méchules, son anneau strié et son habitat particulier permettent de l'identifier assez aisément.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=227587201#cite_ref-1\">↑</a> <i>Rozites caperatus</i> selon <a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a> mais <i>Rozites caperata</i> selon d'autres auteurs, dont <a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, le genre de ce taxon transitoire n'étant lui-même pas bien établi.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=227587201#cite_ref-2\">↑</a> La forêt de Fontainebleau est un des milieux où l'on peut par exemple la trouver en région parisienne.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=227587201#cite_ref-VAPKO_3-0\">↑</a> Jean-Marie Dévaud, « <a href=\"http://www.vapko.ch/index.php/fr/news/355-la-pholiote-ridee-est-unique-en-son-genre\"><cite style=\"font-style:normal\">La pholiote ridée est unique en son genre</cite></a> », sur <i>Association suisse des  organes officiels de contrôle des champignons (VAPKO)</i>, <time>2019</time> <small>(consulté le <time>22 février 2019</time>)</small>.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=227587201#cite_ref-4\">↑</a> <a title=\"Commission de recherche et d&#x27;information indépendantes sur la radioactivité\" href=\"https://fr.wikipedia.org/wiki/Commission_de_recherche_et_d%27information_ind%C3%A9pendantes_sur_la_radioactivit%C3%A9\">CRIIRAD</a>, « <a href=\"http://www.criirad.org/tchernobyl/fiche-champignons.pdf\"><cite style=\"font-style:normal\">Radioactivité, contamination des champignons</cite></a> », sur <i>www.criirad.org</i>, <time>novembre 1997</time>\n</li>\n</ol></div>\n</div>\n<h3>Bibliographie</h3>\n<ul><li><i>Champignons du Nord et du Midi</i>, <a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, tome I/IX, Hachette 1971  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-499-0649-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-499-0649-0\">84-499-0649-0</a>)</small></li>\n<li><i>Les Champignons</i>, Roger Phillips, éditions Solar 1981  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-00640-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-00640-0\">2-263-00640-0</a>)</small></li></ul>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/cortinarius-caperatus.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rozites_caperata_20100919w.JPG",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-1229501.webp",
+   "author": "Albin Schmalfuß",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Reifpilz-1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-11213017.webp",
+   "author": "Szabi237",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rozites_caperata.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-14927917.webp",
+   "author": "Jeroen Moes",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gypsy_Mushrooms_Kitsemampel.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-20218136.webp",
+   "author": "David Ludwig",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Modell_von_Pholiota_caperata_Pers._(Cortinarius_caperatus,_Rozites_caperatus,_Rozites_caperata,_Reifpilz,_Scheidenrunzling,_Runzelsch%C3%BCppling).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-22759176.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_caperatus_20121111w.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-24212725.webp",
+   "author": "Jason Hollinger",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gypsy_Mushroom_(5037782405).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-25318255.webp",
+   "author": "Anneli Salo",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_caperatus_syn._Rozites_caperata_-_Kehn%C3%A4sieni_IMG_9599_C.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-28863762.webp",
+   "author": "Selso",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_caperatus_G6_(6).JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-caperatus-28863763.webp",
+   "author": "Selso",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_caperatus_G6.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

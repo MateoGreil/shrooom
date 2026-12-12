@@ -123,5 +123,97 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Comestible de bonne qualité, il est le plus souvent utilisé comme condiment. Il est possible comme avec la truffe, de le mettre dans un bocal avec œuf qui en prendra le parfum.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241613308#cite_ref-1\">↑</a> « <a href=\"https://www.mycodb.fr/guide_odeur.php#Anis\"><cite style=\"font-style:normal\">MycoDB : Guide des odeurs</cite></a> », sur <i>mycodb.fr</i>.\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/clitocybe-odora.webp",
+   "author": "Holger Krisp",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe-odora.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-479746.webp",
+   "author": "J.Marqua",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_02.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-383845.webp",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_JPG01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3219224.webp",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_JPG3.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3225365.webp",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_JPG2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3565646.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_-_Lindsey_1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3565648.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_-_Lindsey_2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3565661.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe.odora.-.lindsey.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3565664.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe.odora2.-.lindsey.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/clitocybe-odora-3566899.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_odora_-_Lindsey_3a.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

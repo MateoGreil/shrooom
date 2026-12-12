@@ -91,5 +91,25 @@
    "lookalikes": "<h2>Confusion possible</h2>\n<ul><li><i><a title=\"Boletus satanas\" href=\"https://fr.wikipedia.org/wiki/Boletus_satanas\">Boletus satanas</a></i> présente la même couleur de cuticule</li></ul>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-1\">↑</a> Il a été officiellement décrite par Harry D. Thiers et Alexander H. Smith en 1976 à partir d'un spécimen collecté près de Jacob Lake, Arizona, le 21 août 1971 par le mycologue amateur Charles «Chuck» Barrows, qui avait étudié ce champignon au Nouveau-Mexique\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-2\">↑</a> Arora, David (1986). Mushrooms demystified: a comprehensive guide to the fleshy fungi (2nd ed.). Berkeley: Ten Speed Press. p. 529.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-3\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Thiers HD, Smith AH (1976). \"Boletes of the Southwestern United States\". Mycotaxon 3 (2): 261–73.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-4\">↑</a> Holmgren M, Stone T,Kelly M (2001). \"A Plan for the Preservation and Stewardship of San Marcos Foothills Coalition,Santa Barbara, California\" (PDF). Santa Barbara: San Marcos Foothills Coalition. pp. 1–94.\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-barrowsii.webp",
+   "author": "Katja Schulz from Washington, D. C., USA",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_King_Bolete_(229637275).jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-barrowsii-46376655.webp",
+   "author": "Katja Schulz from Washington, D. C., USA",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:White_King_Bolete_-_Young_Basidiocarp_(4428888162).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

@@ -135,5 +135,97 @@
    "habitat": "<h2>Habitat et saison</h2>\n<p>Ce champignon pousse sur les sols très durs et piétinés, aux abords des chemins, voire au milieu d'un trottoir ou d'une allée goudronnée dont il perce le bitume.\n</p><p>On le rencontre surtout en automne mais aussi lors de printemps pluvieux.\n</p><p>Dans son milieu typique, cette espèce a souvent des difficultés à soulever la terre ou à faire éclater le goudron qui la recouvre.\n</p>",
    "lookalikes": "<h2>Risque de confusion</h2>\n<p>L'habitat de l'agaric des trottoirs limite beaucoup les risques de confusion.\n</p><p>Seul l'agaric champêtre, ou rosé-des-près (Agaricus campestris), se trouve parfois sur la terre nue lui aussi.\n</p><p>Cependant, sa chair est beaucoup moins ferme, son anneau bien moins développé, et son pied en fuseau à la base.\n</p>\n<ul>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Agaric des trottoirs perçant le macadam en été près de <a title=\"Paris\" href=\"https://fr.wikipedia.org/wiki/Paris\">Paris</a></div>\n\t\t</li>\n</ul>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/agaricus-bitorquis.webp",
+   "author": "Nathan Wilson",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-2169932.webp",
+   "author": "Tomasz Przechlewski",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_in_concrete.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-6761483.webp",
+   "author": "Javier martin",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis_25October2008_DehesaBoyaldePuertollano.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-7889093.webp",
+   "author": "Tangopaso",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Pop-up_mushroom.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-8668438.webp",
+   "author": "Игорь Лебединский",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis0.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-8668441.webp",
+   "author": "Игорь Лебединский",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-8668444.webp",
+   "author": "Игорь Лебединский",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-8668454.webp",
+   "author": "Игорь Лебединский",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis3.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-10211833.webp",
+   "author": "Zonda Grattus",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agar_bi.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-12726147.webp",
+   "author": "Nathan Wilson ; modifiée par Ak ccm",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan-2011-17-01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

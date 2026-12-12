@@ -94,5 +94,97 @@
   "fr": {
    "intro": "<p>Bolet d'Amérique</p>\n\n<p>Le <b>Bolet d'Amérique</b>, <i><b>Suillus americanus</b></i>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycota\" href=\"https://fr.wikipedia.org/wiki/Basidiomycota\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> de <i><a title=\"Suillaceae\" href=\"https://fr.wikipedia.org/wiki/Suillaceae\">Suillaceae</a></i>.\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/suillus-americanus.webp",
+   "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_61328.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-4051740.webp",
+   "author": "Unknown author Unknown author",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Suillusamericanus.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-7828512.webp",
+   "author": "Jason Hollinger",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_8225.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-7842162.webp",
+   "author": "Paul Derbyshire",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_53663.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-9240478.webp",
+   "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_60342.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-15958922.webp",
+   "author": "Jason Hollinger",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Fat_Suillus.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-24216241.webp",
+   "author": "Jason Hollinger",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Fat_Suillus_(2042884585).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-43094808.webp",
+   "author": "Burt, E. A.; Farlow, W. G.; Harvard University",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Icones_Farlowianae_(Pl._73)_(8488397119).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-44041233.webp",
+   "author": "Ryan Hodnett",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:American_Suillus_(Suillus_americanus)_-_Saratoga_Springs,_New_York_2015-08-22.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-49914000.webp",
+   "author": "gailhampshire from Cradley, Malvern, U.K",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Possibly_Suillus_americanus_-_Flickr_-_gailhampshire.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

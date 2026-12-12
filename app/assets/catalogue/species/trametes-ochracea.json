@@ -133,5 +133,97 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419116#cite_ref-1\">↑</a> The Boletes of Michigan by Alexander H. Smith and Harry D. Thiers Ann Arbor The University of Michigan Press, by The University of Michigan 1971: p. 373: Pileus circa 12 cm latus, viscidus, luteus; cellulae terminales trichoderma saepe diverticulatae.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419116#cite_ref-2\">↑</a> The irregular dendrophyses-like branching of some of the terminal cells of the pileus cuticle is a very unusual feature in Boletus, and in this taxon is correlated with the very pale colors to make an easily recognized fungus. The pileus margin may become slightly appendiculate-crenate as in section Leccinum, Smith et Thier,<i> ibidem</i> p. 374\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419116#cite_ref-3\">↑</a> Specimen typicum in Herb. Univ. Mich. conservatum est; prope Forestville, Marquette County, July 30, 1968, legit J. Ammirati 2013.\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/trametes-ochracea.webp",
+   "author": "Jerzy Opioła",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_G3.1.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-6162459.webp",
+   "author": "Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:PDB_2ign_EBI.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-48988648.webp",
+   "author": "Deposition authors: Hallberg, B.M., Leitner, C., Haltrich, D., Divne, C.; visualization author: User:Astrojan",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:1tt0.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-51086517.webp",
+   "author": "B59210",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_(dessus).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-74121579.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_(39112639790).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-74121582.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_(39112790670).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-74121584.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_(40922407171).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-74121586.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_(27051004378).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-96215810.webp",
+   "author": "jensu",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_104697580.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/trametes-ochracea-96215819.webp",
+   "author": "jensu",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_104697608.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

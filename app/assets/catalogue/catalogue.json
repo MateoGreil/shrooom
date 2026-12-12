@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "generatedOn": "2026-12-12",
- "contentHash": "e529f834ac8b",
+ "contentHash": "2689c6615cbc",
  "license": {
   "name": "CC BY-SA 4.0",
   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -514,7 +514,7 @@
    "edibility": "deadly",
    "ecology": [],
    "season": [],
-   "photo": null,
+   "photo": "photos/amanita-exitialis.webp",
    "sheet": "species/amanita-exitialis.json"
   },
   {
@@ -1644,7 +1644,7 @@
     10,
     11
    ],
-   "photo": null,
+   "photo": "photos/boletus-clavipes.webp",
    "sheet": "species/boletus-clavipes.json"
   },
   {
@@ -2093,7 +2093,7 @@
     9,
     10
    ],
-   "photo": null,
+   "photo": "photos/boletus-subcaerulescens.webp",
    "sheet": "species/boletus-subcaerulescens.json"
   },
   {
@@ -6444,7 +6444,7 @@
     11,
     12
    ],
-   "photo": null,
+   "photo": "photos/pholiota-microspora.webp",
    "sheet": "species/pholiota-microspora.json"
   },
   {

@@ -82,5 +82,79 @@
   "fr": {
    "intro": "<p><i><b>Amanita ocreata</b></i> est une <a title=\"Amanite\" href=\"https://fr.wikipedia.org/wiki/Amanite\">amanite</a> toxique de l'ouest des <a title=\"États-Unis\" href=\"https://fr.wikipedia.org/wiki/%C3%89tats-Unis\">États-Unis</a>. Elle est connue là-bas sous le surnom de <i><b>death angel</b></i> (« ange de la mort »).\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/amanita-ocreata.webp",
+   "author": "Ryane Snow (snowman) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_79782.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-3527214.webp",
+   "author": "Hey jude, don't let me down",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_map.png",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-68247065.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_601832.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-68247069.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_601831.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-68247078.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_601830.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-68247083.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_601829.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-68247094.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_601828.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/amanita-ocreata-93070158.webp",
+   "author": "Danny Cicchetti",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_group.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

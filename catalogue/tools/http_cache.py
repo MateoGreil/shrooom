@@ -7,6 +7,8 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from contextlib import nullcontext
+from threading import Lock, get_ident
 
 
 class FetchError(Exception):
@@ -40,20 +42,24 @@ class Fetcher:
         self.ttl_seconds = ttl_seconds
         self.min_interval = min_interval
         self.refresh = refresh
-        self.last_request: dict[str, float] = {}
+        self._next_request: dict[str, float] = {}
+        self._schedule_lock = Lock()
+        self._action_api_lock = Lock()
 
     def get(self, url: str) -> bytes:
         path = self._cache_path(url)
-        if not self.refresh and self._is_fresh(path):
-            with open(path, "rb") as cache_file:
-                return cache_file.read()
-        data = self._download(url)
-        os.makedirs(self.cache_dir, exist_ok=True)
-        temporary_path = f"{path}.{os.getpid()}.tmp"
-        with open(temporary_path, "wb") as cache_file:
-            cache_file.write(data)
-        os.replace(temporary_path, path)
-        return data
+        action_api = urllib.parse.urlsplit(url).path.endswith("/w/api.php")
+        with self._action_api_lock if action_api else nullcontext():
+            if not self.refresh and self._is_fresh(path):
+                with open(path, "rb") as cache_file:
+                    return cache_file.read()
+            data = self._download(url)
+            os.makedirs(self.cache_dir, exist_ok=True)
+            temporary_path = f"{path}.{os.getpid()}.{get_ident()}.tmp"
+            with open(temporary_path, "wb") as cache_file:
+                cache_file.write(data)
+            os.replace(temporary_path, path)
+            return data
 
     def get_json(self, url: str) -> dict | list:
         return json.loads(self.get(url))
@@ -105,7 +111,9 @@ class Fetcher:
 
     def _throttle(self, url: str) -> None:
         host = urllib.parse.urlparse(url).netloc
-        wait = self.min_interval - (time.monotonic() - self.last_request.get(host, 0.0))
-        if wait > 0:
-            time.sleep(wait)
-        self.last_request[host] = time.monotonic()
+        with self._schedule_lock:
+            now = time.monotonic()
+            start = max(now, self._next_request.get(host, now))
+            self._next_request[host] = start + self.min_interval
+        if start > now:
+            time.sleep(start - now)

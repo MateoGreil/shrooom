@@ -98,5 +98,25 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Non recommandé \n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219926220#cite_ref-1\">↑</a> Ann. Rep. N.Y. St. Mus. 23: 130, 1873.\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-vermiculosus.webp",
+   "author": "Hamilton (ham) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_vermiculosus_348301_crop.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-vermiculosus-29296550.webp",
+   "author": "Hamilton (ham) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_vermiculosus_348301.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

@@ -87,5 +87,16 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=221047133#cite_ref-1\">↑</a> Mycologia 91: 897 (1999); Halling, R. &amp; Mueller G. 2005. Common Mushrooms of the Talamanca Mountains. The New York Botanical Garden Press, N.Y. U.S.A., p. 45-46. - New Boletes from Costa Rica\nHalling Roy E. and Mueller Gregory M. , in <i>Mycologia</i>, Vol. 91, No. 5 (Sep. - Oct., 1999), pp. 893-899\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=221047133#cite_ref-2\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> BTM Dentinger <i><abbr title=\"et alii (et d’autres)\">et al.</abbr></i>, « <cite style=\"font-style:normal\" lang=\"en\">Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</cite> », <i><span lang=\"en\">Molecular Phylogenetics and Evolution</span></i>, <abbr title=\"volume\">vol.</abbr> 57, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>2010</time>, <abbr title=\"pages\">p.</abbr> 1276–1292 <small>(<a href=\"http://www.sciencedirect.com/science/article/pii/S1055790310004100\">lire en ligne</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=221047133#cite_ref-3\">↑</a> It differs in its pileus colors and brown stipe with brown reticulum. Also, the tomentose pileus surface becomes finely areolate over the disc and the tomentum agglutinates into ridges on the margin. <i>in</i> Micologia 1999\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=221047133#cite_ref-4\">↑</a> New York Botanical Garden, BDCR0417\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-quercophilus.webp",
+   "author": "Coliop-Kolchovo",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_Quercophilus_picture.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  }
+ ]
 }

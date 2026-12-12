@@ -90,5 +90,97 @@
    "intro": "<p><i><b>Inosperma erubescens</b></i> (aussi décrit sous les noms d'<i><b>Inocybe patouillardii</b></i> et <i><b>d'Inocybe erubescens</b></i>), appelé <b>Inocybe de Patouillard</b> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> du genre <i><a title=\"Inocybe\" href=\"https://fr.wikipedia.org/wiki/Inocybe\">Inocybe</a></i> extrêmement toxique contenant de la <a title=\"Muscarine\" href=\"https://fr.wikipedia.org/wiki/Muscarine\">muscarine</a>.\n</p>",
    "description": "<h2>Description du sporophore</h2>\n<p>Son chapeau, de 3 à 7 <abbr title=\"centimètre\">cm</abbr>, est conique et campanulé, mamelonné, à marge irrégulière souvent fendillée, radialement fibrilleux, de couleur allant du blanc au jaune paille voire au brun vermillon.  Ses lames sont libres et serrées, de couleur d'abord blanche puis devenant ocre, se tachant de rouge vermillon. Il n'a pas d'anneau. Son pied est cylindrique et strié, généralement profondément enterré, blanc, se tachant également de rouge vermillon. \n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/inosperma-erubescens.webp",
+   "author": "Andreas Kunze",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-14883671.webp",
+   "author": "Andreas Kunze",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-05-27_Inocybe_erubescens.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-48915628.webp",
+   "author": "Tatiana Bulyonkova from Novosibirsk, Russia",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inocybe_erubescens_(19417855088).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-49580217.webp",
+   "author": "Jerzy Opioła",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inocybe_erubescens_MS4_(2).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-49580218.webp",
+   "author": "Jerzy Opioła",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inocybe_erubescens_MS4_(1).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-52521910.webp",
+   "author": "Giacomo Bresadola",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Bresadola_-_Inocybe_Patouillardi.png",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-57189967.webp",
+   "author": "Nadine (nadine modad) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-11-05_Inocybe_erubescens_A._Blytt_50957.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-99711974.webp",
+   "author": "The Brook",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-115149723.webp",
+   "author": "Svencapoeira",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Punakas_narmasnutt.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-124255376.webp",
+   "author": "Svencapoeira",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Punakas_narmasnutt2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

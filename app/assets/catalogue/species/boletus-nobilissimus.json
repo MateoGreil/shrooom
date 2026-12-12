@@ -31,11 +31,11 @@
  },
  "photo": {
   "file": "photos/boletus-nobilissimus.webp",
-  "author": "Tom Volk (TomVolk) (Mushroom Observer)",
+  "author": "Dave in NE PA (Mushroom Observer)",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_nobilissimus_54745.jpg",
-  "selectedBy": "commons:category",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_nobilissimus_56343.jpg",
+  "selectedBy": "wikidata:P18",
   "modified": true
  },
  "taxon": {
@@ -62,5 +62,34 @@
    "lookalikes": "<h2>Confusion possible</h2>\n<p><i><a title=\"Boletus atkinsonii\" href=\"https://fr.wikipedia.org/wiki/Boletus_atkinsonii\">Boletus atkinsonii</a></i>, a récemment décrit, paraît être à peu près identique à <i><a title=\"Boletus nobilis\" href=\"https://fr.wikipedia.org/wiki/Boletus_nobilis\">Boletus nobilis</a></i> Peck et <i>Boletus nobilissimus</i>.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=176180457#cite_ref-1\">↑</a> EE Both 2000\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=176180457#cite_ref-2\">↑</a> Alan Bessette,William C. Roody, Arleen Rainis Bessette, <i>North American boletes: a color guide to the fleshy pored mushrooms</i> .<i>vide nov. sp.</i> <abbr title=\"page\">p.</abbr> 132\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-nobilissimus.webp",
+   "author": "Dave in NE PA (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_nobilissimus_56343.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-nobilissimus-65636225.webp",
+   "author": "Tom Volk (TomVolk) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_nobilissimus_54745.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-nobilissimus-65636265.webp",
+   "author": "Tom Volk (TomVolk) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_nobilissimus_54747.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

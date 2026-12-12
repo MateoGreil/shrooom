@@ -7,6 +7,7 @@ import sys
 import time
 from collections import Counter
 from collections.abc import Iterator
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,6 +27,7 @@ from rules import DEADLY, EDIBLE, POISONOUS, Vote
 
 INCLUDE_FILE = REPO_ROOT / "catalogue" / "species_include.txt"
 EXCLUDE_FILE = REPO_ROOT / "catalogue" / "species_exclude.txt"
+MAX_PHOTO_JOBS = 4
 
 FRENCH_WIKIPEDIA = "fr.wikipedia"
 SCOPE_CATEGORIES = {
@@ -383,6 +385,7 @@ def attach_gallery(sheet: dict, result: gallery.GalleryResult, report: Report) -
         warnings.add("photoDownloadFailed")
     sheet["quality"]["warnings"] = sorted(warnings)
     report.sheets["photos"] += len(credits)
+    report.sheets["duplicatePhotosSkipped"] += result.duplicates
     report.sheets["withPhoto"] += bool(credits)
     report.sheets["withGallery"] += len(credits) > 1
     report.photo_errors.extend(result.failures)
@@ -404,32 +407,48 @@ def write_report(report: Report, args: argparse.Namespace, generated_on: str) ->
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def collect_galleries(fetcher: Fetcher, args: argparse.Namespace, report: Report, staging: Path) -> list[dict]:
+    selected: dict[str, tuple[dict, dict]] = {}
+    for sheet, entity in targets(fetcher, args, report):
+        sheet_id = sheet["id"]
+        if sheet_id in selected:
+            report.errors.append(f"{sheet['scientificName']}: duplicate id {sheet_id}")
+        else:
+            selected[sheet_id] = (sheet, entity)
+
+    def load(target: tuple[dict, dict]) -> tuple[dict, gallery.GalleryResult | FetchError]:
+        sheet, entity = target
+        try:
+            return sheet, gallery.download_gallery(
+                fetcher, sheet["id"], sheet["scientificName"], entity,
+                staging, args.photo_size, args.photo_limit,
+            )
+        except FetchError as error:
+            return sheet, error
+
+    sheets = []
+    with ThreadPoolExecutor(max_workers=args.photo_jobs) as workers:
+        for position, (sheet, result) in enumerate(workers.map(load, selected.values()), start=1):
+            name = sheet["scientificName"]
+            if isinstance(result, FetchError):
+                report.errors.append(f"{name}: {result}")
+                continue
+            attach_gallery(sheet, result, report)
+            sheets.append(sheet)
+            print(f"[{position}/{len(selected)}] {name}: {len(result.credits)} photos", file=sys.stderr)
+    return sheets
+
+
 def run(args: argparse.Namespace) -> dict:
     started = time.monotonic()
     fetcher = Fetcher(str(args.cache / "http"), USER_AGENT, args.ttl_days * 86400, refresh=args.refresh)
     report = Report()
-    sheets: list[dict] = []
-    sheet_ids: set[str] = set()
     if not args.dry_run:
         args.out.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".catalogue-", dir=None if args.dry_run else args.out.parent) as temp:
         staging = Path(temp) / "bundle"
         (staging / "photos").mkdir(parents=True)
-        for sheet, entity in targets(fetcher, args, report):
-            sheet_id = sheet["id"]
-            name = sheet["scientificName"]
-            print(f"[{len(sheets) + 1}] {name}", file=sys.stderr)
-            if sheet_id in sheet_ids:
-                report.errors.append(f"{name}: duplicate id {sheet_id}")
-                continue
-            try:
-                result = gallery.download_gallery(fetcher, sheet_id, name, entity, staging, args.photo_size, args.photo_limit)
-            except FetchError as error:
-                report.errors.append(f"{name}: {error}")
-                continue
-            attach_gallery(sheet, result, report)
-            sheet_ids.add(sheet_id)
-            sheets.append(sheet)
+        sheets = collect_galleries(fetcher, args, report, staging)
 
         generated_on = datetime.now(timezone.utc).date().isoformat()
         write_report(report, args, generated_on)
@@ -461,8 +480,15 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--dry-run", action="store_true", help="fetch and report without writing the bundle")
     parser.add_argument("--ttl-days", type=int, default=7)
     parser.add_argument("--photo-size", type=positive_integer, default=640)
-    parser.add_argument("--photo-limit", type=positive_integer, help="cap photos per species; omitted means all eligible photos")
+    parser.add_argument("--photo-limit", type=positive_integer, default=gallery.MAX_PHOTOS_PER_SPECIES,
+                        help="maximum photos per species, up to 10 (default 10)")
+    parser.add_argument("--photo-jobs", type=positive_integer, default=1,
+                        help="parallel gallery downloads, up to 4 (default 1)")
     args = parser.parse_args(argv)
+    if args.photo_limit > gallery.MAX_PHOTOS_PER_SPECIES:
+        parser.error(f"--photo-limit cannot exceed {gallery.MAX_PHOTOS_PER_SPECIES}")
+    if args.photo_jobs > MAX_PHOTO_JOBS:
+        parser.error(f"--photo-jobs cannot exceed {MAX_PHOTO_JOBS}")
     if (args.only or args.limit) and not (args.out or args.dry_run):
         parser.error("sample selection requires --out or --dry-run")
     args.out = args.out or DEFAULT_OUTPUT

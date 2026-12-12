@@ -109,11 +109,11 @@
  },
  "photo": {
   "file": "photos/lactarius-torminosus.webp",
-  "author": "Strobilomyces",
+  "author": "Tocekas",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_041031w.jpg",
-  "selectedBy": "commons:category",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_(cropped).jpg",
+  "selectedBy": "wikidata:P18",
   "modified": true
  },
  "taxon": {
@@ -129,7 +129,9 @@
   }
  },
  "quality": {
-  "warnings": []
+  "warnings": [
+   "photoDownloadFailed"
+  ]
  },
  "formattedText": {
   "fr": {
@@ -137,5 +139,97 @@
    "edibility": "<h2>Comestibilité</h2>\n<p><span title=\"Ce passage nécessite une référence.\">Bien qu'il soit apprécié pour sa saveur poivrée et mangé après une préparation adéquate en Russie et en Finlande, il est très irritant pour le <a title=\"Système digestif\" href=\"https://fr.wikipedia.org/wiki/Syst%C3%A8me_digestif\">système digestif</a> lorsqu'il est consommé cru. Les toxines responsables de la saveur âcre sont détruites par la cuisson. Des études ont identifié plusieurs produits chimiques présents dans ces champignons, y compris l'ergostérol et ses dérivés, et le <a title=\"Velleral (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Velleral&amp;action=edit&amp;redlink=1\">velleral</a> <a title=\"en:velleral\" href=\"https://en.wikipedia.org/wiki/velleral\"><span title=\"Article en anglais : « velleral »\">(en)</span></a>, un composé piquant considéré comme responsable de la toxicité du champignon cru.</span><sup><a title=\"Aide:Référence nécessaire\" href=\"https://fr.wikipedia.org/wiki/Aide:R%C3%A9f%C3%A9rence_n%C3%A9cessaire\">[réf. nécessaire]</a></sup>\n</p>",
    "description": "<h2>Description</h2>\n<figure><figcaption><i>Lactarius torminosus</i> au stade jeune</figcaption></figure>\n<p>Les chapeaux de <i>L. torminosus</i> sont convexes avec une dépression centrale, et atteignent un diamètre jusqu'à 10 <abbr title=\"centimètre\">cm</abbr>. Leur couleur est un mélange de tons de rose et d'ocre, parfois avec des zones concentriques de teintes plus foncées. Le bord du chapeau est roulé vers l'intérieur, et quand il est jeune, hirsute. La face inférieure des chapeaux est étroite, de couleur chair, les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> se pressent en étroite collaboration. C'est sur ces surfaces fertiles que les cellules porteuses de spores, les <a title=\"Baside\" href=\"https://fr.wikipedia.org/wiki/Baside\">basides</a> se trouvent. Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">pied</a> cylindrique est d'une couleur chair pâle avec une surface finement duveteuse, atteignant une longueur jusqu'à 8 <abbr title=\"centimètre\">cm</abbr> et une épaisseur de 0,6–2 <abbr title=\"centimètre\">cm</abbr>. Lorsqu'elles sont coupées ou blessées, les fructifications laissent échapper un latex blanc qui ne change pas de couleur lors de l'exposition à l'air. La variété <i>normandensis</i>, en revanche, a un latex qui passe du blanc au jaune.\n</p>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/lactarius-torminosus.webp",
+   "author": "Tocekas",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_(cropped).jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-132126.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_041031w.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-10298828.webp",
+   "author": "Irene Andersson (irenea) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_29110.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-15603181.webp",
+   "author": "Th. Kuhnigk",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_(3).JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-16447861.webp",
+   "author": "RussianSpy",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_September_2011.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-20043718.webp",
+   "author": "Mordecai Cubitt Cooke",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus-Cooke.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-21952993.webp",
+   "author": "Jerzy Opioła",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_G2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-23278383.webp",
+   "author": "Luridiformis",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lact.torm.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-24214365.webp",
+   "author": "Jason Hollinger",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_(4037035681).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-torminosus-31552918.webp",
+   "author": "Thomas Pruß",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Birkenmilchling_alt.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

@@ -91,5 +91,97 @@
    "lookalikes": "<h2>Confusion possible</h2>\n<p><span title=\"Ce passage manque de clarté ; plus de précisions sont nécessaires.\">Certainement avec <i><a title=\"Boletus reticulatus\" href=\"https://fr.wikipedia.org/wiki/Boletus_reticulatus\">Boletus reticulatus</a></i> mais qui n'existe pas sur le continent américain, et <i>Xanthoconium affine</i> diffère par son pied tout au plus réticulé à l'apex et par sa sporée jaune brunâtre à ocre brunâtre, sans teinte olive.</span><sup><a title=\"Wikipédia:Contenu évasif\" href=\"https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Contenu_%C3%A9vasif\">[précision nécessaire]</a></sup>\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-1\">↑</a> Ann. Rep. N.Y. St. Mus. 41: 76, 1888.\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-Most_Recent_Common_Ancestor_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-Most_Recent_Common_Ancestor_2-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-Most_Recent_Common_Ancestor_2-2\">c</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-Most_Recent_Common_Ancestor_2-3\">d</a></sup> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-3\">↑</a> Philippines mushrooms. Philippine Journal of Science, 65: 1–128\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-4\">↑</a> Baguio, Bokod, Philippines\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-5\">↑</a> Ectomycorrhizal fungi of the Philippines: a preliminary survey and notes on the geographic biodiversity of the Sclerodermatales K. Sims, R. Watling, R. De La Cruz and P. Jeffries in Biodiversity and Conservation 6, 45±58 (1997): List of fungi found: Boletaceae p.48: n° 7. B. variipes Peck in Ann. Rept. N.Y. State Mus. 41, 76 (1808), Baguio, Roosevelt Plantation, under Pinus kesiya, 16.6.93, Wat. 25597; ditto, legit B. Dell &amp; N. Malajczuk, 23.6.93, Wat. 25591; Bokod, Bobok Comm., BMC forest, 17.6.93, Wat. 25598. A very common widespread member of Sect. Edules. A collection of an immature basidiome was made by P. Jeries (Baguio, 27.6.92; Wat 25185)\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-6\">↑</a> Dentinger B.T.M. et al. / Molecular Phylogenetics and Evolution 57, 1276–1292, p. 1289, 2010\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419607#cite_ref-7\">↑</a> Watling 25598, Baguio, Bokod, Philippines\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-variipes.webp",
+   "author": "Patrick Harvey (pg_harvey) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_108046.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-11453307.webp",
+   "author": "pallaea",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_spores.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-66548690.webp",
+   "author": "Ann B. (Ann F. Berger) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_531448.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-66548868.webp",
+   "author": "Jason Bolin (j.bolin@outlook.com) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_765524_crop.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-66548968.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_349438.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-134848470.webp",
+   "author": "Cephas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_UL_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-134848472.webp",
+   "author": "Cephas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_UL_02.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-134848473.webp",
+   "author": "Cephas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_UL_03.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-134848474.webp",
+   "author": "Cephas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_UL_04.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-variipes-134848475.webp",
+   "author": "Cephas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_UL_05.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

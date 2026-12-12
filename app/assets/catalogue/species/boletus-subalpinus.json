@@ -86,5 +86,16 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580146#cite_ref-1\">↑</a> Studies in the genus Gastroboletus. Brittonia 21: 244-254, 1969\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580146#cite_ref-2\">↑</a> California Mushrooms—A Field Guide to the Boletes. Hafner Press: New York, NY. 261 p.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580146#cite_ref-3\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Castellano, M.A., Cázares, E., Fondrick, B. &amp; Dreisbach, T. (2003). Handbook to additional fungal species of special concern in the Northwest Forest Plan (Gen. Tech Rep. PNW-GTR-572). U.S. Department of Agriculture, Forest Service, Pacific Northwest Research Station: Portland, OR. 144 p.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580146#cite_ref-4\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580146#cite_ref-5\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> BTM Dentinger <i><abbr title=\"et alii (et d’autres)\">et al.</abbr></i>, « <cite style=\"font-style:normal\" lang=\"en\">Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</cite> », <i><span lang=\"en\">Molecular Phylogenetics and Evolution</span></i>, <abbr title=\"volume\">vol.</abbr> 57, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>2010</time>, <abbr title=\"pages\">p.</abbr> 1276–1292 <small>(<a href=\"http://www.sciencedirect.com/science/article/pii/S1055790310004100\">lire en ligne</a>)</small>.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580146#cite_ref-6\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Thier, H.D., &amp; Trappe, J.M. <i>Studies in the genus Gastroboletus</i>. Brittonia 21:249-251, 1969.\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-subalpinus.webp",
+   "author": "Ron Pastorino (Ronpast)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gastroboletus_subalpinus_171207.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  }
+ ]
 }

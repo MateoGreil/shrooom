@@ -128,5 +128,97 @@
    "intro": "<p><i>Russula nigricans</i></p>\n\n<p>La <b>Russule noircissante</b><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_note-OEPP3_d%C3%A9cembre_2023-1\">[1]</a></sup>, <i><b>Russula nigricans</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Russulacée\" href=\"https://fr.wikipedia.org/wiki/Russulac%C3%A9e\">Russulacées</a>.\n</p>",
    "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-OEPP3_d%C3%A9cembre_2023_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/russula-nigricans.webp",
+   "author": "Holger Krisp",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dickbl%C3%A4ttrige_Schw%C3%A4rz-T%C3%A4ubling_Russula_nigricans.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-3554796.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula.nigricans.-.lindsey.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-4393532.webp",
+   "author": "James Sowerby",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Coloured_Figures_of_English_Fungi_or_Mushrooms_-_t._36.png",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-4783907.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_nigricans_20080913wa.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-4783928.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_nigricans_20080913wb.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-7206204.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_nigricans_-_Lindsey_3a.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-7207313.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_nigricans_-_Lindsey_3b.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-11668223.webp",
+   "author": "Th. Kuhnigk",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dickbl%C3%A4ttriger-Schwarzt%C3%A4ubling2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-11668410.webp",
+   "author": "Thkgk",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dickbl%C3%A4ttriger-Schwarzt%C3%A4ubling3.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-nigricans-16232296.webp",
+   "author": "James Sowerby",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Coloured_Figures_of_English_Fungi_or_Mushrooms_-_t._36.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

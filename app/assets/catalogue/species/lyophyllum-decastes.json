@@ -186,5 +186,97 @@
    "lookalikes": "<h2>Confusions</h2>\n<p>Peu probable, surtout lorsque les gros spécimens abritent les petits sous leur chapeau. Il est cependant recommandé de faire attention à ne pas le confondre avec des espèces à l'aspect similaires<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_note-4\">[4]</a></sup> comme certaines <a title=\"Entolome\" href=\"https://fr.wikipedia.org/wiki/Entolome\">Entoloma</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_note-5\">[5]</a></sup>.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_ref-1\">↑</a> « <a href=\"http://champyves.free.fr/champignons/fichier_htm/lames/Lyophyllum_decastes.html\"><cite style=\"font-style:normal\">Lyophyllum decastes</cite></a> », sur <i>Champyves</i> <small>(consulté le <time>12 octobre 2024</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_ref-2\">↑</a> « <a href=\"https://www.guidedeschampignons.com/produit/tricholome-en-touffe/\"><cite style=\"font-style:normal\">TRICHOLOME EN TOUFFE</cite></a> », sur <i>Le Guide des champignons</i> <small>(consulté le <time>12 octobre 2024</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_ref-3\">↑</a> « <a href=\"https://web.archive.org/web/20250123215432/https://www.carpophore.ch/jo25/les-champignons/index-alphabetique/9-a-lames/19-tricholomataceae/72-lyophyllum/154-tricholome-agrege-lyophylle-agrege-tricholome-en-touffes\"><cite style=\"font-style:normal\">Tricholome agrégé, Lyophylle agrégé, Tricholome en touffes</cite></a> » <small>[archive du <time>23 janvier 2025</time>]</small>, sur <i>Carpophore.ch</i> via <a title=\"Internet Archive\" href=\"https://fr.wikipedia.org/wiki/Internet_Archive\">Internet Archive</a> <small>(consulté le <time>12 octobre 2024</time>)</small>.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_ref-4\">↑</a> « <a href=\"http://www.mycoquebec.org/bas.php?post=Lyophyllum&amp;l=r&amp;nom=Lyophyllum%20decastes%20/%20Lyophylle%20en%20touffe&amp;tag=Lyophyllum%20decastes&amp;gro=26\"><cite style=\"font-style:normal\">Lyophyllum decastes</cite></a> », sur <i>Le répertoire MycoQuébec</i> <small>(consulté le <time>12 octobre 2024</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241324851#cite_ref-5\">↑</a> Benoît Fortin, « <a href=\"https://www.domainejoly.com/fichiersUpload/fichiers/20210523010558-dchampignons-juillet-2020.pdf\"><cite style=\"font-style:normal\">Les champignons du Domaine Joly-De Lotbinière</cite></a> », sur <i>Domaine Joly-De Lotbinière</i>, <time><abbr title=\"premier\">1<sup>er</sup></abbr> juillet 2020</time> <small>(consulté le <time>12 octobre 2024</time>)</small>\n</li>\n</ol></div>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/lyophyllum-decastes.webp",
+   "author": "Adrien BENOIT à la GUILLAUME",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes_(Haute-Loire,_France)_03.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-225796.webp",
+   "author": "Eric Steinert",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-1996818.webp",
+   "author": "おぉたむすねィく探検隊",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:%E3%83%8F%E3%82%BF%E3%82%B1%E3%82%B7%E3%83%A1%E3%82%B8%EF%BC%88Lyophyllum_decastes%EF%BC%89.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-3566407.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes_-_Lindsey.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-3566409.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum.decastes2.-.lindsey.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-3566410.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum.decastes3.-.lindsey.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-3979123.webp",
+   "author": "I, Sui-setz",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes_071012.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-8007436.webp",
+   "author": "Toffel",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes_2.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-9456262.webp",
+   "author": "Karelj",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes_1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lyophyllum-decastes-9462160.webp",
+   "author": "Karelj",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Lyophyllum_decastes_2.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

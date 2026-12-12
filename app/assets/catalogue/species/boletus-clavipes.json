@@ -126,7 +126,15 @@
    "edibility": "Étant de facto un Cèpe de Bordeaux, sa comestibilité est la même ; excellente. Mais la rareté extrême de ce champignon devrait inciter à ne pas le consommer."
   }
  },
- "photo": null,
+ "photo": {
+  "file": "photos/boletus-clavipes.webp",
+  "author": "Rex",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_var._clavipes.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
  "taxon": {
   "wikidataId": "Q2909343",
   "gbifTaxonKey": 5954958,
@@ -140,9 +148,7 @@
   }
  },
  "quality": {
-  "warnings": [
-   "noPhoto"
-  ]
+  "warnings": []
  },
  "formattedText": {
   "fr": {
@@ -152,5 +158,34 @@
    "edibility": "<h2>Comestibilité</h2>\n<p>Étant <i>de facto</i> un <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Cèpe de Bordeaux</a>, sa comestibilité est la même ; excellente. Mais la rareté extrême de ce champignon devrait inciter à ne pas le consommer.\n</p>",
    "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=212774951#cite_ref-1\">↑</a> Lamoureux, Y. &amp; Després J., 1997. <i>Champignons du Québec</i>. Tome 1. Les bolets. Cercle des mycologues de Montréal inc., Montréal, 115 p.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=212774951#cite_ref-2\">↑</a> « <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=457453\"><cite style=\"font-style:normal\">Index Fungorum - Names Record</cite></a> », sur <i>www.indexfungorum.org</i> <small>(consulté le <time>11 janvier 2024</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=212774951#cite_ref-3\">↑</a> « <a href=\"https://www.mycodb.fr/fiche.php?genre=Boletus&amp;espece=edulis\"><cite style=\"font-style:normal\">MycoDB : Fiche de Boletus edulis</cite></a> », sur <i>www.mycodb.fr</i> <small>(consulté le <time>11 janvier 2024</time>)</small>\n</li>\n</ol>\n</div>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/boletus-clavipes.webp",
+   "author": "Rex",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_var._clavipes.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-clavipes-12245547.webp",
+   "author": "Nando Hiller",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_var._citrinus.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/boletus-clavipes-42784536.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boletus_edulis_f._citrinus_St._Honor%C3%A9_150815w.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }

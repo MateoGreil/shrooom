@@ -110,5 +110,97 @@
    "description": "<h2>Description</h2>\n<p>Sporophores gélatineux, blanchâtre aqueux, jusqu'à 7,5 cm (plus grands en culture), constitués frondes branchues minces mais dressées, semblables à des algues, souvent crispées à la marge. \n</p><p>Microscopie: les hyphes sont munies de boucles et se résolvent en matière gélatineuse dense. Les cellules des hyphes produisent des filaments pénétrant les hyphes de l'hôte. Basides tremelloïdes, ellipsoïdes à cloison oblique à verticale, 10–13 sur 6,5–10 μm, parfois stipitées. Basidiospores ellipsoïdes, lisses, 5–8 x 4–6 μm.\n</p>",
    "references": "<h2>Références</h2>\n<ul><li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=173606\"><i>Tremella fuciformis</i> </a></li></ul>"
   }
- }
+ },
+ "photos": [
+  {
+   "file": "photos/tremella-fuciformis.webp",
+   "author": "Marshman",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "source": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-15784724.webp",
+   "author": "Eric Guinther",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tremella_222.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-17860100.webp",
+   "author": "Eduardo A. Esquivel Rios (Eduardo27) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-11-18_Tremella_fuciformis_Berk_192184.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-17860108.webp",
+   "author": "Eduardo A. Esquivel Rios (Eduardo27) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-11-18_Tremella_fuciformis_Berk_192185.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-18484573.webp",
+   "author": "Alok Mahendroo (alok) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-08-09_Tremella_fuciformis_Berk_200941.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-18527441.webp",
+   "author": "bloodworm (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-02-27_Tremella_fuciformis_Berk_201456.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-18527446.webp",
+   "author": "bloodworm (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2012-02-27_Tremella_fuciformis_Berk_201457.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-25568600.webp",
+   "author": "Eduardo A. Esquivel Rios (Eduardo27) at Mushroom Observer, a source for mycological images",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2011-11-18_Tremella_fuciformis_Berk.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-51714278.webp",
+   "author": "Dinesh Valke from Thane, India",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tremella_fuciformis_(4801985549).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-51714284.webp",
+   "author": "Dinesh Valke from Thane, India",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tremella_fuciformis_(4802614064).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ]
 }
