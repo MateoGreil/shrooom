@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
+import 'package:latlong2/latlong.dart';
 import 'package:path/path.dart' as p;
 
 import '../../core/theme/app_colors.dart';
@@ -11,10 +12,13 @@ import '../../data/db/database.dart';
 import '../../data/photo_store.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
+
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/shroom_icon.dart';
+import '../record/record_controller.dart';
+import '../record/record_step_location.dart';
 
 final harvestProvider = StreamProvider.autoDispose
     .family<FindWithDetails?, String>((ref, findId) {
@@ -54,20 +58,17 @@ class HarvestScreen extends ConsumerWidget {
                   onPressed: () => Navigator.of(context).maybePop(),
                   icon: const ShroomIcon('chevron-left', size: 22),
                 ),
+                const Spacer(),
+                TextButton(
+                  onPressed: () => _openEditSheet(context, ref, entry),
+                  child: Text(l10n.harvestEdit),
+                ),
               ],
             ),
             const SizedBox(height: 6),
             Text(
               entry.species.name,
               style: Theme.of(context).textTheme.headlineMedium,
-            ),
-            const SizedBox(height: 4),
-            Align(
-              alignment: Alignment.centerLeft,
-              child: TextButton(
-                onPressed: () => _openEditSheet(context, ref, entry),
-                child: Text(l10n.harvestEdit),
-              ),
             ),
             const SizedBox(height: 6),
             Row(
@@ -96,7 +97,21 @@ class HarvestScreen extends ConsumerWidget {
               onAddPhoto: () => _addPhoto(context, ref),
             ),
             const SizedBox(height: 18),
-            _LocationRow(entry: entry),
+            _LocationRow(
+              entry: entry,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => EditLocationScreen(
+                    findId: entry.find.id,
+                    initial:
+                        entry.find.latitude == null ||
+                            entry.find.longitude == null
+                        ? null
+                        : LatLng(entry.find.latitude!, entry.find.longitude!),
+                  ),
+                ),
+              ),
+            ),
           ],
         ),
       ),
@@ -359,49 +374,129 @@ class _PhotoGrid extends StatelessWidget {
 }
 
 class _LocationRow extends StatelessWidget {
-  const _LocationRow({required this.entry});
+  const _LocationRow({required this.entry, required this.onTap});
 
   final FindWithDetails entry;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final latitude = entry.find.latitude;
     final longitude = entry.find.longitude;
-    if (latitude == null || longitude == null) {
-      return Row(
-        spacing: 8,
-        children: [
-          const ShroomIcon('pin', size: 18, color: AppColors.muted),
-          Text(
-            l10n.harvestNoLocation,
-            style: const TextStyle(
-              fontSize: 14,
-              fontWeight: FontWeight.w600,
-              color: AppColors.muted,
+    final color = latitude == null || longitude == null
+        ? AppColors.muted
+        : AppColors.terraInk;
+    return Semantics(
+      button: true,
+      label: l10n.harvestEditPosition,
+      child: Material(
+        color: AppColors.surfaceAlt,
+        clipBehavior: Clip.antiAlias,
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+            child: Row(
+              spacing: 8,
+              children: [
+                ShroomIcon('pin', size: 18, color: color),
+                Expanded(
+                  child: latitude == null || longitude == null
+                      ? Text(
+                          l10n.harvestNoLocation,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            color: AppColors.muted,
+                          ),
+                        )
+                      : _coordinates(l10n, latitude, longitude),
+                ),
+                const ShroomIcon(
+                  'chevron-right',
+                  size: 20,
+                  color: AppColors.muted,
+                ),
+              ],
             ),
           ),
-        ],
-      );
-    }
+        ),
+      ),
+    );
+  }
+
+  Text _coordinates(AppLocalizations l10n, double latitude, double longitude) {
     final format = NumberFormat.decimalPatternDigits(
       locale: l10n.localeName,
       decimalDigits: 3,
     );
-    return Row(
-      spacing: 8,
-      children: [
-        const ShroomIcon('pin', size: 18, color: AppColors.terraInk),
-        Text(
-          '${format.format(latitude.abs())}° ${latitude >= 0 ? l10n.compassNorth : l10n.compassSouth}'
-          ' · ${format.format(longitude.abs())}° ${longitude >= 0 ? l10n.compassEast : l10n.compassWest}',
-          style: const TextStyle(
-            fontSize: 14,
-            fontWeight: FontWeight.w700,
-            color: AppColors.ink,
-          ),
-        ),
-      ],
+    return Text(
+      '${format.format(latitude.abs())}° ${latitude >= 0 ? l10n.compassNorth : l10n.compassSouth}'
+      ' · ${format.format(longitude.abs())}° ${longitude >= 0 ? l10n.compassEast : l10n.compassWest}',
+      style: const TextStyle(
+        fontSize: 14,
+        fontWeight: FontWeight.w700,
+        color: AppColors.ink,
+      ),
+    );
+  }
+}
+
+class EditLocationScreen extends ConsumerStatefulWidget {
+  const EditLocationScreen({super.key, required this.findId, this.initial});
+
+  final String findId;
+  final LatLng? initial;
+
+  @override
+  ConsumerState<EditLocationScreen> createState() => _EditLocationScreenState();
+}
+
+class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
+  @override
+  void initState() {
+    super.initState();
+    final initial = widget.initial;
+    if (initial != null) {
+      final draft = ref.read(recordControllerProvider);
+      if (draft.pin == null) {
+        ref.read(recordControllerProvider.notifier).setPin(initial);
+      }
+    }
+  }
+
+  Future<void> _confirm(bool skipLocation) async {
+    final draft = ref.read(recordControllerProvider);
+    final repo = ref.read(findRepositoryProvider);
+    if (skipLocation || draft.pin == null) {
+      await repo.clearLocation(widget.findId);
+      return;
+    }
+    String? spotId;
+    final geometry = draft.locationGeometry;
+    if (geometry != null) {
+      spotId = (await ref.read(spotRepositoryProvider).upsert(geometry))
+          .spot
+          .id;
+    }
+    await repo.updateLocation(
+      widget.findId,
+      latitude: draft.pin!.latitude,
+      longitude: draft.pin!.longitude,
+      spotId: spotId,
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    return RecordStepLocation(
+      onCancel: () => Navigator.of(context).maybePop(),
+      onSaved: () => Navigator.of(context).maybePop(),
+      onConfirm: _confirm,
+      saveLabel: l10n.harvestSave,
     );
   }
 }

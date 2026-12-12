@@ -32,10 +32,14 @@ class RecordStepLocation extends ConsumerStatefulWidget {
     super.key,
     required this.onCancel,
     required this.onSaved,
+    this.onConfirm,
+    this.saveLabel,
   });
 
   final VoidCallback onCancel;
   final VoidCallback onSaved;
+  final Future<void> Function(bool skipLocation)? onConfirm;
+  final String? saveLabel;
 
   @override
   ConsumerState<RecordStepLocation> createState() => _RecordStepLocationState();
@@ -147,7 +151,9 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     if (skipLocation) _controller.skipLocation();
     setState(() => _saving = true);
     try {
-      await _controller.save();
+      await (widget.onConfirm != null
+          ? widget.onConfirm!(skipLocation)
+          : _controller.save());
       if (mounted) widget.onSaved();
     } catch (_) {
       if (!mounted) return;
@@ -177,7 +183,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       onCancel: widget.onCancel,
       physics: _scrollLocked ? const NeverScrollableScrollPhysics() : null,
       footer: FlowFooter(
-        label: l10n.recordSave,
+        label: widget.saveLabel ?? l10n.recordSave,
         icon: 'check',
         onPressed: _saving ? null : _save,
       ),

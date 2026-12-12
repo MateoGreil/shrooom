@@ -284,4 +284,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get semanticsOpenHarvest => 'Ouvrir cette récolte';
+
+  @override
+  String get harvestEditPosition => 'Modifier la position';
 }

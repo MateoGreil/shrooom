@@ -79,5 +79,6 @@
   "speciesEditTitle": "Edit species",
   "semanticsEditHarvest": "Edit this harvest",
   "semanticsEditSpecies": "Edit this species",
-  "semanticsOpenHarvest": "Open this harvest"
+  "semanticsOpenHarvest": "Open this harvest",
+  "harvestEditPosition": "Edit position"
 }

@@ -582,6 +582,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Open this harvest'**
   String get semanticsOpenHarvest;
+
+  /// No description provided for @harvestEditPosition.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit position'**
+  String get harvestEditPosition;
 }
 
 class _AppLocalizationsDelegate

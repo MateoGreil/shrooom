@@ -79,5 +79,6 @@
   "speciesEditTitle": "Modifier l'espèce",
   "semanticsEditHarvest": "Modifier cette récolte",
   "semanticsEditSpecies": "Modifier cette espèce",
-  "semanticsOpenHarvest": "Ouvrir cette récolte"
+  "semanticsOpenHarvest": "Ouvrir cette récolte",
+  "harvestEditPosition": "Modifier la position"
 }

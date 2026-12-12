@@ -217,6 +217,31 @@ class FindRepository {
     );
   }
 
+  Future<void> updateLocation(
+    String findId, {
+    required double latitude,
+    required double longitude,
+    String? spotId,
+  }) async {
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
+      FindsTableCompanion(
+        latitude: Value(latitude),
+        longitude: Value(longitude),
+        spotId: Value(spotId),
+      ),
+    );
+  }
+
+  Future<void> clearLocation(String findId) async {
+    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
+      const FindsTableCompanion(
+        latitude: Value(null),
+        longitude: Value(null),
+        spotId: Value(null),
+      ),
+    );
+  }
+
   Future<void> incrementQuantity(String findId, {int delta = 1}) async {
     final find = await (_db.select(
       _db.findsTable,
