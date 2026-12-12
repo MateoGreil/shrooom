@@ -54,17 +54,20 @@ class HarvestScreen extends ConsumerWidget {
                   onPressed: () => Navigator.of(context).maybePop(),
                   icon: const ShroomIcon('chevron-left', size: 22),
                 ),
-                const Spacer(),
-                TextButton(
-                  onPressed: () => _openEditSheet(context, ref, entry),
-                  child: Text(l10n.harvestEdit),
-                ),
               ],
             ),
             const SizedBox(height: 6),
             Text(
               entry.species.name,
               style: Theme.of(context).textTheme.headlineMedium,
+            ),
+            const SizedBox(height: 4),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: TextButton(
+                onPressed: () => _openEditSheet(context, ref, entry),
+                child: Text(l10n.harvestEdit),
+              ),
             ),
             const SizedBox(height: 6),
             Row(
