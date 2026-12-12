@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
 import 'package:intl/intl.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -86,11 +87,16 @@ class _SheetView extends StatelessWidget {
       sheet.scientificName,
       sheet.scientificNameAuthorship,
     ].nonNulls.join(' ');
-    final sections = [
-      for (final role in SpeciesSheet.textRoles)
-        if (sheet.texts[role] case final text?)
-          _TextSection(title: _roleTitle(l10n, role), text: text),
-    ];
+    final sections = <_TextSection>[];
+    for (final role in SpeciesSheet.textRoles) {
+      final html = sheet.formattedTexts[role]?.trim() ?? '';
+      final text = sheet.texts[role];
+      if (html.isNotEmpty || text != null) {
+        sections.add(
+          _TextSection(title: _roleTitle(l10n, role), html: html, text: text),
+        );
+      }
+    }
 
     return ListView(
       padding: const EdgeInsets.fromLTRB(
@@ -163,15 +169,24 @@ String? _roleTitle(AppLocalizations l10n, String role) => switch (role) {
   'habitat' => l10n.sheetHabitat,
   'edibility' => l10n.sheetEdibility,
   'lookalikes' => l10n.sheetLookalikes,
+  'references' => l10n.sheetReferences,
   _ => null,
 };
 
-Future<void> _openLink(BuildContext context, String url) async {
+Uri? _webUri(String url) {
   final uri = Uri.tryParse(url);
+  if (uri == null ||
+      !(uri.isScheme('http') || uri.isScheme('https')) ||
+      uri.host.isEmpty) {
+    return null;
+  }
+  return uri;
+}
+
+Future<void> _openLink(BuildContext context, String url) async {
+  final uri = _webUri(url);
   final opened =
-      uri != null &&
-      (uri.scheme == 'https' || uri.scheme == 'http') &&
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
+      uri != null && await launchUrl(uri, mode: LaunchMode.externalApplication);
   if (opened || !context.mounted) return;
   ScaffoldMessenger.of(context).showSnackBar(
     SnackBar(content: Text(AppLocalizations.of(context).sheetLinkError)),
@@ -544,9 +559,14 @@ class _SeasonStrip extends StatelessWidget {
 }
 
 class _TextSection extends StatelessWidget {
-  const _TextSection({required this.text, required this.title});
+  const _TextSection({
+    required this.html,
+    required this.text,
+    required this.title,
+  });
 
-  final String text;
+  final String html;
+  final String? text;
   final String? title;
 
   @override
@@ -568,14 +588,67 @@ class _TextSection extends StatelessWidget {
                   color: AppColors.ink,
                 ),
               ),
-            for (final line
-                in text.split('\n').where((l) => l.trim().isNotEmpty))
-              Text(line.trim(), style: theme.textTheme.bodyMedium),
+            if (html.isNotEmpty)
+              HtmlWidget(
+                html,
+                textStyle: theme.textTheme.bodyMedium,
+                factoryBuilder: _SheetHtmlFactory.new,
+                customStylesBuilder: (element) => switch (element.localName) {
+                  'table' => const {'border-collapse': 'collapse'},
+                  'th' || 'td' => const {
+                    'border': '1px solid currentcolor',
+                    'padding': '4px 6px',
+                  },
+                  _ => null,
+                },
+                customWidgetBuilder: (element) => switch (element.localName) {
+                  'audio' ||
+                  'embed' ||
+                  'iframe' ||
+                  'object' ||
+                  'picture' ||
+                  'svg' ||
+                  'video' => const InlineCustomWidget(child: SizedBox.shrink()),
+                  _ => null,
+                },
+                onTapUrl: (url) async {
+                  await _openLink(context, url);
+                  return true;
+                },
+              )
+            else if (text case final plainText?)
+              for (final line in plainText.split('\n'))
+                if (line.trim().isNotEmpty)
+                  Text(line.trim(), style: theme.textTheme.bodyMedium),
           ],
         ),
       ),
     );
   }
+}
+
+class _SheetHtmlFactory extends WidgetFactory {
+  @override
+  void parse(BuildTree tree) {
+    final element = tree.element;
+    if (element.attributes['href'] case final href?
+        when element.localName == 'a' && _webUri(href) == null) {
+      element.attributes.remove('href');
+    }
+    super.parse(tree);
+  }
+
+  @override
+  Widget? buildImage(BuildTree tree, ImageMetadata data) => null;
+
+  @override
+  DecorationImage? buildDecorationImage(
+    BuildTree tree,
+    String? url, {
+    AlignmentGeometry alignment = Alignment.topLeft,
+    BoxFit fit = BoxFit.scaleDown,
+    ImageRepeat repeat = ImageRepeat.noRepeat,
+  }) => null;
 }
 
 class _SourcesCard extends StatelessWidget {

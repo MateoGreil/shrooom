@@ -196,6 +196,7 @@ class SpeciesSheet {
     this.season,
     this.photos = const [],
     this.frenchWikipedia,
+    this.formattedTexts = const {},
   });
 
   final String id;
@@ -210,6 +211,7 @@ class SpeciesSheet {
   final TextSource? frenchWikipedia;
   final List<String> warnings;
   final Map<String, String> texts;
+  final Map<String, String> formattedTexts;
 
   static const textRoles = [
     'intro',
@@ -217,12 +219,15 @@ class SpeciesSheet {
     'habitat',
     'edibility',
     'lookalikes',
+    'references',
   ];
 
   factory SpeciesSheet.fromJson(Map<String, dynamic> json) {
     final sources = json['sources'] as Map<String, dynamic>? ?? {};
     final quality = json['quality'] as Map<String, dynamic>? ?? {};
     final texts = json['text'] as Map<String, dynamic>? ?? {};
+    final formattedText = json['formattedText'] as Map<String, dynamic>?;
+    final formattedFrench = formattedText?['fr'] as Map<String, dynamic>?;
     final photos = json['photos'] as List<dynamic>?;
     final legacyPhoto = json['photo'] as Map<String, dynamic>?;
     return SpeciesSheet(
@@ -258,6 +263,11 @@ class SpeciesSheet {
           warning as String,
       ],
       texts: Map<String, String>.from(texts['fr'] as Map? ?? const {}),
+      formattedTexts: {
+        if (formattedFrench != null)
+          for (final entry in formattedFrench.entries)
+            if (entry.value case final String html) entry.key: html,
+      },
     );
   }
 

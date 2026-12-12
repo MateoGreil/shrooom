@@ -891,6 +891,12 @@ abstract class AppLocalizations {
   /// **'Espèces de confusion'**
   String get sheetLookalikes;
 
+  /// No description provided for @sheetReferences.
+  ///
+  /// In fr, this message translates to:
+  /// **'Références'**
+  String get sheetReferences;
+
   /// No description provided for @sheetMyHarvests.
   ///
   /// In fr, this message translates to:

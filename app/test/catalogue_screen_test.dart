@@ -90,6 +90,26 @@ SpeciesSheet _deadlySheet(List<PhotoCredit> photos) => SpeciesSheet(
   ),
 );
 
+SpeciesSheet _formattedSheet({
+  required Map<String, Object?> html,
+  Map<String, String> text = const {},
+}) => SpeciesSheet.fromJson({
+  'id': 'amanita-phalloides',
+  'scientificName': 'Amanita phalloides',
+  'name': {'fr': 'Amanite phalloïde'},
+  'edibility': {'value': 'deadly', 'conflict': false},
+  'text': {'fr': text},
+  'formattedText': {'fr': html},
+});
+
+TextStyle? _renderedStyle(String substring) {
+  final match = find.textRange.ofSubstring(substring).evaluate().single;
+  final offset = match.textRange.start + 1;
+  return match.renderObject.text
+      .getSpanForPosition(TextPosition(offset: offset))
+      ?.style;
+}
+
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
   HttpOverrides.global = _NoNetwork();
@@ -111,6 +131,7 @@ void main() {
   Future<void> openCatalogue(
     WidgetTester tester, {
     List<PhotoCredit> photos = _photos,
+    SpeciesSheet? sheet,
   }) async {
     await tester.pumpWidget(
       ProviderScope(
@@ -119,7 +140,7 @@ void main() {
           photoStoreDirProvider.overrideWithValue(tmpDir),
           catalogIndexProvider.overrideWith((ref) async => _catalogue),
           speciesSheetProvider('amanita-phalloides')
-              .overrideWith((ref) async => _deadlySheet(photos)),
+              .overrideWith((ref) async => sheet ?? _deadlySheet(photos)),
           currentMonthProvider.overrideWithValue(7),
         ],
         child: DefaultAssetBundle(
@@ -224,6 +245,179 @@ void main() {
       findsOneWidget,
     );
     expect(find.textContaining('Ne décidez pas de consommer'), findsOneWidget);
+
+    await close(tester);
+  });
+
+  testWidgets('a sheet renders inline styles and opens only web links', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(400, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    const launcher = MethodChannel('plugins.flutter.io/url_launcher');
+    final messenger = tester.binding.defaultBinaryMessenger;
+    final opened = <String>[];
+    messenger.setMockMethodCallHandler(launcher, (call) async {
+      expect(call.method, 'launch');
+      expect(call.arguments['useWebView'], isFalse);
+      opened.add(call.arguments['url'] as String);
+      return true;
+    });
+    addTearDown(() => messenger.setMockMethodCallHandler(launcher, null));
+
+    await openCatalogue(
+      tester,
+      sheet: _formattedSheet(
+        text: const {'intro': 'Introduction sans mise en forme.'},
+        html: const {
+          'intro':
+              '<p>Une <strong>espèce</strong> du clade <em>Phalloideae</em>. '
+              '<a href="https://fr.wikipedia.org/wiki/Amanite">Voir l’article</a> '
+              'ou <a href="http://example.org/source">voir la source</a>. '
+              '<a href="mailto:info@example.org">Contact</a></p>',
+        },
+      ),
+    );
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Introduction sans mise en forme.'), findsNothing);
+    expect(_renderedStyle('espèce')?.fontWeight, FontWeight.bold);
+    expect(_renderedStyle('Phalloideae')?.fontStyle, FontStyle.italic);
+    expect(
+      _renderedStyle('Voir l’article')?.decoration,
+      TextDecoration.underline,
+    );
+    expect(
+      _renderedStyle('Contact')?.decoration,
+      isNot(TextDecoration.underline),
+    );
+    await tester.tapOnText(find.textRange.ofSubstring('Voir l’article'));
+    await tester.tapOnText(find.textRange.ofSubstring('voir la source'));
+    await tester.tapOnText(find.textRange.ofSubstring('Contact'));
+    await tester.pumpAndSettle();
+    expect(opened, [
+      'https://fr.wikipedia.org/wiki/Amanite',
+      'http://example.org/source',
+    ]);
+
+    await close(tester);
+  });
+
+  testWidgets('a sheet falls back per role and shows rich-only references', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(400, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await openCatalogue(
+      tester,
+      sheet: _formattedSheet(
+        text: const {
+          'description': ' Premier paragraphe. \n\n Second paragraphe. ',
+          'habitat': 'En forêt de feuillus.',
+          'edibility': 'Ne se consomme pas.',
+        },
+        html: const {
+          'description': null,
+          'habitat': ' \n ',
+          'references':
+              '<ol start="3"><li>Atlas mycologique</li>'
+              '<li>Inventaire des forêts</li></ol>',
+        },
+      ),
+    );
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Premier paragraphe.'), findsOneWidget);
+    expect(find.text('Second paragraphe.'), findsOneWidget);
+    expect(find.text('En forêt de feuillus.'), findsOneWidget);
+    expect(find.text('Ne se consomme pas.'), findsOneWidget);
+    expect(find.text('Références'), findsOneWidget);
+    expect(find.text('Atlas mycologique', findRichText: true), findsOneWidget);
+    expect(
+      find.text('Inventaire des forêts', findRichText: true),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining(RegExp(r'^3\.\s*$'), findRichText: true),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining(RegExp(r'^4\.\s*$'), findRichText: true),
+      findsOneWidget,
+    );
+
+    await close(tester);
+  });
+
+  testWidgets('a sheet keeps structured formatting and blocks embedded media', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(400, 1400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await openCatalogue(
+      tester,
+      sheet: _formattedSheet(
+        html: const {
+          'description': '''
+<h3>Microscopie</h3>
+<p style="background-image: url(https://example.org/background.png)">
+  Surface en µm<sup>carrés</sup>, CO<sub>indice</sub>.
+  <img src="https://example.org/illustration.png">
+</p>
+<iframe src="https://example.org/frame">Cadre distant</iframe>
+<script>Contenu actif</script>
+<table>
+  <tr><th colspan="3">Dimensions</th></tr>
+  <tr><th rowspan="2">Spores</th><td>Longueur</td><td>12 µm</td></tr>
+  <tr><td>Largeur</td><td>8 µm</td></tr>
+</table>
+''',
+        },
+      ),
+    );
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+
+    final heading = _renderedStyle('Microscopie')!;
+    final body = _renderedStyle('Surface')!;
+    expect(heading.fontSize, greaterThan(body.fontSize!));
+    expect(_renderedStyle('carrés')?.fontSize, lessThan(body.fontSize!));
+    expect(_renderedStyle('indice')?.fontSize, lessThan(body.fontSize!));
+
+    Rect bounds(String text) =>
+        tester.getRect(find.text(text, findRichText: true));
+    expect(bounds('Dimensions').width, greaterThan(bounds('Spores').width));
+    expect(bounds('Spores').left, lessThan(bounds('Longueur').left));
+    expect(bounds('Longueur').left, bounds('Largeur').left);
+    expect(bounds('Longueur').top, lessThan(bounds('Largeur').top));
+    expect(bounds('Longueur').left, lessThan(bounds('12 µm').left));
+
+    expect(find.byType(Image), findsNothing);
+    expect(
+      find.textContaining('Cadre distant', findRichText: true),
+      findsNothing,
+    );
+    expect(
+      find.textContaining('Contenu actif', findRichText: true),
+      findsNothing,
+    );
+    expect(
+      find.byWidgetPredicate(
+        (widget) =>
+            widget is DecoratedBox &&
+            widget.decoration is BoxDecoration &&
+            (widget.decoration as BoxDecoration).image != null,
+      ),
+      findsNothing,
+    );
 
     await close(tester);
   });

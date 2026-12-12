@@ -467,6 +467,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get sheetLookalikes => 'Espèces de confusion';
 
   @override
+  String get sheetReferences => 'Références';
+
+  @override
   String get sheetMyHarvests => 'Mes récoltes de cette espèce';
 
   @override
