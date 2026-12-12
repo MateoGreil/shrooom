@@ -7,8 +7,8 @@
 
 ## Conventions
 
-- **Language**: code and README in English. `ROADMAP.md` stays French — product doc, never translate.
-- **Commits**: French message, gitmoji prefix (`📝 docs:`, `🐛 fix:`…) — a hook rejects messages without one.
+- **Language**: everything in English — code, docs (including `ROADMAP.md`) and commit messages. The only exception is the app itself, which stays French-only for now: its strings live in `app/lib/l10n/app_fr.arb`, and docs may quote them verbatim.
+- **Commits**: English message, gitmoji prefix (`📝 docs:`, `🐛 fix:`…) — a hook rejects messages without one.
 - **UI strings**: l10n ARB keys only, in `app/lib/l10n/` — never hardcoded strings in widgets.
 - **Colors**: `AppColors` tokens only, in `app/lib/core/theme/` — never hardcoded hex values.
 - **Comments**: none in code — write self-explanatory code.

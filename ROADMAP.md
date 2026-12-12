@@ -1,86 +1,86 @@
-# 🍄 Roadmap Shrooom
+# 🍄 Shrooom Roadmap
 
-App mobile de suivi des champignons : enregistrer ses trouvailles, ses spots, ses photos — et plus tard, apprendre à les reconnaître.
+A mobile app for tracking mushrooms: record your finds, your spots, your photos — and later, learn to recognize them.
 
-> Document vivant : les features y sont posées au fur et à mesure, **sans ordre figé** — les versions ne sont pas verrouillées (la reconnaissance IA pourrait arriver avant les fiches espèces, par exemple). La section « Premier lot » indique juste par quoi on commence.
+> Living document: features are added as they come up, **in no fixed order** — versions are not locked (AI recognition could land before the species sheets, for example). The "First batch" section only indicates where we start.
 
-## Légende
+## Legend
 
-- 💡 Idée — pas encore commencée
-- 🚧 En cours
-- ✅ Fait
-- ❌ Abandonnée
+- 💡 Idea — not started yet
+- 🚧 In progress
+- ✅ Done
+- ❌ Abandoned
 
-## 🏗️ Contraintes & décisions techniques
+## 🏗️ Technical constraints & decisions
 
-- **Android + iOS** : une seule base de code, app compatible avec les deux plateformes (framework cross-platform à choisir)
-- **Départ 100 % hors ligne** : toutes les données (trouvailles, spots, photos) stockées localement sur l'appareil, rien en ligne
-- **Montée en ligne progressive** : export de la sauvegarde → sync auto via Nextcloud → backend cloud ; chaque étape doit être facile à brancher — anticipation dès le départ, sans rien implémenter pour l'instant
-- **Carte** : tuiles chargées à la demande au moment de la consultation (réseau requis à ce moment-là) — le plus simple possible ; la donnée des spots, elle, reste locale
-- **Espèces** : catalogue embarqué en français, généré par un script côté projet puis vérifié avant publication. L'app ne synchronise pas les fiches elle-même.
-
----
-
-## 🎯 Premier lot — Trouvailles & spots
-
-> Le socle pour commencer à utiliser l'app. C'est ce qu'on construit en premier.
-
-### 💡 Enregistrer une trouvaille
-
-Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet ordre :
-
-1. **Photo** *(optionnelle)* — prise depuis l'app ou choisie dans la galerie
-2. **Identification** — l'utilisateur sélectionne une espèce du catalogue, sans pouvoir en créer. Possibilité de marquer l'identification comme incertaine.
-3. **Lieu** — optionnel, avec **3 modes** : *Pin* (pré-rempli : lieu de la photo ou position actuelle, déplaçable, cercle de précision), *Zone ronde* (poignée pour ajuster le rayon), *Zone à points* (sommets reliés automatiquement) ; possibilité de passer l'étape (trouvaille sans lieu, absente de la carte)
-
-### 💡 Carte des spots
-
-- Une carte qui montre tous les spots de champignons autour de soi
-- **Un spot est une forme géométrique** : un point, un cercle, ou une zone — et il peut cumuler plusieurs parties (ex. cercle + zone)
-- **Fusion automatique** : à la sauvegarde d'une géométrie, si elle chevauche un spot existant (en partie ou en totalité) elle fusionne dedans (nouvelle partie du même spot) ; si elle chevauche plusieurs spots, ils fusionnent en un seul ; sinon un nouveau spot est créé
-- **Simplification à chaque sauvegarde** : toute partie intégralement recouverte par une autre est supprimée (ex. un cercle recouvert par une zone disparaît)
-- Affichage précis des spots sur la carte : à définir
-
-### ✅ Journal — Mes champignons
-
-- **Espèces** : catalogue hors ligne, avec recherche et filtres. Les espèces peuvent être mises en favoris et retrouvées avec le filtre **Favoris**, y compris lors de la saisie d’une récolte. Chaque fiche affiche les informations disponibles (photos, description, habitat, saison, comestibilité) et leurs sources. Les extraits Wikipédia gardent leur mise en forme éditoriale et leurs liens ; les pages liées s’ouvrent dans le navigateur.
-- **Récoltes** : trouvailles personnelles par date, avec compteurs et mention « Peut-être ? » sur les identifications incertaines.
-- Depuis une fiche, accès à ses récoltes de cette espèce et à la carte filtrée sur l'espèce.
-- Le sélecteur se limite volontairement aux espèces du catalogue, sans création libre ni entrée générique. Le catalogue n’est pas exhaustif.
-- **Passage au catalogue** *(changement incompatible)* : la mise à jour depuis l’ancien schéma supprime les espèces en texte libre, leurs récoltes et leurs photos. Les spots nommés restent en place.
-
-### 💡 Accueil
-
-- Trouvailles du jour avec **+1** et ajout photo rapide, bouton « Enregistrer un champignon »
+- **Android + iOS**: a single codebase, one app compatible with both platforms (cross-platform framework to be chosen)
+- **100 % offline to begin with**: all data (finds, spots, photos) stored locally on the device, nothing online
+- **Progressive move online**: backup export → auto-sync via Nextcloud → cloud backend; each step must be easy to plug in — planned for from the start, nothing implemented for now
+- **Map**: tiles loaded on demand when viewed (network required at that moment) — as simple as possible; the spot data itself stays local
+- **Species**: a French catalogue bundled with the app, generated by a project-side script and reviewed before publication. The app does not sync the sheets itself.
 
 ---
 
-## 💡 Features à venir
+## 🎯 First batch — Finds & spots
 
-> Pas d'ordre figé — à prendre au fur et à mesure.
+> The foundation needed to start using the app. This is what we build first.
 
-### Apprendre les champignons
+### 💡 Record a find
 
-- **Quiz d'entraînement** — quiz d'identification, révision des espèces du catalogue…
+The flow for recording a mushroom you have just found, in this order:
 
-### Reconnaissance IA
+1. **Photo** *(optional)* — taken from the app or picked from the gallery
+2. **Identification** — the user picks a species from the catalogue and cannot create one. The identification can be marked as uncertain.
+3. **Location** — optional, with **3 modes**: *Pin* (pre-filled with the photo's location or the current position, draggable, accuracy circle), *Round area* (handle to adjust the radius), *Point area* (vertices joined automatically); the step can be skipped (a find without a location, absent from the map)
 
-- À partir d'une photo, proposer des espèces candidates au moment d'identifier une trouvaille
-- L'IA suggère, l'identification reste manuelle : on accepte la suggestion, on la corrige, ou on marque « Peut-être »
+### 💡 Spot map
 
-### Sauvegarde & synchronisation (progression naturelle)
+- A map showing all the mushroom spots around you
+- **A spot is a geometric shape**: a point, a circle or an area — and it can combine several parts (e.g. circle + area)
+- **Automatic merging**: when a geometry is saved, if it overlaps an existing spot (partly or entirely) it is merged into it (as a new part of the same spot); if it overlaps several spots, they are merged into one; otherwise a new spot is created
+- **Simplification on every save**: any part entirely covered by another is removed (e.g. a circle covered by an area disappears)
+- Exact rendering of spots on the map: to be defined
 
-1. **Export de la sauvegarde locale** — exporter ses données (trouvailles, spots, photos) dans un fichier hors de l'app
-2. **Sync auto via Nextcloud** — synchronisation automatique de la sauvegarde avec un cloud Nextcloud personnel
-3. **Backend cloud** — un vrai backend en ligne : la sauvegarde n'est plus locale
+### ✅ Journal — « Mes champignons »
 
-### Extensions du premier lot
+- **« Espèces »**: offline catalogue, with search and filters. Species can be marked as favorites and found again with the **« Favoris »** filter, including when entering a harvest. Each sheet shows the available information (photos, description, habitat, season, edibility) and its sources. Wikipedia excerpts keep their editorial formatting and their links; linked pages open in the browser.
+- **« Récoltes »**: personal finds by date, with counters and the « Peut-être ? » mention on uncertain identifications.
+- From a sheet, access to your harvests of that species and to the map filtered on the species.
+- The picker deliberately limits itself to the species of the catalogue, with no free creation and no generic entry. The catalogue is not exhaustive.
+- **Migration to the catalogue** *(breaking change)*: upgrading from the old schema deletes the free-text species, their harvests and their photos. Named spots stay in place.
 
-- Champs complémentaires sur une trouvaille (quantité, notes, météo…)
-- Historique de visites par spot, indice de productivité, spots partagés
+### 💡 « Accueil »
+
+- Finds of the day with **+1** and quick photo upload, and the « Enregistrer un champignon » button
 
 ---
 
-## 💡 Idées pour plus tard
+## 💡 Upcoming features
 
-_Rien pour l'instant — à remplir au fil des idées._
+> No fixed order — pick them up as we go.
+
+### Learn the mushrooms
+
+- **Practice quiz** — identification quiz, revision of the catalogue's species…
+
+### AI recognition
+
+- From a photo, suggest candidate species when identifying a find
+- The AI suggests, the identification stays manual: accept the suggestion, correct it, or mark it « Peut-être ? »
+
+### Backup & synchronization (natural progression)
+
+1. **Local backup export** — export your data (finds, spots, photos) to a file outside the app
+2. **Auto-sync via Nextcloud** — automatic synchronization of the backup with a personal Nextcloud
+3. **Cloud backend** — a real online backend: the backup is no longer local
+
+### First batch extensions
+
+- Extra fields on a find (quantity, notes, weather…)
+- Visit history per spot, productivity index, shared spots
+
+---
+
+## 💡 Ideas for later
+
+_Nothing for now — to be filled in as ideas come._
