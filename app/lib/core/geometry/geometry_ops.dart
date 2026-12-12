@@ -197,8 +197,9 @@ double distancePointToSegment(GeoPoint p, GeoPoint a, GeoPoint b) {
   final dx = bx - ax;
   final dy = by - ay;
   final lengthSq = dx * dx + dy * dy;
-  if (lengthSq == 0)
+  if (lengthSq == 0) {
     return math.sqrt((px - ax) * (px - ax) + (py - ay) * (py - ay));
+  }
   var t = ((px - ax) * dx + (py - ay) * dy) / lengthSq;
   t = t < 0 ? 0 : (t > 1 ? 1 : t);
   final cx = ax + t * dx;
