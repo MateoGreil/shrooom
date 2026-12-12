@@ -20,6 +20,12 @@ Each entry: **Symptom** → **Cause** → **Fix**. Read before editing any workf
 - **Cause**: this Forgejo rejects underscores in Action secret names.
 - **Fix**: camel/upper case without `_` — e.g. `FORGEJOAPITOKEN`.
 
+## `permissions:` key in Forgejo workflows
+
+- **Symptom**: each run shows "Job … or its workflow has a permissions field, which is not supported in Forgejo and will be ignored. Use Authorized Integrations to grant capabilities to this job instead."
+- **Cause**: `permissions:` is a GitHub Actions key that Forgejo does not implement: it ignores it and warns on every run. The job token already gets the instance-granted rights on the triggering repository (creating releases and uploading assets included — every `release.yml` run succeeded while the key was ignored). Authorized Integrations only exist to go beyond that default (cross-repository writes, packages…) and require instance-side JWT trust configuration, which this project does not need.
+- **Fix**: no `permissions:` block in `.forgejo/workflows/*.yml`; removing it changes nothing a job can do. Keep the block in `.github/workflows/*.yml`, where GitHub Actions enforces it (`publish-fdroid.yml` needs `pages: write` and `id-token: write`).
+
 ## Private-repo clone in CI
 
 - **Symptom**: anonymous `git clone https://git.greil.fr/mat/shrooom.git` → 404.

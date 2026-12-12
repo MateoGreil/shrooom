@@ -16,8 +16,6 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ubuntu:24.04
-    permissions:
-      contents: write
     steps:
       - name: Install tools + JDK + Android SDK + Flutter SDK
         run: |
