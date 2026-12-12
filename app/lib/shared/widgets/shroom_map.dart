@@ -450,53 +450,96 @@ class SpotShapesPainter extends CustomPainter {
     required List<SpotGeometry> parts,
   }) {
     final zones = <Path>[];
+    final inners = <Path>[];
     final freePoints = <Offset>[];
     for (final part in parts) {
       switch (part) {
         case SpotArea(:final points) when points.length >= 3:
           zones.add(_areaPath(points));
+          inners.add(_shrunkAreaPath(points));
         case SpotCircle(:final center, :final radiusMeters):
           zones.add(_zonePath(center, radiusMeters));
+          inners.add(_zonePath(center, radiusMeters, inset: _borderWidth));
         case SpotPoint(:final center):
           freePoints.add(_offset(center));
         case SpotArea():
           break;
       }
     }
-    final zone = _union(zones);
-    if (zone != null) freePoints.removeWhere(zone.contains);
-    if (zone == null && freePoints.isEmpty) return;
+    if (zones.isEmpty && freePoints.isEmpty) return;
 
-    final bounds = zone?.getBounds() ?? _boundsOf(freePoints);
+    final zoneBounds = zones.isEmpty
+        ? Rect.zero
+        : zones
+              .map((path) => path.getBounds())
+              .reduce((a, b) => a.expandToInclude(b));
+    final bounds = freePoints.isEmpty
+        ? zoneBounds
+        : zoneBounds.expandToInclude(_boundsOf(freePoints));
     final worldWidth = camera.getWorldWidthAtZoom();
     final firstCopy = (-bounds.right / worldWidth).ceil();
     final lastCopy = ((size.width - bounds.left) / worldWidth).floor();
     if (firstCopy > lastCopy) return;
 
-    final fill = Paint()..color = color.withValues(alpha: _fillAlpha);
-    final border = Paint()
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = _borderWidth
-      ..strokeJoin = StrokeJoin.round
-      ..color = color;
-    final pointBorder = Paint()
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = _borderWidth
-      ..color = AppColors.surface;
-    final pointFill = Paint()..color = color;
     for (var copy = firstCopy; copy <= lastCopy; copy++) {
       final shift = Offset(worldWidth * copy, 0);
-      if (zone != null) {
-        final path = copy == 0 ? zone : zone.shift(shift);
-        canvas.drawPath(path, fill);
-        canvas.drawPath(path, border);
+      final shifted = [for (final zone in zones) zone.shift(shift)];
+      if (shifted.isNotEmpty) {
+        _paintZone(canvas, shifted, [
+          for (final inner in inners) inner.shift(shift),
+        ], color: color);
       }
-      for (final point in freePoints) {
-        final center = point + shift;
-        canvas.drawCircle(center, _pointRadius, pointFill);
-        canvas.drawCircle(center, _pointRadius, pointBorder);
+      for (final center in freePoints) {
+        final point = center + shift;
+        if (shifted.any((path) => path.contains(point))) continue;
+        canvas.drawCircle(point, _pointRadius, Paint()..color = color);
+        canvas.drawCircle(
+          point,
+          _pointRadius,
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = _borderWidth
+            ..color = AppColors.surface,
+        );
       }
     }
+  }
+
+  void _paintZone(
+    Canvas canvas,
+    List<Path> zones,
+    List<Path> inners, {
+    required Color color,
+  }) {
+    final bounds = zones
+        .map((path) => path.getBounds())
+        .reduce((a, b) => a.expandToInclude(b))
+        .inflate(_borderWidth);
+    final white = Paint()..color = const Color(0xFFFFFFFF);
+    final stroke = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = _borderWidth * 2
+      ..strokeJoin = StrokeJoin.round
+      ..color = const Color(0xFFFFFFFF);
+    final erase = Paint()..blendMode = BlendMode.dstOut;
+    final tint = Paint()..blendMode = BlendMode.srcIn;
+
+    canvas.saveLayer(bounds, Paint());
+    for (final zone in zones) {
+      canvas.drawPath(zone, white);
+    }
+    canvas.drawRect(bounds, tint..color = color.withValues(alpha: _fillAlpha));
+    canvas.restore();
+
+    canvas.saveLayer(bounds, Paint());
+    for (final zone in zones) {
+      canvas.drawPath(zone, stroke);
+    }
+    for (final inner in inners) {
+      canvas.drawPath(inner, erase);
+    }
+    canvas.drawRect(bounds, tint..color = color);
+    canvas.restore();
   }
 
   Offset _offset(GeoPoint point) =>
@@ -513,7 +556,7 @@ class SpotShapesPainter extends CustomPainter {
     return path..close();
   }
 
-  Path _zonePath(GeoPoint center, double radiusMeters) {
+  Path _zonePath(GeoPoint center, double radiusMeters, {double inset = 0}) {
     final origin = _offset(center);
     final south = camera.getOffsetFromOrigin(
       _distance.offset(
@@ -523,17 +566,31 @@ class SpotShapesPainter extends CustomPainter {
       ),
     );
     return Path()..addOval(
-      Rect.fromCircle(center: origin, radius: (origin - south).distance),
+      Rect.fromCircle(
+        center: origin,
+        radius: math.max(0, (origin - south).distance - inset),
+      ),
     );
   }
 
-  Path? _union(List<Path> paths) {
-    if (paths.isEmpty) return null;
-    var union = paths.first;
-    for (final path in paths.skip(1)) {
-      union = Path.combine(PathOperation.union, union, path);
+  Path _shrunkAreaPath(List<GeoPoint> vertices) {
+    final points = [for (final vertex in vertices) _offset(vertex)];
+    final centroid = points
+        .reduce((a, b) => a + b)
+        .scale(1 / points.length, 1 / points.length);
+    var nearest = double.infinity;
+    for (final point in points) {
+      nearest = math.min(nearest, (point - centroid).distance);
     }
-    return union;
+    final factor = ((nearest - _borderWidth) / nearest).clamp(0.0, 1.0);
+    final path = Path();
+    final first = centroid + (points.first - centroid) * factor;
+    path.moveTo(first.dx, first.dy);
+    for (final point in points.skip(1)) {
+      final moved = centroid + (point - centroid) * factor;
+      path.lineTo(moved.dx, moved.dy);
+    }
+    return path..close();
   }
 
   Rect _boundsOf(List<Offset> points) {

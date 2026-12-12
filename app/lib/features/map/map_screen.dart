@@ -68,11 +68,30 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   final MapController _mapController = MapController();
   bool _userMoved = false;
   bool _didFitCamera = false;
+  int _fitRetries = 0;
+
+  static const _maxFitRetries = 30;
+
+  bool _hasMapSize() {
+    try {
+      final size = _mapController.camera.nonRotatedSize;
+      return size.width.isFinite && size.height.isFinite && size > Size.zero;
+    } catch (_) {
+      return false;
+    }
+  }
 
   @override
   void initState() {
     super.initState();
     _mapController.mapEventStream.listen((event) {
+      if (event.source == MapEventSource.nonRotatedSizeChange &&
+          !_userMoved &&
+          _didFitCamera) {
+        _didFitCamera = false;
+        _fitRetries = 0;
+        WidgetsBinding.instance.addPostFrameCallback((_) => _maybeFitCamera());
+      }
       if (_gestureSources.contains(event.source)) _userMoved = true;
     });
     WidgetsBinding.instance.addPostFrameCallback((_) => _maybeFitCamera());
@@ -90,8 +109,17 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final finds = ref.read(findsProvider).value;
     final location = ref.read(currentLocationProvider);
     if (spots == null || finds == null) return;
-    _didFitCamera = true;
-    if (_userMoved) return;
+    if (!_hasMapSize()) {
+      if (_fitRetries < _maxFitRetries) {
+        _fitRetries++;
+        WidgetsBinding.instance.addPostFrameCallback((_) => _maybeFitCamera());
+      }
+      return;
+    }
+    if (_userMoved) {
+      _didFitCamera = true;
+      return;
+    }
 
     final visiblePoints = _visiblePoints(
       spots: spots,
@@ -99,6 +127,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       filter: ref.read(mapFilterProvider),
     );
     if (visiblePoints.isNotEmpty) {
+      _didFitCamera = true;
       _mapController.fitCamera(
         CameraFit.coordinates(
           coordinates: visiblePoints,
@@ -107,6 +136,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         ),
       );
     } else if (location.value != null) {
+      _didFitCamera = true;
       _mapController.move(location.value!, _initialZoom);
     }
   }
