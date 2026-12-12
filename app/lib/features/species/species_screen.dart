@@ -69,9 +69,10 @@ class SpeciesScreen extends ConsumerWidget {
   final String speciesId;
   final String speciesName;
 
-  void _openMap(WidgetRef ref) {
+  void _openMap(BuildContext context, WidgetRef ref) {
     ref.read(mapFilterProvider.notifier).set(speciesId);
     ref.read(tabIndexProvider.notifier).select(2);
+    Navigator.of(context).pop();
   }
 
   @override
@@ -100,7 +101,7 @@ class SpeciesScreen extends ConsumerWidget {
             FindCard(
               leading: const _LocationIcon(),
               speciesName: l10n.speciesSeeAllFinds,
-              onTap: () => _openMap(ref),
+              onTap: () => _openMap(context, ref),
               trailing: const ShroomIcon(
                 'chevron-right',
                 size: 20,
@@ -129,7 +130,7 @@ class SpeciesScreen extends ConsumerWidget {
                 ),
                 itemBuilder: (context, index) => _PhotoTile(
                   tile: days[i].tiles[index],
-                  onSeeOnMap: () => _openMap(ref),
+                  onSeeOnMap: () => _openMap(context, ref),
                 ),
               ),
             ],
