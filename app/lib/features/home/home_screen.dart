@@ -105,7 +105,15 @@ class _BrandRow extends StatelessWidget {
   Widget build(BuildContext context) {
     return Row(
       children: [
-        const ShroomIcon('mushroom-large', size: 22),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(7),
+          child: Image.asset(
+            'assets/branding/app-icon-badge.png',
+            width: 22,
+            height: 22,
+            excludeFromSemantics: true,
+          ),
+        ),
         const SizedBox(width: 9),
         Text(
           title,
