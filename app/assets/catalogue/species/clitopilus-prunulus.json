@@ -1,0 +1,144 @@
+{
+ "id": "clitopilus-prunulus",
+ "scientificName": "Clitopilus prunulus",
+ "scientificNameAuthorship": "(Scop.) P.Kumm.",
+ "family": "Entolomataceae",
+ "name": {
+  "fr": "Meunier",
+  "en": "Miller"
+ },
+ "aliases": [
+  "Clitopile petite prune",
+  "Clitopile pruineux",
+  "Langue de carpe",
+  "Garde-cèpe",
+  "Mère de cèpe",
+  "Meunier (champignon)",
+  "Clitopilus prunulus",
+  "Agaricus orcella Bull.",
+  "Agaricus prunulus Scop.",
+  "Agaricus prunulus subsp. orcellus (Bull.) Stev.",
+  "Clitopilus orcella (Bull.) P.Kumm.",
+  "Clitopilus prunulus var. amarus Joss.",
+  "Clitopilus prunulus var. pinetorum Sacc.",
+  "Hexajuga orcella (Bull.) Fayod",
+  "Hexajuga prunula (Scop.) Fayod",
+  "Hexajuga prunulus var. orcella (Bull.) Quél.",
+  "Hyporrhodius orcella (Bull.) Henn.",
+  "Hyporrhodius prunulus (Scop.) Henn.",
+  "Omphalia prunula (Scop.) Zawadzki",
+  "Orcella prunulus (Scop.) Kuntze",
+  "Paxillopsis prunulus (Scop.) J.E.Lange",
+  "Paxillus prunulus (Scop.) Fr.",
+  "Paxillus prunulus (Scop.) Quél.",
+  "Paxillus prunulus Scop.",
+  "Paxillus prunulus var. orcella (Bull.) Quél.",
+  "Pleuropus orcellus (Bull.) Gray",
+  "Pleuropus prunulus (Scop.) Murrill",
+  "Pleurotus prunulus (Scop.)",
+  "Rhodosporus prunulus (Scop.) J.Schröt."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 27597,
+   "byMonth": [
+    106,
+    16,
+    9,
+    32,
+    37,
+    322,
+    1925,
+    6477,
+    10746,
+    6637,
+    1145,
+    145
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le meunier (Clitopilus prunulus), aussi appelé Clitopile petite prune, Clitopile pruineux, langue de carpe, garde-cèpe ou mère de cèpe, est une espèce de champignonbasidiomycète comestible de la famille des Entolomataceae, du genre Clitopilus.",
+   "description": "Le chapeau mesure de 3 jusqu'à 13 cm. D'aspect mat, charnu, convexe jeune, puis se creusant au centre, il devient déprimé en vieillissant.\nSa marge est enroulée et ondulée.\nLa cuticule est blanchâtre, avec des nuances gris pâle. Elle est typiquement pruineuse.\nLes lames sont blanches quand le champignon est très jeune, puis elles deviennent roses à maturité, elles sont décurrentes.\nLe pied est court (0,7 à 1,5 cm de diamètre pour une hauteur de 2 à 5 cm). Il est souvent excentré et évasé au sommet.\nLe sporophore dégage une odeur typique de farine fraiche, parfois comparée à l'odeur d'un ancien moulin à grain, ou à l'écorce de pastèque.\nLes spores sont largement fusiformes. La sporée est de couleur rose à rose saumon.",
+   "habitat": "Le champignon est saprophyte ; les sporophores sont dispersés ou grégaires, sous les feuillus ou les conifères dans les zones herbeuses, les coupe-feu et les forêts ouvertes, de l'été à l'automne, ou en hiver dans les climats plus chauds ; il est largement distribué dans l'hémisphère nord.\nOn dit qu'il annonce le cèpe de Bordeaux car il pousse quelques semaines avant celui-ci aux mêmes endroits. Certains mycologues l'appellent \"garde-cèpe\" ou encore \"mère du cèpe\".",
+   "edibility": "La chair blanche et molle de ce champignon est très appréciée, d'autant qu'elle n'est jamais véreuse. Vieux, il se gorge d'eau et est rapidement dégradé par des hyphomycètes.\nCet excellent comestible, reconnaissable à son odeur forte de farine fraîche qui disparaît lors de la cuisson, peut être facilement confondu avec des clitocybes blancs très dangereux, notamment Clitocybe candicans ou Clitocybe cerussata dont les lames ne sont pas roses, mais blanches ou crème, dont l'odeur est moins farineuse. La différence ne saute pas aux yeux de l'amateur, et le risque de confusion est très important ; une identification précise est donc indispensable avant consommation."
+  },
+  "en": {
+   "intro": "Clitopilus prunulus, commonly known as the miller, the spy, or the sweetbread mushroom, is a basidiomycete mushroom. It has a grey to white cap, decurrent gills, and pink spores.\nIt is found in grasslands in Europe and North America. Growing solitary to gregarious in open areas of conifer/hardwood forests; common under Bishop pine (Pinus muricata) along the coast north of San Francisco; fruiting shortly after the fall rains. It is edible.",
+   "description": "The cap is initially convex when young, but in maturity flattens out, usually with a shallow central depression; the margin is often inrolled. The cap ranges from white to light gray or yellow. It has a characteristic feel similar to the touch of chamois skin, usually being dry, but is sticky when moist. It measures 2 to 10 cm (3⁄4 to 4 in) in diameter. The gills are decurrent in attachment to the stipe, spaced together rather closely, and whitish, although they often develop a pinkish hue in age.\nThe stipe is 2 to 8 cm (3⁄4 to 3+1⁄8 in) long × 4–15 mm thick and white or sometimes grayish; it may be located off-center or enlarged at the base. The mushroom has a mealy odor, somewhat like cucumber. The spore print is pink. The spores are 9–12 × 5–6.5 μm. Scopoli described it smelling like freshly ground flour.\nThe variant C. prunulus var. orcellus has a slimy cap and white colors.\nThe cucumber odor of this species has been attributed to trans-2-nonenal, which is present at a concentration of 17 μg per gram of crushed tissue.C. prunulus contains the volatile compound 1-octen-3-ol, making it unpalatable to the coastal Pacific Northwest banana slug, Ariolimax columbianus.",
+   "habitat": "C. prunulus may be found growing on the ground in hardwood and coniferous woods in the summer and autumn.\nC. prunulus has been recorded from Varsey Rhododendron Sanctuary in Sikkim, and from under cork oak in Morocco. It is found in Valdaysky National Park in Russia.\nA specimen identified as C. cf prunulus collected from Kermandie Track in southern Tasmania was related though basal to other collections of the species.",
+   "edibility": "The species is considered edible and choice, but resembles some poisonous species, such as Clitocybe rivulosa.",
+   "lookalikes": "The poisonous Clitocybe rivulosa (fool's funnel) looks similar. The miller has pink spores whereas those of the fools funnel are white, the gills of the miller are more easily pulled away, and the miller smells of raw pastry. The miller also prefers woodland whereas fool's funnel is a grassland species.\nThe poisonous Clitocybe dealbata has a similar cap color, but a white spore print.\nOther potential lookalikes include Clitocybe phyllophila, C. subconnexa, Cuphophyllus angustifolius, Leucocybe connata, and L. candicans."
+  }
+ },
+ "photo": {
+  "file": "photos/clitopilus-prunulus.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clitopilus_prunulus_050922w.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q856834",
+  "gbifTaxonKey": 2539197,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Meunier (champignon)",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240498507"
+  },
+  "englishWikipedia": {
+   "title": "Clitopilus prunulus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383538204"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

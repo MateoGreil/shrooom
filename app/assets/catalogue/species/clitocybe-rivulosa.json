@@ -1,0 +1,126 @@
+{
+ "id": "clitocybe-rivulosa",
+ "scientificName": "Clitocybe rivulosa",
+ "scientificNameAuthorship": "(Pers.) P.Kumm.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Clitocybe du bord des routes",
+  "en": "Cracking Clitocybe"
+ },
+ "aliases": [
+  "Clitocybe dealbata",
+  "? dealbata Sow. ex Fr.",
+  "Agaricus dealbatus Sowerby",
+  "Agaricus rivulosus Pers.",
+  "Agaricus rivulosus var. neptuneus Berk. & Broome",
+  "Clitocybe dealbata (Sowerby) P.Kumm.",
+  "Clitocybe dealbata var. rivulosa (Pers.) P.Kumm.",
+  "Clitocybe rivulosa subsp. dealbata (Sow. ex Fr.) Konr. & Maubl.",
+  "Clitocybe rivulosa var. dealbata (Sow. ex Fr.) Konr. & Maubl.",
+  "Clitocybe rivulosa var. dealbata (Sowerby) Anon.",
+  "Clitocybe rivulosa var. gracilis Métrod",
+  "Clitocybe rivulosa var. neptunea (Berk. & Broome) Massee",
+  "Clitocybe rivulosa var. neptunea Anon.",
+  "Omphalia dealbata (Sowerby) Quél., 1886",
+  "Omphalia rivulosa (Pers.) Quél."
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 8747,
+   "byMonth": [
+    114,
+    16,
+    7,
+    10,
+    22,
+    39,
+    105,
+    436,
+    1552,
+    3887,
+    2266,
+    293
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Clitocybe rivulosa, longtemps distingué de son actuel synonymeClitocybe dealbata, ou de ses noms en français, le clitocybe du bord des routes, clitocybe blanc d'ivoire ou clitocybe blanchi, est un champignon vénéneux classé dans la division des Basidiomycotaagaricomycètes du genreClitocybe dans la famille des Tricholomataceae.",
+   "description": "Hyménophore (chapeau) : de 2 à 6 cm, grégaire, annulaire, convexe puis aplati et souvent déprimé, d'aspect satiné ou givré.\nMarge : marge enroulée devenant ondulée,\nCuticule : blanche parfois teintée de crème, de beige ou légèrement roussissante,\nLames : légèrement adnexées, blanchâtres à tendance crème ochracé en vieillissant.\nStipe (pied) : court (de 2 à 4 cm), fibrilleux, parfois légèrement sinueux, paraissant soyeux, de couleur blanche à tendance roussissante avec l'âge, de consistance fibreuse. Anneau : néant.\nOdeur : exhalaison farineuse parfois mêlée de légers relents spermatiques.",
+   "habitat": "À partir du début de l'été et jusqu'à l'automne, prairies, pelouses, parcs ou lisières des bois, en bordure de chemins ou de fossés.",
+   "edibility": "Facilement confondu avec un excellent comestible (Clitopilus prunulus) ou avec d'autres espèces (Marasme des Oréades), ce champignon est très dangereux. Il est malheureusement fréquent et pousse dans les parcs, gazons et prairies, ce qui augmente le risque d'accidents pour les enfants et les animaux domestiques. Il est un toxique sévère contenant de la muscarine, agissant dans les premières heures de sa consommation, parfois au bout de trente minutes seulement. Sueurs, vomissements, salivation, diarrhée et ralentissement cardiaque sont les principaux symptômes qui exigent des soins rapides : réhydratation et injection d'atropine afin de soutenir le rythme cardiaque. Sa toxicité peut s'avérer mortelle pour les personnes fragilisées.",
+   "lookalikes": "Confusion possible avec l'entolome livide, Entoloma lividum, également toxique, mais aussi trois comestibles : le Tricholome colombette, Clitopilus prunulus et moins probablement le tricholome de la Saint-Georges, ce dernier se développant normalement au printemps. Il se développe généralement en troupes de plusieurs individus, parfois en \"ronds de sorcières\", sur les surfaces herbues en général et fréquemment sur les pelouses entretenues."
+  },
+  "en": {
+   "intro": "Collybia rivulosa, commonly known as the false champignon, fool's funnel, or sweating cly, is a poisonous basidiomycetefungus of the large genus Collybia. One of several species similar in appearance, it is a small white funnel-shaped toadstool widely found in lawns, meadows and other grassy areas in Europe and North America. Also known as the sweating mushroom, it derives this name from the symptoms of poisoning (SLUDGE syndrome). It contains potentially deadly levels of muscarine.",
+   "description": "A small whitish mushroom, the 3–4 cm diameter cap is funnel-shaped with decurrent crowded white gills, with specks of pink. The fibrous stipe is up to 4 cm tall and bears no ring. The spore print is white. There is no distinctive taste or smell. It is one of a number of similar poisonous species, which can be confused with the edible fairy ring champignon (Marasmius oreades) or miller (Clitopilus prunulus), such as the ivory funnel (Clitocybe dealbata) .\nWhen young and imbued with moisture, as with a small group of related Clitocybes such as C. phyllophila, the cap has a distinctive brownish translucent aspect with a \"frosting\" of white (which however is not superficial, but part of the flesh). When it dries out it becomes uniform pure white, and it is more difficult to identify. Thus it is hygrophanous in a way, but not to be confused with the smaller thin-fleshed Clitocybe species which are commonly characterized as hygrophanous.",
+   "habitat": "The false champignon is found in grassy habitats in summer and autumn in Europe and North America, where it can often form fairy rings; individual mushrooms nestled in the grass which often grows richer and greener where they occur. They often occur in grassy areas where they may be encountered by children or toddlers. This may increase risk of accidental consumption.",
+   "edibility": "The main toxin in Collybia rivulosa is muscarine, and thus the symptoms are somewhat like that of nerve agent exposure, namely, greatly increased salivation, perspiration (sweating), and lacrimation (tear production) within 15–30 minutes of ingestion. With large doses, these symptoms may be followed by abdominal pain, severe nausea, diarrhea, blurred vision, and labored breathing. Intoxication generally subsides within two hours. Death is rare, but may result from respiratory failure in severe cases. The specific antidote is atropine."
+  }
+ },
+ "photo": {
+  "file": "photos/clitocybe-rivulosa.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_rivulosa_20081116w.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2720076",
+  "gbifTaxonKey": 2531052,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clitocybe rivulosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=225510796"
+  },
+  "englishWikipedia": {
+   "title": "Collybia rivulosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389768716"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "id": "tylopilus-felleus",
+ "scientificName": "Tylopilus felleus",
+ "scientificNameAuthorship": "(Bull.) P.Karst.",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet chicotin",
+  "en": "Bitter Bolete"
+ },
+ "aliases": [
+  "Bolet amer",
+  "Bolet de fiel",
+  "Chicotin",
+  "Faux cèpe",
+  "Boletus alutarius Fr.",
+  "Boletus alutarius Rostk.",
+  "Boletus felleus Bull.",
+  "Boletus felleus Fr",
+  "Boletus felleus f. albiceps Kauffman & Snell",
+  "Boletus felleus f. plumbeoviolaceus Snell",
+  "Boletus felleus f. rubrobrunneus Snell",
+  "Boletus felleus var. obesus Peck",
+  "Boletus felleus var. roseus Pers.",
+  "Dictyopus felleus (Bull.) Quél.",
+  "Rhodoporus alutarius (Fr.) Bat.",
+  "Rhodoporus felleus (Bull.) Bat.",
+  "Rhodoporus felleus (Bull.) Quél.",
+  "Suillus alutarius (Fr.) Kuntze",
+  "Suillus felleus (Bull.) Kuntze",
+  "Tylopilus alutarius (Fr.) Henn.",
+  "Tylopilus alutarius (Fr.) Rea",
+  "Tylopilus felleus var. alutarius (Fr.) P.Karst.",
+  "Tylopilus felleus var. fuscescens P.Karst.",
+  "Tylopilus felleus var. uliginosus A.H.Sm. & Thiers",
+  "Tylopius alutarius (Fr.) Hennig"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q4317894"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "unpalatable"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 15400,
+   "byMonth": [
+    22,
+    1,
+    3,
+    78,
+    10,
+    254,
+    2919,
+    6673,
+    4579,
+    779,
+    60,
+    22
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tylopilus felleus, le Bolet amer, Bolet de fiel, Chicotin ou Faux Cèpe est une espèce commune de champignon (Fungi) basidiomycète du genre Tylopilus dans la famille des Boletaceae. Ressemblant aux Cèpes et souvent confondu avec eux, son amertume le rend immangeable. Il est caractérisé par son pied orné d'un gros réseau sombre, ses pores devenant rosés avec l'âge et sa saveur amère.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de T. felleus sont les suivantes :\nSon chapeau mesure de 4 à 15 (jusqu'à 20) cm de diamètre. Il est hémisphérique puis étalé. Il est similaire aux chapeaux des bolets du groupe edulis. La cuticule est de couleur brun clair à brun foncé, bistre aux lésions. La marge est épaisse, excédante.\nL'hyménophore est typiquement plus au moins enflé à maturité, saillissant sous le chapeau. Il présente des tubes d'abord blanc crème, puis roses à carnés. Les pores sont arrondis puis anguleux virant au rose sale par la sporée, qui est brun rosé.\nLe stipe mesure 3 à 15 cm de longueur, sa forme est bulbeuse puis allongée et souvent courbée, blanc crème à la base à brun-roux au sommet, il est un orné d'un réseau sombre saillant, grossier et peu complexe.\nLa chair est épaisse, blanche, d'odeur agréable, mais à la saveur amère, surtout après cuisson.\nSes spores sont fusiformes, lisses, mesurant 12 à 15,5 µm x 4 à 5 µm.",
+   "habitat": "C'est un champignon ectomycorhizien. On le trouve principalement dans les forêts de feuillus. T. felleus y préfère les chênes et hêtres. Les bois de résineux peuvent également l'accueillir, sous pin, épicéa commun.",
+   "edibility": "À la cuisson, son amertume se renforce et peut rendre tout un plat inconsommable, voire provoquer vomissements ou indigestions . L'espèce peut être considérée comme toxique dans le sens où elle peut éventuellement être émétique si ingérée (en admettant qu'elle arrive à être consommée en faisant abstraction de son amertume intense). Elle contient de la muscarine, mais à des doses trop faibles pour être dangereuses.",
+   "lookalikes": "Le Bolet amer est essentiellement confondu avec les Cèpes de par sa grande ressemblance avec ces derniers, tels que le Cèpe de Bordeaux (Boletus edulis) ou le Cèpe d'été (Boletus aestivalis), tous deux comestible réputés. À première vue, la ressemblance est grande, cependant, il suffit d'observer certains critères morphologiques précis pour les différencier :\n• Le réseau, qui est surement la caractéristique morphologique la plus fiable pour les différencier. Les Cèpes et le Bolet amer ont tous deux des réseaux ornant leur pied, cependant, le réseau des Cèpes est fin, complexe et d'une couleur blanchâtre, tandis que celui du Bolet amer est au contraire d'une couleur sombre, plus épais, grossier, saillant, moins complexe, plus facilement visible.\n• La couleur des pores, qui, chez les Cèpes, sont d'abord blancs, jaunâtres puis enfin vert-olivâtre à maturité, mais qui chez le Bolet amer sont d'abord blancs puis deviennent bistre-rose sale à maturité, plus au moins brunissants à la pression. L'utilisation de ce critère de couleur pour de jeunes Bolets amers peut cependant être plus ardue car les pores sont donc encore blancs à ce stade.\n• Comme critères moins importants, on peut aussi noter l'hyménophore qui a tendance à plus ou moins s'enfler sous le chapeau à maturité et un pied moins obèse dans sa jeunesse pour le Bolet amer.\nCritères morphologiques à part, une autre technique pour reconnaitre facilement le Bolet amer est simplement de le gouter, en mâchant puis recrachant un morceau, l'amertume se rendra rapidement notable, alors que les Cèpes auront une saveur douce."
+  },
+  "en": {
+   "intro": "Tylopilus felleus, commonly known as the bitter bolete or the bitter tylopilus, is a fungus of the bolete family. French mycologist Pierre Bulliard described this species as Boletus felleus in 1788 before it was transferred into the new genus Tylopilus. It is the type species of Tylopilus and the only member of the genus found in Europe.\nThe fruit bodies have convex to flat caps that are some shade of brown, buff or tan and typically measure up to 15 cm (6 in) in diameter. The pore surface is initially white before turning pinkish with age. Like most boletes it lacks a ring and it may be distinguished from Boletus edulis and other similar species by its unusual pink pores and the prominent dark-brown net-like pattern on its stalk.\nIts distribution includes east Asia, Europe and eastern North America, extending south into Mexico and Central America. A mycorrhizal species, it grows in deciduous and coniferous woodland, often fruiting under beech and oak. It has been the subject of research into bioactive compounds that have been tested for antitumour and antibiotic properties. Although not poisonous it is generally considered inedible owing to its overwhelming bitterness.",
+   "description": "The cap of this species grows up to 15 cm (6 in) in diameter, though some North American specimens reach 30 cm (12 in) across. Grey-yellow to pale- or walnut-brown, it is slightly downy at first and later becomes smooth with a matte lustre. It is initially convex before flattening out with maturity. The cap skin does not peel away from the flesh. The pores underneath are white at first and become pinkish with maturity. They are adnate to the stalk and bulge downwards as the mushroom ages. The pores bruise carmine or brownish, often developing rusty-brown spots with age, and number about one or two per millimetre. The tubes are long relative to the size of the cap, measuring 2–3 cm (0.8–1.2 in) deep in the middle part of the cap. The stalk is initially bulbous before stretching and thinning in the upper part; the lower part of the stalk remains swollen, sometimes shrinking at the base where it attaches to the substrate. It measures 7–10 cm (2.8–3.9 in)—rarely to 20 cm (7.9 in)—tall, and 2–3 cm (0.8–1.2 in) wide, and can bulge out to 6 cm (2.4 in) across at the base. It is lighter in colour than the cap, and covered with a coarse brown network of markings, which have been likened to fishnet stockings in appearance. Described as \"very appetising\" in appearance, the flesh is white or creamy, and pink beneath the cap cuticle; the flesh can also develop pinkish tones where it has been cut. It has a slight smell, which has been described as pleasant, as well as faintly unpleasant. The flesh is softer than that of other boletes, and tends to become more spongy as the mushroom matures. It is intensely bitter and rarely infested by insects.\nThe colour of the spore print is brownish with a reddish or pink tint.Spores are somewhat fuse-shaped, smooth, and measure 11–17 by 3–5 μm. The basidia (spore-bearing cells) are club-shaped, four-spored, and measure 18–25.6 by 7.0–10.2 μm. Cystidia on the walls of the tubes (pleurocystidia) are fuse-shaped with a central swelling, thin-walled, and have granular contents. They possess sharp to tapered tips, and have overall dimensions of 36–44 by 8.0–11.0 μm. On the pore edges, the cheilocystidia are similar in shape to the pleurocystidia, measuring 24.8–44.0 by 7.3–11.0 μm. The hymenium of Smith and Thiers's variety uliginosus, when mounted in Melzer's reagent, shows reddish globules of pigment measuring 2–8 μm that appear in the hyphae and throughout the hymenium, and a large (8–12 μm) globule in the pleurocystidia.\nSeveral chemical tests have been documented that can help confirm the identify of this species. On the cap flesh, application of formaldehyde turns the tissue pinkish, iron salts result in a colour change to greyish-green, aniline causes a lavender to reddish-brown colour, and phenol a purplish pink to reddish brown. On the cap cuticle, nitric acid causes an orange-salmon colour, sulphuric acid creates orange-red, ammonia usually makes brown, and a potassium hydroxide solution usually makes orange.",
+   "habitat": "Like all Tylopilus species, T. felleus is mycorrhizal. It is found in deciduous and coniferous woodland, often under beech and oak in well-drained acid soils, which can be sandy, gravelly or peaty. If encountered on calcareous (chalky) soil, it will be in moist areas that have become waterlogged and have ample leaf litter. Fruit bodies grow singly or in small groups, and occasionally in small clusters with two or three joined at the base of the stem. Fruit bodies have also been growing in the cavities of old trees, on old conifer stumps, or on buried rotten wood. The fungus obtains most of its nitrogen requirements from amino acids derived from the breakdown of proteins, although a lesser amount is obtained from the amino sugarglucosamine (a breakdown product of chitin, a major component of fungal cell walls). The mycorrhizal plant partner benefits from the fungus's ability to use these forms of nitrogen, which are often abundant in the forest floor. Fruit bodies appear over summer and autumn, anytime from June to October or even November, in many of the northern temperate zones. Large numbers may appear in some years and none in others, generally proportional to the amount of rainfall. Variety uliginosus, known from Michigan, grows among lichens and mosses under pines.\nIn North America it is known from eastern Canada, south to Florida and west to Minnesota in the United States and into Mexico and Central America. Its European distribution is widespread; it is relatively common in many regions but rare or almost absent in others. In Asia it has been recorded from the vicinity of Dashkin in the Astore District of northern Pakistan and as far east as China, where it has been recorded from Hebei, Jiangsu, Fujian, Guangdong and Sichuan provinces, and Korea.\nThe strong taste of the fruit body may have some role in insects avoiding it. The small fly species Megaselia pygmaeoides feeds on and infests the fruit bodies of T. felleus in North America though it seems to prefer other boletes in Europe. Fruit bodies can be parasitized by the mould Sepedonium ampullosporum. Infection results in necrosis of the mushroom tissue and a yellow colour caused by the formation of large amounts of pigmented aleurioconidia (single-celled conidia produced by extrusion from the conidiophores).\nThe bacterium Paenibacillus tylopili has been isolated from the mycorrhizosphere of T. felleus; this is the region around its subterranean hyphae where nutrients released from the fungus affect the activity of the microbial population in the soil. The bacterium excretes enzymes that allow it to break down the biomolecule chitin.\nFruit bodies of T. felleus have a high capacity to accumulateradioactive caesium (Cs) from contaminated soil, a characteristic attributed to the deep soil penetration achieved by the mycelium. In contrast the species has a limited capacity to accumulate the radioactive isotope Po.",
+   "edibility": "Even when cooking, it smells terrific, but one taste of the Bitter Bolete would not only disappoint but perhaps depress the novice mushroom hunter.\n— Edible Wild Mushrooms of North America:\nA Field-To-Kitchen Guide\nAs its common name suggests, it is extremely bitter, though not toxic as such. This bitterness is worsened by cooking. One specimen can foul the taste of a whole meal prepared with mushrooms. Despite this it is sold in markets (tianguis) in Mexico. A local recipe from France, Romania and East Germany calls for stewing it in skimmed milk, after which it can be eaten or powdered and used for flavouring. The mushroom is not bitter for those who lack genetic sensitivity to bitter taste, a trait endowed by the gene TAS2R38 (taste receptor 2 member 38). The compound responsible for the bitter taste has not been identified.",
+   "lookalikes": "Italian cook and author Antonio Carluccio reports this is one of the most common fungi brought to him to identify, having been mistaken for an edible species. Young specimens can be confused with many edible boletes, though as the pores become more pink the species becomes easier to identify. Some guidebooks advocate tasting the flesh, the smallest piece of which will be very bitter. The dark-on-light reticulation in the stalk is distinctive and is the opposite colouration to that on the stalk of the prized Boletus edulis.T. felleus is found in the same habitat as B. badius, though the latter's yellow tubes and blue-bruising flesh easily distinguish these very dissimilar species. B. subtomentosus may have a similar-coloured cap but its yellow pores and slender stalk aid identification.\nTylopilus rubrobrunneus, found in hardwood forests of eastern North America, is similar in appearance to T. felleus but has a purplish to purple-brown cap. It is also inedible owing to its bitter taste. Another North American species, T. variobrunneus, has a cap that is reddish-brown to chestnut-brown, with olive tones in youth. It has shorter spores than T. felleus, typically measuring 9–13 by 3–4.5 μm. In the field it can be distinguished from the latter species by its mild to slightly bitter taste.T. rhoadsiae, found in the southeastern United States, has a lighter-coloured cap which is smaller, up to 9 cm (3.5 in) in diameter. The edible T. indecisus and T. ferrugineus can be confused with T. felleus but have less reticulated stalks. The dimensions of the spores of the Australian species T. brevisporus range from 9.2 to 10.5 by 3.5 to 3.9 μm.T. neofelleus, limited in distribution to deciduous forests of China, New Guinea, Japan and Taiwan, can be distinguished from T. felleus macroscopically by its vinaceous-brown cap and pinkish-brown to vinaceous stalk and microscopically by its smaller spores (measuring 11–14 by 4–5 μm) and longer pleurocystidia (49–107 by 14–24 μm)."
+  }
+ },
+ "photo": {
+  "file": "photos/tylopilus-felleus.webp",
+  "author": "Björn S",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tylopilus_felleus_(36878337253)_(2).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q633503",
+  "gbifTaxonKey": 2524910,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tylopilus felleus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240959777"
+  },
+  "englishWikipedia": {
+   "title": "Tylopilus felleus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1299949337"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "leotia-lubrica",
+ "scientificName": "Leotia lubrica",
+ "scientificNameAuthorship": "(Scop.) Pers.",
+ "family": "Leotiaceae",
+ "name": {
+  "fr": "Léotie lubrique",
+  "en": "Jellybaby"
+ },
+ "aliases": [
+  "Elvela lubrica Scop.",
+  "Elvela lubrica Scop. ex Fr.",
+  "Elvella lubrica Scop.",
+  "Fungus gelatinus subsp. flavus Vaillant",
+  "Helotium lubricum (Scop.) Swartz",
+  "Helvella gelatinosa Bull., 1790",
+  "Helvella lubrica Scop.",
+  "Leotia aurantipes (S.Imai) F.L.Tai",
+  "Leotia gelatinosa Hill",
+  "Leotia lubrica f. anthocephala S.Imai",
+  "Leotia lubrica f. aurantipes S.Imai",
+  "Leotia lubrica f. chlorosoma S.Imai",
+  "Leotia lubrica f. gigantea S.Imai",
+  "Leotia lubrica f. kawamurae S.Imai",
+  "Leotia lubrica f. minima S.Imai",
+  "Leotia lubrica f. ochracea S.Imai",
+  "Leotia lubrica f. parviaurantipes S.Imai",
+  "Leotia lubrica f. portentosa S.Imai & Minakata",
+  "Leotia lubrica f. towadensis S.Imai",
+  "Leotia lubrica f. viscosa (Fr.) S.Imai",
+  "Leotia lubrica var. flavovirens Corda",
+  "Leotia lubrica var. lacunosa Wallr.",
+  "Leotia lubrica var. laevis Wallr.",
+  "Leotia lubrica var. revoluta Wallr.",
+  "Leotia lubrica var. viscosa (Fr.) Quél.",
+  "Leotia portentosa (S.Imai & Minakata) F.L.Tai",
+  "Leotia tremula (Holmsk.) Pers.",
+  "Leotia viscosa Fr.",
+  "Merulius tortilis Fr.",
+  "Peziza lubrica (Scop.) Lamarck"
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "inedible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 16810,
+   "byMonth": [
+    119,
+    38,
+    10,
+    91,
+    10,
+    36,
+    202,
+    1996,
+    6169,
+    5935,
+    1845,
+    359
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leotia lubrica, la Léotie lubrique, est une espèce de champignons (Fungi) Ascomycètes. Elle apprécie les forêts humides de conifères et de feuillus où elle pousse en troupe. Elle est saprotrophe, c'est-à-dire qu'elle se nourrit de végétaux en décomposition. Chimiquement proche de la Gyromitre (Gyromitra esculenta), Leotia lubrica est également toxique. Elle pousse dans les mêmes biotopes et aux mêmes saisons que le champignon comestible Chanterelle en tube (Craterellus tubaeformis) et lui ressemble si on n'y prête pas garde. Malgré tout, l'absence de plis sous son chapeau et sa texture gélatineuse permettront de la discriminer facilement. Cette espèce a été recensée sur l'ensemble de l'écozoneholarctique et au sein de l'Australasie.",
+   "description": "Leotia lubrica se présente sous la forme de sporophores mesurant de 1 à 6 cm dont le chapeau, qui s'étale sur 1 à 3 cm de diamètre, est ocre vert olive et gélatineux. Au toucher, sa cuticule peut être lisse, moite ou visqueuse. Sa forme est convexe et constituée de lobes et d'ondulations irrégulières et son bord est enroulé vers l'intérieur à la manière de la Gyromitre comestible. Sa face inférieure est lisse et de couleur plus pâle que la face supérieure. Le pied cylindrique ou aplati, mesure de 2 à 8 cm et présente parfois des sillons. Sa couleur est similaire à celle du chapeau, bien que tirant plus sur le jaune, et sa surface est couverte de très petits grains de couleur verdâtre. La chair du chapeau est gélatineuse, alors que le pied est le plus souvent creux, rarement garni de mucus.\nLes spores de L. lubrica sont portées par des asques et mesurant environ 150 μm de long pour 10 à 12 μm de large. Les asques sont en forme de massue, sans opercule et portent généralement huit spores qui se libèrent par une fente. Les ascospores sont allongées en fuseau et mesurent de 20 à 25 μm de long pour 5 à 6 μm de large. Leur surface est lisse voire incurvées et les spores contiennent généralement quatre petites gouttes de lipides. Les spores matures sont cloisonnées par plusieurs septas sur toute leur longueur, comportant de 5 à 7 cloisons hyalines.",
+   "habitat": "Leotia lubrica est une espèce saprotrophe, c'est-à-dire qu'elle se nourrit des matières organiques végétales en décomposition. Elle apprécie les forêts de feuillus et de conifères plutôt humides et se développe de la fin de l'été aux premières gelées. Elle pousse en troupe, en bouquets ou de façon solitaire ; certains pieds sont fusionnés (dits connés).\nHypomyces leotiicola est une espèce de champignons mycoparasites qui est intimement inféodées L. lubrica. Décrit en Suisse et en Amérique du Nord, sa présence se confirme par la présence de taches vertes et brunes. Hypomyces leotiicola en est la forme sexuée dite téléomorphe ; sa forme asexuée dite anamorphe est nommée Hypomyces leotiarum.\nElle est présente sur l'ensemble de l'écozonenéarctique du Québec au Mexique, sur l'ensemble du Paléarctique de la France au Japon et en Australasie dont Nouvelle-Zélande et le Sud de l'Australie.",
+   "edibility": "Leotia lubrica, comme la Gyromitre (Gyromitra esculenta), contient de fortes quantités de monométhylhydrazine qui la rendent toxique.",
+   "lookalikes": "• Leotia atrovirens est une espèce beaucoup plus rare qui peut être différenciée par sa coloration plus sombre.\n• Cudonia confusa ainsi que d'autres espèces de Cudonia comme C. circinans et C. lutea, sont morphologiquement proches de L. lubrica. Elles se distinguent par leur couleur brune, leurs spores plus petites et plus fines et leur texture moins visqueuse et gélatineuse.\n• La Chanterelle en tube (Craterellus tubaeformis) est une espèce de champignon comestible régulièrement cueillie. Or, L. lubrica peut facilement se retrouver dans le panier du cueilleur du fait qu'elles partagent les mêmes biotopes et les mêmes saisons de développement. L\"absence de plis dans le chapeau et la texture gélatineuse de L. lubrica permettent une séparation facile."
+  },
+  "en": {
+   "intro": "Leotia lubrica, commonly referred to as jelly baby, is a species of fungus in the family Leotiaceae. L. lubrica was first validly described by Giovanni Antonio Scopoli, but it was later transferred to Leotia by Christiaan Hendrik Persoon. Its relationship with other members of the genus, of which it is the type species, is complicated.\nThe species produces small fruit bodies up to 6 centimetres (2+1⁄2 in) in height, featuring a head and a stalk. The youngest fruit bodies are small and conical, but the fertile head quickly grows from the stalk. Ochre with tints of olive-green, the heads are irregularly shaped, while the stalk, of a similar colour, attaches them to the ground. The appearance can be somewhat variable and is similar to a number of other species, including Cudonia confusa, C. circinans, L. atrovirens and L. viscosa.\nL. lubrica has been recorded in Europe, Asia, North America, and Australasia. Growing in woodland among moss, plant detritus or other habitats, the fruit bodies are typically found in large numbers, though they can grow in tight clumps or even individually. The species may feed as a saprotroph or possibly obtains nutrition from living trees through ectomycorrhizae. It is often described as inedible, despite its common name, but has occasionally been reported as a good edible.",
+   "description": "Leotia lubrica produces fruit bodies which range from 1 to 6 centimetres (1⁄2 to 2+1⁄4 inches) in height. The youngest fruit bodies are conical in shape. When the body reaches around 2 millimetres (1⁄16 in) in length, the tip of the cone begins to expand, forming the head. This is the stage at which the hymenium becomes differentiated from the rest of the body, and the bodies quickly reach their mature form, maturing only through growth after that point.\nEach fruit body has a single fertile head measuring 1–3 cm (1⁄2–1+1⁄4 in) across, which is an olive-greenish ochre and gelatinous. To the touch, the surface of the head can be smooth, clammy or slimey. While in shape it is convex, the head is made up of irregular lobes and undulations, and the edge is rolled inward. The underside is paler in colour than the upper surface, and smooth. The head is attached to a central stalk, which ranges from 2–8 cm (3⁄4–3+1⁄8 in) and 3–10 mm (1⁄8–3⁄8 in) wide, though thinner toward the substrate. The stalk is typically cylindrical, but can be flattened, and occasionally has furrows. The colour is similar to that of the head, though more yellow, and the surface is covered in very small granules of a greenish colour. The flesh is gelatinous in the head, while the stalk is mostly hollow, but it can be filled with gel. It has no discernible smell or taste.\nL. lubricaspores are borne in asci measuring around 150 by 10–12 micrometres (μm). They are club-shaped, and each ascus typically bears eight spores. The asci are inoperculate, meaning that they lack a \"lid\" and must split to release their spores. The elongated ascospores themselves measure 20 to 25 by 5 to 6 μm, and are subfusiform, that is, they taper slightly at each end. The surface is smooth, and they can be curved, and the spores typically contain four small drops of oil. The mature spores are septate; that is, they are divided by several septa throughout their length, with 5 to 7 partitions typical, and hyaline. The threadlike, colourless paraphyses measure 105 to 124 by 1.8 to 2.8 μm.",
+   "habitat": "Fruit bodies are typically encountered from late summer to late autumn in Europe, and from late spring to autumn in North America, where it is the most common Leotia species. It has also been recorded in eastern Asia, in China and Tibet, as well as in New Zealand and Australia.\nL. lubrica favours damp deciduous woodland, but can also be found under conifers. Particular favoured habitats include path sides and underneath bracken, while favoured substrates include soil, moss and plant waste.\nFruit bodies are typically found growing in large numbers, sometimes in clumps, though solitary specimens are occasionally encountered. Several bodies can be connected at their bases, or younger bodies can grow out of the bases of older ones.",
+   "edibility": "Its fruit bodies are of little culinary interest, and, contrary to what is suggested by the common name, are often described as inedible by field guides. It has also been reported that the species is in fact edible yet insipid.Charles McIlvaine even considered it good, although others describe it as bland.L. lubrica fruit bodies have been found to contain low levels of monomethylhydrazine, a toxic chemical associated with the poisonous false morel Gyromitra esculenta.",
+   "lookalikes": "L. lubrica fruit bodies are similar to those of Cudonia confusa, commonly known as the cinnamon jellybaby. The species can be differentiated by the fact that L. lubrica fruit bodies are more sturdy, and those of C. confusa are much paler in colour. Another Cudonia species, C. circinans (which is highly similar to C. lutea), is similar to L. lubrica, though it can be differentiated by its colour (which is more brown), spores (which are smaller and thinner) and texture (which is less slimy and gelatinous than L. lubrica).L. lubrica fruit bodies can also be mistaken for those of the much rarer L. atrovirens, which can be differentiated by its darker colouration.L. viscosa can again be differentiated by colouration; the species has a green head, although L. lubrica fruit bodies can also be greenish."
+  }
+ },
+ "photo": {
+  "file": "photos/leotia-lubrica.webp",
+  "author": "clancy (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leotia_lubrica_57055.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1552223",
+  "gbifTaxonKey": 2577646,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Leotia lubrica",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233063594"
+  },
+  "englishWikipedia": {
+   "title": "Leotia lubrica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384310908"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

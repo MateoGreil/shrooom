@@ -1,0 +1,54 @@
+{
+ "id": "boletus-pusteriensis",
+ "scientificName": "Boletus pusteriensis",
+ "scientificNameAuthorship": null,
+ "family": null,
+ "name": {
+  "fr": "Boletus edulis var. pusteriensis",
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Boletus edulisvar. pusteriensis, auparavant Boletus pusteriensis, le Cèpe du Val Pusteria, est la forme à pores jaunes bleuissants du Cèpe de Bordeaux (Boletus edulis) appartenant au genre Boletus dans la famille des Boletaceae. Érigée auparavant en tant qu'espèce indépendante, cette forme très rare se distingue du B. edulis type par son hyménophore qui est jaune citrin dès le début et qui bleuit.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de Boletus edulis var. pusteriensis, le Cèpe du Val Pusteria, sont les suivantes :\nSon chapeau mesure de 10 à 18 cm, hémisphérique puis plan-convexe. Il est brun châtain, brun fauve, brun miel plus ou moins sombre, sans décoloration ; revêtement finement velouté, viscidule par temps humide et en vieillissant.\nL'hyménophore présente des tubes et pores d'abord jaune citrin, puis jaune d'or vif, bleuissant au toucher, brun sordide par la suite.\nSon stipe mesure 10 à 15 cm x 4 à 6 cm. Il est ventru puis cylindracé, à base blanche, un peu radicante; réseau de haut en bas (plus ou moins), noisette, puis concolore au chapeau.\nLa chair est blanche, rosissant légèrement dans le chapeau (très lèger bleuissement possible), immuable dans le stipe. L'odeur est un peu acidulée, désagréable. Sa saveur est douce.\nSes spores mesurent 13,5 à 15 μm x 4 à 5 μm.",
+   "habitat": "En Europe, dans les alpages français, apennins, dans les hêtraies et les sapinières, sous Picea et Pinus. On le trouve à partir du milieu de l'été et jusqu'au milieu de l'automne. Très rare.",
+   "edibility": "Étant de facto un Cèpe de Bordeaux, le Cèpe blanc est au même titre un bon comestible. Cependant, sa grande rareté devrait inciter à ne pas le consommer.",
+   "lookalikes": "Hemileccinum impolitum peut lui ressembler, mais ce dernier n'a pas de réseau et ses pores ne sont pas bleuissants."
+  },
+  "en": {}
+ },
+ "photo": null,
+ "taxon": {
+  "wikidataId": "Q2909360",
+  "gbifTaxonKey": null,
+  "gbifStatus": null,
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus edulis var. pusteriensis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=219026142"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": [
+   "noPhoto",
+   "notMatchedInGbif"
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "id": "agaricus-bernardii",
+ "scientificName": "Agaricus bernardii",
+ "scientificNameAuthorship": "Quél.",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Agaric des prés salés",
+  "en": "Salty Mushroom"
+ },
+ "aliases": [
+  "Psalliote des près salés",
+  "Agaricus algodorus Ingold & Rydb.",
+  "Agaricus bernardii (Quél.) Sacc.",
+  "Agaricus campestris subsp. bernardii (Quél.) Konrad & Maubl.",
+  "Agaricus ingratus (F.H.Møller) Pilát",
+  "Agaricus maleolens F.H.Møller",
+  "Fungus bernardii (Quél.) Kuntze",
+  "Pratella bernardii (Quél.) Quél.",
+  "Pratella campestris subsp. bernardii (Quél.) L.Corbière",
+  "Psalliota algodora (Ingold & Rydb.)",
+  "Psalliota bernardii (Quél.) Quél.",
+  "Psalliota ingrata F.H.Møller"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1052,
+   "byMonth": [
+    23,
+    0,
+    3,
+    14,
+    46,
+    92,
+    105,
+    168,
+    236,
+    214,
+    128,
+    23
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Agaricus bernardii est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae."
+  },
+  "en": {
+   "intro": "Agaricus bernardii, commonly called the salt-loving agaricus, or salty mushroom, is an agaric fungus in the family Agaricaceae. The mushroom's thick stem is usually shorter than the diameter of the cap, which ranges from 5–15 centimetres (2–6 inches) and is convex to flattened. The cap surface is whitish to buff, and can develop scales or warts in age. The gills are initially pink before turning brown when the spores mature. The flesh turns reddish when it is cut or bruised. It resembles species such as A. bitorquis.\nFound in Eurasia, North America, New Zealand, and Australia, A. bernardii is a salt-tolerant species that grows in salt marshes, dunes, and coastal grassland. An edible mushroom, it is stronger in flavor but similar to the store-bought button mushrooms, A. bisporus.",
+   "description": "The fruit bodies of A. bernardii have caps that range in shape from convex to flattened, and reach a diameter of 5–15 centimetres (2–6 inches). The cap surface is dry and smooth, with a white or buff color that can develop brownish spots in maturity. In age, the surface often forms scales or warts. The flesh is thick, firm, and stains reddish-orange or reddish-brown when cut, although this reaction can be slow to develop. Its odor ranges from mild to briny to pungent. The gills are free from attachment to the stem, and packed close together. Initially grayish-pink to pinkish, they turn reddish-brown and then chocolate brown as the spores mature. The stem is solid (i.e., not hollow), firm, and measures 4–10 cm (1+1⁄2–4 in) long by 2–4 cm (1–1+1⁄2 in) thick. A thick, white, rubbery partial veil covers the gills of the immature mushroom, and eventually remains as a ring on the middle of the stem.\nA. bernardii mushrooms produce a dark brown spore print. The spores are smooth, broadly elliptical, and have dimensions of 6–7.5 by 5–6 μm. The basidia (spore-bearing cells) are four-spored and club-shaped, measuring 14–25 by 4–7 μm; the sterigmata are 4–5 μm. Cheilocystidia (cystidia on the gill edge) are broadly club-shaped to cylindrical, hyaline (translucent), and measure 17–30 by 4–8 μm.",
+   "habitat": "The species is found in Asia, Europe, North America (including Mexico) and New Zealand.\nA. bernardii is a saprobic species. Its mushrooms fruit singly, scattered, or in groups on the ground. They grow in sandy soils, lawns, and in habitats with a high salt concentration, like along ocean coasts and salt marshes. Once primarily a maritime species, the fungus has spread inland to roadside verges where salt has been applied to de-ice the roads. Fruit bodies sometimes form underground. Mushrooms can also grow in fairy rings, especially when in grasslands or pastures.",
+   "lookalikes": "A. bitorquis, also edible, has a similar appearance, but can be distinguished by its double ring, and the lack of a fishy or briny odor. Additionally, A. bitorquis does not stain reddish when cut, and usually does not have a scaly or warty cap. The Hungarian species A. bernardiiformis, named for its similarity to A. bernardii, is distinguished from the latter by its smaller spores (6.2–8.2 by 5.4–6.2 μm) and its club-shaped cheilocystidia that measure 17–35 by 7–9.5 μm.MycoBank, however, considers the two species to be conspecific."
+  }
+ },
+ "photo": {
+  "file": "photos/agaricus-bernardii.webp",
+  "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2011-12-02_Agaricus_bernardii_Qu%C3%A9l_187343.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1304935",
+  "gbifTaxonKey": 5243392,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Agaricus bernardii",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=203227335"
+  },
+  "englishWikipedia": {
+   "title": "Agaricus bernardii",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387468590"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "ramaria-rubripermanens",
+ "scientificName": "Ramaria rubripermanens",
+ "scientificNameAuthorship": "Marr & D.E.Stuntz",
+ "family": "Gomphaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 88,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    35,
+    43,
+    4,
+    0,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Ramaria rubripermanens est une espèce de champignons de la famille des Gomphaceae. Elle a été décrite par Currie Marr et Daniel Stuntz en 1973 dans l'État de Washington. Le sporophore pousse sur le sol. Il mesure 9 à 13cm de large et 9 à 16cm de hauteur. Les jeunes chapeaux sont blanchâtres à jaune clair, avec des pointes variant du rose au rouge. En séchant, ils deviennent fauve avec une nuance rougeâtre. L’espèce ressemble à Ramaria botrytis et s'en distingue par ses spores plus petites, mesurant 8 à 13μm sur 3,5 à 4,5μm. R. rubripermanens est connue de l'État de Washington à l'Oregon."
+  },
+  "en": {
+   "intro": "Ramaria rubripermanens is a species of coral fungus in the family Gomphaceae. Described as new to science in 1973, it is found in the western United States and Mexico. Its fruit bodies, which resemble sea coral, grow up to 16 cm (6.3 in) tall and feature whitish to light yellow branches with pinkish to reddish tips. It is edible.",
+   "description": "Fruit bodies grow on the ground, and measure 9–13 cm (3.5–5.1 in) wide by 9–16 cm (3.5–6.3 in) tall. Young fruit bodies have whitish to light yellow branches (which dry to fawn-brown with a reddish tint) with pinkish to reddish tips. The flesh has a sweet odor and an indistinct taste. Its spores are somewhat ellipsoid, have longitudinal striations (grooves), and measure 8–13 by 3.5–4.5 μm (averaging 10.3 by 3.8 μm). It is an edible mushroom.",
+   "habitat": "Ramaria rubripermanens is known from the western United States, including Washington, Idaho, and Oregon. It has also been recorded in Mexico.",
+   "lookalikes": "Ramaria rubripermanens is somewhat similar in appearance to Ramaria botrytis, but can be distinguished from that species by the persisting pink to red coloration of the branch tips, and the lack of a staining reaction in the branches. It can be reliably distinguished from R. botrytis by its smaller spores, which measure 8–13 by 3.5–4.5 μm. The basidia, which feature a clamp at their bases, are club-shaped, usually four-spored, and measure 31–62 by 7–11 μm."
+  }
+ },
+ "photo": {
+  "file": "photos/ramaria-rubripermanens.webp",
+  "author": "BlueCanoe",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ramaria_rubripermanens_155665.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q7289060",
+  "gbifTaxonKey": 5238449,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Ramaria rubripermanens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208083184"
+  },
+  "englishWikipedia": {
+   "title": "Ramaria rubripermanens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1315057487"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "amanita-rubescens",
+ "scientificName": "Amanita rubescens",
+ "scientificNameAuthorship": "Pers.",
+ "family": "Amanitaceae",
+ "name": {
+  "fr": "Amanite rougissante",
+  "en": "Blusher"
+ },
+ "aliases": [
+  "Oronge vineuse",
+  "Amanita rubescens",
+  "Golmotte",
+  "Amanite rougeâtre",
+  "Amanite vineuse",
+  "Agaricus magnificus Fr.",
+  "Agaricus rubens Scop., 1772",
+  "Agaricus rubescens (Pers.) Fr.",
+  "Agaricus rubescens var. circinnata (Pers.) Weinm.",
+  "Agaricus rubescens var. haematodes Pers.",
+  "Agaricus verrucosus Bull.",
+  "Amanita annulosulfurea (Gillet) Seyot",
+  "Amanita annulosulphurea (Gillet) Seyot",
+  "Amanita magnifica (Fr.) Gillet",
+  "Amanita rubens (Scop.) Quél., 1886",
+  "Amanita rubens f. annulo-sulphurea (Gillet) Veselý",
+  "Amanita rubens f. magnifica (Fr.) Veselý",
+  "Amanita rubens var. circinnata (Pers.) Sacc.",
+  "Amanita rubens var. magnifica (Fr.) Quél.",
+  "Amanita rubescens (Pers.) Gray",
+  "Amanita rubescens f. alba (Coker) Sartory & L.Maire",
+  "Amanita rubescens f. alutacea (Gillet) Neville & Poumarat",
+  "Amanita rubescens f. annulosulfurea (Gillet) J.E.Lange",
+  "Amanita rubescens f. annulosulphurea (Gillet) J.E.Lange",
+  "Amanita rubescens f. elegantius Hruby",
+  "Amanita rubescens f. verrucosa (Bull.) Parrot",
+  "Amanita rubescens var. alba Coker",
+  "Amanita rubescens var. alutacea Gillet",
+  "Amanita rubescens var. annulosulfurea Gillet",
+  "Amanita rubescens var. annulosulphurea Gillet",
+  "Amanita rubescens var. circinnata Pers.",
+  "Amanita rubescens var. communis Alb. & Schwein.",
+  "Amanita rubescens var. elegantissima Naveau",
+  "Amanita rubescens var. genuina Gillet, 1874",
+  "Amanita rubescens var. incarnata Gillet",
+  "Amanita rubescens var. magnifica (Fr.) Bigeard & Guillemin",
+  "Amanita rubescens var. magnifica (Fr.) Rea",
+  "Amanita rubescens var. verrucosa Gillet",
+  "Amanita verrucosa Sawada",
+  "Amplariella rubescens (Pers.) E.-J.Gilbert",
+  "Lepiota magnifica (Fr.) P.Karst.",
+  "Limacium rubescens (Pers.) J.Schröt."
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [
+   "caution",
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 107444,
+   "byMonth": [
+    208,
+    42,
+    59,
+    166,
+    1319,
+    7700,
+    16107,
+    23646,
+    28486,
+    23044,
+    6008,
+    659
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Amanita rubescens, l'Amanite rougissante ou l'Amanite vineuse, familièrement la Golmotte, est une espèce de champignonsbasidiomycètes du genre Amanita dans la famille des Amanitaceae. Espèce très commune poussant aussi bien sous feuillus que sous conifères, elle est caractérisée par sa chair rougissante dans les blessures, son anneau strié et sa base bulbeuse. Une fois cuite, c'est un comestible réputé, elle est toxique crue.",
+   "description": "Le chapeau mesure 4 à 15 cm de diamètre, il est initialement globuleux puis convexe et finalement aplati à maturité avec une marge lisse à faiblement striolée, tout de même généralement non striée. Il est blanchâtre, crème, brun, brun ochracé, jaunâtre sale, ocre brunâtre à jaune marron envahi ou marbré de rouge vineux, rose vineux, rougeâtre ou brun rougeâtre puis brun vineux uniforme. La cuticule se pèle facilement. Il est recouvert de plaques écailleuses, de verrues ou de petits flocons sales, gris ou rouge brunâtre, confluents et irréguliers. Ces vestiges du voile général peuvent être labiles en fonction des intempéries.\nSes lames sont libres à adnées, larges, serrées, inégales, avec des lamelles et des lamellules tronquées. Elles sont blanches à blanchâtres puis maculées ou tachées de rose vineux à vineux, presque rose chair avec l'âge. Elles rougissent à la blessure. Sa sporée est blanche.\nLe pied mesure 6 à 20 cm de hauteur pour 1 à 3 cm de largeur. Il est plus ou moins robuste, clavé, charnu, initialement plein puis creux et terminé à la base par un bulbe ovoïde en oignon généralement non marginé et très renflé au milieu, lisse ou présentant de fines couronnes de verrues, sans volve. Il est nu ou finement zôné de cernes, de couleur blanchâtre à brunâtre et souvent teinté de rose vineux, surtout à l’emplacement des morsures de larves, larves quasiment systématiquement présentes à la base, même chez les jeunes exemplaires. Il est orné d'un anneau blanc pendant ourlé de brun rougeâtre à la marge, membraneux, persistant, pendant, strié verticalement en-dessus jusqu'à l'insertion des lames.\nSa chair est cassante lorsqu'elle est jeune, plus tendre à maturité. Elle est blanche, légèrement rosâtre à rouge vineux sous la cuticule, dans les blessures et dans le bulbe. Elle s'oxyde en rose à rouge vineux au contact de l’air, dans les blessures et à la cassure. Ce rougissement « lie de vin » caractéristique peut être discret et parfois inexistant par temps sec. Elle est souvent et précocement parasitée à la base du pied, rongée par les larves d'insectes. Son odeur est faible, pratiquement nulle, non caractéristique et sa saveur est douce à légèrement acidulée (sauf dans certaines formes).\nSes spores mesurent 8 à 10 µm x 6 à 7 µm, elles sont elliptiques et amyloïdes.",
+   "habitat": "C'est une espèce mycorhizienne, très courante, poussant aussi bien sous feuillus que sous conifères, surtout sous Hêtre, Pin, Epicéa, Chêne, Châtaignier, Bouleau et Bruyère arborescente, plus rarement sous d'autres essences. Poussant sur sol plutôt non calcaire, elle est de tendance ubiquiste. Elle vient de juin à octobre mais on peut la croiser dès le mois de mai et jusqu'en novembre. Il n’est pas rare de l’observer jusqu’en décembre sur le littoral où le climat est plus tempéré. C’est dans les forêts d’épicéas qu’on trouve les plus gros exemplaires.",
+   "edibility": "L'Amanite rougissante est un comestible réputé, à condition d'être bien cuite, car elle contient de la rubescenslysine, une hémolysine, qui la rend toxique crue ou mal cuite, tout comme les Morilles. Cette toxine est thermolabile, ce qui veut dire qu'elle est détruite par la chaleur de la cuisson. La rubescenslysine perd son activité à 50 °C dans les 10 minutes.",
+   "lookalikes": "L'Amanite rougissante peut se confondre avec quelques autres espèces d'Amanites, dont une qui est dangereuse, cependant la distinction est relativement aisée en faisant attention aux bons critères. Elle peut se confondre avec les espèces suivantes :\n• L'Amanite épaisse (Amanita excelsa var. spissa), également commune, ressemblant beaucoup à l'Amanite rougissante sauf qu'elle ne présente aucun rougissement ni de teintes vineuses, arborant des tons plus gris et sobres, aux plaques grises ornant le chapeau encore plus étalées, dessinant une sorte de \"carte géographique\", et à l'odeur de rave à la base du pied. Comme l'Amanite rougissante, elle est comestible bien cuite, mais sa consommation n'est pas développée ou recommandée car ses teintes rappellent trop la toxique Amanite panthère ci-dessous.\n• L'Amanite panthère (Amanita pantherina), également commune en automne, est la seule confusion possible réellement dangereuse. Cependant, la différence n'est pas si compliquée ; l'Amanite panthère ne rougit pas et n'a aucune teinte vineuse, son chapeau brun aux bords striés est orné de verrues blanc pur, son anneau n'est pas strié et la base de son pied est orné d'une volve en ourlet surmontée de quelques anneaux au dessus. Toxique sévère.\n• L'Amanite à voile jaune (Amanita franchetii), rare, très semblable à l'Amanite rougissante à la différence près qu'elle ne rougit pas, n'a pas de teintes vineuses et que son voile général est jaune, c'est-à-dire que les plaques sur son chapeau et son anneau sont entièrement jaunes. Comme l'Amanite rougissante, elle est comestible bien cuite, mais sa rareté devrait inciter à ne pas la consommer.\n• L'Amanite impériale (Amanita ceciliae), peu commune, peut éventuellement faire penser à l'Amanite rougissante, cependant, elle ne rougit pas et n'a pas de teintes vineuses, elle possède un chapeau aux bords striés avec des plaques grises à gris noir, n'a pas d'anneau, a un pied zébré et possède une volve engainante. Comestible cuite."
+  },
+  "en": {
+   "intro": "The blusher is the common name for several closely related species of the genus Amanita. A. rubescens (the blushing amanita) is found in Eurasia, North America, Australia, and Africa.A.novinupta (the new bride blushing amanita or blushing bride) is found in western North America. Both their scientific and common names stem from the tendency of their flesh to bruise pink.\nBlushers are difficult to distinguish from similar species, but one identifying feature is the pink bruising. This mushroom is edible if cooked, but poisonous raw.",
+   "description": "A. rubescens has a reddish-brown convex pileus (cap), which is 5–15 centimetres (2–6 inches) across, and strewn with small white-to-mahogany warts. It is sometimes covered with an ochre-yellow flush which can be washed by the rain. The flesh of the mushroom is white, becoming pink when bruised or exposed to air. The stipe (stem) is white with flushes of the cap colour, and grows to 5–15 cm. The gills are white and free of the stem, and display red spots when damaged. The ring is striate (i.e. has ridges) on its upper side. The spores are white, ovate, amyloid, and approximately 8 by 5 μm in size. The flavour of the uncooked flesh is mild, but has a faint acrid aftertaste. The smell is not strong.\nA. novinupta has a whitish cap 5–15 cm wide and stem up to 12 cm long. It also blushes pink and has a mild smell and white spore print.",
+   "habitat": "A. rubescens is common throughout much of Europe and Asia. It grows on poor soils as well as in deciduous and coniferous woodlands, appearing from June through to November in the United Kingdom. It has also been recorded from South Africa, where it is thought to have been accidentally introduced with trees imported from Europe. Other regions where it occurs includes Russia, Japan, Australia, Canada, and the United States.\nA. novinupta is found in western North America, especially California. Additionally, there are several North American species known as A. amerirubescens.",
+   "lookalikes": "Several related species are difficult to distinguish. The pink blush is a key feature in differentiating blushers from A. pantherina (the poisonous false blusher), the flesh of which does not.A. pantherina also lacks a striate ring."
+  }
+ },
+ "photo": {
+  "file": "photos/amanita-rubescens.webp",
+  "author": "Archenzo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_rubescens.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q623485",
+  "gbifTaxonKey": 7496350,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Amanite rougissante",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=235725985"
+  },
+  "englishWikipedia": {
+   "title": "Blusher",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385753485"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

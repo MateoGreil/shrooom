@@ -1,0 +1,121 @@
+{
+ "id": "butyriboletus-appendiculatus",
+ "scientificName": "Butyriboletus appendiculatus",
+ "scientificNameAuthorship": "(Schaeff.) D.Arora & J.L.Frank",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet appendiculé",
+  "en": "Butter Bolete"
+ },
+ "aliases": [
+  "Boletus appendiculatus (Fr.) Secr.",
+  "Boletus appendiculatus (Schaeff.) D.Arora & J.L.Frank",
+  "Boletus appendiculatus Schaeff.",
+  "Boletus appendiculatus subsp. appendiculatus",
+  "Boletus appendiculatus subsp. euappendiculatus Maire",
+  "Boletus edulis f. appendiculatus Fr.",
+  "Boletus irideus Rostk.",
+  "Boletus radicans var. appendiculatus (Schaeff.) Pers.",
+  "Dictyopus appendiculatus (Schaeff.) Quél.",
+  "Suillus appendiculatus (Schaeff.) Kuntze",
+  "Tubiporus appendiculatus (Schaeff.) Maire"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3208,
+   "byMonth": [
+    17,
+    1,
+    3,
+    1,
+    6,
+    110,
+    566,
+    1105,
+    1057,
+    310,
+    27,
+    5
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Butyriboletus appendiculatus, le Bolet appendiculé, anciennement Boletus appendiculatus, est une espèce comestible de champignon (Fungi) basidiomycète du genre Butyriboletus dans la famille des Boletaceae. Il est caractérisé par ses pores jaunes bleuissants, sa chair non ou peu bleuissante à la coupe et son biotope sous feuillus.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de B. appendiculatus sont les suivantes :\nSon chapeau mesure 8~14 (20) cm de diamètre, robuste, charnu et épais, d'abord hémisphérique puis convexe, à la fin obtusément étalé, sans mamelon central. La cuticule est non séparable (adnée), sèche, veloutée, lisse ou chagrinée, finement craquelée ou tesselée, de couleur typiquement brun chamois, brun fauve, brun chaud, brun ochracé, brun rosâtre ou bai brun clair. La marge est épaisse, concolore, incurvée puis arrondie, à la fin réfléchie, parfois sinueuse.\nL'hyménophore présentes des tubes jaunes (citrin pâle) bleuissant typiquement à la pression ou à la coupe. Les pores sont concolores aux tubes. La sporée est de couleur brun olive.\nSon stipe mesure 5~15 x 2~5 cm, il est robuste et trapu, cylindrique ou clavé, à base souvent atténuée ou radicante, jaune, réticulé de jaune sur fond jaune, citrin au sommet, plus foncé vers le bas, un peu rougeâtre sale à la base. Son réseau est d'étendue variable, subtil ou bien marqué, concolore ou un peu plus roussâtre que le stipe.\nLa chair est ferme et épaisse mais vite véreuse comme les Cèpes, de couleur blanche à jaune pâle, presque immuable (non bleuissante) ou occasionnellement légèrement bleuissante à la coupe dans le chapeau, près des tubes, brun rougeâtre clair à la base du stipe. Son odeur est agréable, huileuse ou d'écale de noix, de viande crue, de biscotte.\nLa cuticule réagit en brun-rouge à la potasse (contrairement à une réaction rouge pour le très ressemblant Butyriboletus subappendiculatus).\nSes spores mesurent 12-15,5 x 4,5-5 µm, elles sont fusiformes, lisses, guttulées. Les basides sont clavées, tétrasporiques, non bouclées. Les cheilocystides et les pleurocystides sont clavées, fusiformes ou vésiculeuses, mesurant 28 à 70 µm x 10 à 17 µm. La cuticule trichodermique est faite d'hyphes enchevêtrées de 2 à 6 µm de large, pigmentées de brun, non bouclées.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant en Europe, non rare dans certaines régions dans les bois chauds de feuillus ou mixtes sur sol calcaire, surtout sous les chênes et hêtres, également sous le charme et le noisetier, moins sous les bouleaux, dans les clairières, les lisières. Il fructifie de la fin du printemps à l'automne, typiquement de juillet à octobre. Il peut être trouvé dans les bois thermophiles des forêts tempérées mais, en Europe, sa distribution est plus concentrée dans les zones méditerranéennes, avec une prédilection particulière pour les chênaies dans les environnements thermophiles secs, lorsque la plupart des autres espèces sont absentes. En Europe de l'est, on l'a déjà retrouvé sous conifères purs. Il n'est pas non plus rare de l'observer pousser de façon cespiteuse. Étant le plus commun des Butyriboletus, sa présence est tout de même un bon indicateur de la présence possible d'espèces plus rares de ce genre à son lieu de pousse.\nC'est une espèce largement répartie et présente dans toute l'Europe, sauf en Scandinavie, où il n'apparait que des les parties les plus méridionales. On l'a également retrouvé en Azerbaijan, en Iran et en Géorgie.",
+   "edibility": "Le Bolet appendiculé est comestible cuit. Sa chair a une excellente texture, toujours ferme, légèrement parfumée, avec une saveur sucrée-fongique-fruitée et une odeur et un goût caractéristiques de noisette ou de noix, sur fond de saveur de Cèpe. Sa chair a cependant tendance à rapidement être infestée par des larves. Espèce relativement commune, occasionnellement à traditionnellement récoltée en France, c'est un comestible réputé .",
+   "lookalikes": "Le Bolet appendiculé peut se confondre avec les espèces suivantes :\n• Le Bolet des sapins (Butyriboletus subappendiculatus), qui est comestible au même titre, mais dont la popularité en tant que telle est moindre car il est morphologiquement presque identique au Bolet appendiculé, beaucoup moins connu et plus difficile à identifier. Son chapeau est typiquement un peu moins foncé, brun clair, feutré de blanchâtre, et ses pores sont moins bleuissants, souvent non-bleuissants, mais ce sont des caractères restants plus au moins ambigus. Les différences principales sont que, contrairement au Bolet appendiculé, il vient sous conifères et non pas sous feuillus. C'est également une espèce montagnarde, alors que B. appendiculatus vient plutôt dans les forêts de plaines. De plus, B. subappendiculatus est une espèce acidophile, alors que B. appendiculatus préfère les sols calcaires. Enfin, sa cuticule devient rouge vif au KOH, alors que celle du Bolet appendiculé devient brun-rouge. Comestible.\n• Le Bolet faux royal (Butyriboletus fuscoroseus), à comparer avec le Bolet appendiculé lorsque ce dernier présente parfois des teintes rougeâtres sur son chapeau. Chapeau rose-rouge pâle, chair bleuissante à la coupe au niveau du chapeau, présente un cerne rose autour du stipe ou à sa base. Comestible.\n• Le Bolet pâle (Butyriboletus fechtneri), chapeau grisâtre pâle, cerne rose autour du stipe et bleuissement de la chair au-dessus des tubes à la coupe. Rare, sans interêt alimentaire.\n• Le Bolet dépoli (Hemileccinum impolitum), a des teintes très similaires, cependant, il n'a pas de réseau mais des squamules concolores sur son pied, il ne bleuit nulle part et il sent l'iode à la base de son pied. Comestible.\n• Le Bolet odorant (Lanmaoa fragrans), rappelle B. appendiculatus de par ses teintes, mais il ne possède pas de réseau, son pied est lisse, et sa chair bleuit nettement à la coupe. Comestible.\n• Le Bolet radicant (Caloboletus radicans), saveur amère, chapeau blanc à blanchâtre brunâtre, teintes du stipe blanchâtres plus pâles, réseau beaucoup moins saillant, visible, ou étendu, parfois quasiment absent, chair entièrement bleuissante à la coupe. Amer, non comestible, potentiellement émétique.\n• Le Bolet à beau pied (Caloboletus calopus), saveur amère, stipe jaune et rouge, chair entièrement bleuissante à la coupe. Amer, non comestible, potentiellement émétique.\n• Les Cèpes (Boletus sensu stricto), comestibles. Chair blanchâtre et non pas jaunâtre, pores et tubes ne bleuissant pas. Comestibles réputés."
+  },
+  "en": {
+   "intro": "Butyriboletus appendiculatus is an edible pored mushroom that grows under oaks and other broad leaved trees such as beech. It is commonly known as the butter bolete. It often grows in large colonies beneath the oak trees, and is frequently found cohabiting with old oaks in ancient woodland. It is relatively rare in Britain. Its stipe and pores are often bright yellow (hence its name of butter bolete) and its flesh stains bright blue when cut or bruised.",
+   "description": "The fruit bodies of Butyriboletus appendiculatus have convex to flattened, brown to yellowish brown caps measuring 6–20 cm (2.4–7.9 in) in diameter. They have a dry to slightly sticky surface texture that may develop cracks with age. The mushroom has very firm yellowish flesh that may slowly change blue when cut or bruised. The pores on the cap undersurface are butter yellow, and may also bruise blue, although this is less likely in young specimens. The stipe is 5–15 cm (2–6 in) long by 2–6 cm (0.8–2.4 in) thick at the top near the attachment to the cap, and ranges from thicker at the base to equal throughout, to tapered at the bottom. It is also yellow, sometimes developing brownish to reddish stains, and may have fine reticulations near the top. The spore print is dark olive-brown. Individual spores are ellipsoidal to spindle-shaped, smooth, and measure 12–15 by 3.5–5 μm.",
+   "habitat": "Butyriboletus appendiculatus is found in Europe and North America. Fruit bodies grow singly, scattered, or in groups under hardwood trees. In North America, it is more common in the Pacific Northwest region, where it often associates with live oak and tanoak.",
+   "edibility": "The bolete is edible and considered choice by several sources, although certain individuals may have an allergic reaction to it. The earthy flavor of the mushrooms make them suitable for soups, sauces and stews. Cooked portions will often turn blue, then gray, then return to their original yellow color.",
+   "lookalikes": "The European species Butyriboletus subappendiculatus is quite similar to B. appendiculatus in microscopic characters. It can be distinguished in the field by the lack of a bruising color reaction, more pallid cap colors, and growth under conifers. Also similar are Butyriboletus regius and Boletus edulis."
+  }
+ },
+ "photo": {
+  "file": "photos/butyriboletus-appendiculatus.webp",
+  "author": "Xth-Floor",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vrbensk%C3%A9_rybn%C3%ADky_-_Boletus_appendiculatus_01.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q26203735",
+  "gbifTaxonKey": 8250249,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet appendiculé",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242196007"
+  },
+  "englishWikipedia": {
+   "title": "Butyriboletus appendiculatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1301023499"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

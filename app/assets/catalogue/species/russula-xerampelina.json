@@ -1,0 +1,139 @@
+{
+ "id": "russula-xerampelina",
+ "scientificName": "Russula xerampelina",
+ "scientificNameAuthorship": "(Schaeff.) Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule écrevisse",
+  "en": "Crab Brittlegill"
+ },
+ "aliases": [
+  "Russule feuille morte",
+  "Russule xérampéline",
+  "Russula xerampelina",
+  "Agaricus esculentus var. xerampelinus (Schaeff.) Pers.",
+  "Agaricus xerampelinus Schaeff.",
+  "Russula alutacea var. erythropus Fr.",
+  "Russula atrosanguinea Velen.",
+  "Russula barlae Quél.",
+  "Russula barlae var. marthae Singer",
+  "Russula barlae var. pseudomelliolens Singer",
+  "Russula barlae var. pseudomelliolens Singer ex Bon",
+  "Russula erythropoda Fr.",
+  "Russula erythropoda Fr. ex Pelt.",
+  "Russula erythropus Fr.",
+  "Russula erythropus Fr. ex Pelt.",
+  "Russula erythropus var. atrosanguinea (Velen.) Reumaux",
+  "Russula erythropus var. ochracea J.Blum",
+  "Russula marthae (Singer) Reumaux",
+  "Russula vesca var. barlae (Quél.) Massee",
+  "Russula xerampelina var. barlae (Quél.) Melzer & Zvára",
+  "Russula xerampelina var. erythropoda (Peltereau) Konrad & J.Favre",
+  "Russula xerampelina var. erythropus (Pelt.) Konrad & J.Favre",
+  "Russula xerampelina var. marthae Singer",
+  "Russula xerampelina var. pseudomelliolens Singer",
+  "Russula xerampelina var. putorina Melzer",
+  "Russula xerampelina var. quercetorum Singer",
+  "Russula xerampelina var. semirubra Singer",
+  "Russula xerampelina var. tenuicarnosa Adamčík",
+  "Russula xerampelina var. xerampelina",
+  "Russulina xerampelina (Schaeff.) J.Schröt."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 9629,
+   "byMonth": [
+    32,
+    3,
+    1,
+    78,
+    9,
+    60,
+    528,
+    2101,
+    3591,
+    2549,
+    604,
+    73
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Russula xerempelina, de son nom vernaculaire la russule xérampéline, encore appelée russule feuille-morte, est un champignon du genre Russula dans la famille des Russulaceae.",
+   "description": "Elle possède un chapeau convexe, ensuite étalé et à dépression centrale (4 à 15 cm de diamètre) de couleur rouge vineux avec une marge carminée et un centre pourpré noirâtre, dont la cuticule mate peut prendre un aspect brillant par temps pluvieux et avec l’âge laisser apparaître des zones ochracées. Les lames arrondies sur le pied, presque libres sont de couleur crème avec des reflets pourprés sur leur arrête. Le pied, de 8 à 12 cm de haut, a un diamètre de 1 à 1,5 cm, est blanc à reflets rougeâtres. Sa saveur légère rappelant l’écrevisse cuite lorsqu’elle vient d’être cueillie, devient nettement plus marquée au séchage. Elle pousse de l'été à l’automne en forêt, sous résineux (souvent associées aux épicéas ou aux pins).",
+   "edibility": "La saveur plus ou moins prononcée d’écrevisse peu fraîche (parfois de hareng) de ce champignon rend celui-ci très peu attrayant pour la consommation même si ces inconvénients disparaissent à la cuisson.",
+   "lookalikes": "On peut confondre la russule xérampéline avec la (Russula badia) et la russule à pied rouge (Russula rhodopoda)."
+  },
+  "en": {
+   "intro": "Russula xerampelina, also commonly known as the shrimp russula,crab brittlegill, or shrimp mushroom, is a basidiomycetemushroom of the brittlegill genus Russula. Two subspecies are recognised. The fruiting bodies appear in coniferous woodlands in autumn in northern Europe and North America. Their caps are coloured various shades of wine-red, purple to green. Mild tasting and edible, it is one of the most highly regarded brittlegills for the table. It is also notable for smelling of shellfish or crab when fresh.",
+   "description": "Russula xerampelina has a characteristic odour of boiled crab or shrimp. Trimethylamine and its precursor, trimethylamine N-oxide, are the source of this mushroom's distinct odour. The cap is 5–20 cm (2–8 in) wide, domed, flat, or with a slightly depressed centre, and sticky. The colour is variable, most commonly purple to wine-red, or greenish, and darker towards the centre of the cap. There are fine grooves up to 1 cm long running perpendicular to the margin.\nThe stipe is 4–12 cm (1.5–4.5 in) long, 1.5–4 cm (0.5–1.5 in) wide, cylindrical, white or sometimes with a reddish blush, bruising brown. The gills have a mild to rather bitter taste, narrowly spaced, and turn creamy-yellow on aging specimens. The spore print is creamy-yellow to ochre. The oval spores measure 8.8–9.9 by 6.7–7.8 μm and are covered with 1 μm spines.\nThis Russula has been divided into several similar species by some mycologists. However, they all have the singular dark green colour reaction to iron salts (iron(II) sulfate) when applied to the flesh and smell of shellfish. This aroma is quite distinct and becomes stronger with age.",
+   "habitat": "Russula xerampelina is widely distributed; quite common in northern temperate zones, and often ranging into the Arctic Circle, it also ranges south to Costa Rica. In North America, it appears from July to October to the east and October to January in the west. Variety tenuicarnosa has been found on sandy soils under pine in Slovakia and northern Italy in Trentino.\nIt grows solitary, or in groups with conifers, and seems to have a preference for Douglas fir, or more rarely pine trees or larch. It is sometimes found in deciduous woods, such as beech and oak.\nAdults of the pleasing fungus beetleTritoma angulata have been recorded from this fungus, but it does not seem to be a regular food source for them.",
+   "lookalikes": "More reddish-capped forms could be confused with the sickener (R. emetica), although the latter always has a white stipe and gills; greener-capped species may resemble R. aeruginea.\nMany other species in the genus are similar, e.g. R. graveolens, but most lack the seafood smell. Russula olivacea has a more velvety cap."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-xerampelina.webp",
+  "author": "Unknown author",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Russula_xerampelina.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q302097",
+  "gbifTaxonKey": 2551356,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russule xérampéline",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=206647099"
+  },
+  "englishWikipedia": {
+   "title": "Russula xerampelina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1365630634"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

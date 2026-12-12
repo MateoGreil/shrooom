@@ -1,0 +1,142 @@
+{
+ "id": "lentinus-sajor-caju",
+ "scientificName": "Lentinus sajor-caju",
+ "scientificNameAuthorship": "(Fr.) Fr.",
+ "family": "Polyporaceae",
+ "name": {
+  "fr": null,
+  "en": "Funnel Woodcap"
+ },
+ "aliases": [
+  "Agaricus sajor-caju Fr.",
+  "Lentinus annulifer De Seynes",
+  "Lentinus bonii Pat.",
+  "Lentinus bukobensis Henn.",
+  "Lentinus glandulosus Ces.",
+  "Lentinus murrayi Kalchbr. & MacOwan",
+  "Lentinus nicobarensis Reichardt",
+  "Lentinus sajor-caju f. laciniata Biers",
+  "Lentinus sajor-caju var. densifolius Pilát",
+  "Lentinus sajor-caju var. elegans Pilát",
+  "Lentinus sajor-caju var. medius Pilát",
+  "Lentinus sajor-caju var. obnubilus Pilát",
+  "Lentinus sajor-caju var. sparsifolius Pilát",
+  "Lentinus sajor-caju var. subdistans Corner",
+  "Lentinus sajor-caju var. vellereus Pilát",
+  "Lentinus sajor-caju var. velutinosquamulosus Pilát",
+  "Lentinus stenophyllus Reichardt",
+  "Lentinus tanghiniae Lév.",
+  "Lentinus tanghiniae var. annulatus Henn.",
+  "Lentinus tenuipes Sacc. & Paol.",
+  "Lentinus woodii Kalchbr.",
+  "Pleurotus sajor-caju (Fr.) Singer",
+  "Pocillaria glandulosa (Ces.) Kuntze",
+  "Pocillaria murrayi (Kalchbr. & MacOwan) Kuntze",
+  "Pocillaria nicobarensis (Reichardt) Kuntze",
+  "Pocillaria sajor-caju (Fr.) Kuntze",
+  "Pocillaria tanghiniae (Lév.) Kuntze",
+  "Pocillaria woodii (Kalchbr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 919,
+   "byMonth": [
+    145,
+    90,
+    86,
+    83,
+    26,
+    24,
+    31,
+    28,
+    58,
+    100,
+    122,
+    126
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lentinus sajor-caju (jadis Pleurotus sajor-caju) est un champignonbasidiomycète de la famille des Polyporaceae.\nC'est un champignon qui fait l'objet d'une culture sur des déchets végétaux, notamment en Asie."
+  },
+  "en": {
+   "intro": "Lentinus sajor-caju (formerly Pleurotus sajor-caju) is a species of mushroom from Polyporaceae family.",
+   "description": "• Pileus: 4–8 cm, infundibuliform, white to yellowish brown to light brown\n• Gills: Decurrent\n• Spore print: White\n• Stipe: White and short, with an annulus (ring)\n• Odour: Not distinct\n• L. sajor-caju has an annulus (ring on the stipe), P. pulmonarius has a bare stipe.\n• L. sajor-caju is composed of trimitic or dimitic hyphae. P. pulmonarius is monomitic.",
+   "habitat": "This species is saprophytic, and grows on rotten wood in various regions, including India, China, Thailand, Malaysia and Tanzania."
+  }
+ },
+ "photo": {
+  "file": "photos/lentinus-sajor-caju.webp",
+  "author": "Steve Fitzgerald",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-02.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1611629",
+  "gbifTaxonKey": 9031899,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lentinus sajor-caju",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=177825194"
+  },
+  "englishWikipedia": {
+   "title": "Lentinus sajor-caju",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362641074"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

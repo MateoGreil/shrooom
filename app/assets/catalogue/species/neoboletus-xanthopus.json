@@ -1,0 +1,90 @@
+{
+ "id": "neoboletus-xanthopus",
+ "scientificName": "Neoboletus xanthopus",
+ "scientificNameAuthorship": "(Klofac & A.Urb.) Klofac & A.Urb.",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet à pied jaune",
+  "en": "false yellow bolete"
+ },
+ "aliases": [
+  "Boletus erythropus var. discoloroides",
+  "Boletus xanthopus Klofac & A.Urb.",
+  "Sutorius xanthopus"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 709,
+   "byMonth": [
+    4,
+    0,
+    0,
+    1,
+    11,
+    75,
+    121,
+    176,
+    180,
+    110,
+    30,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Neoboletus xanthopus, le Bolet à pied jaune, est une espèce de champignons (Fungi) basidiomycètes du genre Neoboletus dans la famille des Boletaceae. Il s'agit de l'espèce sœur du Bolet à pied rouge (Neoboletus erythropus). De coloration aussi variable que ce dernier, elle est caractérisée par ses teintes typiquement décolorées de jaunâtre par rapport à N. erythropus et sa tendance thermophile sous feuillus.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de N. xanthopus sont les suivantes :\nSon chapeau mesure 12 à 17 cm, finement velouté au début puis souvent lisse, variablement brun avec des zones ou des marbrures ocre à jaunâtres, pouvant aller du brun clair au marron noirâtre, en passant par le jaune ochracé, jaune pâle, brun jaunâtre ou brun grisâtre, à l'aspect souvent décoloré par endroits en marbrures.\nL'hyménophore présente des pores rouges à jaune, orangés à rouge au début, puis se décolorant ensuite de jaune, notamment vers le bord du chapeau où les pores sont typiquement jaunes. Ses tubes, de 5 à 16 mm de longueur, sont de couleur jaune. Les pores et les tubes sont bleuissant à la pression ou à la coupe.\nSon pied, mesure 7 à 12 cm x 1,5 à 3,5 cm. Il est typiquement égal et élancé, fusiforme, souvent plus long que le diamètre du chapeau, de couleur jaunâtre, orangée ou crème et parfois avec des zones rougeâtres. Sa surface est sublisse à finement et indistinctement ponctuée, non réticulée, à ponctuations concolores au début, mais devenant ochracées à brunes avec l'âge.\nSa chair bleuit modérément à intensément à la coupe ou à la pression. Son bleuissement est faible sur les surfaces du chapeau et du pied, allant de bleu à bleu grisâtre. Son odeur est indistincte et sa saveur est douce.\nCertaines parties de Neoboletus xanthopus vont prendre une couleur particulière après contact avec les réactifs suivants :\n• Noire à noirâtre au KOH et NH4OH sur le chapeau.\n• Négative au NH4OH, formol et Melzer sur la chair.\n• Olivacé su FeSO4 sur le chapeau.\n• Rougeâtre vineux au phénol sur le chapeau.\nAu microscope, ses basides sont courtes, clavées, à 4 courts stérigmates, courtes, (25)30–37 x 8–10 μm. Ses spores sont ellipsoïdes, lisses, guttulées, brunâtre pâle, (10)13,5–15(16) x (3,8)4–5(5,5) μm, 10–14 x 4,5–6,2 μm en moyenne, Q = 2,8–3.3 (3.5), Q moyen = 3,1. Ces cystides hyméniales sont peu fréquentes, dispersées, atténuées, à contenu jaunâtre dans le KOH, 38–45 x 10–12 μm. Ses caulobasides sont présentes, à contenu typiquement brunâtre tandis que ses caulocystides sont souvent distinctement étranglées, hyalines à brunâtre pâle, 42–70 x 11–12 μm. Sa trame tubulaire est de type Boletus, formé d'hyphes non bouclées, inactives dans le Melzer. Sa stipititrame est formée d'hyphes inactives dans le Melzer sur les hyphes de la base du pied et son pileipellis est en trichoderme avec forte tendance vers un tomentocutis formé d'hyphes apprimées, mais peu dressées au tout début, irrégulièrement emmêlées, subcylindriques, parfois clavées à irrégulièrement déformées, non atténuées ni renflées, légèrement étranglées.",
+   "habitat": "C'est un champignon ectomycorhizien, poussant généralement dans les forêts thermophiles, les parcs et les berges d'étangs, sous divers chênes caduques et non caduques et moins souvent sous les tilleuls et le châtaignier, à tendance plutôt méditerranéenne, de la plaine jusqu'en montagne, de juin à septembre (jusqu'à novembre dans la zone méditerranéenne). Il a été décrit comme poussant sur sol acide mais il se retrouve également sur sol calcaire.\nOn le retrouve en Autriche, Bulgarie, Macédoine du Nord, Croatie, Tchéquie, Danemark, France, Grande-Bretagne, Italie, Pays-Bas, Pologne, Portugal, Roumanie, Serbie, Slovaquie, Espagne, Suède et Turquie.",
+   "edibility": "Sa comestibilité est la même que celle du Bolet à pied rouge, comestible à condition de prendre la précaution de bien le cuire, car il est toxique s’il est consommé cru . Cette espèce contient elle aussi des substances hémolytiques qui ne peuvent être détruites que par une cuisson prolongée. N. xanthopus n'est pas recherché en soi, bien trop dur à identifier, mais est très souvent cueilli et consommé de façon accidentelle en confusion avec N erythropus, sa valeur gustative étant identique.",
+   "lookalikes": "• Le Bolet à pied rouge (Neoboletus erythropus), est extrêmement difficile, voire impossible, à distinguer à l'œil nu de N.xanthopus, car leur gamme de variabilité de coloration est telle que leurs apparences se chevauchent souvent. Typiquement, N. erythropus aura un chapeau plus velouté, un pied plus robuste et clavé couvert de ponctuations plus grossières. De plus, les pores de N. xanthopus ont une nette tendance à se décolorer au fil de la croissance et sont récurremment jaunes vers la marge, alors qu'ils restent généralement rouges chez N. erythropus. Cependant, presque tous ces caractères peuvent se chevaucher dans une certaine mesure entre les deux espèces, de sorte qu'il n'existe pas de critères entièrement fiables pour séparer à l'œil nu les deux espèces. On peut cependant noter que N. xanthopus ne poussera pas sous conifères, contrairement à N. erythropus qui peut pousser sous feuillus et conifères. De plus, N. xanthopus semble remplacer plus souvent N. erythropus dans les forêts et régions méditerranéennes.\n• Le Bolet de Quélet (Suillellus queletii), lui ressemble aussi, mais il aura une base de pied de couleur betterave. Comestible cuit, toxique cru.\n• Le Bolet des loups (Rubroboletus lupinus) peut également lui ressembler lorsque ses pores sont décolorés. Cependant, son chapeau a des teintes clairement roses. Toxique."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/neoboletus-xanthopus.webp",
+  "author": "Davide Puddu (Davide Puddu) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-09-30_Neoboletus_xanthopus_(Klofac_%26_A._Urb.)_Klofac_%26_A._Urb_674817.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q108103324",
+  "gbifTaxonKey": 8371448,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Neoboletus xanthopus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238708076"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

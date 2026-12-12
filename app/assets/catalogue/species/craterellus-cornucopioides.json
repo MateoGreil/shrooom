@@ -1,0 +1,146 @@
+{
+ "id": "craterellus-cornucopioides",
+ "scientificName": "Craterellus cornucopioides",
+ "scientificNameAuthorship": "(L.) Pers.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Trompette des morts",
+  "en": "Black Trumpet"
+ },
+ "aliases": [
+  "Trompette de la Mort",
+  "Trompettes de la mort",
+  "Craterellus cornucopioides",
+  "Agaricus cinereus Batsch",
+  "Cantharellus cornucopiae Wallr.",
+  "Cantharellus cornucopioides (L.) Fr.",
+  "Cantharellus cornucopioides L.",
+  "Cantharellus konradii (Bourdot & Maire) Romagnesi",
+  "Craterella cornucopioides (L.) Pers.",
+  "Craterella nigrescens Pers.",
+  "Craterellus cornucopioides subsp. roseus R.Heim",
+  "Craterellus cornucopioides var. cornucopioides",
+  "Craterellus cornucopioides var. crispus Sacc.",
+  "Craterellus cornucopioides var. flavicans Sacc.",
+  "Craterellus cornucopioides var. mediosporus Corner",
+  "Craterellus cornucopioides var. parvisporus Heinem.",
+  "Craterellus cornucopioides var. rosea R.Heim",
+  "Craterellus fallax A.H.Sm.",
+  "Craterellus konradii Bourdot & Maire",
+  "Craterellus ochrosporus Burt",
+  "Dendrosarcus cornucopioides (Pers.) Kuntze, 1898",
+  "Helvella cornucopioides (L.) Bull., 1791",
+  "Helvella cornucopioides (L.) Scop.",
+  "Helvella punctata Schaeff.",
+  "Merulius cornucopioides (L.) With.",
+  "Merulius cornucopioides Pers.",
+  "Merulius pezizoides J.F.Gmel.",
+  "Merulius purpureus With.",
+  "Octospora cornucopioides (L.) Timm",
+  "Pezicula cornucopioides (L.) Paulet",
+  "Peziza cornucopioides L.",
+  "Pleurotus cornucopioides (L.) Gillet",
+  "Sterbeeckia cornucopioides (L.) Dumort.",
+  "Trombetta cornucopioides (L.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 13520,
+   "byMonth": [
+    100,
+    19,
+    12,
+    93,
+    5,
+    71,
+    384,
+    2334,
+    4999,
+    4032,
+    1242,
+    229
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Craterellus cornucopioides, la Trompette de la mort ou Chanterelle corne d'abondance, est une espèce de champignons (Fungi) basidiomycète de la famille des Cantharellaceae. Comestible, réputée et recherchée, elle est caractérisée par ses tons sombres, sa forme de trompette ou de corne et son hyménophore lisse.",
+   "description": "Le sporophore dépasse rarement 10 cm. Il est très peu charnu et entièrement creux, en forme de trompette (cantharelloïde), évasé en entonnoir avec une marge largement festonnée et irrégulière. La cuticule est recouverte d'écailles (squameuse), gris noir à brun sombre ou fauve en fonction du degré hygrométrique.\nSa face externe qui porte l'hyménium onduleux est plus ou moins lisse, de couleur gris clair, gris bleuté à gris sombre.\nLe pied est creux, de la même couleur que le chapeau et s'amincissant à la base.\nSa chair possède une odeur agréable : un mélange humide, fongique et fruité rappelant la mirabelle.",
+   "habitat": "Cette espèce, très répandue, pousse par groupes essentiellement dans les forêts de feuillus (hêtres, chênes, châtaigniers, noisetiers) ou parfois sous les forêts de conifères. Elle apprécie les sols lourds et très humides (argileux, par exemple). Ces chanterelles poussent en troupes, presque en tapis au sein de la litière des feuilles mortes, dans les lieux sombres. Elles apparaissent en automne (d'août à novembre), et peuvent être très abondantes après de fortes pluies. Ce champignon est parfois difficile à distinguer du sol en raison de sa couleur sombre, de sa forme irrégulière et de sa petite taille, mais aussi parce qu'il est souvent recouvert de feuilles mortes.\nOn le trouve en Europe, en Amérique du Nord, au Japon et en Corée. En Europe, la trompette de la mort est généralement commune, mais elle semble être rare dans certains pays comme les Pays-Bas.",
+   "lookalikes": "• La Chanterelle sinueuse (Craterellus undulatus), qui peut être très ressemblante de par ses teintes noires mais qui est moins en forme de corne, avec une silhouette rappelant plus les autres chanterelles, son hyménophore descend moins sur le pied et est mieux différencié du chapeau et elle n'est jamais aussi densément creuse que la Trompette, de plus la marge de son chapeau est souvent assez crispée. Elle peut être résumée comme une C. lutescens avec des tons noirs. Comestible réputé.\n• La Chanterelle cendrée (Craterellus cinereus), qui peut aussi être très ressemblante de par ses teintes noires, mais qui, comme la précédente C. undulatus, n'est pas en forme de corne et est beaucoup moins amplement creuse, cependant, contrairement à la précédente C. undulatus, celle-ci possède des plis en formes de lames grises bien nettes sur son hyménophore. Elle peut être résumée comme une C. undulatus avec des lames ou une C. tubaeformis avec des tons noirs. Comestible réputé\n• La Fausse chanterelle des charbonnières (Faerbaria carbonaria), qui ressemble beaucoup à la précédente C. cinereus mais dont le pied et l'hyménophore sont blanchâtres et dont les lames sont très fourchues, elle ne pousse cependant que sur les lieux brûlés et les charbonnières. Sans intérêt alimentaire.\n• L'Helvelle lacuneuse (Helvella lacunosa), qui peut parfois pousser entre les Trompettes et dont les teintes noires peuvent prêter à confusion par manque d'attention. Mais sa morphologie est très différente, avec un chapeau selliforme et un pied lacuneux côtelé. Comestible bien cuite, toxique crue ou mal cuite.\n• La Russule noircissante (Russula nigricans), notamment les cadavres de très vieux spécimens qui restent longtemps sur place et deviennent entièrement noirs, qui peut éventuellement faire penser à une Trompette par manque d'attention. Cependant, le chapeau convexe avec grandes lames et pied cylindrique ne laisse aucun doute. Sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Craterellus cornucopioides is a species of fungus commonly known as the horn of plenty,black chanterelle, black trumpet, or trumpet of the dead. It forms a funnel-shaped grayish mushroom, which is found in Eurasia, North America, and Australia. It is edible.",
+   "description": "The fruiting body is shaped like a funnel expanded at the top, the stalk seamless with the cap, which is 0.5–8 centimetres (1⁄4–3+1⁄4 inches) wide. They grow up to about 10 cm (4 in) in height, exceptionally 15 cm (6 in). The upper and inner surface is black or dark gray, and rarely yellow. The lower and outer fertile surface is a much lighter shade of gray. The fertile surface is more or less smooth but may have decurrent wrinkles. It may have a dusting of spores, which are buff in deposit.\nThe size of the elliptical spores is in the range of 8–11 μm × 5–7 μm. The basidia are two-spored.",
+   "habitat": "This fungus is found in woods in Europe, East Asia, North America, and Australia. In the American Pacific Northwest, it grows from November to March. It mainly grows under beech, oak or other broad-leaved trees, especially in moss in moist spots on heavy calcareous soil. In Europe it is generally common, but seems to be rare in some countries such as the Netherlands. It appears from June to November, and in the United Kingdom, from August to November. In Australia, they grow in rainforest gullies, often associated with Northofagus spp., appearing from January to May.\nBecause the mushroom tends to be blackish, it easily blends in with leaf litter on the forest floor. Some who hunt the species say it is like looking for black holes in the ground. It grows in groups.",
+   "lookalikes": "Craterellus cornucopioides has a smooth spore-bearing surface, but the rare, distantly related Cantharellus cinereus has rudimentary gills. The colour and smooth undersurface make C. cornucopioides very distinctive.\nThe forms Craterellus fallax (with a different spore colour en masse) and C. konradii (with a yellowish fruiting body) have been defined as separate species, but DNA studies now show that the latter should be considered part of C. cornucopioides.\nPolyozellus multiplex has a purplish tint and Craterellus sinuosus tends to be more wrinkled beneath with yellower spores."
+  }
+ },
+ "photo": {
+  "file": "photos/craterellus-cornucopioides.webp",
+  "author": "Jean-Pol GRANDMONT",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Craterellus_cornucopioides_JPG1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q857903",
+  "gbifTaxonKey": 2554662,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Trompette de la mort",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240323590"
+  },
+  "englishWikipedia": {
+   "title": "Craterellus cornucopioides",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388678192"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

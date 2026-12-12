@@ -1,0 +1,112 @@
+{
+ "id": "rubroboletus-legaliae",
+ "scientificName": "Rubroboletus legaliae",
+ "scientificNameAuthorship": "(Pilát & Dermek) Della Magg. & Trassin.",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet chicorée",
+  "en": "bilious bolete"
+ },
+ "aliases": [
+  "Boletus legaliae (Pilát & Dermek) Della Maggiora & Trassinelli",
+  "Boletus legaliae Pilát & Dermek",
+  "Boletus legaliae f. spinarii (Hlaváček) Janda",
+  "Boletus purpureus var. legaliae Pilát, 1961",
+  "Boletus satanoides Smotl., 1952",
+  "Boletus spinarii Hlaváček",
+  "Boletus splendidus subsp. moseri Singer & Kuthan",
+  "Boletus splendidus subsp. splendidus",
+  "Rubroboletus legaliae f. spinarii (Hlaváček) Mikšík"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 851,
+   "byMonth": [
+    7,
+    0,
+    0,
+    38,
+    2,
+    20,
+    141,
+    365,
+    214,
+    59,
+    3,
+    2
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Rubroboletus legaliae, le Bolet chicorée, auparavant Boletus legaliae, est une espèce toxique de champignons (Fungi) basidiomycètes du genre Rubroboletus dans la famille des Boletaceae. Il est caractérisé par son chapeau grisâtre rosâtre, son pied orné d'un fin réseau limité et son odeur de chicorée.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de R. legaliae sont les suivantes :\nSon chapeau mesure 5 à 20 cm, il est d'abord brunâtre café-au-lait, puis envahit de rose ou de rose rougeâtre, vieux rose, rosissant à partir de la marge. Au grattage, la cuticule dégage avec l'âge une odeur rappelant celle de la chicorée torréfiée.\nL'hyménophore présente des pores d'abord jaunes évoluant vite vers le rouge orangé ou le rouge rose. Les tubes sont concolores.\nSon stipe mesure 5 à 15 cm x 1,5 à 5 cm, il est jaune à jaunâtre au sommet, plus rose en bas, avec un fin réseau rouge limité au sommet, se transformant en fines ponctuations en allant vers la base.\nLa chair est jaunâtre, bleuissant assez fortement. Elle a une odeur typique de chicorée torréfiée, notamment avec l’âge. Sa saveur est douce.\nSes spores mesurent 10-15 x 4,5-6 μm.",
+   "habitat": "C'est un champignon ectomycorhizien, poussant sous feuillus de plainecollinéens (surtout chênes (Quercus) et hêtres (Fagus)) ou sous conifères, à tendance neutro-acidocline, plutôt sur sol non-calcaire, dans les forêts ouvertes, les parcs bien ensoleillés et même parfois les pelouses des jardins.\nEn République tchèque il est considéré comme vulnérable dû à sa rareté. En Grande-Bretagne, tous les bolets du groupe de R. satanas sont soit très rares, soit menacés, soit éteints. On le trouve sinon en Europe ; en France, Italie, Allemagne, Slovaquie, sud de l'Angleterre.",
+   "edibility": "Le Bolet chicorée est classé comme toxique en France, bien que certains auteurs d'Europe de l'Est rapportent qu'il serait inoffensif une fois bien cuit/avec pré-ébullition. Un test de comestibilité du Bolet chicorée réalisé par le mycologue tchèquePavel Špinar a abouti à de graves problèmes gastro-intestinaux (un petit morceau collecté le 18 septembre 1999 a suffi), qui se retrouvent généralement chez les espèces de Rubroboletus lorsqu'elles sont consommées crues. Le Bolet chicorée ressemble beaucoup au nettement toxique Bolet Satan et a déjà été confondu avec lui. C'est pourquoi l'espèce est considérée par certains auteurs comme suspecte à toxique par prudence en plus de sa comestibilité douteuse. Sa consommation est déconseillée.",
+   "lookalikes": "• Le Bolet Satan (Rubroboletus satanas), qui vient sur sols calcaires, celui-ci dégage une odeur désagréable à maturité, son chapeau est généralement blanchâtre et son bleuissement à la coupe moins intense. Toxique.\n• Le Bolet rouge et jaune (Rubroboletus rhodoxanthus), qui a une chair plus jaune et un net réseau rouge couvrant tout le pied, il ne bleuit qu'au niveau du chapeau à la coupe. Toxique.\n• Le Bolet rouge sang (Rubroboletus rubrosanguineus), aux pores et pied plus rouges, sous conifères en montagne. Toxique.\n• Le Bolet vieux rose (Imperator rhodopurpureus), dont toute la surface bleuit à la moindre pression, qui a un chapeau vieux rose de texture finement grumeleuse, un réseau bien plus net et une chair encore plus intensément bleuissante. Toxique.\n• Le Bolet faux-royal (Butyriboletus fuscoroseus), au chapeau brun-rose terne, aux pores jaunes, au pied jaune couvert d'un réseau jaune et à la chair bleuissante uniquement au niveau du chapeau à la coupe. Comestible."
+  },
+  "en": {
+   "intro": "Rubroboletus legaliae, previously known as Boletus splendidus, B. satanoides, and B. legaliae is a basidiomycetefungus of the family Boletaceae. It is poisonous, with predominantly gastrointestinal symptoms, and is related to Rubroboletus satanas.\nIt's uncommon in Southern England, and Europe, and grows with oak (Quercus) and beech (Fagus) often on neutral to acid soils. It is considered vulnerable in the Czech Republic. In Britain, all of the boletes in the Satanas group are either very rare, endangered, or extinct.",
+   "description": "The cap is initially off-white, or coffee-coloured at the button stage. In mid life it often (but not always) turns a pale mouse grey. In old age the cap turns reddish, or what has been described as 'old rose'. It may reach 14 cm (5.5 in) in diameter.\nThe stipe is stocky, with a narrow red reticulation (net pattern) on an orange ground at the apex. This orange ground colour fades gradually towards the midsection, making the red reticulation more pronounced. At the base the reticulation is absent, and the stipe turns dark vinaceous. Sometimes the stipe detail can be faint, or even absent when covered with earth or leaf litter. The pores are initially red, but have an overall orange colour when mature, and they bruise blue. The flesh turns pale blue on cutting / dark vinaceous in the stipe base. Often this blueing process is very slow, sometimes taking a minute or so for the flesh to turn a light blue. In other situations, blueing is near-instant. The flesh is said to smell of chicory.",
+   "lookalikes": "Rubroboletus satanas, found in broad-leaved woodland on calcareous soil, has a whiter cap that turns brownish-ochre, lacking the overall reddish tones in maturity. It has a more nauseating smell. Molecular study of the holotype of Rubroboletus spinari has demonstrated its conspecifity with Rubroboletus legaliae."
+  }
+ },
+ "photo": {
+  "file": "photos/rubroboletus-legaliae.webp",
+  "author": "Xth-Floor",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lu%C4%8Dn%C3%AD_-_Boletus_legaliae_02.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2656745",
+  "gbifTaxonKey": 8301598,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Rubroboletus legaliae",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242158096"
+  },
+  "englishWikipedia": {
+   "title": "Rubroboletus legaliae",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1318774939"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

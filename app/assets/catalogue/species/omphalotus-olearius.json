@@ -1,0 +1,128 @@
+{
+ "id": "omphalotus-olearius",
+ "scientificName": "Omphalotus olearius",
+ "scientificNameAuthorship": "(DC.) Singer",
+ "family": "Omphalotaceae",
+ "name": {
+  "fr": "Pleurote de l'olivier",
+  "en": "European jack-o'-lantern"
+ },
+ "aliases": [
+  "Clitocybe de l'olivier",
+  "Omphalotus olearius",
+  "Clitocybe de l’olivier",
+  "Pleurote de l’olivier",
+  "Agaricus farneus Fr.",
+  "Agaricus olearius DC.",
+  "Agaricus olearius subsp. phosphoreus Battarra",
+  "Agaricus olearius subsp. phosphoreus Battarra ex Pers.",
+  "Armillariella olearia (DC.) Singer",
+  "Clitocybe olearia (DC.) Maire",
+  "Clitocybe phosphorea (Battarra ex Pers.) Bohus, 1957",
+  "Crepidotus olearius (DC.) Duby",
+  "Dryophila olearia (DC.) Quél.",
+  "Dryophila phosphorea (Battarra ex Pers.) Quél.",
+  "Flammula phosphorea Battarra",
+  "Flammula phosphorea Battarra ex Quél.",
+  "Panus farneus Fr., 1838",
+  "Pleurotus olearius (DC.) Gillet",
+  "Pleurotus phosphoreus (Battarra) Quél.",
+  "Polymyces phosphoreus Battarra, 1755"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1931,
+   "byMonth": [
+    20,
+    8,
+    7,
+    19,
+    14,
+    30,
+    17,
+    95,
+    285,
+    728,
+    581,
+    127
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Omphalotus olearius, le Clitocybe de l'olivier ou Pleurote de l'olivier, est une espèce de champignonsbasidiomycètes de la famille des Omphalotaceae. C'est une espèce très toxique caractérisée par sa grande taille, ses teintes orangé à rougeâtres, sa pousse en touffe sur bois de feuillus et sa répartition méditerranéenne, région où elle est très commune. Elle est souvent confondue avec la Girolle dans les régions méridionales, causant de nombreuses graves intoxications chaque année. Malgré son nom, elle peut pousser tout aussi bien sur d'autres feuillus que les oliviers.",
+   "description": "Son chapeau mesure 6-10-(14) cm, convexe puis étalé, à la fin déprimé et souvent même en large entonnoir (méritant bien son nom de genre, composé de deux mots grecs: omphalos « nombril » + ous, ôtos « oreille ») ; marge mince, enroulée, se fendant par temps sec. Cuticule séparable, épaisse, finement rayée et gercée, jaune orangé vif à rouge cuivre ou brun mordoré. Elle réagit en vert à l'ammoniaque.\nL'hyménophore est constitué de lames serrées, inégales, minces, très décurrentes, fissiles, jaune orangé plus clair, plus safranées que le chapeau, souvent bioluminescentes.\nSon pied mesure 8 à 16 cm, généralement excentré, évasé sous les lames, atténué en bas, plein, fibreux, ferme et tenace, fibrilleux sur toute sa longueur, mêmes couleurs que le chapeau, mais envahi de brun rouge à partir de la base.\nLa chair est mince, sauf au centre, ferme, jaune safran clair, plus orangée dans le pied, astringente. L'odeur est assez forte, oléagineuse.\nSes spores sont ellipsoïdales et mesurent 8 à 9,5 × 5 à 5,7 micromètres, elles sont de couleur blanche ou blanc-crème.",
+   "habitat": "C'est un champignon saprotrophelignicole. Malgré ce qu'indique son nom, qui n'est pas des mieux mérités, même s'il est vrai que le Clitocybe de l'olivier est fréquent à la base des vieux oliviers, il pousse également et tout aussi bien au pied des chênes, des chênes verts, des chênes-liège, des châtaigniers, des buis, des prunellier, des cyprès, des amandiers, de la viorne et autres arbres et arbustes. Son habitat idéal est la forêt thermophile, ou en tout cas les forêts des milieux méditerranéens. Il pousse en touffes, rarement isolé, à la base des troncs, plutôt au ras du sol ou souvent à même le sol en liaison avec des racines mortes où ses chapeaux jaune safran à orangé roussâtre lumineux le font facilement remarquer. Son support étant souvent caché sous terre de cette manière, cela peut contribuer à des confusions, donnant l'impression d'être en présence de champignons terrestres, le critère important de pousse sur bois étant caché.\nIl s'attaque rarement à des plantes encore vivantes. Il s'attaque surtout aux plantes malades, affaiblies ou mourantes, par exemple aux oliviers touchés par Xylella fastidiosa, une bactérie provoquant le dessèchement rapide de l'olivier, ou par Pseudomonas savastanoi (gale de l'olivier), une autre bactérie provoquant l'apparition de nodules sur les branches, ou encore aux oliviers endommagés par d'autres champignons parasites qui les affaiblissent jusqu'à les mener au bord de la mort, tels que, par exemple, Spilocaea oleagina, qui provoque des taches foliaires, Verticillium dahliae (verticillose), qui provoque le dessèchement des branches, Phytophthora spp., qui obstrue les vaisseaux conducteurs de la sève et provoque la pourriture des racines, ou Colletotrichum spp. (anthracnose), qui attaque les feuilles et les fruits.\nDe tendance méridionale, il est commun dans toutes les régions méditerranéennes d'Europe. Il est commun en Italie, en France, en Espagne, en Grèce, en Turquie, en Syrie, au Liban et en Israël. On le trouve bien sûr également en Afrique du Nord, notamment au Maroc, en Algérie et en Tunisie. En France, c'est une espèce très commune dans le Midi. Il abonde dès le printemps dans le maquis de l'île de Port-Cros, et jusqu'en hiver. Il est plus rare au nord de la Loire, sans toutefois être exceptionnel. En Suisse, il s'agit d'une espèce très rare, connue uniquement de pied d'oliviers plantés.Bien qu’assez rare, on peut également le trouver associé aux chênes en Europe centro-occidentale. Il est sporadique en Allemagne, en Belgique, au Luxembourg et en Grande-Bretagne. Il peut pousser depuis le niveau de la mer jusqu’aux collines, mais, dans le sud et sur les îles, on peut le trouver jusqu’à environ 1 300/1 400 mètres d’altitude ; en Italie centrale, il ne dépasse généralement pas les 700/800 mètres. En raison du réchauffement climatique, cette espèce a été observé modifiant, et surtout étendant, son aire de répartition.\nPlus au Nord, il pousse le plus souvent au pied et sur les souches et troncs des chênes et des châtaigniers vivants, au voisinage immédiat de ceux-ci, appréciant également d'autres feuillus, plus rarement dans les anciennes chênaies transformées en herbus. Dans ces régions, il s'agit souvent d'une espèce voisine : Omphalotus illudens. Cette espèce aux couleurs plus vives que celle du Midi, ressemble encore plus à la girolle, ce qui lui a valu son ancien nom de illudens (trompeur). En Amérique du Nord, il est souvent confondu avec Omphalotus illudens, une espèce indigène nord-américaine très similaire ; cependant, O. olearius n’est pas présent sur ce continent.",
+   "edibility": "Le Clitocybe de l'olivier est responsable du plus grand nombre d’intoxications dues à la consommation de champignons dans toute la région méditerranéenne, avec Entoloma sinuatum. C'est une espèce toxique dont l'ingestion provoque un syndrome gastro-intestinal pouvant atteindre un certain degré de gravité ; nausées, fortes diarrhées, avec une toxicité constante. La littérature fait état, en association avec les troubles gastro-intestinaux violents, de la présence possible de symptômes de type muscarinique (par exemple, hypersudation, hypersalivation, diplopie). Cela pourrait s’expliquer par la présence de teneurs variables en muscarine également chez O. olearius, à l’instar de ce qui a été documenté pour O. illudens (Genest et al. 1968), ou par la présence d’autres métabolites à activité de type muscarinique. À ce jour, en effet, la présence de muscarine dans O. olearius n’a jamais été démontrée de manière incontestable d’un point de vue chimico-analytique, et même pour O. illudens, une confirmation à l’aide de méthodes d’analyse plus rigoureuses serait peut-être souhaitable.",
+   "lookalikes": "• La Girolle (Cantharellus cibarius), peut être confondue avec par les novices. Cependant la Girolle est plus jaune, moins grande, possède des plis et non pas des vraies lames, a une odeur d'abricot, ne pousse pas de façon cespiteuse et surtout ne pousse pas sur bois.\n• Le Clitocybe illusoire (Omphalotus illudens), qui est très semblable mais qui est plus jaune et qui n'est pas méditerranéen.\n• Le Clitocybe inversé (Paralepista inversa), comestible à chair un peu acidulée, très prisée en cédraie provençale (au point de lui avoir décerné les noms de « chanterelle des cèdres » et de « rousse des cèdres »), qui est plus clair et qui ne pousse pas en touffe ni sur bois.\n• La Fausse girolle (Hygrophoropsis aurantiaca), qui a des lames fourchues, est plus petite et ne pousse pas en touffe."
+  },
+  "en": {
+   "intro": "Omphalotus olearius, commonly known as the jack-o'-lantern mushroom, is a poisonous orange gilled mushroom that to an untrained eye appears similar to some chanterelles. It is notable for its bioluminescent properties. It is found in woodland areas in Europe, where it grows on decaying stumps, on buried roots or at the base of hardwood trees. A similar, but phylogenetically distinct species found in eastern North America is Omphalotus illudens.\nUnlike chanterelles, Omphalotus olearius and other Omphalotus species contain the toxin illudin S, and are poisonous to humans. While not typically lethal, consuming this mushroom leads to very severe cramps, vomiting, and diarrhea.",
+   "description": "Omphalotus olearius is the same shade of orange internally and externally. It does not change color when bruised or sliced, a feature which helps to distinguish it from visibly similar species. Its bioluminescence, a blue-green color, can be observed in fresh specimens in low light conditions once the eye becomes dark-adapted. The whole mushroom does not glow—only the gills do so. This is due to an enzyme called luciferase, acting upon a compound called luciferin, leading to the emission of light much as fireflies do when glowing. Bioluminescence has been shown to aid in the reproduction of other species of fungi by attracting insects to them to spread spores. However, the jack-o'-lantern mushroom does not use bioluminescence for the purpose of attracting insects, and studies on it have not yet determined the exact purpose of bioluminescence in this species.\nIdentifiable characteristics of the jack-o'-lantern mushroom include true, sharp, decurrent, non-forking gills. The smell of these mushrooms is non-distinctive. Cap size can range from 4–12 cm in diameter. The jack-o'-lantern stem can vary between 1–2 cm (0.39–0.79 in) in thickness and 3.5–9 cm (1.4–3.5 in) in total length from attachment to cap to base of stem.",
+   "habitat": "Omphalotus olearius are an uncommon find and can be seen in the summer and fall seasons (July–October) in regions of southern Europe. This range includes southern France, the Iberian Peninsula, and other Mediterranean countries. This species has also been reported from the Western Cape Province, South Africa. Clusters of jack-o'-lantern mushrooms can be found in forests that contain primarily deciduous trees. The roots, decaying stumps, and bases of hardwoods are their preferred habitat, particularly on the decaying roots of olive trees.",
+   "lookalikes": "Several species of chanterelles may be confused with the jack-o'-lantern mushroom. A characteristic that distinguishes chanterelles from the jack-o'-lantern is the appearance of the gills. Jack-o'-lanterns have sharp, bendable, paper-like gills; chanterelles, however, have false gills that take the appearance of blunt ridges. Furthermore, if the jack-o'-lantern's stem is peeled, the same shade of orange as the outer flesh, while the chanterelle is paler inside the stem. The Jack-o'-lantern mushroom is also mistaken as the edible Laetiporus as they have a similar color scheme.\nTwo common bioluminescent species that can be found in North America are Omphalotus illudens and Omphalotus olivascens.Omphalotus olivascens is common to southern to central California, while Omphalotus illudens is found in eastern North America. Both of these species are poisonous. The similarly poisonous mushroom Tsukiyotake (Omphalotus japonicus, formerly known as Lampteromyces japonicus), can be found in Japan and eastern Asia and is also bioluminescent and contains the same poison, illudin."
+  }
+ },
+ "photo": {
+  "file": "photos/omphalotus-olearius.webp",
+  "author": "Antonio Abbatiello",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Omphalotus_olearius.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1043730",
+  "gbifTaxonKey": 2538088,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Omphalotus olearius",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241113805"
+  },
+  "englishWikipedia": {
+   "title": "Omphalotus olearius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390121629"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

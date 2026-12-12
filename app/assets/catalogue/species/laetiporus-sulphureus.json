@@ -1,0 +1,226 @@
+{
+ "id": "laetiporus-sulphureus",
+ "scientificName": "Laetiporus sulphureus",
+ "scientificNameAuthorship": "(Bull.) Murrill",
+ "family": "Laetiporaceae",
+ "name": {
+  "fr": "Polypore soufré",
+  "en": "Chicken Of The Woods"
+ },
+ "aliases": [
+  "Laetiporus sulphureus",
+  "? imbricatus Fr.",
+  "Agarico-carnis flammula Paulet",
+  "Agarico-pulpa styptica Paulet",
+  "Agaricus speciosus Battarra, 1755",
+  "Boletus amaricans Pers., 1801",
+  "Boletus caudicinus Scop.",
+  "Boletus caudicinus Scop. ex Pollini",
+  "Boletus citrinus J.J.Planer",
+  "Boletus citrinus Lumn.",
+  "Boletus coriaceus Huds.",
+  "Boletus lingua-cervina Schrank",
+  "Boletus ramosus Bull.",
+  "Boletus ramosus Bull. ex Merat",
+  "Boletus sulphureus Bull.",
+  "Boletus sulphureus Mérat, 1821",
+  "Boletus tenax Bolton",
+  "Boletus tenax Lightf.",
+  "Calvatia versispora Lloyd",
+  "Cerinomyces aurantiacus Pat.",
+  "Ceriomyces aurantiacus (Pat.) Sacc.",
+  "Ceriomyces neumanii Bres.",
+  "Cladomeris casearius (Fr.) Quél.",
+  "Cladomeris imbricata var. ramosa (Bull.) Gillot & Lucand",
+  "Cladomeris sulphurea (Bull.) Bigeard & H.Guill.",
+  "Cladomeris sulphurea var. casearia (Fr.) Bigeard & Guillemin",
+  "Cladomeris sulphurea var. ramosa (Bull.) Quél.",
+  "Cladoporus fulvus Chevall.",
+  "Cladoporus ramosus (Bull.) Pers., 1818",
+  "Cladoporus sulphureus (Bull.) Teixeira",
+  "Cladosporus fulvus Chevall.",
+  "Grifola sulphurea (Bull.) Pilát",
+  "Grifola sulphurea f. conglobata Pilát",
+  "Grifola sulphurea f. ramosa (Bull.) Pilát",
+  "Grifola sulphurea subsp. conglobata Pilát, 1936",
+  "Laetiporus cincinnatus (Morgan) Burds., Banik & T.J.Volk",
+  "Laetiporus speciosus Battarra",
+  "Laetiporus speciosus Battarra ex Murrill",
+  "Laetiporus sulphureus (Bull.) Bondartsev & Singer",
+  "Laetiporus sulphureus f. albolabyrinthiporus (Rea) Bondartsev",
+  "Laetiporus sulphureus f. aurantiacus (Pat.) Bondartsev, 1953",
+  "Laetiporus sulphureus f. imbricatus (Fr.) Bondarzew",
+  "Laetiporus sulphureus f. imbricatus Domański",
+  "Laetiporus sulphureus f. ramosus (Bull.) Bondartsev",
+  "Laetiporus sulphureus f. zerovae Bondartseva",
+  "Laetiporus sulphureus subsp. albolabyrinthiporus (Rea) Bondartsev, 1953",
+  "Laetiporus sulphureus subsp. aporus (Bourdot & Galzin) Bondartsev, 1953",
+  "Laetiporus sulphureus subsp. aurantiacus (Pat.) Bondartsev, 1953",
+  "Laetiporus sulphureus subsp. conglobatus (Pilát) Bondartsev, 1953",
+  "Laetiporus sulphureus subsp. imbricatus (Fr.) Bondartsev, 1953",
+  "Laetiporus sulphureus subsp. imbricatus Domanski, 1953",
+  "Laetiporus sulphureus subsp. ramosus (Quél.) Bondartsev, 1953",
+  "Laetiporus sulphureus subsp. sulphureus",
+  "Laetiporus sulphureus subsp. zerovae Bondartseva, 1972",
+  "Laetiporus versisporus (Lloyd) Imazeki",
+  "Leptoporus casearius (Fr.) Quél.",
+  "Leptoporus caudicinus (Scop.) Quél.",
+  "Leptoporus imbricatus var. casearius (Fr.) Quél.",
+  "Leptoporus ramosus (Bull.) Quél.",
+  "Leptoporus sulphureus (Bull.) Quél.",
+  "Leptoporus sulphureus var. ramosus (Bull.) Quél.",
+  "Merisma sulphureum (Bull.) Gillet",
+  "Polypilus casearius (Fr.) P.Karst.",
+  "Polypilus caudicinus (Schaeff. ex J.Schröt.) P.Karst.",
+  "Polypilus sulphureus (Bull.) P.Karst.",
+  "Polyporellus caudicinus (Schaeff. ex Scop.) P.Karst., 1905",
+  "Polyporellus caudicinus (Scop.) P.Karst. ex Sacc. & Trotter",
+  "Polyporellus rubricus (Berk.) P.Karst.",
+  "Polyporus candicinus (Scop.) J.Schröt.",
+  "Polyporus casearius Fr.",
+  "Polyporus caudicinus (Scop.) Murrill",
+  "Polyporus caudicinus Schaeff.",
+  "Polyporus caudicinus Schaeff. ex J.Schröt.",
+  "Polyporus caudicinus var. todarii (Inzenga) Sacc.",
+  "Polyporus ceratoniae Risso",
+  "Polyporus ceratoniae Risso ex Barla, 1859",
+  "Polyporus cincinnatus Morgan",
+  "Polyporus cincinnatus var. proliferus Peck",
+  "Polyporus citrinus Pers., 1825",
+  "Polyporus imbricatus var. ramosus (Bull.) Duby",
+  "Polyporus ramosus (Bull.) Gray",
+  "Polyporus rostafinskii Błoński",
+  "Polyporus rubricus Berk.",
+  "Polyporus sulphureus (Bull.) Fr.",
+  "Polyporus sulphureus f. aporus Bourdot & Galzin",
+  "Polyporus sulphureus f. ramosus (Bull.) Bourdot & Galzin",
+  "Polyporus sulphureus subsp. albolabyrinthiporus Rea, 1922",
+  "Polyporus sulphureus subsp. aporus Bourdot & Galzin",
+  "Polyporus sulphureus var. albolabyrinthiporus Rea",
+  "Polyporus sulphureus var. cochlearius Kalchbr.",
+  "Polyporus sulphureus var. glomeratus Peck",
+  "Polyporus sulphureus var. overholtsii H.R.Rosen",
+  "Polyporus todarii Inzenga",
+  "Ptychogaster aurantiacus Pat.",
+  "Ptychogaster aureus Lloyd",
+  "Ptychogaster versisporus (Lloyd) Lloyd",
+  "Sistotrema sulphureum (Bull.) Rebent.",
+  "Sistotrema sulphureum var. retigerum Bourdot & Galzin",
+  "Sporotrichum versisporum (Lloyd) Stalpers",
+  "Stereum speciosum Fr.",
+  "Tyromyces sulphureus (Bull.) Donk"
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [
+   "choice",
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 93071,
+   "byMonth": [
+    1121,
+    994,
+    1006,
+    2798,
+    17648,
+    12484,
+    6356,
+    20236,
+    19116,
+    7734,
+    2464,
+    1114
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Laetiporus sulphureus, le Polypore soufré, est une espèce de champignonsbasidiomycètes de la famille des Fomitopsidaceae. Ce champignon comestible se rencontre du printemps à l'automne, sur le tronc de nombreuses espèces de feuillus (plus rarement sur conifères).",
+   "description": "• Chapeaux multiples, sessiles, de 10 à 30 cm de large, exceptionnellement de 50 cm voire plus sur des troncs couchés, étagés et imbriqués en éventail, d'aspect chamoisé, jaune soufre puis jaune orangé. Absence de pied proprement dit, champignon en console sur les troncs.\n• Chair de 1 à 3 cm d'épaisseur, blanchâtre, d'abord tendre et exsudant un jus jaunâtre, puis sèche, légère et friable comme du plâtre.\n• Odeur fongique forte, d'abord douceâtre rappelant à l'état juvénile celle de la chair de poulet puis évoluant vers celle du cèpe ou du bolet chez les individus plus âgés non caractéristique, saveur acidulée.\n• Tubes très fins, jaune soufre plus clair, courts, les pores petits, jaune citron très vif\n• Sporée : de couleur blanc-crème",
+   "edibility": "Selon les mycologues français, la FAO, l'ANSES française et le SPF Santé publique belge, il s'agit d'un bon comestible, à condition qu'il soit jeune et non parasité. Attention cependant, certaines personnes peuvent contracter des désordres intestinaux et des vertiges.\nApprécié aux États-Unis, il porte le nom vernaculaire de chicken of the woods, « Poulet-des-bois », qui, à l'état juvénile, évoque à la fois son goût et le caractère fibreux de sa chair (à l'instar de Lyophyllum decastes tandis que la poule des bois fait référence à son aspect de gros poulet ébouriffé). Sa consommation est ancienne. Il peut être grillé ou cuisiné en sauce à l'instar des viandes blanches.",
+   "lookalikes": "• Le Polypore soufré des montagnes (Laetiporus montanus), qui est très ressemblant mais un peu plus rougeâtre et qui pousse sur mélèze et d'autres conifères dans les zones montagnardes en été.\n• Le Polypore flamboyant (Pycnoporellus fulgens), qui lui ressemble mais qui a un chapeau hirsute-velouté un peu moins grand et un peu plus sombre dès le début, des pores roux à jaune pâle et qui pousse sur conifères avec ou après Fomitopsis pinicola.\n• Le Polypore cinnabre (Pycnoporus cinnabarinus), qui est moins grand, tenace à maturité et entièrement orange vif à rouge sanguin vif."
+  },
+  "en": {
+   "intro": "Laetiporus sulphureus is a species of bracket fungus (fungi that grow on trees). Its common names include sulphur polypore, sulphur shelf, and chicken-of-the-woods. Its fruit bodies grow as striking golden-yellow shelf-like structures on tree trunks and branches. Old fruitbodies fade to pale beige or pale grey. The undersurface of the fruit body is made up of tubelike pores rather than gills.\nFound in Europe and North America, L. sulphureus is a saprophyte and occasionally a weak parasite, causing brown cubical rot in the heartwood of trees on which it grows. Unlike many bracket fungi, it is edible when young, although adverse reactions have been reported.",
+   "description": "The fruiting body emerges directly from the trunk of a tree and is initially knob-shaped, but soon expands to fan-shaped shelves, typically growing in overlapping tiers. It is sulphur-yellow to bright orange in color and has a suedelike texture. Old fruitbodies fade to tan or whitish. Each shelf may be anywhere from 5 to 60 centimetres (2 to 23+1⁄2 inches) across and up to 4–12 cm (1+1⁄2–4+1⁄2 in) thick. The fertile surface is sulphur-yellow with small pores or tubes and produces a white spore print. When fresh, the flesh is succulent with a strong fungal aroma and exudes a yellowish, transparent juice, but soon becomes dry and brittle.\nAlthough fairly distinct, it can resemble Laetiporus persicinus.",
+   "habitat": "Laetiporus sulphureus is widely distributed across Europe (April to November) and North America, although its range may be restricted to areas east of the Rockies. It grows on dead or mature hardwoods and has been reported from a very wide variety of host trees, such as Quercus, Prunus, Pyrus, Populus, Salix, Robinia, and Fagus, occasionally also from conifers, from August to October or later, sometimes as early as June. In the Mediterranean region, this species is usually found on Ceratonia and Eucalyptus. It can usually be found growing in clusters.\nThe fungus causes brown cubical rot of heartwood in the roots, tree base and stem. After infection, the wood is at first discolored yellowish to red but subsequently becomes reddish-brown and brittle. At the final stages of decay, the wood can be rubbed like powder between the fingers.\nA specimen weighing 45 kilograms (100 lb) was found in the New Forest, Hampshire, United Kingdom, on 15 October 1990."
+  }
+ },
+ "photo": {
+  "file": "photos/laetiporus-sulphureus.webp",
+  "author": "Rror",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Laetiporus_sulphureus_big.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q772098",
+  "gbifTaxonKey": 9072021,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Polypore soufré",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242103887"
+  },
+  "englishWikipedia": {
+   "title": "Laetiporus sulphureus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1301102598"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

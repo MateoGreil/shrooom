@@ -1,0 +1,127 @@
+{
+ "id": "clavulina-cinerea",
+ "scientificName": "Clavulina cinerea",
+ "scientificNameAuthorship": "(Bull.) J.Schröt.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Clavaire cendrée",
+  "en": "Grey Coral"
+ },
+ "aliases": [
+  "Clavaria cinerea Bull.",
+  "Clavaria cinerea f. subcristata Bourdot & Galzin",
+  "Clavaria cinerea f. sublilascens Bourdot & Galzin",
+  "Clavaria cinerea subsp. gracilis Rea, 1920",
+  "Clavaria cinerea var. gracilis Rea",
+  "Clavaria cinerea var. odorata Bourdot & Galzin",
+  "Clavaria clavulina subsp. cinerea",
+  "Clavaria fuliginea Pers.",
+  "Clavaria grisea Fr.",
+  "Clavaria grisea Pers.",
+  "Clavaria grisea f. petricola Bourdot & Galzin",
+  "Clavariella grisea (Pers.) P.Karst.",
+  "Clavulina cinerea f. bicolor Donk",
+  "Clavulina cinerea f. cinerea",
+  "Clavulina cinerea f. subcristata (Bourdot & Galzin) Bon & Courtec.",
+  "Clavulina cinerea f. sublilascens (Bourdot & Galzin) Bon & Courtec.",
+  "Clavulina cinerea subsp. cinerea",
+  "Clavulina cinerea subsp. gracilis (Rea) Corner, 1950",
+  "Clavulina cinerea var. cinerea",
+  "Clavulina cinerea var. gracilis (Rea) Corner",
+  "Clavulina reae Olariaga",
+  "Clavulina reae f. subcristata (Bourdot & Galzin) Franchi & M.Marchetti",
+  "Clavulina reae f. sublilascens (Bourdot & Galzin) Franchi & M.Marchetti",
+  "Corallium cinereum (Bull.) G.Hahn",
+  "Merisma cinereum (Bull.) Spreng.",
+  "Ramaria cinerea (Bull.) Gray",
+  "Ramaria cinerea (Bull.) Quél.",
+  "Ramaria grisea (Pers.) Bourdot",
+  "Ramaria grisea (Pers.) Quél.",
+  "Ramaria grisea Pers."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 8047,
+   "byMonth": [
+    108,
+    17,
+    6,
+    12,
+    10,
+    31,
+    120,
+    680,
+    2177,
+    3252,
+    1333,
+    301
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Clavulina cinerea, de son nom vernaculaire la Clavaire cendrée ou Clavuline cendrée, est un champignonagaricomycète de la famille des Clavulinaceae, du genreClavulina.",
+   "description": "Le sporophore de ce champignon prend une forme coralloïde, comme plusieurs rameaux d'une couleur allant du gris-noir au gris bleuté. En vieillissant, il arbore une pourpre à brune. Cette partie du champignon peut mesurer de 3 à 10 cm.\nLa chair de cette clavaire est blanche et coriace."
+  },
+  "en": {
+   "intro": "Clavulina cinerea, commonly known as the gray coral or ashy coral mushroom, is a species of coral fungus in the family Clavulinaceae. This grayish white edible fungus stands 2–11 centimetres (3⁄4–4+1⁄4 in) tall, and can be found on the ground from July to October in Northeastern North America and until November in Europe.\nIt can be eaten raw in small amounts or as a cooking ingredient. It can be preserved in oil."
+  }
+ },
+ "photo": {
+  "file": "photos/clavulina-cinerea.webp",
+  "author": "Unknown author",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ramaria_rugosa_var_cinerea.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2566629",
+  "gbifTaxonKey": 5249860,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clavaire cendrée",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242053276"
+  },
+  "englishWikipedia": {
+   "title": "Clavulina cinerea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1321667271"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

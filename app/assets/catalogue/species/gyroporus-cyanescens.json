@@ -1,0 +1,125 @@
+{
+ "id": "gyroporus-cyanescens",
+ "scientificName": "Gyroporus cyanescens",
+ "scientificNameAuthorship": "(Bull.) Quél.",
+ "family": "Gyroporaceae",
+ "name": {
+  "fr": "Bolet indigotier",
+  "en": "Cornflower Bolete"
+ },
+ "aliases": [
+  "Bolet bleuissant",
+  "Boletus constrictus Pers.",
+  "Boletus cyanescens Bull.",
+  "Boletus cyanescens Bull. ex Fr.",
+  "Boletus cyanescens var. lacteus",
+  "Boletus lacteus Lév.",
+  "Gyroporus cyanescens f. immutabilis J.Charb., C.Lej. & M.Xavier",
+  "Gyroporus cyanescens var. lacteus Quél.",
+  "Gyroporus cyanescens var. sulfureus Kalamees",
+  "Gyroporus cyanescens var. vinosovirescens G.Riousset, Riousset & Bertéa",
+  "Gyroporus lacteus Quél.",
+  "Gyroporus sulfureus (Kalamees) Kalamees",
+  "Leccinum constrictum (Pers.) Gray",
+  "Leucobolites cyanescens (Bull.) Beck",
+  "Leucoconius cyanescens (Bull.) Beck",
+  "Suillus cyanescens (Bull.) P.Karst."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2335,
+   "byMonth": [
+    19,
+    0,
+    2,
+    60,
+    2,
+    26,
+    302,
+    725,
+    866,
+    296,
+    33,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Gyroporus cyanescens, le Bolet indigotier, auparavant Boletus cyanescens, est une espèce de champignonsbasidiomycètes de la famille des Gyroporaceae. Il doit son nom à sa chair virant à l'indigo au contact ou à la coupe. Bien qu'il ne soit pas le seul bolet à présenter ce phénomène, le contraste de ce bleuissement intense avec ses couleurs originellement ternes le rend particulièrement spectaculaire. Il est aussi caractérisé par son pied lisse caverneux. C'est une espèce peu commune, mais assez largement répandue.",
+   "description": "Les bolets sont des champignons dont l’hyménium, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de G. cyanescens sont les suivantes :\nSon chapeau mesure 3,5 à 12 cm, il est sec, feutré voire méchuleux, de couleur blanchâtre à crème ochracé ou jaune à brun-jaune.\nL'hyménophore présente des tubes blancs puis ochracés. Les pores sont blancs puis jaunâtres, bleuissant très intensément au toucher. La sporée est jaune pâle.\nSon stipe mesure 4 à 10 cm x 1,5 à 3 cm, il est concolore au chapeau jusqu'à une sorte de zone annulaire. Il est typiquement creux et percé de \"cavernes\".\nLa chair est blanche et cassante, bleuissant généralement très intensément à la coupe. Sa saveur est douce et son odeur est faible. Ce champignon se reconnaît immédiatement à sa teinte terne contrastant avec le fort bleuissement qui se produit lorsque l'on touche n'importe laquelle de ses parties. Ce phénomène est particulièrement intense sur la face poroïde, qui est naturellement maculée de bleu par contact avec des feuilles mortes, des petites branches ou des insectes. De même la chair blanchâtre tourne immédiatement à l'indigo une fois exposée à l'air. Néanmoins, l'intensité de ce bleuissement peut être atténué, parfois presque absent, si le spécimen est trop vieux et/ou si l'environnement est trop sec.\nSes spores mesurent 7,5 à 10 μm x 4 à 6 μm, elles sont ovoïdes ou elliptiques.",
+   "habitat": "C'est une espèce ectomycorhizienne qui n'a pas d'hôte spécifique. Elle apparait sous les conifères et sous les feuillus, souvent dans les hêtraies ou les forêts mêlées de bouleaux et de peupliers. Elle n'aime pas les sols calcaires et pousse de préférence dans les endroits bien drainés et sablonneux, comme les bords de sentiers. Le champignon est plutôt occasionnel, voire rare. Il fructifie entre août et septembre en Amérique du Nord, de septembre à novembre en Europe.",
+   "edibility": "Pour de nombreux auteurs, le Bolet indigotier est un champignon comestible, jugé bon à excellent. Certains recommandent cependant de le rejeter, car il aurait occasionné des intoxications sans gravité en raison de son caractère laxatif. Cependant, ces quelques incidents isolés peuvent se prêter au problème récurrent quant à la comestibilité des Gyroporus ; la difficulté à distinguer les symptômes d'altération et de pourrissement des spécimens ramassés, gardant une belle apparence même à des stades de décomposition avancés. Cela favorise la récolte de spécimens impropres à la consommation faute de pouvoir correctement évaluer leur réel état de conservation. Il vaut mieux donc porter une attention particulière à l'évaluation de l'état de conservation des spécimens de Bolets indigotiers prélevés, tout en respectant un temps de cuisson prolongé avant consommation. Il est donc à considérer comme comestible sous conditions .\nLa chair résiste bien à la cuisson, devient jaunâtre, et les taches bleues disparaissent presque complètement. Elle prend une saveur à la fois douce et salée, et un parfum qui rappelle celui des Cèpes. Le champignon serait excellent sauté en accompagnement des viandes rouges grillées.",
+   "lookalikes": "Le Bolet indigotier peut se confondre avec surtout d'autres espèces bleuissantes rares du genre Gyroporus du complexe d'espèces de G. cyanescens, possédant la même comestibilité (mais un interêt alimentaire devant être considéré comme nul en tant qu'espèce par leur rareté et difficulté d'identification) et généralement les mêmes teintes, on pourra le confondre avec :\n• Le Bolet faux-indigotier (Gyroporus pseudocyanescens), qui est morphologiquement identique à G. cyanescens. Il pousse sur sol acide sous différentes espèces de chênes (Quercus), de préfèrence Quercus robur et Quercus pyrenaica.\n• Le Bolet couleur de lait (Gyroporus lacteus), ressemblant à G. cyanescens mais beaucoup plus pâle et clair, blanc de lait, avec un chapeau crème à brun ochracé qui se fragmente en squames irrégulières. Son pied entièrement blanc ne montre pas de zone annulaire. Il pousse dans les bois méditerranéens sous Pinus pinea et Quercus ilex.\n• Le Bolet faux-couleur de lait (Gyroporus pseudolacteus), ressemblant à G. lacteus mais qui est décrit comme plus élancé, à la longueur du pied supérieure au diamètre du chapeau, cependant ce critère ne semble pas fiable. Son chapeau n'est pas squameux et il semble inféodé aux pins (Pinus pinaster) sur sol sableux.\n• Le Bolet radicant (Caloboletus radicans) également bleuissant et aux teintes pâles. Cependant, ses pores sont clairement jaunes et son pied est orné d'un réseau, bien que parfois discret. Amer, non comestible, potentiellement émétique."
+  },
+  "en": {
+   "intro": "Gyroporus cyanescens, commonly known as the bluing bolete or the cornflower bolete, is a species of bolete fungus in the family Gyroporaceae. First described from France in 1788, the species is found in Eurasia, Australia, and eastern North America, where it grows on the ground in coniferous and mixed forests.\nThe yellowish to buff cap surface is fibrous and roughened, and reaches up to 12 cm (4.7 in) in diameter. The thick stem, roughly the same color as the cap or lighter, is hollowed out into chambers. All parts of the mushroom turn an intense blue color within a few moments of bruising or cutting. The mushroom is edible, despite its hard stem. A less common variety occurs where the color change is to deep violet rather than blue. The bluing reaction results from the enzymatic oxidation of a chemical called gyrocyanin.",
+   "description": "The cap of G. cyanescens is initially convex, but flattens out in maturity, sometimes becoming shallowly depressed; it reaches a diameter of 4–12 cm (1+1⁄2–4+3⁄4 in). The cap is dry, and ranges in color from buff to yellowish to pale olive, occasionally with darker streaks of color. Its surface is uneven, sometimes with wrinkles and pits. The cap margin is initially curved inward, and sometimes splits in maturity. The flesh is whitish to pale yellow, and has a brittle texture. On the underside of the cap, the pore surface is white to yellowish, sometimes with olive or tan tinges. There are roughly two circular pores per millimeter, and the tubes that comprise the pores are 5–10 mm (1⁄4–3⁄8 in) deep, but depressed around the top of the stem. Injury to the pores will cause them to stain first greenish yellow, then greenish blue or blue.\nThe stem is 4–12 cm (1+1⁄2–4+3⁄4 in) long by 1–2.5 cm (1⁄2–1 in) thick, and is either roughly equal in width throughout its length, or has a basal or middle swelling. The stem tissue is hard and brittle; it is initially stuffed with a soft pith that develops cavities, or becomes entirely hollow in maturity. Roughly the same color as the cap or lighter, the stem surface is dry and lacks reticulations. It is initially covered in coarse hairs that tend to disappear in maturity to leave a relatively smooth surface. All parts of the fruit body stain blue when cut or injured. The varietyG. cyanescens var. violaceotinctus is nearly identical in appearance, but stains dark lilac to indigo when bruised. The odor and taste of the fruit bodies is indistinct.\nThe color of the spore print is pale yellow. The spores are ellipsoid, smooth, hyaline (translucent), and have dimensions of 8–10 by 5–6 μm. The basidia (spore-bearing cells) are club shaped, two- to four-spored, and measure 24–30 by 8–10 μm. Pleurocystidia (cystidia on the inner walls of the tubes) are light yellow brown in color, club shaped, infrequent, and measure 25–38 by 5.5-7.2 μm; the cheilocystidia (found on the tube edge) are colorless, numerous, and measure 32–47 by 7–10 μm. Clamp connections are present in the hyphae.\nThe identity of the chemical causing bluing upon tissue injury was reported in 1973. The molecule, gyrocyanin, is a highly oxidized bis-aryl-substituted hydroxy-cyclopentenone that develops a blue color when oxidized. In contrast, the bluing of other boletes has been attributed to the oxidation of variegatic or xerocomic acid. Gyrocyanin is biosynthesized from intermediates supplied by the shikimate pathway, a metabolic route used by fungi for the synthesis of aromatic amino acids.",
+   "habitat": "Gyroporus cyanescens is an ectomycorrhizal species that has a broad host range. Fruit bodies of G. cyanescens grow singly or scattered on the ground in deciduous and mixed forests. Often found in association with birch and poplar, the fungus tends to prefer sandy soil, and also frequents road banks and woodland edges. Fruiting occurs in summer and early autumn. Fruit bodies can be parasitized by the mold Sepedonium ampullosporum. Infection results in necrosis of the mushroom tissue, and a yellow color caused by the formation of large amounts of pigmented aleurioconidia (single-celled conidia produced by extrusion from the conidiophores).\nGyroporus cyanescens is found in Europe, Asia, Australia, and North America (July–September). In China, it is known from Guangdong and Yunnan. The fungus appears in eucalypt woodland in Australia. In North America, it is widespread east of the Rocky Mountains. The geographical distribution ranges from eastern Canada to Florida, and west to Minnesota, although it has been occasionally reported from the Pacific Northwest, and one collection has been made in the Sky Islands of southern Arizona.G. cyanescens var. violaceotinctus has been reported from Japan.",
+   "lookalikes": "Although there are a few lookalike species with similar overall appearance, in the field, Gyroporus cyanescens is typically readily recognized by its characteristic straw-yellow color and nearly instantaneous dark blue bruising. G. phaeocyanescens is smaller, with a dull brownish-yellow cap. Although its flesh has a bluing reaction to injury, its yellow pore surface does not. It has larger spores, measuring 9–15 by 5–7 μm. G. umbrinosquamosus, found along the Gulf Coast of the United States, is similar in appearance, but lacks the bluing reaction. Newly described from China in 2003, G. brunneofloccosus closely resembles G. cyanescens, and was frequently confused with that species. It has a smaller fruit body, with a brownish cap up to 8 cm (3 in) in diameter. Its staining reaction involves a change from light turquoise to dark turquoise or dark blue. Its spores are 5–8.5 by 4–5.3 μm.Suillus tomentosus has brownish pores that undergo a slower blue staining reaction. If the fruit bodies are not uprooted and only the top of the cap is examined, G. cyanescens can be confused with young Russula fellea mushrooms.\nCaloboletus marshii stains light blue but not at the base of the stem."
+  }
+ },
+ "photo": {
+  "file": "photos/gyroporus-cyanescens.webp",
+  "author": "Andreas Kunze",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2007-08-15_Gyroporus_cyanescens.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1462231",
+  "gbifTaxonKey": 2524265,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Gyroporus cyanescens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=230180591"
+  },
+  "englishWikipedia": {
+   "title": "Gyroporus cyanescens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382386720"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

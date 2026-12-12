@@ -1,0 +1,139 @@
+{
+ "id": "pleurotus-eryngii",
+ "scientificName": "Pleurotus eryngii",
+ "scientificNameAuthorship": "(DC.) Quél.",
+ "family": "Pleurotaceae",
+ "name": {
+  "fr": "Pleurote du panicaut",
+  "en": "King Oyster"
+ },
+ "aliases": [
+  "Babissous",
+  "Agaricus aquifolii Fr., 1838",
+  "Agaricus auricula (Dubois) DC., 1815",
+  "Agaricus cardarella Battarra",
+  "Agaricus cardarella Battarra ex Fr., 1821",
+  "Agaricus eryngii DC.",
+  "Agaricus ferulae Lanzi",
+  "Amanita auricula Dubois, 1803",
+  "Clitocybe auricula (Dubois) Gillet",
+  "Clitocybe eryngii (DC.) Fr.",
+  "Omphalia auricula (Dubois) Quél., 1886",
+  "Omphalomyces fuscus Battara",
+  "Pleurotus aquifolii (Fr.) Gillet",
+  "Pleurotus cardarella (Battarra ex Fr.) Quél., 1886",
+  "Pleurotus eryngii f. ferulae (Lanzi) Pilát",
+  "Pleurotus eryngii var. elaeoselini Venturella, Zervakis & La Rocca",
+  "Pleurotus eryngii var. ferulae (Lanzi) Sacc.",
+  "Pleurotus eryngii var. fuscus (Battarra ex Bres.) Maire",
+  "Pleurotus eryngii var. laserpitii Angeli & Scandurra",
+  "Pleurotus eryngii var. thapsiae Venturella, Zervakis & Saitta",
+  "Pleurotus eryngii var. tingitanus Lewinsohn",
+  "Pleurotus ferulae (Lanzi) X.L.Mao, 2000",
+  "Pleurotus fuscus Battarra",
+  "Pleurotus fuscus Battarra ex Bres.",
+  "Pleurotus fuscus var. ferulae (Lanzi) Bres."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   4,
+   5,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 954,
+   "byMonth": [
+    38,
+    18,
+    27,
+    40,
+    59,
+    13,
+    7,
+    8,
+    73,
+    303,
+    272,
+    96
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Pleurotus eryngii, le pleurote de panicaut, ou encore argouane, bérigoule ou girboulot, est une espèce de champignonsbasidiomycètes du genre Pleurotus de la famille des Pleurotacées. Comme Pleurotus ostreatus, il peut être cultivé.",
+   "description": "Hyménophore : chapeau de 5 à 8 cm, cornucopié, convexe puis aplani à déprimé, cette espèce est très polymorphe pouvant prendre l'aspect d'une langue, commun chez les pleurotes, ou au contraire celui d'un tricholome.\nCuticule : lisse, tomenteuse, au début parfois écailleuse, mais vite glabre ; gris brunâtre, brun pâle, brun roux ou brun bistre, mais il peut devenir plus clair en vieillissant.\nMarge : enroulée.\nLames : blanches, peu serrées, inégales;\nSporée : blanche.\nStipe : pied de 4 à 6 cm, épais, souvent (mais pas toujours) excentré.\nChair : épaisse, ferme, blanche.\nOdeur et saveur : odeur faible, saveur douce.",
+   "habitat": "Plutôt méridional, ce pleurote pousse en terrain dégagé sur les racines des panicauts, faux chardons du genre Eryngium, notamment sur le panicaut champêtre et le panicaut maritime. Ce champignon n'est cependant pas réellement mycorhizien étant donné qu'il est cultivé en tant que saprophyte sur de la matière organique.",
+   "edibility": "Le pleurote du panicaut, est un excellent comestible. Sa culture a été entreprise, à une moindre échelle que Pleurotus ostreatus."
+  },
+  "en": {
+   "intro": "Pleurotus eryngii (also known as king trumpet mushroom, French horn mushroom, eryngi, king oyster mushroom, king brown mushroom, boletus of the steppes,trumpet royale, aliʻi oyster) is an Old World species of fungus.",
+   "description": "The tannish cap is 4–15 centimetres (1+1⁄2–6 in) wide, smooth and slightly velvety. It is convex then flattens, with a thin margin that is initially inrolled then spreads out. The whitish gills are decurrent, dense and anastomosed. The whitish stem is 3–10 cm (1+1⁄4–4 in) tall and 1–3 cm wide.",
+   "habitat": "Its natural range extends from the Atlantic Ocean through the Mediterranean Basin (including North Africa) and Central Europe into Western Asia and India.\nUnlike other species of Pleurotus, which are primarily wood-decay fungi, the P. eryngii complex are also weak parasites on the roots of herbaceous plants in the carrot family, although they may also be cultured on organic wastes."
+  }
+ },
+ "photo": {
+  "file": "photos/pleurotus-eryngii.webp",
+  "author": "Gerhard Koller (Gerhard) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pleurotus_eryngii_(DC.)_Gillet_208868_2011-11-11.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q901105",
+  "gbifTaxonKey": 9075265,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Pleurotus eryngii",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240232681"
+  },
+  "englishWikipedia": {
+   "title": "Pleurotus eryngii",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372973021"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

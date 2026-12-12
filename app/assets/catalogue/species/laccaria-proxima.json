@@ -1,0 +1,104 @@
+{
+ "id": "laccaria-proxima",
+ "scientificName": "Laccaria proxima",
+ "scientificNameAuthorship": "(Boud.) Pat.",
+ "family": "Hydnangiaceae",
+ "name": {
+  "fr": "Laccaire de Moeller",
+  "en": "Scurfy Deceiver"
+ },
+ "aliases": [
+  "Laccaire proche",
+  "Clitocybe laccata var. proxima (Boud.) Bres.",
+  "Clitocybe proxima Boud.",
+  "Laccaria laccata var. proxima (Boud.) Bres.",
+  "Laccaria laccata var. proxima (Boud.) Maire",
+  "Laccaria procera G.M.Taylor & P.K.Buchanan"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 10174,
+   "byMonth": [
+    51,
+    9,
+    12,
+    92,
+    37,
+    62,
+    229,
+    1140,
+    2925,
+    3857,
+    1512,
+    248
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Laccaria proxima est une espèce de champignonsbasidiomycètes de la famille des hydnangiacées. L'épithète spécifique qui lui a été donnée indique sa proximité avec l'espèce type du genre qu'est le très commun laccaire laqué.",
+   "description": "Laccaria proxima est un champignon pourvu d'un chapeau (2 à 7 cm de diamètre) rouge brique devenant beige clair en vieillissant. Il ressemble à un petit bouton dans son jeune âge, s'étale et se déprime ensuite en son centre. Il a des lames décurrentes de couleur rose pâle. Son pied (2–9 cm x 0,2-0,4 cm) est mince et fibrilleux.",
+   "habitat": "Il pousse en automne dans les bois de résineux, mais aussi sur les sols acides et les prairies humides (sphaignes)."
+  },
+  "en": {
+   "intro": "Laccaria proxima is a species of edible mushroom in the genus Laccaria from the conifer forest of California, as well as eastern and northern North America."
+  }
+ },
+ "photo": {
+  "file": "photos/laccaria-proxima.webp",
+  "author": "Gouwenaar",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20221009_schubbige_fopzwam1_Drouwenerzand.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3027934",
+  "gbifTaxonKey": 2530966,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Laccaria proxima",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=216355439"
+  },
+  "englishWikipedia": {
+   "title": "Laccaria proxima",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1219643625"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

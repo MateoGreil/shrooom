@@ -1,0 +1,129 @@
+{
+ "id": "macrolepiota-excoriata",
+ "scientificName": "Macrolepiota excoriata",
+ "scientificNameAuthorship": "(Schaeff.) Wasser",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote excoriée",
+  "en": "Frayed Parasol"
+ },
+ "aliases": [
+  "Agaricus excoriatus Schaeff.",
+  "Agaricus excoriatus subsp. vidoanus Sacc.",
+  "Agaricus excoriatus var. squamulosus Lasch",
+  "Agaricus procerus var. excoriatus (Schaeff.) Pers.",
+  "Agaricus vulneratus Batsch",
+  "Lepiota excoriata (Schaeff.) P.Kumm.",
+  "Lepiota excoriata Dufour",
+  "Lepiota excoriata Maire",
+  "Lepiota excoriata f. exannulata Killerm.",
+  "Lepiota excoriata var. brigantiaca L.Rémy",
+  "Lepiota excoriata var. flavescens Rick",
+  "Lepiota excoriata var. lucandii Quél.",
+  "Lepiota excoriata var. lucandii Quél. ex Gillot & Lucand",
+  "Lepiota excoriata var. squarrosa Maire",
+  "Lepiota heimii (Locq. ex Bon) Contu",
+  "Lepiota heimii Locq.",
+  "Lepiota lucandii Quél.",
+  "Lepiota procera subsp. excoriata (Schaeff.) Gray",
+  "Lepiota procera var. excoriata (Schaeff.) Gray",
+  "Lepiotophyllum excoriatum (Schaeff.) Locq., 1942",
+  "Leucoagaricus excoriatus (Schaeff.) Singer",
+  "Leucocoprinus excoriatus (Schaeff.) Pat.",
+  "Leucocoprinus heimii Locq.",
+  "Macrolepiota excoriata (Schaeff.) M.M.Moser",
+  "Macrolepiota excoriata f. barlae Babos",
+  "Macrolepiota excoriata var. heimii (Locq. ex Bon) E.Ludw.",
+  "Macrolepiota excoriata var. squarrosa (Maire) Wasser",
+  "Macrolepiota heimii Locq.",
+  "Macrolepiota heimii Locq. ex Bon",
+  "Macrolepiota rubescens f. barlae Babos",
+  "SH1520626.08FU",
+  "SH1520649.08FU",
+  "SH176795.07FU",
+  "SH528496.07FU"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3344,
+   "byMonth": [
+    29,
+    5,
+    6,
+    76,
+    11,
+    34,
+    77,
+    265,
+    722,
+    1429,
+    593,
+    97
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Macrolepiota excoriata, la lépiote excoriée, coulemelle excorié ou nez de chat est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae. La variété est un bon comestible, à condition de rejeter le pied."
+  },
+  "en": {
+   "intro": "Macrolepiota excoriata is a mushroom in the family Agaricaceae.",
+   "description": "The height is 5 to 15 cm (2.0 to 5.9 in). The color of the mushroom is white to cream. The cap is convex to shield shaped, is arched over with a raised center, 6 to 10 cm (2.4 to 3.9 in) in diameter, has a brownish center, and has ochre yellow to pale brown scales. The gills are white to cream. The stipe is smooth, cylindrical, has a bulbous base, and has a ring. The spores are smooth, hyaline, and ellipsoid. The spore print is white, cream, or yellowish. The ring is whitish to white. The flesh is white, fibrous, and does not change color. The mushroom is saprophytic. It is listed as a vulnerable species. The threat to this species is over-growing of ungrazed and unmowed meadows. The species is similar to Macrolepiota procera, although the latter is bigger.",
+   "habitat": "The mushroom can be found in North America and Europe and can be found on the ground, in fields, in lawns, or on roadsides. The species is common in Guernsey, even though most books say that it is rare in Guernsey.",
+   "edibility": "The flesh is white, tender, and has a pleasant taste, best when it is consumed while it is young. The flesh tastes like hazelnut. The odor of the species is weak. The mushroom is similar to numerous toxic species so harvesting them is problematic. It has been advised by the website Memento des champignons (Memento of Fungus) to not collect specimens by roadsides. The collection period for the mushroom is from mid-summer to late autumn."
+  }
+ },
+ "photo": {
+  "file": "photos/macrolepiota-excoriata.webp",
+  "author": "Albin Schmalfuß",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Ackerschirmpilz-1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2567074",
+  "gbifTaxonKey": 2536733,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Macrolepiota excoriata",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238935382"
+  },
+  "englishWikipedia": {
+   "title": "Macrolepiota excoriata",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1302444921"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

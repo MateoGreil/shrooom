@@ -1,0 +1,102 @@
+{
+ "id": "morchella-tomentosa",
+ "scientificName": "Morchella tomentosa",
+ "scientificNameAuthorship": "M.Kuo",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Morille tomenteuse",
+  "en": "Gray Morel"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal",
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8
+  ],
+  "region": "World",
+  "observations": {
+   "total": 179,
+   "byMonth": [
+    0,
+    0,
+    0,
+    1,
+    33,
+    78,
+    42,
+    19,
+    2,
+    4,
+    0,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella tomentosa est une espèce de champignons comestibles, du genre Morchella de la famille des Morchellaceae dans l'ordre des Pezizales (Fungi).",
+   "description": "Chapeau de 3 à 11 cm de hauteur et 2 à 5 cm de large ; ovoïde ou presque conique ; pied parfois enflé à la base. À l'état jeune, le chapeau et le pied sont densément recouverts de poils fins ; les spécimens plus âgés peuvent devenir gris, brunâtres, jaunâtres, ou même blanchâtres, surtout s'ils sont exposés directement au soleil.",
+   "habitat": "Ce champignon pousse sur les brûlis des forêts de conifères, principalement au printemps après un incendie ; apparaissant généralement en haute altitude, le printemps (qui représente l'altitude) ; du Colorado au nord de la Californie et en Alaska.",
+   "edibility": "Excellent comestible",
+   "lookalikes": "Des spécimens plus âgés peuvent ressembler à plusieurs autres morilles du groupe elata."
+  },
+  "en": {
+   "intro": "Morchella tomentosa, commonly called the gray, fuzzy foot, or black foot morel, is a species of fungus in the family Morchellaceae.M. tomentosa is a fire-associated species described from western North America, formally described as new to science in 2008.\nMorchella tomentosa is identified by its post-fire occurrence, fine hairs on the surface of young fruit bodies, and a thick, \"double-walled\" stem. It also has unique sclerotia-like underground parts. Color can range from black and \"sooty\" to gray, brown, yellow, or white, although color tends to progress from darker to lighter with age of the fruiting body. Three other wildfire-adapted morels were described from western North America in 2012: M. capitata, M. septimelata, and M. sextelata. None of these three new species share the hairy surface texture of M. tomentosa."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-tomentosa.webp",
+  "author": "Ryane Snow (snowman) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_tomentosa_40375.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3323823",
+  "gbifTaxonKey": 3495605,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella tomentosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=177849669"
+  },
+  "englishWikipedia": {
+   "title": "Morchella tomentosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1292698356"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

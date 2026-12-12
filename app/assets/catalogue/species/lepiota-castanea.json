@@ -1,0 +1,110 @@
+{
+ "id": "lepiota-castanea",
+ "scientificName": "Lepiota castanea",
+ "scientificNameAuthorship": "Quél.",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote châtain",
+  "en": "Chestnut Dapperling"
+ },
+ "aliases": [
+  "Lepiota castanea var. vinosobrunnea J.Aug.Schmitt",
+  "Lepiota ignicolor Bres.",
+  "Lepiota ignipes Locq.",
+  "Lepiota ignipes Locq. ex Bon",
+  "Lepiota rufidula Bres."
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4230,
+   "byMonth": [
+    25,
+    2,
+    3,
+    7,
+    1,
+    6,
+    27,
+    282,
+    1184,
+    1920,
+    657,
+    116
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lepiota castanea, la lépiote châtain, est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae.\nMoyennement toxique, il est préférable de ne pas la consommer."
+  },
+  "en": {
+   "intro": "Lepiota castanea, commonly known as the chestnut dapperling or petite parasol, is an uncommon, gilled mushroom of the genus Lepiota in the order Agaricales. It was described by French mycologist Lucien Quélet in 1881.\nIt is known to contain amatoxins and is potentially deadly poisonous.",
+   "description": "The cap is broadly bell-shaped to flat, white with dark red-brown scales; it is up to 3 cm in diameter. The gills are whitish and the stem is typically chestnut brown and up to 8 cm long, with an indistinct ring.\nThe flesh is whitish, with a mild taste. The spore print is white.",
+   "habitat": "It can be found in coniferous and deciduous woodlands, mostly singly or in small groups.",
+   "edibility": "Like several other species of the genus Lepiota, it contains potentially fatal amatoxins which affect the liver."
+  }
+ },
+ "photo": {
+  "file": "photos/lepiota-castanea.webp",
+  "author": "Ryane Snow (snowman) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_70848.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2640668",
+  "gbifTaxonKey": 2535310,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lepiota castanea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=156321746"
+  },
+  "englishWikipedia": {
+   "title": "Lepiota castanea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1293034935"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "id": "hericium-novae-zealandiae",
+ "scientificName": "Hericium novae-zealandiae",
+ "scientificNameAuthorship": "(Colenso) Chr.A.Sm. & J.A.Cooper",
+ "family": "Hericiaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Hydnum novae-zealandiae Colenso"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 881,
+   "byMonth": [
+    44,
+    50,
+    83,
+    186,
+    192,
+    167,
+    77,
+    23,
+    4,
+    3,
+    9,
+    43
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Hericium novae-zealandiae est une espècesaprotrophe comestible de champignons du genreHericium, dans la famille des Hericiaceae. Elle est décrite pour la première fois sous le nom Hydnum novae-zealandiae."
+  },
+  "en": {
+   "intro": "Hericium novae-zealandiae is a species of fungus in the Hericiaceae family. Formerly classified as Hericium coralloides which shares an almost identical morphology. Being saprotrophic, H. novae-zealandiae can be observed growing from dead, decaying wood. Also known as pekepekekiore, it is endemic to New Zealand and was consumed by indigenous Māori.",
+   "description": "Hericium novae-zealandiae has a relatively large (10 cm + diameter), white fruiting body, initially described (as Hydnum nova zealandia) as looking somewhat like a cauliflower nearing flowering. Lacking a pileus or defined stipe, basidiomata are highly and irregularly branched. Growing from a short, corkish stem, culminating in numerous, densely arranged, fine tips. The hymenium (spore bearing surface) is located on the surface of the fine tips, there is no delineation between the stipe and the hymenium until spore maturity when tips become reddish."
+  }
+ },
+ "photo": {
+  "file": "photos/hericium-novae-zealandiae.webp",
+  "author": "Ray Jackson",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hericium_novae-zealandiae_204071753.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q107739293",
+  "gbifTaxonKey": 10755430,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hericium novae-zealandiae",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241303073"
+  },
+  "englishWikipedia": {
+   "title": "Hericium novae-zealandiae",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384358821"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

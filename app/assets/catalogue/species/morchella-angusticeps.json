@@ -1,0 +1,91 @@
+{
+ "id": "morchella-angusticeps",
+ "scientificName": "Morchella angusticeps",
+ "scientificNameAuthorship": "Peck",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": null,
+  "en": "Black Morel"
+ },
+ "aliases": [
+  "Morchella angusticeps var. ovoideobrunnea C.J.Mu",
+  "Phalloboletus angusticeps (Peck) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   3,
+   4,
+   5,
+   8,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 1068,
+   "byMonth": [
+    0,
+    1,
+    72,
+    447,
+    340,
+    36,
+    42,
+    45,
+    30,
+    49,
+    6,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella angusticeps est une espèce de champignons comestibles, du genre Morchella de la famille des Morchellaceae dans l'ordre des Pezizales.",
+   "description": "Hyménophore :\nAlvéoles :\nStipe :\nOdeur :",
+   "edibility": "Excellent comestible"
+  },
+  "en": {
+   "intro": "Morchella angusticeps is a species of fungus in the family Morchellaceae native to eastern North America. Described by Charles Horton Peck in 1879, the name M. angusticeps was clarified in 2012 prior to which this species may have been referred to as either M. angusticeps or M. elata. M. angusticeps is one of the black morels, and is found in eastern North America, where it occurs in association with various hardwoods in the spring.\nA similar, although smaller, black morel occurs in northeastern North America, M. septentrionalis."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-angusticeps.webp",
+  "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_elata_83497.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3061791",
+  "gbifTaxonKey": 2594624,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella angusticeps",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239154407"
+  },
+  "englishWikipedia": {
+   "title": "Morchella angusticeps",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1292183087"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

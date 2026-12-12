@@ -1,0 +1,110 @@
+{
+ "id": "lactarius-indigo",
+ "scientificName": "Lactarius indigo",
+ "scientificNameAuthorship": "(Schwein.) Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire indigo",
+  "en": "Blue Lactarius"
+ },
+ "aliases": [
+  "Agaricus indigo Schwein.",
+  "Lactarius indigo var. diminutivus Hesler & A.H.Sm.",
+  "Lactifluus indigo (Schwein.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "World",
+  "observations": {
+   "total": 10280,
+   "byMonth": [
+    55,
+    21,
+    33,
+    78,
+    249,
+    761,
+    2143,
+    3126,
+    2077,
+    1281,
+    327,
+    129
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Lactaire indigo, (Lactarius indigo), est une espèce de champignons de la famille des Russulaceae. Cette espèce pousse dans l'est de l'Amérique du Nord, l'Asie de l'Est et l'Amérique centrale. En Europe, elle a jusqu'à présent été trouvée uniquement dans le sud de la France.\nLactarius indigo croît dans les forêts de feuillus et de conifères, où il forme des associations mycorhiziennes avec une large gamme d'arbres.\nLa couleur du sporophore varie du bleu foncé au bleu-gris pâle en fonction de son âge. Le latex qui suinte quand le tissu du champignon est coupé ou brisé — une caractéristique commune à tous les membres du genre Lactarius — est aussi bleu indigo, mais il se transforme lentement en vert lors de l'exposition à l'air.\nC'est un champignon comestible."
+  },
+  "en": {
+   "intro": "Lactarius indigo, commonly known as the indigo milk cap, indigo milky, indigo lactarius, blue lactarius, or blue milk mushroom, is a species of agaric fungus in the family Russulaceae.\nThe fruit body color ranges from dark blue in fresh specimens to pale blue-gray in older ones. The \"milk\", or latex, that oozes when the mushroom tissue is cut or broken (a feature common to all members of the genus Lactarius) is also indigo blue, but slowly turns green upon exposure to air. The cap has a diameter of 4–15 cm (2–6 in), and the stem is 2–8 cm (3⁄4–3+1⁄8 in) tall and 1–2.5 cm (3⁄8–1 in) thick.\nIt is a widely distributed species, growing in the Americas and Eurasia. L. indigo grows on the ground in both deciduous and coniferous forests, where it forms mycorrhizal associations with a broad range of trees. It is an edible mushroom and is sold in rural markets in Mexico, Guatemala, and China.",
+   "description": "Like many other mushrooms, L. indigo develops from a nodule that forms within the underground mycelium, a mass of threadlike fungal cells called hyphae that make up the bulk of the organism. Under appropriate environmental conditions of temperature, humidity, and nutrient availability, the visible reproductive structures (fruit bodies) are formed. The cap of the fruit body, measuring between 4–15 cm (1+1⁄2–6 in) in diameter, is initially convex and later develops a central depression; in age it becomes even more deeply depressed, becoming somewhat funnel-shaped as the edge of the cap lifts upward. The margin of the cap is rolled inwards when young, but unrolls and elevates as it matures. The cap surface is indigo blue when fresh, but fades to a paler grayish- or silvery-blue, sometimes with greenish splotches. It is often zonate: marked with concentric lines that form alternating pale and darker zones, and the cap may have dark blue spots, especially towards the edge. Young caps are sticky to the touch.\nThe flesh is pallid to bluish in color, slowly turning greenish after being exposed to air; its taste is mild to slightly acrid. The flesh of the entire mushroom is brittle, and the stem, if bent sufficiently, will snap open cleanly. The latex exuded from injured tissue is indigo blue, and stains the wounded tissue greenish; like the flesh, the latex has a mild taste.Lactarius indigo is noted for not producing as much latex as other Lactarius species, and older specimens in particular may be too dried out to produce any latex.\nThe gills of the mushroom range from adnate (squarely attached to the stem) to slightly decurrent (running down the length of the stem), and crowded close together. Their color is an indigo blue, becoming paler with age or staining green with damage. The stem is 2–8 cm (3⁄4–3+1⁄8 in) tall by 1–2.5 cm (3⁄8–1 in) thick, and the same diameter throughout or sometimes narrowed at base. Its color is indigo blue to silvery- or grayish blue. The interior of the stem is solid and firm initially, but develops a hollow with age. Like the cap, it is initially sticky or slimy to the touch when young, but soon dries out. Its attachment to the cap is usually in a central position, although it may also be off-center. Fruit bodies of L. indigo have no distinguishable odor.\nL. indigo var. diminutivus (the \"smaller indigo milk cap\") is a smaller variant of the mushroom, with a cap diameter between 3–7 cm (1+1⁄8–2+3⁄4 in), and a stem 1.5–4 cm (5⁄8–1+5⁄8 in) long and 0.3–1 cm (1⁄8–3⁄8 in) thick. It is often seen in Virginia. Hesler and Smith, who first described the variant based on specimens found in Brazoria County, Texas, described its typical habitat as \"along [the] sides of a muddy ditch under grasses and weeds, [with] loblolly pine nearby\".\nWhen viewed in mass, as in a spore print, the spores appear cream to yellow colored. Viewed with a light microscope, the spores are translucent (hyaline), elliptical to nearly spherical in shape, with amyloid warts, and have dimensions of 7–9 by 5.5–7.5 μm.Scanning electron microscopy reveals reticulations on the spore surface. The hymenium is the spore-producing tissue layer of the fruit body, and consists of hyphae that extend into the gills and terminate as end cells. Various cell types can be observed in the hymenium, and the cells have microscopic characteristics that may be used to help identify or distinguish species in cases where the macroscopic characters may be ambiguous. The spore-bearing cells, the basidia, are four-spored and measure 37–45 μm long by 8–10 μm wide at the thickest point.Cystidia are terminal cells of hyphae in the hymenium which do not produce spores, and function in aiding spore dispersal, and maintaining favorable humidity around developing spores. The pleurocystidia are cystidia that are found on the face of a gill; they are 40–56 by 6.4–8 μm, roughly spindle-shaped, and have a constricted apex. The cheilocystidia—located on the edge of a gill—are abundant, and are 40.0–45.6 by 5.6–7.2 μm.\nChemical analysis of Mexican specimens has shown L. indigo to contain moisture at 951 mg/g of mushroom, fat at 4.3 mg/g, protein at 13.4 mg/g, and dietary fiber at 18.7 mg/g, much higher in comparison to the common button mushroom, which contains 6.6 mg/g. Compared to three other wild edible mushroom species also tested in the study (Amanita rubescens, Boletus frostii, and Ramaria flava), L. indigo contained the highest saturated fatty acids content, including stearic acid with 32.1 mg/g—slightly over half of the total free fatty acid content.\nThe blue color of L. indigo is due to (7-isopropenyl-4-methylazulen-1-yl)methyl stearate, an organicderivative of azulene, which is biosynthesised from a sesquiterpene very similar to matricin, the precursor for chamazulene. It is unique to this species, but similar to a compound found in L. deliciosus.",
+   "habitat": "Lactarius indigo is distributed throughout southern and eastern North America but is most common along the Gulf Coast, Mexico, and Guatemala. Its frequency of appearance in the Appalachian Mountains of the United States has been described as \"occasional to locally common\". Mycologist David Arora notes that in the U.S., the species is found with ponderosa pine in Arizona, but is absent in California's ponderosa pine forests. It is also found in Mexico, Guatemala,Costa Rica (in forests dominated by oak), and as far south as the Humboldt oak cloud forests of Colombia. In Europe, it has so far only been found in southern France. It has also been collected from China and India.\nA study on the seasonal appearance of fruiting bodies in the subtropical forests of Xalapa, Mexico, found that maximal production of L. indigo coincided with the rainy season between June and September. It is a mycorrhizal fungus, and as such, establishes a mutualistic relationship with the roots of certain trees (\"hosts\"), in which the fungi exchange minerals and amino acids extracted from the soil for fixed carbon from the host. The subterranean hyphae of the fungus grow a sheath of tissue around the rootlets of a broad range of tree species, forming so-called ectomycorrhizae—an intimate association that is especially beneficial to the host, as the fungus produces enzymes that mineralize organic compounds and facilitate the transfer of nutrients to the tree.\nReflecting their close relationships with trees, the fruit bodies of L. indigo are typically found growing on the ground, scattered or in groups, in both deciduous and coniferous forests. They are also commonly found in floodplain areas that have been recently submerged. In Mexico, associations have been noted with Mexican alder, American Hornbeam, American Hophornbeam, and Liquidambar macrophylla, while in Guatemala the mushroom associates with smooth-bark Mexican pine and other pine and oak species. In Costa Rica, the species forms associations with several native oaks of the genus Quercus. Under controlled laboratory conditions, L. indigo was shown to be able to form ectomycorrhizal associations with the neotropical pine species Mexican white pine, Hartweg's pine, Mexican yellow pine, smooth-bark Mexican pine, and the Eurasian pines Aleppo pine, European black pine, maritime pine, and Scots pine.",
+   "lookalikes": "The characteristic blue color of the fruiting body and the latex make this species easily recognizable. Other Lactarius species with some blue color include the \"silver-blue milky\" (L. paradoxus), found in eastern North America, which has a grayish-blue cap when young, but it has reddish-brown to purple-brown latex and gills. L. chelidonium has a yellowish to dingy yellow-brown to bluish-gray cap and yellowish to brown latex. L. quieticolor has blue-colored flesh in the cap and orange to red-orange flesh in the base of the stem. Although the blue discoloration of L. indigo is thought to be rare in the genus Lactarius, in 2007 five new species were reported from Peninsular Malaysia with bluing latex or flesh, including L. cyanescens, L. lazulinus, L. mirabilis, and two species still unnamed."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-indigo.webp",
+  "author": "Dan Molter",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_indigo_48568_edit.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1165733",
+  "gbifTaxonKey": 7240044,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius indigo",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=206805915"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius indigo",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388066300"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

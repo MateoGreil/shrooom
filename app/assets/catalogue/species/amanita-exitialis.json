@@ -1,0 +1,79 @@
+{
+ "id": "amanita-exitialis",
+ "scientificName": "Amanita exitialis",
+ "scientificNameAuthorship": "Zhu L.Yang & T.H.Li",
+ "family": "Amanitaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Amanita exitialis est une espèce de champignonsBasidiomycètes de la famille des Amanitaceae. Cette espèce asiatique est mortelle.",
+   "description": "Le carpophore, c'est-à-dire la fructification de ce champignon est blanche, de taille petite ou moyenne, avec des chapeaux pouvant mesurer jusqu'à 7 cm de diamètre, un anneau peu friable et une volve solide. Contrairement à beaucoup de Basidiomycètes qui possèdent quatre basides, ce champignon n'en possède que deux.\nLes analyses moléculaires montrent que cette espèce est phylogénétiquement proche de trois autres amanites blanches, Amanita subjunquillea, Amanita virosa et Amanita bisporigera.",
+   "habitat": "Amanita exitialis se rencontre de la Chine à l'Inde où elle a été parfois identifiée par erreur comme Amanita verna.",
+   "edibility": "Amabita exitialis est très toxique. Huit personnes ont été mortellement empoisonnées en Chine après avoir consommé son carpophore en 2000, et entre cette date et 2010, vingt autres l'ont également été."
+  },
+  "en": {
+   "intro": "Amanita exitialis, also known as the Guangzhou destroying angel, is a mushroom of the large genus Amanita. It is distributed in eastern Asia, and probably also in India where it has been misidentified as A. verna. Deadly poisonous, it is a member of section Phalloideae and related to the death cap A. phalloides. The fruit bodies (mushrooms) are white, small to medium-sized with caps up to 7 cm (2.8 in) in diameter, a somewhat friablering and a firm volva. Unlike most agaric mushrooms which typically have four-spored basidia (spore-bearing cells), the basidia of A. exitialis are almost entirely two-spored. Eight people were fatally poisoned in China after consuming the mushroom in 2000, and another 20 have been fatally poisoned since that incident. Molecular analysis shows that the species has a close phylogenetic relationship with three other toxic white Amanitas: A. subjunquillea var. alba, A. virosa and A. bisporigera.",
+   "description": "The cap is 4–7 centimetres (1+1⁄2–3 inches) in diameter, initially egg-shaped, then convex but flattening with age, and sometimes slightly depressed at the center. The cap surface is smooth, white, but cream-colored in the center. The margin (cap edge) is non-striate, non-appendiculate (without any partial veil remnants hanging along the cap margin); the flesh white. The gills are free from attachment to the stem, white to whitish, crowded closely together, and up to 5 mm in height. The lamellulae are long and tapering, plentiful, and arranged in 2–3 tiers. The stem is 7–9 cm (3–3+1⁄2 in) by 0.5–1 cm (0–1⁄2 in), roughly cylindrical or slightly tapering upward, with apex slightly expanded. The surface is white to whitish, smooth, or sometimes with fibrous small scales. The bulb at the base of the stem is roughly spherical and 1–2 cm (1⁄2–3⁄4 in) wide. The volva is limbate (has a distinct edge), thin, membranous, with free limb up to 7 millimetres (1⁄4 in) in height, and both surfaces are white. The ring is near the top of the stem, thin, membranous, white, persistent or may be torn from the stem during expansion of the cap. All tissues of the fruit body will turn yellow if a drop of dilute potassium hydroxide is applied.\nThe spores are spherical or nearly so, rarely broadly ellipsoid, and measure 9.5–12 by 9–11.5 μm. They are hyaline (translucent) and colorless, amyloid (absorbing iodine when stained with Melzer's reagent), thin-walled, smooth, and have a small apiculus. The spore-bearing cells, the basidia, are 27–55 by 10–15 μm, club-shaped, and two-spored (rarely one-spored) unlike most agaric mushrooms which typically have four-spored basidia. The basidia of A. exitialis have sterigmata (slender projections that attach the spores) that are 5–7 μm long.\nThe fruit bodies of A. exitialis contain a unique purinenucleoside that is coupled with an amino acidderivative named N-(1-methoxycarbonylethyl)guanosine. The discovery and identification of this chemical was the first report of a naturally occurring nucleoside in which an amino acid derivative is bonded through its α-amino nitrogen (the nitrogen bonded to the α-carbon) to a nucleobaseaglycone by a C-N (carbon to nitrogen) bond. The new compound was determined to be toxic in the brine shrimp lethality test, but it did not have cytotoxic activity against a variety of human cancer cell lines. Other compounds isolated from the fungus include β-carboline and russulaceramide (a ceramide formerly found in some Russula mushrooms).",
+   "habitat": "The fruit bodies of A. exitialis grow solitarily or in groups on the ground in coniferous forests. It is known only from the type locality, Guangdong Province. In a 2003 survey of IndianAmanita species, the authors mention several collections identified as A. verna, from various locations in the Indian states Maharashtra, Odisha, and Rajasthan. As Bhatt et al. explain, the material collected by Dhanchiola in Odisha and identified as A. virosa has two-spored basidia, and his description matches that of A. exitialis.\nField observations suggest that the mushroom associates mycorrhizally with the plant Castanopsis fissa, a deciduous tree found only in the southern provinces of China, such as Guangdong, Yunnan and Hunan. Mushroom fruitings are abundant in the warm spring rains of March and April, although they are also seen in May to July.",
+   "edibility": "The content and distribution of the main amatoxins (alpha-amanitin, beta-amanitin) and phallotoxins (phallacidin, phallisin, phalloin, phalloidin) in the three tissues (cap, stipe and volva) of Amanita exitialis have been determined using high-performance liquid chromatography. The cap had the highest content of total toxins, reaching over 8000 μg/g dry weight (μg of toxin per gram of dried tissue), the toxins content in the stem was over 3700 μg/g dry weight, whereas the volva had the lowest content of total toxins, with about 1150 μg/g dry weight. Amatoxins content (alpha-amanitin and beta-amanitins especially alpha-amanitin) in the cap, stem or volva of A. exitialis was higher than that of Phallotoxins (Phallacidin, Phallisin, Phalloidin and Phalloin), but the content of phallotoxins (especially phallacidin) was gradually higher from cap to stem and to volva. A 2011 study reported the presence of additional toxins amaninamide, phallacin, phallisacin and desoxoviridin. A Chinese study concluded that this species had the highest mortality rate of all toxic mushrooms in China. It has been estimated that about 50 grams (1.8 oz) of fresh mushrooms contains sufficient toxin to cause the death of a 50-kilogram (110 lb) adult. In March 2000, nine people consumed the mushroom in Guangzhou, and only one survived. Since 2000, another 20 people have died in the southern provinces of China from consuming the mushroom.\nToxic peptides from Amanita species have been widely used in biological research as chemical agents to inhibit RNA polymerase II, an enzyme essential for protein synthesis. However, these toxic peptides can only be obtained from fruit bodies collected from natural habitats, and are consequently expensive. Some success has been reported in extracting peptide toxins directly from the mycelia of Amanita exitialis grown in liquid culture. Although the toxin concentration in the mycelium is only about 10% of that in fruiting bodies, the authors suggest that is possible to increase the amatoxin production by optimizing the growth conditions.",
+   "lookalikes": "A. exitialis is similar to A. bisporigera, a species originally described by George Francis Atkinson from the United States. In comparison to A. exitialis, A. bisporigera differs by its lower placement of the ring on the stem, smaller spores (typically 8–9.5 by 7–8.5 μm), and different structure of the volva. American specimens of A. bisporigera have more abundant inflated cells than that of A. exitialis. Two other white Asian species, A. oberwinklerana and A. subjunquillea var. alba also resemble A. exitialis, but are four-spored."
+  }
+ },
+ "photo": null,
+ "taxon": {
+  "wikidataId": "Q2841084",
+  "gbifTaxonKey": 5452714,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Amanita exitialis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=207907469"
+  },
+  "englishWikipedia": {
+   "title": "Amanita exitialis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1342126080"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noPhoto"
+  ]
+ }
+}

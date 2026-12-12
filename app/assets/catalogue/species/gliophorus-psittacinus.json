@@ -1,0 +1,136 @@
+{
+ "id": "gliophorus-psittacinus",
+ "scientificName": "Gliophorus psittacinus",
+ "scientificNameAuthorship": "(Schaeff.) Herink",
+ "family": "Hygrophoraceae",
+ "name": {
+  "fr": "Hygrophore perroquet",
+  "en": "Parrot Mushroom"
+ },
+ "aliases": [
+  "Agaricus cameleon Bull.",
+  "Agaricus psittacinus Schaeff.",
+  "Agaricus sciophanus Fr.",
+  "Gliophorus perplexus (A.H.Sm. & Hesler) Kovalenko",
+  "Gliophorus psittacinus var. perplexus (A.H.Sm. & Hesler) Boertm. & N.O.Nilsson",
+  "Gliophorus psittacinus var. sciophanoides (Rea) Boertm. & N.O.Nilsson",
+  "Gliophorus sciophanus (Fr.) Herink",
+  "Gymnopus psittacinus (Schaeff.) Zawadzki",
+  "Hydrocybe psittacina (Schaeff.) Murrill",
+  "Hygrocybe perplexa (A.H.Sm. & Hesler) Arnolds",
+  "Hygrocybe perplexa (A.H.Sm. & Hesler) Boertm.",
+  "Hygrocybe psittacina (Schaeff.) P.Kumm.",
+  "Hygrocybe psittacina (Schaeff.) Wünsche",
+  "Hygrocybe psittacina subsp. psittacina",
+  "Hygrocybe psittacina var. abietina (R.Heim) Bon, Migl. & Cherubini",
+  "Hygrocybe psittacina var. perplexa (A.H.Sm. & Hesler) Boertm.",
+  "Hygrocybe psittacina var. psittacina",
+  "Hygrocybe psittacina var. sciophanoides (Rea) Boertm.",
+  "Hygrocybe sciophana (Fr.) P.Karst.",
+  "Hygrocybe sciophana (Fr.) Wünsche",
+  "Hygrocybe sciophana f. minor (Hongo) Hongo",
+  "Hygrocybe sciophanoides (Rea) P.D.Orton & Watling",
+  "Hygrocybe sciophanoides Rea",
+  "Hygrophorus perplexus A.H.Sm. & Hesler",
+  "Hygrophorus psittacinus (Schaeff.) Fr.",
+  "Hygrophorus psittacinus f. elongata Killerm.",
+  "Hygrophorus psittacinus var. abietinus R.Heim",
+  "Hygrophorus psittacinus var. californicus Hesler & A.H.Sm.",
+  "Hygrophorus sciophanoides Rea",
+  "Hygrophorus sciophanus (Fr.) Fr.",
+  "Hygrophorus sciophanus (Fr.) Quél.",
+  "Hygrophorus sciophanus f. minor Hongo"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 32500,
+   "byMonth": [
+    224,
+    58,
+    42,
+    160,
+    76,
+    122,
+    325,
+    1473,
+    6764,
+    13911,
+    8486,
+    859
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "L'Hygrophore perroquet (Gliophorus psittacinus, syn.Hygrocybe psittacina) est une espèce de champignonsbasidiomycètes de la famille des Hygrophoraceae.",
+   "edibility": "Ce champignon n'est pas comestible et légèrement toxique.",
+   "lookalikes": "Entoloma incanum espèce verte mais à lames blanches (lames vertes pour l'hygrophore perroquet)"
+  },
+  "en": {
+   "intro": "Gliophorus psittacinus, commonly known as the parrot mushroom,parrot toadstool or parrot waxcap, is a colourful mushroom that is a member of the genus Gliophorus. It was formerly known as Hygrocybe psittacina, but a molecular phylogenetics study found it to belong in the genus Gliophorus. It had already been placed in Gliophorus, but it had been considered a synonym of Hygrocybe. It has a cosmopolitan distribution.",
+   "description": "The parrot toadstool is a small mushroom, with a convex to umbonatecap up to 4 centimetres (1.6 in) in diameter, which is green when young and later yellowish or even pinkish tinged. The stipe, measuring 2–8 cm (0.8–3.1 in) in length and 3–5 mm in width, is green to greenish yellow. The broad adnate gills are greenish with yellow edges and spore print white. The green colouring persists at the stem apex even in old specimens. The spores are white, elliptical, smooth and inamyloid. The spore print is white.\nIts odour and taste are mild. There are no known chemical tests.\nIt fruits late summer to autumn (September to November).",
+   "habitat": "Gliophorus psittacinus is widely distributed in grasslands in western Europe, United Kingdom, Iceland, Greenland, North America, Americas, South Africa, Japan, being found in late summer and autumn.\nEarly Australian records of this form have been found to be the similar green toadstools Gliophorus graminicolor or G. viridis on reexamination. Gliophorus psittacinus is known to occur at one site in the Lane Cove River valley near Sydney.",
+   "edibility": "Gliophorus psittacinus is generally considered edible, but not worthwhile due to its small size and sliminess.",
+   "lookalikes": "It can resemble other species of its genus and Bolbitius callistus."
+  }
+ },
+ "photo": {
+  "file": "photos/gliophorus-psittacinus.webp",
+  "author": "Alan Rockefeller",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gliophorus_psittacinus_169570360.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q54366473",
+  "gbifTaxonKey": 3345400,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hygrophore perroquet",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208007815"
+  },
+  "englishWikipedia": {
+   "title": "Gliophorus psittacinus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383336257"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

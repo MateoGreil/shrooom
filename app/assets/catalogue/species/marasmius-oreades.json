@@ -1,0 +1,140 @@
+{
+ "id": "marasmius-oreades",
+ "scientificName": "Marasmius oreades",
+ "scientificNameAuthorship": "(Bolton) Fr.",
+ "family": "Marasmiaceae",
+ "name": {
+  "fr": "Faux mousseron",
+  "en": "Fairy Ring Champignon"
+ },
+ "aliases": [
+  "Marasme des oréades",
+  "Marasmius oreades",
+  "Marasme des Oreades",
+  "Agaricus caryophyllaceus Schaeff.",
+  "Agaricus caryophylleus Schaeff.",
+  "Agaricus coriaceus Lightf.",
+  "Agaricus oreades Bolton",
+  "Agaricus oreades var. albidus Schulzer",
+  "Agaricus pratensis Huds.",
+  "Agaricus pseudomouceron Bull.",
+  "Chamaeceras albidus (Schulzer) Kuntze",
+  "Chamaeceras caryophylleus (Schaeff.) Kuntze",
+  "Collybia oreades (Bolton) P.Kumm.",
+  "Gymnopus pratensis Gray",
+  "Marasmius caryophyllaceus (Schaeff.) J.Schröt.",
+  "Marasmius caryophyllaceus f. elongatus Hruby",
+  "Marasmius caryophylleus (Schaeff.) J.Schröt.",
+  "Marasmius caryophylleus f. elongatus Hruby",
+  "Marasmius caryophyllus (Schaeff.) J.Schröt.",
+  "Marasmius oreades var. longipes Gillot",
+  "Pleurotus caryophylleus (Schaeff.) Sacc.",
+  "Scorteus oreades (Bolt.) Earle",
+  "Scorteus oreades (Bolton) Millsp."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 38418,
+   "byMonth": [
+    203,
+    37,
+    73,
+    619,
+    2051,
+    3207,
+    4497,
+    6417,
+    8512,
+    9515,
+    2917,
+    370
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Marasmius oreades, le Marasme des Oréades ou Faux Mousseron, aussi connu sous une multitude de noms locaux comme Bouton de guêtre ou Cariolette, est une espèce de champignonsbasidiomycètes comestibles de la famille des Marasmiaceae. Espèce commune poussant presque exclusivement en rond de sorcière, elle est caractérisée par son pied résistant à la torsion.",
+   "description": "Son chapeau mesure de 2 à 6 cm, d'un roux pâle blanchissant encore par la sécheresse, ou fauve un peu carné, chamois ou brunâtre, coriace, élastique, campanulé puis étalé, bosselé et restant longtemps mamelonné, sillonné à la marge.\nLes lames sont blanc carné, épaisses, assez larges, très espacées et interveinées, libres.\nSon pied est cylindrique, 4 à 10 cm, grêle, plus pâle que le chapeau et s'éclaircissant vers le sommet, creux et élastique, très coriace, il se tord en se desséchant.\nLa chair est mince, pâle, difficilement putrescible et partiellement hygrophane. Son odeur est caractéristique de foin coupé puis de sciure fraîche légèrement cyanique se développant encore plus par dessiccation.",
+   "habitat": "Le Marasme des Oréades pousse du printemps à l'automne, souvent en grand nombre (en touffes, alignés formant des veines qui suivent les racines sous-jacentes ou parfois en ronds de sorcières) dans les clairières, prairies, voire pelouses, et au bord des chemins. Dans l'Est du Canada, il pousse de juin à octobre, uniquement sur les pelouses.\nLa larve du coléoptère Pseudovadonia livida se développe dans l'humus et s'y nourrit du mycélium du Marasme des Oréades.",
+   "edibility": "Le marasme des Oréades est un comestible réputé. Il est cuisiné notamment en omelette. Il se prête aussi particulièrement bien à la dessiccation. Le pied coriace est généralement jeté, ou utilisé pour parfumer un bouillon.",
+   "lookalikes": "Les Marasmes comptent, comme dit plus haut, de très nombreuses espèces assez semblables, ne différant parfois que par des caractères microscopiques, et qui ne sont pas toutes aussi goûteuses, voire pas toutes comestibles.\nLes débutants pourront également confondre, sans grand danger, Marasmius oreades avec certains Laccaires, à la couleur plus uniforme et l'habitat plus forestier. D'autres confusions, plus grossières mais plus dangereuses, ont été signalées avec de petits clitocybes comme le clitocybe laiteux Clitocybe rivulosa, de taille similaire, avec un pied légèrement plus épais et un peu plus blanc, des lamelles plus serrées et décurrentes. Cette espèce graminicole pousse dans les mêmes milieux que Marasmius oreades et parfois aussi en ronds de sorcières. La prudence est de mise, car ce clitocybe est considéré comme très toxique. Des confusions et intoxications ont aussi été notées avec des Inocybes, par exemple Inocybe aeruginascens qui peut fructifier dans des milieux similaires. En Allemagne, plus de 20 cas d'intoxications ont été rapportés en lien avec cette confusion."
+  },
+  "en": {
+   "intro": "Marasmius oreades, also known as the fairy ring mushroom, fairy ring champignon or Scotch bonnet, is a mushroom native to North America and Europe. Its common names can cause confusion, as many other mushrooms grow in fairy rings, such as the edible Agaricus campestris and the poisonous Chlorophyllum molybdites. It also resembles some toxic species, but is itself a choice edible mushroom.",
+   "description": "The cap is 1–5 centimetres (1⁄2–2 inches) across; it is bell-shaped with a somewhat inrolled margin at first, becoming broadly convex with an even or uplifted margin. It usually retains a slight central bump and is dry, smooth, pale tan or buff (occasionally white), or reddish tan; it usually changes color markedly as it dries out; the margin is sometimes faintly lined.\nThe bare, pallid, and tough stem grows up to about 2–6 cm (1–2+1⁄2 in) tall and 2–6 mm (1⁄16–1⁄4 in) in diameter.\nThe gills are attached to the stem or free from it, fairly thick and spaced apart, and white or pale tan, with a cyanide-like odor and producing a white spore print. The spores measure 7–10 μm × 4–6 μm; they are smooth, elliptical, and inamyloid. Cystidia are absent. The pileipellis is hymeniform.",
+   "habitat": "Marasmius oreades grows extensively throughout North America, especially the east where they are also more diverse, and Europe in the summer and autumn (May–November in the UK), or year-round in warmer climates. It appears in grassy areas such as lawns, meadows, and even dunes in coastal areas.\nIt grows in clusters, arcs, or rings. When it grows in rings, it appears as patches of brown grass surrounded by a lush band of darker green grass. The living mycelium at the edge of the ring stimulates grass growth, making it greener, while the dried-out mycelium inside the ring inhibits growth.",
+   "edibility": "Aside from its similarity to toxic species, M. oreades is a choice edible mushroom. Mycologist David Arora calls it \"one of the few [little brown mushrooms] worth learning\". The mushroom reportedly has a firm, chewy texture and a meaty, spicy flavor. The mushrooms can be stored dry.\nTraditionally, the stems (which tend to be fibrous and unappetizing) are cut off and the caps are threaded and dried in strings. While used in foods such as soups and stews, its sweet taste lends it to baked goods such as cookies. The sweet taste may be due to the presence of trehalose, a type of sugar that allows the mushroom to resist death by desiccation. When exposed to water after being completely dried out, the trehalose is digested as the cells completely revive, causing cellular processes, including the creation of new spores, to begin again.",
+   "lookalikes": "It can resemble M. nigrodiscus.\nThis mushroom can be mistaken for the toxic Clitocybe dealbata or C. rivulosa, which have closely spaced decurrent gills. The latter lacks an umbo and is white to grey in color.\nSome species of the Collybia, Marasmiellus, Micromphale, and Strobilurus genera are also similar, sometimes requiring microscopic analysis to differentiate."
+  }
+ },
+ "photo": {
+  "file": "photos/marasmius-oreades.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Marasmius_oreades_garden_050829B.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q752492",
+  "gbifTaxonKey": 2537250,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Marasme des Oréades",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240260388"
+  },
+  "englishWikipedia": {
+   "title": "Marasmius oreades",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389485885"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

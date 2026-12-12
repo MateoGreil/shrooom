@@ -1,0 +1,138 @@
+{
+ "id": "agaricus-xanthodermus",
+ "scientificName": "Agaricus xanthodermus",
+ "scientificNameAuthorship": "Genev.",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Agaric (psalliote) jaunissant",
+  "en": "Yellow Stainer"
+ },
+ "aliases": [
+  "Psalliote jaunissante",
+  "Agaric jaunissant",
+  "Psalliote à peau jaune",
+  "Agaric à peau jaune",
+  "Agaricus xanthodermus",
+  "Agaricus xanthoderma",
+  "Agaricus meleagris var. grisea (A.Pearson) Wasser",
+  "Agaricus pearsonianus Contu & Curreli",
+  "Agaricus placomyces var. griseus (A.Pearson) M.M.Moser",
+  "Agaricus pseudocretaceus Bon",
+  "Agaricus xanthoderma var. griseus (A.Pearson) Bon & Cappelli",
+  "Agaricus xanthoderma var. lepiotoides Maire, 1910",
+  "Agaricus xanthoderma var. meleagrioides (A.Pearson) Bon & Cappelli, 1983",
+  "Agaricus xanthodermus subsp. lepiotoides Maire",
+  "Agaricus xanthodermus var. antibioticus Cleland & J.R.Harris",
+  "Agaricus xanthodermus var. croceus Raithelh.",
+  "Agaricus xanthodermus var. griseus (A.Pearson) Bon & Cappelli",
+  "Agaricus xanthodermus var. lepiotoides Maire",
+  "Agaricus xanthodermus var. macrosporus Aparici & Mahiques",
+  "Agaricus xanthodermus var. meleagrioides (A.Pearson) Bon & Cappelli",
+  "Agaricus xanthodermus var. xanthodermus",
+  "Fungus xanthodermus (Genev.) Kuntze",
+  "Pratella cretacea var. flavescens (Richon & Roze) Quél.",
+  "Pratella xanthoderma (Genev.) Gillet",
+  "Psalliota flavescens Richon & Roze",
+  "Psalliota flavescens var. xanthoderma (Genev.) Costantin & L.M.Dufour",
+  "Psalliota grisea (A.Pearson) Essette",
+  "Psalliota xanthoderma (Genev.) Richon & Roze",
+  "Psalliota xanthoderma var. grisea A.Pearson",
+  "Psalliota xanthoderma var. lepiotioides (Maire) Rea",
+  "Psalliota xanthoderma var. lepiotoides (Maire) Rea",
+  "Psalliota xanthoderma var. meleagrioides A.Pearson"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 7672,
+   "byMonth": [
+    82,
+    6,
+    13,
+    106,
+    125,
+    389,
+    537,
+    934,
+    1834,
+    2347,
+    1128,
+    171
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Agaricus xanthodermus, l'Agaric jaunissant, est une espèce toxique de champignon (Fungi) basidiomycète du genre Agaricus dans la famille des Agaricaceae. Caractérisé par son pied bulbeux, son anneau ample et le jaunissement de sa chair, c'est l'espèce entraînant le plus grand nombre d'intoxications chaque année pour cause de confusion avec d'autres espèces comestibles, notamment avec le Rosé des près.\nMême si le jaunissement semble être un bon critère pour reconnaitre cette espèce, il est parfois peu évident ou alors absent selon les conditions. Il est important de mémoriser les autres caractères morphologiques de cette espèce.",
+   "description": "C'est un champignon qui présente un pied et un chapeau. Le pied est central. Sous le chapeau, l'hyménophore est constitué de lames libres, serrées et inégales, c'est-à-dire qu'il y a des lamelles qui sont plus courtes.\nSon chapeau mesure 6 à 15 cm, globuleux cuboïde puis tronc-conique et enfin étalé, blanc, couvert de fines squamules tendant à brunir et se tachant typiquement de jaune chrome au frottement ; les meurtrissures virent ensuite au bistre.\nL'hyménophore est fait de lames serrées, inégales, écartées du pied, d'abord roses puis brun-noirâtre par la sporée.\nSon stipe mesure 8 à 15 cm, bulbeux à la base, élancé et souvent courbé, blanc, jaunissant également au frottement, notamment à la base. Il est orné d'un anneau large, persistant, blanc, floconneux sur sa face inférieure.\nLa chair est blanche, jaunissant sous la cuticule et jaune dans le bulbe basal. Son odeur est d'iode, d'encre ou de phénol, voire d'amande amère, jamais anisée. À la cuisson, la désagréable odeur de phénol se renforce. Sa saveur est douce.\nSes spores mesurent 4,5 à 6,5 µm × 3,5 à 5,5 µm. Elles sont elliptiques.",
+   "habitat": "L'Agaric jaunissant est assez commun de juillet à novembre, il vient parfois en troupes nombreuses, voire en ronds de sorcières dans les bois clairs et surtout les lisières, les prés, les parcs et les jardins.\nCette espèce se rencontre dans les îles Britanniques, en Europe continentale et en Amérique du Nord.",
+   "edibility": "Il s'agit d'un champignon non seulement mauvais au goût (et risquant de gâcher tout un plat) mais aussi toxique, provoquant des vomissements ou des troubles gastro-intestinaux. En 2022, l'ANSES a placé cette espèce en tête de liste du nombre d'intoxications par consommation de champignons.",
+   "lookalikes": "L'Agaric jaunissant ressemble à beaucoup d'Agarics, surtout pour un œil inexpérimenté dans ce genre. Le genre Agaricus est très compliqué, bien plus que ce que la majorité des personnes ne croient, présentant presque une centaine d'espèces en France, beaucoup se ressemblant énormément.\n• Le Rosé des près (Agaricus campestris), comestible, est l'espèce la plus confondue avec l'Agaric jaunissant, qui partage son habitat. C'est la confusion entrainant le plus grand nombre d'intoxications chaque année pour cause d'une mauvaise idée préconçue quant à la facilité d'identification du Rosé des prés. Le jaunissement n'est pas le seul critère à prendre en compte pour les différencier, car celui-ci peut parfois être diminué ou même absent selon les conditions pour l'Agaric jaunissant, il en va de même pour l'odeur. Un autre critère important est l'anneau étendu pour l'Agaric jaunissant alors que le Rosé des prés a un anneau très peu étendu, fugace, presque absent. Il est aussi très important de noter la forme du bout du pied (d'où l'importance de récolter un spécimen en entier pour l'identifier), le pied de l'Agaric jaunissant finit en bulbe, alors que celui du Rosé finit obligatoirement en forme de fuseau. On peut aussi noter un pied généralement plus long, haut sur pied, et un chapeau tronconique pour l'Agaric jaunissant, notamment visible à l'état jeune lorsque le chapeau est encore fermé, il possède alors une forme cuboïde. Un détail favorisant la confusion entre ces deux espèces est la couleur des lames, certains cueilleurs pensant que seul le Rosé possède des lames roses, alors que l'Agaric jaunissant possède lui aussi des lames de cette couleur.\n• Le Faux Agaric des prés (Agaricus pseudopratensis) au chapeau blanc sale méchuleux, à l'anneau pulpeux bistre crénelé, faiblement jaunissant, dans les prairies et les forêts, odeur légerement phénolique, sur sols sablonneux. Toxique.\n• Le Petit Agaric jaunissant (Agaricus xanthodermulus) est un sosie plus petit de l'Agaric jaunissant, au chapeau diffracté, gerçuré radialement de brun grisâtre, moins jaunissant. Toxique.\n• L'Amanite printanière (Amanita verna) pourrait ressembler à de jeunes Agarics jaunissants de par son chapeau parfois cuboïde à ce stade, cependant ses lames sont blanches et elle possède une volve. C'est une espèce mortelle provoquant le syndrome phalloïdien."
+  },
+  "en": {
+   "intro": "Agaricus xanthodermus, commonly known as the yellow-staining agaricus,yellow-staining mushroom or yellow-stainer, is a species of fungus in the genus Agaricus. It displays a strong yellow colouration at the base of the stem when cut. It has a strong \"sickeningly sweet\" phenolic smell. It is poisonous for most people, causing gastric upset, but can be eaten by some without apparent negative effect.",
+   "description": "The cap ranges from 5–15 cm (2–6 in) in diameter. It is initially convex, with some young specimens having a squarish shape, though flattening with age. It is whitish, with light brown tints towards the centre. The cap is dry and smooth, but can be scaly when old. The gills of this mushroom progress from pale-pink to a chocolate color. Its white stipe measures 5–12 cm (2.0–4.7 in) tall and 1–3 wide, and is bulbous with a skirt-like ring. Microscopically, the cheilocystidia are club-shaped. The spores are brown, elliptical, and smooth, measuring 6–7 × 3–4 μm.\nThe species has an unpleasant characteristic \"sickeningly sweet\" smell, which is from phenolic compounds, somewhat reminiscent of carbolic soap. The smell is especially strong at the base of the stem. On cooking, the smell becomes very noticeable, and this may deter people from eating it inadvertently.",
+   "habitat": "This mushroom is very common and widely distributed in North America, Europe, West Asia including eastern Anatolia and Iran, North Africa, and southern Africa. It has been introduced into Australia. It occurs in woods, lawns, gardens and hedgerows in autumn. This is a saprobic species.",
+   "edibility": "Although it appears that some people can eat this mushroom without ill effects, it contains toxins which can cause serious gastrointestinal upset. It is indigestible and gives rise to symptoms of sweating, flushing, and severe stomach cramps. It is considered poisonous and specifically prohibited for sale in Italy.\nOf those who gather Agaricus-style mushrooms, about 50% of the cases of poisoning are from this species.",
+   "lookalikes": "The main identifying feature is an immediate bright yellow colouration on cutting through the base of the stem, or scraping the flesh; later, the affected area fades to a dull brown. Numerous edible Agaricus species, such as A. augustus,A. arvensis and A. silvicola, turn yellow to a greater or lesser extent, but they do not display such an intense reaction.\nAgaricus xanthodermus belongs to a group of related species (the \"Xanthodermati\") which likewise discolour bright yellow and have a phenolic smell. They include A. praeclaresquamosus (formerly A. placomyces) which has dark grey scales, A. moelleri, and A. pilatianus, which does not have a bulbous stem.\nAgaricus californicus is also similar in appearance."
+  }
+ },
+ "photo": {
+  "file": "photos/agaricus-xanthodermus.webp",
+  "author": "Velella",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Agaricus_xanthodermus_section.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1349044",
+  "gbifTaxonKey": 5243412,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Agaric jaunissant",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240902549"
+  },
+  "englishWikipedia": {
+   "title": "Agaricus xanthodermus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366412705"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

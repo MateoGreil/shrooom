@@ -1,0 +1,86 @@
+{
+ "id": "amanita-zambiana",
+ "scientificName": "Amanita zambiana",
+ "scientificNameAuthorship": "Pegler & Piearce",
+ "family": "Amanitaceae",
+ "name": {
+  "fr": null,
+  "en": "Zambian Slender Caesar"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Amanita zambiana, la Tente (prononciation : \\tɛn.te\\), est une espèce de champignonsbasidiomycètes du genreAmanita dans la famille des Amanitaceae. Très commune en Afrique centrale où elle fait partie des champignons comestibles les plus populaires, elle est proche de l'Amanite des Césars et de l'Amanite vaginée.",
+   "description": "Le chapeau d'Amanita zambiana qui mesure de 100 à 250 mm de diamètre, est globuleux à ovoïde quand il est jeune, et en expansion s'aplatit gardant une marge recourbée. Sans être umboné, il n'est ni visqueux, ni appendiculé et présente une marge striée ou pectinée. Il est brun olivacé à son centre, lorsqu'il grandit, devient progressivement plus pâle en direction de la marge, et se présente franchement blanc à la marge lorsqu'il est adulte. La chair est blanche. L'anneau est absent. Les lames sont libres et éloignées, blanches. Le pied, blanchâtre, fibrilleux et creux, mesure de 100 à 150 mm de long pour 15 à 20 mm de diamètre. Il présente une volve en forme de sac.",
+   "habitat": "L'espèce, initialement décrite depuis des spécimens de Zambie, est commune dans le miombo de l'ensemble de l'Afrique centrale où elle fructifie en décembre et début janvier.",
+   "edibility": "Amanita zambiana est considérée comme un bon champignon comestible et est abondamment vendue sur les marchés locaux, notamment au Zimbabwe et en Zambie. Cependant, l'espèce a la capacité de concentrer les métaux lourds tels que le cadmium, le cobalt, le nickel et le cuivre au delà des limites recommandées par la FAO"
+  },
+  "en": {
+   "intro": "Amanita zambiana, commonly known as the Zambian slender Caesar, is a basidiomycete fungus in the genus Amanita. An edible mushroom, it is found in Africa, where it is commonly sold in markets.",
+   "description": "The cap attains a diameter of 10 to 20 centimetres (4 to 8 inches). It is initially spherical to egg-shaped and uniformly olivaceous brown in color, but later becomes flattened and uniformly white from the center. The sticky cap surface is smooth and shiny, and does not retain any fragments of the partial veil; the cap margin has fine radial grooves. Gills are free from attachment to the stem, white, and up to 1.5 cm (1⁄2 in) broad (measuring from the top to the bottom of the gill). Crowded closely together, they are interspersed with three tiers of lamellulae (short gills that do not extend fully from the cap margin to the stem). The gill edges are finely notched and have a woolly appearance.\nThe stem is 10 to 15 cm (4 to 6 in) long by 1.5 to 2 cm (1⁄2 to 3⁄4 in) thick, cylindrical, stout, and hollow. Its surface is whitish, fibrillose, and ringed. An ample membrane-like ring is finely grooved and attached to the upper part of the stem. At the base of the stem lies a broad sac-like volva, which has dimensions of 5 to 10 cm (2 to 4 in) by 3 to 5 cm (1+1⁄4 to 2 in). Initially black-brown in color, the outer layer of the volva eventually breaks up into large warts. The soft cap flesh is up to 1.5 cm (1⁄2 in) thick in the center, white, and does not change color when cut. The spores are 9–13 by 8–10.5 μm, roughly spherical to broadly egg-shaped, hyaline (translucent), inamyloid, thin-walled, and usually contain a single oil drop.",
+   "habitat": "Like all Amanita species, A. zambiana is mycorrhizal. It typically associates with trees in the genus Brachystegia. Fruit bodies are often found in small groups at the side of gravel roads. Its distribution includes Zimbabwe, Zambia, Malawi, and southern Tanzania. In Zambia, it is known locally as tente in the Bemba language, or ndelema in Kaonde, Tumbuka and Nyanja. It is also known as the Christmas mushroom, as it is most abundant around December and early January.",
+   "edibility": "A popular edible, it contributes significantly to Zimbabwean household food security when it is in season. It is widely marketed at roadside stalls and markets, but only the cap is sold. Occasionally, the mushroom is dried for storage, but only after first boiling it and draining the water. According to a 2002 publication, the average price paid to mushroom harvesters in Zambia was about US$3 per kg.\nThe species may have toxic Phalloideae lookalikes."
+  }
+ },
+ "photo": {
+  "file": "photos/amanita-zambiana.webp",
+  "author": "Nick Helme",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_zambiana_(Muchinga,_Zambia).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q788320",
+  "gbifTaxonKey": 5452240,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Amanita zambiana",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=225831112"
+  },
+  "englishWikipedia": {
+   "title": "Amanita zambiana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388689857"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

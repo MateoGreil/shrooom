@@ -1,0 +1,127 @@
+{
+ "id": "suillus-sibiricus",
+ "scientificName": "Suillus sibiricus",
+ "scientificNameAuthorship": "(Singer) Singer",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet d'Amérique",
+  "en": "American Slippery Jack"
+ },
+ "aliases": [
+  "Bolet de l'arolle",
+  "Boletus americanus Peck",
+  "Boletus sibiricus (Singer) A.H.Sm.",
+  "Ixocomus americanus (Peck) E.-J.Gilbert",
+  "Ixocomus sibiricus Singer",
+  "Suillus americanus f. helveticus (Singer) Klofac",
+  "Suillus americanus f. himalayensis (B.Verma & M.S.Reddy) Klofac",
+  "Suillus americanus f. pseudosibiricus Klofac",
+  "Suillus americanus f. sibiricus (Singer) Klofac",
+  "Suillus himalayensis B.Verma & M.S.Reddy",
+  "Suillus sibiricus (Singer) Singer",
+  "Suillus sibiricus subsp. helveticus Singer",
+  "Suillus americanus (Peck) Snell"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "allergenic"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "allergenic"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   1,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 256,
+   "byMonth": [
+    15,
+    0,
+    0,
+    4,
+    0,
+    1,
+    13,
+    106,
+    74,
+    37,
+    6,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Bolet de Sibérie (Suillus sibiricus) est une espèce de champignonsbasidiomycètes de la famille de Suillaceae. Ce bolet se caractérise par sa petite taille, son chapeau jaune souvent orné de méchules brun-rouge, et ses pores larges et anguleux. Il pousse exclusivement sous les pins de l'hémisphère nord, de la côte pacifique des États-Unis jusqu'en Extrême-Orient. En Europe, il est peu fréquent et apparaît seulement en altitude, dans les Alpes, les Tatras et les Balkans. Il est très proche du Bolet d'Amérique (Suillus americanus) et il est probable que ces deux champignons ne forment qu'une seule espèce. Tous deux sont comestibles, bien que sans grand intérêt.",
+   "description": "C'est un bolet de taille moyenne, dont le chapeau peut atteindre 10 cm de diamètre. Celui-ci est d'abord hémisphérique et jaune paille, puis s'étale et prend une teinte plus foncée, souvent orné de taches ou de méchules brun rougeâtre. La cuticule est viscidule, surtout lorsqu'elle est humide, et se détache facilement. La marge est souvent appendiculée de restes du voile partiel cotonneux, qui laisse parfois un anneaufeutré et fugace au point d'attache sur le pied. Les tubes sont adnés à légèrement décurrents, initialement jaune ocré, puis plus foncé avec l'âge. Les pores sont anguleux et larges, de la même couleur que les tubes, et se maculent de rose sale ou vineux au froissement. Des gouttelettes peuvent en exsuder et laisser des taches brun foncé après séchage. Le stipe est souvent courbe et creux avec l'âge. Il est terne à jaune vif, et couvert de glandules brunes sur toute la longueur. Il prend une coloration rougeâtre à brun violacé à maturité ou à la manipulation, en particulier vers la base. La chair est jaune moutarde et devient brun rougeâtre à la coupe. Sa saveur et son odeur sont indistinctes. La sporée est brun cannelle.\nSi Suillus americanus est vraiment une espèce distincte, il ne présente pas de différences morphologiques significatives. Certains auteurs ont proposé de séparer les deux espèces sur la base de la largeur du pied, qui serait de 0,5 cm en moyenne chez S. americanus et jusqu'à 1,5 cm chez S. sibiricus. D'autres ont tenté de décrire des différences de coloration (plus intense chez S. americanus), mais celle-ci semble avant tout dépendre des conditions météorologiques : de jaune vif par temps ensoleillé, à beaucoup plus terne sous la pluie.",
+   "habitat": "Le Bolet de Sibérie est une espèce ectomycorhizienne qui forme des associations strictes avec les pins à cinq aiguilles : avec le Pin cembro ou Arolle (Pinus cembra) dans les Alpes et les Tatras, avec le Pin à crochets ou Pin de Briançon en France (Pinus uncinata), avec le Pin de Macédoine (Pinus peuce) dans les Balkans, avec le Pin argenté (Pinus monticola) et le Pin flexible (Pinus flexilis) dans le nord-ouest de l'Amérique du Nord, avec le Pin gris (Pinus banksiana) au Québec et dans l'est du Canada, avec le Pin de Sibérie (Pinus sibirica) et le Pin nain de Sibérie (Pinus pumila) en Sibérie et en Extrême-Orient russe, et avec le Pin d'Armand (Pinus armandii) et le Pin blanc de Corée (Pinus koraiensis) en Chine. L'aire de répartition du champignon est donc surtout dictée par la présence de l'arbre hôte. Suillus americanus est quant à lui restreint aux associations avec le Pin blanc (Pinus strobus) qu'on retrouve dans l'est de l'Amérique du Nord.\nL'espèce forme aussi parfois des associations tripartites avec d'autres champignons, notamment avec le Gomphide helvétique (Chroogomphus helveticus) sous Pin cembro.",
+   "edibility": "Certains auteurs considèrent le Bolet de Sibérie comme un champignon comestible, mais peu apprécié et sans intérêt commercial. L'Organisation des Nations unies pour l'alimentation et l'agriculture rapporte qu'il est consommé notamment en Russie, à Hong Kong et au Mexique, où il est aussi vendu sur les marchés locaux. La consommation du Bolet d'Amérique n'est pas recommandée : il tache les doigts de brunâtre à la manipulation, et causerait une dermite de contact avec renflement et démangeaison chez certaines personnes. Cette réaction étant rapportée pour plusieurs membres du genre Suillus, elle est susceptible de se produire aussi pour le Bolet de Sibérie."
+  },
+  "en": {
+   "intro": "Suillus sibiricus is a mushroom-forming fungus in the family Suillaceae. In North America, it is commonly called the Siberian slippery jack. Phylogenetic analysis has shown that S. sibiricus is closely related to S. umbonatus and S. americanus, and may in fact be conspecific with the latter species.\nThe fruit bodies have slimy caps in wet weather, which can reach diameters of up to 10 cm (3.9 in). On the underside of the cap are yellow angular pores that bruise a pinkish to cinnamon colour. The stem is up to 8 cm (3.1 in) tall and 2.5 cm (1.0 in) wide and typically has a ring, a remnant of the partial veil that covers the fruit body in its early development.\nIt is found in mountains of Europe, North America, and Siberia, strictly associated with several species of pine tree. Due to its specific habitat and rarity in Europe, it has been selected for inclusion in several regional Red Lists.",
+   "description": "The fruit body of Suillus sibiricus is a medium-sized bolete. The cap is at first hemispherical and straw yellow, but expands with maturity and finally flattens out becoming darker with reddish brown spots or fibrils. The cap diameter is up to 10 cm (3.9 in). The cap cuticle is mucilaginous especially when moist and can be peeled off. A partial veil extends from the stem to the cap periphery in immature specimens. In mature specimens, it is obliterated leaving a felty ring around the stem and fragments hanging from the cap periphery. The tubes are initially yellow but become brown, adnate or slightly decurrent. The pores are angular, wider than 1 mm in diameter and the same colour as the tubes but stain dirty pink or vinaceous when bruised. The tubes that make up the pores are 7 to 10 mm (0.3 to 0.4 in) long. Droplets can be present and these leave dark brown spots after drying out.\nThe stem is cylindrical, up to 8 cm (3.1 in) tall and 2.5 cm (1.0 in) wide. It is yellow, becoming pink to red towards the base and covered throughout with granules which become darker as the fruit body matures. The partial veil, and later ring, is cottony, off-white and attached to the top third stem. Because the ring is fugacious (short-lived) it is not always present; it is thought that fruit bodies that develop in dry conditions are less likely to have a ring. The flesh is pale yellow and stains red-brown when bruised. At first firm, with maturity it becomes increasingly soft. The spore deposit is coloured brown. The spores are ellipsoid, sized 9–12 by 3.8–4.5 μm, thin-walled, and smooth when seen through a microscope. The basidia (spore-bearing cells) are club-shaped, four-spored, and measure 22–34 by 5–8 μm. The flesh reddens and then blackens when potassium hydroxide solution is applied. With iron(II) sulfate solution, the flesh slowly discolours to grey.",
+   "habitat": "Suillus sibiricus has been recorded in parts of Europe, North America and Siberia. The fungus forms strict ectomycorrhizal associations with pines of the subgenus Strobus. These include Swiss pine (Pinus cembra) in the Alps and Tatras of central Europe,Macedonian pine (P. peuce) in the Balkans,western white pine (P. monticola) and limber pine (P. flexilis) in the Pacific Northwest of North America,P. banksiana in Quebec, Canada, and Siberian pine (P. sibirica) and Siberian dwarf pine (P. pumila) in Siberia and the Russian Far East. The range of the fungus is hence limited by the distribution of the host tree. S. sibiricus has also been shown to be able to form ectomycorrhizae with the Himalayan species P. wallichiana in pure culture conditions in the laboratory.\nThe fungus is rare in Europe and its distribution typically corresponds with high elevations at or near the alpine tree line. It is found in at least 11 countries, and has been included in the Red List of 8 countries. It is considered critically endangered in the Czech Republic. The European Council for Conservation of Fungi (ECCF) has suggested Suillus sibiricus be listed in Appendix II of the Bern Convention. Factors that threaten the habitat of S. sibiricus include deforestation and construction of skiingpistes and other infrastructure for winter sports.\nThe fungus fruits in summer and autumn in Europe, and in western North America where it often occurs abundantly. The North American distribution extends south to Nuevo Leon, Mexico.",
+   "edibility": "Suillus sibiricus is reportedly edible, but it is without any commercial or culinary value. It is one of over 200 species of mushrooms frequently collected for consumption in Nepal. Its taste has been described variously by authors as sour (Europe) and not distinctive or slightly bitter (North America). Its odour is not distinctive. It can cause allergic reactions.",
+   "lookalikes": "In North America, Suillus americanus has a similar appearance, but a more easterly distribution. It is associated with eastern white pine. Although some authors have tried to distinguish between the two with by using width of the stem, or by differences in fruit body colouration, it is acknowledged that these characteristics are variable, and depend on environmental factors. The phylogenetic analysis of Wu and colleagues (2000) suggests that the two taxa may be the same, although more samples from different geographical areas will be needed to verify this."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-sibiricus.webp",
+  "author": "Anna Baykalova (anna_ru) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_sibiricus_72212.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q452729",
+  "gbifTaxonKey": 5239915,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Suillus americanus (Peck) Snell"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus sibiricus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=231520155"
+  },
+  "englishWikipedia": {
+   "title": "Suillus sibiricus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1337497352"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

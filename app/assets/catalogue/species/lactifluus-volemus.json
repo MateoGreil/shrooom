@@ -1,0 +1,144 @@
+{
+ "id": "lactifluus-volemus",
+ "scientificName": "Lactifluus volemus",
+ "scientificNameAuthorship": "(Fr.) Kuntze",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire à lait abondant",
+  "en": "Bradley"
+ },
+ "aliases": [
+  "Lactarius volemus",
+  "Agaricus ichoratus Batsch",
+  "Agaricus lactifluus L.",
+  "Agaricus lactifluus var. aureus Hoffm.",
+  "Agaricus lactifluus var. dulcis Bull.",
+  "Agaricus lactifluus var. testaceus Pers.",
+  "Agaricus volemus Fr.",
+  "Agaricus volemus subsp. volemus",
+  "Amanita lactiflua (L.) Lam.",
+  "Galorrheus ichoratus (Batsch) P.Kumm.",
+  "Galorrheus volemus (Fr.) P.Kumm.",
+  "Hypophyllum ichoratum (Batsch) Paulet",
+  "Lactarius ichoratus (Batsch) Fr.",
+  "Lactarius lactifluus (L.) Quél.",
+  "Lactarius lactifluus Schaeff.",
+  "Lactarius oedematopus (Scop.) Fr., 1838",
+  "Lactarius testaceus (Pers.) Guég.",
+  "Lactarius volemus (Fr.) Fr.",
+  "Lactarius volemus subsp. subrugatus Neuhoff, 1956",
+  "Lactarius volemus var. aberrans P.Bouchet, 1959",
+  "Lactarius volemus var. albus Maire",
+  "Lactarius volemus var. asiaticus Dörfelt, Kiet & A.Berg bis",
+  "Lactarius volemus var. euvolemus Maire",
+  "Lactarius volemus var. flavus Hesler & A.H.Sm.",
+  "Lactarius volemus var. subrugatus Neuhoff",
+  "Lactarius volemus var. subrugosus Peck",
+  "Lactifluus ichoratus (Batsch) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5483,
+   "byMonth": [
+    18,
+    0,
+    5,
+    71,
+    16,
+    104,
+    751,
+    2285,
+    1841,
+    323,
+    48,
+    21
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lactifluus volemus, autrefois Lactarius volemus, le Lactaire à lait abondant, est une espèce de champignons de la famille des Russulaceae. On le trouve dans les régions tempérées chaudes et les régions septentrionales de l'hémisphère nord c'est-à-dire en Europe, Amérique du Nord, Amérique centrale et en Asie. Champignon mycorhizien, ses sporophores poussent sur le sol au pied de diverses espèces d'arbres, en été et en automne, soit individuellement soit en groupes. Il est valorisé comme champignon comestible et est vendu sur les marchés asiatiques. Plusieurs autres champignons du genre Lactarius ressemblent à L. volemus, comme l'espèce comestible étroitement liée à L. corrugis mais ils peuvent en être distingués par des différences dans la répartition, l'aspect et les caractéristiques microscopiques. L. volemus donne une impression de spores blanches grossièrement sphériques mesurant de 7 à 8 micromètres de diamètre.\nSa couleur varie d'abricot à fauve, et son chapeau peut atteindre jusqu'à 11 cm de diamètre. Les lamelles, d'un jaune pâle doré situées sous le dessous du chapeau sont serrées les unes contre les autres et parfois fourchues. Un des traits les plus distinctifs du champignon est la grande quantité de latex (« lait ») qu'il produit quand les lamelles sont endommagées, expliquant son nom vernaculaire de « Lactaire à lait abondant ». Il dégage aussi une odeur de poisson caractéristique qui n'affecte pas son goût. Les sporophores ont été analysés chimiquement et on a trouvé qu'ils contiennent plusieurs stérols apparentés à l'ergostérol dont certains sont uniques à cette espèce. Le champignon contient également un caoutchouc naturel chimiquement caractérisé. L'analyse phylogénétique suggère que Lactarius volemus regroupe plusieurs espèces ou sous-espèces, plutôt qu'un seul taxon.",
+   "description": "Le sporophore de Lactarius volemus a un chapeau charnu et ferme avec une surface veloutée ou lisse et une forme qui change selon la maturité : il commence par être convexe, avec des bords incurvés vers l'intérieur puis devient plat avec une dépression centrale. D'un diamètre typique de 5 à 11 cm, sa couleur varie du fauve à abricot. Sa couleur est, cependant, assez variable, comme on l'a noté sur les spécimens des pays asiatiques, européens et américains. Le pied, dont la hauteur varie entre 4 et 12 cm et qui a généralement un diamètre compris entre 1 et 1,5 cm, a une couleur légèrement plus claire que le chapeau. Le pied est ferme, avec une surface veloutée ou lisse, parfois des dépressions s'étendant longitudinalement de haut en bas sur sa longueur. Les lamelles sont adnées à légèrement décurrentes, cassantes, étroites, très serrées et parfois fourchues. Normalement, de couleur jaune pâle, les lamelles brunissent quand on les écrase. On trouve intercalées entre les lamelles les lamellulae, des lamelles courtes qui n'atteignent pas le pied. La chair est blanchâtre et ferme. Le champignon a une odeur qui rappelle le poisson. L'odeur est « celle d'une alose morte, dont les pêcheurs vous diront probablement que c'est le poisson d'eau douce le plus malodorant ». L'odeur est plus forte chez les champignons séchés. Un des traits les plus distinctifs du champignon est son latex abondant, tellement abondant qu'une petite entaille sur les lamelles fait « pleurer » la substance laiteuse. Le latex tend à tacher de brun tout ce qu'il touche.\nL'impression des spores est blanchâtre. Les spores sont à peu près sphériques, translucides (hyalines) et mesurent généralement 7,5 à 10 sur 7,5 à 9 µm. La surface des spores est réticulée avec des crêtes qui forment un réseau complet. Les arêtes sont hautes de 0,8 µm et ont des pointes pouvant atteindre jusqu'à 1,2 µm. Les cellules porteuses de spores, les basides, sont en forme de massue, hyalines, avec quatre spores et ont des dimensions de 40 à 62 sur 7,2 à 10,4 µm. Entre les basides, on trouve des cellules stériles appelées cystides. Les pleurocystides (cystides situées sur le côté d'une lamelle) ont à peu près une forme de massue et mesurent de 48 à 145 par 5 à 13 µm. Les cheilocystides (cystides sur le bord d'une lamelle) peuvent être en forme de fuseau, de club, subulé ou de forme intermédiaire et mesurent de 27 à 60 sur 5 à 7 µm. En outre, elles sont présentes tant sous la surface du chapeau que sur le pied. Si on applique une goutte de sulfate ferreux (réactif utilisé comme test chimique dans l'identification des champignons) sur la chair de ces champignons, elle prendra immédiatement une couleur d'un bleu-vert sombre.\nLa variété Lactarius volemus var. flavus a été décrite par Alexander H. Smith et Ray Lexemuel Hesler dans leur monographie de 1979 des espèces nord-américaines de Lactarius. Cette variété rare, trouvée dans le sud-est des États-Unis (de la Caroline du Sud à la Floride et vers l'ouest jusqu'au Texas), a un chapeau qui reste jaune tout au long de son développement. Il a aussi des spores légèrement plus petites que la variété nominale : 6,5 à 9,0 sur 6 à 8 µm. Certains auteurs ont considéré leL. volemus var. oedematopus, rarement trouvé dans le centre et le sud de l'Europe, comme une variété distincte de la variété commune en raison de la couleur d'un brun-rougeâtre de son chapeau et de son pied renflé. Cet avis n'est pas universellement admis probablement parce que ces caractéristiques s'inscrivent dans la fourchette des variations morphologiques de la variété principale. L. volemus var. asiaticus, nommé en 2004 à partir de spécimens vietnamiens trouvés poussant en association avec le pin de Benguet, a de petits sprorophores veloutés d'un brun terne. En général, on attache peu de valeur taxonomique à plusieurs autres variétés de L. volemus qui ont été proposées.",
+   "habitat": "On le trouve dans les forêts de conifères et de feuillus en Europe et sur la côte Est des États-Unis. Il pousse en été et en automne (plus rarement) seul ou en groupe",
+   "edibility": "Comestible, il est d'un goût médiocre.",
+   "lookalikes": "• Lactifuus subvolemus, à la cuticule plus pâle.\n• Lactifluus oedematopus, aux poils de la cuticule plus courts.\n• Lactifluus rugatus, à la cuticule ridée et plus rouge, plus petit, réagit en jaune orangé au Fer (vert pour volemus)."
+  },
+  "en": {
+   "intro": "Lactifluus volemus, formerly known as Lactarius volemus, and commonly known as the weeping milk cap or bradley, is a species of fungus in the family Russulaceae. Phylogenetic analysis suggests that L. volemus represents several species or subspecies, rather than a single taxon.\nThe colour of the mushroom varies from apricot to tawny, and the cap may be up to 11 cm (4+1⁄2 in) wide. The pale golden yellow gills on the underside of the cap are closely spaced and sometimes forked. One of the mushroom's most distinctive features is the large amount of latex it exudes when the gills are damaged, leading to some of its common names, e.g. voluminous-latex milky. It also has a distinctive fishy smell, which does not affect the taste. The fruit bodies have been chemically analysed and found to contain several sterols related to ergosterol, some of which are unique to this species. The mushroom also contains a natural rubber that has been chemically characterized. L. volemus produces a white spore print and has roughly spherical spores about 7–8 μm in diameter. Several other Lactifluus species resemble L. volemus, such as L. corrugis, but can be distinguished by differences in distribution, visible morphology, and microscopic characteristics.\nL. volemus is widely distributed in the Northern Hemisphere, in temperate regions of Eurasia and North America, as well as some subtropical and tropical regions of Asia. A mycorrhizal fungus, its fruit bodies grow on the ground at the base of various species of trees from summer to autumn, either individually or in groups. It is valued as an edible mushroom and is sold in some Asian markets.",
+   "description": "The fruit body of L. volemus has a fleshy and firm cap with a velvety or smooth surface and a shape that changes with maturity: it starts off convex, with edges curved inwards, then later grows flat with a depression in the middle. With a typical diameter of 5 to 11 cm (2–4+1⁄2 in), its colour ranges from apricot to tawny. The cap colouration, however, is somewhat variable, as has been noted in Asian, European, and North American specimens. The stem, whose height varies between 4 and 12 cm (1+1⁄2 and 5 in), and which is typically between 1 and 1.5 cm (3⁄8 and 5⁄8 in) thick, has a slightly lighter colouration than the cap. It is firm, with a velvety or smooth surface that sometimes has depressions running longitudinally up and down its length.\nThe gills are adnate to slightly decurrent, brittle, narrow, quite closely spaced and sometimes forked. Normally a pale golden yellow colour, the gills turn brown when bruised. Interspersed between the gills are lamellulae, short gills that do not extend to the stem. The flesh is whitish and firm. The mushroom smells somewhat fishy; one source suggests the odour is \"like a dead shad, which anglers will tell you is probably the most malodorous freshwater fish\". The odour is concentrated when the fruit bodies are dried. One of the mushroom's most distinctive features is the abundant latex, so plentiful that a small nick on the gills will cause it to \"weep\" the milky substance. The latex tends to impart brown stains on whatever it contacts.\nThe spore print is whitish. The spores are roughly spherical, translucent (hyaline), and typically measure 7.5–10.0 by 7.5–9.0 μm. The spore surface is reticulate—covered with ridges that form a complete network. The ridges are up to 0.8 μm high and have conspicuous projections up to 1.2 μm high. The spore-bearing cells of the hymenium, the basidia, are club-shaped, hyaline, four-spored, and have dimensions of 40–62 by 7.2–10.4 μm. Interspersed among the basidia are sterile cells called cystidia. The pleurocystidia (cystidia on the side of a gill) are roughly spindle- to club-shaped, and measure 48–145 by 5–13 μm. The cheilocystidia (cystidia on the edge of a gill) may be spindle-, club-, or awl-shaped (subulate), or intermediate in between these forms, and measure 27–60 by 5–7 μm. Additionally, there are cystidia present on both the surface of the cap and the stem. If a drop of ferric sulphate (used as a chemical test in mushroom identification) is applied to the mushroom flesh, it will immediately stain dark bluish-green.\nThe variety Lactifluus volemus var. flavus was described by Alexander H. Smith and Lexemuel Ray Hesler in their 1979 monograph of North American Lactarius species. This rare variety, found in the southeastern United States (ranging from South Carolina to Florida and extending west to Texas), has a cap that stays yellow throughout its development. It also has slightly smaller spores than the regular variety: 6.5–9.0 by 6–8 μm. It is also a good edible. Some authors have considered the rarely collected L. volemus var. oedematopus, found in central and southern Europe, to be a distinct variety distinguished from the common variety by a darker reddish-brown cap and a swollen stem. This assessment is not universally accepted, possibly because it falls within the range of morphological variation shown by the main variety.L. volemus var. asiaticus was named in 2004 based on Vietnamese specimens; associating with Khasi pine (Pinus khasya), it has small, dull brown, velvety fruit bodies. In general, little taxonomical significance has been ascribed to the several varieties of L. volemus that have been proposed.",
+   "habitat": "Like all milk caps,L. volemus forms ectomycorrhizae, mutually beneficial symbiotic associations with various tree species. In this association, the fungal hyphae grow around the root of the plant and between its cortical cells, but do not actually penetrate them. The hyphae extend outward into the soil, increasing the surface area for absorption to help the plant absorb nutrients from the soil. It is found growing at the base of both coniferous and broad-leaved trees, although it is more common in deciduous woods. It may also sometimes be found in peat moss beds. The fruit bodies, which appear between summer and autumn, are common. They can be found growing solitarily or in groups, and are more abundant in warm and humid weather.\nLactifluus volemus is found in warm temperate regions and as well as some subtropical and tropical regions of the Northern Hemisphere. The fungus is widely distributed throughout Europe, although it is in decline in some countries, and has become rare enough in the Netherlands (and Flanders) to be considered locally extinct. It is known from Asia, including China (Qinling Mountains,Guizhou Province, and Yunnan Province), Japan, India, Korea,Nepal, and Vietnam. Collections have also been made from the Middle East, including Iran and Turkey. In North America, it can be found in southeast Canada, on the East Coast of the United States and Mexico, and in Central America (Guatemala).",
+   "lookalikes": "Lactifluus volemus is closely related to L. corrugis, and generally similar in appearance. L. corrugis usually has more surface wrinkles, darker gills, weaker or absent scent, and less orange colouration; however, intermediate colour forms can be found. The two can be distinguished more definitively by microscopic characteristics: L. corrugis has larger spores—typically 10.4–12.8 by 9.6–11.8 μm—with a coarser surface reticulum, and larger pleurocystidia. The species Lactifluus austrovolemus is closely related, but has more crowded gills, while L. lamprocystidiatus can only be reliably distinguished from L. volemus by microscopic characteristics: the reticulations on its spores are taller and more acute, and the meshes formed by the intersections of the reticulations are smaller. Both L. austrovolemus and L. lamprocystidiatus are known only from Papua New Guinea. Lactifluus hygrophoroides also resembles L. volemus, but differs in having widely spaced gills, and spores that lack surface reticulations.\nSome species of the genus Lactarius are also similar: The tropical African Lactarius chromospermus has a superficial resemblance to L. volemus, but the former species, in addition to its African distribution, can be identified by its cinnamon-brown spore print—unique in the Russulaceae.Lactarius subvelutinus is also similar, but lacks the fishy odour, has a dull yellow-orange to bright golden orange cap, narrow gills, and a white latex that does not change colour."
+  }
+ },
+ "photo": {
+  "file": "photos/lactifluus-volemus.webp",
+  "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_volemus_90024_cropped.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q104838338",
+  "gbifTaxonKey": 2551150,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius volemus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241501475"
+  },
+  "englishWikipedia": {
+   "title": "Lactifluus volemus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363925837"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

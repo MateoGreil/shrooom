@@ -1,0 +1,114 @@
+{
+ "id": "lepiota-brunneoincarnata",
+ "scientificName": "Lepiota brunneoincarnata",
+ "scientificNameAuthorship": "Chodat & C.Martín",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote brun rose",
+  "en": "Deadly Dapperling"
+ },
+ "aliases": [
+  "Lepiota barlae Pat.",
+  "Lepiota barlaeana Pat.",
+  "Lepiota brunneoincarnata f. pallida Bon & A.Caball.",
+  "Lepiota patouillardii Sacc. & Trotter"
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 573,
+   "byMonth": [
+    13,
+    1,
+    0,
+    2,
+    10,
+    13,
+    27,
+    70,
+    108,
+    195,
+    116,
+    18
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lepiota brunneoincarnata, la Lépiote brun-rose, est une espèce de champignons du genre Lepiota et de la famille des Agaricaceae.\nIl s'agit d'une petite Lépiote au chapeau rose crème orné de squamules brun rosâtre à brun vineux. Ses lamelles libres sont blanches. Son pied est blanc en haut et rosâtre couvert d'écailles brunes en bas, un anneau membraneux délimitant les deux zones. Son odeur agréable est légèrement aromatique alors que son goût est insipide. La Lépiote brun-rose est commune en Europe et en Asie tempérée.\nCette espèce toxique contient des amatoxines et sa consommation peut être mortelle, comme ce fut le cas en Espagne en 2002 pour un homme de 61 ans et en Tunisie en 2010 pour Modèle:Nohbr de moins de 10 ans."
+  },
+  "en": {
+   "intro": "Lepiota brunneoincarnata, the deadly dapperling, is a gilled mushroom of the genus Lepiota in the order Agaricales. Widely distributed in Europe and temperate regions of Asia as far east as China, it grows in grassy areas such as fields, parks and gardens, and is often mistaken for edible mushrooms. The mushroom has a brown scaled cap up to 4 cm wide with a pinkish brown stem and white gills. It is highly toxic, with several deaths having been recorded as it resembles the edible grey knight (Tricholoma terreum) and fairy ring champignon (Marasmius oreades).",
+   "description": "The cap is 2.7–4 cm (1.1–1.6 in) across, hemispherical at first before becoming more convex without an obvious boss. It is red-brown when young, before fading to a pale pinkish brown with darker brown scales. There is generally a large unbroken scale in the centre of the cap. The cap margin is inrolled and the cap is fleshy. The thick uncrowded gills are white, with occasional forks and smaller gills (lamellulae) in between. They are free (unattached to the stem). The spore print is white. The cylindrical stem is 2–3.5 cm (0.8–1.4 in) tall by 0.6–0.9 cm (0.2–0.4 in) wide. The upper part of the stem is pinkish tan while the lower part is covered in dark brown scales. They are separated by a dark brown ring-like zone. The thick flesh reddens on bruising or cutting, and smells somewhat like unripe fruit. The taste is mild. The oval spores are 6–7.5 μm long by 3.5–5 μm wide, and are dextrinoid – they turn red-brown in Melzer's reagent.",
+   "habitat": "The deadly dapperling is found in warmer parts of Europe, generally the south, but has also been recorded from Britain and Germany. In Asia, it has been recorded from Turkey, Israel, Pakistan, Iran and eastern China.",
+   "edibility": "It is known to contain deadly amounts of alpha-amanitin and was responsible for a fatal poisoning in Spain in 2002, and a poisoning outbreak in Iran in 2018 and for the deaths of four young members of the same family in Tunisia in 2010. A person survived after eating five specimens picked alongside Agaricus bisporus in Kaynarca, Sakarya, in Turkey in 2013. The symptoms are initially gastrointestinal, with nausea and vomiting around ten hours after consumption, followed by liver damage a few days later. 100 g of Lepiota brunneoincarnata may result in severe liver damage.\nIt resembles the fairy ring champignon (Marasmius oreades), which is also found in grassy areas, though the pale brown cap of this species lacks scales. Mistakes are made when people pick mushrooms in their garden, as the dapperlings often grow in grassy areas. A family in Salon-de-Provence in France was poisoned after mistaking them for the grey knight (Tricholoma terreum).\nAmanitin can be detected in the urine 36 to 48 hours after ingestion. The acute gastric symptoms may mislead medical management if the mushroom is not identified, and delay specific liver-protective measures. Intravenous silibinin has a role in reducing amanitin uptake. Other specific measures include penicillin G and n-acetylcysteine as well as general supportive measures such as rehydration. If these measures fail, liver transplantation may be necessary."
+  }
+ },
+ "photo": {
+  "file": "photos/lepiota-brunneoincarnata.webp",
+  "author": "User:Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lepiota_brunneoincarnata_060823w.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2375450",
+  "gbifTaxonKey": 2535390,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lepiota brunneoincarnata",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241743486"
+  },
+  "englishWikipedia": {
+   "title": "Lepiota brunneoincarnata",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1253882899"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

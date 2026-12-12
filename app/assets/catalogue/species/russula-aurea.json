@@ -1,0 +1,128 @@
+{
+ "id": "russula-aurea",
+ "scientificName": "Russula aurea",
+ "scientificNameAuthorship": "Pers.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule dorée",
+  "en": "Gilded Brittlegill"
+ },
+ "aliases": [
+  "Agaricus aurantius With.",
+  "Agaricus auratus With.",
+  "Agaricus auratus With. ex Mussat, 1901",
+  "Agaricus aureus (Pers.) Pers.",
+  "Agaricus esculentus (Pers.) Pers.",
+  "Russula aurata Fr.",
+  "Russula aurata f. axantha Romagn.",
+  "Russula aurata f. esculenta (Pers.) Singer",
+  "Russula aurata subsp. esculenta (Pers.) Sacc.",
+  "Russula aurata var. esculenta (Pers.) Sacc.",
+  "Russula aurata x R. esculenta",
+  "Russula aurea var. axantha (Romagn.) Bon",
+  "Russula esculenta Pers.",
+  "Russula esculenta var. alutacea Pers.",
+  "Russula integra var. aurea (Pers.) Anon."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5437,
+   "byMonth": [
+    26,
+    1,
+    6,
+    76,
+    32,
+    235,
+    808,
+    1717,
+    1991,
+    460,
+    74,
+    11
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Russula aurea, la Russule dorée, est une espèce de champignonsbasidiomycètes de la famille des Russulacées. Dans sa forme typique, cette Russule se reconnaît aisément au pigment jaune d'or de son chapeau en combinaison avec le rouge vermillon, au pigment jaune citron des arêtes de ses lames, de son pied et des couches superficielles de sa chair, à sa taille moyenne ainsi qu'à sa chair ferme, douce et inodore qui réagit fortement à la teinture de gaïac. Sous le microscope, ses spores sont également remarquables par leurs larges ornementations. Il s'agit d'un champignon comestible de choix à la saveur douce de noix et à la texture croquante. Il pousse en solitaire ou en petites troupes durant la saison estivale de l'ensemble de l'hémisphère Nord, où il est dispersé, principalement en association avec les feuillus et surtout en situation thermophile.",
+   "description": "La Russule dorée produit un sporophore au chapeau mesurant de 50 à 100 mm de diamètre, régulièrement hémisphérique au début, puis, avec l'âge, s'aplanissant, se déprimant dans son centre et s'ondulant sur ses bordures. Sa cuticule est lisse, parfois légèrement striée sur sa marge et brillante par temps humide. Elle présente un beau rouge vermillon qui peut se nuancer d'orange et s'orner de plages jaune d'or, voire être totalement colorée d'un jaune doré ou orangé saisissant. La cuticule est facilement pelable sur un tiers du rayon, laissant typiquement apparaître, mais ce n'est pas une règle absolue, une chair jaune sur le chapeau, blanche ailleurs. La texture de la chair est fragile et cassante. Les lames adnées et souvent fourchues sont crème pâle, jaunissant progressivement jusqu'à devenir d'un beau jaune citron, toujours plus vif sur les arêtes. Le pied, cylindrique, blanc lavé de jaune et légèrement strié sur sa longueur, mesure de 50 à 90 mm de long pour 15 à 20 mm d'épaisseur.\nLa variété axantha n'est colorée de jaune ni sur le chapeau, ni sur les lames, présentant alors des couleurs purement rouges ou teintées de pourpre, un pied blanc et des lames uniformément ocre, sans aucune trace du typique pigment citrin.\nLa Russule dorée réagit en rose pâle sur sa chair avec le sulfate de fer(II), rapidement en bleu vif verdâtre sur ses lames et son pied avec le gaïac et en brun vineux à brun chocolat sur sa chair avec le phénol, ce dernier caractère étant commun à de nombreuses Russules.\nRussula aurea présente une sporée de coloration ocre foncé à jaune clair, notée de IIIc à IVb selon l'échelle de Romagnesi. Ses spores presque sphériques aux ornementations crêtées-réticulées constituées de verrues et de côtes remarquablement larges, mesurent 7 à 10 μm de long pour 6 à 9 μm de large. Elles sont portées par quatre par des basides clavées. Les arêtes des lames sont ornées de nombreuses cystides se terminant en pointe. Moins nombreuses sur les faces des lames, elles y sont en forme de fuseaux et souvent prolongées par un appendice apical. Ces cystides sont absentes sur la cuticule du chapeau, mais présentes et indéniables sur le pileus du pied. Enfin, la cuticule du chapeau est constituée de larges poils fusiformes homogènes, cloisonnés et en partie ramifiés.",
+   "habitat": "La Russule dorée pousse isolément ou en petites troupes, surtout durant la saison estivale et moins au delà, en association ectomycorhizienne avec des feuillus comme le Hêtre, le Châtaignier, les Chênes à feuilles caduques comme le Chêne pédonculé, le Noisetier, les Charmes et les Bouleaux, plus rarement sous des conifères comme l'Épicéa commun, les Pins et le Sapin blanc, très rarement sous les Chênes à feuilles persistantes comme le Chêne vert, sur sols frais, alcalins à neutres, parfois acides, pauvres en substances nutritives, de l'étage collinéen à l'étage montagnard, principalement en situation thermophile.\nCette espèce est répandue mais peu fréquente sur l'ensemble de l'écozone holarctique soit en Europe, en Afrique du Nord, en Asie ainsi qu'en Amérique du Nord. En Europe, elle est présente depuis la mer Méditerranée jusqu'à 200 km au Sud du cercle polaire et de la côte atlantique jusqu'aux monts Oural. En France, elle est plus fréquente dans le Sud que dans le Nord. En Italie, elle est présente sur l'ensemble du territoire des régions alpines aux Apennins centraux et méridionaux. En Allemagne et en Chine, C. aurea fait partie des espèces en danger, comme en Grande-Bretagne où elle est considérée comme quasi menacée depuis 2006.",
+   "edibility": "La Russule dorée est un champignon comestible de choix à la saveur douce de noisette ou de noix et au parfum faible. L'ANSES française est favorable à sa vente en frais, en sec et en conserve.\nLe mycologue pyrénéen André Marchand l'apprécie servie en purée sur des croûtons ou farcie comme les cèpes accompagnée de chapelure et d'huile d'olive et gratinée au four. La Russule dorée est particulièrement estimée des Italiens qui peuvent la consommer crue en salade. Ils la nomment entre autres « Colombina dorata » (Colombe dorée) et « Capra dorata » (Chèvre dorée). Le mycologue italien Roberto Galli déclare qu'il s'agit d'une espèce « très savoureuse et très digeste qui n'a rien à envier, en matière d'aspect et de rendu gastronomique, à la célèbre et prestigieuse Amanite des Césars. »\nEn Chine, Russula aurea est une des espèces sauvages comestibles et médicinales les plus prisées et se retrouve fréquemment sur les étals des marchés où elle est utilisée en tant qu'antitumorale. Cette espèce est également consommée en Russie asiatique.",
+   "lookalikes": "Sous sa forme typique au chapeau jaune d'or à rouge vermillon et aux arêtes des lames jaune citron, cette espèce est facilement reconnaissable. Néanmoins, lorsqu'elle est sous ses formes claires, elle peut être confondue avec Russula risigallina, qui est plus commune et se différencie par ses lames totalement jaunes, son odeur fruitée et sa sporée plus sombre. Plus délicate est sa variété axantha qui peut prêter à confusion avec de nombreuses Russules rougeâtres à chair douce, comme Russula romellii et Russula alutacea ou encore Russula rubroalba et Russula melliolens. Seuls le type de cystides ainsi que la morphologie et la taille des spores permettront de les distinguer."
+  },
+  "en": {
+   "intro": "Russula aurea, commonly known as the gilded brittlegill, is an uncommon species of mushroom found in deciduous woodland in Europe in summer and early autumn. Unlike many red-capped members of the genus, it is edible and mild-tasting.",
+   "description": "The cap is 4–9 cm (1.5–3.5 in) wide and a blood- or orange-red in colour with ridged margins. Sticky when wet, it is initially convex, then later flat, or depressed; it is able to be peeled half-way. The widely spaced gills are ochre with yellow edges, and adnexed or free. The stipe is up to 3–8 cm (1–3 in) long and 1–2.5 cm (0.39–0.98 in) wide, cylindrical and white or cream to golden-yellow. The brittle flesh is yellow and the taste mild. The spore print is ochre, the warty spores are oval or round and measure 7.5–9 × 6–8 μm.",
+   "habitat": "Russula aurea is found in Europe and is uncommon in Britain. It has been recorded as far east as the Black Sea region of eastern Turkey.\nIt occurs under deciduous trees in summer and early autumn, in particular beech, oak and hazel.",
+   "edibility": "Unlike many other red-capped members of the genus, Russula aurea is mild-tasting and edible.",
+   "lookalikes": "The overall yellow tone of Russula aurea distinguishes it from the peppery and inedible red-capped Russulas, such as the bloody brittlegill (R. sanguinaria), the sickener (R. emetica), and the beechwood sickener (R. nobilis)."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-aurea.webp",
+  "author": "archenzo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Russula_Aurea.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1276522",
+  "gbifTaxonKey": 2551388,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russule dorée",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233887562"
+  },
+  "englishWikipedia": {
+   "title": "Russula aurea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1365346371"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

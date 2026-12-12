@@ -1,0 +1,87 @@
+{
+ "id": "cantharellus-ianthinoxanthus",
+ "scientificName": "Cantharellus ianthinoxanthus",
+ "scientificNameAuthorship": "(Maire) Kühner",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Chanterelle Jaune et Violette",
+  "en": null
+ },
+ "aliases": [
+  "Craterellus ianthinoxanthus",
+  "Cantharellus cibarius var. ianthinoxanthus Maire",
+  "Craterellus ianthinoxanthus (Maire) Pérez-De-Greg."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 147,
+   "byMonth": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    4,
+    44,
+    55,
+    39,
+    3,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Craterellus ianthinoxanthus, la Chanterelle jaune et violette, est une espèce de champignons de la famille des Cantharellaceae. Elle est caractérisée par son port trapu pour une Craterellus et son hyménophore lilas.",
+   "description": "Son chapeau mesure 2 à 4 cm de diamètre, il est mince, jaune, ocre, à bord ondulé ou sinueux.\nL'hyménophore est formé de plis plus ou moins lisses, peu développés au départ puis plus marqués avec l'âge, irréguliers, gris violacé pâle, décurrents, irréguliers.\nSon stipe est conique, creux, jaune ochracé.\nLa chair du chapeau est blanchâtre, à odeur peu marquée.\nSes spores sont hyalines, à contenu granuleux, lisses, mesurant 8-11 x 6-7 µm.",
+   "habitat": "C'est une espèce ectomycorhizienne, poussant en groupes durant l'été et l'automne, dans les bois de feuillus ou mixtes.",
+   "edibility": "C'est un bon comestible, sa rareté doit cependant inciter à protéger ses stations.",
+   "lookalikes": "• La Chanterelle noircissante (Craterellus melanoxeros), qui a des lames mieux développées, un port moins trapu et qui noircit très lentement à la blessure. Comestible réputé.\n• La Girolle améthyste (Cantharellus amethysteus), qui n'est pas creuse et plus charnue, a des plis lamelliformes fourchus mieux développés, et des les tons lilas se manifestent sur la surface du chapeau sous la forme de nombreuses petits écailles. Comestible réputé.\n• La Chanterelle violette (Gomphus clavatus), qui a une silhouette de corne charnue et qui est entièrement violette. Comestible réputé."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/cantharellus-ianthinoxanthus.webp",
+  "author": "GLJIVARSKO DRUSTVO NIS",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_ianthinoxanthus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10441826",
+  "gbifTaxonKey": 7684414,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Craterellus ianthinoxanthus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233900045"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

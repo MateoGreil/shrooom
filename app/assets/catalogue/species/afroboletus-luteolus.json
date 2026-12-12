@@ -1,0 +1,60 @@
+{
+ "id": "afroboletus-luteolus",
+ "scientificName": "Afroboletus luteolus",
+ "scientificNameAuthorship": "(Heinem.) Pegler & T.W.K.Young",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Strobilomyces luteolus Heinem."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Afroboletus luteolus est une espèce de champignonsbasidiomycètes de la famille des Boletaceae. Elle est commune des forêts claires d'Afrique tropicale et pousse au pied des arbres du genre Uapaca durant la saison humide. Comme les bolets, c'est un champignon à tubes. On la reconnaît aux flocons clairs à pointe noire qui recouvrent son chapeau et son voile et lui donnent une apparence écailleuse. Elle est reconnue comme comestible dans plusieurs pays d'Afrique australe.",
+   "description": "Le chapeau est peu charnu, hémisphérique, devenant convexe et spongieux avec l'âge. Il mesure entre 4 et 5 cm de diamètre et sa surface est d'abord brun-noir, puis jaunâtre et ornée de flocons polygonaux saillants jaunes-blanchâtres qui noircissent au sommet. Les tubes sont adnés ; ils sont blanchâtres chez les jeunes spécimens, puis deviennent gris et finalement noirs à la coupe. Le stipe est élancé, parfois légèrement courbé, entièrement réticulé de noir (à la base) et de jaunâtre (au sommet) sur fond gris-brunâtre. Il est muni d'un anneau délicat, de couleur jaune clair, et couvert des mêmes flocons que le chapeau. La chair est spongieuse et blanche dans le chapeau, ferme et brunâtre dans le pied. Elle devient rapidement brun rougeâtre à maturité ou à la coupe. Sa saveur est douce et son odeur fongique. La sporée est brun-noir.",
+   "habitat": "Afroboletus luteolus est un champignon exclusivement africain, qui a été signalé au Bénin et au Togo, ainsi qu'au Burundi, en République démocratique du Congo, au Malawi, en Tanzanie et en Zambie.\nC'est une espèce ectomycorrhizienne, souvent associée aux plantes du genre Uapaca, qui pousse dans la forêt claire et le miombo d'Afrique tropicale. Elle fructifie durant toute la saison pluvieuse et abonde en décembre et janvier.",
+   "edibility": "Afroboletus luteolus est un champignon comestible, dont la consommation est attestée au Burundi, au Malawi, au Mozambique, en Tanzanie, ainsi qu'à Madagascar. En Zambie, l'espèce est considérée à tort (?) comme toxique."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/afroboletus-luteolus.webp",
+  "author": "hyppolite aignon",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Afroboletus_luteolus.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10402243",
+  "gbifTaxonKey": 2524690,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Afroboletus luteolus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=211417920"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

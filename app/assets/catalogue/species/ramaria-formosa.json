@@ -1,0 +1,123 @@
+{
+ "id": "ramaria-formosa",
+ "scientificName": "Ramaria formosa",
+ "scientificNameAuthorship": "(Pers.) Quél.",
+ "family": "Gomphaceae",
+ "name": {
+  "fr": "Clavaire jolie",
+  "en": "Salmon Coral"
+ },
+ "aliases": [
+  "Ramaire élégante",
+  "Clavaire mimétique",
+  "Clavaire élégante",
+  "Clavaria coralloides var. purpurea Holmsk.",
+  "Clavaria formosa Fr.",
+  "Clavaria formosa Krombh.",
+  "Clavaria formosa Pers.",
+  "Clavariella formosa (Pers.) P.Karst.",
+  "Corallium formosa Pers",
+  "Corallium formosum (Pers.) G.Hahn",
+  "Merisma formosa (Pers.) Sprengel, 1827",
+  "Merisma formosum (Pers.) Lenz",
+  "Ramaria formosa f. neoformosa (R.H.Petersen) Franchi & M.Marchetti",
+  "Ramaria formosa var. concolor McAfee & Grund",
+  "Ramaria neoformosa R.H.Petersen",
+  "Ramaria neoformosa var. macrospora R.H.Petersen",
+  "Ramaria neoformosa var. sinensis R.H.Petersen & M.Zang"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 869,
+   "byMonth": [
+    15,
+    0,
+    0,
+    0,
+    5,
+    21,
+    45,
+    167,
+    391,
+    189,
+    32,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Ramaria formosa, de son nom vernaculaire la Clavaire jolie ou la Ramaire élégante, est un champignon toxique de la famille des Gomphaceae.",
+   "description": "Le sporophore de la clavaire jolie a la forme d'un buisson aux branches coralloïdes. Il mesure entre 7 et 30 cm de haut et 6 à 15 cm de diamètre. Ramaria formosa peut être d'une couleur blanchâtre à saumonée avec parfois de légères pointes de jaune sur le sommet des rameaux.\nLa chair de ce champignon est blanche voire rosâtre, molle et cassante. Elle peut devenir friable si elle manque d'eau.\nIl fructifie entre septembre et décembre.",
+   "habitat": "La clavaire élégante est présente sur une grand majorité du continent européen. On la retrouve également en Russie, en Géorgie, en Corée du Sud, au Japon, en Chine et au Népal, en Asie. Elle est également présent au Canada, aux États-Unis et au Mexique."
+  },
+  "en": {
+   "intro": "Ramaria formosa, commonly known as the pinkish coral mushroom,salmon coral,beautiful clavaria, handsome clavaria, yellow-tipped- or pink coral fungus, is a coral fungus found in Europe.\nIt is a pinkish, much-branched coral-shape reaching some 20 cm (8 in) high. It is widely held to be mildly poisonous if consumed, giving rise to acute gastrointestinal symptoms of nausea, vomiting, diarrhea and colicky pain.",
+   "description": "The fruit body grows to a height of 30 cm (12 in) and width of 15 cm (6 in); it is a many-branched coral-like structure, the yellow-tipped pinkish branches arising from a thick base. The terminal branches are less than 0.5 cm (1⁄4 in) in diameter. The flesh is white, with pink in the middle, or pale orange. It may turn wine-coloured or blackish when bruised. Old specimens fade so the original colour is hard to distinguish. The smell is unpleasant and taste bitter.\nThe spores have a cylindrical to elliptical shape and measure 8–15 by 4–6 μm. The spore surface features small warts that are arranged in confluent lines. The basidia (spore-bearing cells) are club-shaped, measuring 40–60 by 7–10 μmClamp connections are present in the hyphae.",
+   "habitat": "Fruiting in autumn, Ramaria formosa is associated with beech and is found in Europe. In Cyprus, the fungus is thought to form mycorrhizal associations with golden oak (Quercus alnifolia).\nSimilar forms collected in North America are considered to represent a different species.",
+   "edibility": "Consumption of the fungus results in acute gastrointestinal symptoms of nausea, vomiting, colicky abdominal pain and diarrhea. The toxins responsible are unknown to date. It has been reported as edible if the acrid tips are removed.",
+   "lookalikes": "There are several other Ramaria species with yellow-tipped, salmon-coloured branches, including R. leptoformosa, R. neoformosa, R. raveneliana and R. rubricarnata. These are distinguished from R. formosa most reliably using microscopic characteristics. One guide recommends that all old coral fungi should be avoided for consumption."
+  }
+ },
+ "photo": {
+  "file": "photos/ramaria-formosa.webp",
+  "author": "Agnes Monkelbaan",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hortus_Haren_18-10-2021._(actm.)_05.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1257786",
+  "gbifTaxonKey": 5238663,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Ramaria formosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=229922330"
+  },
+  "englishWikipedia": {
+   "title": "Ramaria formosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1296933693"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

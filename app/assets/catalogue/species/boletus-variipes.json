@@ -1,0 +1,100 @@
+{
+ "id": "boletus-variipes",
+ "scientificName": "Boletus variipes",
+ "scientificNameAuthorship": "Peck",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Cèpe à pied variable",
+  "en": null
+ },
+ "aliases": [
+  "Boletus fagicola",
+  "Boletus variipes var. fagicola A.H.Sm. & Thiers"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 612,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    18,
+    72,
+    204,
+    159,
+    85,
+    68,
+    6,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus variipes, le Bolet à pied variable est une espèce de champignons basidiomycètes excellents comestibles du genre Boletus dans la famille des Boletaceae. Ce bolet se caractérise par son chapeau finement velouté jeune, souvent craquelé-aréolé, coloré de divers tons de brun, sa face poroïde jaune olivacé à maturité et par son pied réticulé sur toute la longueur. Phylogénétiquement, il semble que ce soit l'ancêtre de tous les Cèpes, c'est en effet le MRCA d'un des cinq clades d’edulis sensu lato : Boletus aereus. Sa variété fagicola semble être une espèce à part entière divisée en deux clades, l'un en Amérique du nord l'autre en Amérique centrale, MRCA du groupe edulis sensu lato.",
+   "description": "chapeau de 6–12 cm de diam., convexe puis largement convexe à subétalé.\nCuticule: sèche, finement veloutée, souvent craquelé-aréolé avec l'âge, brun jaunâtre, parfois avec des tons orangés ou grisâtres, à marge unie.\nChair : chair blanche, immuable à la coupe, à deur et saveur indistinctes\nHyménium: la face des tubes blanche puis jaune olivacé à maturité, immuable au froissement. Les pores circulaires et petit, 1-2 par mm La couche de tubes est concolore à la face poroïde, 1–3 cm de longueur.\nStipe : le pied de 6-12 x 1,5–3 cm, subégal à élargi vers la base, plein, sec, orné de réticulations pâles sur fond brunâtre à brun foncé. La réticulation sur son stipe est souvent (mais pas toujours) de premier plan et de couleur blanchâtre, contrastant avec la surface de l'axe brunâtre. Le voile partiel absent.\nSporée : spores subfusiformes, lisses, jaunes, 12-14 x 4-4,5 µs. Les spores sont brun-olive",
+   "habitat": "Aux philippines, il mycorhise avec Pinus kesiya. Les deux clades de fagicola seraient des espèces proches mais différentes dont un clade est signalée au Michigan et en Pensilvanie, l'autre clade au Costa Rica et à Belize. Dispersé ou grégaire; sur sol mal drainé, occasionnels sous chênes et les hêtres, Fagus grandifolia.",
+   "edibility": "Excellent comestible.",
+   "lookalikes": "Certainement avec Boletus reticulatus mais qui n'existe pas sur le continent américain, et Xanthoconium affine diffère par son pied tout au plus réticulé à l'apex et par sa sporée jaune brunâtre à ocre brunâtre, sans teinte olive."
+  },
+  "en": {
+   "intro": "Boletus variipes is a species of bolete fungus in the family Boletaceae. It is native to North America and mycorrhizal with hardwoods. It is an edible mushroom.",
+   "description": "Boletus variipes has a dry tan or brown-gray cap, which is broad, convex to almost flat, between 6 and 20 centimetres (2+1⁄2 and 8 inches) wide, with a tendency to become cracked or finely patched in maturity. The pore surface below is white when young (when the pores appear \"stuffed\"), yellowing to olive as the spores mature, with a density of 1 to 2 pores per millimetre. The stipe is whitish to brown, frequently reticulated, between 8 and 15 cm (3 and 6 in) long and 1 to 3.5 cm (1⁄2 to 1+1⁄2 in) thick, equal or wider in the middle or towards the base.\nThe flesh does not discolor when cut or bruised. The spore print is olive brown.",
+   "habitat": "Boletus variipes is common throughout eastern North America and has been documented in Costa Rica. It is mycorrhizal with hardwoods, particularly oaks.",
+   "lookalikes": "Boletus variipes is closely related to Boletus edulis."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-variipes.webp",
+  "author": "Patrick Harvey (pg_harvey) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_variipes_108046.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909371",
+  "gbifTaxonKey": 7240439,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus variipes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=154419607"
+  },
+  "englishWikipedia": {
+   "title": "Boletus variipes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1332833687"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

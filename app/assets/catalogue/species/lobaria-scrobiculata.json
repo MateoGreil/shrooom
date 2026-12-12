@@ -1,0 +1,125 @@
+{
+ "id": "lobaria-scrobiculata",
+ "scientificName": "Lobaria scrobiculata",
+ "scientificNameAuthorship": "(Scop.) P.Gaertn.",
+ "family": "Lobariaceae",
+ "name": {
+  "fr": "Lobaire piquée",
+  "en": "Textured Lung Lichen"
+ },
+ "aliases": [
+  "Endocarpon melastomum P.Gaertn., B.Mey. & Scherb.",
+  "Endocarpon verrucosum (Huds.) Wallr.",
+  "Lichen scrobiculatus Scop.",
+  "Lichen scrobiculatus With.",
+  "Lichen verrucosus Brot.",
+  "Lichen verrucosus Huds.",
+  "Lobaria alaskana",
+  "Lobaria scrobiculata (Scop.) DC.",
+  "Lobaria scrobiculata (Scop.) P.Gaertn.",
+  "Lobaria scrobiculata var. negativa",
+  "Lobaria verrucosa (Huds.) Hoffm.",
+  "Lobarina scrobiculata (Scop.) Nyl.",
+  "Lobarina verrucosa (Huds.) Gyeln.",
+  "Lobarina verrucosa (Huds.) Gyeln. ex Räsänen",
+  "Parmelia scrobiculata (Scop.) Ach.",
+  "Platisma verrucosum (Huds.) Frege",
+  "Platysma verrucosum (Huds.) Frege",
+  "Pseudocyphellaria scrobiculata (Scop.) J.Blum, 1975",
+  "Pseudocyphellaria scrobiculata (Scop.) O.B.Blum",
+  "Pulmonaria verrucosa Hoffm.",
+  "SH1524797.08FU",
+  "SH221494.07FU",
+  "Sticta scrobiculata (Scop.) Ach.",
+  "Sticta verrucosa (Huds.) Fink",
+  "Stictina scrobiculata (Scop.) Nyl.",
+  "Stictina verrucosa (Hoffm.)",
+  "Stictina verrucosa (Huds.) Szatala",
+  "Lobarina scrobiculata (Scop.) Nyl. ex Cromb."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 42583,
+   "byMonth": [
+    954,
+    903,
+    1465,
+    1585,
+    3094,
+    5760,
+    5693,
+    7153,
+    7658,
+    5622,
+    2015,
+    681
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lobaria scrobiculata est une espèce de lichensépiphyte de la famille des Lobariaceae. Ses photobiontes sont des cyanobactéries alors que l'espèce proche Lobaria pulmonaria est associée à des algues vertes. Cette espèce se rencontre presque partout dans le Monde (répartition subcosmopolite)."
+  },
+  "en": {
+   "intro": "Lobaria scrobiculata, commonly known as the textured lungwort, is a large foliose, epiphyticlichen in the family Peltigeraceae.",
+   "description": "The thallus of L. scrobiculata has broad, concave and rounded lobes, rather wider than in Lobaria pulmonaria. The upper surface has large shallow depressions (scrobiculate, hence the specific name). Blue-grey soredia, the asexual reproductive bodies, are always present along ridges and on the margins. The thallus has a blue-grey colour and pliable texture when hydrated but assumes a light grey or yellow-grey colour and papery texture when dehydrated. The underside is covered by light brown tomentum and rhizines except on raised areas that correspond to the depressions on the upper surface. Fungal fruit bodies (ascocarps), rarely present, are small dark red discs with a thick inflexed margin. Thallus lobes grow away from the substrate in irregular patches as in L. pulmonaria but unlike the more regular rounded and flattened colonies of L. quercizans, L. amplissima and L. virens. The algal symbiont is the cyanobacteriumNostoc, in contrast to the green algae in most other species of Lobaria.",
+   "habitat": "Lobaria scrobiculata is mostly found in temperate climates (Köppen climate classification Cf and Df climates, especially Cfb and Dfb) which have high rainfall, especially coastal districts of north west Europe, north eastern North America and north western North America, but there are also a few known occurrences in warmer countries such as Kenya. The distribution records are possibly very incomplete and biased towards Europe and North America. The map data at www.discoverlife.org shows the worldwide distribution of some of the recorded locations for L. scrobiculata.\nIn southern England, which may be representative of lowland western Europe, Lobaria species are very restricted in their distribution, in part because of a history of air pollution, forest loss and fragmentation but also because the climate is sub-optimal with relatively low rainfall. In contrast the cool, moist and mountainous regions of north west Scotland have a relatively high frequency of L. scrobiculata on suitable trees.\nIn Iceland it is found in only one location in the outermost Snæfellsnes Peninsula and is listed as critically endangered (CR)."
+  }
+ },
+ "photo": {
+  "file": "photos/lobaria-scrobiculata.webp",
+  "author": "Richtid",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lobaria_scrobiculata_R1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2715844",
+  "gbifTaxonKey": 10116551,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Lobarina scrobiculata (Scop.) Nyl. ex Cromb."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lobaria scrobiculata",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232618502"
+  },
+  "englishWikipedia": {
+   "title": "Lobaria scrobiculata",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1317849142"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "tuber-magnatum",
+ "scientificName": "Tuber magnatum",
+ "scientificNameAuthorship": "Picco",
+ "family": "Tuberaceae",
+ "name": {
+  "fr": "Truffe du Piémont",
+  "en": "White Truffle"
+ },
+ "aliases": [
+  "Truffe blanche",
+  "Truffe blanche d'Alba",
+  "Tuber magnatum",
+  "Choiromyces gangliodes f. magnatum (Picco) Zobel",
+  "Rhizopogon magnatus (Picco) Corda",
+  "Tuber griseum Borch",
+  "Tuber griseum Borch ex Pers., 1801",
+  "Tuber magnatum var. vittadinii Daprati"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "La truffe blanche (Tuber magnatum), appelée aussi truffe blanche d'Alba ou truffe du Piémont, est une espèce de champignonsascomycètes comestibles, de la famille des Tuberaceae.\nPrésente principalement en Italie et découverte plus récemment en France, cette truffe est très appréciée. La diminution de sa récolte, ces dernières années, a provoqué une augmentation importante de son prix (jusqu'à 5 000 €/kg).",
+   "description": "• Sporophore\n• Il mesure entre 2 et 9 cm, il est globuleux, irrégulier, velouté et de couleur ocre.\n• Péridium\n• Le péridium a une superficie lisse, de couleur ocre jaune ou jaune-olive, parfois gris-verdâtre.\n• Glèba (chair)\n• Blanche, d'aspect marbré, elle prend avec le temps une coloration à taches rougeâtres sur fond gris. Arôme intense, caractéristique, avec des tons qui rappellent le gaz méthane (pour être précis, le gaz méthane n'a pas d'odeur, il est odorisé avec du tétrahydrothiophène pour la distribution domestique) ou le fromage fermenté.",
+   "habitat": "Champignon symbiotique, souterrain (hypogé), il pousse sous terre à des profondeurs pouvant aller de quelques centimètres à plus d'un mètre en association avec des feuillus (peupliers, tilleuls, noisetier, chênes etc.) dans les sols argileux, souvent le long des cours d'eau, en été-automne-hiver.\nDepuis quelques années, la recherche agronomique en France via l'Institut national de recherche pour l'agriculture, l'alimentation et l'environnement a permis, après 20 ans d'errance et d'impasses, de développer une méthode fiable de culture de la truffe blanche."
+  },
+  "en": {
+   "intro": "Tuber magnatum, the white truffle (Italian: tartufo bianco d'Alba), is a species of truffle in the order Pezizales and family Tuberaceae. It is mainly found in Italy, but also in other parts of Southern Europe, as well as Thailand.",
+   "description": "Fruiting in autumn, they can reach 12 centimetres (4+1⁄2 inches) in diameter and 500 grams (18 ounces), though are usually much smaller. The flesh is pale cream or brown with white marbling.\nOutcrossing is known to occur in T. magnatum, though whether it is heterothallic remains unclear.",
+   "habitat": "It is found mainly in the Langhe and Montferrat areas of the Piedmont region in northern Italy and, most famously, in the countryside around the cities of Alba and Asti.Acqualagna, in the northern part of the Marche near Urbino is another center for the production and commercialization of white truffles, and its annual festival is one of the most important in Italy. They can also be found in Molise, Abruzzo and in the hills around San Miniato, in Tuscany.\nWhite truffles have also been found in Croatia (Istria, Motovun forest along the Mirna river), in the Ticino and Geneva cantons of Switzerland, in south-east France, in Sicily, Hungary, Serbia, Slovenia (along the Dragonja and Rizana river), Greece, and in Thailand.\nIn recent years, the search for truffles became very popular in Bosnia and Herzegovina. Especially abundant occurrence is recorded in the regions of Vlašić, Lisina and Kozara, and lately, after discovery of its presence, in the western part of the Herzegovina region, around the village of Služanj and the town of Čitluk."
+  }
+ },
+ "photo": {
+  "file": "photos/tuber-magnatum.webp",
+  "author": "Nicolò Oppicelli (Nicolò Oppicelli) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tuber_magnatum_Picco_690635.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2360313",
+  "gbifTaxonKey": 5258456,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Truffe blanche",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238354143"
+  },
+  "englishWikipedia": {
+   "title": "Tuber magnatum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383000883"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

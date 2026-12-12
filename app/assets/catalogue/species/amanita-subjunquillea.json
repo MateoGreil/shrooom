@@ -1,0 +1,84 @@
+{
+ "id": "amanita-subjunquillea",
+ "scientificName": "Amanita subjunquillea",
+ "scientificNameAuthorship": "S.Imai",
+ "family": "Amanitaceae",
+ "name": {
+  "fr": null,
+  "en": "East Asian Death Cap"
+ },
+ "aliases": [
+  "Amanita subjunquillea var. alba Zhu L.Yang",
+  "Amanitina subjunquillea (S.Imai) E.-J.Gilbert"
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Amanita subjunquillea (en japonais Tamago-take-modoki (擬 卵 茸)) est une espèce de champignons appartenant au genre Amanita, présente en Asie de l'Est et du Sud. Proche de l'Amanite jonquille, elle provoque aussi des empoisonnements mortels.",
+   "description": "Amanita subjunquillea produit un sporophore au chapeau jaune ocracé, à bord plus clair, mesurant de 3 à 7 cm, large, conique et convexe, puis plat, lisse, glabre, visqueux et rarement strié. Sa chair est blanche, fine, sans odeur ni goût. Ses lamelles sont libres et blanches. Son pied mesure de 6 à 11 cm de long. Il est épais, plein, effilé vers le haut et s'évasant vers le bas, coloré de blanchâtre à jaunâtre voire de brunâtre et fibrilleux à squamuleux. Son anneau apical est une fine membrane rayée de blanc et de jaunâtre. Sa volve membraneuse est blanche ou brune et présente 2 à 3 lobes. Ce champignon produit des spores hyalines, globuleuses à presque globuleuses, mesurant de 7 à 8 μm de long pour 7 à 7,5 μm de large.",
+   "habitat": "Amanita subjunquillea est une espèce automnale de sous-bois, solitaire ou dispersée. Décrite depuis le Japon, elle est présente en Asie de l'Est et dans le sous-continent indien.",
+   "edibility": "Initialement peu reportée, la toxicité d'Amanita subjunquillea a été bien établie. Une étude coréenne révèle que ce champignon entraîne des effets similaires à l'Amanite phalloïde, c'est-à-dire des symptômes gastro-intestinaux, une hépatotoxicité et un taux de mortalité de 12,5 %."
+  },
+  "en": {
+   "intro": "Amanita subjunquillea, also known as the East Asian death cap, is a mushroom of the large genus Amanita, which occurs in East and Southeast Asia. Potentially deadly if ingested, it is closely related to the death cap A. phalloides.\nInitially little reported, the toxicity of A. subjunquillea has been well established; a study in Korea revealed it to have similar effects to A. phalloides, namely delayed gastrointestinal symptoms, hepatotoxicity, and a 12.5% mortality. The species killed five people out of six who ingested them in Hebei, China, in 1994.\nAn all-white variety, Amanita subjunquillea var. alba is known from southwestern China, Japan, and Northern India."
+  }
+ },
+ "photo": {
+  "file": "photos/amanita-subjunquillea.webp",
+  "author": "ヘブンリーブルー",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tamagotakemodoi.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1615505",
+  "gbifTaxonKey": 7241999,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Amanita subjunquillea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=223687774"
+  },
+  "englishWikipedia": {
+   "title": "Amanita subjunquillea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389966716"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

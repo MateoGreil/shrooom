@@ -1,0 +1,126 @@
+{
+ "id": "auricularia-nigricans",
+ "scientificName": "Auricularia nigricans",
+ "scientificNameAuthorship": "(Sw.) Birkebak, Looney & Sánchez-García",
+ "family": "Auriculariaceae",
+ "name": {
+  "fr": "Champignon oreilles noires",
+  "en": "Black-eared fungus"
+ },
+ "aliases": [
+  "Champignon noir",
+  "? nigra Sw.",
+  "Auricula nigra (Sw.) Kuntze",
+  "Auricula polytricha (Mont.) Kuntze",
+  "Auricularia auricula-judae subsp. polytricha (Mont.) Rick, 1958",
+  "Auricularia auricula-judae var. polytricha (Mont.) Rick",
+  "Auricularia leucochroma Kobayasi",
+  "Auricularia nigra (Sw.) Earle",
+  "Auricularia nigrescens (Sw.) Farl.",
+  "Auricularia polytricha (Mont.) Sacc.",
+  "Auricularia polytricha f. leucochroma (Kobayasi) Kobayasi",
+  "Auricularia polytricha f. tenuis Kobayasi",
+  "Exidia polytricha Mont.",
+  "Hirneola nigra (Sw.) Fr.",
+  "Hirneola nigricans (Sw.) P.W.Graff",
+  "Hirneola polytricha (Mont.) Fr.",
+  "Lachnea nigra (Sw.) Sacc.",
+  "Peziza nigrescens Sw.",
+  "Peziza nigricans Sw.",
+  "Scutellinia nigra (Sw.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 1610,
+   "byMonth": [
+    107,
+    87,
+    116,
+    163,
+    153,
+    120,
+    109,
+    144,
+    146,
+    198,
+    144,
+    123
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le champignon noir est un champignonbasidiomycètes de la famille des Auriculariaceae. C'est un champignon cartilagineux en forme d'oreille qui pousse sur le bois mort. Il est largement cultivé en Asie et fait partie des traditions culinaires notamment chinoise et japonaise depuis de nombreux siècles. Il est habituellement cité sous le nom scientifiqueAuricularia polytricha, mais ce taxon est considéré depuis 2013 comme un synonyme de Auricularia nigricans, dont la distribution serait limitée au continent américain.",
+   "description": "C'est un champignon en forme d'oreille, sans pied (sessile), qui mesure entre 2 et 15 cm de large. Il est généralement gris violacé à brun terne et couvert de poils fins. La surface interne est lisse, ridée vers le centre et retournée vers les bords extérieurs. La texture est gélatineuse et ferme.",
+   "habitat": "Le champignon pousse sur les troncs ou les souches des conifères et des feuillus, en particulier les chênes, les saules, les robiniers, les mûriers et les acacias. Il apparaît généralement dans les sols riches en débris de bois des forêts tempérées pendant les saisons fraîches et humides. On le rencontre du niveau de la mer jusqu'à la limite des arbres.",
+   "edibility": "Le champignon noir est comestible et largement cultivé pour l'alimentation, surtout en Chine et en Asie du Sud-Est. Bien qu'assez insipide, il est apprécié pour sa texture gélatineuse croquante et il potentialiserait le goût des autres aliments. Il est surtout utilisé séché, présentant l'avantage de se réhydrater rapidement en reprenant sa forme initiale."
+  },
+  "en": {
+   "intro": "Auricularia nigricans is a species of fungus in the family Auriculariaceae. Basidiocarps (fruitbodies} are gelatinous, ear-like, and grow on dead wood of broadleaf trees. It is found in southern and eastern Asia, North America, South America and the Caribbean.\nThe name Auricularia polytricha, when used by authors from the Americas, is a synonym of A. nigricans. When used by Asian authors, it likely refers instead to Auricularia cornea.",
+   "description": "Auricularia nigricans forms thin, rubbery-gelatinous fruit bodies that are ear-shaped and up to 60 mm (2.4 in) across and 4 mm (0.16 in) thick. The fruitbodies occur singly or in clusters. The upper surface is densely tomentose and ash-grey to yellowish brown. The spore-bearing underside is smooth and pinkish to brown.\nThe microscopic characters are typical of the genus Auricularia. The basidia are tubular, laterally septate, 50–75 × 3–6.5 μm. The spores are allantoid (sausage-shaped), 14.5–17 × 5–7 μm. The surface hairs are 650–1080 μm long.",
+   "habitat": "Auricularia nigricans is a wood-rotting species, typically found on dead attached or fallen wood of broadleaf trees. It is widely distributed in the Americas, from Louisiana and the Caribbean south to Argentina, but is not currently known elsewhere.",
+   "lookalikes": "Auricularia cornea is similar but has much shorter surface hairs 200–400 μm long."
+  }
+ },
+ "photo": {
+  "file": "photos/auricularia-nigricans.webp",
+  "author": "Pieria (Uploader and Photographer)",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Auricularia_polytricha.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q81165513",
+  "gbifTaxonKey": 7351381,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Champignon noir",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=225230511"
+  },
+  "englishWikipedia": {
+   "title": "Auricularia nigricans",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1345486492"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

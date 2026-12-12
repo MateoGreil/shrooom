@@ -1,0 +1,66 @@
+{
+ "id": "amanita-chepangiana",
+ "scientificName": "Amanita chepangiana",
+ "scientificNameAuthorship": "Tulloss & Bhandary",
+ "family": "Amanitaceae",
+ "name": {
+  "fr": null,
+  "en": "Chepang Slender Caesar"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Amanita chepangiana est une espèce de champignonsbasidiomycètes du genreAmanita, de la famille des Amanitaceae. Découverte en Chine, elle est proche par sa morphologie de l'espèce méditerranéenne Amanita caesarea. Elle est parfois vendue sur les marchés locaux en Chine et au Népal.",
+   "description": "Tout le sporophore est pratiquement blanc avec une légère teinte grisâtre, brunâtre ou jaunâtre de la cuticule au centre du chapeau. Son chapeau convexe n'est pas umboné comme celui des amanites mortelles Amanita virosa et Amanita verna. Elle garde parfois un anneau.",
+   "habitat": "Amanita chepangiana se trouve dans les écotopes des Fagaceae et des Dipterocarpaceae, en Chine et dans la péninsule de l'Asie du Sud-Est jusqu'au Népal."
+  },
+  "en": {
+   "intro": "Amanita chepangiana, commonly known as the Chepang slender Caesar, is a species of agaric fungus in the family Amanitaceae native to China and southern Asia.\nIn parts of Yunnan, China, the species is traditionally consumed. However, toxicity analysis found out at least one type of amatoxin and phallotoxin each within the species. Since it is difficult to distinguish from other lethal species, human consumption is generally not recommended."
+  }
+ },
+ "photo": {
+  "file": "photos/amanita-chepangiana.webp",
+  "author": "New York Botanical Garden",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_chepangiana_(holotype)_1.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2841081",
+  "gbifTaxonKey": 5452342,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Amanita chepangiana",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=211418175"
+  },
+  "englishWikipedia": {
+   "title": "Amanita chepangiana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1196185433"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

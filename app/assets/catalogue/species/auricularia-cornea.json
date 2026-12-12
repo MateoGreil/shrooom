@@ -1,0 +1,109 @@
+{
+ "id": "auricularia-cornea",
+ "scientificName": "Auricularia cornea",
+ "scientificNameAuthorship": "Ehrenb.",
+ "family": "Auriculariaceae",
+ "name": {
+  "fr": "Champignon noir",
+  "en": "Ear fungus"
+ },
+ "aliases": [
+  "Auricula cornea (Ehrenb.) Kuntze",
+  "Exidia cornea (Ehrenb.) Fr.",
+  "Hirneola cornea (Ehrenb.) Fr."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 6204,
+   "byMonth": [
+    391,
+    310,
+    382,
+    990,
+    750,
+    747,
+    611,
+    432,
+    379,
+    454,
+    423,
+    335
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Auricularia cornea est un vrai champignon (Eumycète) de la famille des Auriculariaceae. On parle communément du champignon oreilles, par rapport avec sa forme et sa texture gélatineuse.",
+   "description": "Les sporophores (partie sortant du sol d’un champignon) poussent souvent en groupes sur du bois mort. Le chapeau est en forme de coquille ou d’oreille, jusqu'à 10 cm de diamètre, de consistance élastique et cartilagineuse, fixé par le sommet ou latéralement au substrat. Une couche externe peut s’en détacher, celle-ci est ondulée, toujours pubescente brune à brun clair, et finalement blanchâtre sale (au cours du développement du sporophore). La marge du chapeau est lisse, égale, parfois enroulée ou récurvée. La surface inférieure, toujours globalement lisse est brun-pourpre à brun-rougeâtre, parfois poudrée de blanc avec l'âge. Le pied est absent ou très court, n'excédant pas 2 à 4 mm de diamètre et de longueur. La chair est élastique et tenace. Ce champignon a peu d’odeur, et le goût n’est pas très prononcé. A. delicata est une espèce voisine, également pantropicale. Elle se distingue de A. cornea par une surface hyméniale (le dessous du chapeau) nettement poreuse. Les deux espèces sont parfois trouvées côte à côte sur le même substrat. Ce sont des champignons qui dégradent la matière végétale morte ou vivante pour s’en nourrir.",
+   "habitat": "A. cornea se développe sur les bois morts. L’espèce a une large amplitude écologique : forêts dense humide voire sèche, galerie, de montagne, et claires. On parle d’une espèce généraliste.\nElle est présente sur l'ensemble des continents, avec une prédominance pour l'Océanie. Les pays francophones concernés par la dition sont à tout le moins la Côte d'Ivoire, le Québec et la Nouvelle Calédonie."
+  },
+  "en": {
+   "intro": "Auricularia cornea, also known as hairy wood ear or black wood ear (due to similarities to auricularia heimuer), is a species of fungus in the order Auriculariales. It is commercially cultivated in China, being a popular ingredient in many Chinese dishes and used in traditional Chinese medicine.",
+   "description": "The fruit bodies are solitary or clustered, ear-shaped, laterally attached to wood, sometimes by a very short stalk, elastic, gelatinous, pale brown to reddish brown, rarely white, up to 9 centimetres (3+1⁄2 inches) wide and 2 mm thick. The upper surface is densely hairy and the lower surface is smooth.\nMicroscopically, the hairs on the upper surface are thick-walled, 180–425 × 6–9 μm. The basidia are cylindrical, hyaline, three-septate, 60–75 × 4–6 μm. The spores are hyaline, allantoid (sausage-shaped), and 14–16.5 × 4.5–6 μm.",
+   "habitat": "Auricularia cornea grows on dead fallen or standing wood of broadleaf trees. The species is widely distributed in southern Asia, Africa, Australasia, the Pacific Islands, and South America."
+  }
+ },
+ "photo": {
+  "file": "photos/auricularia-cornea.webp",
+  "author": "Michael (inski)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Auricularia_cornea_32082.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10422716",
+  "gbifTaxonKey": 5249287,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Auricularia cornea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=217403545"
+  },
+  "englishWikipedia": {
+   "title": "Auricularia cornea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389043545"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

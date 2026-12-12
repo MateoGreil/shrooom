@@ -1,0 +1,161 @@
+{
+ "id": "flammulina-velutipes",
+ "scientificName": "Flammulina velutipes",
+ "scientificNameAuthorship": "(Curtis) Singer",
+ "family": "Physalacriaceae",
+ "name": {
+  "fr": "Collybie à pied velouté",
+  "en": "Velvet Shank"
+ },
+ "aliases": [
+  "Énoki",
+  "Enokitake",
+  "Agaricus atropes Schumach.",
+  "Agaricus fuscipes Vahl",
+  "Agaricus nigripes Bull., 1788",
+  "Agaricus sphinx Batsch",
+  "Agaricus velutipes Curtis",
+  "Agaricus velutipes var. atropes (Schumach.) Fr.",
+  "Agaricus velutipes var. fuscipes (Vahl) Fr.",
+  "Agaricus velutipes var. rubescens Cooke",
+  "Agaricus velutipes var. rubescens Curtis",
+  "Agaricus velutipes var. rufipes J.Kickx f.",
+  "Agaricus velutipes var. sphinx (Batsch) Pers.",
+  "Collybia eriocephala Rea",
+  "Collybia lactea Quél., 1880",
+  "Collybia veluticeps Rea",
+  "Collybia velutipes (Curtis) P.Kumm.",
+  "Collybia velutipes f. aestivalis Singer",
+  "Collybia velutipes f. curta Killerm.",
+  "Collybia velutipes f. microspora J.E.Lange, 1938",
+  "Collybia velutipes var. alba Cool",
+  "Collybia velutipes var. lacte (Quél.) Rea",
+  "Collybia velutipes var. lactea (Quél.) Rea",
+  "Collybia velutipes var. nana Brunaud",
+  "Collybia velutipes var. praecox F.H.Møller",
+  "Collybia velutipes var. pusilla Trog",
+  "Collybia velutipes var. rubescens Cooke",
+  "Collybia velutipes var. solida Jacobashch",
+  "Collybia velutipes var. spongiosa Peck",
+  "Collybidium velutipes (M.A.Curtis) Earle, 1909",
+  "Flammulina velutipes (Curtis) P.Karst.",
+  "Flammulina velutipes f. brevipes Blanco-Dios",
+  "Flammulina velutipes f. vinaceoroseolus P.Zhang",
+  "Flammulina velutipes subsp. alba Quél.",
+  "Flammulina velutipes var. alba (Quél.) Anon.",
+  "Flammulina velutipes var. campolameirana Blanco-Dios",
+  "Flammulina velutipes var. cytiseicola Blanco-Dios",
+  "Flammulina velutipes var. himalayana Z.W.Ge, Kuan Zhao & Zhu L.Yang",
+  "Flammulina velutipes var. lactea (Quél.) Bas",
+  "Flammulina velutipes var. radicans Wichanský",
+  "Flammulina velutipes var. velutipes",
+  "Gymnopus velutipes (Curtis) Gray",
+  "Myxocollybia velutipes (Curtis) Singer",
+  "Paxillus veluticeps (Cooke & Massee) Singer, 1955",
+  "Pleurotus velutipes (Curtis) Quél.",
+  "Pleurotus velutipes var. lacteus Quél."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 37974,
+   "byMonth": [
+    10157,
+    5510,
+    2455,
+    837,
+    224,
+    44,
+    72,
+    171,
+    1280,
+    3800,
+    5121,
+    8303
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Flammulina velutipes est une espèce de champignon comestible de la famille des Physalacriaceae, appelé communément collybie à pied velouté ou désigné par son nom japonaisenokitaké, abrégé en enoki.",
+   "description": "• Chapeau plat de 5-10 cm, visqueux, jaune orangé à fauvâtre vif.\n• Lames larges, peu serrées, crème ochracé.\n• Stipe de 5 cm, typiquement velouté de brun roux sombre à noirâtre vers la base, sommet blanc jaunâtre glabre.\n• Sporée blanche. Dermatocystides et poils gélifiés.\nChair pâle, odeur faible, \"métallique\". Bon comestible à l'état très jeune, cultivé au Japon depuis 1969 sous le nom de Enokitaké avec une méthode d'allongement du pied, devenant alors très tendre pour être consommés en soupe comme des vermicelles.",
+   "habitat": "Sur bois mort de feuillus (en particulier de Salix, Fagus et Alnus), parfois sur arbres vivants et affaiblis, en hiver. En bouquets."
+  },
+  "en": {
+   "intro": "Flammulina velutipes, the velvet foot, velvet stem, velvet shank or wild enoki, is a species of gilled mushroom in the family Physalacriaceae. The species occurs in Europe and North America.",
+   "description": "Flammulina velutipes grows up to 10 centimetres (4 in) tall and wide. The cap is light orange, darker toward the center. The stem fades to a darker color near the base. The flesh of the cap is yellow, while that of the stem is brown. The odour and flavour are pleasant. The spore print is white.",
+   "habitat": "The species occurs throughout Europe (October to February) and in North America (through May in the east).\nVelvet shank is saprotrophic especially on dead or dying elm, as well as ash, beech and oak.",
+   "lookalikes": "It may resemble F. populicola and F. lupinicola. Marasmiellus dichrous and Xeromphalina tenuipes are also similar. Caution should be warranted when collecting this species, as it can closely resemble and grow in similar habitats as the deadly poisonous Galerina marginata. However, that species has a rusty brown spore print."
+  }
+ },
+ "photo": {
+  "file": "photos/flammulina-velutipes.webp",
+  "author": "Eric Steinert",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Flammulina_velutipes_04.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q372893",
+  "gbifTaxonKey": 3341441,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Flammulina velutipes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=237949547"
+  },
+  "englishWikipedia": {
+   "title": "Flammulina velutipes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389977802"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

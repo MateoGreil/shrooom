@@ -1,0 +1,127 @@
+{
+ "id": "bovista-plumbea",
+ "scientificName": "Bovista plumbea",
+ "scientificNameAuthorship": "Pers.",
+ "family": "Lycoperdaceae",
+ "name": {
+  "fr": "Boviste couleur de plomb",
+  "en": "Grey Puffball"
+ },
+ "aliases": [
+  "Bovista brevicauda Velen.",
+  "Bovista ovalispora Cooke & Massee",
+  "Bovista plumbea f. brevicauda (Velen.) F.Šmarda",
+  "Bovista plumbea subsp. brevicauda (Velen.) F.Šmarda, 1958",
+  "Bovista plumbea subsp. flavescens Hruby, 1930",
+  "Bovista plumbea subsp. ovalispora (Cooke & Massee) F.Šmarda, 1958",
+  "Bovista plumbea subsp. plumbea",
+  "Bovista plumbea var. brevicauda (Velen.) F.Šmarda",
+  "Bovista plumbea var. flavescens Hruby",
+  "Bovista plumbea var. ovalispora (Cooke & Massee) F.Šmarda",
+  "Bovista suberosa Fr.",
+  "Bovista tunicata Fr., 1829",
+  "Endoneurum suberosum (Fr.) Czern.",
+  "Globaria plumbea (Pers.) Quél.",
+  "Globaria plumbea var. suberosa (Fr.) Quél.",
+  "Globaria tunicata (Fr.) Quél., 1873",
+  "Lycoperdon bovista Sowerby",
+  "Lycoperdon ovalisporum (Cooke & Massee) Massee",
+  "Lycoperdon plumbeum Vittad.",
+  "Lycoperdon suberosum (Fr.) Bonord.",
+  "Sackea plumbea (Pers.) Rostk."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "inedible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 8106,
+   "byMonth": [
+    134,
+    120,
+    160,
+    380,
+    502,
+    579,
+    719,
+    1166,
+    1573,
+    1702,
+    815,
+    256
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Boviste plombée (Bovista plumbea) est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae. C'est un champignon en forme de boule blanche, qui a la particularité de se détacher de son substrat quand il vieillit et de se déplacer alors au gré du vent. Lorsque son enveloppe extérieure sèche et se craquèle, elle laisse apparaître une membrane inférieure couleur de plomb, qui lui vaut son nom. Elle est commune et largement répartie dans l'hémisphère nord, et apparait dans les milieux herbeux en été et en automne. C'est un champignon comestible lorsqu'il est jeune.",
+   "description": "Le basidiome est globuleux, un peu déprimé, et mesure de 1,5 à 5 cm de diamètre. Sa base, qui est souvent plissée, est reliée au substrat par des filaments qui se rompent à maturité et lui permettent de rouler sous l'action du vent. L'enveloppe externe (exopéridium) est blanche et dépourvue d'aiguillons, et finit par se détacher en plaques fragiles pour découvrir la membrane interne (endopéridium). Celle-ci est papyracée, d'abord blanchâtre puis terne avec des reflets métalliques (comme du plomb), et s'ouvre par un pore circulaire lobé. La glèbe est blanche et ferme chez les jeunes spécimens, puis devient molle et brunit, pour devenir poudreuse à maturité. Sa saveur est neutre et son odeur faiblement fongique. La sporée est brun olive.\nLa Boviste plombée peut être confondue avec la Boviste noircissante (Bovista nigrescens), qui n'a cependant pas cette teinte de plomb. Elle ressemble aussi à la Boviste en boule (Bovista pila), qui est plus grande et reliée par un cordon mycélien basal unique. Certaines vesses-de-loup, comme Lycoperdon echinatum, Lycoperdon marginatum, ou Lycoperdon pulcherrimum, peuvent perdre leurs aiguillons et passer pour des bovistes. Elles restent cependant attachées au substrat, même à maturité. Disciseda bovista croît dans un « bac-à-sable » (comme un socle formé de sable et de mycélium) dont elle peut se détacher, mais elle n'est jamais globuleuse.",
+   "habitat": "C'est une espèce saprotrophe qui pousse en milieux herbeux ouverts, comme les pelouses, les pâturages, les parcs, les vieux vergers, les terrains de golf, les cimetières ou encore le long des routes. Elle apparait seule ou en groupes, entre juillet et octobre.\nLa Boviste plombée est commune et largement distribuée en Amérique du Nord, en Europe, en Asie, et dans le nord de la Nouvelle-Zélande.",
+   "edibility": "C'est un champignon comestible lorsque la glèbe est blanche et homogène, mais jugée de peu d'intérêt culinaire."
+  },
+  "en": {
+   "intro": "Bovista plumbea, commonly known as the tumbling puffball, tumbleball, or paltry puffball, is a small puffball mushroom. It is white when young and greyish in age. Easily confused with immature Bovista dermoxantha, it is attached to the substrate by a tuft of mycelium. It is commonly found in Western Europe and California.",
+   "description": "The fruiting body of the sporocarp is 1.5–3.5 centimetres (1⁄2–1+1⁄2 in) broad, attached to the substrate by a tuft of mycelium, and spherical to slightly compressed. The exoperidium is white, becoming buff to pale-tan and minutely tomentose, and sometimes areolate. It eventually flakes away, or peels off in sheets, the latter occurring at maturation in hot, dry conditions. In contrast, the endoperidium membranes are lead-grey, with or without adhering fragments of exoperidium.\nThe spores are 5.0–6.5 x 4.0–5.5 μm, ovoid, thick-walled, and nearly smooth, with a central oil droplet, and a 7.5–11.5 μm pedicel. The capillitium is composed of individual elements, rather than interwoven, main branches thick-walled, flexuous, rapidly tapering, forking more or less dichotomously, ochre-colored in KOH.\nThe spores are released via a small apical pore. The gleba is white, turning dingy yellowish, olive-brown, finally dark-brown and firm-textured. However, the subgleba and sterile base are usually absent. Fruiting occurs throughout the mushroom season.",
+   "habitat": "It is commonly found in Western Europe and California.\nIt often lives in scattered to clustered in disturbed areas, especially in sparse grass."
+  }
+ },
+ "photo": {
+  "file": "photos/bovista-plumbea.webp",
+  "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bovista_plumbea_128403.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q948856",
+  "gbifTaxonKey": 2535193,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bovista plumbea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241516371"
+  },
+  "englishWikipedia": {
+   "title": "Bovista plumbea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1297918468"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

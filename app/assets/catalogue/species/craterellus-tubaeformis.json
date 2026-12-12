@@ -1,0 +1,162 @@
+{
+ "id": "craterellus-tubaeformis",
+ "scientificName": "Craterellus tubaeformis",
+ "scientificNameAuthorship": "(Fr.) Quél.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Chanterelle en tube",
+  "en": "Funnel Chanterelle"
+ },
+ "aliases": [
+  "Chanterelle Grise",
+  "Chanterelle Modeste",
+  "Chanterelle d'Automne",
+  "Craterelle en tube",
+  "Agaricus cantharelloides Bull.",
+  "Agaricus cantharelloides Sowerby",
+  "Agaricus pruinatus Batsch",
+  "Cantharellus cantharelloides Quél.",
+  "Cantharellus infundibuliformis (Scop.) Fr.",
+  "Cantharellus infundibuliformis var. lutescens (Pers.) Corner",
+  "Cantharellus infundibuliformis var. nigricans Peck",
+  "Cantharellus infundibuliformis var. subramosus Bres.",
+  "Cantharellus tubaeformis Fr.",
+  "Cantharellus tubaeformis f. pallidus (Gillet) Neville & Alp.-Nov.",
+  "Cantharellus tubaeformis var. lutescens (Fr.) Gill.",
+  "Cantharellus tubaeformis var. lutescens J.E.Lange",
+  "Cantharellus tubaeformis var. pallidus Gillet",
+  "Cantharellus tubaeformis var. tubaeformis",
+  "Cantharellus tubaeformis var. zonatus Fr.",
+  "Cantharellus tubiformis var. tubiformis",
+  "Cantharellus xanthopus (Pers.) Duby",
+  "Chanterel infundibuliformis (Scop.) Murrill",
+  "Craterellus cantharelloides Quél., 1896",
+  "Craterellus cantharelloides var. lutescens (Pers.) Quél.",
+  "Craterellus tubaeformis f. pallidus (Gillet) Vila",
+  "Craterellus xanthopus (Pers.) Duby",
+  "Helvella cantharelloides Bull.",
+  "Helvella tubaeformis Bull., 1791",
+  "Helvella tubiformis Bull.",
+  "Hyponevris pruinata (Batsch) Paulet",
+  "Merulius cantharelloides (Bull.) J.F.Gmel.",
+  "Merulius cantharelloides (Bull.) Purton",
+  "Merulius fuligineus Pers.",
+  "Merulius fuligineus var. concolor Alb. & Schwein.",
+  "Merulius fuligineus var. pruinatus (Batsch) Pers.",
+  "Merulius helvelloides J.F.Gmel., 1792",
+  "Merulius hydrolips subsp. fuligineus (Pers.) Mérat, 1821",
+  "Merulius hydrolips var. fuligineus (Pers.) Mérat",
+  "Merulius infundibularis Kuntze",
+  "Merulius infundibuliformis Scop.",
+  "Merulius lutescens Pers.",
+  "Merulius pruinatus (Batsch) J.F.Gmel.",
+  "Merulius tubaeformis var. zonatus (Fr.) J.Becker",
+  "Merulius tubiformis Pers., 1825",
+  "Merulius tubiformis var. lutescens (Pers.) Pers.",
+  "Merulius villosus Pers., 1798",
+  "Merulius xanthopus Pers.",
+  "Peziza undulata Bolton",
+  "Trombetta lutescens (Pers.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 27784,
+   "byMonth": [
+    389,
+    92,
+    25,
+    90,
+    11,
+    43,
+    282,
+    2984,
+    10226,
+    9295,
+    3453,
+    894
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Craterellus tubaeformis, la Chanterelle en tube ou Chanterelle grise, est une espèce de champignonsbasidiomycètes comestibles de l'hémisphère nord du genre Craterellus dans la famille des Cantharellaceae. Elle est caractérisée par ses plus fourchus en forme de lames et ses teintes grises et jaunes.",
+   "description": "Son chapeau mesure 3 à 7 cm, il est convexe sur les sujets jeunes, mais devient rapidement déprimé, puis en entonnoir. Il est souvent percé en son centre d’un trou communiquant avec l’intérieur du pied. Sa couleur varie du brun au fauve avec des nuances grisâtres. La marge du chapeau est enroulée chez les sujets jeunes, sinueuse sur les plus âgés.\nL'hyménophore (dessous du chapeau) ne comporte pas de lames, mais des plis de couleur jaune ou gris argenté, fourchus près des bords, plus ou moins décurrents le long du pied.\nSon pied mesure 3 à 12 cm, il est de couleur jaune vif est relativement long et mince, flexueux et surtout creux.\nLa chair est mince, plus ou moins jaune, son odeur est faible.\nSes spores mesurent 11 x 9 µm, elles sont de couleur ochracé pâle, de texture lisse.",
+   "habitat": "La chanterelle en tube est un champignon saprophyte, qui pousse en groupes (souvent en lignes, parfois en cercles) dans les bois feuillus ou mixtes, parfois sous les résineux. Le sporophore apparait en milieu et fin d'automne jusqu'aux premières gelées sur la mousse et la litière, souvent à proximité de bois très pourri et dans des conditions très humides. On le retrouve partout en France.",
+   "edibility": "La Chanterelle en tube est un comestible réputé et très recherché, utilisable à l'état frais ou après dessiccation. Elle est vendue fraîche jusqu'au début de l'hiver sous l'appellation « chanterelle » ou « chanterelle grise ». Elle peut être surgelée et est excellente déshydratée. Il suffit alors de la tremper 30 minutes dans de l'eau tiède ou dans du lait avant de l'utiliser en cuisine. Elle ne perd rien de ses qualités gustatives.\nL'espèce fait partie des plus touchées par les contaminations de césium 137 à la suite de l'accident de Tchernobyl. Ces dernières, néanmoins, ne dépassent pas la limite admissible, donnée par les normes Européennes de contamination au césium 137.",
+   "lookalikes": "La Chanterelle en tube peut principalement se confondre avec d'autres espèces de Chanterelles tout aussi comestibles et des Omphales inoffensifs. Elle n'a qu'une seule confusion possible potentiellement dangereuse avec la Léotie lubrique. Concernant toutes les confusions possibles avec la Chanterelle en tube, voici les principales :\n• La Chanterelle jaune (Craterellus lutescens), qui est très semblable mais qui n'a pas de lames ; son hyménophore est presque lisse ou un peu ridé. De plus son odeur est bien plus fragrante et son pied est souvent d'un jaune plus vif ou alors tendant sur l'orange. Comestible réputé.\n• La Chanterelle noircissante (Craterellus melanoxeros), qui est aussi très semblable mais dont l'hyménophore est encore plus ramifié tout en étant moins net et plus lisse, avec des teintes lilas. De plus son chapeau et son pied tendent plus vers le jaune sale à grisâtre et surtout sa chair est noircissante à la manipulation ou à la blessure, de manière très lente cependant, le noircissement étant net après 30 min à plusieurs heures. Comestible réputé.\n• La Chanterelle jaune et violette (Craterellus ianthinoxanthus), qui est semblable à la Chanterelle noircissante mais qui ne noircit pas, a un hyménophore aux légères teintes mauves, très peu développé presque lisse et qui a un port moins svelte, au pied souvent conique. Comestible réputé.\n• La Léotie lubrique (Leotia lubrica), qui pousse dans les mêmes milieux et parfois même en mélange avec la Chanterelle en tube, cependant il est facile de la différencier avec son chapeau globuleux cérébriforme d'aspect gélatineux sans aucun plis ni lames à marge enroulée. Suspecte.\n• L'Omphale clochette (Xeromphalina campanella), qui est plus petit, a des vraies lames, amples et peu nombreuses, non fourchues, avec des lamellules au bord et qui pousse en touffes ou en groupes très nombreux et serrés sur du bois. Sans intérêt alimentaire.\n• L'Omphale à lames jaunes (Chrysomphalina chrysophylla), qui a des vraies lames, non fourchues, avec des lamellules au bord et qui pousse exclusivement sur bois. Sans intérêt alimentaire.\n• L'Omphale de Ricken (Arrhenia rickenii), qui est plus petit, entièrement grisâtre, a des vraies lames, amples et peu nombreuses, non fourchues, avec des lamellules au bord et qui pousse sur les mousses des pelouses ou des vieux murs. Sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Craterellus tubaeformis (formerly Cantharellus tubaeformis) is a species of fungus, also known as the winter chanterelle,yellowfoot, winter mushroom, or funnel chanterelle. It was reclassified from Cantharellus, which has been supported by molecular phylogenetics.\nC. tubaeformis is a yellowish-brown and trumpet-shaped mushroom found in great numbers late in the mushroom season, thus earning the common name winter mushroom. The cap is convex and sometimes hollow down the middle. The gills are widely separated and of lighter color than the cap.\nThe species grows in North America and Asia. It is mycorrhizal, forming symbiotic associations with plants. It is an excellent edible mushroom, especially fried or in soups.",
+   "description": "The mushroom is mostly yellow with a grayish-brown cap. The cap is 1–4 centimetres (1⁄2–1+1⁄2 inches) wide, generally flat with a depressed center, funnel-shaped, waxy, with a wavy margin, and mild odor and taste. The gills are shallow, decurrent, forked, and pale. The hollow stalk is 2–12 cm (1–4+1⁄2 in) tall and 1 cm or less wide. It has a very distinctive smokey, peppery taste when raw.\nThe spores are whitish, elliptical, and smooth. The spore print is light orangish-pink.\nIt usually fruits later than other mushrooms, sometimes near Hydnum repandum. It usually grows in large groups.",
+   "habitat": "It grows in temperate and cold parts of North America (near both coasts) and Europe, including Scandinavia, Finland, Russia, and the British Isles, as well as in the Himalayas in Asia, including Assam, in the central parts of the Indian subcontinent, and in Thailand.\nGrowing in large groups, it is most common in forests with a large amount of well-rotted coarse woody debris, growing on moss or rotten wood, and in North America mostly in conifer bogs. In the Pacific Northwest, it can be found from November to January.",
+   "lookalikes": "Cantharellus cibarius (the golden chanterelle) is larger, yellow, and funnel-shaped. It has a weaker but more fruity taste than C. tubaeformis.\nThe edible Craterellus lutescens has wrinkled hymenium without gills, differs slightly in colour and is found only in very wet places. Craterellus odoratus is bright yellow with a seamless cap and stem. Also similar are Cantharellus californicus and Cantharellus formosus (Pacific golden chanterelle)."
+  }
+ },
+ "photo": {
+  "file": "photos/craterellus-tubaeformis.webp",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_tubaeformis_G28.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q371126",
+  "gbifTaxonKey": 2554536,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Craterellus tubaeformis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241150686"
+  },
+  "englishWikipedia": {
+   "title": "Craterellus tubaeformis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388688726"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "boletus-atkinsonii",
+ "scientificName": "Boletus atkinsonii",
+ "scientificNameAuthorship": "Peck",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 255,
+   "byMonth": [
+    1,
+    0,
+    0,
+    0,
+    16,
+    20,
+    58,
+    73,
+    31,
+    49,
+    7,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus atkinsonii, Bolet d'Atkinson, est une espèce de champignons basidiomycètes, comestible rare, du genre Boletus, de la famille des Boletaceae. Comme Boletus edulis en Europe, dont il présente la même morphologie tout en se distinguant par un chapeau gris, rugueux et froissé, il a longtemps été considéré comme une variété, pour devenir une espèce à part entière lors des analyses phylogénétiques dans un des clades du groupe des edulis sensu lato.",
+   "description": "Le chapeau est de 6 à 25 cm de diamètre, initialement de forme convexe, avant de s'aplatir en vieillissant, presque plat et sec ; finement rugueux, un peu ridé ; devenant souvent craqué en âge. Un peu alvéolé, tomenteux, puis souvent craquelé-aréolé avec l'âge, brun ou brun jaunâtre, à marge unie.\nLa surface est rugueuse ou légèrement tomenteuse, de couleur brun grisâtre au brun jaunâtre.\nLa chair épaisse est blanc et ne bleuit pas quand on l'écrase, elle réagit à l'ammoniaque et devient pourpre.\nLes pores sont blancs quand ils sont jeunes, devenant jaunâtres ou jaune brunâtre.\nLe stipe va de 5 à 12 cm de long et de 1 à 3 cm d'épaisseur. Il est sec, solide, blanchâtre ou brunâtre et présente des proéminences réticulées aux arêtes brunâtres.\nL'impression de la sporée est brun jaunâtre.\nLes spores sont ellipsoïdes à subfusiformes, lisses, jaune pâle, 11,5-13,5 x 4-5 µm",
+   "edibility": "Ce champignon est un excellent comestible, même cru, mais souvent véreux.",
+   "lookalikes": "Boletus nobilissimus, récemment décrit, paraît être à peu près identique à Boletus atkinsonii.\nBoletus variipes, proche, diffère par une stature moins élancée et un stipe avec des réticulations plus évidentes."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/boletus-atkinsonii.webp",
+  "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_347687.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909339",
+  "gbifTaxonKey": 6015920,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus atkinsonii",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=219307718"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

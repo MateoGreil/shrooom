@@ -1,0 +1,135 @@
+{
+ "id": "volvariella-volvacea",
+ "scientificName": "Volvariella volvacea",
+ "scientificNameAuthorship": "(Bull.) Singer",
+ "family": "Pluteaceae",
+ "name": {
+  "fr": "Volvaire cultivée",
+  "en": "paddy straw mushroom"
+ },
+ "aliases": [
+  "Volvaire asiatique",
+  "Volvaire voilée",
+  "Volvaire volvacée",
+  "Volvaire",
+  "Agaricus rhodomelas Lasch",
+  "Agaricus virgatus Pers.",
+  "Agaricus volvaceus Bull.",
+  "Agaricus volvaceus Bull. ex Fr.",
+  "Agaricus volvaceus var. minor Bull.",
+  "Agaricus volvaceus var. rhodomelas (Lasch) Fr.",
+  "Amanita virgata (Pers.) Pers.",
+  "Locellina hiatuloides Pat., 1889",
+  "Vaginata virgata (Pers.) Gray",
+  "Volvaria rhodomelaena (Lasch) P.Kumm.",
+  "Volvaria virgata (Pers.) Quél.",
+  "Volvaria virgata var. fennica P.Karst.",
+  "Volvaria volvacea (Bull.) P.Kumm.",
+  "Volvaria volvacea Bull.",
+  "Volvaria volvacea var. edulis Overeem",
+  "Volvaria volvacea var. fennica (P.Karst.) Sacc.",
+  "Volvariella volvacea var. nigricans Kawam.",
+  "Volvariella volvacea var. nigricans Kawam. ex Hongo",
+  "Volvariopsis volvacea (Bull.) Murrill"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 115,
+   "byMonth": [
+    3,
+    1,
+    0,
+    0,
+    7,
+    6,
+    12,
+    21,
+    27,
+    29,
+    4,
+    5
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Volvariella volvacea, la volvaire volvacée, aussi appelée volvaire cultivée ou volvaire asiatique, est une espèce de champignonsbasidiomycètes de la famille des Plutéacées et du genre Volvariella.",
+   "description": "C'est un champignon très proche de Volvariella speciosa :\n• Chapeau gris-brun clair, fonçant avec l'âge,\n• Lames claires, rosissant par la sporée (contrairement aux amanites),\n• Volve bien entendu, comme son nom l'indique deux fois,\n• Pied élancé, ne portant pas d'anneau,\n• Odeurraphanoïde.\nDe manière plus détaillée :\nLe chapeau mesure 5-6 (voire 7) cm de diamètre. Il est peu charnu, et convexe-parabolique (ovoïde). Le revêtement est sec, lisse, gris vers la marge, presque noir au centre (du disque). La marge du chapeau est d'abord légèrement incurvée, puis droite et déchirée, montrant alors la chair blanche sous-jacente. Le pied est central, de 4-6 (voire 7) × 0,5-0,8 cm, droit à légèrement courbé, cylindrique, presque bulbeux à la base, plein, blanchâtre puis brun-clair et sans anneau. La volve (sorte de voile universel plus ou moins membraneux qui persiste au pied de certains champignons) est en forme de sac, assez grande, 0,5-1 mm d’épaisseur, et va passer par les couleurs suivantes : mate, jaunâtre sali de brun, et finalement gris-brun foncé. Les lamelles sont libres, denses mais non serrées, de 4 à 6 mm large, blanches, puis rosâtres. La chair est mince dans le chapeau et sous forme de fibres dans le pied. Elle est blanche. Cette chair à un goût doux. La sporée est rosâtre.",
+   "habitat": "En Europe, cette volvaire pousse principalement à l'automne, parfois tardivement, en terrain dégagé, sur des substrats riches en azote (terrains fumés, compost, déchets ménagers, sciure ou copeaux etc.).\nElle pousse également en Afrique tropicale.",
+   "edibility": "C'est un champignon comestible assez estimé.\nL'espèce est cultivée en Asie de l'Est et du Sud-Est, et particulièrement appréciée dans la cuisine chinoise et plus généralement asiatique. On l'appelle cǎogū (草菇, lit. \"champignon de paille\") en chinois, het fuang (ເຫັດເຟືອງ, lit. \"champignon de paille\") en laotien et nấm rơm envietnamien. Sa culture constitue 16 % de la production mondiale de champignons.\nOn la trouve souvent fraîche en Asie, mais en conserves ou séchée hors des pays cultivateurs.\nL'espèce est également consommée en Côte d'Ivoire, où elle est localement appelée \"le champignon des palmiers\".",
+   "lookalikes": "Volvariella volvacea n'est proche que des autres volvaires mais son aspect peut prêter à confusion avec des amanites mortelles, notamment l'amanite phalloïde. Le port, la couleur et même l'odeur peuvent se ressembler mais deux critères sont déterminants : l'amanite phalloïde porte un anneau et possède des lames immuablement blanches, ce qui n'est le cas d'aucune volvaire."
+  },
+  "en": {
+   "intro": "Volvariella volvacea (also known as paddy straw mushroom or straw mushroom) is a species of edible mushroom cultivated throughout East and Southeast Asia and used extensively in Asian cuisine. They are often available fresh in regions where they are cultivated, but elsewhere are more frequently found canned or dried. Worldwide, straw mushrooms are the third-most-consumed mushroom.",
+   "description": "In their button stage, straw mushrooms resemble poisonous death caps, but can be distinguished by several mycological features, including their pink spore print (spore prints of death caps are white). The two mushrooms have different distributions, with the death cap generally not found where the straw mushroom grows natively, but immigrants, particularly those from Southeast Asia to California and Australia, have been poisoned due to misidentification."
+  }
+ },
+ "photo": {
+  "file": "photos/volvariella-volvacea.webp",
+  "author": "Chong Fat",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:StrawMushroom.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q641656",
+  "gbifTaxonKey": 5241445,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Volvaire volvacée",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232256700"
+  },
+  "englishWikipedia": {
+   "title": "Volvariella volvacea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387652663"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

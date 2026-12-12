@@ -1,0 +1,95 @@
+{
+ "id": "aureoboletus-projectellus",
+ "scientificName": "Aureoboletus projectellus",
+ "scientificNameAuthorship": "(Murrill) Halling",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet élancé",
+  "en": null
+ },
+ "aliases": [
+  "Boletellu projectellus (Murrill) Singer",
+  "Boletellus projectellus (Murrill) Singer",
+  "Boletus projectellus (Murrill) Murrill",
+  "Ceriomyces projectellus Murrill"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 964,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    17,
+    201,
+    566,
+    176,
+    3,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Aureoboletus projectellus, le Bolet élancé, est une espèce invasive de champignon (Fungi) basidiomycète du genre Aureoboletus dans la famille des Boletaceae. Originaire d'Amérique du Nord, il a été trouvé en Lituanie en 2011, et étend depuis son aire de répartition dans le reste de l'Europe. Il est caractérisé par sa stature élancée, ses pores jaunes et son pied orné d'un réseau grossier étendu.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de A. projectellus sont les suivantes :\nSon chapeau est d'abord hémisphérique avant de devenir convexe à maturité, il atteint un diamètre de 4 à 20 cm. Sa surface est sèche, d'abord avec une texture veloutée ou légèrement poilue, mais développant de petites fissures avec l'âge. La couleur des spécimens va du brun cannelle pâle à foncé au rougeâtre terne ou au brun rougeâtre foncé, parfois teinté de gris ou de vert olive, en particulier chez les jeunes spécimens.\nL'hyménophore présente des pores de 0,5 à 2 mm, d'abord jaunes puis olive à maturité. Les tubes de 1 à 2,5 cm sont concolores aux pores.\nSon stipe mesure de 9 à 24 cm x 1 à 5 cm, il est fusiforme, s'épaississant en descendant vers la base, typiquement un peu courbé. Il est de consistance dure et fibreuse, sèche, et plus ou moins de la même couleur que le chapeau, ou plus clair. Sa surface présente un réseau proéminent, surtout sur ses deux tiers supérieurs. Il y a un tomentum blanc près de la base. La base du stipe devient collante par temps humide.\nLa chair est blanchâtre (parfois avec des reflets rosés), virant lentement au jaune-brun à la coupe. Elle n'a pas d'odeur distinctive et a une saveur douce à acide.\nFeSO4 : La surface du chapeau devient olivâtre. La chair du chapeau devient gris pâle.\nSes spores mesurent 18 à 33 μm x 7,5 à 12 μm, elles sont lisses, ovales à fusiformes.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, originaire d'Amérique du Nord et présent en Europe depuis 2011, poussant seul ou en groupes sous les pins.\nEn 2011, il a été signalé pour la première fois en Europe, en Lituanie ; l'identification de l'espèce a été confirmée en comparant les séquences d'ADN avec des collections nord-américaines. En 2013, il a également été signalé en Lettonie, où il a été déclaré \"champignon de l'année 2014\". Son apparition a également été signalée en Pologne depuis 2016, et en Norvège et au Danemark depuis 2014. Il est également largement répandu en Estonie et a été signalé pour la première fois en Finlande en 2023. Ses tout derniers signalements ont été faits en Allemagne de l'Ouest et aux Pays-Bas.",
+   "edibility": "Le Bolet élancé est comestible, occasionnellement consommé dans les pays de l'Europe de l'Est là où il est désormais bien implanté, mais sans pour autant qu'il y existe de consommation traditionnelle à proprement parler. A. projectellus est comestible après cuisson, de préférence en retirant le pied, particulièrement fibreux et indigeste, en privilégiant les jeunes spécimens dont les tubes ne sont pas très développés. Les Américains, étant plus familiers avec cette espèce, la considèrent comme comestible .",
+   "lookalikes": "On pourrait le confondre avec un bolet rude du genre Leccinum ou alors avec un Xerocomus, mais sa stature élancée couplée à ses pores jaunes et son réseau très marqué le rendent facilement reconnaissable."
+  },
+  "en": {
+   "intro": "Aureoboletus projectellus is a species of bolete fungus in the family Boletaceae. Found in North America, and recently in Europe, it grows in a mycorrhizal association with pine trees.",
+   "description": "The cap is initially convex before flattening out in maturity, and attains a diameter of 4–20 cm (1.6–7.9 in). The cap surface is dry, initially with a velvety so slightly hairy texture but developing small cracks in age. The color in young specimens is pale to dark cinnamon-brown to dull reddish or dark reddish-brown, sometimes tinged with gray or olive-green, particularly in younger individuals. The flesh is whitish (sometimes with rosy tints), has no distinctive odor, and an acidic taste. Unlike many bolete species, it does not turn blue when cut or injured, but it does slowly turn yellow-brown. The pore surface on the underside of the cap is initially yellow before turning brownish-olive in maturity, and the circular pores are about 0.5–2 mm wide. The tubes comprising the hymenophore are 1–2.5 cm (0.4–1.0 in) deep. The stem is 9–24 cm (3.5–9.4 in) long by 1–5 cm (0.4–2.0 in) thick, and either equal in width through, or larger at the base. It is solid (i.e., not hollow), dry, and more or less the same color as the cap, or lighter. Its surface has a prominent reticulum (network-like surface), especially on the upper two-thirds; near the base, there is a white tomentum. The base of the stem turns sticky in wet weather.\nAureoboletus projectellus produces an olive-brown spore print. The spores are oval to spindle-shaped, smooth, and measure 18–33 by 7.5–12 μm; these are the largest spores of any bolete species in North America. Fruit bodies are edible. They can be used in mushroom dyeing to produce a variety of colors (yellow, brownish orange, dark orange, greenish brown or greenish yellow), depending on the mordant used.",
+   "habitat": "The fruit bodies of Aureoboletus projectellus grow singly, scattered, or in groups on the ground in a mycorrhizal association with pine trees. In North America, its range includes eastern Canada (New Brunswick) south to North Carolina and west to Michigan. It has also been recorded in Mexico. In 2011, it was reported for the first time in Europe, from Lithuania (Curonian Spit); the identification of the species was confirmed by comparing DNA sequences with authentic North American collections. In 2013, it was also reported from Latvia, where it has been declared \"fungus of the year 2014\". They were also reported to appear in Poland since 2016, in Norway and Denmark since 2014, and in Sweden since 2017. Also widely distributed in Estonia. First reported in Finland in 2023. [1]"
+  }
+ },
+ "photo": {
+  "file": "photos/aureoboletus-projectellus.webp",
+  "author": "dario.z (dario13) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-10-17_Boletus_projectellus_(Murrill)_Murrill,_471305.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q41710336",
+  "gbifTaxonKey": 8339825,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Aureoboletus projectellus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232336995"
+  },
+  "englishWikipedia": {
+   "title": "Aureoboletus projectellus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376727364"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

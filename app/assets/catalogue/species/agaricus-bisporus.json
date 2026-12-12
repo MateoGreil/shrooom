@@ -1,0 +1,152 @@
+{
+ "id": "agaricus-bisporus",
+ "scientificName": "Agaricus bisporus",
+ "scientificNameAuthorship": "(J.E.Lange) Imbach",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Champignon de Paris",
+  "en": "Cultivated Mushroom"
+ },
+ "aliases": [
+  "agaric bispore",
+  "champignon blanc",
+  "Agaricus bisporus (J.Lange) Pilat",
+  "Agaricus bisporus f. conicopodus Bohus",
+  "Agaricus bisporus f. depressus Bohus",
+  "Agaricus bisporus f. langei Bohus",
+  "Agaricus bisporus f. microspora Kalamees",
+  "Agaricus bisporus subsp. hortensis (Cooke) Anon.",
+  "Agaricus bisporus var. burnettii Kerrigan & Callac",
+  "Agaricus bisporus var. eurotetrasporus Callac & Guinb.",
+  "Agaricus bisporus var. hortensis (Cooke) Anon.",
+  "Agaricus bisporus var. perrubescens Bohus",
+  "Agaricus campestris subsp. hortensis (Cooke) Konrad & Maubl.",
+  "Agaricus campestris var. bisporus Anon.",
+  "Agaricus campestris var. bisporus Kligman",
+  "Agaricus campestris var. elongatus Berk.",
+  "Agaricus campestris var. hortensis Cooke",
+  "Agaricus cookeanus Bon",
+  "Agaricus hortensis (Cooke) Pilat",
+  "Agaricus hortensis (Cooke) S.Imai",
+  "Agaricus subfloccosus var. bisporus (J.E.Lange) Hlaváček",
+  "Psalliota arvensis var. hortensis (Cooke) W.G.Sm.",
+  "Psalliota bispora (J.E.Lange) F.H.Møller & Jul.Schäff.",
+  "Psalliota campestris subsp. hortensis (Cooke) Lloyd, 1899",
+  "Psalliota campestris var. hortensis (Cooke) Lloyd",
+  "Psalliota hortensis (Cooke) J.E.Lange",
+  "Psalliota hortensis (Cooke) S.Imai",
+  "Psalliota hortensis f. albida J.E.Lange",
+  "Psalliota hortensis f. bispora J.E.Lange",
+  "Psalliota hortensis var. bispora J.E.Lange"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1147,
+   "byMonth": [
+    34,
+    17,
+    42,
+    149,
+    109,
+    108,
+    75,
+    98,
+    190,
+    183,
+    105,
+    37
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Agaricus bisporus, l'Agaric bispore, est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae.\nRare à l'état sauvage, ce champignon est cultivé sous le nom de champignon de Paris ou champignon de couche. C'est le champignon le plus cultivé en champignonnière car il est simple et rapide à cultiver. La plupart proviennent de Chine.\nLes champignons de Paris ont des lamelles roses lorsque le champignon est jeune, puis brun-noir à noires en vieillissant. Le chapeau est rond, d'un blanc velouté qui se tache par la suite d'ocre ou de brun. Il est attaché au pied par un voile quand il est très jeune (on n'aperçoit pas ses lamelles) puis il s'ouvre en libérant un petit anneau. Il s'aplatit en vieillissant.\nCe champignon pousse à l'état naturel au début de l'été ou en automne sur les sols gras, le fumier, les jardins, dans les haies de cyprès, les pâtures, les cours, toujours hors des forêts. Agaricus bisporus existe à l'état sauvage sous le cyprès de Lambert (Cupressus macrocarpa) et d'autres conifères, sur débris végétaux, vieux mélange de paille et de crottin de cheval, dune en bordure d'océan, sous Tamaris, Prosopis, etc. Son plus proche cousin est Agaricus subfloccosus. Agaricus bisporus est souvent confondu avec le rosé des prés (Agaricus campestris). Ce petit champignon pousse souvent en grand nombre dans les prés ou les jardins."
+  },
+  "en": {
+   "intro": "Agaricus bisporus, the cultivated mushroom, is a basidiomycete mushroom native to grasslands in Eurasia and North America. It is cultivated in more than 70 countries and is one of the most commonly and widely consumed mushrooms in the world. It has two color states while immature – white and brown – both of which have various names, with additional names for the mature state, such as chestnut, portobello, portabellini, button, cremini, and champignon de Paris (see Names below).\nSome poisonous lookalikes in the wild, such as Entoloma sinuatum, may appear similar. Amanita phalloides, or death cap, which is extremely toxic, has also been mistaken for A. bisporus. Often grows in rich soil and compost.",
+   "description": "The pileus or cap of the original wild species is a pale grey-brown, with broad, flat scales on a paler background and fading toward the margins. It is first hemispherical before flattening out with maturity, typically measuring 5–10 centimetres (2–4 inches) in diameter. The narrow, crowded gills are free and initially pink, then red-brown, and finally a dark brown with a whitish edge from the cheilocystidia. The cylindrical stipe is up to 6 cm (2+1⁄2 in) tall by 1–2 cm (1⁄2–3⁄4 in) wide and bears a thick and narrow ring, which may be streaked on the upper side. The firm flesh is white, although it stains a pale pinkish-red on bruising.\nThe spore print is dark brown. The spores are oval to round and measure approximately 4.5–5.5 μm × 5–7.5 μm, and the basidia usually two-spored, although two four-spored varieties have been described from the Mojave Desert and the Mediterranean, with predominantly heterothallic and homothallic lifestyles, respectively.",
+   "habitat": "This mushroom is widespread worldwide, fruiting from autumn to winter, especially in association with cypress, rich soil, compost, and manure.",
+   "lookalikes": "The common mushroom could be confused with young specimens of a group of lethal mushrooms in the Amanita genus referred to as destroying angels, but the latter may be distinguished by their volva or cup at the base of the mushroom and pure white gills (as opposed to pinkish or brown of A. bisporus).\nA more common and less dangerous mistake is to confuse Agaricus bisporus with A. xanthodermus, an inedible mushroom found worldwide in grassy areas. A. xanthodermus has an odor reminiscent of phenol; its flesh turns yellow when bruised. This fungus causes nausea and vomiting in some people.\nThe poisonous European species Entoloma sinuatum has a passing resemblance but has yellowish gills, turning pink, and lacks a ring."
+  }
+ },
+ "photo": {
+  "file": "photos/agaricus-bisporus.webp",
+  "author": "chris_73",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:ChampignonMushroom.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q227690",
+  "gbifTaxonKey": 5243447,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Agaricus bisporus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238875196"
+  },
+  "englishWikipedia": {
+   "title": "Agaricus bisporus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381073283"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

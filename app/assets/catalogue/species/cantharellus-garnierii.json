@@ -1,0 +1,50 @@
+{
+ "id": "cantharellus-garnierii",
+ "scientificName": "Cantharellus garnierii",
+ "scientificNameAuthorship": "Ducousso & Eyssart.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Cantharellus garnierii est une espèce de Chanterelle du genre Cantharellus provenant des maquis miniers nickélifères de Nouvelle-Calédonie.\nC’est un champignon comestible."
+  },
+  "en": {}
+ },
+ "photo": null,
+ "taxon": {
+  "wikidataId": "Q2936586",
+  "gbifTaxonKey": 5249592,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Cantharellus garnierii",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=207935143"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription",
+   "noPhoto"
+  ]
+ }
+}

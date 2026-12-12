@@ -1,0 +1,128 @@
+{
+ "id": "tricholoma-argyraceum",
+ "scientificName": "Tricholoma argyraceum",
+ "scientificNameAuthorship": "(Bull.) Gillet",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Agaricus argyraceus Bull.",
+  "Agaricus argyraceus var. virescens Cooke",
+  "Agaricus myomyces var. argyraceus (Bull.) Pers.",
+  "Agaricus scalpturatus var. argyraceus (Bull.) Cooke",
+  "Agaricus terreus var. argyraceus (Bull.) Fr.",
+  "Cortinellus terreus subsp. argyraceus (Bull.) P.Karst.",
+  "Gyrophila argyracea (Bull.) Quél.",
+  "Gyrophila ramentacea var. argyracea (Bull.) Quél.",
+  "Tricholoma argyraceum (Bull.) P.Kumm",
+  "Tricholoma argyraceum f. album (C.E.Hermos. & Jul.Sánchez) E.Ludw.",
+  "Tricholoma argyraceum f. inocybeoides (A.Pearson) Mort.Chr. & Noordel.",
+  "Tricholoma argyraceum var. inocybeoides (A.Pearson) Krieglst.",
+  "Tricholoma argyraceum var. virescens (Cooke) Sacc.",
+  "Tricholoma chrysites Jungh.",
+  "Tricholoma chrysites var. virescens (Cooke) Sacc.",
+  "Tricholoma chrysites var. virescens Cooke",
+  "Tricholoma inocybeoides A.Pearson",
+  "Tricholoma inocyboides Pearson",
+  "Tricholoma myomyces var. argyraceum (Bull.) J.E.Lange",
+  "Tricholoma scalpturatum var. argyraceum (Bull.) Kühner & Romagn.",
+  "Tricholoma terreum var. argyraceum (Bull.) Anon.",
+  "Tricholoma terreum var. argyraceum (Bull.) P.Kumm.",
+  "Tricholoma virgatum f. album C.E.Hermos. & Jul.Sánchez"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2997,
+   "byMonth": [
+    58,
+    4,
+    14,
+    55,
+    98,
+    115,
+    149,
+    174,
+    453,
+    983,
+    711,
+    183
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma argyraceum est une espèce de champignons du genre des Tricholomes. Il a souvent été confondu avec Tricholoma scalpturatum (Tricholome jaunissant).",
+   "description": "Le chapeau, d'abord conique, s'aplatit en une forme convexe avec l'âge, avec une bosse proéminente en son centre ; mesurant de 1,5 à 6cm de diamètre, il est couvert d'écailles grisâtres, plus pâles que celles des autres tricholomes à chapeau gris. Les lames, serrées, sont blanches ou gris pâle et ont une odeur et un goût farineux ou rance. Le stipe mesure de 2 à 5cm de hauteur pour 0,3 à 0,8cm de largeur, possède une base conique mais pas d'anneau.\nTricholoma pardinum, toxique, est semblable en apparence, mais avec des écailles plus grossières ; Tricholoma scalpturatum lui ressemble aussi, sans avoir de bosse et avec un chapeau plus sombre.",
+   "habitat": "Tricholoma argyraceum apparaît dans toute l'Europe mais est globalement peu commun.\nLe sporophore apparaît de juin à décembre (occasionnellement plus tôt, au printemps). L'espèce est en association ectomycorhizienne avec bon nombre d'autres espèces : bouleau, charme, chêne et tilleul notamment.",
+   "edibility": "Tricholoma argyraceum est comestible mais possède une faible qualité gustative qui le distingue des autres tricholomes à chapeau gris. Il a d'ailleurs été classé en tant que non comestible."
+  },
+  "en": {
+   "intro": "Tricholoma argyraceum is a grey-capped mushroom of the large genus Tricholoma. It has been often confused with the similar-looking Tricholoma scalpturatum.",
+   "description": "The cap is conical initially and flattening to a convex shape, with a prominent boss. Measuring 1.5 to 6 cm (0.59 to 2.36 in) in diameter, it is covered with greyish scales, paler than other grey-capped tricholomas, and the crowded gills are white or pale grey and emarginate or adnate in cross section. They sometimes stain yellowish when bruised. The thin flesh is cream or white and has a farinaceous (floury) and somewhat rancid taste and smell. The whitish stipe is 2–5 cm (0.79–1.97 in) high and 0.3–0.8 cm (0.12–0.31 in) wide and has no ring and a tapering base.\nThe poisonous T. pardinum is similar in appearance but with coarser scales on its cap.T.scalpturatum has a darker cap without a boss.",
+   "habitat": "Tricholoma argyraceum occurs across Europe but is uncommon overall. The fruit bodies appear from June to December (occasionally earlier in Spring). The species has an ectomycorrhizal association with a number of genera – birch (Betula), Carpinus, oak (Quercus) and Tilia.",
+   "edibility": "Tricholoma argyraceum is technically edible but of poor quality and inferior to other grey-capped Tricholomas. It has also been classified as inedible."
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-argyraceum.webp",
+  "author": "Nathan Wilson (nathan) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_argyraceum_56.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q4355285",
+  "gbifTaxonKey": 5241825,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholoma argyraceum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=230333346"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma argyraceum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1194669061"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

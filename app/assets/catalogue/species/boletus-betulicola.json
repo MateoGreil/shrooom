@@ -1,0 +1,158 @@
+{
+ "id": "boletus-betulicola",
+ "scientificName": "Boletus betulicola",
+ "scientificNameAuthorship": "(Vassilkov) Pilát & Dermek",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Cèpe de Bordeaux",
+  "en": "Cep"
+ },
+ "aliases": [
+  "Cèpe du Périgord",
+  "Cèpe",
+  "Boletus edulis f. betulicola",
+  "Cèpe des bouleaux",
+  "Boletus betulicola (Vassilkov) Pilát & Dermek",
+  "Boletus bulbosus Schaeff.",
+  "Boletus citrinus A.Venturi",
+  "Boletus clavipes (Peck) Pilát & Dermek",
+  "Boletus edulis Fr.",
+  "Boletus edulis f. albus (Pers.) J.A.Muñoz",
+  "Boletus edulis f. arcticus Vassilkov",
+  "Boletus edulis f. betulicola Vassilkov",
+  "Boletus edulis f. citrinus (Pelt. ex E.-J.Gilbert) Vassilkov",
+  "Boletus edulis f. citrinus J.A.Muñoz",
+  "Boletus edulis f. laevipes (Massee) Vassilkov",
+  "Boletus edulis f. praecox Vassilkov",
+  "Boletus edulis f. pseudopurpureus (Murr) Vassilkov",
+  "Boletus edulis f. quercicola Vassilkov",
+  "Boletus edulis f. roseipes Vassilkov",
+  "Boletus edulis f. subaereus Vassilkov",
+  "Boletus edulis f. tardus Vassilkov",
+  "Boletus edulis subsp. arcticus (Vassilkov) Hlavácek, 1994",
+  "Boletus edulis subsp. betulicola (Vassilkov) Hlaváek, 1994",
+  "Boletus edulis subsp. clavipes (Peck) Singer",
+  "Boletus edulis subsp. euedulis (Maire) Singer",
+  "Boletus edulis subsp. euedulis Maire",
+  "Boletus edulis subsp. laevipes Massee, 1892",
+  "Boletus edulis subsp. trisporus (Watling) Anon.",
+  "Boletus edulis subsp. trisporus U.K.Duncan & Watling",
+  "Boletus edulis var. abietis Schiemek",
+  "Boletus edulis var. albus (Pers.) E.-J.Gilbert",
+  "Boletus edulis var. arcticus (Vassilkov) Hlaváček",
+  "Boletus edulis var. arenarius H.Engel, Krieglst. & Dermek",
+  "Boletus edulis var. betulicola Vassilkov",
+  "Boletus edulis var. bulbosus (Schaeff.) Anon.",
+  "Boletus edulis var. citrinus Pelt.",
+  "Boletus edulis var. citrinus Pelt. ex E.-J.Gilbert",
+  "Boletus edulis var. clavipes Peck",
+  "Boletus edulis var. communis Alb. & Schwein.",
+  "Boletus edulis var. elephantinus (With.) Pers.",
+  "Boletus edulis var. elephantinus Massee",
+  "Boletus edulis var. grandedulis D.Arora & Simonini",
+  "Boletus edulis var. laevipes Massee",
+  "Boletus edulis var. ochraceus A.H.Sm. & Thiers",
+  "Boletus edulis var. pseudopurpureus Murr",
+  "Boletus edulis var. quercicola Vassilkov, 1948",
+  "Boletus edulis var. quercus Schiemek",
+  "Boletus edulis var. subhepaticus Fayod",
+  "Boletus edulis var. trisporus (U.K.Duncan & Watling) Anon.",
+  "Boletus edulis var. tuberosus Pers.",
+  "Boletus elephantinus With.",
+  "Boletus esculentus Pers.",
+  "Boletus esculentus var. albus Pers.",
+  "Boletus filiae Gillet, 1884",
+  "Boletus persoonii Bon",
+  "Boletus quercicola (Vassilkov) Singer",
+  "Boletus reticulatus var. citrinus Hlaváček",
+  "Boletus slovenicus Smotl.",
+  "Boletus solidus Sowerby",
+  "Boletus venturii Bon",
+  "Ceriomyces crassus Battarra, 1775",
+  "Dictyopus edulis (Bull.) Forq., 1890",
+  "Dictyopus edulis (Bull.) Quél.",
+  "Gyrodon filiae (Gillet) Sacc., 1888",
+  "Leccinum edule (Bull.) Gray",
+  "Leccinum elephantinum (With.) Gray",
+  "Suillus citrinus Kuntze",
+  "Suillus edulis (Bull.) Lam.",
+  "Suillus esculentus P.Micheli",
+  "Tubiporus edulis (Bull.) P.Karst.",
+  "Tubiporus edulis subsp. euedulis Maire",
+  "Boletus edulis Bull."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 70085,
+   "byMonth": [
+    163,
+    22,
+    21,
+    106,
+    104,
+    854,
+    4738,
+    15802,
+    26055,
+    17960,
+    3968,
+    292
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus edulisf. betulicola, auparavant Boletus betulicola, le Cèpe des bouleaux, est la forme rarissime à chapeau gris-beige strictement liée aux bouleaux du Cèpe de Bordeaux (Boletus edulis) appartenant au genre Boletus dans la famille des Boletaceae. Érigée auparavant en tant qu'espèce indépendante, cette forme rarissime se distingue du B. edulis type par son chapeau gris à grisâtre beige, son réseau limité au haut du stipe et son association stricte aux bouleaux.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de Boletus edulis f. betulicola, le Cèpe des bouleaux, sont les suivantes :\nSon chapeau mesure de 10 à 15 cm de diamètre. Il est pâle, le plus souvent unicolore, blanc gris, café au lait, beige, ochracé terne, mais toujours unicolore; revêtement plutôt lisse.\nL'hyménophore présente des tubes et pores devenant jaunâtre sale, jaune verdâtre.\nSon stipe mesure de 5 à 12 cm de haut pour une épaisseur de 2 à 4 cm. Il est blanchâtre, orné d'un réseau peu développé souvent limité vers le haut.\nLa chair est blanche, immuable parfois avec un peu de rougeâtre vers les tubes sur le tard ou vers le haut du stipe. Sa saveur et son odeur sont identiques au Cèpe de Bordeaux.\nSes spores mesurent 13 à 16 μm x 4 à 5,5 μm.",
+   "habitat": "Boletus edulis f. betulicola présente de fortes tendances montagnardes où il pousse de la fin de l'été au début de l'automne. Il est strictement inféodé aux bouleaux (Betula). Il est présent Russie asiatique et en Europe en Russie, dans les pays scandinaves et baltes et en Pologne. Rare en France, il a été récolté en Ille-et-Vilaine et dans le Morbihan.",
+   "edibility": "Étant de facto un Cèpe de Bordeaux, le Cèpe des bouleaux est au même titre un bon comestible. Cependant, sa grande rareté devrait inciter à ne pas le consommer.",
+   "lookalikes": "Ses teintes pourraient rappeler une autre forme du Cèpe de Bordeaux ; le Cèpe blanc (Boletus edulis var. albus). Néanmoins, le chapeau de Boletus edulis f. betulicola est plutôt beige grisâtre et non pas entièrement blanc.\nIl peut aussi rappeler Boletus reticulatus ou un Boletus edulis pâle."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/boletus-betulicola.webp",
+  "author": "alexntor. The original uploader was Alexntor at Russian Wikipedia",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%B5%D0%BB%D1%8B%D0%B9_%D0%B3%D1%80%D0%B8%D0%B1_%D0%B1%D0%B5%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2029926",
+  "gbifTaxonKey": 5954958,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Boletus edulis Bull."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus edulis f. betulicola",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239981473"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

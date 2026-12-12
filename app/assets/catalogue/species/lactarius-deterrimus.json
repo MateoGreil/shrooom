@@ -1,0 +1,110 @@
+{
+ "id": "lactarius-deterrimus",
+ "scientificName": "Lactarius deterrimus",
+ "scientificNameAuthorship": "Gröger",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire de l'épicéa",
+  "en": "False Saffron Milkcap"
+ },
+ "aliases": [
+  "Lactaire des épinettes",
+  "Lactaire détestable",
+  "Lactarius deliciosus var. deterrimus (Gröger) Hesler & A.H.Sm.",
+  "Lactarius deliciosus var. picei Vas.",
+  "Lactarius deliciosus var. piceus Smotl."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 27519,
+   "byMonth": [
+    37,
+    13,
+    5,
+    15,
+    17,
+    155,
+    1485,
+    6618,
+    10884,
+    6697,
+    1456,
+    137
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lactarius deterrimus, le Lactaire des épicéas ou Lactaire détestable, est une espèce de champignonsbasidiomycètes de la famille des Russulaceae.\nIl est caractérisé par son pied sans scrobicules, orné d'un cerné à son extrémité supérieure, ainsi que son inféodation stricte aux Épicéas. Il fait partie d'un groupe de Lactaires à latex orangé ou rougeâtre assez ressemblants et souvent confondus entre eux par les cueilleurs. C'est un champignon comestible, mais bien moins intéressant que le Lactaire délicieux à qui il ressemble beaucoup, car sa chair est plus ou moins amère.",
+   "description": "Le Lactaire des épicéas est un champignon dont le sporophore présente un pied et un chapeau. Le pied est central. Sous le chapeau, l'hyménophore est constitué de lames.\nSon chapeau, qui mesure entre 4 et 12 cm de diamètre, est d'abord ombiliqué, puis déprimé à infundibuliforme. Il est lisse et viscidule, orange carotte, parfois zoné de bandes orange roux, et se tache de vert avec l'âge.\nLes lames sont adnées à subdécurrentes, serrées et modérément larges, jusqu'à 5 mm d'épaisseur. Elles sont d'abord concolores au chapeau, puis plus ou moins saumonées, et enfin maculées de vert.\nSon stipe, qui mesure 3 à 5 cm de long pour 1,5 à 3 cm d'épaisseur, est sec et lisse, sans scrobicules. Il est également orangé, souvent orné d'un cerne blanc au sommet.\nLa chair est blanchâtre à jaune orangé pâle et sécrète un lait (latex) peu abondant, orange carotte puis pourpre vineux en une demi-heure. Ils ont une saveur peu agréable, plus ou moins piquante et amère, et une odeur fruitée. La sporée est crème ocré.\nSes spores mesurent 8 à 11,5 µm x 6,5 à 9 µm.",
+   "habitat": "C'est une espèce ectomycorhizienne, qu'on croyait exclusive à l'Épicéa commun (Picea abies), mais qui a également été observée en symbiose avec le Raisin d'ours (Arctostaphylos uva-ursi).",
+   "edibility": "C'est un comestible médiocre, au goût peu agréable, plus ou moins amer.",
+   "lookalikes": "Le Lactaire de l'épicéa est très souvent confondu avec le Lactaire délicieux (Lactarius deliciosus), qui pousse seulement sous les pins et se distingue également par son chapeau orné de zones concentriques bien marquées et les scrobicules de son pied.\nPlus rare, le Lactaire semi-sanguin (Lactarius semisanguifluus) croît aussi sous les pins et verdit presque complètement avec l'âge. Son chapeau est souvent teinté de gris lilas. Le Lactaire saumon (Lactarius salmonicolor) apparaît quant à lui sous les sapins, surtout en montagne, et d'une teinte saumonée uniforme. Le Lactaire gris orangé (Lactarius quieticolor) a un chapeau et un pied grisâtre et pousse sous les pins."
+  },
+  "en": {
+   "intro": "Lactarius deterrimus, also known as false saffron milkcap or orange milkcap, is a species of fungus in the family Russulaceae. The fungus produces medium-sized fruit bodies (mushrooms) with orangish caps up to 12 centimetres (4+1⁄2 inches) wide that develop green spots in old age or if injured. Its orange-coloured latex stains maroon within 30 minutes.\nLactarius deterrimus is a mycorrhizal fungus that associates with Norway spruce and bearberry. The species is distributed in Europe, but has also found in parts of Asia. A visually similar species in the United States and Mexico is not closely related to the European species. The fruit bodies appear between late June and November, usually in spruce forests. Although the fungus is edible—like all Lactarius mushrooms from the sectionDeliciosi—its taste is often bitter, and it is not highly valued. The fruit bodies are used as source of food for the larvae of several insect species. Lactarius deterrimus can be distinguished from similar Lactarius species by difference in the mycorrhizal host or latex colour.",
+   "description": "The cap is 3 to 10 cm (1 to 4 in), rarely up to 12 cm (4+1⁄2 in) wide and more or less centrifugal-shaped and round. It is at early stage convex, furled on the edge, and depressed in the centre. Later it is flat, funnel-shaped, and depressed. The cap skin is bare, greasy in moist weather and slightly shiny when dry. The cap is tangerine to orange-brown, darker zoned towards the edges and dulls mainly yellow-brown. In old age or after cold or frost it changes the colour more or less to dirty greenish or green-spotted.\nThe dense, bow-like lamellae are pale-orange to pale-ochre and on the stipe basifixed or slightly decurrent. They are brittle and intermixed with shorter lamellulae (short gills that do not extend fully from the cap margin to the stem) as well as partly forking near the stem. In old age or in cases of injury they receive initially dark red, later grey green spots. The spore print is pale ochre.\nThe mainly long and cylindrical stipe is reddish orange. It is 4 to 8 cm (1+1⁄2 to 3 in) (rarely 10 cm (4 in)) long, 1 to 1.5 cm (3⁄8 to 5⁄8 in) wide and barely foveate or blotchy. On the basis it is often slightly thickened or pompous and becomes hollow inside. A bloomy circular zones is found on the lamella disposition.\nThe milk is first carrot-red and becomes a maroon colour within 10 to 30 minutes. The brittle and pale-yellowish flesh is often infested with maggots. If cut or injured it becomes, as the milk, first carrot-red, then maroon and within hours dirty green. The fruit body smells harsh, fruit-like and first tastes mild, but then slightly resinous-bitter and nearly spicy or somewhat astringent.\nThe rotund to ellipsoid spores are 7.5–10 μm long and 6–7.6 μm wide. The surface ornamentation extends to 0.5 μm high and is mainly from warts and short, wide ridges, which are linked through few fine lines to form an incomplete net (reticulum). The suprahilar area, a distinctly limited zone above the apiculus, is weakly amyloid. Basidia (spore-bearing cells) are four-spored and measure 45–60 × 9.5–12 μm. They are roughly cylindrical to somewhat club-shaped and often have an oil droplet or a granular body. The sterigmata are 4.5–5.5 μm long. The thin-walled pleurocystidia are sparse, but somewhat common near the gill edge. They are protruded and are 45–65 μm long and 5–8 μm wide, they are sometimes smaller near the gill edge. Nearly spindle-shaped, they are often straightened or constricted like a string of pearls at the apex. The body is often fine and grained.\nPseudocystidia are largely present. They are 4–6 μm wide and are sometimes protruded, but are often shorter than the basidioles (basidia in the early developmental stage). The basidioles are cylindric to spiral and have an ochre-coloured substance, similar to the laticifers. Near the top they are, however, almost hyaline (transparent). The gill edge is usually sterile and has a few to many cheilocystidia. The thin-walled cheiloleptocystidia are 15–25 μm long and 5–10 μm wide. They are almost club-shaped or irregularly shaped and transparent, and often contain a granular material. The cheilomacrocystidia are also thin-walled and measure 25–50 μm long and 6–8 μm wide. They are slightly spindle-shaped and often have a tip resembling a string of pearls; their interior is hyaline or granular. Laticifers are abundant, striking and body is ochre coloured. The cuticle of the cap is an ixocutis, whereby the hyphae are linked in a jellylike matrix, that can swell up in moisture to become heavily slimy.",
+   "habitat": "Lactarius deterrimus is mainly distributed in Europe, but the fungus has also found in areas of Asia (Turkey, India, Pakistan). According to recent molecular biologic research, the similar North American species from the United States and Mexico are not closely related to the European species. In Europe, the fungus is especially common in Northern, North-East and Central Europe; in the UK, it may be found from July through to November. In the south and west it is common in mountainous areas. In the east, its range extends to Russia.",
+   "edibility": "Lactarius deterrimus is an edible mushroom, but is much less appreciated than the similar L. deliciosus. The first tastes slightly bitter and is often infested by maggots. Like L. deliciosus, this fungus is mainly stir-fried in butter or oil; if it is cooked in water, the flesh becomes very soft. Young fruit bodies can be also pickled, or dried for later use. As the fungus is often heavily infested by maggots, skilled mushroom pickers prefer young fruit bodies. The urine discolours to red if a large amount of milk caps are eaten, but this is entirely harmless and is not evidence for an impairment to health. The red-coloured azulene compounds, ingested with the mushroom food, are more or less excreted with the urine.",
+   "lookalikes": "The likewise very common Lactarius deliciosus is similar in appearance. Lactarius deterrimus differs basically from the first because its flesh becomes reddish within 10 minutes and in about 30 minutes dark maroon, caused by the discolouration of the milk. The milk of L. deliciosus stays orange or becomes reddish within 30 minutes. Also, the milk of the latter tastes mild, while the milk of the first distinctly bitter. The cap of L. deterrimus changes its colour in old age or if injured distinctly greenish and is common only under spruces, while L. deliciosus is native under pines.\nEven more similar is the very rare Lactarius semisanguifluus. Its milk also discolours within 5 to 8 minutes to maroon. The cap of older fruit bodies is nearly completely greenish. It is also common under pines. The most similar and also the most closely related fungus is Lactarius fennoscandicus, a boreal to subalpine species. Its cap is distinctly zoned and brown-orange. Sometimes the cap has purple-grey tones. The stem is pale to blunt orange-ochre."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-deterrimus.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius-deterrimus-Fichten-Reizker.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q498221",
+  "gbifTaxonKey": 7925734,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius deterrimus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233130424"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius deterrimus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1372051819"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

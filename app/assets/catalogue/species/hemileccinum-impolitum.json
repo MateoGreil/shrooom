@@ -1,0 +1,120 @@
+{
+ "id": "hemileccinum-impolitum",
+ "scientificName": "Hemileccinum impolitum",
+ "scientificNameAuthorship": "(Fr.) Šutara",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet dépoli",
+  "en": "Iodine Bolete"
+ },
+ "aliases": [
+  "Bolet feutré",
+  "Bolet à odeur d'iode",
+  "Boletus impolitus",
+  "Boletus aquosus Krombh.",
+  "Boletus impolitus (Fr.) Šutara",
+  "Boletus impolitus Fr.",
+  "Boletus obsonium var. buxeus (Rostk.) Costantin & L.M.Dufour",
+  "Boletus suspectus Krombh.",
+  "Leccinum impolitum (Fr.) Bertault",
+  "Tubiporus impolitus (Fr.) P.Karst.",
+  "Versipellis fragrans var. impolita (Fr.) Quél.",
+  "Versipellis impolita (Fr.) Quél.",
+  "Xerocomus impolitus (Fr.) Quél."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2101,
+   "byMonth": [
+    15,
+    3,
+    4,
+    66,
+    43,
+    163,
+    239,
+    438,
+    576,
+    378,
+    149,
+    27
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Hemileccinum impolitum, le Bolet dépoli ou Bolet feutré, auparavant Boletus impolitus, est une espèce de champignon (Fungi) basidiomycète du genre Hemileccinum dans la famille des Boletaceae. Il est caractérisé par son chapeau blanchâtre à brunâtre feutré de blanc et son odeur iodée en grattant la base du pied.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de H. impolitum sont les suivantes :\nSon chapeau mesure 7 à 12 (18) cm, longtemps hémisphérique-convexe, puis étalé et plus ou moins lobé à la fin, rarement bosselé. Cuticule mate et remarquablement filamenteuse sous la loupe, à feutrage dense, imbriqué et apprimé, souvent condensé en très fines méchules aranéuses, de couleur terne et assez variable, typiquement gris-beige, gris-brun, grisâtre, rarement marron, blanchâtre ou bai. Marge typiquement anguleuse-tranchante chez le jeune, puis un peu arrondie à la croissance complète des tubes. Marginelle variable, généralement peu développée.\nL'hyménophore présente des tubes sublibres, de longueur moyenne, dépassant rarement l'épaisseur de la chair à mi-rayon, jaune assez clair puis jaune verdâtre, enfin olivâtre, non bleuissants à la coupe. Pores concolores aux tubes, roussissant parfois légèrement avec l'âge ou les intempéries, ouverts dès le début, fins (0,5 à 1 mm), légèrement polygonaux à maturité, non composés. La sporée est olivâtre.\nSon stipe est cylindracé, parfois un peu renflé vers le milieu, robuste rarement obèse à maturité, court ou long, non sinueux, à base arrondie, rarement terminée par une courte pointe. Surface rugueuse-granuleuse ou seulement floconneuse, jaune en haut, blanchâtre-rosâtre ailleurs, avec une zone annulaire rougeâtre-vineux, souvent discrète, vers le haut. Base parfois piquetée de rougeâtre, rarement envahie de rouge-vineux jusqu'à mi-pied.\nLa chair est ferme, presque blanche ou jaune très clair, jaune plus foncé sous les tubes, en haut du pied et parfois aussi à l'extrême base, non bleuissante (sauf rares exceptions). Base du pied souvent colorée de rougeâtre, plus rarement les morsures. Réactions macro-chimiques nulles. Saveur douce, à peine acidulée, odeur nettement iodée, principalement dans le pied.\nLe chapeau vire temporairement au violacé sombre aux vapeurs de NH3.\nSes spores mesurent 11 à 16 µm x 4,5 à 6 µm, de forme bolétoïde. Les pleurocystides peu abondantes, de longueur variable, étroites, à col progressivement atténué, ou plus moins longuement lagéniformes. La cuticule est filamenteuse.",
+   "habitat": "C'est une espèce commune à peu commune, calcicole-sabulicole, poussant dispersée ou en petites troupes, parfois dès juin, mais surtout d'août à octobre, sous feuillus thermophiles en plaine, mais aussi talus, parcs et bords des routes, tous types de sols et d'essences (chênaies thermophiles préférentielles), fidèle à ses stations, dans toute l'Europe et le pourtour méditerranéen.",
+   "edibility": "Le Bolet dépoli est comestible, il est préconisé de lui retirer son pied fibreux et indigeste avant consommation. C'est une espèce consommée occasionnellement .",
+   "lookalikes": "Le Bolet dépoli est à comparer avec les espèces suivantes :\n• Le Bolet chauve (Hemileccinum depilatum), qui est une espèce proche un peu plus rare lui ressemblant fortement. Cependant, ce dernier a un chapeau nettement cabossé brun à marron. Rare, sans interêt alimentaire.\n• Le Bolet des chênes verts (Leccinellum lepidum), a également des pores et un pied jaunâtre, cependant son chapeau brun n'est pas feutré de blanc, il ne dégage pas d'odeur iodée et sa chair est rosissante puis grisonnante à la coupe. Comestible.\n• Le Bolet appendiculé (Butyriboletus appendiculatus) et le Bolet des sapins (Butyriboletus subappendiculatus), qui peuvent ressembler au Bolet dépoli à première vue, cependant, leurs pieds sont clairement ornés d'un réseau. De plus, ils n'ont pas d'odeur iodée et leurs pores sont plus ou moins bleuissants, alors que le Bolet dépoli ne bleuit pas du tout. Comestibles réputés.\n• Le Bolet pâle (Butyriboletus fechtneri), peut aussi particulièrement lui ressembler à première vue. Cependant, son pied, souvent cerné d'une zone rose, est aussi orné d'un net réseau, il n'a pas d'odeur iodée et bleuit au-dessus des tubes à la coupe. Rare, sans interêt alimentaire.\n• Le Cèpe de Bordeaux (Boletus edulis) et le Cèpe d'été (Boletus aestivalis), qui pourraient être confondus avec le Bolet dépoli. Cependant, leur pied est encore une fois orné d'un réseau, ils n'ont pas d'odeur iodée et leurs pores ne sont pas jaunes dès le départ, uniquement à un certain stade de maturité. Comestibles réputés.\n• Le Bolet de plomb (Imperator torosus), qui pourrait rapidement rappeler le Bolet dépoli par ses teintes jaunes et son chapeau gris métallique. Cependant, son pied est orné d'un réseau, il n'a pas d'odeur iodée et bleuit très intensément à la coupe ou même à la manipulation. Toxique."
+  },
+  "en": {
+   "intro": "Hemileccinum impolitum is a basidiomycetefungus of the family Boletaceae, native to Europe. It is commonly referred to as the iodine bolete, because its fruit bodies tend to emit an iodine-like odour when cut, more detectable in the stem base or overripe specimens.\nLike other members of the family, H. impolitum has tubes and pores instead of gills in the hymenial surface of its fruit bodies. It is widely distributed in temperate and southern Europe, where it grows in mycorrhizalsymbiosis with broad-leaved trees, particularly oak (Quercus).",
+   "description": "The cap diameter usually ranges between 5 and 12 cm (2 and 4.5 in), but can reach 20 cm (8 in). It is at first hemispherical, gradually becoming convex as the fungus expands and finally flat in fully mature specimens, sometimes with a slightly uplifted margin. The colour ranges from light tan, pale brown, chestnut-brown, grey, ochraceous-brown, greyish-brown or olivaceous-brown and the cap of young fruit bodies is initially covered in a velvety, finely filamentous silvery-grey coating that disappears in age.\nThe cap cuticle turns violet with a drop of ammonium hydroxide.\nThe stem is cylindrical, clavate or ventricose, 5 to 15 cm (2 to 6 in) high by 2 to 6 cm (1 to 2.5 in) wide, cream to pale yellow, but typically lemon-yellow at the apex and usually narrowing at the base. It has no reticulation (net), but is covered in tiny pustules (scabrosities) below the apex, sometimes browning with age.\nThe tubes are pale yellow to lemon-yellow and usually do not discolour when cut, but may rarely stain faintly greenish-brown. The pores are small and rounded, lemon-yellow to chrome-yellow, not discolouring or rarely staining greenish-brown where handled or injured. The flesh is thick, soft, pale yellow to whitish, usually remaining the same colour when cut, or rarely becoming faintly pinkish-brown above the tubes and at the stem base. It has a sour smell somewhat reminiscent of iodine, more pronounced at the stem base.\nThe spore print is olivaceous-brown.\nThe spores are fusiform (spindle-shaped) or fusiform-ellipsoid, measuring 10–16 × 4–6 μm. Although under an optical microscope they appear perfectly smooth, when viewed with a scanning electron microscope (SEM) fine warts and tiny “pin-pricks” are visible on their surface. The cap cuticle is a trichodermium, composed of cylindrical smooth hyphae with clavate terminal cells that later collapse in mature specimens.",
+   "habitat": "Hemileccinum impolitum is ecologically versatile, forming ectomycorrhizal associations with several species of oak (Quercus), but occasionally also with beech (Fagus) and chestnut (Castanea). It does not appear to be substrate-specific and has been reported from both calcareous and acidic soil. In the United Kingdom, it is occasionally found in southern England, although finds in other parts of the country have also been reported.\nMolecular phylogenetic testing has so far verified its presence in Estonia, France, Germany, Portugal, Spain, Sweden, and the Mediterranean islands of Cyprus and Sardinia.",
+   "edibility": "The iodine bolete is described as edible by some authors, and inedible by others, probably because of the peculiar odour of this species. However, it is hardly ever found in large numbers, therefore care and discretion should be exercised when intending to eat this mushroom.",
+   "lookalikes": "• Hemileccinum depilatum is the sister-species of H. impolitum and morphologically very similar, differing by its wrinkled or \"hammered\" cap surface, and its association hornbeam (Carpinus) or hop-hornbeam (Ostrya). Microscopically it is distinguished by the structure of its cap cuticle, which is a palisadoderm composed of spherical and shortly cylindrical cells.\n• Leccinellum lepidum can also look very similar, but typically has a viscid cap with a wrinkled or \"hammered\" surface not turning violet with a drop of aqueous ammonia, while its flesh slowly turns violaceous-grey and finally greyish-black when exposed to the air. Microscopically it has longer spores, often reaching 20 μm in length.\n• Xerocomus subtomentosus lacks scabrosities on the stem surface, while its pores are larger, angular and stain bluish when bruised. When longitudinally cut, its flesh is pinkish-brown in the lower part of the stem and sometimes discolours faintly bluish in the cap."
+  }
+ },
+ "photo": {
+  "file": "photos/hemileccinum-impolitum.webp",
+  "author": "George Chernilevsky",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_impolitus_2009_G2.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1323787",
+  "gbifTaxonKey": 9108288,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet dépoli",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=228733919"
+  },
+  "englishWikipedia": {
+   "title": "Hemileccinum impolitum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1232872539"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

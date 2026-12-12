@@ -1,0 +1,97 @@
+{
+ "id": "lactarius-resimus",
+ "scientificName": "Lactarius resimus",
+ "scientificNameAuthorship": "(Fr.) Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire recourbé",
+  "en": "Rollrim Milkcap"
+ },
+ "aliases": [
+  "Agaricus intermedius var. expallens Fr.",
+  "Agaricus resimus Fr.",
+  "Galorrheus resimus (Fr.) P.Kumm.",
+  "Lactarius regalis Peck",
+  "Lactarius resimus var. insipidus A.H.Sm.",
+  "Lactarius resimus var. intermedius A.H.Sm.",
+  "Lactarius resimus var. regalis (Peck) Peck",
+  "Lactarius scrobiculatus var. resimus (Fr.) Quél.",
+  "Lactifluus regalis (Peck) Kuntze",
+  "Lactifluus resimus (Fr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 346,
+   "byMonth": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    19,
+    118,
+    183,
+    18,
+    2,
+    2
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lactarius resimus est une espèce de champignonsagaricomycètes de la famille des Russulaceae."
+  },
+  "en": {
+   "intro": "Lactarius resimus is a species of mushrooms in the genus Lactarius, which is considered a delicacy in Russia and some other countries of Eastern Europe when pickled in salt. There it is considered one of three tastiest edible mushrooms, along with Boletus edulis and Lactarius deliciosus. However, the raw form is considered mildly toxic because of its acrid latex. The mushroom forms a mycorrhizal relationship with birch and with conifers too (pine). They are commonly found in northern and eastern Europe including Russia, Belarus, Ukraine, the Baltic states and parts of Scandinavia. They typically grow on acidic soil and appear in late summer to autumn.\nThe cap ranges from 4 to 15 cm (1.6 to 5.9 in) in diameter. The stalk ranges from 2 to 6 cm (0.79 to 2.36 in) in length and 1 to 3 cm (0.39 to 1.18 in) in width. The mushroom is generally white, but stains yellow to orange. The spores are white-yellow, elliptical and bumpy.\nSimilar species include Lactarius pubescens var. betulae and Lactarius torminosus."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-resimus.webp",
+  "author": "Avustfel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_resimus_%D0%93%D1%80%D1%83%D0%B7%D0%B4%D1%8C_%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B8%D0%B9.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1421173",
+  "gbifTaxonKey": 8959060,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius resimus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=215828192"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius resimus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1323820446"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

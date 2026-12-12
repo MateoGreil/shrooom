@@ -1,0 +1,237 @@
+{
+ "id": "morchella-esculenta",
+ "scientificName": "Morchella esculenta",
+ "scientificNameAuthorship": "(L.) Pers.",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Morille ronde",
+  "en": "Black morel"
+ },
+ "aliases": [
+  "Morille grise",
+  "Morille blonde",
+  "Morille comestible",
+  "Morille commune",
+  "Coelomorum esculentum (L.) Paulet",
+  "Helvella esculenta (L.) Sowerby",
+  "Morchella abietina Leuba",
+  "Morchella conica Pers.",
+  "Morchella conica f. cylindrica (Velen.) Svrček",
+  "Morchella conica var. ceracea Krombh.",
+  "Morchella conica var. cilicicae Clowez, Baş Serm. & Işiloğlu",
+  "Morchella conica var. crassa Clowez",
+  "Morchella conica var. cylindrica (Velen.) Svrek",
+  "Morchella conica var. distans (Fr.) Clowez",
+  "Morchella conica var. elata Henn.",
+  "Morchella conica var. flexuosa Clowez & Luc Martin",
+  "Morchella conica var. meandriformis Clowez & Moyne",
+  "Morchella conica var. metheformis Pers.",
+  "Morchella conica var. nigra Clowez & Moyne",
+  "Morchella conica var. pusilla Krombh.",
+  "Morchella conica var. pygmaea Clowez & Delaunoy",
+  "Morchella conica var. rigida Krombh.",
+  "Morchella conica var. serotina Peck",
+  "Morchella conica var. violeipes Clowez & Y.Mourgues",
+  "Morchella cylindrica Velen.",
+  "Morchella distans Fr.",
+  "Morchella dunensis (Castañera, J.L.Alonso & G.Moreno) Clowez",
+  "Morchella dunensis f. sterilis Picón",
+  "Morchella esculenta f. alba Galli, 1984",
+  "Morchella esculenta f. dunensis Castañera, J.L.Alonso & G.Moreno",
+  "Morchella esculenta f. rotunda (Pers.) Reichert",
+  "Morchella esculenta f. sterilis (Picón) Blanco-Dios",
+  "Morchella esculenta subsp. conica (Pers.) Anon.",
+  "Morchella esculenta subsp. pubescens Pers.",
+  "Morchella esculenta subsp. rotunda Pers.",
+  "Morchella esculenta var. abietina (Leuba) Sacc. & Trotter",
+  "Morchella esculenta var. alba Boud.",
+  "Morchella esculenta var. alba Mérat",
+  "Morchella esculenta var. albida (Boud.) Sacc.",
+  "Morchella esculenta var. aurantiaca Clowez",
+  "Morchella esculenta var. brunnea Clowez",
+  "Morchella esculenta var. cinerea Grelet, 1932",
+  "Morchella esculenta var. cinerea Mérat",
+  "Morchella esculenta var. conica (Pers.) Anon.",
+  "Morchella esculenta var. conica (Pers.) Fr.",
+  "Morchella esculenta var. corrugata Sacc.",
+  "Morchella esculenta var. dunensis (Castañera, J.L.Alonso & G.Moreno) Blanco-Dios",
+  "Morchella esculenta var. fulva Fr.",
+  "Morchella esculenta var. grisea Pers.",
+  "Morchella esculenta var. lutescens (Leuba) Sacc. & Traverso",
+  "Morchella esculenta var. mahoniae Clowez & R.Durand bis",
+  "Morchella esculenta var. ovalis Fr.",
+  "Morchella esculenta var. ovalis Fr. ex Sacc.",
+  "Morchella esculenta var. ovalis Wallr., 1833",
+  "Morchella esculenta var. prunarii (Schulzer & Hazsl.) Sacc.",
+  "Morchella esculenta var. pubescens (Pers.) Sacc. & Traverso",
+  "Morchella esculenta var. rigida Krombh.",
+  "Morchella esculenta var. roseostraminea Clowez",
+  "Morchella esculenta var. rotunda (Pers.) Sacc.",
+  "Morchella esculenta var. rotunda Fr.",
+  "Morchella esculenta var. rubroris Clowez & Luc Martin",
+  "Morchella esculenta var. stipitata Lenz",
+  "Morchella esculenta var. theobromichroa Clowez & Vanhille",
+  "Morchella esculenta var. umbrina (Boud.) S.Imai",
+  "Morchella esculenta var. umbrina Boud.",
+  "Morchella esculenta var. umbrinoides Clowez",
+  "Morchella esculenta var. violacea Lév.",
+  "Morchella esculenta var. viridis (Leuba) Sacc. & D.Sacc.",
+  "Morchella esculenta var. vulgaris (Pers.) A.Gennari",
+  "Morchella lutescens Leuba",
+  "Morchella ovalis f. pallida (Jacquet.) Clowez & Luc Martin",
+  "Morchella prunarii Schulzer & Hazsl.",
+  "Morchella pseudorigida Jacquet., 1985",
+  "Morchella pubescens (Pers.) Krombh.",
+  "Morchella rigida (Krombh.) Boud.",
+  "Morchella rotunda (Pers.) Boud.",
+  "Morchella rotunda Fr.",
+  "Morchella rotunda var. alba (Mérat) Sacc.",
+  "Morchella rotunda var. alba Boud.",
+  "Morchella rotunda var. atrogrisea Clowez",
+  "Morchella rotunda var. aucupariae Clowez & Moingeon",
+  "Morchella rotunda var. cinerea Boud.",
+  "Morchella rotunda var. cinerea Grelet",
+  "Morchella rotunda var. crassipes Jacquet., 1985",
+  "Morchella rotunda var. esculenta (L.) Jacquet.",
+  "Morchella rotunda var. fulva Boud., 1897",
+  "Morchella rotunda var. fulva Grelet",
+  "Morchella rotunda var. minutula Jacquet., 1985",
+  "Morchella rotunda var. pallida Jacquet.",
+  "Morchella rotunda var. parvapila Clowez",
+  "Morchella rotunda var. praerosa Krombh.",
+  "Morchella rotunda var. pubescens (Pers.) Boud.",
+  "Morchella rotunda var. rigida (Krombh.) Jacquet.",
+  "Morchella rotunda var. theobromichroa Clowez & Vanhille",
+  "Morchella spongiola var. dunensis R.Heim, 1957",
+  "Morchella tremelloides (Vent.) Pers.",
+  "Morchella umbrina Boud.",
+  "Morchella viridis Leuba",
+  "Morchella vulgaris (Pers.) Boud.",
+  "Morchella vulgaris var. alba (Bull.) Clowez",
+  "Morchella vulgaris var. alba Boud.",
+  "Morchella vulgaris var. albida Boud.",
+  "Morchella vulgaris var. atrogrisea Clowez",
+  "Morchella vulgaris var. aucupariae Clowez & J.-M.Moingeon",
+  "Morchella vulgaris var. cinerascens Boud.",
+  "Morchella vulgaris var. dunensis (Castañera, J.L.Alonso & G.Moreno) Weholt & P.Alvarado",
+  "Morchella vulgaris var. griseosordida Clowez & Franç.Petit",
+  "Morchella vulgaris var. parvipilea Clowez",
+  "Morchella vulgaris var. parvula Bánhegyi",
+  "Morchella vulgaris var. tremelloides (Vent.) Boud.",
+  "Morellus esculentus (L.) Eaton",
+  "Morilla conica (Pers.) Quél.",
+  "Morilla esculenta (L.) Quél.",
+  "Morilla tremelloides (Vent.) Quél.",
+  "Morilla villica Quél., 1886",
+  "Morilla villica var. tremelloides (Vent.) Quél.",
+  "Phalloboletus esculentus (L.) Kuntze",
+  "Phallus esculentus L.",
+  "Phallus esculentus var. albus Bull.",
+  "Phallus esculentus var. cinereus Bull.",
+  "Phallus esculentus var. fuscus Bull.",
+  "Phallus esculentus var. rotundus Pers.",
+  "Phallus tremelloides Vent."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice",
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal",
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   4,
+   5
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 9159,
+   "byMonth": [
+    39,
+    7,
+    430,
+    4995,
+    3274,
+    290,
+    62,
+    12,
+    12,
+    21,
+    5,
+    12
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella esculenta, la Morille comestible, ou Morille jaune, est une espèce de champignons comestibles de la famille des Morchellaceae. Elle est caractérisée par son chapeau rapidement jaune pâle, ses alvéoles de même diamètre en tous points et sa capacité à roussir.",
+   "description": "Son chapeau mesure 4 à 10 cm x 3 à 10 cm, il est arrondi allongé à ovoïde, plus ou moins adné, constitué d'alvéoles irréguliers polygonaux profonds généralement isodiamètriques (de même diamètre dans tous les sens), noirâtres au début et s'éclaircissant ensuite, de couleur jaune orangé vif à jaune paille clair, les alvéoles secondaires sont rares. Les côtes primaires sont toujours plus pâles, épaisses et présentent toujours une arête arrondie et finement poudreuse tachée de ferrugineux avec l'âge. Il roussit à la vieillesse ou au toucher.\nLe pied mesure 3 à 5 cm x 2 à 3 cm en moyenne chez les jeunes, il est parfois un peu élargi à la base, glabre, creux.\nSa chair est grise dans le chapeau, blanche dans le pied, son odeur est faible, fongique.",
+   "habitat": "C'est une espèce saprosymbiotique, printanière, venant de mars à mai, que l'on retrouve sur des terrains calcaires, en plaine et en montagne, avec prédilection pour les milieux sablonneux ou drainants, aussi sur les sols argileux, en lisière ou sous feuillus. On la trouve aussi sur des décombres et anciennes places à feu, dans les \"sites archéologiques\" et ruines où il y eut de l'activité humaine. En France, on la retrouve surtout sous le Frêne élevé et l'Orme champêtre, mais elle peut aussi s'associer éventuellement avec une large gamme d'arbres et de plantes ; Frêne à fleurs, Orme de montagne, Chêne vert, Pommier, Poirier, Epicéa, Oyat dans les dunes. On la trouve dans le fraxinetum : frênes, ormes, noisetiers, peupliers, aubépine, bouleaux, acacias ; et - ce que cette morille commune affectionne tout particulièrement - un tapis de lierre couvrant le sol sous une frênaie . Il semble qu'elle apprécie aussi les restes de sucres issus de fruits tombés au sol (ex : sous divers fruitiers comme pommiers, poiriers et cerisiers, ou sous certains arbres couverts de miellat de pucerons ; mais on le trouve aussi sous les lilas, pivoines, artichauts, topinambours, luzerne et sous buxus (buis sur sol calcaire). On la retrouve dans la majorité de l'Eurasie.",
+   "edibility": "C'est un comestible réputé, excellent, toutefois, comme toutes les morilles, elle est toxique crue ou mal cuite, elle doit être bien cuite pour éliminer les hémolysines thermolabiles présentes, de préférence après dessication puis réhydratation.",
+   "lookalikes": "• La Morille commune (Morchella vulgaris), qui reste longtemps grise avant de devenir jaunâtre, a des alvéoles labyrinthiques étirés et verruqueux, une odeur forte à maturité et un pied élargi à la base et nettement sillonné.\n• La Morille des cours d'eau (Morchella fluvialis), qui a un chapeau trianguloïde et vient surtout dans les bords de rivière.\n• La Morille d'Amérique (Morchella americana), qui est présente surtout dans l'Est de la France, qui a un chapeau cylindrique et des alvéoles plutôt étirées verticalement, elle vient surtout sous plantations de peupliers.\n• La Morille des dunes (Morchella dunensis), venant surtout dans les dunes du littoral, aux alvéoles labyrinthiques, au pied élargi à la base et nettement sillonné, à odeur forte à maturité et à la vallécule marquée."
+  },
+  "en": {
+   "intro": "Morchella esculenta (commonly known as common morel, morel, yellow morel, true morel, morel mushroom, and sponge morel) is a species of fungus in the family Morchellaceae of the Ascomycota.\nEach fruit body begins as a tightly compressed, grayish sponge with lighter ridges, and expands to form a large yellowish sponge with large pits and ridges raised on a large white stem. The pitted yellow-brown caps measure 2–7 centimetres (1–3 inches) broad by 2–10 cm (1–4 in) tall, and are fused to the stem at its lower margin, forming a continuous hollow. The pits are rounded and irregularly arranged. The hollow stem is typically 2–9 cm (1–3+1⁄2 in) long by 2–5 cm (1–2 in) thick, and white to yellow.\nThe fungus fruits under hardwoods and conifers during a short period in the spring, depending on the weather, and is also associated with old orchards, woods and disturbed grounds. It is one of the most readily recognized of all the edible mushrooms and highly sought after.",
+   "description": "The cap is pale brownish cream, yellow to tan or pale brown to grayish brown. The edges of the ridges are usually lighter than the pits, and somewhat oval in outline, sometimes bluntly cone-shaped with a rounded top or more elongate. Caps are hollow, attached to the stem at the lower edge, and typically about 2–7 centimetres (1–3 inches) broad by 2–10 cm (1–4 in) tall. The flesh is brittle. The stem is white to pallid or pale yellow, hollow, and straight or with a club-shaped or bulbous base. It is finely granular overall, somewhat ridged, generally about 2–9 cm (1–3+1⁄2 in) long by 2–5 cm (1–2 in) thick. In age it may have brownish stains near the base.\nFruit bodies have successfully been grown in the laboratory. R. Ower was the first to describe the developmental stages of ascomata grown in a controlled chamber. This was followed by in-depth cytological studies by Thomas Volk and Leonard (1989, 1990). To study the morel life cycle they followed the development of ascoma fruiting in association with tuberous begonias (Begonia tuberhybrida), from very small primordia to fully developed fruit bodies.\nYoung fruit bodies begin development in the form of a dense knot of hyphae, when suitable conditions of moisture and nutrient availability conditions have been reached. Hyphal knots are underground and cup-shaped for some time, but later emerge from the soil and develop into a stalked fruiting body. Further growth makes the hymenium convex with the asci facing towards the outer side. Because of the unequal growth of the surface of the hymenium, it becomes folded to form many ridges and depressions, resulting in the sponge or honeycomb appearance.\nThe spores range from white to cream to slightly yellow in deposit, although a spore print may be difficult to obtain given the shape of the fruit body. The spores are formed in asci lining the pits—the ridges are sterile. They are ellipsoidal, smooth, thin-walled, translucent (hyaline), and measure 17.5–21.9 by 8.8–11.0 μm. The asci are eight-spored, 223–300 by 19–20 μm, cylindrical, and hyaline. The paraphyses are filamentous, cylindrical, 5.8–8.8 μm wide, and hyaline.\nThe hyphae of the stem are interwoven, hyaline, and measure 5.8–9.4 μm wide. The surface hyphae are inflated, spherical to pear-shaped, 22–44 μm wide, covered by a network of interwoven hyphae 11–16.8 μm wide with recurved cylindrical hyphal ends.",
+   "habitat": "The fruit bodies are sometimes solitary, but more often in groups, on the ground in a variety of habitats. A preference for soil with a limestone base (alkaline) has been noted, but they have also been found in acidic soils.\nThe mushroom is usually found in early spring, in forests, orchards, yards, gardens and sometimes in recently burned areas. In North America, it is sometimes referred to as the \"May mushroom\" due to its consistent fruiting in that month, but the time of fruiting varies locally, from February to July. It is typically the last morel species to fruit in locales where more than one species are found. For example, in northern Canada and in cooler mountainous regions, morels typically do not appear until June. It has been suggested that the springtime fruiting may be due to their ability to grow at low temperatures to the exclusion of competition, a conclusion later corroborated by experiments correlating spore germination to soil temperatures.\nOne author suggests the acronym PETSBASH may be used to remember the trees associated with morels: pine, elm, tulip, sassafras, beech, ash, sycamore, and hickory.\nIn North America, it is widely distributed, but especially common in eastern North America and the Midwest. David Arora notes that \"large crops can also be found around the bases of dying (but not quite dead) elms attacked by Dutch elm disease.\" The species has been named state mushroom of Minnesota, and was the first state mushroom of any state.\nIt can also be found in Brazil and Bulgaria.",
+   "edibility": "Morchella esculenta, like all morels, are among the most highly prized of all edible mushrooms. Raw morels have a gastrointestinal irritant, hydrazine (although this has not been isolated in samples), but parboiling or blanching before consumption will remove it. Old fruit bodies that show signs of decay may be poisonous. The mushrooms may be fried in butter or baked after being stuffed with meats and vegetables. The mushrooms may also be dried by threading the caps onto string and hanging them in the sun; this process is said to concentrate the flavour. One study determined the main nutritional components to be as follows (on a dry weight basis): protein 32.7%, fat 2.0%, fiber 17.6%, ash 9.7%, and carbohydrates 38.0%.",
+   "lookalikes": "Morchella esculenta is probably the most familiar of the morels. In contrast to M. angusticeps and its relatives, the caps are light-colored throughout development, especially the ridges, which remain paler than the pits. M. crassipes is sometimes confused with M. esculenta. According to Smith (1975), the two are distinct, but young forms of M. crassipes are difficult to separate from M. esculenta. The two are similar in color, but M. crassipes is larger, often has thin ridges, and sometimes has a stem base that is enlarged and longitudinally grooved.\nStinkhorns, especially Phallus impudicus, are also similar, but have a volva at the base of the stem and are covered with gleba—a slimy, foul-smelling spore mass.\nThe poisonous Gyromitra esculenta is similar in appearance."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-esculenta.webp",
+  "author": "Bernd Haynold",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_esculenta_300405.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1129282",
+  "gbifTaxonKey": 2594602,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella esculenta",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=234187216"
+  },
+  "englishWikipedia": {
+   "title": "Morchella esculenta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1354852482"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

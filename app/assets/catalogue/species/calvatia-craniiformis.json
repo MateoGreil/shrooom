@@ -1,0 +1,127 @@
+{
+ "id": "calvatia-craniiformis",
+ "scientificName": "Calvatia craniiformis",
+ "scientificNameAuthorship": "(Schwein.) Fr. ex De Toni",
+ "family": "Lycoperdaceae",
+ "name": {
+  "fr": "Vesse-de-loup crâniforme",
+  "en": "Brain puffball"
+ },
+ "aliases": [
+  "Bovista craniiformis Schwein.",
+  "Calvatia craniiformis (Schw.) Fr.",
+  "SH1556536.08FU",
+  "SH1556602.08FU",
+  "SH1556617.08FU",
+  "SH1556618.08FU",
+  "SH175882.07FU",
+  "SH175944.07FU"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "inedible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 835,
+   "byMonth": [
+    16,
+    11,
+    18,
+    22,
+    34,
+    71,
+    77,
+    129,
+    169,
+    190,
+    74,
+    24
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Calvatia craniiformis, la Vesse-de-loup crâniforme, est une espèce de vesses-de-loup de la famille des Agaricaceae. Elle pousse en Asie, en Australie et en Amérique du Nord, où elle croît sur le sol dans les forêts clairsemées. L'épithète de son nom fait allusion à la ressemblance de ce champignon avec le cerveau d'un animal. Le sporophore crâniforme, de couleur blanche à havane, mesure de 8 à 20 cm de large sur 6 à 20 de hauteur. D'abord lisse, la peau se ride, se fissure et s'écaille avec le temps. Elle finit par tomber pour exposer une gleba friable variant du jaune brunâtre au jaune olivâtre. Cette vesse-de-loup est comestible lorsque la gleba est encore ferme et blanche, avant qu'elle ne devienne friable et jaune brunâtre. Le champignon mûr sert d'hémostatique dans la médecine folklorique ou traditionnelle en Chine, au Japon et chez les Ojibwés d'Amérique du Nord.",
+   "description": "Le sporophore de Calvatia craniiformis atteint de 6 à 20 cm de haut et de 8 à 20 cm de large, il est piriforme, allongé, obovoîde ou turbiné. La base du champignon, épaisse, est fixée à un rhizomorphe souvent incrusté de la terre environnante. Les rhizomorphes sont bien développés et présentent, en coupe longitudinale, trois tissus distincts : un cortex extérieur, une couche sous-corticale et un cœur. L'exopéridium mince et fragile est de couleur gris à gris blanchâtre, il est d'abord lisse avant de devenir aréolé (divisé en zones distinctes par des sillons). La gleba est d'abord blanchâtre, puis jaune olivâtre et enfin vert brunâtre lorsque les spores sont mûres.\nLes spores, sphères hyalines, mesurent de 2,5 à 3,4 μm de diamètre. À la paroi épaisse, elles ont un court pédicelle et sont ornées de petites épines plus ou moins équidistantes. Les filaments du capillitium, longs, hyalins et rameux, mesurent de 2,4 à 4 μm d'épaisseur. Ils sont septés et présentent parfois des creux dans leur paroi. L'exopéridium comprend des hyphes renflés à paroi épaisse mêlés de sphérocystes, tandis que l'endopéridium se compose d'hyphes à paroi épaisse étroitement entremêlés. Dans les rhizomorphes, les hyphes du cœur sont plusieurs fois plus épais que ceux des couches sous-corticales environnantes.\nEn microscopie optique, les spores de C. craniiformis ne se distinguent généralement pas de celles de C. rubroflava et de C. gigantea (la Vesse-de-loup géante). La microscopie électronique révèle que chacune de ces espèces se distingue par l'ornementation de ses spores. Celles de C. craniiformis présentent de petites verrues de 0,2 μm de hauteur, bien séparées, aux pointes arrondies. Par comparaison, les verrues de celles de C. gigantea mesurent jusqu'à 0,4 μm de haut et sont disposées de façon irrégulière.\nLes nouveaux sporophores se composent, à l'extérieur, d'hyphes épais semblables à ceux du cœur des rhizomorphes ; par contraste, les hyphes de l'intérieur proviennent du cœur de la vesse-de-loup. En vieillissant, le péridium sèche et tombe en flocons pour exposer la gleba sous-jacente.\nLes plis superficiels semblables à ceux d'un cerveau et la gleba brun olivâtre mûre caractérisent C. craniiformis, mais il peut être difficile de rattacher à cette espèce les jeunes vesses-de-loup qui ne présentent pas encore ces caractéristiques. La Vesse-de-loup cupuliforme (C. cyathiformis) atteint des dimensions semblables, mais a une gleba brun pourpré, une fois arrivée à maturité. La Vesse-de-loup fragile (C. fragilis) est plus petite et a une gleba rose ou pourpre lorsqu'elle est mûre. C. bicolor est une vesse-de-loup plus ronde et plus petite qui peut être confondue avec une jeune C. craniiformis, mais présente des spores ornées plus grossièrement et ne présente pas de « sous-gléba » distincte. La Vesse-de-loup en outre (Handkea utriformis) ressemble en gros à C. craniiformis, mais au contraire de cette dernière, produit une ouverture en forme de cratère qui révèle une gleba brun olivâtre et les filaments de son capillitium présentent des fentes nettes.",
+   "habitat": "La Vesse-de-loup crâniforme est généralement considérée comme une espèce saprophyte, mais dans une publication de 1966, on a rendu compte de l'existence d'une ectomycorhize entre ce champignon et le Copalme d'Amérique (Liquidambar styraciflua) dans des conditions de laboratoire réglées. Une étude chinoise a montré qu'il y avait facilement une mycorhyze entre C. craniifromis et des semis de peuplier sur un sol non stérilisé, mais non sur un sol stérilisé. Une recherche postérieure n'a pas permis de constater une association semblable entre C. craniiformis et le pin ponderosa. La Vesse-de-loup crâniforme croît seule ou en groupes dans les prés, les bois clairsemés, les forêts de feuillus et les zones détrempées. En Asie, l'espèce a été trouvée en Chine, en Inde, en Indonésie, au Japon, en Malaisie et en Corée du Sud. Elle a été enregistrée en Australie. En Amérique du Nord, son aire de répartition comprend l'est et le sud des États-Unis et le Mexique. Au Michigan, c'est l'un des rares champignons trouvés régulièrement dans les plantations de robiniers faux-acacia. Les sporohores servent de source de nourriture à plusieurs espèces de diptères."
+  },
+  "en": {
+   "intro": "Calvatia craniiformis, commonly known as the brain puffball or the skull-shaped puffball, is a species of puffball fungus in the family Agaricaceae. It is found in Asia, Australia, and North America, where it grows on the ground in open woods. Its name, derived from the same Latin root as cranium, alludes to its resemblance to an animal's brain. The skull-shaped fruit body is 8–20 cm (3–8 in) broad by 6–20 cm (2–8 in) tall and white to tan. Initially smooth, the skin (peridium) develops wrinkles and folds as it matures, cracking and flaking with age. The peridium eventually sloughs away, exposing a powdery yellow-brown to greenish-yellow spore mass (the gleba). The puffball is edible when the gleba is still white and firm, before it matures to become yellow-brown and powdery. Mature specimens have been used in the traditional or folk medicines of China, Japan, and the Ojibwe as a hemostatic or wound dressing agent. Several bioactive compounds have been isolated and identified from the brain puffball.",
+   "description": "The fruit bodies of Calvatia craniiformis grow to dimensions of 6–20 cm (2.4–7.9 in) tall by 8–20 cm (3.1–7.9 in) wide, and have a form ranging from pear-shaped, to flattened-spherical, to obovate (roughly egg-shaped), to tunicate (like an inverted cone). At the bottom is a thick, often crumpled base attached to a cord-like rhizomorph, which is often encrusted with surrounding soil. The rhizomorphs are well developed, and when cut into longitudinal section, reveal three distinct tissues: an outer cortex, a subcortical layer, and a central core. The thin and fragile exoperidium (the outer layer of \"skin\") is whitish-gray to gray, and initially smooth before becoming areolate (divided by cracks into discrete areas). The base extends up one-third to one-halfway into the puffball (where it becomes the columnella) tapering to a point. The gleba is initially whitish, and then yellow-green, and finally brownish-green in older specimens with mature spores.\nSpores are spherical, hyaline (translucent), and measure 2.5–3.4 μm in diameter. They are thick-walled with a short pedicel (a tubelike extension), and are ornamented with tiny spines (verrucae) that are roughly equidistant from each other.Capillitial threads are long, hyaline, and branched, measuring 2.4–4 μm thick. They are septate and occasionally have pits on their walls. The exoperidium comprises thick-walled, inflated hyphae mixed with sphaerocysts (spherical cells), while the endoperidium is made of tightly interwoven, thick-walled hyphae. In the rhizomorphs, the hyphae in the central core are several times as thick as those in the surrounding subcortex.\nUsing light microscopy, the spores of Calvatia craniiformis are generally indistinguishable from those of C. rubroflava and C. gigantea; electron microscopy reveals that each has distinctive spore ornamentation. C. craniiformis features small, well-separated verrucae (wartlike projections) up to 0.2 μm tall with rounded tips. In comparison, C. gigantea has larger verrucae (up to 0.4 μm tall) that are more irregularly arranged.\nFruit bodies arise from the tips or the lateral branches or rhizomorphs. New fruit bodies are made of an exterior of thick hyphae similar to those found in the rhizomorph core; in contrast, the hyphae of the interior originate from the puffball's core. Unlike some other puffball species, the peridium does not differentiate into a distinct exoperidium and endoperidium; rather, the outer layer develops the features of a pseudoparenchyma (a tightly organised tissue where the tightly packed cells resemble plant parenchyma) as the radial and tangential hyphae become interweaved. In time, the peridium dries and falls off in flakes to expose the underlying gleba.",
+   "habitat": "In Asia, it has been recorded from China, India, Indonesia, Japan, Malaysia, and South Korea. The brain puffball has been recorded from Australia. In North America, its range includes the eastern and southern United States, and Mexico. In Michigan, it is one of the few macrofungi found regularly in black locust plantations.\nBrain puffballs grow singly or in groups in fields and open woods, hardwood forests, and wet areas. Although Calvatia craniiformis is generally considered a saprobic species, in controlled laboratory conditions, an ectomycorrhizae between the fungus and American sweetgum (Liquidambar styraciflua) was reported in a 1966 publication. A Chinese study showed that C. craniifromis would readily form mycorrhiza with poplar seedlings on unsterilized, but not on sterilized soil. Later research was unable to establish any similar association between C. craniiformis and Pinus ponderosa.\nFruit bodies serve as a food source for several species of flies, and have been recorded as occasional food of the pleasing fungus beetleTritoma unicolor.",
+   "lookalikes": "The brain-like surface folds and mature olive-brown gleba are characteristic of Calvatia craniiformis, but younger puffballs that have not yet developed these characteristics may be difficult to identify to species. Another edible puffball, C. cyathiformis (lilac puffball) grows to similar dimensions but has gleba that is purple-brown when mature. Calvatia fragilis is smaller and pink or purple mature gleba.C. bicolor is a smaller, rounder puffball that could be confused with younger specimens of C. craniiformis, but the former species has more coarsely ornamented spores, and lacks a distinct subgleba.Handkea utriformis is roughly similar in appearance to C. craniiformis, but unlike the latter it develops a cavernous opening to reveal an olive-brown gleba, and has distinct slits in its capillitial threads."
+  }
+ },
+ "photo": {
+  "file": "photos/calvatia-craniiformis.webp",
+  "author": "Phungus",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Calvatia_craniiformis_308991.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q5024214",
+  "gbifTaxonKey": 7242423,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Calvatia craniiformis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242030603"
+  },
+  "englishWikipedia": {
+   "title": "Calvatia craniiformis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362950518"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

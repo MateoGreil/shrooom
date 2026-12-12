@@ -1,0 +1,70 @@
+{
+ "id": "termitomyces-titanicus",
+ "scientificName": "Termitomyces titanicus",
+ "scientificNameAuthorship": "Pegler & Piearce",
+ "family": "Lyophyllaceae",
+ "name": {
+  "fr": null,
+  "en": "chi-ngulu-ngulu"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Termitomyces titanicus est une espèce de champignons de la famille des Lyophyllaceae.",
+   "description": "C'est l'un des plus grands sporophores connus, dont l'hyménophore atteint le mètre de diamètre.\nCes champignons poussent en Afrique de l'Ouest, en symbiose avec les termites, qui les cultivent sur leurs pelotes de déjections et forment des « fungus comb », pour les consommer ensuite.\nCette espèce a été décrite pour la première fois en 1980 par David Norman Pegler (né en 1938) et Graham D. Piearce (fl. 1980)."
+  },
+  "en": {
+   "intro": "Termitomyces titanicus (common name chi-ngulu-ngulu) is a species of edible fungus in the Lyophyllaceae family. Found in West Africa (as well as Zambia and the Katanga Province of DR Congo), it has a cap that may reach 1 metre (3 ft) in diameter on a stipe up to 57 centimetres (22 inches) in length. T. titanicus was first described by David Pegler and G. D. Piearce in the Kew Bulletin in 1980; they described it as \"incredible that such a large fungus which is popularly known and common in Zambia should have remained undescribed\" until that point.\nSimilar to other Termitomyces species, T. titanicus is symbiotic with termites of the genus Macrotermes who raise the hyphae upon partially digested leaves as their primary foodstuff.",
+   "edibility": "T. titanicus is the world’s largest edible mushroom. The mushroom is commonly eaten by locals and is described as having a savory and smoky taste. The mushroom contains several beneficial cerebrosides that show protective activity against endoplasmic reticulum stress-dependent cell death."
+  }
+ },
+ "photo": {
+  "file": "photos/termitomyces-titanicus.webp",
+  "author": "Blimeo",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Termitomyces_titanicus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q7702895",
+  "gbifTaxonKey": 3347409,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Termitomyces titanicus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208166185"
+  },
+  "englishWikipedia": {
+   "title": "Termitomyces titanicus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389428954"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

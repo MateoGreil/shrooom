@@ -1,0 +1,168 @@
+{
+ "id": "leccinum-aurantiacum",
+ "scientificName": "Leccinum aurantiacum",
+ "scientificNameAuthorship": "(Bull.) Gray",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet orangé",
+  "en": "Copper-Top"
+ },
+ "aliases": [
+  "Bolet orangé des chênes",
+  "Bolet rude orange",
+  "Boletopsis rufa (Schaeff.) Henn.",
+  "Boletus aurantiacus Bull.",
+  "Boletus aurantiacus f. lebedevae Vassilkov",
+  "Boletus aurantiacus s.Reid",
+  "Boletus aurantiacus var. fulvus Pers.",
+  "Boletus aurantiacus var. rufus (Schaeff.) Mérat",
+  "Boletus aurantiacus var. rufus J.Blum",
+  "Boletus aurantius subsp. rufus (Schaeff.) Fr.",
+  "Boletus aurantius var. rufus Pers.",
+  "Boletus orantiacus",
+  "Boletus quercinus (Pilát) Hlaváček",
+  "Boletus rufus Schaeff.",
+  "Boletus salicola (Watling) Hlaváček",
+  "Boletus sanguinescens Velen.",
+  "Boletus scaber var. aurantiacus (Bull.) Opat.",
+  "Boletus scaber var. rufus (Schaeff.) Opat.",
+  "Boletus versipellis var. aurantiacus (Bull.) Vassilkov",
+  "Boletus viscidus var. aurantiacus (Bull.) Duby",
+  "Gyroporus rufus (Schaeff.) Quél.",
+  "Krombholzia aurantiaca (Bull.) E.-J.Gilbert",
+  "Krombholzia aurantiaca f. arctica (Lebedeva) Vassilkov",
+  "Krombholzia aurantiaca f. intermedia Vassilkov",
+  "Krombholzia aurantiaca f. quercina Vassilkov, 1956",
+  "Krombholzia aurantiaca subsp. rufa (Schaeff.) Maire",
+  "Krombholzia rufescens var. quercina Pilát, 1951",
+  "Krombholziella aurantiaca (Bull.) Maire",
+  "Krombholziella aurantiaca subsp. rufa (Pers.) Maire",
+  "Krombholziella quercina (Pilát) Šutara",
+  "Krombholziella rufa Schaeff.",
+  "Krombholziella rufa Schaeff. ex Alessio",
+  "Krombholziella salicicola",
+  "Krombholziella salicola (Watling) Šutara",
+  "Leccinum albostipitatum var. decipiens (Singer) Mikšík",
+  "Leccinum aurantiacum f. populinum (M.Korhonen) A.E.Hills",
+  "Leccinum aurantiacum subsp. rufum Gray",
+  "Leccinum aurantiacum var. decipiens Singer",
+  "Leccinum aurantiacum var. intermedium A.H.Sm., Thiers & Watling",
+  "Leccinum aurantiacum var. pallidipes A.H.Sm., Thiers & Watling",
+  "Leccinum aurantiacum var. pinicola A.H.Sm., Thiers & Watling",
+  "Leccinum aurantiacum var. quercinum Pilát",
+  "Leccinum aurantiacum var. rufum Gray",
+  "Leccinum decipiens (Singer) Pilát & Dermek",
+  "Leccinum populinum M.Korhonen",
+  "Leccinum quercinum (Pilát) E.E.Green & Watling",
+  "Leccinum quercinum Pilát",
+  "Leccinum rufum (Schaeff.) Kreisel",
+  "Leccinum rufum var. decipiens (Singer) Klofac",
+  "Leccinum salicicola Watling",
+  "Leccinum salicola Watling",
+  "Suillus aurantiacus (Bull.) Poiret",
+  "Trachypus aurantiacus (Bull.) Romagn.",
+  "Tubiporus rufus (Schaeff.) Ricken"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 10150,
+   "byMonth": [
+    46,
+    7,
+    5,
+    142,
+    21,
+    190,
+    587,
+    2152,
+    4102,
+    2522,
+    341,
+    35
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leccinum aurantiacum, le Bolet orangé des chênes, auparavant Leccinum quercinum, est une espèce de champignons (Fungi) basidiomycètes du genre Leccinum dans la famille des Boletaceae. Il fait partie d'un groupe d'espèces comprenant d'autres Leccinum à chapeau orangé. Il est caractérisé par ses mèches rousses et son habitat sous chênes.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de L. aurantiacum sont les suivantes :\nSon chapeau mesure de 4 à 15 cm, velouté et de couleur rouge brique à brun orangé. La cuticule déborde souvent sur les tubes au bord du chapeau.\nL'hyménophore présente des tubes blancs à peine grisâtres puis ochracés à brun ochracé. Les pores sont concolores aux tubes.\nSon stipe mesure 5 à 15 cm x 2 à 4 cm. Il est couvert de mèches d'abord blanches mais devenant très vite rousses en partant de la base du pied, puis noircissantes. Il est parfois taché de bleu-vert à sa base.\nLa chair est blanche, devenant bleu-gris, gris violacé et enfin noirâtre à la coupe. Sa saveur est douce et son odeur est faible. La sporée est de couleur jaune verdâtre.\nLa chair devient bleue très pâle au FeSO4.\nSes spores sont fusiformes, lisses, à paroi épaisse, vert jaunâtre, mesurant 14 à 20 x 4 à 6 µm. Les basides sont ventrues, clavées, mesurant 22 à 26 x 10 à 12 µm, tétrasporiques, non bouclées. Les cheilocystides sont fusiformes à ventrues, prolongées par un bec, mesurant 28 à 50 x 7 à 12 µm. Pas de pleurocystides. La cuticule trichodermique est en parite dressée, les hyphes sont larges de 7 à 13 µm, pigmentées de brun.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant sous feuillus, surtout sous chênes.",
+   "edibility": "Le Bolet orangé des chênes est comestible. Comme toutes les espèces de Leccinum au sens large, son pied fibreux et indigeste est souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Les Bolets rudes sont à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. Le Bolet orangé des chênes et les autres bolets à chapeau orangé sont plus appréciés culinairement que les autres espèces de Bolets rudes, ce sont des comestibles réputés .",
+   "lookalikes": "• Le Bolet orangé des peupliers (Leccinum albostipitatum), a un stipe couvert de mèches blanches, parfois légèrement brunes, et vient sous peupliers, surtout sous peupliers trembles. Comestible réputé.\n• Le Bolet orangé des bouleaux (Leccinum versipelle) a un stipe couvert de mèches noires et vient surtout sous bouleaux. Comestible réputé.\n• Le Bolet orangé des pins (Leccinum vulpinum) a un stipe couvert de mèches rousses puis noires et viens sous pins. Il est très rare en France, espèce d'Europe centrale. Rare, sans intérêt alimentaire.\n• Le Bolet orangé des épicéas (Leccinum piceinum) a un stipe couvert de mèches brunes puis noires brunâtres et vient sous épicéas. Il est très rare en France, espèce d'Europe centrale. Rare, sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Leccinum aurantiacum is a species of fungus in the genus Leccinum. It has a large, characteristically red-capped fruiting body. In North America, it is sometimes referred to by the common name red-capped scaber stalk.\nThe species is usually attributed to forests of Europe and North America, but North American specimens may actually belong to other species. It is usually considered edible, but must be cooked thoroughly and may be unsafe for some.",
+   "description": "The cap is orange-red and measures 5–15 centimetres (2–6 inches) across. Its flesh is white, bruising at first burgundy, then grayish or purple-black. The underside of the cap has very small, whitish pores that bruise olive-brown. The stem measures 8–16 cm (3–6+1⁄2 in) tall and 2–3 cm (3⁄4–1+1⁄4 in) thick and can bruise blue-green. It is whitish, with short, rigid projections or scabers that turn to brown to black with age.",
+   "habitat": "L. aurantiacum can be found fruiting during summer and autumn in forests throughout Europe and North America. The association between fungus and host tree is mycorrhizal. In Europe, it has traditionally been associated with poplar trees. L. aurantiacum is found among oak and various other deciduous trees, including beech, birch, chestnut, willow, and trees of the genus Tilia.L. aurantiacum is not known to associate with conifers in Europe.\nNorth American populations have been recorded in coniferous and deciduous forests, though it is uncertain whether collections from coniferous forests are actually L. vulpinum. Additionally, collections from deciduous forests have been attributed to other North American species such as L. insigne and L. brunneum, so L. aurantiacum may be absent altogether from North America.",
+   "edibility": "This is a favorite species for eating and can be prepared as other edible boletes. Its flesh turns very dark on cooking. Like most members of the Boletaceae, these mushrooms are targeted by maggots. Due to a number of poisonings and the difficulty identifying species, Leccinum species are considered by some as possibly not safe to eat. This species also needs to be cooked well (not parboiled) or else it may cause vomiting or other negative effects. Some report gastrointestinal upset after eating this species. At least one death has been reported that was linked to consuming this species.",
+   "lookalikes": "In Europe, several orange-red capped species exist, which differ mainly in habitat. L. albostipitatum grows with aspen and has white scales on the stipe. In coniferous forests, L. vulpinum occurs around pine and spruce trees. Not all authors recognise these as distinct species.\nIn North America, L. insigne grows in aspen or birch stands, while L. atrostipitatum grows in birch stands. Both are edible. Another similar species is L. versipelle."
+  }
+ },
+ "photo": {
+  "file": "photos/leccinum-aurantiacum.webp",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leccinum_aurantiacum_G3_(1).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q4329061",
+  "gbifTaxonKey": 2524513,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Leccinum aurantiacum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=235930539"
+  },
+  "englishWikipedia": {
+   "title": "Leccinum aurantiacum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380873078"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

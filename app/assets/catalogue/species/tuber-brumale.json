@@ -1,0 +1,101 @@
+{
+ "id": "tuber-brumale",
+ "scientificName": "Tuber brumale",
+ "scientificNameAuthorship": "Vittad.",
+ "family": "Tuberaceae",
+ "name": {
+  "fr": "Truffe",
+  "en": "Winter Truffle"
+ },
+ "aliases": [
+  "Rougeotte",
+  "Truffe musquée",
+  "Hyperrhiza moschata (Bull.) Kuntze",
+  "Oogaster brumalis (Vittad.) Corda",
+  "Tuber brumale var. gorii Della Maggiora",
+  "Tuber brumale var. moschatum (Bull.) I.R.Hall, P.K.Buchanan, Y.Wang & Cole",
+  "Tuber moschatum Bull."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 96,
+   "byMonth": [
+    15,
+    20,
+    4,
+    0,
+    1,
+    1,
+    0,
+    1,
+    2,
+    14,
+    23,
+    15
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Tuber brumale, en abrégé brumale, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte aux racines duquel il s'associe."
+  },
+  "en": {
+   "intro": "Tuber brumale, also known as Muscat truffle or winter truffle, is a species of truffle native to Southern Europe. It is naturally present in the soils of many truffle orchards."
+  }
+ },
+ "photo": {
+  "file": "photos/tuber-brumale.webp",
+  "author": "moi-même",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Tuber_brumale_-_Vue_sur_la_tranche_coup%C3%A9e.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q370009",
+  "gbifTaxonKey": 5258455,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tuber brumale",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239183328"
+  },
+  "englishWikipedia": {
+   "title": "Tuber brumale",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1323706141"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

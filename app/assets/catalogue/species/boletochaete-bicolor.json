@@ -1,0 +1,58 @@
+{
+ "id": "boletochaete-bicolor",
+ "scientificName": "Boletochaete bicolor",
+ "scientificNameAuthorship": "Singer",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": "two-colored bolete"
+ },
+ "aliases": [
+  "Boletus bicolor Massee"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Boletochaete bicolor est un champignon du genre Boletochaete dans la famille des Boletaceae.",
+   "description": "Hymenophore :\nChapeau velours, de couleur pourpre.\nHyménium :\nTubes jaune.\nStipe :\nbrunâtre, presque lisse.\nChair :\nblanche, immuable.\nSporée :\nbrun cannelle, les spores ovoïdes, lisses, inamyloïde. Mal étudié et peu connu.\nHabitat :\nLa mycorhize n'est pas déterminée avec certitude, éventuellement avec la végétation cisalpine et les Diptérocarpacées)."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/boletochaete-bicolor.webp",
+  "author": "Kira (Kiradee) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_sensibilis_95061.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10432381",
+  "gbifTaxonKey": 2524702,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletochaete bicolor",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=176921174"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

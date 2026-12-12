@@ -1,0 +1,55 @@
+{
+ "id": "fusarium-venenatum",
+ "scientificName": "Fusarium venenatum",
+ "scientificNameAuthorship": "Nirenberg",
+ "family": "Nectriaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Fusarium venenatum est une espèce de champignon non-pathogène, ubiquiste et saprophyte, qu’on retrouve généralement dans le sol. Comme tous les Fusarium, il s'agit de la forme de reproduction asexuée d'un ascomycète."
+  },
+  "en": {
+   "intro": "Fusarium venenatum is a microfungus of the genus Fusarium that has a high protein content. One of its strains is used commercially for the production of the single-cell proteinmycoproteinQuorn.\nFusarium venenatum was discovered growing in soil in Buckinghamshire in the United Kingdom, in 1967 by ICI as part of the effort during the 1960s to find alternative sources of food to fill the protein gap caused by the growing world population. It was originally misidentified as Fusarium graminearum.\nThe strain Fusarium venenatum A3/5 (IMI 145425, ATCC PTA-2684) was developed commercially by an ICI and Rank Hovis McDougall joint venture to derive a mycoprotein used as a food. Because the hyphae of the fungus are similar in length and width to animal muscle fibres the mycoprotein is used as an alternative to meat and is marketed as Quorn. It is also suitable as a substitute for fat in dairy products and a substitute for cereal in breakfast cereals and snacks."
+  }
+ },
+ "photo": null,
+ "taxon": {
+  "wikidataId": "Q2401756",
+  "gbifTaxonKey": 5252107,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Fusarium venenatum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=235388328"
+  },
+  "englishWikipedia": {
+   "title": "Fusarium venenatum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380912380"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription",
+   "noPhoto"
+  ]
+ }
+}

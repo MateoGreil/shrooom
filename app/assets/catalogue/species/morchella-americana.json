@@ -1,0 +1,92 @@
+{
+ "id": "morchella-americana",
+ "scientificName": "Morchella americana",
+ "scientificNameAuthorship": "Clowez & Matherly",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Morille blonde américaine",
+  "en": "American yellow morel"
+ },
+ "aliases": [
+  "Morchella americana var. elongata Clowez"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   4,
+   5
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 58,
+   "byMonth": [
+    0,
+    1,
+    3,
+    45,
+    7,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella americana, la Morille d'Amérique, est une espèce de la famille des Morchellaceae. Caractérisée par son chapeau cylindriques aux alvéoles étirés verticalement et son habitat sous peuplier, on la retrouve tout aussi bien en Europe qu'en Amérique.",
+   "description": "Son chapeau mesure 2 à 12 (20-22) cm x 1,5 à 6 cm, c'est une espèce souvent grande. Il est souvent ovoïde à sommet rond, cylindrique, plus allongé que celui de M. esculenta. Il est d'abord gris (rappelant M. vulgaris), brun jaunâtre puis jaune paille, ses alvéoles primaires sont un peu étirés verticalement. Il ne roussit quasiment pas au toucher.\nLe pied mesure 2 à 12 cm x 1,5 à 10 cm, il est épaissi à la base, blanc puis crème.\nSa chair n'a pas d'odeur particulière.",
+   "habitat": "C'est une espèce mycorhizienne, printanière, distribuée surtout dans l'Est de la France, dans les forêts alluviales sous Peupliers et Frêne.",
+   "edibility": "C'est un comestible réputé, toxique cru ou mal cuit, devant être consommé après une cuisson complète, de préférence après dessication puis réhydratation.",
+   "lookalikes": "• La Morille comestible (Morchella esculenta), est très ressemblante mais son chapeau est plus ovoïde, ses alvéoles sont isodiamétriques et elle roussit nettement.\n• La Morille commune(Morchella vulgaris), peut lui ressembler dans la jeunesse lorsqu'elle est gris mais celle-ci possède des crêtes verruqueuses."
+  },
+  "en": {
+   "intro": "Morchella americana (also called the yellow morel) is a North American species of fungus in the family Morchellaceae.",
+   "description": "The cone-shaped cap is rounded or pointed, about 3–10 centimetres (1–4 inches) tall with a honeycomb-like network of ridged openings. The whitish stipe is shorter than the cap, sometimes bulbous, wrinkled and/or stained yellow, and hollow. The spore print is off-white.",
+   "habitat": "Found throughout North America except the Gulf Coast, the species is common east of the Rocky Mountains in a range stretching from Ontario south to Texas, Arkansas, Alabama, Georgia and South Carolina. In western North America, the species typically is found under hardwood, especially cottonwood trees in river bottoms, or with apple trees or ashes in forest, riparian or urban settings.\nM. americana, identified as phylogenetic species \"Mes-4\", has also been found in Turkey, France, and Germany, but is suspected of having been introduced to Europe from North America.",
+   "lookalikes": "In the Great Lakes region of eastern North America, the range of M. americana overlaps with M. ulmaria; the two species cannot be reliably distinguished without DNA sampling. Other similar species include M. diminutiva, M. prava and others in the genus, in addition to Verpa bohemica and Gyromitra species."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-americana.webp",
+  "author": "Alan Rockefeller",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_americana_closer.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q15413217",
+  "gbifTaxonKey": 7904574,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella americana",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240501991"
+  },
+  "englishWikipedia": {
+   "title": "Morchella americana",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1291968065"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

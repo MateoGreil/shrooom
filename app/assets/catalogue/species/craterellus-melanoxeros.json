@@ -1,0 +1,91 @@
+{
+ "id": "craterellus-melanoxeros",
+ "scientificName": "Craterellus melanoxeros",
+ "scientificNameAuthorship": "(Desm.) Pérez-De-Greg.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Chanterelle noircissante",
+  "en": "Blackening Chanterelle"
+ },
+ "aliases": [
+  "Cantharellus cibarius var. ramosus (Schulzer) Quél.",
+  "Cantharellus ramosus Schulzer & Kalchbr., 1874",
+  "Craterellus cibarius var. ramosus (Schulzer) Quél.",
+  "Craterellus incarnatus Quél.",
+  "Craterellus melanoxeros (Desm.) Pérez-De-Greg.",
+  "Cantharellus melanoxeros Desm."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   4,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 971,
+   "byMonth": [
+    5,
+    1,
+    0,
+    52,
+    2,
+    4,
+    21,
+    231,
+    429,
+    196,
+    24,
+    6
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Craterellus melanoxeros, la Chanterelle noircissante, est une espèce de champignons de la famille des Cantharellaceae. Elle est caractérisée par son hyménophore gris-lilas et sa chair très lentement noircissante.",
+   "description": "Son chapeau mesure 3 à 9 cm, il est jaunâtre, jaune ochracé terne à jaune citron.\nL'hyménophore est constitué de plis veinés ridulés à lammelliformes, gris jaunâtre à gris violacé pâle.\nSon stipe présente la forme d'entonnoir typique des Chanterelles, il est élancé, de 3 à 10 cm de haut pour 0,4 à 1 cm de diamètre\nLa chair noircit lentement (30 min à plusieurs heures) lorsqu'elle est meurtrie. Sa saveur est douce et son odeur est faible. Elle devient immédiatement\nSes spores mesurent 8 à 11 x 5 à 6,5 µm. La chair devient gris puis noire au contact du phénol.",
+   "habitat": "La Chanterelle noircissante est un champignon mycorhizien se développant en symbiose avec de nombreux feuillus, notamment sous les hêtres et plus rarement certains conifères.\nOn la retrouve sur l'ensemble du continent européen au sein des forêts de feuillus âgées et des pessières ouvertes de Fennoscandie ; des hêtraies à Aspérules d'Autriche, d'Allemagne, de France, de Suisse et du Luxembourg ; des hétraies à Céphalanthère d'Allemagne, du Danemark et de Slovénie ; des hétraies à Luzule d'Allemagne, du Luxembourg et de Suisse ; et des chênaies-charmaies de France, d'Autriche, de Suisse et de Slovénie.",
+   "edibility": "La Chanterelle noircissante est un comestible savoureux souvent ramassé par les cueilleurs de champignons et occasionnellement vendu sur les étals de marchés. Sa valeur marchande n'est néanmoins pas très importante.",
+   "lookalikes": "• La Chanterelle jaune et violette (Craterellus ianthinoxanthus), lui ressemble mais son hyménophore est beaucoup moins développé, presque lisse, elle est plus conique et elle ne noircit pas. Pour lever tout doute, elle devient orangé-rosâtre puis lentement brun-chocolat au contact du phénol. Comestible réputé.\n• La Chanterelle en tube (Craterellus tubaeformis), qui a un hyménophore un peu mieux formé, moins ramifié sans teintes lilas et qui ne noircit pas. Comestible réputé."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/craterellus-melanoxeros.webp",
+  "author": "GLJIVARSKO DRUSTVO NIS from Serbia",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Craterellus_melanoxeros_(Desm.)_P%C3%A9rez-De-Greg._(15186707988).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q829728",
+  "gbifTaxonKey": 5249532,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Cantharellus melanoxeros Desm."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Craterellus melanoxeros",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238438607"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "id": "morchella-elata",
+ "scientificName": "Morchella elata",
+ "scientificNameAuthorship": "Fr.",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Morille élevée",
+  "en": "Black Morel"
+ },
+ "aliases": [
+  "Boletus esculentus var. fuligineus Pers.",
+  "Boletus esculentus var. pinguis (Thore) Pers.",
+  "Morchella conica var. nigripes M.M.Moser",
+  "Morchella elata var. major Clowez",
+  "Morchella elata var. nigripes (M.M.Moser) Kreisel",
+  "Morchella elata var. nivea Konrad",
+  "Morilla esculenta var. elata (Fr.) Quél.",
+  "Phalloboletus elatus (Fr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "allergenic",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "allergenic"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal",
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2064,
+   "byMonth": [
+    8,
+    25,
+    330,
+    966,
+    593,
+    108,
+    16,
+    1,
+    2,
+    5,
+    1,
+    9
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella elata, la morille élevée, auparavant Morchella costata ou Morchella hortensis, est une espèce de champignons comestibles, du genre Morchella de la famille des Morchellaceae dans l'ordre des Pezizales. Elle est caractérisée par ses alvéoles bien droits en échelle et par son écologie ubiquiste, opportuniste et souvent rudérale. S'agissant très souvent de l'espèce retrouvée séchée et vendue dans le commerce, c'est une des principales espèces de morilles cultivée dans le monde.",
+   "description": "Son chapeau mesure 5 à 7 (10) cm x 3 à 5 cm, il est oblong à subconique, beige, brun clair puis noirâtre. Les alvéoles primaires sont parallèles longitudinales, avec des alvéoles secondaires transversaux régulièrement espacés, quadrangulaires, en forme d'échelle. Les crêtes se fragmentent en petites écailles à maturité et la vallécule est étroite.\nLe pied est blanc, plus ou moins pruineux ou grumeleux.\nSa chair est dépourvue d'odeur sur le frais.",
+   "habitat": "C'est une espèce saprophyte, printanière, calcicole, rudérale, opportuniste, pouvant apparaitre en grand nombre sur écorces de conifères (aussi marronniers, oliviers). Elle apparait aussi dans les zones brûlées, ainsi que dans les vergers, les oliveraies, sous arbres fruitiers, dans les jardins, parcs, bordures de route sur écorces, tas de terre remuée, décharges, sur les tombes et même dans les milieux dunaires. Elle repousse rarement deux années de suite au même endroit.",
+   "edibility": "C'est un comestible réputé, toxique cru ou mal cuit, devant être consommé après une cuisson complète, de préférence après dessication puis réhydratation.",
+   "lookalikes": "• La Morille délicieuse (Morchella deliciosa), qui a des alvéoles beaucoup plus désordonnés et qui vient surtout sous conifères en montagne."
+  },
+  "en": {
+   "intro": "Morchella elata is a species of fungus in the family Morchellaceae. It is one of many related species commonly known as black morels, and until 2012 the name M. elata was broadly applied to black morels throughout the globe. Like most members of the genus, M. elata is a popular edible fungus and is sought by many mushroom hunters.",
+   "description": "Morchella elata has operculate asci (i.e., asci opening by an apical lid to discharge the spores). It further has unicellular hyaline ascospores with polar oil droplets.\nDespite the fact that many interpretations of M. elata exist throughout the years, most authors agree that Fries' original concept refers to a species with dark, conical ascocarps and more or less parallel vertical ridges, with horizontal interconnecting ridges arranged in a \"ladderlike\" pattern.",
+   "habitat": "Morchella elata fruits during spring on soil. Fries' original description, which was based on a collection from a fir wood in Sweden, reported it as rare: \"In silvis abiegnis, praecipue locis humidis adustis, raro\". However, since the true identity of M. elata is not yet fully clarified, its exact ecological preferences and distribution remain unclear.",
+   "edibility": "Morels may contain small amounts of monomethylhydrazine (the presence of hydrazine based mycotoxins is controversial since there are no primary references of these substances having been detected in the genus Morchella) or more likely an unknown toxin that is destroyed through cooking, so morel mushrooms should never be eaten raw. It has been reported that even cooked morels can sometimes cause mild adverse effects when consumed with alcohol."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-elata.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_elata_Spitzmorchel_Morchella_conica.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q627991",
+  "gbifTaxonKey": 2594626,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella elata",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232359444"
+  },
+  "englishWikipedia": {
+   "title": "Morchella elata",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1362659729"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

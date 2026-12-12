@@ -1,0 +1,136 @@
+{
+ "id": "coprinellus-micaceus",
+ "scientificName": "Coprinellus micaceus",
+ "scientificNameAuthorship": "(Bull.) Vilgalys, Hopple & Jacq.Johnson",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": "Coprin micacé",
+  "en": "Glistening Ink-Cap"
+ },
+ "aliases": [
+  "Agaricus congregatus var. turbinatus (Ray ex With.) Purton",
+  "Agaricus micaceus Bull.",
+  "Agaricus micaceus Bull. ex Fr.",
+  "Coprinopsis micaceus (Bull.) Fayod",
+  "Coprinus micaceus (Bull.) Fr.",
+  "Coprinus micaceus f. dermatovelatus E.Ludw.",
+  "Coprinus micaceus f. irregularis Vouk & Pevalek",
+  "Coprinus micaceus subsp. congregatus Fr.",
+  "Coprinus micaceus subsp. micaceus",
+  "Coprinus micaceus var. elegans Naveau",
+  "Coprinus micaceus var. granularis Peck",
+  "Coprinus micaceus var. laetior Fr.",
+  "Coprinus micaceus var. mammosus Babos",
+  "Coprinus micaceus var. nudus Thüm."
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1169875"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 46395,
+   "byMonth": [
+    1524,
+    910,
+    1699,
+    2431,
+    2661,
+    1726,
+    1395,
+    2334,
+    8062,
+    14331,
+    7111,
+    2211
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Coprinellus micaceus, le coprin micacé, est une espèce de champignonsbasidiomycètes de la famille des Psathyrellaceae, décrite à l'origine par le mycologue français Jean-Baptiste Bulliard. Sa distribution est cosmopolite. Plus grêle que le coprin chevelu ou le coprin noir d'encre, il tire son nom de l'aspect typique de sa cuticule, qu'on dirait couverte de rosée.",
+   "description": "Le chapeau, de 3 à 6 cm, d'abord ovoïde ou en forme de gland, devient campanulé à conique en s'ouvrant progressivement, à marge souvent lobée, sillonnée radialement, puis se fendant et se liquéfiant, d'une belle couleur ocre fauve ou ocre jaune, plus foncé (roux) au centre, grisonnant avec l'âge; entièrement recouvert dans la jeunesse par un voile farineux brunâtre pâle à blanchâtre, sur lequel brillent des grains ressemblant à du mica; se déchirant par la croissance, ce voile laisse apparaître la surface brillante, viscidule et colorée, ponctuée de débris farineux de plus en plus rares vers la marge, puis fugaces.\nLes lames sont serrées, inégales, assez étroites, presque libres, blanches, devenant brun bistre à madère, enfin noirâtres, se liquéfiant à partir de l'arête. Sporée brun-noirâtre.\nLe pied est long et ténu, de 5 à 10(12) cm sur 3-8 mm, rétréci de bas en haut et souvent courbé, creux, fragile, avec deux cortex rigides, blanchâtre, sans aucune trace d'anneau, mais souvent très finement floconneux sous la loupe dans la jeunesse\n* [référence?] parfois ceint d'un fin anneau noir.\nLa chair est mince, blanche; son odeur et sa saveur sont imperceptibles. Sur les jeunes sujets une goutte d’ammoniaque ou de potasse sur les lames et la chair (encore blanche) du haut du pied provoque une discrète réaction violacée.",
+   "habitat": "Il pousse du printemps au début de l'hiver, rarement isolé, souvent en touffes de plusieurs exemplaires non rattachés par la base, sur les souches et le bois en décomposition ou bien à même le sol à leur proximité.",
+   "edibility": "Comme la plupart des coprins, il s'agit d'un champignon comestible jeune, mais sans intérêt étant donné la minceur de sa chair. La cuisson rend inactives les enzymes responsable de la déliquescence, processus qui peut commencer une heure après la collecte. Les récoltes européennes semblent causer quelques phénomènes d’éréthisme, si accompagnées d'alcool, mais aux effets moins marqués que chez C. atramentarius.",
+   "lookalikes": "Il existe plusieurs espèces de coprins proches, dont on peut citer Coprinus ellisii, qui porte un reste de voile au pied, et Coprinus disseminatus, de taille plus petite et, contrairement à ce que suggère son nom, loin d'être disséminé, venant en plus grandes troupes (\"essaiminatus\" eut été plus approprié, selon Marcel Bon)."
+  },
+  "en": {
+   "intro": "Coprinellus micaceus, commonly known as the mica cap, glistening inky cap, or shiny cap, is a common species of mushroom-forming fungus in the family Psathyrellaceae.\nFormerly known as Coprinus micaceus, the species was transferred to Coprinellus in 2001 as phylogenetic analyses provided the impetus for a reorganization of the many species formerly grouped together in the genus Coprinus. Based on external appearance, C. micaceus is virtually indistinguishable from C. truncorum, and it has been suggested that many reported collections of the former may be of the latter.\nDepending on their stage of development, the tawny-brown mushroom caps may range in shape from oval to bell-shaped to convex, and reach diameters up to 3 cm (1+1⁄4 in). The caps, marked with fine radial or linear grooves that extend nearly to the center, rest atop whitish stipes up to 10 cm (4 in) long. In young specimens, the entire cap surface is coated with a fine layer of reflective mica-like cells. Although small and with thin flesh, the mushrooms are usually bountiful, as they typically grow in dense clusters. A few hours after collection, the gills will begin to slowly dissolve into a black, inky, spore-laden liquid—an enzymatic process called autodigestion or deliquescence.\nWith a cosmopolitan distribution, the saprobe typically produces clusters on or near rotting hardwood tree stumps or underground tree roots. The fruit bodies are edible before the gills blacken and dissolve; cooking stops the autodigestion process. Chemical analysis of the fruit bodies has revealed the presence of antibacterial and enzyme-inhibiting compounds.",
+   "description": "The cap is initially 1–2.5 cm (1⁄2–1 in) in diameter, oval to cylindrical, but expands to become campanulate (bell-shaped), sometimes with an umbo (a central nipple-like protrusion); finally it flattens somewhat, becoming convex. When expanded, the cap diameter reaches 0.8–5 cm (1⁄4–2 in) with the margin torn into rays and turned upwards slightly. The color is yellow-brown or tan often with a darker center, then pale yellow or buff from the margin inwards. The cap margin is prominently grooved almost all the way to the center; the grooves mark the positions of the longer gills on the underside of the cap. When young, the cap surface is covered with white or whitish shiny particles, remnants of the universal veil that covers immature specimens. The particles are loosely attached and easily washed away, so that older specimens are often smooth.Coprinellus micaceus is hygrophanous, meaning it assumes different colors depending on its state of hydration.\nThe gills are crowded together closely, and have an adnexed (narrow) attachment to the stipe. Initially white, they change color to dark brown then eventually black as the spores mature. Expansion of the cap causes the gills to split open down their median planes, tearing the cap margin into rays. The process of spore discharge and autodigestion begin at the bottom of the gills before the upper parts of the gills have become completely blackened. The brittle stipe is hollow, and measures 3–10 cm (1+1⁄4–4 in) long by 2–5 mm (1⁄16–3⁄16 in) thick and is roughly the same diameter throughout the length of the stipe. It is generally white but may discolor to pale dirty cream from the base up. The stipe surface is at first velvety with a very fine whitish powder, but this eventually wears off, leaving it more or less smooth. Stipes may have a rudimentary ring at the base, another universal veil remnant. The spore print is dark brown or black. The flesh is thin, fragile, white in the stipe, and brownish in the cap. Its odor and taste are not distinctive. Individual fruit bodies take an average of five to seven days to fully mature.\nThe spores of C. micaceus are reddish-brown or black, with dimensions of 7–10 by 4.5–6 μm. Generally, they are lentiform (shaped like a biconvex lens), but viewed from the side they appear more almond-shaped or spindle-shaped, while in front view they appear oval or mitriform (roughly the shape of a miter—a peaked cap). Spores have a germ pore, a flattened area in the center of the spore surface through which a germ tube may emerge. The spore-bearing cells (the basidia) are four-spored, club-shaped, and measure 10–15 by 4–7 μm. Studies have shown that the basidia develop in four discrete generations. The first generation basidia are the most protuberant and extend out the greatest distance from the surface of the hymenium. Subsequent generations of basidia have shorter and less protuberant bodies. When a living gill is viewed with a microscope, the four sets of basidia can be seen distinctly. Arthur Buller coined the term inaequihymeniiferous to describe this mode of hymenial development. The purpose of the staggered basidia sizes is to facilitate the release of spores from the hymenium. There are four zones of spore discharge that correspond to the four sets of basidia, and basidia that have released all of their spores quickly begin to autodigest. The staggered setup minimizes the chance of spores colliding with neighboring basidia during release.\nCystidia that are located along the edge of the cap (called cheilocystidia) are spherical, and 30–120 by 20–74 μm. The facial cystidia (called pleurocystidia) are club-shaped or elongated ellipses, up to 130–155 μm in length. The pleurocystidia protrude from the face of the gill and act as guards, preventing adjacent gills from touching each other, and also ensuring that the basidia and spores have sufficient room for development.C. micaceus may also have scattered caulocystidia (cystidia on the stipe) that are 60–100 by 5–10 μm, but their presence is variable and cannot reliably be used for identification. Both De Bary and Buller, in their investigations into the structure of the cystidia, concluded that there is a central mass of cytoplasm formed where numerous thin plates of cytoplasm meet at the center of the cell. De Bary believed that the plates were filamentous branching processes, but Buller thought that they were formed in a process similar to the walls of foam bubbles and that the central mass was able to slowly change form and position by altering the relative volumes of the vacuoles enclosed by the numerous thin cytoplasmic walls. In older cells, the cytoplasm may be limited to the periphery of the cell, with one huge vacuole occupying the cell center.\nThe globular cells that make up the mica-resembling scales on the cap are colorless, smooth-walled, and range in size from about 25–65 μm, although most are between 40 and 50 μm. Buller explained the \"glitter\" of these cells as follows: \"The sparkling of the meal-cells, as well as of the cystidia on the edges and faces of the gills, is simply due to light which strikes them from without and is refracted and reflected to the eye in the same manner as from the minute drops of water one so often sees at the tips of grass leaves on English lawns early in the morning after a dewy night.\"\nIn 1914, Michael Levine was the first to report successfully cultivating C. micaceus from spores in the laboratory. In his experiments, fruit bodies appeared roughly 40 to 60 days after initially inoculating the growth media (agar supplemented with soil, horse dung, or cornmeal) with spores. Like other coprinoid species, C. micaceus undergoes synchronous meiosis. The chromosomes are readily discernible with light microscopy, and all of the meiotic stages are well-defined. These features have made the species a useful tool in laboratory investigations of basidiomycete cytogenetics. The chromosome number of C. micaceus is n=12.\nThe microscopic characteristics and cytogenetics of C. micaceus are well known, and it has been used frequently as a model organism to study cell division and meiosis in basidiomycetes.",
+   "habitat": "Coprinellus micaceus is a saprotrophic species, deriving nutrients from dead and decomposing organic matter, and grows in and around stumps or logs of broad-leaved trees or attached to buried wood. It prefers feeding on bark, particularly the secondary phloem, rather than the wood. In the scheme of the succession of fungal species involved in the decomposition of wood, C. micaceus is a late stage colonizer, and prefers to feed on wood that has already decomposed sufficiently to have reached \"a friable softened consistency\". A 2010 study suggests that the fungus can also live as an endophyte, inhabiting the woody tissue of healthy trees without causing disease symptoms. The fungus is also associated with disturbed or developed ground, such as the sides of roads and paths, gardens, building sites and the edges of parking lots; it has also been noted for growing indoors on rotting wood in humid environments. In one instance it was discovered about 120 m (400 ft) underground in an abandoned coal mine, growing on wooden gangways and props used to support the roof.\nFruit bodies are commonly found growing in dense clusters, but can also be found growing singly or in small clumps, especially in forested areas. In North America, C. micaceus is one of the first edible mushrooms to appear in the spring, and fruits from April to September. In Europe, it fruits from May to December. Although it can grow at any time of the year, it is more prevalent during the spring and fall, coinciding with the higher humidity resulting from spring and autumn rains. A study of air quality conducted in the city of Santiago de Compostela in the Iberian Peninsula, concluded that most \"Coprinus\" spores present in the atmosphere belonged to C. micaceus, and that the number of spores went up with increased humidity and rainfall, but decreased with greater temperatures. The species is known for reappearing with successive fruitings at the same location. In one case, a total of 38 lb (17.2 kg) of fresh mushrooms were collected from one elm stump in 10 successive crops over a spring and summer.\nCoprinellus micaceus has a cosmopolitan distribution, and has been collected in northern Africa, South Africa, Europe (including Turkey), North America (as far north as Alaska), the Hawaiian islands, South America, India, Australia, New Zealand, and Japan.Phylogenetic analysis of rDNA sequences from specimens collected in southeastern Asia and Hawaii show that the Hawaiian species form a distinct clade with little genetic diversity compared to Asian populations; this suggests that the Hawaiian populations have been introduced relatively recently and have not had much time to develop genetic variation. One study suggests that in South Africa, where C. micaceus is rare, it has been frequently confused with the similar-appearing C. truncorum, a more common species in that region. A similar inference has been raised about North American species.",
+   "edibility": "Coprinellus micaceus is an edible species, and cooking inactivates the enzymes that cause autodigestion or deliquescence—a process that can begin as soon as one hour after collection. It is considered good for omelettes, and as a flavor for sauces, although it is \"a very delicate species easily spoiled by overcooking\". The flavor is so delicate that it is easy to overpower and hide with almost anything. The fungus also appeals to fruit flies of the genus Drosophila, who frequently use the fruit bodies as hosts for larvae production.\nA study of the mineral contents of various edible mushrooms found that C. micaceus contained the highest concentration of potassium in the 34 species tested, close to half a gram of potassium per kilogram of mushroom. Because the species can bioaccumulate detrimental heavy metals like lead and cadmium, it has been advised to restrict consumption of specimens collected from roadsides or other collection sites that may be exposed to or contain pollutants.",
+   "lookalikes": "The edible Coprinellus bisporus is nearly identical but lacks the yellowish cap granules and only has two spores per basidium. The scaly inky cap (Coprinus variegatus = Coprinus quadrifidus) has a grayish-brown cap with dull white to brownish scales; its odor is disagreeable. The trooping crumble cap (Coprinellus disseminatus, edible) has smaller, yellow-brown to grey-brown caps and white gills that turn black but do not dissolve away; it always grows in large clusters on rotting wood (sometimes buried wood).Coprinopsis atramentaria is a larger, gray species that grows in dense clusters on stumps or on the ground from buried wood, lacks glistening particles on the cap, and the cap and gills dissolve at maturity. Coprinellus radians develops singly or in clumps on wood, from a tufted mat of coarse yellow-orange mycelium.Coprinellus truncorum is also covered with glistening granules and is said to be almost indistinguishable from C. micaceus in the field; microscopy is needed to tell the difference, as C. truncorum has ellipsoid spores with a rounded germ pore, compared to the shield-shaped (mitriform) spores with truncated germ pores of C. micaceus. One study suggests that compared to C. truncorum, C. micaceus is browner in the center of the cap (rather than grayish) and has a greater tendency to grow in clusters; more molecular evidence is required to determine if the two taxa are genetically identical.C. flocculosus is another similar species."
+  }
+ },
+ "photo": {
+  "file": "photos/coprinellus-micaceus.webp",
+  "author": "Achim Lammerts (Syntaxys)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026-03-04_Z5-1520_Achim-Lammerts_Coprinellus-micaceus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q933206",
+  "gbifTaxonKey": 2534578,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Coprinellus micaceus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=235572393"
+  },
+  "englishWikipedia": {
+   "title": "Coprinellus micaceus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385001580"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

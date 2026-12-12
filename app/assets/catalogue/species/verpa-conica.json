@@ -1,0 +1,126 @@
+{
+ "id": "verpa-conica",
+ "scientificName": "Verpa conica",
+ "scientificNameAuthorship": "(O.F.Müll.) Sw.",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Verpe conique",
+  "en": "Early Morel"
+ },
+ "aliases": [
+  "Verpa conica",
+  "Helvella relhanii Sowerby",
+  "Leotia conica (O.F.Müll.) Pers.",
+  "Leotia conica var. relhanii (Sowerby) Pers.",
+  "Monka conica (O.F.Müll.) Kuntze",
+  "Morchella agaricoides DC., 1806",
+  "Morchella verpoides L.Marchand",
+  "Phallus conicus O.F.Müll.",
+  "Ptychoverpa conica (O.F.Müll.) Boid.",
+  "Relhanum conicum Gray",
+  "Verpa conica var. conica",
+  "Verpa conica var. relhanii (Sowerby) Boud.",
+  "Verpa conica var. relhanii (Sowerby) Fr.",
+  "Verpa digitaliformis var. agaricoides (DC.) Quél.",
+  "Verpa morchellula Fr., 1822",
+  "Verpa relhanii (Sowerby) Anon.",
+  "Verpa relhanii (Sowerby) Massee"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   4,
+   5
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3155,
+   "byMonth": [
+    14,
+    4,
+    131,
+    2134,
+    797,
+    45,
+    4,
+    1,
+    4,
+    14,
+    1,
+    6
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Verpa conica, ou Verpa digitaliformis, la Verpe conique ou Verpe en doigt de gant, est une espèce de champignonascomycète du genreVerpa de la famille des Morchellaceae. Relativement fréquente dans l'hémisphère Nord, elle se développe dans les forêts à sols sableux et humides.",
+   "description": "Son chapeau mesure 1,5 à 3 cm de hauteur pour 1 à 3 cm de diamètre, il est en forme de dé à coudre, retourné, de forme conique, conique-tronqué à campanulée, parfois irrégulière et partiellement évasée, lisse, finement ridé, ridulé à silloné, peu ou à peine bosselé et ridé mais sans être véritablement creusé, attaché au pied à son sommet uniquement, à marge irrégulière, parfois évasée avec l'âge, de couleurs variables, ocre miel, ochracé à brun jaunâtre mais parfois plus foncé voire brun rougeâtre. Le chapeau recouvre tout le pied dans la jeunesse. La surface interne du chapeau est blanchâtre. Sa sporée est jaune ocre pâle.\nLe stipe mesure 4 à 15 cm de hauteur pour 0,5 à 1,5 cm de diamètre, il est cylindrique, généralement allongé et relativement long, droit ou un peu courbé, égal à atténué vers l'apex, parfois un peu rainuré, fragile, se prolongeant à l'intérieur du chapeau jusqu'en son sommet. Il est creux à farci, lisse puis subgranuleux, parfois légèrement côtelé, formant de discrètes zébrures ou chinures concentriques horizontales tout au long du pied. Il est de couleur blanc, blanchâtre, crème à jaunâtre, parfois orangeâtre. Il est rempli d'une moelle cotonneuse disparaissant à maturité.\nSa chair est fragile, cassante, mince, peu épaisse, de couleur blanche. Son odeur est faible et sa saveur est douce.\nLes spores (25-33 x 15-19 µm) se forment dans des asques (300-350 x 20-24 µm) octosporés operculés. Elles sont hyalines, lisses et de forme elliptique.",
+   "habitat": "On trouve la Verpe conique au printemps dans les forêts humides, dans les zones plus ou moins herbeuses (mais parfois aussi sur la terre presque nue) des bois de feuillus généralement humides ainsi que dans les taillis, les haies et parfois les jardins, appréciant notamment la présence de frênes et de noisetiers, on la trouve aussi beaucoup sous peupliers et ormes morts. C'est une espèce peu fréquente.",
+   "edibility": "Tout comme les Morilles, la Verpe conique est comestible bien cuite, toxique crue ou mal cuite. Elle est considérée égale ou alors plus souvent inférieure aux Morilles en termes gustatifs, moins réputée, bien qu'elle en soit proche phylogénétiquement.",
+   "lookalikes": "La Verpe conique peut se confondre avec les espèces suivantes :\n• Le Morillon (Morchella semilibera), dont le pied est nettement granuleux, dont le chapeau est alvéolé et est relié au pied à sa moitié.\n• La Verpe de Bohème (Verpa bohemica), aux plis du chapeau bien plus marqués.\n• Le Gyromitre des charbonnières (Pseudoverpa anthracobia) au chapeau noirâtre aux tons rouges, en parapluie replié sur lui même à ses bords, au pied moins élancé, venant dans les lieux brulés."
+  },
+  "en": {
+   "intro": "Verpa conica, commonly known as the bell morel or the early morel, is a species of fungus in the family Morchellaceae. Sometimes mistaken for a true morel, this species is characterized by a cap resembling a thimble that is freely attached to the stipe.",
+   "description": "Fruiting bodies have a smooth cap that is bell-shaped or conical, and 1 to 4 cm (3⁄8 to 1+5⁄8 in) tall and broad; it is attached to the top of the stipe only, the margin of the cap is free – hanging like a skirt. The underside of the cap is tan to dark brown in color. The stipe, which measures 2 to 12 cm (3⁄4 to 4+3⁄4 in) by 1 to 3 cm (3⁄8 to 1+1⁄8 in) thick, is whitish and either equal or slightly thicker than the base; the stipe surface is either smooth or slightly fuzzy. It is generally hollow, although young specimens may be filled with cotton-like hyphae. The flesh is thin and brittle, and the cap can be easily broken off the stipe.\nDavid Arora notes that sometimes a variety with a wrinkled cap can be found, somewhat resembling a Gyromitra.\nThe spores are elliptical, smooth, colorless, and hyaline, with dimensions of 28–34 by 15–19 μm. The asci are typically 500–550 by 21–27 μm, and eight spored. The paraphyses are club-shaped, branched, and septate.",
+   "habitat": "The species can be found in North America from the West Coast (from March to June) to the Northeast (from April to May).\nIt grows singly, scattered, or in groups on the ground in both hardwood and coniferous forests, often in river valleys, or along stream banks. It often fruits in late spring, usually near morel season. It has been reported to fruit abundantly in the chaparralscrubland in southern California.",
+   "lookalikes": "Since the cap is free in V. conica, it is easily distinguishable from true morels, which attach at the base of the cap. V. conica mushrooms attach at the top of the cap—so they are even distinguishable from half-free morels (e.g. Morchella semilibera). This mushroom also tends to be filled with a cotton material, whereas morels are hollow all of the way through.\nOther similar species include Verpa bohemica, which has a more wrinkled cap,Morchella semilibera, and species of Phallus, which smell of sewage or rotten meat."
+  }
+ },
+ "photo": {
+  "file": "photos/verpa-conica.webp",
+  "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Verpa_conica_by_Ron_Pastorino.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1417061",
+  "gbifTaxonKey": 5499531,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Verpe conique",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240382109"
+  },
+  "englishWikipedia": {
+   "title": "Verpa conica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1305795245"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

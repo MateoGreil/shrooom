@@ -1,0 +1,113 @@
+{
+ "id": "tricholoma-orirubens",
+ "scientificName": "Tricholoma orirubens",
+ "scientificNameAuthorship": "Quél.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Tricholome à marge rouge",
+  "en": null
+ },
+ "aliases": [
+  "Agaricus guttatus Schaeff.",
+  "Agaricus orirubens (Quél.) Cooke",
+  "Agaricus terreus subsp. orirubens (Quél.) Stev.",
+  "Gyrophila orirubens (Quél.) Quél.",
+  "Tricholoma guttatum (Schaeff.) P.Kumm.",
+  "Tricholoma guttatum (Schaeff.) Rea",
+  "Tricholoma guttatum (Schaeff.) Sacc.",
+  "Tricholoma horribile Rea",
+  "Tricholoma orirubens f. minor Killerm.",
+  "Tricholoma orirubens var. guttatum (Schaeff.) A.Pearson & Dennis",
+  "Tricholoma terreum var. orirubens (Quél.) Massee",
+  "Tricholomopsis orirubens (Quél.) Anon."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1189,
+   "byMonth": [
+    15,
+    1,
+    10,
+    3,
+    3,
+    3,
+    8,
+    25,
+    288,
+    634,
+    177,
+    22
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma orirubens, le Tricholome à marge rouge, est une espèce de champignons du genre des Tricholomes. Il se reconnaît au rougissement de sa marge et des arêtes de ses lames, aux taches bleu-vert de la base de son pied ainsi qu'à son mycélium jaune. Il est généralement répandu dans les forêts européennes à feuilles caduques ou les forêts de conifères, fructifiant en saison automnale.",
+   "description": "Tricholoma orirubens possède un chapeau gris foncé ou gris-marron de plus de 7,5 cm de diamètre, fibrilleux avec des écailles noirâtres plus foncées ; la bordure peut être droite ou ondulée et rosit ou rougit avec le temps. Le chapeau est conique et possède une petite bosse en son centre, nommée umbo, qui disparaît souvent avec l'âge (bien qu'elle puisse rester ou être remplacée par une petite dépression). Les lames, grises et épaisses, sont émarginées ou adnées et très espacées ; les arêtes des lames deviennent rouges quand elles sont écrasées ou avec le temps. Le stipe, blanc ou gris pâle, sans anneau, mesure de 4,5 à 8cm de hauteur sur 0,7 à 2,5cm de large, et possède une base teintée de bleu. Son mycélium est jaune.\nLe Tricholome à écailles noires (Tricholoma atrosquamosum) et plus particulièrement sa variété squarrulosum peut lui ressembler car son pied peut également être coloré de bleu, mais son chapeau est plus écailleux, son goût est poivré et son mycélium est blanc.",
+   "habitat": "Répandu en Europe, Tricholoma orirubens est toutefois rare, particulièrement aux Pays-Bas. Il est généralement répandu dans les forêts d'arbres à feuilles caduques ou les forêts de conifères, sur sol calcaire ou argileux , seul ou en groupe, en automne. Il est ectomycorhizien.\nLe champignon peut aussi former des ronds de sorcières. L'un d'eux, trouvé en Allemagne, avait un diamètre de près de 80 m et comprenait environ 10 000 champignons.",
+   "edibility": "L'odeur et le goût de Tricholoma orirubens, forts, rappellent la farine. Avec son goût légèrement sucré, il est parfois considéré comme un des meilleurs Tricholomes du point de vue culinaire."
+  },
+  "en": {
+   "intro": "Tricholoma orirubens, commonly known as blushing tricholoma, is an edible gilled mushroom native to Europe. The grey-capped fruit bodies are generally found singly or in small groups in deciduous and coniferous woodland in autumn.",
+   "description": "Tricholoma orirubens has a dark grey or grey-brown cap up to 7.5 cm (3.0 in) in diameter with darker blackish scales, and a straight or undulating margin. The cap is conical with a slight boss before opening and flattening, eventually with either a boss or central depression. The thick grey gills are emarginate or adnate and widely spaced, and turn red when bruised. The white or pale grey ringless stipe measures 4.5 to 8 cm tall and 0.7 to 2.5 cm wide, and has a distinctive blue tinged base.",
+   "habitat": "Widespread across Europe, Tricholoma orirubens is not common. It is rare in the Netherlands. Found singly or in small groups in deciduous and coniferous woodland in autumn, it prefers clayey or chalky soils. It is ectomycorrhizal.\nTricholoma orirubens can also form fairy rings. One found in Germany had a diameter of around 80 m (260 ft) and contained an estimated 10,000 mushrooms.",
+   "edibility": "Smelling and tasting strongly of flour, T. orirubens is one of the more appetising members of the genus. It can taste sweet as well."
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-orirubens.webp",
+  "author": "James Baker (cepecity) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2012-10-26_Tricholoma_orirubens_Qu%C3%A9l_312760.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1897226",
+  "gbifTaxonKey": 5241733,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholoma orirubens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=230580338"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma orirubens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1194765448"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

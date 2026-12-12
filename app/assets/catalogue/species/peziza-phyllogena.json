@@ -1,0 +1,105 @@
+{
+ "id": "peziza-phyllogena",
+ "scientificName": "Peziza phyllogena",
+ "scientificNameAuthorship": "Cooke",
+ "family": "Pezizaceae",
+ "name": {
+  "fr": "Pézize olivâtre",
+  "en": "Common Brown Cup"
+ },
+ "aliases": [
+  "Phylloscypha phyllogena",
+  "Aleuria olivacea Boud.",
+  "Galactinia badioconfusa (Korf) Svrček & Kubička",
+  "Galactinia olivacea Boud.",
+  "Peziza badioconfusa Korf",
+  "Peziza olivacea Sacc. & P.Syd.",
+  "Peziza phyllogena Cooke",
+  "Plicaria olivacea Boud.",
+  "Plicaria olivacea Keissl.",
+  "Phylloscypha phyllogena (Cooke) Van Vooren"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 542,
+   "byMonth": [
+    5,
+    8,
+    57,
+    98,
+    148,
+    38,
+    29,
+    53,
+    42,
+    31,
+    18,
+    15
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Phylloscypha phyllogena, anciennement Peziza badioconfusa, la Pézize olivâtre, est une espèce de champignonsascomycètes, de la famille des Pezizaceae.",
+   "habitat": "Printemps."
+  },
+  "en": {
+   "intro": "Peziza phyllogena, commonly known as the common brown cup or the pig-ear cup, is a species of fungus in the family Pezizaceae. A saprobic species, the fungus produces brownish, cup-shaped fruit bodies that grow singly or in clusters on either soil or well-rotted wood. It is found in Europe, North America, and Iceland, where it fruits in the spring.",
+   "description": "The fruit bodies of Peziza phyllogena are cup-shaped, measuring 3–8 cm (1.2–3.1 in) in diameter. The flesh is thin and fragile, and the sides of the cup are often compressed or lobed. The cups do not have a stem, and instead are attached to the substrate at a narrow central point on the bottom. The inner surface of the cup is dark purplish brown to dark reddish gray, while the outer surface is similar to the inner surface, or may have more purplish tones. The cup margin is thin, with a sharp edge, and it turns black as it dries. The edibility of the fungus was unknown, but Roger Phillips considers it edible.\nThe spore print is hyaline (translucent) to pale cream. The spores are ellipsoid, covered with warts, and measure 17–23 by 8–13 μm. The asci (spore-bearing cells) are operculate (containing a lid-like covering over the opening), eight-spored, and cylindrical, measuring 215–285 by 11.5–13.5 μm.",
+   "habitat": "Peziza phyllogena grows solitarily or in dense clusters on soil or on well-decayed logs. Fruit bodies usually appear in early spring. The fungus has a widespread distribution in North America, especially the upper Midwest of the United States. It was newly recorded from Iceland in 2007."
+  }
+ },
+ "photo": {
+  "file": "photos/peziza-phyllogena.webp",
+  "author": "Dan Molter",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peziza_phyllogena_218006.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q6666961",
+  "gbifTaxonKey": 11986601,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Phylloscypha phyllogena (Cooke) Van Vooren"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Phylloscypha phyllogena",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238406061"
+  },
+  "englishWikipedia": {
+   "title": "Peziza phyllogena",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1279568235"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

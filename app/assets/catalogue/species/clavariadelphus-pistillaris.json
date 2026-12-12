@@ -1,0 +1,121 @@
+{
+ "id": "clavariadelphus-pistillaris",
+ "scientificName": "Clavariadelphus pistillaris",
+ "scientificNameAuthorship": "(L.) Donk",
+ "family": "Clavariadelphaceae",
+ "name": {
+  "fr": "Clavaire en pilon",
+  "en": "Giant Club"
+ },
+ "aliases": [
+  "Clavaire en massue",
+  "Clavaria herculeana Gray",
+  "Clavaria herculeana Lightf.",
+  "Clavaria herculeana Schaeff.",
+  "Clavaria pistillaris Fr.",
+  "Clavaria pistillaris L.",
+  "Clavaria pistillaris var. communis Alb. & Schwein.",
+  "Clavaria pistillaris var. ferruginea Bull.",
+  "Clavaria pistillaris var. fuliginea Bull.",
+  "Clavaria pistillaris var. herculeana (Schaeff.) Pers.",
+  "Clavaria pistillaris var. pulvinata (Pers.) Pers.",
+  "Clavaria pistillaris var. rufida Bull.",
+  "Clavaria pulvinata Pers.",
+  "Clavariella pistillaris (L.) P.Karst.",
+  "Craterellus pistillaris (L.) Quél.",
+  "Schweinitzia pistillaris (L.) Grev."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "unpalatable"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4158,
+   "byMonth": [
+    28,
+    6,
+    2,
+    77,
+    3,
+    9,
+    25,
+    512,
+    1822,
+    1364,
+    257,
+    53
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Clavariadelphus pistillaris, la Clavaire en pilon, est un champignonbasidiomycète de la famille des Clavariadelphaceae.",
+   "description": "Couleur brun-jaune. Hauteur 10 à 20 cm.",
+   "habitat": "Dans les forêts de feuillus."
+  },
+  "en": {
+   "intro": "Clavariadelphus pistillaris, commonly known as the common club coral, is a rare species of mushroom of the family Gomphaceae native to Europe and North America.",
+   "description": "The mat and wrinkled fruiting body has the shape of a club with a rounded top. Its length varies between 6 and 30 centimetres (2+1⁄2 and 12 in) and its width between 0.8 and 6 cm (1⁄4 and 2+1⁄4 in). The skin is red brown to ocher red, sometimes cinnamon brown with a lilac tint, turning brown when damaged. The spongy flesh is white. The spore print is pale yellow.",
+   "habitat": "Native to Europe and North America.",
+   "lookalikes": "Through its appearance it could be mistaken for C. truncatus, a species found in coniferous montane forests. C. subfastigiatus is also similar."
+  }
+ },
+ "photo": {
+  "file": "photos/clavariadelphus-pistillaris.webp",
+  "author": "Francisco J. Díez Martín",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Clavariadelphus-pistillaris.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q378947",
+  "gbifTaxonKey": 2521391,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clavariadelphus pistillaris",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232908717"
+  },
+  "englishWikipedia": {
+   "title": "Clavariadelphus pistillaris",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1345181679"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "id": "clavulina-rugosa",
+ "scientificName": "Clavulina rugosa",
+ "scientificNameAuthorship": null,
+ "family": null,
+ "name": {
+  "fr": "Ramaria Rugosa",
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Clavulina rugosa, la Clavaire rugueuse, est une espèce de champignonsbasidiomycètes de la famille des Hydnaceae."
+  },
+  "en": {
+   "intro": "Clavulina rugosa, commonly known as the wrinkled coral fungus, is a species of coral fungus in the family Clavulinaceae. It is edible.",
+   "description": "It grows up to 12 centimetres (4+3⁄4 in) tall and varies in width.",
+   "habitat": "It can be found in Europe, growing near wooded paths from August to November."
+  }
+ },
+ "photo": {
+  "file": "photos/clavulina-rugosa.webp",
+  "author": "Björn S",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clavulina_rugosa_(38225241306).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2978690",
+  "gbifTaxonKey": null,
+  "gbifStatus": null,
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clavulina rugosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=237151862"
+  },
+  "englishWikipedia": {
+   "title": "Clavulina rugosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1268335501"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription",
+   "notMatchedInGbif"
+  ]
+ }
+}

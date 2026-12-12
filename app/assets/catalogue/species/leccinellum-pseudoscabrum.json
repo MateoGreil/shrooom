@@ -1,0 +1,131 @@
+{
+ "id": "leccinellum-pseudoscabrum",
+ "scientificName": "Leccinellum pseudoscabrum",
+ "scientificNameAuthorship": "(Kallenb.) Mikšík",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet rude des charmes",
+  "en": "Hazel Bolete"
+ },
+ "aliases": [
+  "? pseudoscabrum Kallenb.",
+  "Boletus brunneobadius J.Blum",
+  "Boletus brunneobadius var. pseudocarpini J.Blum",
+  "Boletus carpini (R.Schulz) A.Pearson",
+  "Boletus pseudocarpini (J.Blum) Bon",
+  "Boletus pseudoscaber Kallenb.",
+  "Boletus scaber var. carpini R.Schulz",
+  "Krombholzia carpini",
+  "Krombholzia pseudoscabra (Kallenb.) Vassilkov",
+  "Krombholziella brunneobadia (J.Blum) Bon",
+  "Krombholziella carpini (R.Schulz) Alessio",
+  "Krombholziella carpini (R.Schulz) Bon, 1985",
+  "Krombholziella pseudocarpini (J.Blum) Bon",
+  "Krombholziella pseudoscabra (Kallenb.) Šutara",
+  "Leccinellum brunneobadium (J.Blum) Blanco-Dios",
+  "Leccinellum brunneobadium f. pseudocarpini (J.Blum) Blanco-Dios",
+  "Leccinellum carpini (R.Schulz) Bresinsky & Manfr.Binder",
+  "Leccinellum pseudoscabrum (Kallenb.) Mik",
+  "Leccinellum pseudoscabrum f. isabellinum (Lannoy & Estadès) Mikšík",
+  "Leccinellum pseudoscabrum f. pseudocarpini (J.Blum) C.Hahn",
+  "Leccinellum pseudoscabrum var. album J.Aug.Schmitt",
+  "Leccinellum pseudoscabrum var. brunneobadium (J.Blum) C.Hahn",
+  "Leccinum brunneobadium (J.Blum) Lannoy & Estadès",
+  "Leccinum carpini (R.Schulz) M.M.Moser",
+  "Leccinum carpini (R.Schulz) M.M.Moser ex D.A.Reid",
+  "Leccinum carpini f. isabellinum Lannoy & Estadès",
+  "Leccinum pseudoscaber (Kallenb.) Sutara",
+  "Leccinum pseudoscabrum (Kallenb.) Šutara",
+  "Leccinum pseudoscabrum f. isabellinum (Lannoy & Estadès) Klofac",
+  "Trachypus carpini (R.Schulz) J.Favre"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5867,
+   "byMonth": [
+    15,
+    4,
+    6,
+    4,
+    59,
+    510,
+    1217,
+    1961,
+    1524,
+    503,
+    48,
+    16
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leccinellum pseudoscabrum, le Bolet rude des charmes ou Bolet des charmes, autrefois Leccinum carpini, est une espèce commune de champignonsbasidiomycètes du genreLeccinellum dans la famille des Boletaceae. Souvent confondu avec le Bolet rude, il est caractérisé par son chapeau cabossé, sa chair grisonnante et son habitat surtout sous charmes.\nIl est la seule espèce en Europe du genre Leccinellum à ne pas avoir de teintes jaunes ou jaunâtres sur ses pores.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de L. pseudoscabrum sont les suivantes :\nSon chapeau, mesurant 3 à 15 cm, est typiquement cabossé, parfois craquelé, ochracé brunâtre à brun noirâtre, un peu gras au toucher.\nL'hyménophore présente des pores blanc sale à brun grisâtre, concolores aux tubes.\nSon stipe mesure 5 à 14 cm x 2 à 3,5 cm, il est sale, blanc grisâtre et couvert de fines mèches noirâtres, grisonnant puis noircissant dans les blessures.\nLa chair est blanchâtre, puis lentement violet noirâtre et enfin noirâtre à la coupe. Sa saveur est douce et son odeur est faible\nSes spores mesurent 14 à 20 µm x 5 à 7 µm. Elles sont allongées fusoïdes.",
+   "habitat": "C'est un champignon ectomycorhizien, poussant surtout sous charmes (Carpinus), éventuellement noisetiers (Corylus), rare sous d'autres feuillus.",
+   "edibility": "Comme toutes les espèces de Leccinum au sens large, le Bolet rude des charmes est un comestible moyen, au pied fibreux et indigeste souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Les Bolets rudes sont à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. C'est une espèce consommée occasionellement , parfois accidentellement en confusion avec le Bolet rude.",
+   "lookalikes": "• Le Bolet rude (Leccinum scabrum) lui ressemble, cependant celui-ci est associé au bouleau (Betula), ne possède pas de chapeau cabossé et ne noircit pas, ou peu, à la coupe. Comestible."
+  },
+  "en": {
+   "intro": "Leccinellum pseudoscabrum is an edible species of fungus in the bolete family."
+  }
+ },
+ "photo": {
+  "file": "photos/leccinellum-pseudoscabrum.webp",
+  "author": "George Chernilevsky",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Leccinum_pseudoscabrum_2020_G1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q107929163",
+  "gbifTaxonKey": 9712569,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Leccinellum pseudoscabrum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=229478076"
+  },
+  "englishWikipedia": {
+   "title": "Leccinellum pseudoscabrum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1219681127"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

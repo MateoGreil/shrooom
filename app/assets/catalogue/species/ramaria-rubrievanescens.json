@@ -1,0 +1,87 @@
+{
+ "id": "ramaria-rubrievanescens",
+ "scientificName": "Ramaria rubrievanescens",
+ "scientificNameAuthorship": "Marr & D.E.Stuntz",
+ "family": "Gomphaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "World",
+  "observations": {
+   "total": 42,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    6,
+    12,
+    10,
+    13,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Ramaria rubrievanescens est une espèce de champignons de la famille des Gomphaceae. Elle a été décrite par Currie Marr et Daniel Stuntz en 1973 dans l'État de Washington."
+  },
+  "en": {
+   "intro": "Ramaria rubrievanescens, commonly known as the fading pink coral, is a coral mushroom in the family Gomphaceae. It is found in North America.\nThe coral is generally white with pinkish branch tips. The stem often bruises brown.\nRamaria rubripermanens is quite similar, fruiting in spring and autumn, and retaining color in its tips for longer, while R. rubrievanescens fruits only in autumn, and the colour of the tips fades quickly. Both species have a similar spore size, which are smaller than in R. botrytis. These species are sometimes eaten, but for some people they have a laxative effect."
+  }
+ },
+ "photo": {
+  "file": "photos/ramaria-rubrievanescens.webp",
+  "author": "Ron Pastorino (Ronpast)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ramaria_rubrievanescens_190892.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q7289058",
+  "gbifTaxonKey": 5238459,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Ramaria rubrievanescens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208083183"
+  },
+  "englishWikipedia": {
+   "title": "Ramaria rubrievanescens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1314705455"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

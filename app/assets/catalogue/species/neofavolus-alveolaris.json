@@ -1,0 +1,132 @@
+{
+ "id": "neofavolus-alveolaris",
+ "scientificName": "Neofavolus alveolaris",
+ "scientificNameAuthorship": "(DC.) Sotome & T.Hatt.",
+ "family": "Polyporaceae",
+ "name": {
+  "fr": "Polypore alvéolé",
+  "en": "diamond polypore"
+ },
+ "aliases": [
+  "Polypore du mûrier",
+  "Neofavolus alveolaris",
+  "Boletus mori (Pollini) Pollini",
+  "Cantharellus alveolaris (DC.) Fr.",
+  "Cantharellus alveolaris DC.",
+  "Daedalea broussonetiae Re",
+  "Daedalea broussonetiae Re ex Cappelli",
+  "Favolus canadensis Klotzsch",
+  "Favolus kauffmanii Lloyd",
+  "Favolus mori (Pollini) Fr.",
+  "Favolus peponinus Lloyd",
+  "Favolus striatulus Ellis & Everh.",
+  "Favolus whetstonei Lloyd",
+  "Hexagonia alveolaris (DC.) Har.",
+  "Hexagonia mori Fr.",
+  "Hexagonia mori Pollini",
+  "Hexagonia striatula (Ellis & Everh.) Murrill",
+  "Merulius alveolaris DC.",
+  "Polyporellus alveolaris (DC.) Pilát",
+  "Polyporus alveolaris (DC.) Bondartsev & Singer",
+  "Polyporus favoloides Doass. & Pat.",
+  "Polyporus mori (Pollini) Fr.",
+  "Polyporus tenuiparies Laferr. & Gilb."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q4317894"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "inedible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1949,
+   "byMonth": [
+    36,
+    31,
+    66,
+    312,
+    430,
+    300,
+    150,
+    167,
+    203,
+    136,
+    76,
+    42
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Polypore du mûrier (Polyporus alveolaris) est un champignonagaricomycète de la famille des Polyporaceae et du genrePolyporus.",
+   "habitat": "Largement répandu en Amérique du Nord, on le rencontre aussi en Europe (Portugal, Italie, Tchéquie), Asie et Australie."
+  },
+  "en": {
+   "intro": "Neofavolus alveolaris, commonly known as the hexagonal-pored polypore, is a species of fungus in the family Polyporaceae. It causes a white rot of dead hardwoods. Found on sticks and decaying logs, its distinguishing features are its yellowish to orange scaly cap, and the hexagonal or diamond-shaped pores. It is found in Eurasia and Australia; once thought to be widely distributed in North America, these specimens may belong to Neofavolus americanus.",
+   "description": "The kidney-shaped caps are cream with reddish scales, measuring 1.5–6 cm (1⁄2–2+1⁄2 in) across and 5–10 millimetres (1⁄4–1⁄2 in) thick near the base; the light flesh hardens with age. The whitish stipe widens into the cap, measuring 0.5–1 cm long and 3–7 mm thick. The pores are whitish, maturing to yellow, and cover the stipe (decurrent); they are 0.5–3 mm across and rectangular to hexagonal, being rounder near the margin. The spore print is white.\nThe spores are narrowly elliptical and smooth, hyaline, with dimensions of 11–14.5 × 4–5 μm. The basidia are club-shaped and four-spored, with dimensions of 28–42 × 7–9 μm.",
+   "habitat": "This species has been collected in Europe (Czechoslovakia, Italy, and Portugal), China, and Australia. It was once thought to be widely distributed in eastern North America, but these specimens may belong to N. americanus.\nNeofavolus alveolaris is found growing singly or grouped together on branches and twigs of hardwoods, commonly on shagbark hickory in the spring and early summer. It has been reported growing on the dead hardwoods of genera Acer, Castanea, Cornus, Corylus, Crataegus, Erica, Fagus, Fraxinus, Juglans, Magnolia, Morus, Populus, Pyrus, Robinia, Quercus, Syringa, Tilia, and Ulmus.\nThis species has been recorded as a favorite food of the larvae of the pleasing fungus beetleTritoma mimetica, and of the adults and possibly also the larvae of the related Rotitma sanguinipennis. Since these beetles are only found in North America, the Neofavolus in question would rather be N.americanus if this is split from N.alveolaris. Adults of the related T.atriventris and T.humeralis (which may be conspecific) have also been found on N.alveolaris (or N.americanus), but for these beetle species it does not seem to be a regular food source.",
+   "lookalikes": "North American specimens may be Neofavolus americanus, with DNA sequencing possibly the only method of distinction.\nPolyporus craterellus bears a resemblance to P. alveolaris, but the former species has a more prominent stalk and does not have the reddish-orange colors observed in the latter.Polyporus mcmurphyi and related species have larger caps and a more defined stem.Favolus brasiliensis lacks orange tones and Cerioporus squamosus is larger."
+  }
+ },
+ "photo": {
+  "file": "photos/neofavolus-alveolaris.webp",
+  "author": "Jason Hollinger",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Polyporus_alveolaris.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q24977368",
+  "gbifTaxonKey": 7865386,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Polypore du mûrier",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=182386424"
+  },
+  "englishWikipedia": {
+   "title": "Neofavolus alveolaris",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389243709"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

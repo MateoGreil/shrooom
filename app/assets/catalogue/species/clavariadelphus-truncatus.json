@@ -1,0 +1,122 @@
+{
+ "id": "clavariadelphus-truncatus",
+ "scientificName": "Clavariadelphus truncatus",
+ "scientificNameAuthorship": "Donk",
+ "family": "Clavariadelphaceae",
+ "name": {
+  "fr": "Clavaire tronquée",
+  "en": "Truncated Club"
+ },
+ "aliases": [
+  "Clavaria pistillaris var. umbonata Peck",
+  "Clavaria truncata Lovejoy",
+  "Clavaria truncata Quél.",
+  "Clavariadelphus borealis V.L.Wells & Kempton",
+  "Clavariadelphus lovejoyae V.L.Wells & Kempton",
+  "Clavariadelphus truncatus subsp. lovejoyae (V.L.Wells & Kempton) Corner, 1970",
+  "Clavariadelphus truncatus var. atrobrunneus Corner",
+  "Clavariadelphus truncatus var. lovejoyae (V.L.Wells & Kempton) Corner",
+  "Clavariadelphus truncatus var. umbonatus (Peck) Methven",
+  "Craterellus pistillaris Fr.",
+  "Trombetta pistillaris (Fr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q19888537"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4092,
+   "byMonth": [
+    26,
+    6,
+    13,
+    6,
+    10,
+    3,
+    17,
+    698,
+    2158,
+    1010,
+    135,
+    10
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Clavariadelphus truncatus, est une espèce de champignonsbasidiomycètes de la famille des Gomphaceae.\nElle est signalée en Europe de l'Espagne jusqu'à la Slovaquie ainsi qu'en Grèce et en Scandinavie. En Amérique du Nord elle est présente aux États-Unis dans les états du Colorado, du Montana et du Minnesota ainsi qu'au Canada en Colombie Britannique."
+  },
+  "en": {
+   "intro": "Clavariadelphus truncatus, commonly known as the truncate club coral,truncated club, or club coral, is a species of mushroom. It is a member of the basidiomycete fungi family Gomphaceae.",
+   "description": "The species has a yellow-orange fruiting body in the shape of a club with a flat cap. The flesh is white, thin, and hollow at the top. The vertical side of the fruiting body normally has folds and wrinkles, but can be smooth. The spores are smooth and their spore print is pale yellow to ochre.\nThe mushroom has a pleasant odor and a sweet taste.\nC. truncatus can bioaccumulate significant amounts of zinc, and radioactive caesium-137.",
+   "habitat": "The mushroom's habitat is in coniferous forests from summer to autumn. The mushroom is a common species. The species is found at a high elevation and is widely distributed.",
+   "lookalikes": "Although one field guide says that it is unlikely that anyone would confuse the mushroom with another species, the yellow chanterelle is distantly related to the mushroom and looks nearly the same, except for the ridges and cross-veined hymenium. In North America, C. pallidoincarnatus (found in the West) and C. unicolor (in the East) are similar, as is C. ligula.Clavariadelphus pistillaris is also similar, but the top is not flat. Additionally, Macrotyphula fistulosa is tall and skinny, and Neolecta has a bright yellow head."
+  }
+ },
+ "photo": {
+  "file": "photos/clavariadelphus-truncatus.webp",
+  "author": "amadej trnkoczy (amadej) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clavariadelphus_truncatus_69586.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q320428",
+  "gbifTaxonKey": 2521401,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clavariadelphus truncatus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=219596861"
+  },
+  "englishWikipedia": {
+   "title": "Clavariadelphus truncatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1321665719"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

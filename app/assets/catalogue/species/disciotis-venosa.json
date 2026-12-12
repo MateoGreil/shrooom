@@ -1,0 +1,132 @@
+{
+ "id": "disciotis-venosa",
+ "scientificName": "Disciotis venosa",
+ "scientificNameAuthorship": "(Pers.) Arnould",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Pezize veinée",
+  "en": "Bleach Cup"
+ },
+ "aliases": [
+  "Acetabula venosa (Pers.) Lambotte",
+  "Aleuria reticulata (Grev.) Gillet",
+  "Aleuria venosa (Pers.) Gillet",
+  "Discina reticulata (Grev.) Sacc.",
+  "Discina reticulata Grev.",
+  "Discina venosa (Pers.) Fr.",
+  "Discina venosa (Pers.) Sacc.",
+  "Discina venosa var. rabenhorstii Sacc.",
+  "Discina venosa var. reticulata (Grev.) Rehm",
+  "Disciotis reticulata (Grevill) Boud.",
+  "Disciotis venosa (Pers.) Boud.",
+  "Disciotis venosa f. radicans Perco",
+  "Disciotis venosa var. reticulata (Grev.) Boud.",
+  "Disciotis venosa var. reticulata B.Sutton",
+  "Humaria venosa (Pers.) Wettst.",
+  "Peziza reticulata Grev.",
+  "Peziza venosa Pers.",
+  "Peziza venosa var. reticulata (Grev.) Anon.",
+  "Plicaria reticulata (Grev.) Fuckel"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice",
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   3,
+   4,
+   5
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3319,
+   "byMonth": [
+    16,
+    25,
+    558,
+    2039,
+    589,
+    37,
+    8,
+    4,
+    6,
+    14,
+    7,
+    16
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Disciotis venosa, la Pézize veinée, est une espèce de champignonsascomycètes (Fungi) de la famille des Morchellaceae et du genreDisciotis. Morphologiquement proche des Pezizaceae, elle est placée dans les Morchellaceae à cause de ses caractères microscopiques. Ce champignon en forme de coupe est reconnaissable, parmi les autres Pézizes brunes, à sa grande taille, à ses veines convergentes vers son centre, à l'absence de poils sur la surface externe et à son odeur prononcée d'eau de Javel surtout lorsqu'il est froissé. La Pézize veinée pousse au printemps et apprécie les sols basiques et frais en forêt ouverte de feuillus. Saprobionte, elle se nourrit de matière organique en décomposition et peut se comporter à l'occasion en mycorhizien. Il s'agit d'un bon champignon comestible au goût de morille, l'odeur de chlore disparaissant à la cuisson. Cependant, la présence d'hydrazine devrait inciter à la prudence lors de sa consommation, la recommandation principale étant de faire bouillir les champignons et de jeter l'eau de cuisson. La Pézize veinée peut aussi servir d'indicateur de présence des Morilles. L'espèce est présente sur l'ensemble de l'Eurasie et en Amérique du Nord.",
+   "description": "La Pézize veinée produit une apothécie hémisphérique mesurant généralement de 50 à 100 mm de diamètre et jusqu'à 200 mm, en forme de coupe s’aplatissant rapidement en un disque plus ou moins bombé et régulier tout en s'ondulant et se fendant avec l'âge. La partie interne productrice de spores, l'hyménium, est lisse et colorée de brun clair ou brun noisette foncé. Elle présente de nombreuses et fortes nervures plissées partant du centre jusqu'au bord. Cependant, cette caractéristique typique peut être absente dans sa prime jeunesse.\nLa cuticule externe est un peu plus pâle à ocracée, sillonnée en négatif des nervures de l'hyménium et entièrement furfuracée, c'est-à-dire couvert d'une fine poussière blanche. La marge est ondulée et souvent enroulée, plus pâle que l'hyménium et a tendance à se fendre avec l'âge.\nLe pied est souvent presque absent ; lorsqu'il est visible, il est trapu, typiquement sillonné ou côtelé, mesure tout au plus 1 cm de haut, est de la même couleur que la surface extérieure et est formé par la confluence des nervures en un seul point. Il est souvent enterré et solidement ancré au sol\nLa chair est élastique puis brusquement cassante, blanchâtre à beige en vieillissant. Elle diffuse une forte odeur d'eau de Javel typique au moins marquée au froissement et sa saveur est douce. Plutôt fine, elle mesure de 1 à 3 mm d'épaisseur.\nDisciotis venosa présente des spores ellipsoïdales mesurant de 20 à 30 µm de long pour de 12 à 15 µm de large. Elles sont lisses, hyalines ou légèrement jaunâtres, à parois épaisses, parfois avec de petites granules internes ou externes aux extrémités. La sporée est jaune pâle, brunâtre à orangée.\nLes spores sont produites par huit en une file unique dans des asques cylindriques à claviformes, non amyloïdes qui mesurent de 300 à 350 µm de long pour 17 à 23 µm de large.\nLes paraphyses, de longues cellules stériles qui mesurent jusqu'à environ 10 µm de large, sont minces, cylindriques, septées, simples ou bifurquées, au sommet en massue et contenant un pigment brunâtre.\nDisciotis venosa ressemble extérieurement aux grandes espèces du genre Peziza alors qu'elle est étroitement liée à Morchella, Verpa et Mitrophora. En effet, elle partage avec elles la présence de minuscules granules externes à chaque extrémité des spores. De plus, ses asques ne bleuissent pas à l'iode, contrairement à l'ensemble des Pezizaceae.",
+   "habitat": "La Pézize veinée pousse du printemps au tout début de l'été, de façon isolée, dispersée ou en petites troupes sur la terre nue ou recouverte de mousse dans les clairières et forêts clairsemées de feuillus et plus rarement sous conifères sur les sols basiques humides, notamment près des cours d'eau dans les ripisylves, mais aussi plus rarement au sein des prairies humides voire dans certaines cultures. Les arbres sous lesquels elle se développe sont principalement les Frênes, les Hêtres, les arbres fruitiers (notamment le Poirier), les Érables et les Chênes ainsi que les Caryers dans l'est de l'Amérique du Nord.\nEspèce saprophyte, c'est-à-dire se développant à partir de la matière organique en décomposition, elle est également facultativement mycorhizienne, c'est-à-dire en association avec les plantes et arbres environnants, les recherches de taux d'azote (propre aux saprobiontes) et de carbone (propre aux mycorhiziens) démontrant une préférence nette pour la saprotrophie. Son écologie est proche de celle des Morilles dont elle s'avère être un bon indicateur de présence.\nL'espèce est présente sur l'ensemble de l'écozone holarctique, notamment en Europe et en Afrique du Nord où elle est assez courante à assez rare dont la France, la Suisse, l'Italie, le Royaume-Uni où elle peut être localement fréquente, la Suède et l'Espagne ainsi qu'en Amérique du Nord où elle est largement distribuée et occasionnelle mais reste rare au Québec.",
+   "edibility": "La Pézize veinée est considérée comme un bon champignon comestible par les mycologues français et américains, par l'ANSES française et le SPF Santé publique belge. Elle est absente de l'ordonnance du DFI suisse et de la réglementation de la filière mycologique de la Mauricie québécoise.\nSa chair cassante et fragile et son pied solidement ancré rendent sa cueillette délicate, mais les quantités récoltées peuvent être appréciables. En Europe occidentale, aucune Pezizaceae brune n'est véritablement toxique, mais elles ne sont pas toutes bonnes d'un point de vue gustatif.\nSa texture est croquante et sa saveur douce, l'odeur d'eau de Javel à l'état cru disparaissant lorsqu'elle est cuite. Son goût rappelle celui des morilles ; certains affirment qu'elle est tout aussi délicieuse alors que d'autres la trouvent plus tendre, moins fine et moins sapide. La dessiccation lui convient bien, mais elle a tendance à s'effriter.\nLa très grande proximité génétique de Disciotis venosa avec le genre Verpa et notamment Verpa bohemica et la présence d'hydrazine au sein des deux espèces devraient inciter à la prudence. En effet, bien que la Verpe de Bohême soit considérée comme comestible et largement appréciée, une étude de 2020 a démontré son potentiel cancérigène et de détérioration des neurones à travers l'hydrazine qu'elle contient. Cette molécule étant hydrosoluble, il est donc fortement conseillé de ne pas consommer les champignons, frais ou sec, sans une cuisson efficace obligatoire dans de l'eau bouillante pendant au moins 10 minutes ou plus, en jetant l'eau avant utilisation. La congélation ordinaire et la décongélation ultérieure sont connues pour réduire la teneur en composés hydraziniques du champignon, ce qui n'est pas le cas de la dessication. Enfin, la quantité consommée devrait être limitée, au maximum, à un apport toléré de 100 g frais (ou équivalent frais) par semaine en un ou plusieurs repas.",
+   "lookalikes": "La pézize veinée est caractérisée par sa grande taille mesurant généralement jusqu'à 150 mm de diamètre à maturité, son apothécie légèrement bombée et irrégulière, sa face interne fortement veinée radialement, sa face externe ne présentant pas de poils, l'odeur de chlore que dégage sa chair et son développement sur sol forestier plutôt humide. Elle peut se confondre avec les espèces printanières suivantes :\n• La Pézize perlée (Discina perlata) est également particulièrement ressemblante, sa cuticule étant également veinée mais elle n'émet pas d'odeur de chlore. De plus, elle pousse sur les troncs et les souches de conifères, principalement d'Épicéa mais elle peut parfois apparaître sur la terre poussant sur du bois enterré. Sans intérêt alimentaire cuite, toxique crue ou mal cuite. La Pézize bouclier (Discina parma) et la Pézize jaune et blanc (Piscidiscina leucoxantha) (qui contient de la gyromitrine) sont également ressemblantes mais elles ne présentent pas d'odeur de chlore et leurs spores sont verruqueuses et comportent un appendice hilaire. Dans ce groupe de gyromitres pézizoïdes, on peut également mentionner comme ressemblants à D. venosa ; la Pézize à spores épineuses (Discina spinosospora), la Pézize terricole (Maublancomyces geogenius), la Pézize de Martin (Neogyromitra martinii), la Pézize allongée (Maublancomyces accumbens) et la Pézize noir et blanc (Paradiscina melaleuca), voir dans la partie confusions possibles dans l'article de D. perlata.\n• La Pézize sylvestre (Peziza arvernensis), qui peut très fortement lui ressembler morphologiquement, même en taille, et qui vient aussi en forêt, mais surtout de hêtres, au printemps et surtout vers la fin du printemps, sur les débris de bois ou à terre (D. venosa ne pousse qu'à terre, jamais sur bois). Mais elle ne sent pas l'eau de Javel, ses spores sont plus petites et finement ponctuées et ses asques sont amyloïdes. Sans intérêt alimentaire.\n• La Pézize variable (Peziza varia), qui est morphologiquement très ressemblante, principalement à cause de sa coloration et qui vient toute l'année, mais elle ne dégage pas d'odeur, son hyménium n'est pas veiné, ses asques sont amyloïdes et ses spores sont plus petites. Elle pousse sur des débris organiques ou du bois en décomposition, parfois à même la buche, ce que ne fera jamais D. venosa. Sans intérêt alimentaire.\n• La Pézize des maisons (Peziza domiciliana), qui est aussi similaire en apparence, mais plus petite en taille, elle est également sans odeur et sans veines et présente des asques avec un sommet amyloïde. De plus, ses spores ellipsoïdales, lisses ou finement mouchetées, mesurent 20 µm de long par 10 µm de large. Enfin, elle pousse préférentiellement sur des sols nus et plus ou moins pierreux ou sablonneux, parfois même dans les maisons. Sans intérêt alimentaire.\n• La Pézize vésiculeuse (Peziza vesiculosa), dont les critères morphologiques sont extrêmement ressemblants aux deux précédences et qui ne s'en différencie que par microscopie, notamment par la texture de sa chair. Elle se différencie aussi de D. venosa via son absence d'odeur et son substrat de pousse. Ces trois Pézizes ne sont pas exclusivement printanières mais peuvent pousser toute l'année, donc au même moment que D. venosa. Sans intérêt alimentaire.\n• La Pézize olivâtre (Phylloscypha phyllogena), qui est aussi similaire en apparence et est également relativement commune au printemps, mais elle ne sent pas l'eau de Javel, est plus ou moins uniformément brun bai olivacée, à la face externe concolore et sa chair présente une teinte bleutée-violacée à la cassure. Sans intérêt alimentaire.\n• La Pézize baie (Legaliana badia) qui ressemble beaucoup à P. phyllogena ci-dessus mais dont la chair est concolore et qui vient plutôt en automne, cependant, elle peut également venir occasionnellement au printemps. Sans intérêt alimentaire.\n• L'Helvelle en gobelet (Helvella acetabulum), qui est aussi printanière et de couleur marron mais dont l'apothécie est bien plus en forme de coupe et qui surmonte un pied blanchâtre veiné à la jonction, lui donnant une forme générale de gobelet ou de calice. Sans intérêt alimentaire cuite, toxique crue ou mal cuite.\n• L'Helvelle blanche et noire (Dissingia leucomelaena), également printanière, mais qui vient sous les pins dans la litière, et qui est bien en forme de coupe, dégradé marron-noir puis blanc vers la base, sans ou avec un tout petit stipe, devenant blanche vers la base. Sans intérêt alimentaire cuite, toxique crue ou mal cuite.\n• La Pézize des cèdres (Geopora sumneriana), qui vient au printemps exclusivement sous les Cèdres et les Ifs, elle est blanchâtre à l'intérieur et sombre à l'extérieur et elle commence son développement à moitié enterrée et refermée avant de s'ouvrir en se déchirant à la manière d'une étoile. Sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Disciotis venosa, commonly known as the bleach cup, veiny cup fungus, or the cup morel is a species of fungus in the family Morchellaceae. Fruiting from April, they are often difficult to locate because of their undistinguished brown color.\nFound in North America and Europe, D. venosa appears to favor banks and slopes and sheltered sites. Although edible, it may be difficult to identify without microscopy.",
+   "description": "Fruit bodies produced by this fungus are cup- or disc-shaped, up to 20 centimetres (8 inches) wide. The interior surface of the cup, the hymenium, is dark brown. It tends to become folded into vein-like markings with age, hence the specific epithetvenosa. The exterior surface is a whitish color, covered with pustules. There is a short stipe that anchors the cup to the ground. Although young fruiting bodies are cup-shaped, when they are 7 to 8 cm (2+3⁄4 to 3+1⁄4 in) in diameter, the apothecia split and flatten down to lie in the soil. They are very brittle. The fruit bodies have been estimated to have a lifespan of up to 12 weeks. The flesh of the fungus has a bleach-like odor when it is broken.\nThe spore are elliptical and smooth, with dimensions of 21–24 by 12–14 μm. The asci (spore-bearing cells), are 370–400 by 18–20 μm, while the paraphyses are stout and club-shaped, with tips up to 12 μm wide.",
+   "habitat": "D. venosa is found in North America (between April and June, especially from the Lower Midwest to New York) and Europe (including Bulgaria,Sweden,Spain, and Wales). It also occurs in Turkey, where it is considered critically endangered.\nThe fungus is typically found growing on the ground among mossy or needle-covered soil around conifers; they are often difficult to notice because their brown color typically blends into the background. They have been noted to prefer to grow on banks or slopes rather than flat areas. This species is also referred to as a \"snowbank mushroom\" because fruit bodies typically appear around the edges of melting snowbanks. In Europe, the fungus typically fruits from March to May.",
+   "lookalikes": "Species that may resemble D. venosa most notably include several species of genus Peziza, belonging to the family of true cup fungi (unlike D. venosa which is actually a morel). Some poisonous ones are also included. Peziza species generally lack an odor, have thinner flesh than D. venosa, and will turn a dark blue color if a drop of iodine solution is placed on it. Additionally, the tips of asci in Peziza species will stain blue with iodine, a feature that can be observed with a light microscope.\nAnother lookalike, the closely related \"thick cup\" or \"pig's ears\" Discina ancilis (also known as Discina perlata or Gyromitra perlata), is edible (or at least not poisonous), has an inner cup surface that is comparatively reddish-brown, and folded, wrinkled, or sometimes smooth, rather than veined. Its outer cup surface has small tufts of hairs arranged in clumps."
+  }
+ },
+ "photo": {
+  "file": "photos/disciotis-venosa.webp",
+  "author": "Gerhard Koller",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Disciotis_venosa.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1553596",
+  "gbifTaxonKey": 9032566,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Disciotis venosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240306909"
+  },
+  "englishWikipedia": {
+   "title": "Disciotis venosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1321666238"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

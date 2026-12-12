@@ -1,0 +1,99 @@
+{
+ "id": "inosperma-maculatum",
+ "scientificName": "Inosperma maculatum",
+ "scientificNameAuthorship": "(Boud.) Matheny & Esteve-Rav.",
+ "family": "Inocybaceae",
+ "name": {
+  "fr": "Inocybe maculé",
+  "en": "Frosty Fibrecap"
+ },
+ "aliases": [
+  "Inocybe maculata Boud."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3162,
+   "byMonth": [
+    25,
+    3,
+    5,
+    4,
+    15,
+    51,
+    191,
+    603,
+    1210,
+    940,
+    95,
+    20
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "L'Inocybe maculé (Inocybe maculata) est une espèce de champignonsagaricomycètes du genreInocybe et de la famille des Inocybaceae."
+  },
+  "en": {
+   "intro": "Inosperma maculatum, formerly known as Inocybe maculata and commonly known as the frosty fibrecap or brown inocybe, is a species of mushroom in the family Inocybaceae. It was first described by Jean Louis Émile Boudier in 1885.\nIt is a medium-sized brown mushroom with a fibrous, brown cap with white remnants of a universal veil in the middle. The stem is cream or brown. The species is ectomycorrhizal and grows at the base of various trees, including beech.\nInosperma maculatum is found throughout Eurasia and North America. It is poisonous, containing muscarine. Possible symptoms include salivation, lacrimation, urination, defecation, gastrointestinal problems and vomiting, with the possibility of death due to respiratory failure.",
+   "description": "Inosperma maculatum has a conical or bell-shaped cap which is up to 8 centimetres (3.1 in) in diameter. As the mushrooms age, the cap becomes flatter, and the broad umbo becomes prominent. The centre of the cap has white remains of the universal veil, especially on younger mushrooms. The cap is covered in fibres which extend from the centre of the cap to the margin (which is usually split). The cap is typically a chestnut brown in colour, though it is paler towards the margin. Other hues have been described as \"Buckthorn brown\", \"snuff brown\", \"tawny olive\" and \"Saccardo's umber\". Both cap colour and the presences of veil remnants are known to vary greatly. In appearance, Inosperma maculatum f. fulvum has a lighter cap colour (typically more yellow to reddish-brown) and less (or even no) remnants of the veil on the cap.\nThe gill attachment is adnate, meaning that the gills are attached to the stem along their entire depth. The gills are crowded, with white edges that are finely toothed. Younger mushrooms have gills that are greyish-white that eventually mature to an olive-brown colour. The stem is up to 8 cm (3.1 in) in length, and generally cylindrical in shape, though it is often thicker towards the base. While the stem is initially solid, it later becomes hollow. There is often a small bulb at the base of the stem. The stem has cream colouration, becoming gradually browner with age. The base sometimes white and powdery. The flesh is white. The flesh has a mild taste, and a strong, pungent, fruity smell.\nInosperma maculatum has thin-walled cheilocystidia, which are clavate (club-shaped), lack encrustation at the apex, and are colourless. The basidia are also clavate, and can be two-, three- or four-spored, and measure from 15 to 30 micrometres (μm) by 5 to 9 μm. The sterigmata (the narrow horns on the end of the basidia which hold the spores) are 4 to 5 μm long. It lacks pleurocystidia. The species leaves a snuff-brown spore print. The spores themselves are smooth and bean shaped; they have a yellow-brown to rusty brown colouration, and measure from 9 to 11 μm by 4.5 to 5.5 μm. The hyphae can have clamp connections, but can also lack them.",
+   "habitat": "Inosperma maculatum is an ectomycorrhizal species, with a wide ecological range. It is found in all biomes from low-lying deciduous woodland to arctic-alpine areas. It typically grows on the ground in deciduous (or mixed) woodland, favouring beech. It grows best on chalky soil, among leaf litter. In North America, it favours sandy soil, clay or moss. It is also encountered on pathsides. As well as beech, the species has been recorded growing in association with hornbeam, hazel, oak and lime. Inocybe maculata f. fulva favours birch, spruce, pine, Populus, willow, (as well as Dryas and Polygonum in alpine regions). Mushrooms grow individually or in scattered groups. Though widespread in the areas it is found, it is not a common species. It is found from western Europe to eastern Asia; and in North America, from where it was first collected in the 1960s.Inocybe maculata f. fulva was first identified in France, and has since been found elsewhere in Europe.",
+   "edibility": "The mushroom is poisonous, containing muscarine compounds. Consumption of the mushroom could lead to a number of physiological effects, including: salivation, lacrimation, urination, defecation, gastrointestinal problems and emesis (vomiting); this array of symptoms is also known by the acronym SLUDGE. Other potential effects include a drop in blood pressure, sweating and death due to respiratory failure.",
+   "lookalikes": "The variable I. lacera (the split fibrecap) is similar, but I. maculatum can be differentiated by its cap's darker colouration and white remains of the veil in the centre.Inocybe lanatodisca is also similar, but its odour is characteristically sweet, resembling green corn, and the colour of its cap is fulvous.Inocybe fastigiata is closely related, but can again be distinguished by colour; I. fastigiata has lighter-coloured fibrils."
+  }
+ },
+ "photo": {
+  "file": "photos/inosperma-maculatum.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Inocybe_maculata_20080913wb.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q107150980",
+  "gbifTaxonKey": 10894510,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Inocybe maculé",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=157719826"
+  },
+  "englishWikipedia": {
+   "title": "Inosperma maculatum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364421757"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

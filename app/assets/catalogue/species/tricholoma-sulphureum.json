@@ -1,0 +1,125 @@
+{
+ "id": "tricholoma-sulphureum",
+ "scientificName": "Tricholoma sulphureum",
+ "scientificNameAuthorship": "(Bull.) P.Kumm.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Tricholome soufré",
+  "en": "Stinky Knight"
+ },
+ "aliases": [
+  "Agaricus sulphureus Bull.",
+  "Agaricus sulphureus var. coronarius Pers.",
+  "Gymnopus sulphureus (Bull.) Gray",
+  "Gyrophila sulphurea (Bull.) Quél.",
+  "Tricholoma sulfureum (Bull.) Kumm.",
+  "Tricholoma sulfureum var. coronarium (Pers.) Nuesch",
+  "Tricholoma sulfureum var. pallidum Bon",
+  "Tricholoma sulphureum var. coronarium (Pers.) Gillet",
+  "Tricholoma sulphureum var. coronarium (Pers.) Sacc.",
+  "Tricholoma sulphureum var. coronarium Nüesch",
+  "Tricholoma sulphureum var. eusulphureum Maire",
+  "Tricholoma sulphureum var. inolens Chiarello & Battistin",
+  "Tricholoma sulphureum var. pallidum Bon",
+  "Tricholoma sulphureum var. verrucosum Naveau"
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 24478,
+   "byMonth": [
+    110,
+    16,
+    7,
+    21,
+    15,
+    31,
+    50,
+    1008,
+    4653,
+    12646,
+    5473,
+    448
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma sulphureum, le Tricholome soufré, est une espèce de champignonsagaricomycètes du genreTricholoma et de la famille des Tricholomataceae.",
+   "description": "Le chapeau (25–70 mm) est d'abord convexe puis avec l'âge, il s’aplatit et se déprime mais en gardant un mamelon central marqué.",
+   "habitat": "C'est un champignon d'automne que l'on rencontre fréquemment sous les feuillus et plus rarement sous des conifères.",
+   "edibility": "Il n'est pas considéré comme comestible. On pense qu'il pourrait provoquer des troubles gasto-intestinaux ou contenir de l'hémolysine.",
+   "lookalikes": "Le Tricholome soufré ressemble au Tricholome équestre. Il s'en distingue par l'odeur et la couleur."
+  },
+  "en": {
+   "intro": "Tricholoma sulphureum, also known as the stinker,yellow stinky trich,sulphur knight or gas agaric, is a species of fungus. The mushroom has a distinctive bright yellow colour and an unusual smell likened to coal gas. It occurs in deciduous woodlands in Europe from spring to autumn. It is inedible or mildly poisonous.",
+   "description": "The mushroom is sulphur yellow in colour. It has a convex cap, sometimes brownish near the center with a vague umbo up to 8 cm (3 in) across. The gills are adnexed or notched, thick and spaced. The stem is up to 10 cmlong. The spore print is white. The flesh is thin and has a poor odour.\nThe smell, caused by the chemical skatole, is enough to distinguish it from other yellow fungi. John Ramsbottom reports that it has a complex smell that has been likened variously to Jasmine, Narcissus, Hyacinth, Hemerocallis flava, Lilac, Tagetes, decayed hemp or coal gas, as well as described as nauseating or foetid. The taste is bitter.",
+   "habitat": "Tricholoma sulphureum is found in deciduous woods, particularly beech, and can occur anytime from spring until autumn. It is found across Europe and has been confirmed as far east as China. It is also distributed in North America, where it grows also with conifers. It is commonly known as the \"Stinker\" or \"Sulfur Trich\". In Turkey, it is considered critically endangered.",
+   "edibility": "The fungus is usually classified as inedible and is suspected of being poisonous. Reported symptoms are mostly gastrointestinal, some neurological.",
+   "lookalikes": "It could be confused with the darker T. equestre, which has a sticky cap, white flesh, thin crowded gills, and a mealy smell."
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-sulphureum.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_sulphureum_031123w.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q583388",
+  "gbifTaxonKey": 8897119,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholoma sulphureum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=179291974"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma sulphureum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385084491"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

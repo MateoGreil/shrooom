@@ -1,0 +1,66 @@
+{
+ "id": "tirmania-nivea",
+ "scientificName": "Tirmania nivea",
+ "scientificNameAuthorship": "(Desf.) Trappe",
+ "family": "Pezizaceae",
+ "name": {
+  "fr": null,
+  "en": "Desert truffle"
+ },
+ "aliases": [
+  "Rhizopogon niveus (Desf.) Rabenh.",
+  "Terfezia africana (Chatin) Maire",
+  "Terfezia ovalispora Pat.",
+  "Tirmania africana Chatin",
+  "Tirmania cambonii Chatin",
+  "Tirmania ovalispora (Pat.) Pat.",
+  "Tirmania ovalispora var. tellieri Pat.",
+  "Tuber niveum Desf."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Tirmania nivea, la Truffe blanche du Tafilalet, est une espèce de champignonsascomycètes de la famille des Pezizaceae, originaire des régions désertique d'Afrique du Nord (Sahara). Son nom vernaculaire provient de la région marocaine du Tafilalet.\nCe champignon produit des fructifications souterraines nommées « ascosporeshypogées ». Il appartient aux « truffes du désert » également nommées « terfas » ou terfesse qui ne sont pas considérées comme de véritables truffes selon la législation française. Cette espèce vit en association ectomycorhizienne avec des plantes du genre Helianthemum, notamment Helianthemum lippii, toujours sur sol calcaire\nCette espèce comestible est activement recherchée par les Touaregs qui les repèrent au craquelement du sol et les vendent au bord des routes. Fin des années 2010, le kilogramme se vend de 100 à 150 dh, ce qui correspond approximativement à 40 fois le prix d'un kilogramme de légumes courants tels que des pommes de terre, carottes ou des oignons et au double d'un kilogramme de viande de mouton. Traditionnellement consommé bouilli et accompagné de matière grasse dans la cuisine marocaine, ce champignon est parfois revenu à la poêle dans l'huile d'olive et accompagné d'oignons, fines herbes et épices façon cuisine européenne. Son parfum est semblable à celui de truffe noire la puissance en moins."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/tirmania-nivea.webp",
+  "author": "Claude Lemmel & Zahora Attioui",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tirmania_nivea_(Boudnib,_Maroc).jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q25384343",
+  "gbifTaxonKey": 3493083,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tirmania nivea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208168885"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

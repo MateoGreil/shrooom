@@ -1,0 +1,165 @@
+{
+ "id": "clavulina-coralloides",
+ "scientificName": "Clavulina coralloides",
+ "scientificNameAuthorship": "(L.) J.Schröt.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Clavaire crêtée",
+  "en": "Crested Coral"
+ },
+ "aliases": [
+  "Clavaire à crêtes",
+  "Clavaria coralloides Fr.",
+  "Clavaria coralloides L.",
+  "Clavaria coralloides var. alba Bull.",
+  "Clavaria coralloides var. elegans (Bolton) Purton",
+  "Clavaria coralloides var. lappa P.Karst.",
+  "Clavaria coralloides var. lutea Bull.",
+  "Clavaria coralloides-cinerea Bull.",
+  "Clavaria cristata (Holmsk.) Fr.",
+  "Clavaria cristata (Holmsk.) Pers.",
+  "Clavaria cristata f. minor Pat.",
+  "Clavaria cristata var. ambigua Pass.",
+  "Clavaria cristata var. cinerascens Sacc.",
+  "Clavaria cristata var. curta Jungh.",
+  "Clavaria cristata var. fallax Fr.",
+  "Clavaria cristata var. fimbriata Fr.",
+  "Clavaria cristata var. flexuosa Jungh.",
+  "Clavaria cristata var. minor Pat.",
+  "Clavaria cristata var. nivea Pers.",
+  "Clavaria cristata var. vulgaris Alb. & Schwein.",
+  "Clavaria elegans Bolton",
+  "Clavaria fimbriata Pers.",
+  "Clavaria rugosa var. elegans (Bolton) Pers.",
+  "Clavariella cristata (Holmsk.) P.Karst.",
+  "Clavulina coralloides f. bicolor (Donk) Franchi & M.Marchetti",
+  "Clavulina coralloides f. coriobrunnescens Franchi & M.Marchetti",
+  "Clavulina coralloides f. cristata (Holmsk.) Franchi & M.Marchetti",
+  "Clavulina coralloides f. fimbriata (Pers.) Courtec.",
+  "Clavulina coralloides f. griseorosata Franchi & M.Marchetti",
+  "Clavulina coralloides f. lutea (Bull.) Franchi & M.Marchetti",
+  "Clavulina coralloides f. subrugosa (Corner) Franchi & M.Marchetti",
+  "Clavulina coralloides subsp. cristata (Holmsk.) Franchi & M.Marchetti, 2000",
+  "Clavulina coralloides subsp. subrugosa (Corner) Franchi & M.Marchetti, 2000",
+  "Clavulina cristata (Holmsk.) J.Schröt.",
+  "Clavulina cristata (Holmsk.) Pers.",
+  "Clavulina cristata f. bicolor Donk",
+  "Clavulina cristata f. subcinerea Donk",
+  "Clavulina cristata subsp. cinerascens Corner",
+  "Clavulina cristata subsp. coralloides Corner",
+  "Clavulina cristata subsp. eucristata Corner",
+  "Clavulina cristata subsp. incarnata Corner, 1950",
+  "Clavulina cristata subsp. lappa P.Karst., 1882",
+  "Clavulina cristata subsp. subcinerea Donk, 1933",
+  "Clavulina cristata subsp. subrugosa Corner, 1950",
+  "Clavulina cristata var. bicolor (Donk) Cetto, 1987",
+  "Clavulina cristata var. brunneola K.S.Thind & Anand",
+  "Clavulina cristata var. cineroides Anon.",
+  "Clavulina cristata var. coralloides Corner",
+  "Clavulina cristata var. lappa (P.Karst.) Anon.",
+  "Clavulina cristata var. subrugosa Corner",
+  "Clavulina cristata var. zealandica R.H.Petersen",
+  "Ramaria alba (Bull.) Quél., 1894",
+  "Ramaria coralloides (L.) Bourdot",
+  "Ramaria coralloides (L.) Quél.",
+  "Ramaria cristata (Holmsk.) Quél.",
+  "Ramaria cristata Holmsk.",
+  "Ramaria fimbriata (Pers.) Quél.",
+  "Stichoramaria cristata (Holmsk.) Ulbr."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 21472,
+   "byMonth": [
+    222,
+    26,
+    17,
+    99,
+    21,
+    171,
+    668,
+    2723,
+    6799,
+    7481,
+    2686,
+    559
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Clavulina cristata, de son nom vernaculaire la clavaire à crêtes, est une espèce de champignonsagaricomycètes de la famille des Clavulinaceae, du genreClavulina.",
+   "habitat": "Sur le sol à terre ou sur du bois pourrissant, forêts feuillues essentiellement."
+  },
+  "en": {
+   "intro": "Clavulina cristata, commonly known as the wrinkled coral fungus,white coral fungus or the crested coral fungus, is a white- or light-colored edible coral mushroom present in temperate areas of the Americas and Europe. It is the type species of the genus Clavulina.",
+   "description": "The fruit bodies, which are generally white- to cream-colored, can be up to 8 centimetres (3+1⁄8 in) tall, and 2.5–4 cm (1–1+5⁄8 in) broad. The coral \"arms\" are sparingly branched (3–4 times), 2–4 mm wide, smooth, and sometimes wrinkled longitudinally. The tips are cristate, having small pointed projections, and will often darken with age or in dry weather. The stems vary in form and can be 5–40 mm (1⁄4–1+1⁄2 in) long and 5–20 mm wide. The fruit bodies have no distinctive odor, and a mild taste.\nThe fruit bodies may have a darker color either due to natural variation (whereby the appearance of this species may approach and be confused with C. cinerea) or because of infection by a microscopic fungus, Helminthosphaeria clavariarum.\nThe spores are white, roughly spherical, thick-walled, non-amyloid, smooth, and have dimensions of 7–11 by 6–10 μm.Basidia are club-shaped, 60–80 by 6–8 μm, and 2-spored.Cystidia are absent. Sterigmata, the slender projections of the basidium that bear the spores, may be straight or curved, and up to 7–8 μm long. Microscopic and molecular analysis indicate that the species is related to chanterelles.\nIn addition to the major fatty acid components, palmitic acid, oleic acid and linoleic acid, C. cristata contains two unusual fatty acids, cis-9, cis-14-octadecadien-12-ynoic acid, and the conjugatedcis-9, trans-11, trans-13, cis-15-octadecatetraenoic acid (commonly known as α-parinaric acid).C. cristata is the only fungi known to contain α-parinaric acid.",
+   "habitat": "Clavulina cristata is found growing solitary or in clusters on the ground (sometimes on rotten wood) in both coniferous and hardwood forests in temperate areas of the Americas (October–March on the west coast of North America and July–October further inland) and Europe (June–November). It is a common mushroom, and typically fruits from late summer to winter.",
+   "lookalikes": "Some other coral fungi have macroscopic and microscopic features similar to C. cristata, making identification confusing.Clavulina rugosa is unbranched or sparingly branched.Clavulina cinerea is usually darker in color.Ramaria stricta has parallel branches and grows on wood. Lentaria byssiseda is light brown with white tips.Ramariopsis kunzei is often bright white and smooth, and Sebacina schweinitzii is very tough."
+  }
+ },
+ "photo": {
+  "file": "photos/clavulina-coralloides.webp",
+  "author": "Sasata",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clavulina_cristata_sasata.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q138027",
+  "gbifTaxonKey": 5249883,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clavaire à crêtes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=199775780"
+  },
+  "englishWikipedia": {
+   "title": "Clavulina cristata",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386724329"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

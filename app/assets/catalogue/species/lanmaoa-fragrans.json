@@ -1,0 +1,97 @@
+{
+ "id": "lanmaoa-fragrans",
+ "scientificName": "Lanmaoa fragrans",
+ "scientificNameAuthorship": "(Vittad.) Vizzini, Gelardi & Simonini",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet odorant",
+  "en": null
+ },
+ "aliases": [
+  "Boletus fragrans Vittad.",
+  "Boletus xanthoporus Krombh., 1846",
+  "Leccinum fragrans (Vittad.) Šutara",
+  "Suillus fragrans (Vittad.) Kuntze",
+  "Tubiporus fragrans (Vittad.) Ricken",
+  "Versipellis fragrans (Vittad.) Quél.",
+  "Xerocomus fragrans (Vittad.) Konrad & Maublanc"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 251,
+   "byMonth": [
+    6,
+    0,
+    0,
+    1,
+    1,
+    4,
+    6,
+    28,
+    78,
+    90,
+    30,
+    7
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lanmaoa fragrans, le Bolet odorant, anciennement Boletus fragrans, est une espèce de champignons (Fungi) basidiomycètes du genre Lanmaoa et de la famille des Boletaceae. Il est caractérisé par son pied lisse radicant, sa chair plus au moins bleuissante à la coupe et son odeur fruitée.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de L. fragrans sont les suivantes :\nSon chapeau mesure de 5 à 15 cm, il est velouté, sec et mat, de couleur uniforme brune, brun chocolat, châtain obscur à brun rougeâtre, le bord de la cuticule est souvent ondulé.\nL'hyménophore présente des tubes jaunes puis jaune olivâtre, brun bleuâtre au toucher. Les pores sont fins, concolores aux tubes.\nSon stipe mesure 5 à 10 cm x 2 à 4 cm. Il est lisse, sans réseau ni autre ornementation, mais pruineux ou finement feutré de couleur jaune, à la base brun rougeâtre et de forme pointue, radicante. Sa surface est bleuissante.\nLa chair est jaune pâle, bleuissante. Elle dégage une odeur agréable, sucrée, fruitée puis rappelant la chicorée lorsque le champignon se dessèche. Sa saveur est douce ou piquante, parfois acidulée ou amarescente. Elle est particulièrement parfumée après dessication.\nSes spores mesurent 11-13 x 3,5-4,5 µm, elles sont ellipsoïdes, ellipsoïdes-fusiformes à presque cylindriques, lisses, à paroi épaisse.",
+   "habitat": "Il s'agit un champignon ectomycorhizien à tendance thermophile, poussant de juin à novembre dans les régions méditerranéennes, venant dans les forêts chaudes de feuillus mais aussi dans les parcs et les lisières de terrain, sur terrain peu calcaire, de préférence acide, surtout sous les chênes (Q. cerris, Q. faginea, Q. ilex, Q. pubescens, Q. robur, Q. suber, Q. petraea et Q. pyreneica) mais aussi sous le châtaignier et même avec certaines espèces de Cistes comme découvert récemment. Il pousse souvent en groupe ou de façon cespiteuse.\nC'est une espèce typique du pourtour méditerranéen qui a jusque là été retrouvée en France, Autriche, Bulgarie, Croatie, Grèce, Hongrie, Italie, Macédoine du Nord, Portugal, Serbie, Slovénie, Espagne, Slovaquie, Turquie, Iran, Liban, Maroc et Algérie.",
+   "edibility": "Bien que sa taille et sa chair ferme le rende attrayant pour la consommation, c'est un comestible moyen, à la saveur décrite comme bonne à désagréable selon les auteurs. Il s'agit d'une espèce consommée occasionnellement dans certaines régions d'Espagne, de France et d'Italie où il pousse en abondance, mais il est aussi cueilli pour la consommation dans d'autres pays. Il serait parfois utilisé comme condiment une fois séché et mis en poudre, prenant avantage de son fort arôme parfumé après dessication.",
+   "lookalikes": "Le Bolet odorant peut principalement se confondre avec les espèces suivantes :\n• Le Bolet bai (Imleria badia), qui peut plus au moins faire penser à une version miniature du Bolet odorant, cependant, la chair du Bolet bai ne bleuit pas, ou presque pas, à la coupe. Sa stature est plus petite, son chapeau est moins massif, son pied est souvent cylindrique, son odeur est douce et son biotope est généralement différent. Comestible réputé.\n• Le Bolet pulvérulent (Cyanoboletus pulverulentus), moins grand et robuste, xérocomoïde, et au bleuissement de la chair bien plus intense à la coupe. Comestible en petite quantité et sans les tubes, à risque en grande quantité et avec les tubes.\n• Le Bolet radicant (Caloboletus radicans), surtout les spécimens au chapeau brunâtre et au réseau effacé, qui peuvent partager l'habitat du Bolet odorant. Cependant, le Bolet odorant ne possède pas de réseau ou de trace de réseau contrairement au Bolet radicant, qui n'a également pas d'odeur distinctive et possède une chair plus au moins amère. Amer, non comestible, potentiellement émétique.\n• Les Cèpes (B. edulis, B. aereus, B. pinophilus, B. aestivalis), comestibles réputés, ou les Butyriboletus ont une stature rappelant celle du Bolet odorant, cependant son stipe lisse sans ornementation le trahit. De plus, les Cèpes ne bleuissent pas et les Butyriboletus ne bleuissent pas autant que le Bolet odorant à la coupe."
+  },
+  "en": {
+   "intro": "Lanmaoa fragrans is a rare species of bolete fungus in the family Boletaceae found in Europe. It has a brownish convex cap measuring 5–12 cm (2.0–4.7 in) in diameter that initially has a velvety texture before becoming smooth. The spindle-shaped stipe measures 7–9 cm (2.8–3.5 in) long by 3–5 cm (1.2–2.0 in) wide. It is yellow at the top and flushed with red in the lower portions, terminating with black at the very base. The yellow flesh is tinged with red under the cap cuticle. It bruises blue only after several hours of exposure to air. The pores on the cap underside are lemon-yellow to chrome-yellow and display a faint blue bruising reaction. Spores are elliptical and measure 9–14 by 4.5–6.5 μm; in mass they produce an olive-green spore print.\nLanmaoa fragrans is most often reported from southern Europe, where it grows in a mycorrhizal association with oaks. It is edible, with a pleasant taste and aroma. Although Lanmaoa fragrans has been occasionally reported from North America, this version has a different mycorrhizal associate (conifers) and it is not known if it is the same as the European species. Originally described in 1835 by Italian mycologist Carlo Vittadini as a species of Boletus, the fungus was transferred to Lanmaoa in 2015 by Alfredo Vizzini."
+  }
+ },
+ "photo": {
+  "file": "photos/lanmaoa-fragrans.webp",
+  "author": "zaca",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_fragrans_459668.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q41713384",
+  "gbifTaxonKey": 7672932,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet odorant",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=230040435"
+  },
+  "englishWikipedia": {
+   "title": "Lanmaoa fragrans",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368838356"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

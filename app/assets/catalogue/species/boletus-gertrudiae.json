@@ -1,0 +1,91 @@
+{
+ "id": "boletus-gertrudiae",
+ "scientificName": "Boletus gertrudiae",
+ "scientificNameAuthorship": "Peck",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "World",
+  "observations": {
+   "total": 214,
+   "byMonth": [
+    1,
+    0,
+    0,
+    0,
+    12,
+    17,
+    46,
+    50,
+    33,
+    49,
+    6,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus gertrudiae, de son nom vernaculaire en français cèpe de Gertrude, est une espèce de champignons basidiomycètes, comestible, d'Amérique du Nord du genreBoletus de la famille des Boletaceae. Il est proche du groupe des Boletus edulis, mais l'analyse phylogénétique tend à prouver qu'il s'agit d'une espèce différente.",
+   "description": "Hyménophore :\nHymenium :\nStipe :\nChair :\nSporée :\nSpores :",
+   "habitat": "Amérique du Nord",
+   "edibility": "Souvent vendu hors de Chine comme Boletus edulis séché."
+  },
+  "en": {
+   "intro": "Boletus gertrudiae is a species of bolete fungus in the family Boletaceae. Found in North America, it was first described scientifically by mycologist Charles Horton Peck in 1911, from collections made in Old Lyme, Connecticut. The specific epithet honors Miss Gertrude Wells who \"though young in years, has already manifested a remarkable interest in mushrooms and has a wonderful proficiency in the knowledge of them.\""
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-gertrudiae.webp",
+  "author": "Bill (boletebill)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96343.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909348",
+  "gbifTaxonKey": 6016344,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus gertrudiae",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232908486"
+  },
+  "englishWikipedia": {
+   "title": "Boletus gertrudiae",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1194828646"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

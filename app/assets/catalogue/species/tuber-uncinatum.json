@@ -1,0 +1,105 @@
+{
+ "id": "tuber-uncinatum",
+ "scientificName": "Tuber uncinatum",
+ "scientificNameAuthorship": "Chatin",
+ "family": "Tuberaceae",
+ "name": {
+  "fr": "Truffe d'été",
+  "en": null
+ },
+ "aliases": [
+  "Truffe de Bourgogne",
+  "Truffe grise de Bourgogne",
+  "Truffe de Haute-Marne",
+  "Aschion nigrum Wallr.",
+  "Tuber aestivalis",
+  "Tuber aestivum var. gallicum (Corda) Sacc., 1889",
+  "Tuber aestivum var. meridionale G.Chev. & Riousset, 1994",
+  "Tuber aestivum var. uncinatum (Chatin) I.R.Hall, P.K.Buchanan, Y.Wang & Cole, 1998",
+  "Tuber blottii var. uncinatum (Chatin) Bon",
+  "Tuber bohemicum Corda",
+  "Tuber culinare Zobel",
+  "Tuber gallicum Corda",
+  "Tuber uncinatum Chatin",
+  "Tuber aestivum Vittad."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 248,
+   "byMonth": [
+    6,
+    9,
+    9,
+    4,
+    10,
+    31,
+    29,
+    28,
+    36,
+    37,
+    28,
+    21
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tuber uncinatum, de ses noms vernaculaires français truffe de Bourgogne, truffe d'automne, truffe de Champagne est un champignon ascomycète comestible (du genre Tuber). Dans son ouvrage sur la truffe paru en 1892, Adolphe Chatin la désigne comme truffe de Bourgogne et de Champagne.\nLargement répandue dans toute l'Europe, elle se met en symbiose avec une grande variété d'arbres : chênes, noisetiers, charmes, hêtres et pins. Elle est peu exigeante du point de vue chaleur et qualité du sol."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/tuber-uncinatum.webp",
+  "author": "Arnaud 25",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3541785",
+  "gbifTaxonKey": 5258469,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Tuber aestivum Vittad."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tuber uncinatum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238759465"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

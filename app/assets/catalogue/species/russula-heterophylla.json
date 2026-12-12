@@ -1,0 +1,132 @@
+{
+ "id": "russula-heterophylla",
+ "scientificName": "Russula heterophylla",
+ "scientificNameAuthorship": "(Fr.) Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule à lames fourchues",
+  "en": "Greasy Green Brittlegill"
+ },
+ "aliases": [
+  "Russule à feuillets inégaux",
+  "Russule hétérophylle",
+  "Russula heterophylla",
+  "Agaricus furcatus subsp. heterophyllus Fr.",
+  "Agaricus furcatus var. heterophyllus Fr., 1821",
+  "Agaricus galochrous Fr.",
+  "Agaricus lividus Pers.",
+  "Agaricus vescus Vent.",
+  "Omphalomyces galochrous (Fr.) Earle, 1909",
+  "Russula basifurcata J.E.Lange",
+  "Russula furcata M.M.Moser",
+  "Russula furcata var. heterophylla (Fr.) P.Kumm.",
+  "Russula galochroa (Fr.) Fr.",
+  "Russula heterophylla f. adusta J.E.Lange",
+  "Russula heterophylla f. galochroa (Fr.) Singer",
+  "Russula heterophylla f. laeticolor Donelli",
+  "Russula heterophylla f. pseudo-ochroleuca Romagn. ex Carteret & Reumaux",
+  "Russula heterophylla subsp. galochroa (Fr.) P.Karst.",
+  "Russula heterophylla var. avellanae Zvára",
+  "Russula heterophylla var. chloridicolor Carteret & Reumaux",
+  "Russula heterophylla var. galochroa (Fr.) Fr.",
+  "Russula heterophylla var. galochroa (Fr.) Quél.",
+  "Russula heterophylla var. livescens Gillet",
+  "Russula heterophylla var. livida Gillet",
+  "Russula heterophylla var. macrospora J.Aug.Schmitt",
+  "Russula heterophylla var. virginea (Cooke & Massee) A.Pearson & Dennis",
+  "Russula livida (Gillet) J.Schröt.",
+  "Russula livida Beeli",
+  "Russula livida var. galochroa (Fr.) J.Schröt.",
+  "Russula livida var. virginea (Cooke & Massee) Melzer & Zvára",
+  "Russula virginea Cooke & Massee"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4780,
+   "byMonth": [
+    27,
+    1,
+    7,
+    13,
+    53,
+    377,
+    864,
+    1253,
+    1342,
+    684,
+    123,
+    36
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La russule hétérophylle ou russule à lames fourchues ou russule à feuillets inégaux (Russula heterophylla) est un champignonagaricomycète du genreRussula et de la famille des Russulaceae."
+  },
+  "en": {
+   "intro": "The edible wild mushroom Russula heterophylla, that has lately been given the common name of the greasy green brittlegill is placed in the genus Russula, the members of which are mostly known as brittlegills. It is a variably colored mushroom, found in deciduous forests, and woods in Britain, Europe, and Scandinavia. Appearing with broad-leaved trees in summer to early autumn, it usually has a greenish coloration.",
+   "description": "The cap is 5 to 10 centimetres (2.0 to 3.9 in) in diameter. It is known to vary in colour, and can be various shades of green, brown, or ochre. It is initially round, flattening with age, and later develops a depression. The white stem is firm, browning, and gives a salmon reaction when rubbed with ferrous sulfate. The gills are adnexed, and white giving a spore print of the same colour.\nThe spores are the smallest in the genus, and are 5–7 by 4–6 μm, spherical to elliptical, or pear shaped; warts 0.2–0.6 μm high, mostly isolated, but occasionally two or three joined together, or connected by a line.",
+   "habitat": "Russula heterophylla appears in summer to early autumn, usually growing in small groups. It is occasional in Britain, Europe, and Scandinavia. It grows with several species of broad-leaved trees, on the roots of which it is ectomycorrhizal.",
+   "edibility": "This mushroom is edible and good, although care must be taken as it is very like the deadly Amanita phalloides (death cap) when young. It is also prone to slug attacks.",
+   "lookalikes": "Green forms of Russula cyanoxantha can be distinguished, because they give a greenish reaction, or no reaction when rubbed with iron salts such as ferrous sulfate, and have the flexible, 'greasy' feeling gills characteristic of that species.\nRussula virescens (Schaeff.) Fr., has a cracked or fragmented cap surface.\nRussula aeruginea Fr., grows with Birch.\nRussula langei Bon, also has a green reaction to ferrous sulphate, and smells like shellfish, with flesh that stains orange-brown."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-heterophylla.webp",
+  "author": "User:Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Russula_heterophylla_060820w.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1415480",
+  "gbifTaxonKey": 2551597,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russule hétérophylle",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=206647028"
+  },
+  "englishWikipedia": {
+   "title": "Russula heterophylla",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338808453"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

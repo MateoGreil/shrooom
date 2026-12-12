@@ -1,0 +1,131 @@
+{
+ "id": "lepista-flaccida",
+ "scientificName": "Lepista flaccida",
+ "scientificNameAuthorship": "(Sowerby) Pat.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Clitocybe inversé",
+  "en": "Tawny Funnel"
+ },
+ "aliases": [
+  "Agaricus extenuatus Britzelm.",
+  "Agaricus fimbriatus subsp. lobatus Fr., 1821",
+  "Agaricus fimbriatus var. lobatus Fr.",
+  "Agaricus flaccidus Sowerby",
+  "Agaricus flaccidus var. lobatus (Sow. ex Berk.) Cooke",
+  "Agaricus gilvus subsp. flaccidus (Sowerby) Pers., 1801",
+  "Agaricus gilvus subsp. gilvus",
+  "Agaricus gilvus var. flaccidus (Sowerby) Pers.",
+  "Agaricus infundibuliformis Bull.",
+  "Agaricus inversus Scop.",
+  "Agaricus inversus var. lobatus Cout.",
+  "Agaricus lobatus Sowerby",
+  "Agaricus lobatus subsp. lobatus",
+  "Agaricus obconicus J.F.Gmel.",
+  "Clitocybe flaccida (Sowerby) P.Kumm.",
+  "Clitocybe flaccida subsp. lobata (Sowerby) Romagn. & Bon, 1987",
+  "Clitocybe flaccida var. arenaria Hruby",
+  "Clitocybe flaccida var. fibrillosa Malençon",
+  "Clitocybe flaccida var. lobata (Sowerby) Rea",
+  "Clitocybe flaccida var. lobata Anon.",
+  "Clitocybe gilva (Pers. ex Fr.) Roze",
+  "Clitocybe gilva var. guttatomarmorata (Britzelm.) Keissl.",
+  "Clitocybe gilva var. tianschanica G.A.Nam",
+  "Clitocybe guttatomarmorata Britzelm.",
+  "Clitocybe inversa (Scop.) Quél.",
+  "Clitocybe inversa Scop.",
+  "Clitocybe inversa Scop. ex Fr.",
+  "Clitocybe inversa subsp. flaccida (Sowerby) Anon.",
+  "Clitocybe inversa subsp. lobata (Pers.) Anon.",
+  "Clitocybe inversa var. flaccida (Sowerby) Anon.",
+  "Clitocybe inversa var. flaccida (Sowerby) Costantin & L.M.Dufour",
+  "Clitocybe inversa var. flaccida (Sowerby) Girard",
+  "Clitocybe inversa var. lobata Anon.",
+  "Craterellus infundibuliformis Quél.",
+  "Lepista flaccida (Sowerby) Pat.",
+  "Lepista flaccida f. caespitosa Mornand & Bon",
+  "Lepista flaccida subsp. inversa (Scop.) Chiari, 2001",
+  "Lepista flaccida var. inversa (Scop.) Chiari",
+  "Lepista flaccida var. lobata (Sowerby) Romagn. & Bon",
+  "Lepista inversa (Scop.) Pat.",
+  "Omphalia flaccida (Sowerby) Quél.",
+  "Omphalia inversa (Scop.) Quél.",
+  "Omphalia inversa var. flaccida (Sowerby) Quél.",
+  "Omphalia lobata (Sowerby) Gray",
+  "Paralepista flaccida var. fibrillosa (Malençon) Vizzini",
+  "Paralepista inversa (Scop.) Raithelh.",
+  "Paralepista flaccida (Sowerby) Vizzini"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 26431,
+   "byMonth": [
+    916,
+    115,
+    40,
+    109,
+    53,
+    105,
+    186,
+    708,
+    3179,
+    11397,
+    7373,
+    2250
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Clitocybe inversé est une espèce (Lepista flaccida) de champignonsbasidiomycètes de la famille des Tricholomataceae. C'est un nom générique qui recouvre un continuum de taxons dont la séparation ou non en espèces distinctes (Lepista inversa, Lepista gilva) n'est pas complètement consensuelle. Il s'agit d'un champignon aux teintes crème pâle à orangé, dont le chapeau prend souvent une forme d'entonnoir à maturité. Il présente de nombreuses variantes morphologiques en fonction de son habitat (sous les feuillus ou les conifères), du climat et de la saison de fructification. C'est un comestible, mais qui ressemble beaucoup au Clitocybe à bonne odeur, une espèce très toxique, bien que plus rare.",
+   "description": "Le chapeau est assez irrégulier, ombiliqué à infundibuliforme, et mesure entre 1,7 et 8 cm de diamètre. Il est mat et soyeux, flasque, de couleur crème orangé à beigeochracé plus ou moins roussâtre. Avec l'âge, il se couvre parfois de taches hygrophanes qui lui donne une structure marbrée ou pustulée. La marge est mince et étroitement enroulée. Les lames sont serrées et très décurrentes, de couleur crème. Le stipe est égal à subclavé, farci mais fistuleux à maturité, parfois strigueux à la base. Il est blanchâtre puis ochracé. La chair est un peu élastique, crème à brun pale. Sa saveur est fongique et son odeur indistincte, ou faiblement épicée et herbeuse. La sporée est blanche, crème pâle ou légèrement orangé.\nLe champignon montre une importante variabilité morphologique qui a conduit à considérer plusieurs espèces séparées. Ainsi la variétéflaccida, qui pousse sous les feuillus, est d'un roux plus terne, la varitété inversa, sous conifères, a un chapeau lisse et brillant, et la formegilva est plus pâle et jaunâtre.\nLe Clitocybe inversé ressemble beaucoup au Clitocybe en entonnoir (Infundibulicybe gibba), dont il se distingue par ses lames nettement plus serrées, sa chair un peu plus épaisse et son chapeau généralement plus coloré. Le Clitocybe géotrope (Infundibulicybe geotropa) est un sosie géant, qu'on peut confondre lorsqu'il est jeune.\nUn risque important de confusion existe en outre avec le Clitocybe à bonne odeur (Paralepistopsis amoenolens), qui est nettement plus méridional et dégage une forte odeur fruitée-aromatique, agréable, irinée, de seringat, de jasmin, ou évoquant la fleur d'oranger. C'est un champignon très toxique provoquant un syndrome acromélalgien qui se manifeste par des œdèmes et des sensations de brûlures très douloureuses aux extrémités des mains et surtout des pieds pendant 3 à 5 semaines.",
+   "habitat": "Le Clitocybe inversé est une espèce très fréquente, qui apparait en troupes denses dans les forêts de conifères (var.inversa) ou de feuillus (var.flaccida), en plaine comme en montagne. Il aime les sols enrichis en azote et fructifie de la fin août à début janvier.\nLes variations morphologiques du champignon suivent un motif clinal et semblent influencées par la température et l'humidité. Les variantes qui apparaissent en début de saison ont un port plus élancé (longueur du stipe supérieure au diamètre du chapeau) et des teintes jaunes, alors que celles de fin de saison sont plus trapues et de couleur orangé à roux brunâtre. On rencontre cependant de nombreuses formes intermédiaires, et les deux variantes ont déjà été observées dans le même rond de sorcières.",
+   "edibility": "C'est un champignon comestible moyen, parfois amer. Néanmoins, le risque élevé de confusion avec le très toxique Clitocybe à bonne odeur, qui a provoqué de sévères empoisonnements notamment en Savoie, pousse à ne pas en promouvoir la cueillette."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/lepista-flaccida.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lepista_flaccida_20081122wb.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q985225",
+  "gbifTaxonKey": 7978027,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Paralepista flaccida (Sowerby) Vizzini"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clitocybe inversé",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208869349"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

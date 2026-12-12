@@ -1,0 +1,130 @@
+{
+ "id": "polyporus-umbellatus",
+ "scientificName": "Polyporus umbellatus",
+ "scientificNameAuthorship": "(Pers.) Fr.",
+ "family": "Polyporaceae",
+ "name": {
+  "fr": "Polypore en ombelle",
+  "en": "Umbrella Polypore"
+ },
+ "aliases": [
+  "Polyporus ombellatus",
+  "Boletus polycephalus Pers. ex Krombh.",
+  "Boletus polycephalus Pers., 1801",
+  "Boletus ramosissimus Scop.",
+  "Boletus ramosissimus var. cristatus Schaeff.",
+  "Boletus ramosus Vahl",
+  "Boletus umbellatus Pers.",
+  "Cerioporus umbellatus (Pers.) Quél.",
+  "Cladodendron umbellatum (Pers.) Lázaro Ibiza",
+  "Cladomeris umbellata (Pers.) Quél.",
+  "Dendropolyporus umbellatus (Pers.) Jülich",
+  "Fungus ramosissimus (Scop.) Paulet",
+  "Grifola ramosissima (Scop.) Murrill",
+  "Grifola umbellata (Pers.) Imazeki",
+  "Grifola umbellata (Pers.) Pilát",
+  "Merisma umbellatum (Pers.) Gillet",
+  "Pocillaria umbellata (Pers.) Kuntze",
+  "Polypilus ramosissimus (Scop.) Bondartsev & Singer",
+  "Polypilus umbellatus (Pers.) P.Karst.",
+  "Polyporus chuling Shirai",
+  "Polyporus ramosissimus (Scop.) J.Schröt.",
+  "Sclerotium giganteum Rostr."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   4,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1456,
+   "byMonth": [
+    8,
+    2,
+    2,
+    53,
+    10,
+    243,
+    509,
+    335,
+    210,
+    68,
+    13,
+    3
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Polyporus umbellatus, le polypore en ombelle, ou Tripe du chêne, ou poule des bois (confusion possible avec le polypore en touffe) est une espèce de champignonsbasidiomycèteslignicoles de la famille des Polyporacées.",
+   "description": "Le champignon forme une masse qui peut atteindre 50 cm, formée de ramifications nombreuses qui portent à leur extrémité de petites ombelles au chapeau légèrement en entonnoir, ondulé, à surface pruineuse, fibrilleuse gris-bistré, devenant fauve-ochracé en vieillissant.\nLa chair est blanche, à odeur agréable lorsque le champignon est jeune.\nParmi les polypores consommés en Europe, c'est certainement l'un des plus spectaculaires. Becker (1977) fait état de carpophores pesant 29 kilogrammes et Ramsbottom (1923, p. 127) signale que Bommer a décrit un exemplaire dont le sclérote occupait 1 m. Celui-ci a d'ailleurs été nommé Sclerotium giganteum par Rostrup en 1889 : il a l'aspect d'un gros tubercule noduleux, revêtu d'un mince cortex brun-noir. L'intérieur est jaune pâle à la coupe et contient souvent des racines occluses vivantes de l'arbre parasité, généralement un chêne, d'où le nom français Tripe de chêne."
+  },
+  "en": {
+   "intro": "Polyporus umbellatus is an edible species of mushroom. It is also called umbrella polypore.",
+   "description": "The fruit body is composed of numerous (sometimes several hundred) caps. They are 1–4 centimetres (1⁄2–1+1⁄2 in) across, deeply umbilicate, light brown, and form the extremities of a strong, many branched stalk. The compound fungus can be up to 40 cm in diameter. The pores are decurrent, narrow and whitish. The stalk is whitish grey, 2.5–7 cm (1–3 in), and originates from a strong, underground, tuber-like nodule. The flesh is white and soft, hardening with age. The spore print is white.",
+   "habitat": "The species grows on roots of old beeches or oak. It can be found in eastern North America from May to September.",
+   "lookalikes": "The caps of Grifola frondosa are less consistently sized and those of Armillaria tabescens have gills."
+  }
+ },
+ "photo": {
+  "file": "photos/polyporus-umbellatus.webp",
+  "author": "László Németh, Dr",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Polyporus_umbellatus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q675252",
+  "gbifTaxonKey": 5246840,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Polypore en ombelle",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242041358"
+  },
+  "englishWikipedia": {
+   "title": "Polyporus umbellatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1306703095"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

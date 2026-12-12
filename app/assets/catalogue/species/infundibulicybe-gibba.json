@@ -1,0 +1,164 @@
+{
+ "id": "infundibulicybe-gibba",
+ "scientificName": "Infundibulicybe gibba",
+ "scientificNameAuthorship": "(Pers.) Harmaja",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Clitocybe en entonnoir",
+  "en": "Common Funnel"
+ },
+ "aliases": [
+  "Agaricus flaccidus var. membranaceus (Vahl) Fr.",
+  "Agaricus gibbus Pers.",
+  "Agaricus gibbus subsp. maximus (P.Gaertn., B.Mey. & Scherb.) Fr.",
+  "Agaricus gibbus subsp. membranaceus (Vahl) Fr.",
+  "Agaricus gibbus var. fuligineus Alb. & Schwein.",
+  "Agaricus gibbus var. major Fr.",
+  "Agaricus gibbus var. maximus (P.Gaertn., B.Mey. & Scherb.) Fr.",
+  "Agaricus gibbus var. membranaceus (Vahl) Fr.",
+  "Agaricus gibbus var. pallidus Alb. & Schwein.",
+  "Agaricus infundibuliformis subsp. membranaceus Fr.",
+  "Agaricus infundibuliformis var. maximus (P.Gaertn., B.Mey. & Scherb.) Weinm.",
+  "Agaricus infundibuliformis var. membranaceus (Fr.) Anon.",
+  "Agaricus infundibuliformis var. membranaceus (Vahl) Fr.",
+  "Agaricus maximus P.Gaertn., B.Mey. & Scherb.",
+  "Agaricus membranaceus Vahl",
+  "Clitocybe geotropa var. maxima (P.Gaertn., B.Mey. & Scherb.) Konrad & Maubl.",
+  "Clitocybe geotropa var. maxima (P.Gaertn., G.Mey. & Scherb.) Nüesch",
+  "Clitocybe gibba (Pers.) P.Kumm.",
+  "Clitocybe gibba f. adstringens (Hagara) Lizoň",
+  "Clitocybe gibba var. adstringens Hagara",
+  "Clitocybe gibba var. brevispora Raithelh.",
+  "Clitocybe gibba var. cernua H.E.Bigelow",
+  "Clitocybe gibba var. fuliginea (Alb. & Schwein.) P.Kumm.",
+  "Clitocybe gibba var. occidentalis H.E.Bigelow",
+  "Clitocybe gibba var. ringens Raithelh.",
+  "Clitocybe infundibuliformis subsp. gibba (Schaeff.) Qüel.",
+  "Clitocybe infundibuliformis subsp. membranacea (Fr.) Massee, 1893",
+  "Clitocybe infundibuliformis var. membranacea (Fr.) Gillet",
+  "Clitocybe infundibuliformis var. membranacea (Vahl) Massee",
+  "Clitocybe infundibuliformis var. membranacea Anon.",
+  "Clitocybe maxima (P.Gaertn., B.Mey. & Scherb.) P.Kumm.",
+  "Clitocybe membranacea (Vahl) Sacc.",
+  "Clitocybe squamulosa var. membranacea (Vahl) P.Karst.",
+  "Infundibulicybe gibba f. adstringens (Hagara) Valade",
+  "Infundibulicybe gibba f. rosea J.Aug.Schmitt",
+  "Lepista gibba (Pers.) Pat.",
+  "Lepista maxima (P.Gaertn., B.Mey. & Scherb.) Pat.",
+  "Omphalia gibba (Pers.) Gray"
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q19888537"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1169875"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 21410,
+   "byMonth": [
+    103,
+    22,
+    18,
+    111,
+    84,
+    689,
+    2840,
+    5939,
+    6397,
+    3917,
+    1062,
+    228
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Infundibulicybe gibba (autrefois Clitocybe gibba), le Clitocybe en entonnoir ou Coupe bocagère, est une espèce de champignonsbasidiomycètes en forme d'entonnoir et lamellé du genre Infundibulicybe (genre proche du clade Marasmioïde et probablement MRCA du clade Tricholomatoïde).",
+   "description": "Hyménophore : chapeau de 4 à 10 cm, grégaire, convexe devenant rapidement plat à marge enroulée puis infundibuliforme, le plus souvent orné au centre d'un petit mamelon, à marge lisse, hygrophane,\nCuticule : cuticule mate ou finement veloutée, de couleur crème à beige ochracé ou beige à brun clair\nLames : lames blanches, moyennement espacées, de couleur blanchâtre et décurrentes\nStipe : le pied ne porte pas d'anneau, creux, cylindrique et fibrilleux, d'abord blanchâtre puis devenant beige à roussâtre pâle en prenant de l'âge, abondamment orné de feutrage blanchâtre à la base\nSporée : spores blanches\nOdeur : exhalaison de foin ou cyanique (amandes amères).",
+   "habitat": "Il pousse sur le sol dans les forêts caducifoliées jusqu'aux premières gelées.",
+   "edibility": "S'il est considéré comme un comestible moyen, de saveur douce, il est toutefois préférable d'en rejeter le pied qui est trop fibreux."
+  },
+  "en": {
+   "intro": "Infundibulicybe gibba (also known as Clitocybe gibba), and commonly known as the common funnel or funnel cap, is a species of gilled mushroom which is common in European woods.",
+   "description": "The matt slightly felted cap grows from about 3 to 9 centimetres (1+1⁄4 to 3+1⁄2 in), and is beige to tan, also sometimes with a pink tinge. It may have a small depression in the centre and soon becomes funnel-shaped.\nThere is no ring or other veil remnant. The stem is white or whitish and about 2–8 cm long and 1 cm in diameter.\nThe white gills are crowded and very decurrent (running down the stem).\nIt has a faint \"cyanic\" smell, like new-mown hay, and the flavour is mild, but the central European variety adstringens has an unpleasant taste.\nThe tear-shaped spores are white and around 5.5–8 μm by 4–5 μm. The spore print is white.",
+   "habitat": "This gregarious saprobic mushroom grows on soil in deciduous or (less commonly) coniferous woods and may be found from summer to autumn. It sometimes forms fairy rings.\nIt is very common throughout Europe, and occurs in North America and Japan.",
+   "lookalikes": "The species resembles Infundibulicybe squamulosa, Pseudoclitocybe cyathiformis,Bonomyces sinopicus, and Singerocybe adirondackensis."
+  }
+ },
+ "photo": {
+  "file": "photos/infundibulicybe-gibba.webp",
+  "author": "Andreas Kunze",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2006-08-10_Infundibulicybe_gibba.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q765631",
+  "gbifTaxonKey": 2531146,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Infundibulicybe gibba",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233593848"
+  },
+  "englishWikipedia": {
+   "title": "Infundibulicybe gibba",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1299371622"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

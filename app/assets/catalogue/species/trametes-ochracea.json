@@ -1,0 +1,145 @@
+{
+ "id": "trametes-ochracea",
+ "scientificName": "Trametes ochracea",
+ "scientificNameAuthorship": "(Pers.) Gilb. & Ryvarden",
+ "family": "Polyporaceae",
+ "name": {
+  "fr": "Tramète zonée",
+  "en": "Ochre Bracket"
+ },
+ "aliases": [
+  "Coriole zoné",
+  "Boletus ochraceus",
+  "Agaricus multicolor (Schaeff.) E.H.L.Krause",
+  "Bjerkandera zonata (Nees) P.Karst.",
+  "Boletus multicolor Schaeff.",
+  "Boletus ochraceus Pers.",
+  "Boletus zonatus Nees",
+  "Bulliardia rufescens Lázaro Ibiza",
+  "Coriolus concentricus Murrill",
+  "Coriolus hirsutus subsp. ochraceus (Pers.) Maire, 1940",
+  "Coriolus hirsutus var. ochraceus (Pers.) Maire",
+  "Coriolus lloydii Murrill",
+  "Coriolus zonatus (Nees) Quél.",
+  "Daedalea rufescens (Lázaro Ibiza) Sacc. & Trotter",
+  "Hansenia zonata (Nees) P.Karst.",
+  "Microporus multicolor (Schaeff.) Kuntze",
+  "Polyporus aculeatus Velen.",
+  "Polyporus lloydii (Murrill) Overh.",
+  "Polyporus ochraceus (Pers.) Sommerf.",
+  "Polyporus versicolor var. ochraceus (Pers.) Pers.",
+  "Polyporus versicolor var. zonatus (Nees) Jørst.",
+  "Polyporus zonatus (Nees) Fr.",
+  "Polyporus zonatus Nees",
+  "Polyporus zonatus var. imperfectus Peck",
+  "Polyporus zonatus var. ochracea (Pers.) Gillet",
+  "Polystictus concentricus (Murrill) Sacc. & Trotter",
+  "Polystictus imperfectus (Peck) Sacc. & P.Syd.",
+  "Polystictus lloydii (Murrill) Sacc. & Trotter",
+  "Polystictus multicolor (Schaeff.) Sacc.",
+  "Polystictus ochraceus (Pers.) Lloyd",
+  "Polystictus zonatus (Nees) Fr.",
+  "Polystictus zonatus var. imperfectus (Peck) Sacc. & P.Syd.",
+  "Polystictus zonatus var. ochracea (Pers.) Gillot & Lucand",
+  "Trametes multicolor (Pers.) Gilb. & Ryvarden",
+  "Trametes multicolor (Schaeff.) Jülich",
+  "Trametes ochracea var. odorata J.Aug.Schmitt",
+  "Trametes zonata (Nees) Pilát",
+  "Trametes zonata Wettst.",
+  "Trametes zonatella Ryvarden"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "too hard to eat"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 24215,
+   "byMonth": [
+    1800,
+    1701,
+    2462,
+    2562,
+    1838,
+    972,
+    888,
+    1719,
+    3361,
+    3364,
+    2271,
+    1277
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus ochraceus, de son nom vernaculaire en français Bolet ochracé, est un champignon basidiomycètescomestible de la région du Michigan en Amérique du Nord. S'il est morphologiquement proche du Boletus affinis edulis américain. Ce cèpe se distingue par une couleur brun-rouille. C'est un cèpe du genre Boletus de la famille des Boletaceae. Classé dans le clade des boletus edulis sensu stricto, une analyse phylogénétique recente a précisé qu'il s'agit d'une espèce différente du Boletus aff. edulis américain et plus d'une de ses variétés.",
+   "description": "Chapeau de 12 cm de diamètre, glabre, souvent un peu alvéolé, viscidule.\nCuticule brun orange, brun-jaune ou beige, parfois avec des taches rougeâtres par endroits.\nHymenium: les tubes superficiellement déprimés, jusqu'à 1,5 cm de profondeur, d'olive-ocre, immuables à la coupe, séchant jaune terne; les pores sont jaunes, coloration cannelle orangé cannelle-terne.\nStipe: le pied va jusqu'à 14 cm de long et 2,5 cm d'épaisseur au sommet, jusqu'à 3 cm ou plus à la base, claviforme à subégal, solide, de couleur blanchâtre à brun: tons chamois rosé sur la partie haute, finement réticulées au-dessus\nChair blanche, épaisse, avec des teintes rougeâtres juste en dessous la cuticule\nSporée : brun olive\nSpores : circulaires et rondes, 14-18 x 4,5 à 6 u, lisses",
+   "habitat": "Michigan, sous les chênes et les hêtres, occasionnel",
+   "edibility": "Excellent comestible"
+  },
+  "en": {
+   "intro": "Trametes ochracea is a common polypore mushroom native to North America and Europe, although rarer than some other Trametes species. It is a related species to, and is a lookalike of the pale variety of Trametes versicolor. Like T. versicolor, it is commonly called turkey tail, and other common names are ochre bracket and ochre trametes.\nT. ochracea is a close relative of the more famous T. versicolor, so research into its medicinal value is limited yet occurring, and it is likely it is of similar medicinal value.",
+   "description": "The fruiting body is shaped similar to Trametes versicolor, having a rounded, shelf-like fruiting body that can have a wavy edge. It has no discernable stalk, and the tough flesh is 1–3 mm (0.04–0.12 in) thick, and can be up to 5 mm (0.20 in) thick at the point of attachment. The flat cap may be up to 10 cm (3.9 in) across. It has zones of fine hairs, colored ochre-yellow or orange. Unlike Trametes versicolor, there is no black layer underneath the tomentum that sits above the whitish flesh. The pore layer is creamy ochre.",
+   "habitat": "Trametes ochracea is a white rot fungus that mainly grows in the wild on beech and oak wood. It degrades lignin from lignincellulosic materials, such as wood and wood products, and is therefore able to be cultivated.\nThis species is likely eaten by similar or the same insects that eat T. versicolor, such as fungus moths, gnats, and the maggots of mushroom flies.",
+   "lookalikes": "Trametes versicolor, as described above, is a closely related species to T. ochracea, and can be easily confused for the latter when looking at a pale variety, however in general it is usually darker and has smaller pores and spores.T. suvaeolens is a much paler relative, and is much less densely overlapping tiers. Several corticoid (crust-like) fungi (including Stereum) can grow as similarly zoned fruit bodies, however they have smooth hymenium, not pores."
+  }
+ },
+ "photo": {
+  "file": "photos/trametes-ochracea.webp",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Trametes_ochracea_G3.1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10724777",
+  "gbifTaxonKey": 2548374,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus ochraceus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=154419116"
+  },
+  "englishWikipedia": {
+   "title": "Trametes ochracea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1322899475"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

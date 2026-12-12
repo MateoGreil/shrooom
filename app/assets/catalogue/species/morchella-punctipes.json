@@ -1,0 +1,103 @@
+{
+ "id": "morchella-punctipes",
+ "scientificName": "Morchella punctipes",
+ "scientificNameAuthorship": "Peck",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": null,
+  "en": "Half-free Morel"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "allergenic",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "allergenic"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   5
+  ],
+  "region": "World",
+  "observations": {
+   "total": 1773,
+   "byMonth": [
+    0,
+    0,
+    19,
+    993,
+    756,
+    4,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella punctipes est une espèce de champignons du genre Morchella et de la famille des Morchellaceae dans l'ordre des Pezizales.",
+   "edibility": "Excellent comestible."
+  },
+  "en": {
+   "intro": "Morchella punctipes is a species of morel fungus in the family Morchellaceae. It is native to North America, found widely distributed east of the Rocky Mountains. It is edible when cooked.",
+   "description": "The fruit bodies of M. punctipes are 2.5–18 centimetres (1–7 inches) tall.\nThe cap is 1.5–4.5 cm (1⁄2–1+3⁄4 in) tall and wide with a shape that is glabrous, conical, or occasionally almost convex. It has ridges bordering round, vertical pits. The ridges are pale yellow to dull yellowish brown when young; they darken to brown, dark brown, or black with maturity. The pits are whitish to pale yellowish when immature, darkening to brownish to yellowish brown with maturity. The caps attach to the stipe in a skirt-like manner, roughly halfway from the apex.\nThe stipe grows to be 1.5–15 cm (1⁄2–6 in) tall and 0.8–4.5 cm (1⁄4–1+3⁄4 in) wide. It is equal, fragile, and white to whitish or watery brownish in color. The surface of the stipe can have shallow, longitudinal grooves, and typically features white, mealy granules. The inside of the stipe is hollow and can have chambers near the bulbous base. When young, the stipe is short and can be hidden by the cap, but it gains significant length with age.\nThe ascospores are elliptical and smooth with homogenous contents. They are 20–27 x (10–)14–18 μm in size and whitish to bright yellowish orange in deposit. Asci eight-spored; 175–350 x 15–25 μm; cylindrical; hyaline. The paraphyses are cylindrical with rounded, subcapitate, clavate, mucronate or irregularly inflated apices; septate; hyaline in KOH (2%); 120–275 x 10–22 μm. Elements on sterile ridges 50–100 x 10–25 μm; septate; tightly packed in an even layer; brownish in KOH (2%); terminal cell broadly clavate to sub-rectangular with a flattened to broadly rounded or submucronate apex.",
+   "habitat": "The species is native to eastern North America and is commonly found east of the Rocky Mountains. The mushrooms are found in hardwood forests, often where white ash, American elm, and American tulip trees grow. Fruit bodies appear around late March in southern areas to late May in northern areas.",
+   "lookalikes": "M. punctipes is similar to G. gigas and M. rimosipes, but unlike the two, its cap is freely attached to the stipe.M. punctipes is one of three species of fungi commonly referred to as half-free morels, the others being M. populiphila in western North America and M. semilibera in Europe, the latter having smaller spores than M. punctipes.\nAdditional lookalikes may include other Morchella species, as well as Verpa bohemica."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-punctipes.webp",
+  "author": "Jason Hollinger",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_punctipes_205457.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3323815",
+  "gbifTaxonKey": 3495647,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella punctipes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=229707474"
+  },
+  "englishWikipedia": {
+   "title": "Morchella punctipes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376512796"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

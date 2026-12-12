@@ -1,0 +1,128 @@
+{
+ "id": "lactarius-vellereus",
+ "scientificName": "Lactarius vellereus",
+ "scientificNameAuthorship": "(Fr.) Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire velouté",
+  "en": "Fleecy Milkcap"
+ },
+ "aliases": [
+  "Lactaire veloute",
+  "Lactarius vellereus",
+  "Agaricus vellereus Fr.",
+  "Galorrheus vellereus (Fr.) P.Kumm.",
+  "Galorrheus vellereus var. exsulla P.Kumm.",
+  "Lactarius albivellus Romagn.",
+  "Lactarius aspideus var. hometii (Gillet) Nüesch",
+  "Lactarius hometii Gillet",
+  "Lactarius vellereus (Fr.) Fr.",
+  "Lactarius vellereus var. boudieri J.Blum",
+  "Lactarius vellereus var. fuscescens J.Blum",
+  "Lactarius vellereus var. hometii (Gillet) Boud.",
+  "Lactarius vellereus var. odorans J.Blum",
+  "Lactarius vellereus var. queletii J.Blum",
+  "Lactarius vellereus var. trifurcatus R.Schulz",
+  "Lactarius vellereus var. vellereus",
+  "Lactarius vellereus var. velutinus (Bertill.) Bataille",
+  "Lactarius vellereus var. virescens Hesler & A.H.Sm.",
+  "Lactarius velutinus Bertill.",
+  "Lactifluus albivellus (Romagn.) Courtec.",
+  "Lactifluus hometii (Gillet) C.Hahn",
+  "Lactifluus vellereus var. hometii Blanco-Dios",
+  "Lactifluus vellereus (Fr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q4317894"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "inedible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 11557,
+   "byMonth": [
+    65,
+    7,
+    8,
+    5,
+    5,
+    51,
+    277,
+    1565,
+    4596,
+    4189,
+    719,
+    70
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le lactaire velouté (Lactarius vellereus) est une espèce de champignonsbasidiomycètes de la famille des Russulaceae.",
+   "description": "• Chapeau : très grand, tomenteux (10 à 30 cm de diamètre) avec une dépression en forme d’entonnoir en son milieu et un bord incurvé, de couleur blanc crème virant au jaune chamois et enfin au rougeâtre, cannelle pâle, parsemé de petites fibrilles entrelacées qui lui donnent un peu l’aspect d’un drap éponge élimé. Des taches rouge-brun et verdâtres peuvent apparaître sur le chapeau. L'hyménium est formé de lames espacées, étroites et cassantes d’abord de couleur blanche puis devenant ocracé pâle.\nUn lait blanc fort abondant s’écoule de ce champignon lorsqu'il est coupé ou blessé.\n• Pied : 4-8 × 2-4 cm, blanc, court, dur et massif qui s’affine dans sa partie inférieure. Sa chair blanc crème, un peu jaunâtre ou brun pâle n'a presque pas d’odeur mais a une très forte saveur âcre.",
+   "habitat": "Il pousse sur le sol des bois de feuillus et de préférence sous les peupliers et les saules."
+  },
+  "en": {
+   "intro": "Lactifluus vellereus (formerly Lactarius vellereus), commonly known as the fleecy milk-cap, is a quite large fungus in the genus Lactifluus. It is one of the two most common milk-caps found with beech trees, with the other being Lactarius subdulcis.",
+   "description": "Like other mushrooms in the family Russulaceae, the L. vellereusfruit body has crumbly, rather than fibrous, flesh, and when this is broken the fungus exudes a milky latex. The mature caps are white to cream, funnel-shaped, and up to 30 cm (12 in) in diameter. It has firm flesh, and a stipe which is shorter than the fruit body is wide. The gills are fairly distant (quite far apart), decurrent, and narrow, and have brown specks from the drying milk. The spore print is white in colour.\nLactifluus bertillonii is closely related and very similar, but has hotter milk. Another similar, but phylogenetically distant species is Lactarius controversus, distinguishable mainly by its white gills and lack of rosy markings on the upper cap.",
+   "habitat": "The mushroom is found in deciduous woods, from late summer to early winter. It is found in Britain and Europe.",
+   "edibility": "The milk tastes mild on its own, but hot when tasted with the flesh. It is considered inedible because of its peppery taste."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-vellereus.webp",
+  "author": "Annabel",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1349054",
+  "gbifTaxonKey": 2551071,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Lactifluus vellereus (Fr.) Kuntze"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactaire velouté",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=219397883"
+  },
+  "englishWikipedia": {
+   "title": "Lactifluus vellereus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1342998767"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

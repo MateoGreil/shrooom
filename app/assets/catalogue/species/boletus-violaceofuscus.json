@@ -1,0 +1,101 @@
+{
+ "id": "boletus-violaceofuscus",
+ "scientificName": "Boletus violaceofuscus",
+ "scientificNameAuthorship": "W.F.Chiu",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9
+  ],
+  "region": "World",
+  "observations": {
+   "total": 55,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    17,
+    20,
+    16,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus violaceofuscus, de son nom scientifique japonais Murasaki-yamadori-také (ムラサキヤマドリタケ), traduit en français Cèpe violet ou cèpe brun violacé, est un champignon basidiomycète du genre Boletus, de la famille des Boletaceae. Excellent comestible, très proche du cèpe de Bordeaux (Boletus edulis), qu'il semble remplacer dans certaines régions de Chine, de Taïwan et du Japon. L'analyse phylogénétique tend à démontrer qu'il s'agit d'une espèce différente, et pas d'une variété.",
+   "description": "Chapeau de 4-9 cm large, convexe, brun violacé puis bleu violet à violet foncé, surface lisse, finement veloutée, viscidule.\nHyménium constitué de tubes sinués, libres, déprimés autour stipe, d'abord blanc, jaunissants avec l'âge.\nSporée brun olivacé.\nStipe 6-8 cm x 1-1.5 cm, cylindrique, atténué vers l'apex, concolore au chapeau (brun, mauve, noir) ou plus pâle, fortement réticulé de veines blanchâtres.\nChair couleur blanchâtre, immuable au froissement.\nSpores 19-21 x 6,5-9 µm, subfusiformes.",
+   "habitat": "Fructifie de juillet à septembre. Mycorhize avec les chênes (divers Quercus) en Chine (Kwangtung, Kwangsi, Guizhou), Japon (partout), Taïwan (alt: 1800 m) Trouvé sur le marché de Kunming (1.890 m) en 1948.",
+   "edibility": "Bon comestible, saveur de noisette, plus ferme et moins envahi de larves que le cèpe. Parfois vendu hors de Chine comme Boletus edulis séché."
+  },
+  "en": {
+   "intro": "Boletus violaceofuscus is a fungus of the genus Boletus native to China. First Described by W.F Chiu in 1948. It is related to Boletus separans.",
+   "description": "The cap has a diameter of 4-7 cm, hemispherical when young, broad to almost flat when mature. Colored dark blue, \"Blue Violet,\" and sometimes ageing to \"Maroon Purple,\" the top is usually smooth, rarely wrinkled or with corrugations with a faintly velvety texture. Pore tubes on the underside are 3-6mm long and 0.5 to 1mm wide, white when young a pale yellowish when mature or bruised.\nThe stipe is 5-7cm long and 1-2 cm thick, not strongly attached to the cap with a narrow top tending toward the thick middle shape typical of Boletus. The stipe is somewhat the same color as the cap, but paler with distinct white mesh veins. The flesh is solid, white and tending to become spongy when old, prone to infestation with larvae.\nThe spores appear green-gray or olive under the microscope, with a tapered elliptical shape of 12-14um x 5-6um size."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-violaceofuscus.webp",
+  "author": "lxjfx (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-08-31_Boletus_violaceofuscus_W.F._Chiu_654613.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909377",
+  "gbifTaxonKey": 6016645,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus violaceofuscus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=169491193"
+  },
+  "englishWikipedia": {
+   "title": "Boletus violaceofuscus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1195429738"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

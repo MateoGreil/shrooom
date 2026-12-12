@@ -1,0 +1,134 @@
+{
+ "id": "boletus-aereus",
+ "scientificName": "Boletus aereus",
+ "scientificNameAuthorship": "Bull.",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Cèpe bronzé",
+  "en": "Bronze Bolete"
+ },
+ "aliases": [
+  "Tête-de-nègre",
+  "Bolet bronzé",
+  "Bolet bronze",
+  "Cèpe tête de nègre",
+  "Cèpe à tête noire",
+  "Cèpe tête-de-nègre",
+  "Boletus aereus Fr.",
+  "Boletus aereus f. citrinus Camello & De la Peña",
+  "Boletus aereus var. cepa (Thore) DC.",
+  "Boletus aereus var. cravetta (Bellardi) DC.",
+  "Boletus aereus var. leucoporus Pers.",
+  "Boletus cepa Thore",
+  "Boletus cravetta Bellardi",
+  "Boletus edulis f. aereus (Bull.) Vassilkov",
+  "Boletus edulis subsp. aereus (Bull.) Konrad & Maubl.",
+  "Boletus edulis var. reticulatus",
+  "Boletus sykorae Smotl.",
+  "Dictyopus aereus (Bull.) Quél.",
+  "Suillus aereus (Bull.) Kuntze",
+  "Tubiporus aereus (Bull.) P.Karst.",
+  "Tubiporus edulis subsp. aereus (Bull.) Maire",
+  "Tubiporus edulis subsp. reticulatus"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2880,
+   "byMonth": [
+    21,
+    3,
+    8,
+    93,
+    56,
+    176,
+    285,
+    537,
+    740,
+    739,
+    205,
+    17
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus aereus, le Cèpe bronzé, est une espèce de champignonsbasidiomycètes du genreBoletus et de la famille des Boletaceae. Il fait partie, avec Boletus edulis, Boletus reticulatus et Boletus pinophilus, des quatre espèces de bolets \"nobles\" ; les Cèpes. Cette espèce comestible, fréquente en France dans les régions méditerranéennes, est caractérisée par son chapeau noirâtre marron bronzé, son réseau peu développé, son pied brun chaud et sa tendance thermophile.",
+   "description": "Le Cèpe bronzé est un bolet. Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de B. aereus sont les suivantes :\nSon chapeau mesure de 7 à 15-20, voire 30 cm. Sa cuticule est de couleur brun-noir à noirâtre, d'abord noire (parfois gris blanc lorsqu'il est jeune, à l'état de bouchon couvert par la végétation), puis parfois bistre-bronze lorsqu'il est exposé, et se décolorant ensuite en plages, taches ou marbrures bronzées rousses chaudes dispersées plus ou moins sporadiquement sur le chapeau, mais pouvant parfois aller jusqu'à dominer sur le noir. Il est rarement uniformément noir.\nL'hyménophore présente des pores fins, concolores aux tubes, tout d'abord d'un blanc pur qui devient jaune puis enfin olivâtre à maturité. Sa sporée est de couleur olivâtre.\nSon stipe (pied) mesure de 6 à 10 cm, il est de couleur brun, brun foncé, marron clair, miel, ocre-rougeâtre à marron, toujours beaucoup plus clair que le chapeau mais toujours beaucoup plus foncé que chez tous les autres Cèpes. Il est orné d'un fin réseau concolore, peu évident à voir, parfois à peine visible, souvent peu étendu, s'arrêtant au quart ou au tiers supérieur du stipe, près du chapeau.\nLa chair est uniformément blanche, immuable, épaisse et ferme. Sa saveur est douce et son odeur est très agréable, de forêt humide.\nSes spores mesurent 13,5 à 15,5 μm x 4,5 à 5,5 μm, elles sont allongées-fusoïdes. Ses cystides sont fusiformes, mesurant 50 à 65 µm x 11 à 16 µm. La cuticule est faite d'hyphes enchevêtrées non bouclées larges de 4 à 10 µm.",
+   "habitat": "Le Cèpe bronzé est une espèce mycorhizienne, assez thermophile et méditerranéenne. Il fructifie en solitaire ou en petits groupes de la fin du printemps jusqu'à une bonne partie de l'automne, généralement en association avec des feuillus, en particulier les chênes (Quercus), à la fois caducs et persistants, comme les chênes verts et les chênes-lièges, le hêtre (Fagus), le châtaignier (Castanea), l'arbousier (Arbutus), et des cistes, de préférence sur des sols acides, meubles, pauvres et bien drainés, avec peu d'herbe et très peu de litière de feuilles, à des altitudes comprises entre le niveau de la mer et 1 100 m. Le chêne-liège en particulier est un symbiote important, et la répartition de B. aereus correspond à celle de l'arbre dans toute l'Europe et l'Afrique du Nord. C'est une espèce acidophile, elle se trouve généralement sur des sols acides avec un pH optimal entre 4 et 6 (similaire à l'Oronge (Amanita caesarea) et au Bolet odorant (Lanmaoa fragrans), avec lesquels elle partage souvent l'écologie), avec la présence d'ardoise, de grès, de quartzite et de granit, étant beaucoup plus rare dans les sols décalcifiés tendant vers la neutralité. C'est aussi une espèce héliophile (qui aime l'ensoleillement) qui fructifie plus abondamment dans les bois ouverts, herbeux et ensoleillés, comme les clairières, les bois clairsemés bien éclairées, plus rarement dans les zones ombragées et humides, apparaissant même en grande quantité dans les sols très pauvres ou peu labourés. C'est pourquoi on la trouve dans les forêts bien ensoleillées, à la lisière des forêts, sur les chemins et les routes, ainsi que dans les sentiers forestiers. Le Cèpe bronzé peut donc végéter et pousser en plein soleil, ce qui n'est pas le cas des autres Cèpes, qui préfèrent des environnements plus ombragés et résolument plus humides, en particulier le Cèpe de Bordeaux (Boletus edulis), plus clair, à l'automne, et le Cèpe des pins (Boletus pinophilus).\nLe Cèpe bronzé a un cycle de fructification court. Il commence à fructifier 7 à 10 jours après de fortes pluies suivant une période chaude, plus abondamment s'il y a un choc thermique ou un choc avec précipitations sous forme de grêle. Largement distribué dans les pays méditerranéens d'Europe et d'Afrique du Nord (même dans les îles Canaries), On le retrouve typiquement dans le Sud de la France. En Europe, la distribution et l'abondance de B. aereus varient considérablement. Présent principalement en Europe centrale et méridionale ainsi qu'en Afrique du Nord, cette espèce est rare dans les climats plus froids tels que l'Angleterre. Néanmoins, cette espèce peut être localement abondante ; c'est le bolet le plus commun dans les bois du parc naturel régional de Madonie dans le nord de la Sicile. B. aereus a été signalé dans plusieurs autres écosystèmes insulaires à travers la Méditerranée, tels que la Corse, la Chypre, Lesbos et Naxos.\nLes ectomycorhizes que B. aereus forme avec le châtaignier (Castanea sativa) et le chêne pubescent (Quercus pubescens) ont été décrites en détail. Elles sont caractérisées par l'absence de pinces hyphales, un manteau plectenchymateux (fait d'hyphes orientés parallèlement avec peu de ramification ou de chevauchement), et des rhizomorphes avec des hyphes différenciés.",
+   "edibility": "C'est un comestible réputé , et peut-être le meilleur des Cèpes grâce au croquant de sa chair, contenant typiquement moins d'eau que B. edulis ou B. pinophilus de par la tendance thermophile de l'espèce. Le Cèpe bronzé est très apprécié dans le sud de l'Europe pour ses qualités culinaires et est considéré par beaucoup comme étant gastronomiquement supérieur à Boletus edulis. En Espagne, c'est l'un des champignons sauvages comestibles les plus couramment ramassés pour la consommation, en particulier en Aragon, où il est récolté pour être vendu sur les marchés. Contrairement aux autres espèces de Cèpes, B. aereus est moins souvent attaqué par les larves, et encore moins par les escargots, en raison de la dureté et de la fermeté de sa chair, qualité qui, associée à son odeur et à son goût incomparables, en fait le roi des Cèpes. Mais ce qui le protège des morsures d'escargots, c'est aussi et surtout son habitat typique, bien ventilé, particulièrement chaud et ensoleillé, dans des écosystèmes défavorables aux escargots là où il risqueraient de se déshydrater.\nSur la base d'analyses de fructifications collectées au Portugal, il y a 367 kilocalories pour 100 grammes de bolet (en poids sec). La composition en macronutriments de 100 grammes de bolet séché comprend 17,9 grammes de protéines, 72,8 grammes de glucides et 0,4 gramme de lipides. En poids, les sporophores frais sont constitués d'environ 92 % d'eau. Le sucre prédominant est le tréhalose (4,7 grammes/100 grammes de poids sec ; toutes les valeurs suivantes supposent cette masse), avec des quantités moindres de mannitol (1,3 grammes). Il y a 6 grammes de tocophérols, dont la majorité est du gamma-tocophérol (vitamine E), et 3,7 grammes d'acide ascorbique.",
+   "lookalikes": "Par ses trois couleurs bien tranchées (chapeau brun-noir, pores blancs, pied brun), le Cèpe bronzé n'est pas facile à confondre. On pourrait éventuellement le confondre avec les espèces suivantes :\n• Le Cèpe d'été (Boletus reticulatus), qui est aussi thermophile, venant plus ou moins à la même période, mais dont le chapeau n'est pas si sombre et dont le réseau est souvent plus étendu. Comestible réputé.\n• Le Cèpe des pins (Boletus pinophilus), qui peut parfois avoir un chapeau aux teintes particulièrement sombre, cependant il aura tout de même quelques tons bordeaux vineux ou acajou, son chapeau est de texture grumeleuse ou ridée, son pied est plus clair, il vient plus tard dans la saison, sous hêtre ou sous conifères et est de tendance hygrophile, alors que B. aereus ne vient que sous feuillus et est thermophile. Comestible réputé.\n• Le Bolet des chênes verts (Leccinellum lepidum), qui vient dans les mêmes milieux et qui peut parfois avoir un chapeau sombre, mais qui a un pied squamuleux jaunâtre sans réseau, des pores jaunes, une chair rosissante-noircissante. Il est cependant très peu probable de les croiser en même temps car L. lepidum est une espèce très tardive, quasiment hivernale. Comestible.\n• Le Bolet amer (Tylopilus felleus), au pores blancs puis rosés avec l'âge, au réseau noir bien plus grand et grossier et à la saveur amère. Amer, non comestible, potentiellement émétique.\n• Le Bolet châtain (Gyroporus castaneus), brun châtain, au pied lisse sans réseau et à l'intérieur caverneux. Comestible cuit, jeune, après évaluation approfondie de l'état de conservation.\n• Le Bolet odorant (Lanmaoa fragrans), qui partage son écologie et peut fortement lui ressembler à première vue. Cependant, sa chair bleuissante ne laisse place à aucun doute. De plus, il ne possède pas de réseau, ses pores sont jaunes dès le début et il dégage une odeur fruitée de chicorée à maturité. Comestible."
+  },
+  "en": {
+   "intro": "Boletus aereus, commonly known as the queen bolete,dark cep, or bronze bolete, is a species of fungus in the family Boletaceae. Described in 1789 by French mycologist Pierre Bulliard, it is closely related to several other European boletes, including B. reticulatus, B. pinophilus, and the popular B. edulis. Some populations in North Africa have in the past been classified as a separate species, B. mamorensis, which has been shown to be phylogenically conspecific to B. aereus and is now regarded as a synonym.\nThe fungus produces spore-bearing fruit bodies above ground in summer and autumn. The fruit body has a large dark brown cap, which can reach 30 cm (12 in) in diameter. Like other boletes, B. aereus has tubes extending downward from the underside of the cap, rather than gills. The spores escape at maturity through the tube openings, or pores. The pore surface of the fruit body is whitish when young, but ages to a greenish-yellow. The squat brown stipe, or stem, is up to 15 cm (6 in) tall and 10 cm (4 in) thick and partially covered with a raised network pattern, or reticulation.\nThe fungus predominantly grows in habitats with broad-leaved trees and shrubs, forming symbiotic ectomycorrhizal associations in which the underground roots of these plants are enveloped with sheaths of fungal tissue (hyphae). The cork oak (Quercus suber) is a key host. A highly prized and sought-after edible mushroom, B. aereus is widely consumed throughout the Mediterranean.",
+   "description": "The cap is hemispherical to convex, reaching 15–20 cm (6–8 in) in diameter, although specimens of 40 cm (16 in) have been found in some cases. Slightly velvety, it is dark brown when young, greyish-brown, violet brown, or purple brown, often with copper, golden, or olivaceous patches. The stipe is 5–15 cm (2–6 in) long and 2–5 cm (3⁄4–2 in) thick, usually shorter than the cap diameter, initially barrel shaped but gradually becoming club shaped and tapering at the base. The stipe is white then brown, chestnut, or reddish brown in colour, covered in a brown or concolorous reticulation.\nAs with other boletes, there are tubes rather than gills on the underside of the cap. The tube openings—known as pores—are small and rounded. Whitish when young, they slowly become yellowish or greenish yellow at maturity, and can turn wine coloured with bruising. The tubes themselves are initially white, later becoming yellowish or olivaceous. The thick flesh is white, exudes a robust and pleasant smell reminiscent of hazelnuts, and has a mild sweet taste.\nThe spores are spindle shaped and measure 10.5–19 by 4–7 μm. The pileipellis is a trichodermium of interwoven septatehyphae, with long cylindrical cells.",
+   "habitat": "The distribution and abundance of Boletus aereus varies greatly. Found mainly in central and southern Europe as well as north Africa, this species is rare in colder climates such as England. It is classified as a vulnerable species in the Czech Republic and has been placed on a provisional Red List of endangered species of Montenegro. Nevertheless, the fungus can be locally abundant; it is the most common bolete in the woodlands of Madonie Regional Natural Park in northern Sicily.Boletus aereus has been reported from several other island ecosystems across the Mediterranean, such as Corsica,Cyprus,Lesvos, and Naxos.\nMushrooms are mostly found during hot spells in summer and autumn, growing in mycorrhizal association with various broad-leaved trees and sclerophyllous shrubs, especially oak (Quercus), beech (Fagus), chestnut (Castanea), strawberry trees (Arbutus), treeheath (Erica), and rockrose (Cistus), showing a preference for acidic soils. Roadsides and parks are common habitats. The cork oak in particular is an important symbiont, and the distribution of B. aereus aligns with the tree across Europe and North Africa. The ectomycorrhizae that B. aereus forms with sweet chestnut (Castanea sativa) and downy oak (Quercus pubescens) have been described in detail. They are characterized by a lack of hyphal clamps, a plectenchymatous mantle (made of parallel-orientated hyphae with little branching or overlap), and rhizomorphs with differentiated hyphae. A 2007 field study on four species of boletes revealed little correlation between the abundance of fruit bodies and presence of its mycelia below ground, even when soil samples were taken from directly beneath the mushroom; the study concluded that the triggers leading to formation of mycorrhizae and production of the fruit bodies appear to be more complex than previously thought.\nIn the past the fungus had been reported in China. However, recent molecular studies show that Asian porcini appear to belong to different species.",
+   "lookalikes": "Boletus reticulatus is very similar to B. aereus, also occurring during the summer months under broad-leaved trees. It has a paler, often cracked cap and a usually paler stipe covered in a more elaborate and pronounced whitish reticulation, often extending to the stipe base.\nBoletus pinophilus occurs under conifers, mostly Pinus sylvestris, and has a reddish-brown cap. Microscopically, it can be separated by the more inflated, club- to spindle-shaped hyphal ends of the pileipellis.\nBoletus edulis occurs later in the season during lower temperatures, mostly under Picea. It has a paler viscid cap, and a paler stipe with an acute white reticulation. Microscopically, it has gelatinised hyphal ends in the pileipellis."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-aereus.webp",
+  "author": "Roberto Petruzzo (Latina, Italy)",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_aereus_Italy.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q757127",
+  "gbifTaxonKey": 8733688,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus aereus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240837493"
+  },
+  "englishWikipedia": {
+   "title": "Boletus aereus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1382032415"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "id": "boletus-clavipes",
+ "scientificName": "Boletus clavipes",
+ "scientificNameAuthorship": "(Peck) Pilát & Dermek",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Cèpe de Bordeaux",
+  "en": "Cep"
+ },
+ "aliases": [
+  "Cèpe du Périgord",
+  "Cèpe",
+  "Boletus edulis var. clavipes",
+  "Boletus betulicola (Vassilkov) Pilát & Dermek",
+  "Boletus bulbosus Schaeff.",
+  "Boletus citrinus A.Venturi",
+  "Boletus clavipes (Peck) Pilát & Dermek",
+  "Boletus edulis Fr.",
+  "Boletus edulis f. albus (Pers.) J.A.Muñoz",
+  "Boletus edulis f. arcticus Vassilkov",
+  "Boletus edulis f. betulicola Vassilkov",
+  "Boletus edulis f. citrinus (Pelt. ex E.-J.Gilbert) Vassilkov",
+  "Boletus edulis f. citrinus J.A.Muñoz",
+  "Boletus edulis f. laevipes (Massee) Vassilkov",
+  "Boletus edulis f. praecox Vassilkov",
+  "Boletus edulis f. pseudopurpureus (Murr) Vassilkov",
+  "Boletus edulis f. quercicola Vassilkov",
+  "Boletus edulis f. roseipes Vassilkov",
+  "Boletus edulis f. subaereus Vassilkov",
+  "Boletus edulis f. tardus Vassilkov",
+  "Boletus edulis subsp. arcticus (Vassilkov) Hlavácek, 1994",
+  "Boletus edulis subsp. betulicola (Vassilkov) Hlaváek, 1994",
+  "Boletus edulis subsp. clavipes (Peck) Singer",
+  "Boletus edulis subsp. euedulis (Maire) Singer",
+  "Boletus edulis subsp. euedulis Maire",
+  "Boletus edulis subsp. laevipes Massee, 1892",
+  "Boletus edulis subsp. trisporus (Watling) Anon.",
+  "Boletus edulis subsp. trisporus U.K.Duncan & Watling",
+  "Boletus edulis var. abietis Schiemek",
+  "Boletus edulis var. albus (Pers.) E.-J.Gilbert",
+  "Boletus edulis var. arcticus (Vassilkov) Hlaváček",
+  "Boletus edulis var. arenarius H.Engel, Krieglst. & Dermek",
+  "Boletus edulis var. betulicola Vassilkov",
+  "Boletus edulis var. bulbosus (Schaeff.) Anon.",
+  "Boletus edulis var. citrinus Pelt.",
+  "Boletus edulis var. citrinus Pelt. ex E.-J.Gilbert",
+  "Boletus edulis var. clavipes Peck",
+  "Boletus edulis var. communis Alb. & Schwein.",
+  "Boletus edulis var. elephantinus (With.) Pers.",
+  "Boletus edulis var. elephantinus Massee",
+  "Boletus edulis var. grandedulis D.Arora & Simonini",
+  "Boletus edulis var. laevipes Massee",
+  "Boletus edulis var. ochraceus A.H.Sm. & Thiers",
+  "Boletus edulis var. pseudopurpureus Murr",
+  "Boletus edulis var. quercicola Vassilkov, 1948",
+  "Boletus edulis var. quercus Schiemek",
+  "Boletus edulis var. subhepaticus Fayod",
+  "Boletus edulis var. trisporus (U.K.Duncan & Watling) Anon.",
+  "Boletus edulis var. tuberosus Pers.",
+  "Boletus elephantinus With.",
+  "Boletus esculentus Pers.",
+  "Boletus esculentus var. albus Pers.",
+  "Boletus filiae Gillet, 1884",
+  "Boletus persoonii Bon",
+  "Boletus quercicola (Vassilkov) Singer",
+  "Boletus reticulatus var. citrinus Hlaváček",
+  "Boletus slovenicus Smotl.",
+  "Boletus solidus Sowerby",
+  "Boletus venturii Bon",
+  "Ceriomyces crassus Battarra, 1775",
+  "Dictyopus edulis (Bull.) Forq., 1890",
+  "Dictyopus edulis (Bull.) Quél.",
+  "Gyrodon filiae (Gillet) Sacc., 1888",
+  "Leccinum edule (Bull.) Gray",
+  "Leccinum elephantinum (With.) Gray",
+  "Suillus citrinus Kuntze",
+  "Suillus edulis (Bull.) Lam.",
+  "Suillus esculentus P.Micheli",
+  "Tubiporus edulis (Bull.) P.Karst.",
+  "Tubiporus edulis subsp. euedulis Maire",
+  "Boletus edulis Bull."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 70085,
+   "byMonth": [
+    163,
+    22,
+    21,
+    106,
+    104,
+    854,
+    4738,
+    15802,
+    26055,
+    17960,
+    3968,
+    292
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus edulis var. clavipes ou Boletus clavipes, de son nom vernaculaire en français Cèpe à pied clavé, et au Québec, Cèpe des chênes, est une forme, autrefois considérée comme une espèce à part entière, de l'espèce de champignon Boletus edulis du genre Boletus dans la famille des Boletaceae. C'est une variété à réticulations proéminentes, à stipe clavé et à pousse exclusive dans les chênaies-hêtraies de Boletus edulis, le Cèpe de Bordeaux.",
+   "description": "Hyménophore : 6-15 cm de diamètre, glabre, souvent un peu alvéolé,\nCuticule : brun orange, brun-jaune ou beige, parfois avec des taches rougeâtres par endroits.\nHymenium : blanche puis jaune olivacé à maturité, immuable au froissement\nStipe : 8-15 x 2-3 cm, parfois jusqu'à 10 cm d'épaisseur à la base avec l'âge, entièrement orné de réticulations pâles sur fond brunâtre ou ocré, parfois teinté de grisâtre à maturité; ne bleuissant pas à l'ammoniaque\nChair : Chair blanche, immuable à la coupe, à odeur et saveur indistinctes.\nSporée :brun olive\nSpores : circulaires et ronds",
+   "habitat": "Amérique du Nord, Côte Est, mais a déjà été retrouvé en Europe, sous les chênes et occasionnel sous les hêtres.",
+   "edibility": "Étant de facto un Cèpe de Bordeaux, sa comestibilité est la même ; excellente. Mais la rareté extrême de ce champignon devrait inciter à ne pas le consommer."
+  },
+  "en": {}
+ },
+ "photo": null,
+ "taxon": {
+  "wikidataId": "Q2909343",
+  "gbifTaxonKey": 5954958,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Boletus edulis Bull."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus edulis var. clavipes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=212774951"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": [
+   "noPhoto"
+  ]
+ }
+}

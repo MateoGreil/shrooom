@@ -1,0 +1,118 @@
+{
+ "id": "pluteus-leoninus",
+ "scientificName": "Pluteus leoninus",
+ "scientificNameAuthorship": "(Schaeff.) P.Kumm.",
+ "family": "Pluteaceae",
+ "name": {
+  "fr": "Pluté couleur de lion",
+  "en": "Lion Shield"
+ },
+ "aliases": [
+  "Plutée couleur de lion",
+  "Plutée jaune de lion",
+  "Agaricus chrysolithus Batsch",
+  "Agaricus leoninus Scaeff.",
+  "Agaricus leoninus Scaeff. ex Fr.",
+  "Agaricus leoninus Schaeff.",
+  "Agaricus leoninus subsp. leoninus",
+  "Agaricus leoninus var. chrysophaeus Pers.",
+  "Agaricus sororiatus P.Karst.",
+  "Gymnopus leoninus (Schaeff.) Zawadzki",
+  "Hyporrhodius leoninus (Schaeff.) Henn.",
+  "Pluteus fayodii Damblon, Darimont & Lambinon, 1959",
+  "Pluteus leoninus var. oculatus L.Krieg.",
+  "Pluteus luteomarginatus Rolland",
+  "Pluteus sororiatus (P.Karst.) P.Karst.",
+  "Pluteus sororiatus (P.Karst.) Sacc.",
+  "Rhodosporus leoninus (Schaeff.) J.Schröt."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3170,
+   "byMonth": [
+    32,
+    0,
+    11,
+    82,
+    70,
+    304,
+    449,
+    694,
+    875,
+    545,
+    81,
+    27
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Pluteus leoninus, de ses noms vernaculaires en français le plutée couleur de lion ou plutée jaune de lion est un champignonagaricomycète de la famille des Pluteaceae, du genrePluteus."
+  },
+  "en": {
+   "intro": "Pluteus leoninus, commonly known as the lion pluteus or lion shield, can occasionally be found growing on dead wood in Europe and North Africa. The underside of the cap is typical of the genus Pluteus — the gills are pale, soon becoming pink when the spores ripen. But the upper surface is a bright tawny or olivaceous yellow. The species name leoninus (meaning leonine) refers to this cap colour.",
+   "description": "This description is combined from several references.\n• The golden to olive-yellow convex cap is 3–7 cm in diameter, is hygrophanous, and usually has a grooved edge. The darker central disc has a slight velvety tomentum.\n• The gills are yellowish at first, then salmon pink (the colour of the spore powder).\n• The stipe is up to about 7 cm, often striate, being white to cream, and often darker near the base.\n• The mushroom grows on stumps and wood debris of broad-leaved trees and sometimes of conifers.\n• At the microscopic level, the filamentous cap cuticle is a trichoderm. The gills have scanty bladder-shaped pleurocystidia, and abundant fusiformcheilocystidia. The spores are smooth, almost globular, approximately 7×6 μm.\nMany authorities consider Pluteus fayodii to be a synonym of P. leoninus, but according to Species Fungorum, they are distinct.",
+   "edibility": "According to some sources, it is edible but has little to no taste."
+  }
+ },
+ "photo": {
+  "file": "photos/pluteus-leoninus.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Pluteus_leoninus_20070624wa.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1314968",
+  "gbifTaxonKey": 5241259,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Pluteus leoninus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=157203255"
+  },
+  "englishWikipedia": {
+   "title": "Pluteus leoninus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1324007619"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

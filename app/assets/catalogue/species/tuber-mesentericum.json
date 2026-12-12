@@ -1,0 +1,92 @@
+{
+ "id": "tuber-mesentericum",
+ "scientificName": "Tuber mesentericum",
+ "scientificNameAuthorship": "Vittad.",
+ "family": "Tuberaceae",
+ "name": {
+  "fr": "Truffe",
+  "en": null
+ },
+ "aliases": [
+  "Truffe de Lorraine",
+  "Tuber aestivum var. mesentericum (Vittad.) E.Fisch.",
+  "Tuber culinare var. mesentericum (Vittad.) Zobel"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 45,
+   "byMonth": [
+    1,
+    6,
+    4,
+    0,
+    0,
+    6,
+    4,
+    1,
+    4,
+    7,
+    7,
+    5
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tuber mesentericum, dit aussi truffe de Lorraine, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte, et saprophyte, car il se nourrit de matières organiques de végétaux en décomposition. Préférant les sols riches en calcaire, ces truffes vivent en symbiose avec le chêne, le charme, le hêtre, l'érable et le noisetier. Considérée par certains comme semblable à Tuber aestivum, elle s'en différencie puisqu'elle est récoltées en hiver, à partir de l'automne jusqu'au début du printemps.",
+   "description": "Pas plus grosse qu'un œuf de poule, c'est une truffe très noire qui comporte une grosse cavité intérieure assez marquée. Celle-ci, un peu sinueuse et large, atteint souvent la moitié de son diamètre, avec des veines convergentes, ce qui avait évoqué pour le premier descripteur un mésentère.\nCet intestin n’est pas toujours aussi typique mais il y a toujours une cavité basale vers laquelle convergent les veines. S'il le faut une coupe médiane lève toute hésitation.\nL'aspect du peridium montre des verrues beaucoup plus petites que celles de la truffe d’été. Par ailleurs les grosses verrues de Tuber aestivum sont striées de lignes horizontales, ce qui n'est pas le cas ici.\nSa chair va du marron foncé jusqu'au chocolat. Elle est parcourue de veines blanches qui forment un véritable labyrinthe. Il est à souligner que sous le microscope, s’observe une multitude d’asques et spores, pratiquement identiques à celles de Tuber aestivum.\nLe climat froid et précoce de la Meuse est favorable aux truffes qui mûrissent tôt en automne. De plus, les hivers doux de cette décennie ont été propices au retour de la truffe. De plus en plus de personnes se sont mises à planter depuis les années 2000, et on constate que la trufficulture de Lorraine est en plein renouveau.\nSon odeur est caractéristique, forte et prononcée, une odeur de médicament disent les néophytes. Au moment de la récolte, à maturité, elle libère des arômes d’amande amère ou d’amande d’abricot. Ceux-ci résistent en revanche assez mal à la cuisson, elle parfume les terrines, les fonds de sauce. Son utilisation demande un bon dosage (un pourcentage nettement inférieur à la truffe de Bourgogne). Elle est de ce fait économique et très bien valorisée dans l'Est de la France, en Italie ou en Suisse.",
+   "habitat": "La Meuse avec son sol calcaire, argileux, ses forêts riches en chênes, charmes, noisetiers, poussant à une altitude moyenne de 250 mètres, offre un écosystème propice au développement des truffes. Ce qui a permis d'avoir une production de 3 000 kg en 1869.\nCette truffe se retrouve aussi en Suisse, en Italie, où on en commercialise plusieurs tonnes, dans l'île d'Oléron et dans la régionPoitou-Charentes (Salles-d'Angles et la Mothe-Saint-Héray), où les récoltes sont abondantes."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/tuber-mesentericum.webp",
+  "author": "James Baker (cepecity) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2016-11-10_Tuber_mesentericum_Vittadini_690955.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q94691",
+  "gbifTaxonKey": 5258471,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tuber mesentericum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241392563"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

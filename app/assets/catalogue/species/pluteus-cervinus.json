@@ -1,0 +1,151 @@
+{
+ "id": "pluteus-cervinus",
+ "scientificName": "Pluteus cervinus",
+ "scientificNameAuthorship": "(Schaeff.) P.Kumm.",
+ "family": "Pluteaceae",
+ "name": {
+  "fr": "Plutée couleur de cerf",
+  "en": "Deer Mushroom"
+ },
+ "aliases": [
+  "Plutée du cerf",
+  "Agaricus atricapillus Batsch",
+  "Agaricus cervinus Schaeff.",
+  "Agaricus cervinus var. bullii Cooke",
+  "Agaricus cervinus var. eximius W.Saunders & W.G.Sm.",
+  "Agaricus cervinus var. rigens (Pers.) Fr.",
+  "Agaricus curtisii Berk. & Broome",
+  "Agaricus pluteus Batsch",
+  "Agaricus pluteus Fr.",
+  "Agaricus pluteus subsp. rigens Pers.",
+  "Agaricus pluteus var. rigens Pers., 1801",
+  "Agaricus pluteus var. vulgatus Alb. & Schwein.",
+  "Gymnopus pluteus (Batsch) Zawadzki",
+  "Hyporrhodius cervinus (Schaeff.) Henn.",
+  "Hyporrhodius cervinus var. rigens (Pers.) Henn.",
+  "Pluteus atricapillus (Batsch) Fayod",
+  "Pluteus atricapillus (Batsch) Fr.",
+  "Pluteus atricapillus (Batsch) Singer",
+  "Pluteus atricapillus var. albus Vellinga",
+  "Pluteus atricapillus var. tucumanensis (Singer) Raithelh.",
+  "Pluteus brunneoradiatus Bonnard",
+  "Pluteus brunneoradiatus var. albus Bonnard",
+  "Pluteus brunneoradiatus var. albus J.Aug.Schmitt",
+  "Pluteus bullii Berk.",
+  "Pluteus bullii Berk. ex Rea",
+  "Pluteus cervinus f. pseudovelatus E.Ludw.",
+  "Pluteus cervinus subsp. cervinus",
+  "Pluteus cervinus subsp. eximius (W.Saunders & W.G.Sm.) Sacc.",
+  "Pluteus cervinus subsp. rigens (Pers.) Sacc.",
+  "Pluteus cervinus var. albipes Peck",
+  "Pluteus cervinus var. albus Peck",
+  "Pluteus cervinus var. bambusinus R.E.D.Baker & W.T.Dale",
+  "Pluteus cervinus var. brasiliensis Bres.",
+  "Pluteus cervinus var. bullii (Berk.) Massee",
+  "Pluteus cervinus var. bullii (Cooke) Rea",
+  "Pluteus cervinus var. caespitosus Overh.",
+  "Pluteus cervinus var. eximius (W.Saunders & W.G.Sm.) A.Pearson & Dennis",
+  "Pluteus cervinus var. eximius (W.Saunders & W.G.Sm.) Sacc.",
+  "Pluteus cervinus var. griseoviridis Henn.",
+  "Pluteus cervinus var. rigens (Pers.) P.Karst.",
+  "Pluteus cervinus var. scaber J.E.Lange",
+  "Pluteus cervinus var. tucumanensis Singer",
+  "Pluteus curtisii (Berk. & Br.) Sacc.",
+  "Pluteus curtisii Berk.",
+  "Pluteus curtsii (Berk.) Sacc.",
+  "Pluteus exilis var. austriacus Singer",
+  "Pluteus eximius (W.Saunders & W.G.Sm.) Sacc.",
+  "Rhodosporus cervinus (Schaeff.) J.Schröt."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 49707,
+   "byMonth": [
+    361,
+    108,
+    258,
+    928,
+    2021,
+    2465,
+    3196,
+    6771,
+    13532,
+    14772,
+    4596,
+    699
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Pluteus cervinus, de ses noms vernaculaires, le plutée couleur de cerf ou plutée du cerf, est un champignonagaricomycète du genrePluteus de la famille des Pluteaceae.",
+   "description": "Hymenophore :\nCuticule :\nHymenium :\nLames :\nStipe :\nOdeur et saveur :\nSporée :"
+  },
+  "en": {
+   "intro": "Pluteus cervinus, commonly known as the deer shield,deer mushroom, or fawn mushroom, is a species of fungus in the order Agaricales. Fruit bodies are agaricoid (mushroom-shaped). Pluteus cervinus is saprotrophic and fruit bodies are found on rotten logs, roots, tree stumps, sawdust, and other wood waste. It is common in Europe and eastern North America.",
+   "description": "The cap typically grows up to 12 centimetres (4+3⁄4 in) in diameter. Initially it is bell-shaped and often wrinkled when young. Later it expands to a convex shape. The cap can be deer-brown, but varies from light ochre-brown to dark brown, with a variable admixture of grey or black. The centre of the cap may be darker. The cap surface is smooth and matt to silky-reflective. The cap skin shows dark radial fibres when seen through a lens, indicating that the microscopic cuticle structure is filamentous. The gills are initially white, but soon show a distinctive pinkish sheen, caused by the ripening spores.\nThe stipe is 5–12 cm long and 0.5–2 cm in diameter, usually thicker at the base. It is white and covered with brown vertical fibrils. The flesh is soft and white. The fruit body has a mild to earthy radish smell and a mild taste at first, which may become slightly bitter.\nThe spores are elliptical, smooth and measure approximately 7.0–8.0 × 5.0–5.5 μm. The hyphae lack clamp connections. The cystidia are thick-walled with apical projections. The spore print is pinkish brown.",
+   "habitat": "Pluteus cervinus is common in Europe (April to December) and eastern North America, but rare and possibly introduced in western North America. It grows on stumps and wood debris.\nThis mushroom has been recorded as food of the larvae of the pleasing fungus beetleTritoma mimetica, and tentatively for the (possibly conspecific) relatives T.atriventris and T.humeralis too.",
+   "lookalikes": "Similar species include Pluteus atromarginatus, which has a dark brown edge to the gills; P. rangifer, a subarctic species; P. elaphinus in eastern North America; P. hongoi which typically has a paler cap and occurs in Eurasia and eastern North America; and P. exilis which typically produces fruit bodies in spring and occurs in western North America. Similarly coloured species of Entoloma have gills that are attached to the stipe (not free) and distinctive, angular spores."
+  }
+ },
+ "photo": {
+  "file": "photos/pluteus-cervinus.webp",
+  "author": "Stu's Images",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pluteus_cervinus,_Deer_Shield,_UK.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q790598",
+  "gbifTaxonKey": 7446067,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Pluteus cervinus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=231197552"
+  },
+  "englishWikipedia": {
+   "title": "Pluteus cervinus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363023058"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

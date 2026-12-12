@@ -1,0 +1,103 @@
+{
+ "id": "russula-mustelina",
+ "scientificName": "Russula mustelina",
+ "scientificNameAuthorship": "Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule belette",
+  "en": "Russet Brittlegill"
+ },
+ "aliases": [
+  "Russule couleur de belette",
+  "Russula heterophylla var. mustelina (Fr.)",
+  "Russula mustelina var. fulva Bon",
+  "Russula mustelina var. iodiolens Bon & H.Robert"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2212,
+   "byMonth": [
+    14,
+    2,
+    0,
+    2,
+    3,
+    13,
+    170,
+    818,
+    890,
+    273,
+    26,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Russule belette (Russula mustelina) est une espèce de champignonsbasidiomycètes de la famille des Russulaceae. Cette russule doit son nom à la couleur noisette (brun-jaune), mate et pruineuse) de sa cuticule, et elle peut ressembler étrangement au Cèpe de Bordeaux quand elle est jeune. Elle pousse surtout au pied des épicéas dans les régions montagneuses, en été et en automne. C'est un bon comestible, malgré la consistance dure de sa chair croquante.",
+   "description": "Le chapeau, qui mesure entre 7 et 15 cm de diamètre, est d'abord subglobuleux, puis longtemps convexe-ombiliqué et enfin étalé à déprimé. Il est ferme, voire dur, et charnu. La marge est mince, très incurvée, régulière ou parfois ondulée et rarement courtement striée-cannelée, plus claire que le reste ou concolore. La cuticule, qui est épaisse, tenace et élastique, viscidule, d'abord lisse et brillant d'un éclat gras mais vite sèche et mate, longtemps pruineuse, séparable à mi-rayon, peut être pelée sur les bords. Sa couleur est assez uniforme, de teinte chamois brunâtre, brun-ocracé, brun noisette ou « couleur de cèpe », à brun rougeâtre, et souvent brun bistre ou noirâtre au centre, parfois marbré de rouillé, à reflets pourpres, ou nuancé de plages plus claires.\nLes lames sont très serrées, puis assez serrées avec de rares lamellules, très fourchues, anastomosées, voire porées sur 5 mm autour du stipe, interveinées, larges de 5 à 10 mm, épaisses à la base, adnées ou sinuées, rigides, à consistance un peu grasse (dite « lardacées ») au toucher. Elles sont blanc crème puis nuancées d'ocre jaunâtre pâle dans les sinus. L'arête est assez mince, entière, concolore, tachée de brun rouillé dans la vieillesse.\nLe stipe est trapu, 5-10 x 2-3 cm, souvent un peu ventru (renflé au milieu), puis égal ou atténué à la base, plein, ferme, puis farci et enfin médulleux sous un cortex épais. Il est glabre mais pruineux au sommet et fortement ridé chez l'adulte (inde nomen \"elephantina\" Bolton) d'abord blanc à crème à peine carné, parfois taché de brun-jaune à la base, puis taché de brunâtre avec l'âge.\nLa chair est épaisse de 10 -15 mm, dure, compacte, blanche puis brunissante, surtout dans la moelle du stipe, jaunâtre sous la cuticule, immuable [référence souhaitable] mais se tachant de brun-jaune dans les meurtrissures causées par les insectes. Sa saveur est douce et rappelle celle des noisettes, et son odeur est faible ou longtemps après la coupe, parfois un peu de poisson, ou de fromage. La sporée est crème ou crème jaunâtre à ocrée (récoltes canadiennes). Réaction vive et typique (sur le revêtement du stipe et la chair) en jaune orangé à saumoné brunissant au sulfate de fer. Positive au Gaïac; brun-rouge au phénol et jaune citron à l'eau anilinée (+ lames).\nLa Russule belette est facile à reconnaître à sa stature robuste, son chapeau longtemps convexe, toujours brun ocracé, mat et pruineux, parcouru de fines veines radiales, sa chair dure qui réagit en jaune orangé vif au sulfate de fer et son habitat. Son stipe puissant brise le sol autour d'elle et elle se montre souvent \"chapeautée\" de terre et d'aiguilles. Dans le même habitat, on écartera R. consobrina, de couleur un peu plus grise, a la marge cannelée-tuberculeuse et la chair très âcre. Bien que douce, R. integra se distingue facilement de mustelina, par la réaction orangée de cette dernière au FeSO4. En Amérique du Nord, elle peut être confondue avec la Russule brunâtre (Russula brunneola) qui est beaucoup plus commune. Elle a souvent un chapeau à teinte violacée et sa sporée est blanche. Il existe également une variété brune de la Russule à lames fourchues (Russula heterophylla), mais sa chair est moins ferme et ses lames sont interveinées près du pied [critère peu fiable, ce caractère existe aussi souvent chez mustelina].\nCertains cueilleurs de champignons la prennent parfois pour un Cèpe de Bordeaux (Boletus edulis) auquel elle ressemble étrangement lorsqu'elle est jeune et émerge à peine du tapis d'aiguilles. Mais il suffit de retourner le chapeau pour reconnaitre sa méprise : les russules ont un hyméniumlamellé, alors que les cèpes ont un hyménium poré.",
+   "habitat": "Cette russule ne fréquente que les bois à aiguilles, principalement les pessières d'altitude, mais aussi souvent les mélèzes. Elle est beaucoup plus fréquente dans les régions plus ou moins montagneuses d'Europe (Vosges, Auvergne, Aigoual), qu'en plaine, et fructifie de juillet à novembre, sans être commune partout.",
+   "edibility": "La Russule belette est un champignon comestible, qui a ses amateurs dans certains pays. Les Allemands organisent des sorties \"mustelina\", en Forêt Noire notamment, où elle abonde. Il faut apprécier sa chair très dure, presque croquante (comme la courge crue). Elle est souvent utilisée pour épaissir les potages."
+  },
+  "en": {
+   "intro": "Russula mustelina, commonly known as the dense brittlegill or russet brittlegill, is a basidiomycetemushroom of the genusRussula native to Europe and North America. Swedish mycologist Elias Magnus Fries described the species in his 1838 book Epicrisis Systematis Mycologici seu Synopsis Hymenomycetum.",
+   "description": "The fruit bodies appear in autumn and can be partly submerged in the soil. The cap is 7–12 cm (2.8–4.7 in) wide, occasionally reaching 16 cm (6.3 in), with a shape ranging from convex (in young specimens) to flattened, sometimes with a shallow central depression. The cap surface is dry and can be slightly sticky when wet. The colour is pale yellow to yellow-brown with wine-coloured cap margin and can be discoloured with wine-coloured splotches with age. The white flesh is 3–10 mm (0.1–0.4 in) thick under the cap and has a mild taste. The cream gills have an attachment to the stem ranging from adnate to adnexed. Fruit bodies have almost no odour. The hard white stem measures 4–9 cm (1.6–3.5 in) long by 2–3 cm (0.8–1.2 in) thick, and is roughly the same width throughout its length, although it can be a little thicker near the base. Its surface is dry and smooth.\nRussula mustelina produces a yellowish spore print. The roundish spores have dimensions of 7.5–10.5 by 6.5–9 μm, with a reticulate (web-like) and ridged surface marked by occasional warts.\nRussula basifurcata is a similar species with smaller fruit bodies associated with oak trees at lower altitudes. The gills are forked near the stem.",
+   "habitat": "Russula mustelina occurs in coniferous forests above 1,600 m (5,200 ft) in the Sierra Nevada and Cascade Range in western North America. It is a component of rare peat bog habitat in the eastern Carpathians in Romania, where it is associated with European spruce (Picea abies). It also grows in the Ivory Coast where it is picked and eaten."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-mustelina.webp",
+  "author": "Irene Andersson (irenea) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2005-08-08_Russula_mustelina_31414_mod.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q352153",
+  "gbifTaxonKey": 2551312,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russula mustelina",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241891736"
+  },
+  "englishWikipedia": {
+   "title": "Russula mustelina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1324451554"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

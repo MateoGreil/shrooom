@@ -1,0 +1,106 @@
+{
+ "id": "tricholoma-ustale",
+ "scientificName": "Tricholoma ustale",
+ "scientificNameAuthorship": "(Fr.) P.Kumm.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Tricholome brûlé",
+  "en": "Burnt Knight"
+ },
+ "aliases": [
+  "? ustale Fr.",
+  "Agaricus fulvellus Fr.",
+  "Agaricus ustalis Fr.",
+  "Gyrophila striata var. ustalis (Fr.) Quél.",
+  "Gyrophila ustalis (Fr.) Quél.",
+  "Tricholoma fulvellum Gillet",
+  "Tricholoma striatum var. ustale (Fr.) Costantin & L.M.Dufour",
+  "Tricholoma ustale (Fr.) Quel.",
+  "Tricholoma ustale var. rufoaurantiacum Bon"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 8072,
+   "byMonth": [
+    17,
+    4,
+    4,
+    6,
+    3,
+    16,
+    31,
+    466,
+    2747,
+    3857,
+    832,
+    89
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma ustale, le Tricholome brûlé, est une espèce de champignonsagaricomycètes de la famille des Tricholomataceae. Ce Tricholome brun toxique au goût et à l'odeur faibles pousse en association avec les feuillus sur l'écozone holarctique, principalement avec le Hêtre en Europe.",
+   "description": "Ce Tricholome produit un sporophore au chapeau visqueux brun ocre rousissant mesurant de 3 à 10 cm de diamètre. Ses lames échancrées sont blanches puis tachées de roux en vieillissant. Le pied blanc crème à roussâtre mesure de 6 à 12 cm de long pour 1 à 2 cm d'épais. Sa chair blanche présente un goût légèrement amère et une odeur faible.",
+   "habitat": "Le Tricholome brûlé pousse en association ectomycorhizienne principalement avec le Hêtre, plus rarement d'autres feuillus.\nIl s'agit d'une espèce présente sur l'ensemble de l'écozone holarctique, c'est-à-dire en Amérique du Nord, en Europe dont ses pays francophones et en Asie, des monts Oural au Japon. Elle est également référencée en Afrique du Sud et en Nouvelle-Zélande.",
+   "edibility": "Tricholoma ustale est une des trois espèces de champignons responsables d'empoisonnements au Japon, les deux autres étant Omphalotus japonicus et Entoloma rhodopolium. L’analyse chimique révèle le principe actif, l’acide ustalique dont une dose de 100 mg est létale pour une souris.",
+   "lookalikes": "Parmi les Tricholomes au chapeau visqueux et brun poussant les sous feuillus, T. ustale se différencie par la douceur du goût de la surface de son chapeau, sa faible odeur et son association avec le Hêtre. Tricholoma ustaloïdes est plus divers quant à ses espèces de feuillus associées et le dessus de son chapeau est très amère et dégage une odeur franche de concombre. Quant à Tricholoma quercetorum, il pousse sous les Chênes et produit une odeur farineuse tandis que la base de son pied est jaunissante. Enfin, Tricholoma populinum pousse sous les Peupliers et sent et goûte la farine."
+  },
+  "en": {
+   "intro": "Tricholoma ustale, commonly known as the burnt knight, is a species of mushroom in the large genus Tricholoma. It is found in Asia, Europe, and North America, though those from North America may represent one or more different species.",
+   "description": "The mushroom has a bell-shape to conical or convex cap that measures 3–10 cm (1.2–3.9 in) in diameter and is orange-red-brown. The cap margin is initially curled inward, but straightens in age as the edge become lobed wavy. The gills are somewhat crowded together and have an adnate to emarginate attachment to the stem. They are cream to pale yellow when young, aging to pale brown with brown spots. The cylindrical stem, which measures 3–9 cm (1.2–3.5 in) long by 1–2.5 cm (0.4–1.0 in) thick, is somewhat thicker at the base. The flesh is white but turns brown where it is bruised or otherwise injured. The roughly spherical to ellipsoid spores are typically 6.0–7.5 by 5.0–6.0 μm, and feature a hilum.\nTricholoma ezcarayense, described from Spain in 1992, is similar in appearance to T. ustale, and also grows in association with beech. It can be distinguished in the field by its less robust stature, the minute, flat scales on the cap, and the green tints present in the reddish-brown colour of the cap. It can be more reliably distinguished by microscopic characteristics, as the hyphae in its cap cuticle have abundant clamp connections, unlike T. ustale.",
+   "habitat": "Tricholoma ustale is an ectomycorrhizal species, and grows in association with beech. In England, it can be locally common in the southern counties.",
+   "edibility": "Tricholoma ustale is one of the three species most commonly implicated with mushroom poisoning in Japan (Other two are Omphalotus japonicus and Entoloma rhodopolium). Consumption of the mushroom causes severe vomiting and diarrhoea. Chemical analysis of Japanese populations has revealed the toxic principle ustalic acid. When force-fed to mice, ustalic acid causes them to sit still in a crouched position, hesitant to move, and induces tremors and abdominal contractions. A 10 milligram dose will kill a mouse. Ustalic acid, an inhibitor of the sodium-potassium pump (Na+/K+-ATPase) found in the plasma membrane of all animal cells, has been chemically synthesized. The toxicity of North American populations is unknown."
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-ustale.webp",
+  "author": "Karelj",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_ustale_1.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10432254",
+  "gbifTaxonKey": 5241845,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholoma ustale",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240456319"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma ustale",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1359168391"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

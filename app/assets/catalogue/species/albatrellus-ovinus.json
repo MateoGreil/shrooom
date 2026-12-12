@@ -1,0 +1,115 @@
+{
+ "id": "albatrellus-ovinus",
+ "scientificName": "Albatrellus ovinus",
+ "scientificNameAuthorship": "(Schaeff.) Kotl. & Pouzar",
+ "family": "Albatrellaceae",
+ "name": {
+  "fr": "Polypore des brebis",
+  "en": "Forest Lamb"
+ },
+ "aliases": [
+  "Albatrellus albidus Gray",
+  "Boletus albidus Pers.",
+  "Boletus carinthiacus Pers.",
+  "Boletus fragilis Pers.",
+  "Boletus ovinus Schaeff.",
+  "Caloporus ovinus (Schaeff.) Quél.",
+  "Polyporus carinthiacus (Pers.) Roques",
+  "Polyporus limonius Velen.",
+  "Polyporus luteolus (Beck) Velen.",
+  "Polyporus lutescens Velen.",
+  "Polyporus ovinus (Schaeff.) Fr.",
+  "Polyporus ovinus Schaeff.",
+  "Polyporus subsquamosus var. luteolus Beck",
+  "Scutiger ovinus (Schaeff.) Murrill"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 8118,
+   "byMonth": [
+    19,
+    2,
+    3,
+    1,
+    2,
+    21,
+    249,
+    2559,
+    4023,
+    1130,
+    101,
+    8
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Polypore des brebis (Albatrellus ovinus) est un champignonbasidiomycète de la famille des Albatrellaceae. L'intérieur de son chapeau est couvert de pores minuscules, ce qui a conduit à le classer parmi les polypores, mais contrairement à ce groupe, il ne pousse sur le bois mais au sol. C'est un champignon tout blanc, souvent confluent (comme un « troupeau de brebis »), qui a la particularité de se colorer en jaune lorsqu'on le touche. Il apparaît au pied des conifères, surtout des épinettes, principalement dans les forêts boréales. C'est un comestible assez apprécié, qui contient plusieurs composés bioactifs à potentiel médicinal encore à l'étude.",
+   "description": "Le chapeau, qui mesure entre 4 et 15 cm de diamètre, est réniforme à irrégulier. Il est convexe ou étalé, glabre ou un peu velouté, et complétement blanc lorsque le champignon est jeune. Avec l'âge, il devient écailleux, tan ou chamois à grisâtre pâle, et ses meurtrissures se teintent de jaune verdâtre à olivacé pâle. La marge est enroulée au début, puis étalée et mince, concolore au chapeau. Les tubes sont très décurrents, avec des pores ronds et blanchâtres, et ne se détachent pas de la chair. La sporée est blanche. Le stipe mesure entre 3 et 7 cm de long pour 1 à 3 cm d'épaisseur. Il est souvent latéral et irrégulier, lisse ou finement tomenteux. Il a une couleur crème, puis jaunâtre à brunâtre, et teintée d'orangé vers la base. La chair est épaisse et blanche, à odeur et saveur agréables. Le champignon prend une teinte jaune citrin au froissement, à la coupe et à la cuisson.\nLe Polypore des brebis peut être facilement confondu avec le Polypore confluent (Albatrellus confluens), qui se différencie par ses teintes orangé pâle et qui ne jaunit pas, et le Polypore rougissant (Albatrellus subrubescens), qui a une saveur douce-amère et devient orangé au froissement. Le premier est comestible, alors que le second est modérément toxique. Ces polypores se distinguent des bolets par leurs tubes qui ne se séparent pas facilement du chapeau.",
+   "habitat": "C'est une espèce mycorhizienne qui pousse sur le sol des forêts de conifères d'altitude ou des zones boréales. Elle est surtout associée au genre Picea (épicéa ou épinette) en Amérique du Nord, parfois avec Pinus en Europe. C'est un champignon à croissance grégaire et plusieurs spécimens sont souvent réunis par le pied ou le chapeau. Il fructifie d'août à octobre.",
+   "edibility": "Le Polypore des brebis est un champignon comestible, jugé excellent par certains auteurs. Lorsqu'il est jeune, il offre une texture assez tendre et un léger parfum d'amande, bien que la chair devienne un peu gluante à la cuisson. Avec l'âge, il devient coriace et un peu amer, et doit être blanchi pour être consommé. Aucun cas d'empoisonnement le mettant en cause n'a été reporté.\nL'espèce contient des phénols, notamment la grifoline et le scutigeral, qui ont montré in vitro une affinité pour les récepteurs dopaminergiques du système nerveux central, un effet inhibiteur sur diverses lignées cellulaires cancereuses, ainsi qu'une activité anti-inflammatoire, antioxydante et antibactérienne. Les effets, bénéfiques ou non, de ces composés chez les individus consommant le champignon n'ont cependant pas été évalués."
+  },
+  "en": {
+   "intro": "Albatrellus ovinus is a terrestrial fungus found in Europe and North America. Although commonly known as sheep polypore, this fungus is not phylogenetically related to Polyporales (shelf fungi).\nIt similar to A. subrubescens, from which it may be distinguished microscopically.",
+   "description": "The cap is 4–20 centimetres (1+1⁄2–8 in) wide, convex then flat or depressed, and white then tan or pinkish. The surface is dry and smooth but cracks with age. The whitish stalk is 2.5–10 cm (1–4 in) tall and 1–4 cm (3⁄8–1+5⁄8 in) wide, perhaps branching, with an equal or larger base. The spore print is white.",
+   "habitat": "It is found in northern Europe and in North America. In the latter, it is found from the Pacific Northwest to Northern California, in addition to the Mountain states, the Great Lakes area, the Appalachians, and the Northeast.",
+   "lookalikes": "The inedible, closely related and comparatively rare Albatrellus subrubescens has subtle color differences from A. ovinus, and the only spores of the former are amyloid.\nAlso similar are Albatrellus flettii, Jahnoporus hirtus, Scutiger ellisii, and S. pes-caprae."
+  }
+ },
+ "photo": {
+  "file": "photos/albatrellus-ovinus.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Schaf-Porling_Albatrellus_ovinus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q331465",
+  "gbifTaxonKey": 2551823,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Albatrellus ovinus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=217541646"
+  },
+  "englishWikipedia": {
+   "title": "Albatrellus ovinus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1300999320"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

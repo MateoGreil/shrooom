@@ -1,0 +1,119 @@
+{
+ "id": "hygrophorus-russula",
+ "scientificName": "Hygrophorus russula",
+ "scientificNameAuthorship": "(Schaeff. ex Fr.) Kauffman",
+ "family": "Hygrophoraceae",
+ "name": {
+  "fr": "Hygrophore russule",
+  "en": "Pinkmottle Woodwax"
+ },
+ "aliases": [
+  "Agaricus russula Schaeff. ex Fr.",
+  "Agaricus russula var. roseus Pers.",
+  "Gymnopus russulus (Schaeff. ex Fr.) Gray",
+  "Hygrophorus russula f. decurrens Maire",
+  "Limacium russula (Schaeff. ex Fr.) Ricken",
+  "Tricholoma russula (Schaeff. ex Fr.) Gillet"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 874,
+   "byMonth": [
+    36,
+    2,
+    2,
+    51,
+    2,
+    12,
+    6,
+    32,
+    92,
+    236,
+    285,
+    118
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "L'hygrophore russule (Hygrophorus russula) est un champignonbasidiomycète de la famille des Hygrophoraceae.\nIl a les lames cireuses typiques des hygrophores mais présente un teinte rose vineuse qui lui rappelle certaines russules. C'est une espèce qui apparait plutôt en fin d'automne sous les feuillus, ce qui permet de le distinguer d'autres espèces proches qui poussent plutôt sous les conifères. Il est comestible même si sa chair peut être amère, et fait notamment partie des traditions gastronomiques catalanes et ligures.",
+   "description": "Le chapeau, qui peut mesurer jusqu'à 20 cm, est hémisphérique puis convexe, parfois omboné au centre. Il est charnu et visqueux au début, sec ensuite. Les lames sont adnées à échancrées et plutôt serrées. Le stipe est plutôt trapu, parcouru de fibrilles longitudinales pourpres et granuleux au sommet. Tout le champignon est d'abord blanc ou blanc rosâtre, puis rapidement moucheté de rose vineux. La chair est épaisse et très dure, blanchâtre ou teintée de rosâtre. L'odeur est agréable et fruitée et la saveur douce ou parfois un peu amère.\nIl existe d'autres hygrophores à tons vineux, mais ils poussent sous les conifères et en altitude : Hygrophorus purpurascens, qui a une cortine, Hygrophorus capreolarius, à l'aspect sale, et Hygrophorus erubescens, beaucoup moins charnu. Ce dernier se rencontre parfois sous les feuillus, mais sa chair est nettement amère et jaunit au toucher. Il existe aussi certaines russules à la coloration vineuse, qui se distinguent facilement par leur pied cassant comme de la craie.",
+   "habitat": "Ce champignon pousse en groupes sur les sols calcaires, au pied des feuillus comme le chêne et le hêtre. Il apparait en fin d'été et en automne, jusqu'en décembre. Il est surtout abondant dans les régions méridionales de l'Europe.",
+   "edibility": "L'hygrophore russule est comestible, dont l'intérêt gustatif varie en fonction des auteurs de médiocre à bon, voire très bon. Il est surtout apprécié dans le Midi de la France, en Italie du Nord et en Catalogne. Certains sujets peuvent être amers, et il est conseillé de le récolter après un épisode de temps froid, pour éviter qu'il ne soit infesté de larves."
+  },
+  "en": {
+   "intro": "Hygrophorus russula, commonly known as the pinkmottle woodwax, false russula, or russula-like waxy cap, is a species of fungus native to the Northern Hemisphere.",
+   "description": "The cap is hemispherical before flattening out with age, though the cap margin remains inrolled. Reaching 5–12 cm (2–4+3⁄4 in) in diameter, it has a base colour of white or pink with streaks of pink, wine-red or purple. The cap surface is sticky when young. The firm flesh is pink or white and has a mild scent and flavour. The crowded gills are decurrent. White when young, they become discoloured with pink and wine-red stains. The stipe is 2–10 cm (3⁄4–4 in) high and 1.5–3.5 cm (1⁄2–1+1⁄2 in) wide. The spore print is white, the smooth oval spores measuring 6–8 by 3–5 μm under the microscope.",
+   "habitat": "It is native to Europe, Russia, North America, Japan and Korea. In eastern North America, it appears under oak from August to October, later on the West Coast. It is more common in the east of the continent than the west. The fruit bodies, or mushrooms, can be abundant some years, especially after rainfall, sometimes appearing in arcs or fairy rings.",
+   "lookalikes": "It can be distinguished from russulas by its non-brittle stipe. The edible but poor Hygrophorus purpurascens is similar but has a veil and grows under conifers."
+  }
+ },
+ "photo": {
+  "file": "photos/hygrophorus-russula.webp",
+  "author": "Matt Sherman (Shermanii) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2011-10-09_Hygrophorus_russula_(Schaeff.)_Kauffman_175022.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2714680",
+  "gbifTaxonKey": 2538807,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hygrophorus russula",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241251331"
+  },
+  "englishWikipedia": {
+   "title": "Hygrophorus russula",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389814208"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "russula-olivacea",
+ "scientificName": "Russula olivacea",
+ "scientificNameAuthorship": "(Schaeff.) Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule olivacée",
+  "en": "Olive Brittlegill"
+ },
+ "aliases": [
+  "Agaricus alutaceus Pers.",
+  "Agaricus alutaceus subsp. olivaceus (Schaeff.) Krombh., 1843",
+  "Agaricus alutaceus var. olivaceus (Schaeff.) Krombh.",
+  "Agaricus olivaceus Schaeff.",
+  "Russula alutacea subsp. olivacea (Schaeff.) J.Lange, 1926",
+  "Russula alutacea var. olivacea (Schaeff.) J.E.Lange",
+  "Russula alutacea var. roseola J.E.Lange",
+  "Russula maxima Velen.",
+  "Russula olivacea var. chlora Derbsch & Schmitt",
+  "Russula olivacea var. rhytipes (Secrétan ex Gillet) Quél.",
+  "Russula rhytipes (Secrétan)",
+  "Russula rhytipus Fr., 1838",
+  "Russula xerampelina subsp. alutacea (Pers.) Quél., 1888",
+  "Russula xerampelina var. alutacea Quél.",
+  "Russulina alutacea (Quél.) J.Schröt.",
+  "Russulina alutacea var. alutacea",
+  "Russulina olivacea (Schaeff.) F.Kauffman"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5987,
+   "byMonth": [
+    27,
+    3,
+    2,
+    77,
+    12,
+    166,
+    906,
+    1852,
+    1882,
+    950,
+    94,
+    16
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Russule olivacée, Russula olivacea est une espèce de champignonsbasidiomycètes de la famille des Russulacées."
+  },
+  "en": {
+   "intro": "Russula olivacea is an edible and non-poisonous Russula mushroom found mostly in groups from June in deciduous and coniferous forests, mainly under spruce and beech; not rare.",
+   "description": "The cap is convex when young, soon flat, yellowish-olive when young which develops into rusty brown; it ranges from 10–30 cm (3.9–11.8 in) in diameter. The gills are cream, deep ochre when old and rather crowded and brittle. The spores are yellow. The stem is strong and evenly thick, often pale pink; it ranges from 7–18 cm (2.8–7.1 in) long and 2–6 cm (0.8–2.4 in) wide. The flesh is firm, white, with a pleasant or innocuous scent, and has a mild or nutty taste. Some say it is edible and other say it is toxic, perhaps causing gastrointestinal upset.",
+   "lookalikes": "Russula viscida is in size and habitat very similar; the surface of its cap is bright purple to blood red and shiny. The base turns leather yellow when old. Its flesh is quite pungent."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-olivacea.webp",
+  "author": "Ryane Snow (snowman) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2009-12-03_Russula_olivacea_(Schaeff.)_Fr_67723.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q241024",
+  "gbifTaxonKey": 9561742,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russule olivacée",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=231137732"
+  },
+  "englishWikipedia": {
+   "title": "Russula olivacea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1301198442"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

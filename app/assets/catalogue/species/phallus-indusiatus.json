@@ -1,0 +1,134 @@
+{
+ "id": "phallus-indusiatus",
+ "scientificName": "Phallus indusiatus",
+ "scientificNameAuthorship": "Vent.",
+ "family": "Phallaceae",
+ "name": {
+  "fr": "Satyre à jupette",
+  "en": "Veiled Lady"
+ },
+ "aliases": [
+  "Dictyophora callichroa Möller",
+  "Dictyophora duplicata (Bosc) E.Fisch.",
+  "Dictyophora indusiata (Vent.) Desv.",
+  "Dictyophora indusiata (Vent.) Fisch.",
+  "Dictyophora indusiata f. aurantiaca Kobayasi",
+  "Dictyophora indusiata f. callichroa (Möller) Kobayasi",
+  "Dictyophora indusiata f. rosea (Ces.) Kobayasi",
+  "Dictyophora phalloidea var. callichroa (Möller) Lloyd",
+  "Dictyophora phalloidea var. rochesterensis (Lloyd) Sacc. & Trotter",
+  "Dictyophora phalloidea var. rosea (Ces.) Lloyd",
+  "Dictyophora rosea (Ces.) E.Fisch.",
+  "Hymenophallus duplicatus (Bosc) Nees",
+  "Hymenophallus indusiatus (Vent.) Nees",
+  "Hymenophallus indusiatus subsp. duplicatus Schwein.",
+  "Hymenophallus roseus Ces.",
+  "Kirchbaumia duplicata (Bosc) Schulzer",
+  "Phallus callichrous (Möller) Lloyd",
+  "Phallus diplopora Mont.",
+  "Phallus duplicatus Bosc",
+  "Phallus indusiatus f. citrinus K.Das, S.K.Singh & Calonge",
+  "Phallus indusiatus var. rochesterensis (Lloyd) Lloyd",
+  "Phallus rochesterensis Lloyd"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 2499,
+   "byMonth": [
+    132,
+    111,
+    190,
+    141,
+    165,
+    141,
+    194,
+    202,
+    367,
+    530,
+    204,
+    122
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Satyre voilé, Dame voilée ou Tisseur de soie est une espèce de champignonsbasidiomycètes de la famille des Phallacées. Elle a été décrite pour la première fois par le mycologue français Ventenat en 1799 sous le binômePhallus indusiatus.",
+   "description": "L'œuf est plus ou moins sphérique, mesurant de 3 à 4 (6) cm de diamètre, blanc ou se teintant rarement de brun rougeâtre ou de mauve au frottement. Il est muni d'un cordon mycélien et d'une touffe de rhizoïdes à la base. L'éclosion commence généralement dans les premières heures de la journée par la rupture du péridium sous la poussée du sporophore en expansion rapide (2-4 heures selon la température ambiante en zone subtropicale).\nLe chapeau est conique, mesurant de 1,5 à 4 cm de haut. Il est nettement distinct du stipe, fortement réticulé en relief et forme des cratères qui retiendront la gléba, rappelant à la fois les alvéoles des morilles et les mailles de son indusie qui en sera bientôt le prolongement. Son sommet est percé d'un méat circulaire, parfois saillant. Le tricotage de l'indusie émerge du bord du chapeau, sous la gléba, pour descendre en cloche grillagée de dentelle blanche, jusqu'au contact du sol. Sa vitesse de croissance est de 2-4 mm/min et s'effectue en deux heures environ, en fonction du taux d'humidité et de la température.\nLa gléba est colorée d'un brun verdâtre à vert glauque, olive foncé. Elle est très visqueuse, épousant étroitement le relief du chapeau réticulé-alvéolé et dégage une odeur nauséabonde et incommodante.\nLe stipe est cylindrique, mesurant de 15 à 20 cm de long (exceptionnellement 25 cm) par 1,5 à 3 cm de diamètre. Il est blanc, poreux et tubulaire, de consistance spongieuse, fait de 2 ou 3 couches de cellules aérées, et est aussi léger que du polystyrène. Sa vitesse de croissance est de 1 à 2 mm par minute selon la température et l'humidité ambiante.\nLes spores mesurent de 2 à 3 µm de long pour 1 à 1,5 µm de large. Elles sont ovales à elliptiques, étroites, lisses et hyalines.",
+   "habitat": "P. indusiatus est une espèce thermophile et subtropicale à tropicale. Peu commune à rare, elle fructifie isolée ou en troupe, sous les bambous, ou parfois rudérale. Elle se rencontre en Afrique, en Asie, en Amérique du Sud, en Australie, en juin et en automne au Japon. Elle a été également signalée en Guyane française, en Guadeloupe, et en Martinique. ainsi qu’en Polynésie Française sur les îles de Raiatea en 2010 (mont Temehani) et de Tahiti en 2023.\nElle est signalée a la Réunion, aussi à certains endroits .",
+   "edibility": "Cette espèce est consommée en Chine. Cependant, sa comestibilité est discutable."
+  },
+  "en": {
+   "intro": "Phallus indusiatus, commonly called the basket stinkhorn,bamboo mushrooms, bamboo pith, long net stinkhorn, crinoline stinkhorn, bridal veil, or veiled lady, is a species of fungus in the family Phallaceae, known as stinkhorns. First described scientifically in 1798 by French botanist Étienne Pierre Ventenat, the species has often been referred to a separate genus Dictyophora along with other Phallus species featuring an indusium.\nThe fruit body is characterised by a conical to bell-shaped cap on a stalk and a delicate lacy \"skirt\", or indusium, that hangs from beneath the cap and reaches nearly to the ground. The mature fruit bodies are up to 25 centimetres (10 inches) tall with a conical to bell-shaped cap that is 1.5–4 cm (1⁄2–1+1⁄2 in) wide. The cap is covered with a greenish-brown spore-containing slime, which attracts flies and other insects that eat the spores and disperse them. P. indusiatus can be distinguished from similar species by differences in distribution, size, colour, and indusium length.\nThe species has a cosmopolitan distribution in tropical areas and is found in southern Asia, Africa, the Americas, and Australia. It grows in woodlands and gardens in rich soil and well-rotted woody material. An edible mushroom featured as an ingredient in Chinese haute cuisine, it is used in stir-fries and chicken soups. The mushroom, grown commercially and commonly sold in Asian markets, is rich in protein, carbohydrates, and dietary fiber. The mushroom also contains various bioactive compounds, and has antioxidant and antimicrobial properties. It has a recorded history of use in Chinese medicine extending back to the 7th century CE and features in Nigerian folklore.",
+   "description": "Immature fruit bodies of P. indusiatus are initially enclosed in an egg-shaped to roughly spherical subterranean structure encased in a peridium. The \"egg\" ranges from whitish to buff to reddish-brown, measures up to 6 centimetres (2+1⁄4 inches) in diameter, and usually has a thick mycelial cord attached at the bottom. As the mushroom matures, the pressure caused by the enlargement of the internal structures cause the peridium to tear and the fruit body rapidly emerges from the \"egg\". The mature mushroom is up to 25 cm (10 in) tall and girded with a net-like structure called the indusium (or less technically a \"skirt\") that hangs down from the conical to bell-shaped cap. The netlike openings of the indusium may be polygonal or round in shape. Well-developed specimens have an indusium that reaches to the volva and flares out somewhat before collapsing on the stalk.\nThe cap is 1.5–4 cm (1⁄2–1+1⁄2 in) wide and its reticulated (pitted and ridged) surface is covered with a layer of greenish-brown and foul-smelling slime, the gleba, which initially partially obscures the reticulations. The top of the cap has a small hole. The stalk is 7–25 cm (3–10 in) long, and 1.5–3 cm (1⁄2–1+1⁄4 in) thick. The hollow stalk is white, roughly equal in width throughout its length, sometimes curved, and spongy. The ruptured peridium remains as a loose volva at the base of the stalk. Fruit bodies develop during the night, The growth is very rapid. It can rise to a height of 12.5 cm (4.9 in) in a single hour between 7 and 8 am solar time and to a height of 21 cm (8.3 in) by 9 am and require 10–15 hours to fully develop after emerging from the peridium. They are short-lived, typically lasting no more than a few days. At that point the slime has usually been removed by insects, leaving the pale off-white, bare cap surface exposed. The spores are thin-walled, smooth, elliptical or slightly curved, hyaline (translucent), and measure 2–3 by 1–1.5 μm.",
+   "habitat": "The range of Phallus indusiatus is tropical, including Africa (Congo, Nigeria, Uganda, and Zaire), South America (Brazil Guyana, and Venezuela), Central America (Costa Rica), and Tobago. In North America, its range is restricted to Mexico. Asian localities include Indonesia, Nepal, Malaysia, India, Southern China, Japan, and Taiwan. It has also been collected in Australia.",
+   "lookalikes": "Phallus multicolor is similar in overall appearance, but it has a more brightly coloured cap, stem and indusium, and it is usually smaller. It is found in Australia, Guam, Sumatra, Java, Borneo, Papua New Guinea, Zaire, and Tobago as well as Hawaii. The cap of the Indo-Pacific species P. merulinus appears smooth when covered with gleba, and is pale and wrinkled once the gleba has worn off. In contrast, the cap surface of P. indusiatus tends to have conspicuous reticulations that remain clearly visible under the gleba. Also, the indusium of P. merulinus is more delicate and shorter than that of P. indusiatus, and is thus less likely to collapse under its own weight. Common in eastern North America and Japan, and widely recorded in Europe, the species P. duplicatus has a smaller indusium that hangs 3–6 cm (1+1⁄4–2+1⁄4 in) from the bottom of the cap, and sometimes collapses against the stalk.\nFound in Asia, Australia, Hawaii, southern Mexico, and Central and South America,P. cinnabarinus grows to 13 cm (5 in) tall, and has a more offensive odour than P. indusiatus. It attracts flies from the genus Lucilia (family Calliphoridae), rather than the house flies of the genus Musca that visit P. indusiatus.P. echinovolvatus, described from China in 1988, is closely related to P. indusiatus, but can be distinguished by its volva that has a spiky (echinulate) surface, and its higher preferred growth temperature of 30 to 35 °C (86 to 95 °F).P. luteus, originally considered a form of P. indusiatus, has a yellowish reticulate cap, a yellow indusium, and a pale pink to reddish-purple peridium and rhizomorphs. It is found in Asia and Mexico."
+  }
+ },
+ "photo": {
+  "file": "photos/phallus-indusiatus.webp",
+  "author": "Vinayaraj",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Phallus_indusiatus_02.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2701671",
+  "gbifTaxonKey": 2524108,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Phallus indusiatus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=234336029"
+  },
+  "englishWikipedia": {
+   "title": "Phallus indusiatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390087658"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "suillus-americanus",
+ "scientificName": "Suillus americanus",
+ "scientificNameAuthorship": "(Peck) Snell",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet d'Amérique",
+  "en": "American Slippery Jack"
+ },
+ "aliases": [
+  "Bolet de l'arolle",
+  "Boletus americanus Peck",
+  "Boletus sibiricus (Singer) A.H.Sm.",
+  "Ixocomus americanus (Peck) E.-J.Gilbert",
+  "Ixocomus sibiricus Singer",
+  "Suillus americanus f. helveticus (Singer) Klofac",
+  "Suillus americanus f. himalayensis (B.Verma & M.S.Reddy) Klofac",
+  "Suillus americanus f. pseudosibiricus Klofac",
+  "Suillus americanus f. sibiricus (Singer) Klofac",
+  "Suillus himalayensis B.Verma & M.S.Reddy",
+  "Suillus sibiricus (Singer) Singer",
+  "Suillus sibiricus subsp. helveticus Singer"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   1,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 256,
+   "byMonth": [
+    15,
+    0,
+    0,
+    4,
+    0,
+    1,
+    13,
+    106,
+    74,
+    37,
+    6,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Bolet d'Amérique, Suillus americanus, est une espèce de champignonsbasidiomycètes de la famille de Suillaceae."
+  },
+  "en": {
+   "intro": "Suillus americanus is a species of mushroom-forming fungus in the family Suillaceae. Commonly known as the chicken fat mushroom and the American suillus, it produces bright yellow, often slimy caps marked with red to reddish-brown scales, a pore surface of large yellow angular pores that can stain brownish when bruised, and a slender yellow stipe dotted with darker glandular spots. The species was first described in the late 19th century by the American mycologist Charles Horton Peck and later transferred to Suillus. It closely resembles S. sibiricus, and DNA-based studies have led some authors to treat the two names as referring to a single, wide-ranging species complex, with several regional variants recognized at infraspecific rank.\nSuillus americanus is an ectomycorrhizal fungus that forms symbiotic associations with pines, best known in North America from eastern white pine (Pinus strobus). Fruiting bodies appear on the ground, singly or in clusters, most often from late summer into autumn, and records based on collections and DNA sequencing indicate a broader Northern Hemisphere distribution than was once assumed, including parts of East Asia and the Balkan Peninsula. Greenhouse experiments suggest strong host filtering during spore germination, and competition studies indicate it can colonize pine seedlings readily and dominate some other pine-associated Suillus species. The mushroom is edible but often considered mediocre because of its slimy texture, and some people develop contact dermatitis after handling it; laboratory work has also identified a beta glucan with anti-inflammatory activity. Although assessed as Least Concern globally, it has been treated as threatened or legally protected in parts of southeastern Europe where it occurs with scattered high-elevation five-needle pine forests.",
+   "description": "The cap is typically between 3–10 cm (1+1⁄4–4 in) in diameter, broadly convex with a small umbo to flat with age. The margin is curved inwards in young specimens, and may have remnants of a yellowish, cottony veil hanging from it. The cap surface is colored bright yellow with red or brownish streaks and hairy patches. When the fruit body is young and moist, the surface is slimy; as the cap matures and dries out, it becomes sticky or tacky.\nThe tubes which comprise the pore layer on the underside of the cap are 0.4 to 0.6 cm (1⁄8 to 1⁄4 in) deep, and have an adnate (attached broadly to the stipe) to decurrent (running down the length of the stipe) attachment to the stipe. They are yellow, and stain reddish-brown when bruised. The yellow pores are large (1–2 mm diameter) and angular, and tend to become darker as they age. The pores are slightly wider than long, so that there are about 9–10 pores per cm measured radially, but 12 to 13 per cm when measured tangentially, about halfway to the edge. As is the case with all boletes, spores form on the inner surfaces of the tubes and sift through their openings to be borne away on the air currents outside.\nThe stipe is 3–9 cm (1+1⁄8–3+1⁄2 in) by 0.4–1 cm (1⁄8–3⁄8 in), roughly equal in width throughout, often crooked, and becomes hollow with age. The color of the stipe surface is lemon yellow, and it is covered with glandular dots that bruise if handled. The partial veil is not attached to the stipe, and usually does not leave a ring on the stipe. A whitish mycelium present at the base of the stipe helps anchor the fruit body in the substrate. The flesh is mustard yellow, and stains pinkish-brown when cut or bruised.\nIn deposit, the spores are cinnamon-colored. Viewed with a microscope, they are pale yellow, smooth, and roughly elliptical in shape, and measure 8–9.5 by 3.5–5 μm. The basidia, the spore-bearing cells, are club-shaped and 4-spored, with dimensions of 21–25 by 5.5 to 6 μm. The pleurocystidia (cystidia found on the sides of a gill) range in shape from cylindrical to club-shaped and are arranged in bundles. Both the bases of the bundles and the surface of the cystidia may be covered with brown pigment particles. Cheilocystidia are cystidia located in the gill faces. In S. americanus, they are mostly club-shaped, often with an expanded apex, and like the pleurocystidia, are arranged in bundles, with brown pigment particles at the base of the bundles. Bundles of cystidia near the tube openings may sometimes be visible with a hand lens. Like all Suillus species, the cystidia of S. americanus will turn orange-brown in the presence of a solution of 3% potassium hydroxide. The slimy layer on the cap surface results from an interwoven layer of gelatinous hyphae that are typically 3–5 μm thick.",
+   "habitat": "Suillus americanus fruits on the ground, singly or in clusters, throughout northeastern North America north into Canada, typically in late summer and autumn. Its North American distribution extends south to Guerrero, Mexico. It has also been reported from Guangdong, China, an occurrence once treated as disjunct, although broader sampling of ITS DNA sequences has since suggested a much wider Northern Hemisphere distribution than older records alone implied. Fruit bodies may appear in relatively dry weather when other mushrooms are scarce.\nIn South Korea, voucher specimens collected between 1988 and 2013 and held in several national collections were confirmed as S. americanus using ITS sequences. Specimens previously reported or filed under other names (including S. sibiricus, S. tomentosus, and S. subluteus) were re-identified, leading the authors to conclude that Korean records of those taxa could not be verified from the available material. In a global compilation of ITS sequences, S. americanus was represented from both North America and a broad Eurasian range extending from Eastern Europe through Pakistan and India to Russia and Japan, and was interpreted as the most naturally widespread species in the genus.\nIn southeastern Europe, the species has been recorded from high-altitude forests of Macedonian pine (Pinus peuce) in Montenegro. In a DNA metabarcoding survey of fungi inhabiting P. peuce rootlets and rhizosphere soil, S. americanus (treated in that study as conspecific with S. sibiricus) was repeatedly detected and was among the more frequently recovered ectomycorrhizal taxa in rootlet samples; the same study also reported the species as listed as protected in several Balkan countries, including North Macedonia, Bulgaria, and Montenegro. Additional Balkan field records from Montenegro (including Prokletije National Park) have mainly come from montane to subalpine conifer forests with P. peuce at about 1,400–1,900 m elevation, with fruiting reported from early summer into late autumn. In Bulgaria, a three-year survey of macrofungi in P. peuce forests and plantations combined morphology with nrITS barcoding and included sequenced Bulgarian collections deposited in GenBank.\nSuillus americanus is a mycorrhizal species: it forms an ectomycorrhizal sheath around pine roots and a Hartig net between the outer root cells, exchanging soil-derived nutrients for carbohydrates produced by the host. It is best known in North America from association with eastern white pine (Pinus strobus). South Korean collections were likewise linked with P. strobus, with fruiting reported from late summer into autumn.",
+   "edibility": "This species is nonpoisonous and sometimes regarded as edible, but opinions about its palatability are mixed. It has no odor and its taste has been reported as mild. One field guide suggests it has a \"distinctive lemony tang\", and another says, \"The yellow cap may remind you of chicken fat; it has a wonderfully savory mushroom flavor\". The slimy texture of the mushroom has been compared to okra. One cookbook author suggests that the mushroom is ideal for spreads, for use on bread or as a dip; baking the fruit bodies in an oven will dry them for future use, and concentrate the flavor. The slimy caps and the pore layer are typically removed before consumption. Another field guide mentions that the \"thin flesh hardly make this species worthwhile.\"\nSome susceptible individuals have experienced an allergic reaction after touching S. americanus. The symptoms of allergic contact dermatitis generally develop one to two days after initial contact, persist for roughly a week, then disappear without treatment. Cooking the fruit bodies inactivates the responsible allergens.",
+   "lookalikes": "Suillus americanus is very similar in appearance to Suillus sibiricus (distributed in western North America and western and central Asia) but the latter species associates with Pinus monticola and Pinus flexilis rather than Pinus strobus. One field guide suggests that S. sibiricus has a thicker stipe than S. americanus, brown spots on the cap, and is a darker, more dingy yellow.Molecular phylogenetics analysis has shown, however, that specimens of S. sibricus collected from China and western North America, as well as S. americanus from eastern North America, are most likely \"a single circumboreal taxon\". A regional example of this confusion comes from South Korea: when Korean collections labelled as S. sibiricus were sequenced, all available material grouped with S. americanus instead. The authors noted that separating the two on appearance alone can be difficult, and recommended combining macroscopic characters with ITS sequence data when a confident identification is needed. Later treatments have questioned how reliable these host-based distinctions are, noting that S. americanus and S. sibiricus differ only weakly in morphology and that host association has often been overemphasized in Suillus identification.\nAnother lookalike species is Suillus subaureus, which can be distinguished microscopically by slightly smaller, hyaline (translucent) spores (typically 7.5–8.5 by 3 μm), and an association with Populus tremuloides (quaking aspen)."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-americanus.webp",
+  "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_61328.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10683512",
+  "gbifTaxonKey": 5239915,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus americanus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208161577"
+  },
+  "englishWikipedia": {
+   "title": "Suillus americanus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388123341"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

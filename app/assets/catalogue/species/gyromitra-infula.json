@@ -1,0 +1,119 @@
+{
+ "id": "gyromitra-infula",
+ "scientificName": "Gyromitra infula",
+ "scientificNameAuthorship": "(Schaeff.) Quél.",
+ "family": "Discinaceae",
+ "name": {
+  "fr": "Gyromitre en turban",
+  "en": "Pouched False Morel"
+ },
+ "aliases": [
+  "Paragyromitra infula",
+  "Gyromitra apiculatispora (Raitv.) Eckblad",
+  "Gyromitra infula f. gyrosa Benedix",
+  "Gyromitra infula var. apiculatispora Raitv.",
+  "Helvella friesiana Cooke",
+  "Helvella infula Schaeff.",
+  "Helvella infula f. friesiana (Cooke) Bres.",
+  "Helvella infula var. similis P.Karst.",
+  "Helvella infula var. terrestris Alb. & Schwein.",
+  "Helvella infula var. truncigena Alb. & Schwein.",
+  "Helvella rhodopus Krombh.",
+  "Physomitra infula (Schaeff.) Boud.",
+  "Physomitra infula var. friesiana (Cooke) Boud.",
+  "Physomitra infula var. rhodopoda P.Karst.",
+  "Physomitra infula var. rhodopus (Krombh.) Boud."
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4607,
+   "byMonth": [
+    15,
+    3,
+    6,
+    48,
+    19,
+    7,
+    13,
+    155,
+    1559,
+    2134,
+    600,
+    48
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Paragyromitra infula, jusqu'à peu Gyromitra infula, le gyromitre en turban, est un champignon de la division des ascomycètes (Ascomycota) du genre Paragyromitra. Caractérisé par son chapeau en forme de selle ou de mitre, c'est un des seuls gyromitres automnaux.",
+   "description": "Le chapeau présente deux ou trois lobes formant une selle, une mitre ou un turban. Il est décrit comme étant irrégulièrement plissé et de couleur brune à rouille.\nLe pied du sporophore est creux et de couleur blanchâtre au niveau du chapeau. Ailleurs il peut être rosée, grisâtre et arborer une teinte ocre à la base. Il mesure entre 2 et 6 cm de haut.\nLa chair est de texture caséeuse, mince, cassante et de couleur blanchâtre.",
+   "habitat": "Cette espèce se développe principalement dans les forêts de résineux ou de hêtres, sur des tapis d'aiguilles ou des débris ligneux, se développant dans les zones humides, de juillet à octobre. On le retrouve en montagne dans plusieurs pays d'Europe comme la France et la Suisse. Dans les pays scandinaves, elle se trouve dans les plaines et jusqu'à 200 m d'altitude.\nCette espèce a également pu être observée sur l'ensemble des continent à l'exception de l'Afrique. Elle est cependant majoritairement présente dans l'hémisphère Nord.",
+   "edibility": "Le Gyromitre en turban est dans tous les cas toxique cru ou mal cuit, il était auparavant suspecté contenir de la gyromitrine, appartenant au même genre que le classé mortel G. esculenta, et était en conséquence classé toxique. Cependant, les dernières études moléculaires (2023) ont dénoté l'absence de gyromitrine dans G. infula et dans d'autres espèces de Gyromitres, la présence de gyromitrine n'étant pas en fait commune à tout le genreGyromitra mais plutôt à certaines espèces spécifiques du genre. Bien qu'il ne contienne pas de gyromitrine, G. infula devrait cependant continuer d'être considéré toxique, ou du moins suspect ou non recommandé, de par l'existence d'un incident lié à sa consommation et de par son manque général de consommation traditionnelle ne permettant pas d'avoir une vue assez ample sur son degré de sécurité alimentaire.",
+   "lookalikes": "En automne, G. infula est assez caractéristique, il est d'ailleurs un des seuls Gyromitres poussant en automne, la majorité venant au printemps. Il peut cependant être confondu avec des Helvelles ou avec son sosie plus rare le Gyromitre ambigu (Paragyromitra ambigua) qui est un peu plus petit et au pied ayant tendance à être un peu pourpré."
+  },
+  "en": {
+   "intro": "Paragyromitra infula, commonly known as the hooded false morel or the elfin saddle, is a species of fungus in the family Discinaceae. The dark reddish-brown caps of the fruit bodies develop a characteristic saddle-shape in maturity, and the ends of both saddle lobes are drawn out to sharp tips that project above the level of the fruit body. The stipe is white or flushed pale brown, smooth on the outside, but hollow with some chambers inside.\nP. infula is found in the Northern Hemisphere, usually in the late summer and autumn, growing on rotting wood or on hard packed ground. The species has been considered poisonous, believed to contain the toxic compound gyromitrin, but a 2023 study has thrown this into doubt.",
+   "description": "The cap of the fruit body (technically an apothecium) is about 2.5–9 cm (1–3+1⁄2 in) wide and tall, reddish to orangish brown, and saddle-shaped with 2–4 lobes. It is chambered or hollow within and frequently develops blackish-brown spots on the surface. During the mushroom's development, the cap's periphery grows into the stipe below to form a hollow, roughly bell-shaped structure with the fertile spore-bearing surface (the hymenium) on the outside; as the surface growth of the hymenium continues to expand even after joining to the stipe, the hymenium can no longer follow and it arches up into folds and pads.\nThe mostly hollow stipe is between 2–8 cm (3⁄4–3+1⁄8 in) high and 1–2.5 cm (3⁄8–1 in) thick, varying in color from reddish brown to whitish or even bluish, but is typically lighter than the cap. The stipe is minutely tomentose – covered with a layer of very fine hairs. The context (flesh) is 1–2 millimetres thick, brittle, and whitish to brownish. It lacks a notable odor or taste.\nAscospores are ellipsoidal in shape, hyaline, smooth, thin-walled, with dimensions of 17–22 by 7–9 μm. They are also biguttulate, containing two large oil droplets at either end. The spore-producing cells, the asci, are roughly cylindrical, eight-spored, operculate (opening by an apical lid to discharge the spores) and have dimensions of 200–350 by 12–17 |μm. The diameter of the club-shaped paraphyses is 7–10 μm at the apex.",
+   "habitat": "P. infula is widely distributed throughout boreal, montane and coastal forests in North America. The North American range extends north to Canada and south to Mexico. It has also been reported from South America, Europe, and Asia.\nThe fungus can be found growing singly to scattered in or near coniferous woodland in autumn, often on rotten wood. It is also commonly found on packed ground, such as beside country roads, or in campgrounds. Associated conifers include Picea glauca, P. mariana, P. sitchensis, Pinus contorta, P. banksiana, P. monticola, Abies balsamea, A. grandis, Pseudotsuga menziesii, Tsuga heterophylla, Larix occidentalis, Thuja plicata, as well as the deciduous tree species Populus balsamifera, P. tremuloides, Acer macrophyllum, Alnus species, and Betula papyrifera.",
+   "edibility": "This fungus has been widely regarded as poisonous, as it was long believed to contain the toxic compound gyromitrin, present in some species of Gyromitra, which when digested is metabolized into monomethylhydrazine, a major component of rocket fuel. However, a 2023 study found no traces of gyromitrin in G. infula (now called Paragyromitra infula) using a new chromatography method.",
+   "lookalikes": "Gyromitra esculenta has a wrinkled surface (similar to brainlike convolutions), not wavy or bumpy like P. infula. Paragyromitra ambigua is very similar in appearance, and although it is usually not possible to discern between the two species without examining microscopic characteristics,P. ambigua is said to have more pronounced purple tints in the stipe and has larger spores (about 22–30 μm long).Discina brunnea is more stout with a white stem, with a wrinkled cap which usually lacks points.\nThe saddle-shaped cap of P. infula might also lead to confusion with some species of the genus Helvella, but these latter fungi typically have grayer colors and thinner, fluted stipes (e.g. H. maculata which has distinctly white flesh)."
+  }
+ },
+ "photo": {
+  "file": "photos/gyromitra-infula.webp",
+  "author": "Sasata",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gyromitra_infula_Sasata.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3495445",
+  "gbifTaxonKey": 5258509,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Paragyromitra infula",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=236509493"
+  },
+  "englishWikipedia": {
+   "title": "Paragyromitra infula",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1299258603"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "lycoperdon-pyriforme",
+ "scientificName": "Lycoperdon pyriforme",
+ "scientificNameAuthorship": "Schaeff.",
+ "family": "Lycoperdaceae",
+ "name": {
+  "fr": "Vesse de loup en poire",
+  "en": "Pear-shaped Puffball"
+ },
+ "aliases": [
+  "Vesse de loup en forme de poire",
+  "Apioperdon pyriformis",
+  "Apioperdon pyriforme",
+  "? pyriformis Schaeff.",
+  "Lycoperdon betulinum Velen.",
+  "Lycoperdon oviforme Pat., 1898",
+  "Lycoperdon proteus var. ovoideum Bull.",
+  "Lycoperdon pyriforme Pers.",
+  "Lycoperdon pyriforme Schaeff.",
+  "Lycoperdon pyriforme subsp. globosum Sosin",
+  "Lycoperdon pyriforme subsp. tessellatum Pers.",
+  "Lycoperdon pyriforme var. betulinum F.Šmarda",
+  "Lycoperdon pyriforme var. echinosporum Naveau",
+  "Lycoperdon pyriforme var. flavum Lloyd",
+  "Lycoperdon pyriforme var. globosum (Sosin) F.Šmarda",
+  "Lycoperdon pyriforme var. globulosum P.Karst.",
+  "Lycoperdon pyriforme var. icterinum Kalchbr.",
+  "Lycoperdon pyriforme var. intumescens J.Kickx f.",
+  "Lycoperdon pyriforme var. serotinum (Bonord.) Hollós",
+  "Lycoperdon pyriforme var. tesselatum Pers.",
+  "Lycoperdon pyriforme var. usambarense Eichelb.",
+  "Lycoperdon saccatum Pers.",
+  "Lycoperdon serotinum Bonord.",
+  "Morganella pyriformis (Schaeff.) Kreisel & D.Krüger",
+  "Utraria pyriformis (Schaeff.) Quél.",
+  "Utraria pyriformis var. tessellata (Pers.) Quél.",
+  "Apioperdon pyriforme (Schaeff.) Vizzini"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   3,
+   4,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 46894,
+   "byMonth": [
+    2101,
+    1542,
+    1831,
+    1816,
+    959,
+    387,
+    466,
+    2678,
+    10301,
+    15595,
+    6858,
+    2360
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Vesse de loup en forme de poire, Lycoperdon pyriforme, est une espèce de champignons de la famille des Lycoperdacées. Le lycoperdon pyriforme se nomme aussi Morganella pyriformis ou apioperdon pyriforme.",
+   "description": "Le sporophore du lycoperdon pyriforme ressemble à une petite poire à l'envers. Il n'a pas d'anneau. Il se rencontre à la fin de l'été sur les souches en décomposition.\nSon pied se rétrécit à la base. Sa couleur est blanche, devient brune, tendant quelquefois vers le gris. Les cordons mycéliens (voir mycélium), blancs, restent visibles en pénétrant dans le support de culture. L'enveloppe comporte des petits granules qui disparaissent, puis se forme l'hyménium, partie fertile où les spores vont exister. La chair blanche, appelée glèbe chez les vesses, deviendra alors brune-olive, un trou s'ouvrira au sommet du chapeau, et les spores s'échapperont par là, emportés par le vent et la pluie. Restera une chose craquelée, sèche et brune. -.",
+   "edibility": "Comestible à l'état jeune mais de qualité gustative médiocre.",
+   "lookalikes": "Le lycoperdon pyriforme peut être confondu avec Morganella subincarnata, des Morganella, des Agaricaceae. Morganella subincarnata a une teinte plus rouge."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/lycoperdon-pyriforme.webp",
+  "author": "Unknown author",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2012-03-18_Lycoperdon_pyriforme_Schaeff_205850.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q865798",
+  "gbifTaxonKey": 10852503,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Apioperdon pyriforme (Schaeff.) Vizzini"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lycoperdon pyriforme",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241969274"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

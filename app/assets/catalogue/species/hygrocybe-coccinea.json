@@ -1,0 +1,124 @@
+{
+ "id": "hygrocybe-coccinea",
+ "scientificName": "Hygrocybe coccinea",
+ "scientificNameAuthorship": "(Schaeff.) P.Kumm.",
+ "family": "Hygrophoraceae",
+ "name": {
+  "fr": "Hygrophore cocciné",
+  "en": "Scarlet Hood"
+ },
+ "aliases": [
+  "Hygrocybe cochenille",
+  "Hygrocybe coccinea",
+  "Hygrophore cochenille",
+  "Agaricus aurantiocrocatus subsp. minor Schumach., 1803",
+  "Agaricus aurantiocrocatus var. minor Schumach.",
+  "Agaricus coccineus Schaeff.",
+  "Agaricus miniatus Scop.",
+  "Gymnopus coccineus (Schaeff.) Zawadzki",
+  "Hygrocybe coccinea subsp. umbonata Herink, 1958",
+  "Hygrocybe coccinea var. gracilis Heinem.",
+  "Hygrocybe coccinea var. umbonata Herink",
+  "Hygrocybe marchii Boertmann, 1995",
+  "Hygrocybe miniata (Scop.) Murrill",
+  "Hygrophorus coccineus (Schaeff.) Fr.",
+  "Hygrophorus coccineus Schaeff.",
+  "Pseudohygrocybe coccinea (Schaeff.) Kovalenko"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 26533,
+   "byMonth": [
+    137,
+    23,
+    17,
+    91,
+    22,
+    81,
+    148,
+    1114,
+    6054,
+    11749,
+    6549,
+    548
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "L'hygrocybe cochenille (Hygrocybe coccinea) est un champignonbasidiomycète de la famille des Hygrophoraceae",
+   "description": "• Chapeau 2 à 5 cm, conique puis plus étalé, rouge vif, visqueux par temps humide\n• Lames espacées, rouges bordées de jaune\n• Pied 3 à 6 cm, rouge, plus clair à la base\n• Chair rouge-jaune, un peu translucide\n• Odeur et saveur faibles",
+   "habitat": "Plutôt sur terrain dégagé, en automne, voire au début de l'hiver dans les régions méditerranéennes.",
+   "edibility": "La plupart des auteurs l'indiquent comme comestible sans intérêt, notamment du fait de sa faible taille. Comme il n'est pas fréquent, on pourra se contenter d'admirer ses jolies couleurs."
+  },
+  "en": {
+   "intro": "Hygrocybe coccinea, sometimes called the scarlet waxy cap,scarlet hood, scarlet waxcap or righteous red waxy cap, is a colourful fungus of the genus Hygrocybe, forming a small red (but indistinct) mushroom.\nIt is found across the Northern Hemisphere, being a familiar sight in unimproved grasslands of Europe in late summer and autumn, and in woodlands of North America in winter. It is edible but of low interest.",
+   "description": "A small waxcap with an initially bell-shaped, and later flattening, cap2–5 centimetres (3⁄4–2 in) across, scarlet in colour and slimy in texture. The adnate gills are thick and widely spaced, yellow red in colour. The ringless stipe is 2–5 cm tall and 0.3–1 cm (1⁄8–3⁄8 in) wide, red with a yellowish base. The flesh is yellowish-red and the smell and taste faint. The oval spores measure 7–9.5 x 4–5 μm and produce a white spore print.",
+   "habitat": "Hygrocybe coccinea has a wide distribution in unimproved grasslands across Europe from August to October. In Britain, like all Hygrocybes, it has its best seasons in frost-free late autumn months, and in western North America it may be found under redwoods or in mixed woodland in winter. It has been recorded growing under Rhododendron and oak (Quercus) in Sagarmatha National Park in Nepal, and also occurs in India, China and Japan.\nSpecimens initially identified as H. coccinea in Australia have been reclassified as H. miniata or H. kandora.",
+   "edibility": "The species is edible, possibly even when raw, but is of fairly little interest.H. punicea is very similar and may be harmful if eaten.",
+   "lookalikes": "It is fairly similar to some other members of its genus, including H. marchii and H. punicea."
+  }
+ },
+ "photo": {
+  "file": "photos/hygrocybe-coccinea.webp",
+  "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hygrocybe_coccinea_mo38986.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q39528",
+  "gbifTaxonKey": 2538445,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hygrocybe cochenille",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=157719789"
+  },
+  "englishWikipedia": {
+   "title": "Hygrocybe coccinea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383532373"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

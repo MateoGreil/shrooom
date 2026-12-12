@@ -1,0 +1,128 @@
+{
+ "id": "boletus-reticulatus",
+ "scientificName": "Boletus reticulatus",
+ "scientificNameAuthorship": "Schaeff.",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Cèpe d'été",
+  "en": "Summer Bolete"
+ },
+ "aliases": [
+  "Cèpe réticulé",
+  "Bolet réticulé",
+  "Boletus aestivalis",
+  "Boletus aestivalis (Paulet) Fr.",
+  "Boletus carpinaceus Velen.",
+  "Boletus edulis f. reticulatus (Boud.) Konrad & Maubl.",
+  "Boletus edulis f. reticulatus (Schaeff.) Vassilkov",
+  "Boletus edulis subsp. reticulatus (Schaeff.) Boud.",
+  "Boletus edulis subsp. reticulatus (Schaeff.) Konrad & Maubl.",
+  "Boletus mutabilis Batsch",
+  "Boletus reticulatus Boud.",
+  "Boletus reticulatus subsp. carpinaceus (Velen.) Hlaváček",
+  "Boletus reticulatus var. minor Alb. & Schwein.",
+  "Boletus reticulatus var. rubiginosus Pelt.",
+  "Boletus reticulatus var. rubiginosus Pelt. ex E.-J.Gilbert",
+  "Dictyopus aestivalis (Paulet) Quél.",
+  "Suillus aestivalis (Paulet) Kuntze",
+  "Suillus reticulatus (Schaeff.) Kuntze",
+  "Tubiporus aestivalis Paulet",
+  "Versipellis aestivalis (Paulet) Quél.",
+  "Xerocomus reticulatus (Schaeff.) Anon."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 14983,
+   "byMonth": [
+    35,
+    5,
+    11,
+    17,
+    417,
+    3166,
+    3643,
+    3593,
+    2764,
+    1099,
+    208,
+    25
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus aestivalis ou Boletus reticulatus, le Cèpe d'été, est une espèce de champignons (Fungi) comestibles basidiomycètes de la famille des Boletaceae, présente dans l'hémisphère nord. Il fait partie, avec Boletus aereus, Boletus edulis et Boletus pinophilus, des quatre espèces de bolets \"nobles\" ; les Cèpes. Il est caractérisé par son chapeau sec de couleur brun terne uniforme, son réseau souvent très étendu et sa période de pousse typiquement estivale (mai à fin septembre en moyenne). Très semblable à Boletus edulis, il s'en différencie morphologiquement, entre autres, par l'absence de chair sous-cuticulaire rose ainsi que sa tendance thermophile.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de B. aestivalis sont les suivantes :\nSon chapeau mesure 4 à 20 cm, il est sec, plutôt velouté voire craquelé par temps sec, parfois pruineux chez les jeunes, de couleur croûte de pain, brun tabac clair, brun, brun terne, brun roussâtre, brun châtain chaud, marron châtain à marron rougeâtre chaud, coloré de façon assez uniforme. Il peut occasionnellement présenter un liseré blanc à la bordure de son chapeau.\nL'hyménophore présente des tubes d'abord blancs puis jaunes et enfin olivâtres à maturité. Les pores sont ronds, fins, serrés, concolores aux tubes. La sporée est olivâtre.\nSon stipe mesure 5 à 15 cm par 2 à 7 cm, il est beige, avec un fin réseau longtemps blanc, parfois concolore, pouvant devenir très marqué, même parfois saillant, qui descend souvent jusqu'à la base du pied.\nLa chair est entièrement blanche, immuable (ne changeant pas de couleur à la coupe). Sa saveur est douce et son odeur est très agréable, de forêt humide.\nSes spores mesurent 12 à 15 μm par 4 à 6 μm, elles sont allongées-fusoïdes.",
+   "habitat": "Le Cèpe d’été est un champignon que l’on rencontre dans les bois de feuillus, il est notamment mycorhizien avec le chêne, surtout le chêne blanc, lorsqu’il a fait chaud et un peu humide, on le trouve dispersé ou grégaire (ils sont parfois regroupés), du printemps la fin de l'automne, de mai à novembre, avec un pic de croissance en Juillet et un autre plus petit en octobre. On le retrouve aussi sous le charme, les tilleuls, les bouleaux, le hêtre et le noisetier, très rarement sous conifères purs. Assez commun dans le Midi et l'Ouest de la France, il est moins banal dans la région parisienne et rarissime en Angleterre et en Irlande. Il est aussi signalé dans le Nord de l'Espagne, du Portugal, et de l'Italie. On le trouve aussi de fin mai à août dans les comtés de Douglas et Lawrence en Illinois. On pourra le trouver aux côtés de Boletus aereus qui est lui aussi thermophile.\nCe taxon se rencontre dans les pays suivants : Allemagne, Autriche, Belgique, Canada, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Géorgie, Irlande, Italie, Japon, Luxembourg, Norvège, Pays-Bas, Pologne, Roumanie, Royaume-Uni, Russie, Serbie, Slovaquie, Slovénie, Suède, Tchéquie, États-Unis, Île de Man.",
+   "edibility": "Le Cèpe d'été est un comestible réputé , même s'il est généralement moins connu que les autres espèces de Cèpes, les cueilleurs le confondant avec le Cèpe de Bordeaux ou ayant du mal à faire la différence, le ramassant sans différencier les espèces. Il a l'avantage d'être présent dès le printemps, avec des poussées conséquentes en Juin et en Juillet dans les forêts de feuillus, une période où les ramasseurs de champignons ne s'attendant généralement pas à trouver des Cèpes. En poêlée, il a une note plus douce que le Cèpe de Bordeaux, sa chair est néanmoins un peu moins ferme que celle des autres Cèpes.\nD'après l'analyse de fructifications collectéss au Portugal, sa composition comprend 334 kilocalories par 100 grammes de bolet (en poids sec). La composition en macronutriments de 100 grammes de Cèpe d'été séché comprend 22,6 grammes de protéines, 55,1 grammes de glucides et 2,6 grammes de lipides. En poids, les fructificationsfraiches sont composés d'environ 91 % d'eau. B. reticulatus contient surtout des acides gras insaturés, principalement de l'acide cis-linoléique, suivi d'acides cis-oléique, palmitique et stéarique. La composante glucidique contient les monosaccharidesglucose, mannitol et α,α-tréhalose, le polysaccharide glycogène et le polysaccharide structurel insoluble dans l'eau, la chitine, qui représente jusqu'à 80-90 % de la matière sèche dans les parois cellulaires des champignons. La chitine, l'hémicellulose et les hydrates de carbone de type pectine - tous indigestes pour l'homme - contribuent à la forte proportion de fibres insolubles dans B. reticulatus. Il contient également plus de tocophérol que les autres espèces de champignons.",
+   "lookalikes": "En terme de confusions possibles, comme tous les Cèpes, le Cèpe d'été ne présente pas de confusions réellement dangereuses. On peut néanmoins noter les espèces ressemblantes suivantes :\n• Le Cèpe de Bordeaux (Boletus edulis), lui est très semblable et est souvent confondu avec lui. Le Cèpe d'été s'en différencie par l'absence de chair sous-cuticulaire rosâtre, son chapeau sec (et non gras contrairement à B. edulis) d'une couleur brun uniforme, non pas plus pâle en allant vers les bords, ainsi qu'un réseau sur le stipe qui descend bien plus souvent jusqu'à la base que celui de B. edulis, qui chez lui s'arrête souvent au tiers supérieur du stipe. De plus contrairement à B. edulis, il ne présente généralement pas de marginelle blanchâtre, et il s'agit d'une espèce thermophile qui sortira généralement durant les périodes de chaleur durant l'été, tandis que B.edulis est une espèce hygrophile préférant l'humidité de l'automne. Comestible réputé.\n• Le Cèpe bronzé (Boletus aereus), qui pousse plus ou moins à la même période, peut lui ressembler lorsque son chapeau prend des tons plus clair, ou lorsque le chapeau du Cèpe d'été prend des tons plus foncés. Cependant, le pied du Cèpe bronzé est généralement un peu plus sombre et est orné d'un réseau beaucoup plus discret et moins développé. Comestible réputé.\n• Le Bolet amer (Tylopilus felleus) peut aussi être confondu avec, quoique les pores de ce dernier aient une teinte rosée à maturité, mais avant ce stade, la ressemblance peut être assez conséquente. Cependant, le stipe du Bolet amer présente un réseau de couleur sombre et beaucoup plus grossier et saillant que celui des Cèpes. De plus il n'est pas exclusivement lié aux feuillus. Son goût très amer le rend immangeable, et, en cas de doute entre les deux, il suffit de gouter puis recracher un morceau pour lever tout doute. Amer, non comestible, potentiellement émétique.\n• Le Bolet châtain (Gyroporus castaneus), aux couleurs rappelant celles d'un Cèpe, mais plus uniformes, marron, plus petit, au pied lisse sans réseau à l'intérieur creux-caverneux et aux pores restant blanchâtres même à des stades avancés . Comestible cuit, jeune, après évaluation approfondie de l'état de conservation.\n• Le Bolet dépoli (Hemileccinum impolitum), au chapeau brunâtre blanchâtre feutré, aux pores jaunes dès le début, au pied squamuleux et à l'odeur d'iode à la base. Comestible."
+  },
+  "en": {
+   "intro": "Boletus reticulatus (alternately known as Boletus aestivalis (Paulet) Fr.), and commonly referred to as the summer cep is a basidiomycete fungus of the genusBoletus. It occurs in deciduous forests of Europe, where it forms a symbiotic mycorrhizal relationship with species of oak (Quercus). The fungus produces fruiting bodies in the summer months which are edible and popularly collected. The summer cep was formally described by Jacob Christian Schäffer as Boletus reticulatus in 1774, which took precedence over B. aestivalis as described by Jean-Jacques Paulet in 1793.",
+   "description": "The summer cep's fruiting body is a mushroom with a swollen bulbous stem, and large convex cap. The cap is more or less round and usually up to 30 centimetres (12 in) in diameter. It bears a velvety brown, rust to chocolate cuticle which when dry often cracks to reveal the white flesh underneath, giving the appearance of a net.\nThe darker, more uniform shade and the velvety feel of the cap are a key feature distinguishing this species as is the vagueness or total absence of a white edge to the cap margin as seen in Boletus edulis. The tubes and pores of the hymenium are initially white, darkening with age to pale yellow and finally brown. The stipe is central, up to about 12 cm (4+3⁄4 in) tall, and has a strongly marked reticulated pattern with a variable white to brown colour.\nThe flesh is white and thick and remains firm if yellowish as the mushroom ages, and is often attacked by insect larvae. Its odour is pleasant.",
+   "habitat": "The summer cep is found in woods throughout Europe, after hot and humid weather, from the start of summer until the end of autumn. It is particularly common in the south and west of France, as well as in Tosco-Emiliano Apennine in Italy. It is less host-specific than other porcini mushrooms. It occurs in Ukraine and Crimea, and Republic of Karelia, Karachay-Cherkessia, Krasnodar Krai, Tula Oblast, Moscow Oblast, and as far east as Primorsky Krai in Russia.Boletus reticulatus has been recovered from southern Africa, where it was likely introduced, growing under the Mexican species Pinus patula.",
+   "edibility": "The summer cep, like most ceps, is edible and useful in cooking. However, its flesh is somewhat less firm than other ceps. Based on analysis of fruit bodies collected in Portugal, there are 334 kilocalories per 100 gram of bolete (as dry weight). The macronutrient composition of 100 grams of dried bolete includes 22.6 grams of protein, 55.1 grams of carbohydrates, and 2.6 grams of fat. By weight, fresh fruit bodies are about 91% water.B. reticulatus contains predominantly unsaturated fatty acids; mainly cis-linoleic acid, followed by cis-oleic, palmitic, and stearic acids. The carbohydrate component contains the monosaccharidesglucose, mannitol and α,α-trehalose, the polysaccharideglycogen, and the water-insoluble structural polysaccharide chitin, which accounts for up to 80–90% of dry matter in mushroom cell walls. Chitin, hemicellulose, and pectin-like carbohydrates—all indigestible by humans—contribute to high proportion of insoluble fibre in B. reticulatus. It also contains more tocopherol than other species of mushroom."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-reticulatus.webp",
+  "author": "Archenzo; modified by Ak ccm",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:2006-10-07_Boletus_aestivalis_cropped.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q26203726",
+  "gbifTaxonKey": 5954691,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus reticulatus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241066548"
+  },
+  "englishWikipedia": {
+   "title": "Boletus reticulatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1364420810"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

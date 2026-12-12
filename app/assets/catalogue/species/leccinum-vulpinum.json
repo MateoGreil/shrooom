@@ -1,0 +1,101 @@
+{
+ "id": "leccinum-vulpinum",
+ "scientificName": "Leccinum vulpinum",
+ "scientificNameAuthorship": "Watling",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet renard",
+  "en": "Foxy Bolete"
+ },
+ "aliases": [
+  "Bolet rude roux des pins",
+  "Boletus vulpinus (Watling) Hlaváček",
+  "Boletus vulpinus Watling",
+  "Krombholziella vulpina (Watling) Šutara",
+  "Leccinum aurantiacum var. vulpinum (Watling) Pilát"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3112,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    2,
+    73,
+    546,
+    1229,
+    1099,
+    158,
+    5,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leccinum vulpinum, le Bolet orangé des pins ou Bolet renard, est une espèce de champignons (Fungi) basidiomycètes du genre Leccinum dans la famille des Boletaceae. Il fait partie d'un groupe d'espèces comprenant d'autres Leccinum à chapeau orangé. Il est caractérisé par ses mèches rousses puis noires et son habitat sous pins.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de L. vulpinum sont les suivantes :\nSon chapeau est de couleur brun, orange, à rougeâtre.\nL'hyménophore présente des pores blancs, bruns à crème.\nSon stipe est d'abord orné de mèches d'abord rousses, faisant penser à celles de Leccinum aurantiacum, puis noires, rappelant celles de Leccinum versipelle.\nLa chair est blanche à crème, d'une saveur douce. Elle vire lentement au rougeâtre/ rouge violacé à la coupe",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant sous pins, typiquement en montagne. C'est une espèce d'Europe centrale, très rare en France.",
+   "edibility": "Le Bolet orangé des pins est comestible. Comme toutes les espèces de Leccinum au sens large, son pied fibreux et indigeste esst souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Les Bolets rudes sont à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. En France, de par sa rareté, le Bolet orangé des pins ne fait l'objet d'aucune consommation traditionnelle ou occasionnelle notable. Il peut être considéré comme sans intérêt alimentaire .",
+   "lookalikes": "• Le Bolet orangé des chênes (Leccinum aurantiacum,) a un stipe couvert de mèches rousses et vient surtout sous chênes. Comestible réputé.\n• Le Bolet orangé des peupliers (Leccinum albostipitatum), a un stipe couvert de mèches blanches, parfois légèrement brunes, et vient sous peupliers, surtout sous peupliers trembles. Comestible réputé.\n• Le Bolet orangé des bouleaux (Leccinum versipelle) a un stipe couvert de mèches noires et vient surtout sous bouleaux. Comestible réputé.\n• Le Bolet orangé des épicéas (Leccinum piceinum) a un stipe couvert de mèches brunes puis noires brunâtres et vient sous épicéas. Il est très rare en France, espèce d'Europe centrale. Rare, sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Leccinum vulpinum, commonly known as the foxy bolete, is a species of edible mushroom-forming fungus found in Europe. It is characterized by its muted fox-red cap with cocoa-brown tints, cream-coloured pore surface, and stout stipe covered with scales that darken from whitish to dark brown with age. This bolete is distinguished from its close relatives by its consistent association with conifers (especially Scots pine), subdued brown-reddish cap lacking vivid yellow-orange tones, and relatively narrow spores. Originally described by Roy Watling in 1961 from Scotland, it has since been recorded across several European countries including Poland, Portugal, Macedonia, and Montenegro.",
+   "description": "The fruit bodies (basidiocarps) have a cap (pileus) measuring 30–90 mm in diameter. The cap is convex at first, later broadly convex, with a dry surface covered in fine, woolly fibrils that are darkest at the centre. Its colour is a muted fox‑red with a cocoa‑brown tint, maturing to a deeper burnt sienna; bruising may produce a purplish‑sienna hue. On the cap underside, the pore surface beneath is pale cream, with small, round pores that may faintly bruise lilac. The tubes are 3–11 mm long and are adnate (broadly attached) to scarcely free from the stipe.\nThe stipe is 85–135 mm long and 13–22 mm wide (up to 28 mm at the base), stout and stuffed. It is pallid overall, slightly swollen towards the base, and bears fine scales that change from whitish to reddish‑brown and finally to dark brown or chocolate. The stipe base often bruises blue‑green.\nFlesh throughout is white and may remain unchanging in the cap; when it does stain, changes are very slow—first to a pale pink or wine tint in the stipe apex, then to a blue‑green in the cortex at the base, and ultimately to a patchy steel‑blue. The odour is mild and pleasant, and the taste is gentle and not distinctive.\nMicroscopic features include spindle‑shaped (subfusiform) smooth spores, about 12–16.5 by 3–4 μm (brown in mass), four‑spored basidia 16.5–20 by 8–10 μm, and ventricose to fusiform cystidia measuring 30–35 by 10–13.5 μm (with a 2–3 μm‑wide neck).",
+   "habitat": "Leccinum vulpinum is mycorrhizal with Scots pine (Pinus sylvestris). It was originally recorded from dry, upland pine woods in Inverness-shire, Scotland. Specimens were found among bilberry (Vaccinium myrtillus) beneath mature pines in the Rothiemurchus area and Cairngorms National Park, with known collections dating from 1957 to 1960. An edible species, it grows in mycorrhizal association with species of pine and bearberry. The fungus is known to have a broader European distribution and has been recorded from several additional countries, including Poland, Portugal, Macedonia, and Montenegro."
+  }
+ },
+ "photo": {
+  "file": "photos/leccinum-vulpinum.webp",
+  "author": "Игорь Лебединский",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leccinum_vulpinum0.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q610344",
+  "gbifTaxonKey": 2524528,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Leccinum vulpinum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=223375976"
+  },
+  "englishWikipedia": {
+   "title": "Leccinum vulpinum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366987614"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

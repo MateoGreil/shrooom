@@ -1,0 +1,125 @@
+{
+ "id": "cantharellus-cinereus",
+ "scientificName": "Cantharellus cinereus",
+ "scientificNameAuthorship": "Pers.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Craterellus cinereus",
+  "en": null
+ },
+ "aliases": [
+  "Cantharellus cinereus (Pers.) Fr., 1821",
+  "Cantharellus cinereus var. australis Cleland & Cheel",
+  "Cantharellus cinereus var. bicolor Peck",
+  "Cantharellus hydrolips (Bull.) Duby",
+  "Cantharellus hydrolyps J.Schröt.",
+  "Craterellus australis (Cleland & Cheel) Grgur.",
+  "Craterellus cinereus (Pers.) Donk",
+  "Craterellus cinereus (Pers.) Pers.",
+  "Helvella hydrolips Bull.",
+  "Merulius cinereus (Pers.) Pers.",
+  "Merulius cinereus subsp. leucophaeus Pers.",
+  "Merulius cinereus var. hydrolips (Bull.) Mérat",
+  "Merulius hydrolips (Bull.) J.F.Gmel.",
+  "Merulius hydrolips (Bull.) Mérat",
+  "Merulius hydropipes J.F.Gmel.",
+  "Peniophora cervina (Thüm.) Höhn. & Litsch.",
+  "Phaeocantharellus cinereus (Pers.) Loquin",
+  "Pseudocraterellus cinereus (Pers.) Kalamees",
+  "Xerocarpus cinereus (Pers.) P.Karst.",
+  "Xerocarpus cinereus var. cervinus Thüm."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1787,
+   "byMonth": [
+    23,
+    5,
+    4,
+    67,
+    5,
+    16,
+    44,
+    228,
+    617,
+    582,
+    164,
+    32
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Cantharellus cinereus, la Chanterelle cendrée, est une espèce de champignons de la famille des Hydnaceae. Elle est caractérisée par ses tons noirs et son hyménophore formé de plis lamelliformes.",
+   "description": "Son chapeau mesure 2 à 6 cm, il est en entonnoir perforé au centre, noir puis gris-noir en se desséchant, à bord très lobé. Sa surface est pruineuse-squameuse, surtout vers le bord.\nL'hyménophore est constitué de plis décurrents, bien formés et souvent anastomosés ou interveinés, gris bleuâtre puis grisâtres.\nSon stipe mesure 2 à 5 cm x 0,2 à 0,8 cm, il est creux, plus ou moins incurvé, rainuré et comprimé ; assez élargi en éventail à l'insertion des plis, il s'atténue vers la base et est plein dans sa jeunesse, tandis qu'à l'âge adulte, il peut devenir fibrilleux, fistuleux verticalement, souvent jusqu'à l'extérieur du chapeau. Sa couleur est similaire à celle du chapeau, légèrement plus claire, parfois un peu décolorée vers la base.\nLa chair est très mince, noire, un peu élastique. Sa saveur est douce et son odeur est faible, de prune mirabelle, devenant plus forte en vieillissant.\nSes spores mesurent 7,5 à 10,5 x 5 à 7 μm, elles sont ovoïdes à elliptiques. Les hyphes sont non bouclées.",
+   "habitat": "C'est une espèce venant dans les forêts de feuillus, avec une préférence particulière pour les châtaigneraies et les sols calcaires, aussi sous chênes, chêne vert, frênes et hêtre, de la fin de l'été à l'automne. Elle est moins commune que d'autres chanterelles aux teintes noires comme la Trompette des morts, mais reste cependant assez abondante dans les zones où elle pousse, souvent en mélange avec la Trompette par ailleurs.",
+   "edibility": "C'est un comestible réputé, savoureux, dont la chair, modérément consistante, le rend très adapté à une cuisson prolongée.",
+   "lookalikes": "• La Trompette des morts (Craterellus cornucopioides), qui est plus en forme de corne, plus densément creuse et qui a un hyménophore lisse. Comestible réputé.\n• La Chanterelle sinueuse (Craterellus undulatus), qui a la même stature mais qui a un hyménophore lisse à faiblement veiné/ridulé. Comestible réputé.\n• La Fausse chanterelle des charbonnières (Faerbaria carbonaria), qui a un pied plus clair, plein, de véritables lames, un chapeau plus lisse et qui pousse sur les charbonnières et dans les forêts brûlées, sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Craterellus cinereus, commonly known as the black chanterelle or ashen chanterelle, is a species of fungus in the genus Craterellus. Found in forests in Europe and North America, it is edible.",
+   "description": "Craterellus cinereus are greyish-black chanterelle mushrooms with thin, dark grey flesh that fades when dry. The fruiting body can reach 12 centimetres (4+3⁄4 in) tall.\nThe cap is 1.5–5 cm (1⁄2–2 in) across, in an irregular funnel shape or infundibuliform. It is irregularly wavy at the edges with an inrolled margin. It is black when moist, brownish whey dry or in age. The stem is 2–8 cm long and up to 1.3 cm thick. It is smooth to lightly velvety in texture, sometimes with a white woolly base. The veins/ridges are dark grey, irregular forks which are distant and decurrent.\nThe spore print is whitish, while the spores are broadly elliptical, smooth, non-amyloid, and 7.5–10 x 5–6 μm. The taste is mild and the odour indistinct.",
+   "habitat": "As a mycorrhizal species it grows on soil with leaf litter in broadleaf woods and is found singly or in small groups. It is found in coniferous forests in Europe. It has a widespread distribution but is uncommon, being found in winter and early spring in western North America.",
+   "edibility": "C. cinereus is an edible mushroom with a good taste. It can be used similarly to black trumpets (C. cornucopioides) but with a milder taste.",
+   "lookalikes": "Possible lookalikes include Craterellus cornucopioides,Pseudocraterellus undulatus and Faerberia carbonaria, all of which are edible."
+  }
+ },
+ "photo": {
+  "file": "photos/cantharellus-cinereus.webp",
+  "author": "Dave W (Dave W) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010-08-24_Craterellus_cinereus_(Pers.)_Qu%C3%A9l_100703_cropped.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q12236668",
+  "gbifTaxonKey": 9226626,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Craterellus cinereus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241071319"
+  },
+  "englishWikipedia": {
+   "title": "Craterellus cinereus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1334986839"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

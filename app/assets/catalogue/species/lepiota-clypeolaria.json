@@ -1,0 +1,144 @@
+{
+ "id": "lepiota-clypeolaria",
+ "scientificName": "Lepiota clypeolaria",
+ "scientificNameAuthorship": "(Bull.) P.Kumm.",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote en bouclier",
+  "en": "Shield Dapperling"
+ },
+ "aliases": [
+  "Lepiota clypeolaria",
+  "Agaricus clypeolarius Bull.",
+  "Agaricus clypeolarius var. applanatus Lasch",
+  "Agaricus clypeolarius var. granulosus Lasch",
+  "Agaricus clypeolarius var. roseus (Scop.) Fr.",
+  "Agaricus colubrinus Pers.",
+  "Agaricus roseus Scop.",
+  "Lepiota clypeolaria (Bull.) Quél.",
+  "Lepiota clypeolaria f. cedretorum Maire",
+  "Lepiota clypeolaria f. foetens A.N.Petrov",
+  "Lepiota clypeolaria f. umbrinosquamosa Hongo",
+  "Lepiota clypeolaria subsp. parmata Britzelm.",
+  "Lepiota clypeolaria var. caldariorum Gillet",
+  "Lepiota clypeolaria var. campanetta Barla",
+  "Lepiota clypeolaria var. concentrica Gillet",
+  "Lepiota clypeolaria var. crocea Velen.",
+  "Lepiota clypeolaria var. minor J.E.Lange",
+  "Lepiota clypeolaria var. muscariodora Maire",
+  "Lepiota clypeolaria var. ochraceosulfurescens (Locq. ex Bon) P.Roux & Guy García",
+  "Lepiota clypeolaria var. pantherina Gillet",
+  "Lepiota clypeolaria var. rosea Gillet",
+  "Lepiota colubrina Gray",
+  "Lepiota colubrina subsp. pantherina Gray",
+  "Lepiota colubrina var. pantherina Gray",
+  "Lepiota ochraceosulfurescens Locq.",
+  "Lepiota ochraceosulfurescens Locq. ex Bon",
+  "Lepiota ventriosospora var. umbrinosquamosa (Hongo) Bon",
+  "SH1572716.08FU",
+  "SH1572724.08FU",
+  "SH1572725.08FU",
+  "SH1572747.08FU",
+  "SH1572752.08FU",
+  "SH178534.07FU",
+  "SH178544.07FU",
+  "SH3592604.08FU",
+  "SH3594684.08FU",
+  "SH3726002.08FU",
+  "SH3729133.08FU",
+  "SH534707.07FU"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "unknown"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4790,
+   "byMonth": [
+    23,
+    5,
+    5,
+    82,
+    10,
+    72,
+    172,
+    722,
+    1518,
+    1672,
+    449,
+    60
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Lépiote en bouclier (Lepiota clypeolaria) est un champignonagaricomycète du genreLepiota et de la famille des Agaricaceae.",
+   "habitat": "Commun en été et en automne dans les bois de feuillus.",
+   "edibility": "Toxique."
+  },
+  "en": {
+   "intro": "Lepiota clypeolaria, commonly known as the shield dapperling or the shaggy-stalked Lepiota, is a common species of mushroom in the genus Lepiota. The fruit bodies have a brownish cap, a shaggy stipe with a collapsed, sheathing ring or ring zone, and spindle-shaped spores.\nIt is widely distributed in northern temperate zones, where it grows in deciduous and coniferous forests.",
+   "description": "The cap is egg-shaped when young, soon broadly bell-shaped and has pale straw- or orange-brown scales on a pale background. The central umbo is covered with a well-delimited uniform disk of the same colour as the scales. It grows to a diameter of 4–7 cm (1.6–2.8 in). The gills are white, crowded, free from attachment to the stipe.\nThe white stem has an indistinct ring, below which it is coarsely woolly, giving an appearance which is sometimes described as \"booted\". The stipe, which measures 5–12 cm (2.0–4.7 in) long by 0.3–1 cm (0.12–0.39 in) thick, is hollow and slender, expanding slightly at the base into a club shape. The flesh is white and has an unpleasant smell.\nThe spore print is white. The spores are fuse-shaped (fusiform), meaning that they are tapered at both ends. They have dimensions of 12–16 by 5–6 μm. Cystidia on the gill edge (cheilocystidia) are club-shaped to cylindrical, and measure 20–40 by 5–15 μm.",
+   "habitat": "The fruit bodies grow singly or in small groups on the ground in deciduous and coniferous forests. A common species, it is widespread in temperate regions of the Northern Hemisphere, and has been reported from Asia, Europe, North America, and South America. Fruiting occurs in autumn. In China, it is known from the provinces of Heilongjiang, Jilin, Liaoning, Jiangsu, Guangdong, and Yunnan.",
+   "edibility": "L. clypeolaria is considered poisonous, but more importantly, it resembles some of the more deadly species of its genus.",
+   "lookalikes": "Lepiota ochraceosulfurescens may be distinguished as having a less defined dark area in the cap centre, a smell of rubber or melted butter, and yellow flesh in the stipe base, but Species Fungorum and Funga Nordica regard this name as a synonym.\nLepiota magnispora is similar in appearance but has brighter colours with a more intensely coloured cap center and longer spores."
+  }
+ },
+ "photo": {
+  "file": "photos/lepiota-clypeolaria.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lepiota_clypeolaria_110923w.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q300967",
+  "gbifTaxonKey": 2535456,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lépiote en bouclier",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=231373999"
+  },
+  "englishWikipedia": {
+   "title": "Lepiota clypeolaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1293179336"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "cyclocybe-parasitica",
+ "scientificName": "Cyclocybe parasitica",
+ "scientificNameAuthorship": "(G.Stev.) Vizzini",
+ "family": "Tubariaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Agrocybe parasitica G.Stev."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 2748,
+   "byMonth": [
+    471,
+    341,
+    334,
+    522,
+    278,
+    107,
+    30,
+    13,
+    13,
+    38,
+    224,
+    377
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Cyclocybe parasitica est une espèce de champignons de la famille des Strophariaceae."
+  },
+  "en": {
+   "intro": "Cyclocybe parasitica, also known as tawaka in Māori language or poplar mushroom, is a species of gilled mushroom in the genus Cyclocybe found in Australasia.",
+   "description": "The cap is centrally attached, buff coloured, and darker at center. The stem is pale with white flesh. The partial veil presses against the pink-to-dark gills and turns into a prominent ring, often striated with dark brown spore deposit upon the stem expansion. The spores are cylindrical and thick walled with a prominent germ pore.",
+   "habitat": "The species is found mostly in New Zealand and Australia, from November to June. It grows on native and introduced trees where it can cause heart rot, and does not seem to be associated with conifers.",
+   "lookalikes": "It resembles the more orange-coloured Gymnopilus junonius."
+  }
+ },
+ "photo": {
+  "file": "photos/cyclocybe-parasitica.webp",
+  "author": "mrutherford",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Young_Cyclocybe_parasitica.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q62852738",
+  "gbifTaxonKey": 8215334,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Cyclocybe parasitica",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=178062801"
+  },
+  "englishWikipedia": {
+   "title": "Cyclocybe parasitica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384418548"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

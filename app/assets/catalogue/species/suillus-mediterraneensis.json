@@ -1,0 +1,105 @@
+{
+ "id": "suillus-mediterraneensis",
+ "scientificName": "Suillus mediterraneensis",
+ "scientificNameAuthorship": "(Jacquet. & J.Blum) Redeuilh",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet méditerranéen",
+  "en": null
+ },
+ "aliases": [
+  "Bolet jaune marbré",
+  "Boletus granulatus var. mediterraneensis Jacquet. & J.Blum",
+  "Boletus mediterraneensis (Jacquet. & J.Blum) J.Blum",
+  "Suillus granulatus var. mediterraneensis (Jacq. & Blum) Bon",
+  "Suillus mediterraneensis f. xanthus Estadès & Hurtado"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 313,
+   "byMonth": [
+    12,
+    2,
+    3,
+    5,
+    2,
+    3,
+    1,
+    2,
+    28,
+    72,
+    126,
+    57
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillus mediterraneensis, le Bolet méditerranéen, est une espèce de champignon (Fungi) basidiomycète du genre Suillus. Il est caractérisé par son chapeau décolorés par plages jaunâtres, sa chair jaune vif au moins dans la base, son mycélium rose et sa tendance très méditerranéenne.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de S. mediterraneensis sont les suivantes :\nSon chapeau mesure jusqu'à 10 cm, à surface visqueuse à très visqueuse, brillante, lisse, sans fibrilles. Il est jaune terne, rapidement brun orangé à orangé cuivré par plages, initialement blanchâtre ou jaunâtre, ocre brun par zones, sur fond jaune ou avec des nuances orangées, pouvant finalement devenir totalement ocre orangé ou brun orangé, le bord enroulé peut s'étendre tardivement et dépasser.\nL'hyménophore présente des tubes jaunes, de 4 à 8 mm, adnés à uncinés, de couleur d'abord blanchâtre-jaune, puis jaune, olivâtre à maturité. Les pores sont petits, de même couleur que les tubes. Certains spécimens présentent des exsudations de gouttelettes jaunâtres ou même, dans certains cas, de couleur orange cuivré (probablement dues au dessèchement). La sporée est ocre à jaune olive.\nSon stipe mesure 4 à 7 x 1 à 2 cm. Il est cylindrique, légèrement courbé, s'amincissant vers la base, plus ou moins jaunâtre, sans anneau, recouvert de nombreux gros points glandulaires brunâtres. Il est blanc ou de couleur jaune citron dans la partie médiane et supérieure, jaune chrome vers la base. Sa surface est couverte (ou grossièrement ponctuée), surtout dans les 2/3 supérieurs, de granules ou de pustules brunes, orange pâle, brun grenat à brun foncé dans les sporophores mûrs, plus nombreuses dans la moitié supérieure. À la fin ces granules sont brun pourpre à noirâtres sur toute la longueur du stipe. La base réagit à l'iode en devenant de couleur vert bouteille.\nLa chair devient rapidement molle, de couleur blanchâtre jaunâtre, plus jaune près des tubes et sur le chapeau, plus intense lorsque les sporophores sont imbibés d'eau, jaune chrome vif au moins vers la base du stipe, voire orange rougeâtre dans les cavités des parasites. Le mycélium basal est rosâtre à rose, parfois peu évident à déceler.\nSes spores mesurent 9 à 12 x 4 à 5 µm. Elles sont elliptiques ou fusiformes, gutulées, lisses, à parois épaisses, de couleur ocre jaunâtre. Les cystides mesurent 40 à 60 x 5 à 10 μm, en forme de massue, claviformes, fasciculées, avec une pigmentation brune. Les caulocystides mesurent 40 à 65 x 7 à 14 μm, elles sont en forme de massue, fasciculées, avec un pigment de couleur ocre ou brun. Le pileipellis est en ixotricodermis à hyphes entrelacées, gélifiées, longues, minces, cylindriques, septées, jointes sans fibules. Les articles terminaux sont cylindriques, à apex arrondi, de calibre 40 à 100 x 2 à 6 μm, Q = 10-20, avec de fines incrustations granuleuses, pigmentées de brun.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, méditerranéen, poussant exclusivement sous les pins à deux aiguilles, surtout sous le Pin d'Alep (P. halepensis), le Pin parasol (P. pinea) et le Pin maritime (P. pinaster), en automne et notamment en début hiver en zone méditerranéenne, de préfèrence sur terrain calcaire, près du littoral. Il est en général peu commun mais abondant localement.",
+   "edibility": "En Provence, le Bolet méditerranéen est très recherché, comme les autres bolets du même groupe (S. granulatus, S.collinitus, S. bellinii), sous le nom de \"pissacans\", il faut néanmoins le consommer avec modération car il est laxatif . Le genre Suillus ne comprend que des espèces comestibles qui varient à la fois en termes de prévalence et de pertinence pour la consommation alimentaire, et en termes de fréquence à laquelle elles peuvent provoquer des troubles gastro-intestinaux chez les consommateurs. Des effets laxatifs peuvent se produire chez des individus prédisposés ou à la suite d'une consommation importante, parfois à la limite d'une véritable intoxication gastro-intestinale. Cet effet laxatif semble plus prévalent chez les espèces de Suillus de la section Granulati, dont S. mediterraneensis fait partie. Il est plus ou moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la cuticule et de consommer une quantité modeste la première fois pour évaluer sa propre tolérance aux effets laxatifs.",
+   "lookalikes": "• Le Bolet de Bellini (Suillus bellinii), mais qui possède un pied plus clair, au mycélium basal non-rose, des pores blancs dans sa jeunesse, une chair moins jaune et des granules rougeâtres. De plus, ses décolorations par plages sur le chapeau ne se font pas en jaune mais plutôt en blanc. Comestible jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.\n• Le Bolet à base rose (Suillus collinitus), mais qui possède un chapeau plus terne et uniforme, marron, avec des fibrilles, une chair moins jaune et il n'est pas forcément méditerranéen. Comestible jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.\n• Le Bolet granulé (Suillus granulatus), mais qui possède un chapeau brun orangé terne à orangé, de couleur uniforme, des granules plutôt blancs, une chair moins jaune et un mycélium non rosé, il n'est pas forcément méditerranéen. Comestible réputé jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs."
+  },
+  "en": {
+   "intro": "Suillus mediterraneensis is a species of edible mushroom in the genus Suillus. It is found in Europe within Coniferous forests, mycorrhizal with two-needled pines (Pinus halepensis, P. pinea, P. pinaster). Originally named Boletus mediterraneensis in 1969, It was transferred to Suillus in 1992. It is similar to Suillus granulatus, but is distinguished by yellowish and not white flesh."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-mediterraneensis.webp",
+  "author": "Gerhard Koller (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_mediterraneensis.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1225456",
+  "gbifTaxonKey": 8017969,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus mediterraneensis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241991687"
+  },
+  "englishWikipedia": {
+   "title": "Suillus mediterraneensis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1195451609"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

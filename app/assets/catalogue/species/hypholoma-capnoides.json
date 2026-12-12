@@ -1,0 +1,115 @@
+{
+ "id": "hypholoma-capnoides",
+ "scientificName": "Hypholoma capnoides",
+ "scientificNameAuthorship": "(Fr.) P.Kumm.",
+ "family": "Strophariaceae",
+ "name": {
+  "fr": "Hypholome doux",
+  "en": "Conifer Tuft"
+ },
+ "aliases": [
+  "Hypholome à lames enfumées",
+  "Hypholome à lames grises",
+  "Hypholoma Capnoides",
+  "Agaricus capnoides Fr.",
+  "Dryophila capnoides (Fr.) Quél.",
+  "Dryophila fascicularis var. capnoides (Fr.) Quél.",
+  "Geophila capnoides (Fr.) Quél.",
+  "Hypholoma fasciculare var. capnoides (Fr.) Costantin & L.M.Dufour",
+  "Naematoloma capnoides (Fr.) P.Karst.",
+  "Nematoloma capnoides (Fr.) P.Karst.",
+  "Psilocybe capnoides (Fr.) Noordel."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 17807,
+   "byMonth": [
+    510,
+    161,
+    197,
+    297,
+    300,
+    184,
+    201,
+    1169,
+    4481,
+    6924,
+    2678,
+    705
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Hypholoma capnoides, de son nom vernaculaire Hypholome à lames enfumées, est un champignon européen de la famille des strophariacées, à saveur douce (non amère) et à lames grisâtres, qu'on trouve en groupe ou en forme fasciculée sur de vieilles souches, ou des bois morts de conifères.\nPeut être confondu avec Hypholoma fasciculare, beaucoup plus fréquent, à saveur amère, dont les lames sont jaune verdâtre.\nSynonyme : Nematoloma capnoides",
+   "description": "• Chapeau : de 3 à 6 cm, convexe puis plan convexe, à marge mince infléchie et très faiblement appendiculée au début, Chair blanchâtre à jaune olivacé pâle, saveur douce.\n• surface : sèche et lisse\n• couleur : jaunâtre, jaune brunâtre, centre brun orangé sale.\n• Lames : adnées et serrées ; de couleur blanchâtres passant au gris lilacin puis tirant sur le brun-violet.\n• Stipe : de couleur jaune pâle en haut avec un dégradé vers le fauve/rouille au pied. Texture élastique. Forme parfois flexueuse et plus ou moins courbe. Dimensions variables : 3-8 x 0,3-0,5 cm.\n• Cheilocystides (cystides marginales) fusiformes ou lagéniformes, apex obtus, 20-45 x 6-12 μm.\n• chrysocystides (cystides à inclusion réfringente, jaune dans l'ammoniaque et fixant le bleu de crésyl) ventrues à sommet en tétine, 25-35 x 8-15 μm."
+  },
+  "en": {
+   "intro": "Hypholoma capnoides, commonly known as the conifer tuft, is a mushroom in the family Strophariaceae. Found in both the Old and New World, it grows on decaying wood and is edible, though may resemble some poisonous species.",
+   "description": "The cap is up to 8 centimetres (3 inches) in diameter with yellow-to-orange-brownish or matt yellow colour, sometimes viscid. It is convex then flattens in age. The stipe is yellowish, somewhat rust-brown below, growing to 12 cm (4+3⁄4 in) long. The flesh is yellow. The taste is mild, compared to most Hypholomas which are bitter.\nThe gills are initially pale orangish-yellow, pale grey when mature, later darker purple to brown. The spore print is dark burgundy to brown.",
+   "habitat": "Like its poisonous relative H. fasciculare ('sulphur tuft'), H. capnoides grows in clusters on decaying wood, for example in tufts on old tree stumps, in North America, Europe, and Asia.",
+   "edibility": "Though edible when cooked, it could be confused with some poisonous species.",
+   "lookalikes": "The poisonous Hypholoma fasciculare (sulphur tuft) is more common in many areas. H. capnoides has greyish gills due to the dark color of its spores, whereas sulphur tuft has greenish gills. It could also perhaps be confused with the deadly Galerina marginata or the good edible Kuehneromyces mutabilis.\nAdditionally, it resembles members of Flammula and Pholiota."
+  }
+ },
+ "photo": {
+  "file": "photos/hypholoma-capnoides.webp",
+  "author": "Eric Steinert",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Hypholoma_capnoides.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1543695",
+  "gbifTaxonKey": 2533439,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hypholoma capnoides",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=175701328"
+  },
+  "englishWikipedia": {
+   "title": "Hypholoma capnoides",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381471852"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

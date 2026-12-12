@@ -1,0 +1,118 @@
+{
+ "id": "lactarius-subdulcis",
+ "scientificName": "Lactarius subdulcis",
+ "scientificNameAuthorship": "(Pers.) Gray",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire douceâtre",
+  "en": "Mild Milkcap"
+ },
+ "aliases": [
+  "Lactaire caoutchouc",
+  "Agaricus lactifluus var. subdulcis Pers.",
+  "Agaricus subdulcis Pers.",
+  "Agaricus subdulcis var. innocuus Pers.",
+  "Agaricus subdulcis var. querceti Pers.",
+  "Agaricus subdulcis var. rufus Pers.",
+  "Galorrheus subdulcis (Pers.) P.Kumm.",
+  "Lactarius innocuus (Pers.) J.Kickx f.",
+  "Lactarius oculatus (Peck) Burl.",
+  "Lactarius subdulcis f. primaria Fr.",
+  "Lactarius subdulcis var. badius Gillet",
+  "Lactarius subdulcis var. castaneorufus Viv.",
+  "Lactarius subdulcis var. cinnamomeus Gillet",
+  "Lactarius subdulcis var. concavus Lindblad",
+  "Lactarius subdulcis var. oculatus Peck",
+  "Lactarius subdulcis var. rufus Gillet",
+  "Lactifluus subdulcis (Pers.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 14057,
+   "byMonth": [
+    90,
+    6,
+    8,
+    11,
+    29,
+    169,
+    476,
+    1347,
+    3815,
+    5696,
+    2063,
+    347
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lactarius subdulcis, le lactaire douceâtre, est une espèce de champignons de la famille des Russulaceae."
+  },
+  "en": {
+   "intro": "Lactarius subdulcis, commonly known as the mild milkcap or beech milk cap, is an edible mushroom in the genus Lactarius. It is brown in colour, with a large number of gills and a particularly thin layer of flesh in the cap.\nMycorrhizal, the mushroom is found from late summer to late autumn at the base of beech trees in small groups or individually, where it is one of the two most common species of fungi. Alternatively, it can be found in large groups in fields, sometimes with more than a hundred individual mushrooms. It is found in Europe, and, despite previous research to the contrary, is absent in North America.\nAlthough considered edible, it is not particularly useful as food due to its ivy-like taste and the fact that more choice mushrooms will be easily found at the same time. L. subdulcis is known for its abundant, sweet-tasting milk that, unlike the latex of some of its relatives, does not stain fabric yellow.",
+   "description": "Lactarius subdulcis has a convex cap of 3–7 cm (1–3 in) across that later develops a depression. It sometimes has a small umbo, and in colour can be a reddish-brown, rusty or dark-cinnamon, later paling to buff, though darker in the middle. The cap can be fairly rigid to flexible, and smooth to slightly wrinkled. At first, the margin is incurved though it is sometimes slightly furrowed. The stem is 3–7 cm long and between 6 and 13 mm thick, and is generally cylindrical though can be club-shaped. The stem is sometimes furrowed lengthwise, and is generally the same colour as the cap, though paler at the top. The flesh is pale and there is only a thin layer in the cap. The crowded gills are adnate to slightly decurrent, and can be white or pink in colour. It has white, plentiful milk that does not stain fabrics yellow, differentiating it from other species of Lactarius, such as L. decipiens. It has a faint, oily scent.\nLactarius subdulcis has cream spore print with a slight salmon tinge. The spores are oval, with largish warts of around 1 micrometre (μm) which are joined by a well-developed network of mostly thin ridges. The spores measure 7.5–11 μm by 6.5–9 μm, and are amyloid or ellipsoid in shape.",
+   "habitat": "Lactarius subdulcis is found in Europe; it does not occur in North America, although a number of similar brownish-orange species were formerly classified under this species. It is found in broad-leaved woodland, especially on the floor at the base of beech trees. Along with L. vellereus, L. subdulcis is one of the most common agarics found with beech trees. The mushrooms can be found from late summer to late autumn, and are common. They are found individually, or in small groups. They can also be found in fields, generally appearing in large batches, with groups of over a hundred mushrooms not uncommon.",
+   "edibility": "Lactarius subdulcis has a mild taste with a slightly bitter after-taste. Though considered edible after cooking, it is not recommended, as it has a taste reminiscent of ivy. There are a number of other mushrooms that appear at the same time and in the same areas as L. subdulcis that are preferable to it, including L. mitissimus, meaning that L. subdulcis is not particularly useful as a foodstuff. The milk is one of distinguishing features, having a sweet taste that turns bitter in the mouth, with L. subdulcis being considered a sweet milk mushroom."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-subdulcis.webp",
+  "author": "Zonda Grattus, aka Luridiformis at en.wikipedia (the sole owner and",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lact.sub.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1724711",
+  "gbifTaxonKey": 9186214,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius subdulcis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208018159"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius subdulcis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1324940818"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

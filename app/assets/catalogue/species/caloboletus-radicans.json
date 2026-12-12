@@ -1,0 +1,138 @@
+{
+ "id": "caloboletus-radicans",
+ "scientificName": "Caloboletus radicans",
+ "scientificNameAuthorship": "(Pers.) Vizzini",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet radicant",
+  "en": "Rooting Bolete"
+ },
+ "aliases": [
+  "Boletus albidus Rocques",
+  "Boletus albidus Roques",
+  "Boletus albidus subsp. eupachypus Konrad",
+  "Boletus albidus var. communis Alb. & Schwein.",
+  "Boletus albidus var. constrictus Bolton",
+  "Boletus albidus var. constrictus Bolton ex Pers.",
+  "Boletus amarus Pers.",
+  "Boletus auricomus Chevall.",
+  "Boletus candicans Fr.",
+  "Boletus pachypus Fr.",
+  "Boletus pachypus var. albidus",
+  "Boletus pachypus var. amarus Fr.",
+  "Boletus pachypus var. candicans Inzenga",
+  "Boletus pachypus var. candicans Inzenga ex Sacc.",
+  "Boletus pachypus var. vitellinus (Pers.) Pers.",
+  "Boletus radicans (Pers.) Vizzini",
+  "Boletus radicans Pers.",
+  "Boletus radicans var. eupachypus (Konrad)",
+  "Boletus radicans var. pachypus (Fr.) Bon",
+  "Boletus radicans var. radicans",
+  "Boletus regius var. amarus (Pers.) Bigeard & Guillemin",
+  "Boletus sanguineipes Panzera",
+  "Boletus subtomentosus var. radicans Massee",
+  "Boletus vitellinus Pers.",
+  "Dictyopus albidus Quél.",
+  "Dictyopus amarus (Pers.) Quél.",
+  "Dictyopus pachypus (Fr.) Quél.",
+  "Dictyopus pachypus var. albidus (Roques) Quél.",
+  "Dictyopus pachypus var. candicans Quél., 1886",
+  "Suillus amarus (Pers.) Kuntze",
+  "Suillus pachypus (Fr.) Richon & Roze",
+  "Suillus radicans (Pers.) Kuntze",
+  "Tubiporus pachypus (Fr.) P.Karst.",
+  "Versipellis radicans (Pers.) Quél.",
+  "Xerocomus radicans (Pers.) Quél."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q4317894"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 7978,
+   "byMonth": [
+    16,
+    1,
+    7,
+    75,
+    20,
+    65,
+    1084,
+    3241,
+    2914,
+    521,
+    19,
+    15
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Caloboletus radicans, le Bolet radicant, autrefois Boletus albidus, est une espèce de champignons (Fungi) basidiomycètes du genre Caloboletus dans la famille des Boletaceae. Il est caractérisé par son chapeau blanc à brun, son pied radicant orné d'un fin réseau limité et sa chair amère bleuissante à la coupe.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de C. radicans sont les suivantes :\nSon chapeau mesure de 5 à 25 cm, plutôt massif, il est de couleur blanc, blanchâtre, gris-blanc, gris mastic, gris-beige, gris-brun à brun, d'aspect mat, velouté (soyeux fibrilleux au toucher), lisse ou alors très finement grumeleux. Sa marge est typiquement ondulée lobée, légèrement rabattue sur les tubes. Il n'est pas rare de le voir plus ou moins craquelé.\nL'hyménophore présente des tubes jaune pâle à jaune vif puis olivâtres, légèrement à nettement bleuissants. Les pores sont concolores, fins, ronds, jaunes puis olivâtres, nettement bleuissants, mais, par temps sec ce bleuissement est à peine perceptible, fugace, et l'hyménophore desséché peut perdre ses teintes jaunes pour prendre des teintes plus chaudes.\nSon stipe mesure 5 à 15 cm x 3 à 6 cm, souvent à base appointie, plus ou moins radicant, jaune à jaunâtre en haut, puis blanc jaunâtre à blanchâtre en descendant, parfois lavé de brunâtre ou parfois entièrement jaunâtre, devenant entièrement blanchâtre à blanc brunâtre par temps sec. Il peut parfois être taché ou ponctué de rougeâtre vineux. De forme très changeante, à base variablement radicante, il peut être fusiforme, obèse, en massue, cylindrique ou en cône inversé, ou alors d'aspect déformé-torturé avec la sécheresse. Il est généralement bleuissant au toucher, orné d'un fin réseau concolore. Le réseau est visible chez les jeunes mais il a tendance à s'effacer partiellement ou même entièrement chez les vieux sporophores.\nSa chair est jaunâtre ou blanchâtre, brunâtre à blanchâtre à la base, bleuissant rapidement assez uniformément ou alors juste dans le chapeau puis pâlissante, mais pouvant aussi avoir un bleuissement atténué ou alors quasiment absent par temps sec. Parfois rougeâtre dans la moitié inférieure du pied. L'odeur est plutôt désagréable et la saveur est généralement amère, mais variablement. La sporée est brun olivacé foncé.\nSes spores sont elliptiques fusiformes, lisses, couleur de miel, guttulées, mesurant 11 à 14,8 µm x 5 à 7 µm.",
+   "habitat": "C'est une espèce ectomycorhizienne, thermophile, poussant sous feuillus, surtout sous chênes, mais aussi sous hêtre, charme, tilleuls, bouleaux et châtaignier, sur sol calcaire, mais elle s'accommode cependant parfois aux terrains neutres. Poussant le plus souvent à l'étage collinéen, souvent dans les jardins, les avenues et les bords de chemin, souvent en troupes où même cespiteux, il n'est pas rare de la retrouver sous des chênes ou des tilleuls dans des parcs urbains. Elle a également la capacité de s'associer avec des hélianthèmes. Ce champignon est fréquent chaque année, en particulier dans toute la zone méridionale et tempérée, il est possible de le rencontrer dès le mois de juillet et tout l’été, même durant les périodes sèches, jusqu’en octobre. Il est possible de le retrouver aux côtés de Rubroboletus satanas et de Hemileccinum impolitum, avec lesquels il partage les préférences écologiques. C'est une espèce bien répandue dans toute l'Europe, rare en Scandinavie.",
+   "edibility": "Son amertume le rend non comestible, potentiellement émétique . Une étude réalisée en 2012 sur les intoxications aux champignons en Suisse par Katharina M. Schenk-Jaeger et ses collègues a révélé que Caloboletus radicans avait provoqué de graves symptômes gastro-intestinaux chez ceux qui en avaient consommé, notamment des vomissements récurrents et une diarrhée sanglante.",
+   "lookalikes": "Le Bolet radicant peut se confondre avec les espèces suivantes :\n• Le Bolet faux-radicant (Caloboletus kluzakii) extrêmement rare, au chapeau avec des légères teintes roses, à la couche sous-cuticulaire rouge-rose et au pied non radicant. Rarissime, amer, non comestible, potentiellement émétique\n• Le Bolet à beau pied (Caloboletus calopus), au pied nettement teinté de rouge et au réseau bien plus développé et saillant. Amer, non comestible, potentiellement émétique\n• Le Bolet pâle (Butyriboletus fechtneri) au pied typiquement cerné d'une zone rouge, au réseau mieux développé, à la chair bleuissante uniquement au-dessus des tubes à la coupe et à la saveur douce. Rare, sans intérêt alimentaire.\n• Le Bolet odorant (Lanmaoa fragrans) au chapeau marron, au pied lisse sans réseau et à l'odeur fruitée, non amer. Comestible.\n• Le Bolet blafard (Suillellus luridus) au chapeau brunâtre, aux pores orangés et au réseau très marqué, non amer. Les jeunes spécimens s'en distinguent assez facilement, cependant les anciens sporophores perdant leurs teintes peuvent prêter à confusion. Comestible cuit, toxique cru.\n• Le Bolet indigotier (Gyroporus cyanescens), à teinte beige uniforme, sans jaune, au pied lisse sans réseau et au pied caverneux à la coupe. Comestible cuit, jeune, après évaluation approfondie de l'état de conservation.\n• Le Bolet soufré (Buchwaldoboletus sphaerocephalus), très rare, sans réseau, également à la chair bleuissante et aux teintes crème jaunâtre, mais poussant sur bois ou sciure de conifères. Rarissime, sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Caloboletus radicans, also known as the rooting bolete or whitish bolete, is a large ectomycorrhizalfungus found in Europe under broad-leaved trees, fruiting during the summer and autumn months. It has a pale buff or greyish-white cap, yellow pores and a stout stipe, and stains intensely blue when handled or cut. Bitter and inedible, it can cause severe vomiting and diarrhoea if eaten. Until 2014 it was placed in genus Boletus, but has since been transferred to the new genus Caloboletus based on molecularphylogenetic data.",
+   "description": "The cap diameter ranges from 7.5 to 30 cm (3.0 to 11.8 in) across, and is usually dirty white, greyish-white, ivory white or buff, downy at first, but often finely cracking at the centre as the cap expands. The stipe is 5–8 cm (2.0–3.1 in) tall by 3–4 cm (1.2–1.6 in) wide, usually swollen or barrel-shaped when young, but soon becoming elongated and more or less fusiform, with a tapering base usually rooting into the substrate. The apex is typically bright lemon yellow, but fading below. There is a light straw-coloured reticulation at the upper part of the stipe, though in rare occasions this may be indistinct. The flesh is pale yellow, somewhat paler whitish to straw-coloured in the cap, instantly turning dark blue when cut. The pores are lemon yellow, small and rounded, bruising blue when touched or injured. The spore print is olivaceous walnut-brown.\nMicroscopically, it has ellipsoid to fusiform spores measuring 11.5–14 × 4–5.5 μm. The hyphal structure of the cap is a trichodermium of interwoven septate hyphae, often finely incrusted.",
+   "habitat": "Fruiting during warm spells in the summer and early autumn, Caloboletus radicans is ecologically versatile. It forms ectomycorrhizal associations with a wide range of broad-leaved trees, including oaks (Quercus), beech (Fagus), hornbeam (Carpinus), chestnut (Castanea) and lime (Tilia). It grows on both calcareous (chalk) and acidic soils in southern England (where it is common) and across much of Europe.",
+   "edibility": "The mushroom is inedible due to its intense bitterness. A 2012 study on mushroom poisoning in Switzerland by Katharina M. Schenk-Jaeger and colleagues, found Caloboletus radicans to have caused severe gastrointestinal symptoms to those who had consumed it, including recurrent vomiting and bloody diarrhoea."
+  }
+ },
+ "photo": {
+  "file": "photos/caloboletus-radicans.webp",
+  "author": "Luridiformis at English Wikipedia",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bol006.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q64785775",
+  "gbifTaxonKey": 7550396,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet radicant",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=228778831"
+  },
+  "englishWikipedia": {
+   "title": "Caloboletus radicans",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1280180064"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

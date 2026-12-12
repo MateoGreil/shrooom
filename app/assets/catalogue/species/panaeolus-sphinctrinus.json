@@ -1,0 +1,138 @@
+{
+ "id": "panaeolus-sphinctrinus",
+ "scientificName": "Panaeolus sphinctrinus",
+ "scientificNameAuthorship": "(Fr.) Quél.",
+ "family": "Bolbitiaceae",
+ "name": {
+  "fr": "Panéole papilionacé",
+  "en": "Petticoat Mottlegill"
+ },
+ "aliases": [
+  "Agaricus campanulatus Bull.",
+  "Agaricus campanulatus Fr.",
+  "Agaricus campanulatus L.",
+  "Agaricus equinus Pers.",
+  "Agaricus papilionaceus Bull.",
+  "Agaricus papilionaceus subsp. stillaris Fr.",
+  "Agaricus papilionaceus var. equinus Pers.",
+  "Agaricus papilionaceus var. major Alb. & Schwein.",
+  "Agaricus retirugis Fr.",
+  "Agaricus retirugis var. elongatus Peck",
+  "Agaricus retirugus Fr.",
+  "Agaricus sphinctrinus Fr.",
+  "Amanita campanulata (L.) Roussel",
+  "Campanularius campanulatus (L.) Earle",
+  "Campanularius campanulatus (L.) Earle ex Murrill",
+  "Chalymmota campanulata (L.) P.Karst.",
+  "Chalymmota papilionacea (Bull.) P.Karst.",
+  "Chalymmota retirugis (Fr.) Henn.",
+  "Chalymmota retirugis (Fr.) P.Karst.",
+  "Chalymmota sphinctrina (Fr.) P.Karst.",
+  "Copelandia papilionacea (Bull.) Bres.",
+  "Coprinarius campanulatus (L.) Quél.",
+  "Coprinarius campanulatus var. retirugis (Fr.) Quél.",
+  "Coprinarius campanulatus var. sphinctrinus (Fr.) Quél.",
+  "Coprinarius papilionaceus (Bull.) Quél.",
+  "Coprinus papilionaceus (Bull.) Gray",
+  "Galerula campanulata (Fr.) S.Imai",
+  "Panaeolus campanulatus (Fr.) Gillet",
+  "Panaeolus campanulatus (L.) Quél.",
+  "Panaeolus campanulatus subsp. sphinctrinus (Fr.) Quél., 1888",
+  "Panaeolus campanulatus var. ealaensis Beeli",
+  "Panaeolus campanulatus var. elatior Brunaud",
+  "Panaeolus campanulatus var. retirugis (Fr.) Costantin & L.M.Dufour",
+  "Panaeolus campanulatus var. retirugis (Fr.) Quél.",
+  "Panaeolus campanulatus var. sphinctrinus (Fr.) Quél.",
+  "Panaeolus campanulatus var. stillaris (Fr.) Sacc.",
+  "Panaeolus papilionaceus subsp. papilionaceus",
+  "Panaeolus papilionaceus var. capitatocystis E.Ludw.",
+  "Panaeolus papilionaceus var. microsporus Speg.",
+  "Panaeolus papilionaceus var. parvisporus Ew.Gerhardt",
+  "Panaeolus papilionaceus var. retirugis (Fr.) Gminder",
+  "Panaeolus retirugis (Fr.) Gillet",
+  "Panaeolus retirugis (Fr.) Quél.",
+  "Panaeolus retirugis var. elongatus Peck",
+  "Panaeolus retirugus (Fr.) Gillet",
+  "Panaeolus sphinctrinus (Fr.) Quél.",
+  "Psilocybe campanulata (L.) Kuntze",
+  "Panaeolus papilionaceus (Bull.) Quél."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1169875"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 15006,
+   "byMonth": [
+    241,
+    52,
+    175,
+    598,
+    1015,
+    996,
+    1235,
+    1782,
+    2894,
+    3861,
+    1816,
+    341
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Panaeolus sphinctrinus, le panéole à gaine, aussi connu sous le nom de panéole du fumier, est une espèce de champignonsbasidiomycètes humicoles croissant en été et à l'automne, dans les champs bien fertilisés par les bouses ou autres crottins.",
+   "description": "Le chapeau (1–5 cm de diamètre) est gris-cendré à gris-brunâtre. Il est caractérisé par sa forme en cloche dite de téton. Les lamelles sont gris bleuâtre. Le pied (4–15 cm de long x 0,4 cm) est gris rouillé ou semblable au chapeau. C'est une espèce à sporée noire."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/panaeolus-sphinctrinus.webp",
+  "author": "Unknown author",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Panaeolus_papilionaceus_var._parvisporus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q14426282",
+  "gbifTaxonKey": 3317061,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Panaeolus papilionaceus (Bull.) Quél."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Panaeolus sphinctrinus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=171391970"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

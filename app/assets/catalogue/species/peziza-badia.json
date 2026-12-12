@@ -1,0 +1,110 @@
+{
+ "id": "peziza-badia",
+ "scientificName": "Peziza badia",
+ "scientificNameAuthorship": "Pers.",
+ "family": "Pezizaceae",
+ "name": {
+  "fr": "Pézize baie",
+  "en": "Bay Cup"
+ },
+ "aliases": [
+  "Pézize brune",
+  "Peziza badia",
+  "Aleuria badia (Pers.) Gillet",
+  "Galactinia badia (Pers.) Arnould",
+  "Galactinia badia (Pers.) Boud.",
+  "Helvella cochleata Bolton",
+  "Peziza badia Pers.",
+  "Peziza badia subsp. badia",
+  "Peziza badia var. terrestris Alb. & Schwein.",
+  "Peziza badia var. truncigena Pers.",
+  "Plicaria badia (Pers.) Fuckel",
+  "Plicaria badia var. brunnea Velen.",
+  "Plicaria badia var. montana Velen.",
+  "Pustularia badia (Pers.) Lambotte",
+  "Scodellina badia (Pers.) Gray",
+  "Legaliana badia (Pers.) Van Vooren"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5715,
+   "byMonth": [
+    36,
+    7,
+    27,
+    92,
+    57,
+    151,
+    604,
+    1470,
+    1735,
+    1154,
+    290,
+    92
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Pézize baie (Peziza badia) est un champignonascomycète de la famille des pézizacées.",
+   "description": "Cette pézize a une hauteur de 1 à 3 cm. Son pied minuscule est caché par l'apothécie érigée de 2 à 8 cm de diamètre formant un réceptacle en forme de coupe qui s'étale avec l'âge et devient irrégulière, lobée. La face interne correspond à l'hyménium brun châtaigne virant au brun-olive, produisant une sporée blanche. La face externe vésiculeuse est brun ocre puis brun rougeâtre et foncée, d'où son nom vernaculaire de Pézize noirâtre. La chair mince et brun rouge renferme un suc aqueux.",
+   "habitat": "Cette pézize vient en fin d'été et en automne sur les bords de chemins, de fossés, dans des endroits très humides (bois de bouleaux ou de conifères, tourbières).",
+   "edibility": "Toxique à l'état cru, elle est un comestible agréable une fois cuite."
+  },
+  "en": {
+   "intro": "Legaliana badia is a species of apothecialfungus belonging to the family Pezizaceae. This is one of the more familiar of the cup fungi of Europe, appearing from August to November as irregular dark brown cups up to 8 centimetres (3 in) wide and 2 cm (3⁄4 in) tall, often in small groups, on soil in woodland. The species tends to be seen more frequently on sandy soils and favours bare ground, e.g. at the sides of paths. This is a frequently observed European species with scattered records from many other parts of the world.\nRoger Phillips lists the species as inedible, but Tiffany Francis-Baker says it can be cooked and supplemented with other ingredients."
+  }
+ },
+ "photo": {
+  "file": "photos/peziza-badia.webp",
+  "author": "Bernd Haynold",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peziza_badia_080408.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q3412104",
+  "gbifTaxonKey": 12081600,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Legaliana badia (Pers.) Van Vooren"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Pézize baie",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=212150481"
+  },
+  "englishWikipedia": {
+   "title": "Legaliana badia",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1324285748"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

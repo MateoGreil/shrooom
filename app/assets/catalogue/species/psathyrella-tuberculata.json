@@ -1,0 +1,95 @@
+{
+ "id": "psathyrella-tuberculata",
+ "scientificName": "Psathyrella tuberculata",
+ "scientificNameAuthorship": "(Pat.) A.H.Sm.",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Hypholoma tuberculatum Pat.",
+  "Psathyrella tuberculata (Pat.) A.H.Sm.",
+  "Stropharia tuberculata (Pat.) Morgan",
+  "Candolleomyces tuberculatus (Pat.) D.Wächt. & A.Melzer"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 72,
+   "byMonth": [
+    7,
+    1,
+    3,
+    5,
+    9,
+    7,
+    4,
+    5,
+    9,
+    9,
+    9,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Psathyrella tuberculata est une espèce de vrais champignons (Eumycètes) de la famille des Psathyrellaceae. Il s'agit d'un champignon tropical comestible présent à l'Est des Amériques et en Afrique de l'Ouest. En 2020, une étude de la famille des Psathyrellaceae le place dans le genre Candolleomyces sous le nom Candolleomyces tuberculatus.",
+   "description": "Les sporophores (partie d’un champignon sortant du sol) forment des touffes. Un champignon est rarement isolé. Le chapeau mesure de 2,5 à 4 cm de diamètre, il est mince, subglobuleux à ovoïde puis convexe. La marge du chapeau est infléchie puis incurvée, irrégulièrement ondulée, striée. Il peut y avoir un mamelon plus prononcé au centre du chapeau. Le revêtement est brun à l’état humide, blanc à blanchâtre sali à la marge, crème à brun clair vers le centre du chapeau, parfois taché de brun foncé, glabre à l’exception de fines écailles blanches granuleuses. Le pied mesure 3,1-9,3 × 0,2-0,5 cm, il est central, droit ou courbé à la base, creux et blanc. Ce pied porte un anneau simple (que les autres espèces du genre Psathyrella n’ont pas), fixe, mince, fragile, blanc, dont la marge est souvent salie de brun. Les lamelles (zone sous le chapeau) sont serrées entre elles, blanches à brun rougeâtre. L’odeur du champignon est agréable, son goût, prononcé, aussi. Ce champignon se nourrit de matière végétale en décomposition qu’il dégrade (écologie dite saprophyte).",
+   "habitat": "Psathyrella tuberculata a une distribution assez vaste autour de l'océan Atlantique allant de l'Est de l'Amérique du Nord à l'Est de l'Amérique du Sud ainsi qu'à l'Ouest de l'Afrique. En Afrique, il est présent du Sénégal à l’Ouganda voire jusqu'au Rwanda, en passant par la Côte d’Ivoire et le Bénin et le Sud du Mali. On le trouve surtout sur du bois mort en forêt dense humide, de montagne, ou en forêt secondaire."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/psathyrella-tuberculata.webp",
+  "author": "Biól. Obed Palagot Echavarria (aka. Paleo )",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Candolleomyces_tuberculatus_(Veracruz,_M%C3%A9xico)_1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q81030200",
+  "gbifTaxonKey": 12232642,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Candolleomyces tuberculatus (Pat.) D.Wächt. & A.Melzer"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Psathyrella tuberculata",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=210158158"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

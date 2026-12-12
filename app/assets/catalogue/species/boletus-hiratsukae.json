@@ -1,0 +1,69 @@
+{
+ "id": "boletus-hiratsukae",
+ "scientificName": "Boletus hiratsukae",
+ "scientificNameAuthorship": "Nagas.",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Boletus hiratsukae, est une espèce de champignons appartenant aux basidiomycètes du genre Boletus dans la famille des Boletaceae. Ce cèpe, endémique des forêts de Pins et de Chênes du Japon, est décrit par Eiji Nagasawa en 1994 et dédié au professeur Naohide Hiratsuka.",
+   "description": "Son chapeau convexe mesure de 6 à 15 cm, s'étalant à la croissance. Sa cuticule est gris-violacé, puis franchement gris foncé à brun avec l'âge. Sa chair est blanche, immuable à la coupe ; son odeur est imperceptible. Son hyménium présente des pores blanc, puis jaune pâle et enfin olive en vieillissant. Son stipe est brun foncé et réticulé de veines blanches vers le haut.\nBoletus hiratsukae peut être confondu avec Boletus reticulatus dont le stipe est beaucoup plus fortement réticulé. Il existe également des confusions avec Boletus violaceofuscus.",
+   "habitat": "Boletus hiratsukae est endémique du Japon où il pousse en association mycorhizienne avec les Pins et les Chênes. Il fructifie en automne.",
+   "edibility": "Boletus hiratsukae est un excellent comestible. Cependant, l'espèce est plutôt rare et il n'existe pas de tradition mycophagique la concernant."
+  },
+  "en": {
+   "intro": "Boletus hiratsukae is a basidiomycete fungus of the genus Boletus found in Japan. Described by Japanese mycologist Eiji Nagasawa in 1994, it is named after Naohide Hiratsuka. It is characterized by a grey-purple then brown pileipellis and a reticulated stem near the hymenium. It is close to Boletus edulis.",
+   "description": "B. hiratsukae is identified by a dark brown to sooty color of both the pileus and stipe, a \"dry, pruinose-subvelutinous pileus without any rugosity throughout its development,\" and a \"palisade trichodermium structure of pileipellis\" where hyphae often form a bead-like structure with short, inflated terminal and sub-terminal cells.\nThe pileus is 5 to 13 cm in length and is occasionally depressed when old. The stem is purplish gray but turns distinctly dark gray to brown with age. The flesh is white, also when cut, with no distinct smell. The stipe is dark brown, reticulated with white veins towards the top of the stipe.\nPopulations of Boletus variipes found east of the Rocky Mountains are sister species to B. hiratsukae, with B. variipes from Central America and southeastern North America sister to the combined lineage. Within the genus Boletus, B. hiratsukae resembles B. aereus and B. variipes Pk. var. fagicola.",
+   "habitat": "B. hiratsukae is rarely solitary and has been known to reside near conifers."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-hiratsukae.webp",
+  "author": "lxjfx (Mushroom Observer)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_hiratsukae_(Tsukuba,_Ibaragi,_Japan).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909345",
+  "gbifTaxonKey": 6015983,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus hiratsukae",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=229479806"
+  },
+  "englishWikipedia": {
+   "title": "Boletus hiratsukae",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1314208401"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

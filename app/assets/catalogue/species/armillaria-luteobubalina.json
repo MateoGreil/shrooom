@@ -1,0 +1,100 @@
+{
+ "id": "armillaria-luteobubalina",
+ "scientificName": "Armillaria luteobubalina",
+ "scientificNameAuthorship": "Watling & Kile",
+ "family": "Physalacriaceae",
+ "name": {
+  "fr": null,
+  "en": "Australian honey fungus"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "region": "World",
+  "observations": {
+   "total": 2089,
+   "byMonth": [
+    3,
+    3,
+    29,
+    148,
+    1102,
+    664,
+    119,
+    15,
+    1,
+    2,
+    2,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Armillaria luteobubalina est une espèce de champignonsbasidiomycètes de la famille des Physalacriaceae, essentiellement présente en Australie."
+  },
+  "en": {
+   "intro": "Armillaria luteobubalina, commonly known as the Australian honey fungus, is a species of root rot fungus in the family Physalacriaceae.\nIt was first described in 1978, after having been discovered several years earlier growing in a Eucalyptus plantation in southeastern Australia. It distinguished itself from other known Australian Armillaria species by its aggressive pathogenicity. It may take years for infected trees to show signs of disease, leading to an underestimation of disease prevalence. Studies show that the spread of disease in eucalypt forests is associated with infected stumps left following logging operations. Although several methods have been suggested to control the spread of disease, they are largely economically or environmentally unfeasible. Phylogenetic analyses have determined that A. luteobubalina is closely related to A. montagnei and that both of these species are in turn closely related to the Brazilian species A. paulensis. The distribution of A. luteobubalina suggests that it is an ancient species that originated before the separation of the precursor supercontinent Gondwana.\nThe fruit bodies have cream- to tan-coloured caps that grow up to 10 cm (4 in) in diameter and stems that measure up to 20 cm (8 in) long by 1.5 cm (1 in) thick. Widely distributed in southern Australia, the fungus is responsible for a disease known as Armillaria root rot, a primary cause of Eucalyptus tree death and forest dieback. It is the most pathogenic and widespread of the six Armillaria species found in Australia. The fungus has also been collected in Argentina and Chile. It appears at the base of infected trees and other woody plants in autumn (March–April). The fungus is dispersed through spores produced on gills on the underside of the caps, and also by growing vegetatively through the root systems of host trees. The ability of the fungus to spread vegetatively is facilitated by an aerating system that allows it to efficiently diffuse oxygen through rhizomorphs—rootlike structures made of dense masses of hyphae. The fruit bodies are edible, but require cooking to remove the bitter taste.",
+   "description": "Up to 10 cm (4 in) in diameter, the cap is convex to flattened in shape with a central umbo (a rounded elevation) and is various shades of cream, yellow and tan. The cap surface is covered with darker scales and feels rough to the touch. The cap edge, or margin, is rolled inward in young specimens. The crowded gills are sinuate and white to cream in colour initially, brownish-cream or pinkish brown in maturity, and sometimes with yellow or rust-coloured marks close to the margins. The stem is central (that is, it joins the cap in the centre) and is up to 20 cm (8 in) long by 1.5 cm (1 in) thick. It is slightly thicker at its base than its apex, sometimes almost bulb-like. The stem surface is streaked with fibrils that run up and down its length. It has a floppy yellow wool-like ring which may develop irregular, jagged edges with time. The flesh is white, and in the stem has a woolly or stringy consistency.\nThe spore print is white when fresh, but becomes more cream-coloured when dry. The smooth spores are oval to ellipsoid, hyaline (translucent), non-amyloid (meaning they do not absorb iodine from Melzer's reagent), and typically measure 6.5–7.5 by 4.5–5.5 μm. The basidia (spore-bearing cells) are thin-walled, hyaline, and lack clamp connections at their bases. They are usually four-spored but occasionally two-spored, with sterigmata (projections that attach to the spores) up to 4 μm long. The cheilocystidia (cystidia that occur on the edge of a gill) are mostly club-shaped, thin-walled, hyaline, and measure 15–30 by 6–10 μm.",
+   "habitat": "Armillaria luteobubalina has been recorded in southeastern Australia, from the southeastern corner of Queensland through eastern New South Wales and across Victoria into southeastern South Australia. It also occurs in Tasmania and southwestern Western Australia. Those of the karri forests (consisting largely of the species E. diversicolor) of the southwest have paler and yellower caps than those in the jarrah forests (which contain predominantly Eucalyptus marginata) further north. The fruit bodies arise on wood, especially on stumps or around the base of trees, and often in huge numbers. They usually appear between April and July, although most production occurs in the second half of May. Abundant in woodlands, it can invade gardens and orchards, where it can attack many woody plants. The honey fungus infected and killed many plants near tuart trees (Eucalyptus gomphocephala) which had been cut down near Kings Park in suburban Perth.Armillaria luteobubalina is commonly found in eucalyptus forests in Australia, and is thought to be the most pathogenic and most widespread Armillaria species in the major western Australian forest types. The mushroom has also been reported from southern South America, in Argentina and Chile. A 2003 study of the molecular phylogenetics and pattern of its distribution in South America and Australia indicate that A. luteobubalina is an ancient species, originating before the separation of the precursor supercontinent Gondwana. Genetic differences between isolates in the South American and Australian populations indicate a long period of geographical separation, and the authors suggest that they \"later might be regarded as independent taxa\".",
+   "lookalikes": "Five other Armillaria species are found in Australia. Within the range of A. luteobubalina, A. hinnulea is restricted to gully habitats. A. fumosa is a rarer species found only in poorly drained or seasonally wet locations.A. luteobubalina and A. montagnei share cap features and a similar unpleasant flavour, but the latter species has an olive-tinged cap, larger spores (9.5–11 by 5.5–7 μm compared to 6.5–7.5 by 4.5–5.5 μm) and a more conspicuous annulus than those found in A. luteobubalina. The morphology of the vegetative structures of A. limonea is distinctly different than A. luteobubalina, and can be used to distinguish the two species.A. novae-zelandiae has a sticky more flattened cap and stem below the ring and is found in wet forests, and A. pallidula is a species with cream gills maturing to pale pink found in tropical Australia arising from dead tree stumps or the roots of dead or living trees.A. luteobubalina is the only Armillaria species which occurs in Western Australia. Distinguishing Australian species is economically important, because A. luteobubalina is more pathogenic than the other members of the genus. A molecular diagnostic test, developed in 2002, can accurately identify each species using DNA extracted from its mycelia. Before this, species identification was limited to times when fruit bodies were in season. This technology also revealed a variation in the molecular material of A. luteobubalina that suggested sexual reproduction."
+  }
+ },
+ "photo": {
+  "file": "photos/armillaria-luteobubalina.webp",
+  "author": "Lord Mayonnaise (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Armillaria_luteobubalina_67510.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2709730",
+  "gbifTaxonKey": 2536890,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Armillaria luteobubalina",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=154419608"
+  },
+  "englishWikipedia": {
+   "title": "Armillaria luteobubalina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1331451341"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "grifola-frondosa",
+ "scientificName": "Grifola frondosa",
+ "scientificNameAuthorship": "(Dicks.) Gray",
+ "family": "Grifolaceae",
+ "name": {
+  "fr": "Polypore en touffes",
+  "en": "Hen Of The Woods"
+ },
+ "aliases": [
+  "Polypore en touffe",
+  "Poule des Bois",
+  "polypore en touffe; poule des bois",
+  "Maitaké",
+  "Agaricus frondosus (Dicks.) Schrank",
+  "Boletus cristatus Gouan",
+  "Boletus cristatus var. floriformis Pers.",
+  "Boletus elegans Bolton",
+  "Boletus frondosus Dicks.",
+  "Boletus frondosus Pers.",
+  "Boletus frondosus Schrank",
+  "Boletus intybaceus Baumg.",
+  "Caloporus frondosus (Dicks.) Quél.",
+  "Caloporus intybaceus (Fr.) Quél.",
+  "Cladodendron frondosum (Dicks.) Lázaro Ibiza",
+  "Cladomeris frondosa (Dicks.) Quél.",
+  "Cladomeris intybacea (Baumg.) Quél.",
+  "Fungus squamatin-incumbens Paulet",
+  "Grifola albicans Imazeki",
+  "Grifola frondosa f. intybacea (Fr.) Pilát",
+  "Grifola frondosa f. intybacea Fr.",
+  "Grifola frondosa subsp. frondosa",
+  "Grifola frondosa subsp. intybacea (Fr.) Cetto, 1987",
+  "Grifola frondosa subsp. intybacea (Fr.) Pilát, 1934",
+  "Grifola intybacea (Fr.) Imazeki",
+  "Grifola intybacea Anon.",
+  "Merisma frondosum (Dicks.) Gillet",
+  "Merisma intybaceus (Fr.) Gillet",
+  "Polypilus frondosus (Dicks.) P.Karst.",
+  "Polypilus frondosus subsp. intybaceus (Fr.) Bondartsev, 1953",
+  "Polypilus intybaceus (Fr.) P.Karst.",
+  "Polyporus albicans (Imazeki) Teng",
+  "Polyporus barrelieri Viv.",
+  "Polyporus frondosus (Dicks.) Fr.",
+  "Polyporus frondosus Dicks.",
+  "Polyporus frondosus var. intybaceus (Fr.) Anon.",
+  "Polyporus intybaceus Fr."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "allergenic",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "allergenic"
+   }
+  ]
+ },
+ "ecology": [
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 16472,
+   "byMonth": [
+    194,
+    117,
+    78,
+    131,
+    49,
+    64,
+    52,
+    195,
+    3241,
+    9229,
+    2610,
+    512
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Grifola frondosa (syn. Polyporus frondosus Dicks. ex Fr.), le Polypore en touffe ou Poule des bois, est une espèce de champignonsbasidiomycètes de la famille des Meripilaceae. Blanc ou brun, il ressemble à un corail.",
+   "description": "Sa fructification forme une masse pouvant aller jusqu'à 50 cm de diamètre, constituée par de nombreux chapeaux issus des ramifications d'un tronc très court. Les chapeaux charnus (contrairement aux chapeaux coriaces pluriannuels des autres polypores) sont plats, en forme de spatule ou d'éventail. Leur face supérieure est gris-brun et striée. La face inférieure est constituée de pores courts et très fins. Les pores sont décurrents jusqu'à l'insertion aux branches.\nAdulte, ce champignon peut peser jusqu'à plusieurs dizaines de kilos.\nLa chair est blanche et un peu fibreuse. Récolté jeune, c'est un champignon comestible très prisé en raison de son abondance et de son identification aisée, avant que sa chair ne devienne vite coriace à élastique."
+  },
+  "en": {
+   "intro": "Grifola frondosa, also known as hen-of-the-woods, sheep's head,ram's head, or maitake (舞茸, \"dancing mushroom\") in Japanese, is a polypore mushroom that grows at the base of trees, particularly old growth oaks or maples. It is native to China, Europe, and North America.\nIt is an edible mushroom long used in East Asian cuisine and studied for its potential health benefits, though no high-quality clinical evidence supports its medicinal use.",
+   "description": "G. frondosa grows from an underground tuber-like structure known as a sclerotium, about the size of a potato. The fruiting bodies form clumps up to 50 cm (20 in) or rarely larger, possibly up to 150 cm (60 in). The mushrooms toughen as they mature.\nThe caps are grayish-brown, often curled or spoon-shaped, with wavy margins and 2–10 cm (1–4 in) broad. The undersurface of each cap bears about one to three pores per millimeter, with the tubes rarely deeper than 3 mm (1⁄8 in). The cream-coloured stipe (stalk) has a branchy structure. The spore print is white.",
+   "habitat": "It is native to China, Europe (August to October), and eastern North America (from September to October).\nIt occurs most prolifically in eastern North America, but has been found as far west as Idaho.\nLike the sulphur shelf mushroom, G. frondosa is a perennial fungus that often grows in the same place for several years in succession.",
+   "lookalikes": "G. frondosa is a very distinct mushroom except for its cousin, the black staining mushroom, which is similar in taste but rubbery. Edible species which look similar to G. frondosa include Meripilus sumstinei (which stains black), Sparassis spathulata and Laetiporus sulphureus, another edible bracket fungus that is commonly called chicken of the woods or \"sulphur shelf\". Polyporus umbellatus has distinct roundish caps."
+  }
+ },
+ "photo": {
+  "file": "photos/grifola-frondosa.webp",
+  "author": "Pethan at Dutch Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Eikhaas.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1165686",
+  "gbifTaxonKey": 2540800,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Polypore en touffe",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240298166"
+  },
+  "englishWikipedia": {
+   "title": "Grifola frondosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1379552763"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "psathyrella-piluliformis",
+ "scientificName": "Psathyrella piluliformis",
+ "scientificNameAuthorship": "(Bull.) P.D.Orton",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": "Hypholome hydrophile",
+  "en": "Common Stump Brittlestem"
+ },
+ "aliases": [
+  "Psathyrelle hydrophile",
+  "Psathyrella piluliformis",
+  "? piluliforme Bull.",
+  "Agaricus hydrophilus Bull.",
+  "Agaricus piluliformis Bull.",
+  "Agaricus piluliformis Bull. ex Fr.",
+  "Agaricus spadiceus var. hydrophilus (Bull.) Fr.",
+  "Agaricus stipatus var. hydrophilus (Bull.) Fr.",
+  "Armillaria piluliformis (Bull.) Gillet",
+  "Bolbitius hydrophilus (Bull.) Fr.",
+  "Drosophila appendiculata subsp. pilulaeformis (Bull.) Kühner & Romagn., 1953",
+  "Drosophila appendiculata subsp. piluliformis (Bull.) Kühner & Romagn., 1953",
+  "Drosophila appendiculata var. piluliformis (Bull.) Kühner & Romagn., 1953",
+  "Drosophila hydrophila (Bull.) Quél.",
+  "Drosophila hydrophila subsp. hydrophila",
+  "Drosophila hydrophila subsp. piluliformis (Bull.) Quél., 1886",
+  "Drosophila hydrophila var. piluliformis (Bull.) Quél.",
+  "Drosophila piluliformis (Bull.) Quél.",
+  "Drosophila subpapillata (P.Karst.) Kühner & Romagn.",
+  "Hypholoma appendiculatum Kühner & Romagn.",
+  "Hypholoma hydrophila subsp. piluliformis (Bull.) Anon.",
+  "Hypholoma hydrophilum (Bull.) Quél.",
+  "Hypholoma piluliforme (Bull.) Gillet",
+  "Hypholoma piluliformis (Bull.) Gillet",
+  "Hypholoma subpapillatum P.Karst.",
+  "Psathyra hydrophila (Bull.) G.Bertrand",
+  "Psathyra hydrophila (Bull.) Singer",
+  "Psathyrella appendiculata Kühner, Romagn. & M.M.Moser",
+  "Psathyrella appendiculata subsp. piluliformis (Bull.) Svrcek & Kubicka, 1964",
+  "Psathyrella appendiculata var. piluliformis (Bull.) Kühner & Romagn.",
+  "Psathyrella appendiculata var. piluliformis (Bull.) Svrček & Kubička",
+  "Psathyrella hydrophila (Bull.) Maire",
+  "Psathyrella hydrophila subsp. piluliformis (Bull.) Anon.",
+  "Psathyrella hydrophila var. piluliformis Anon.",
+  "Psathyrella pilulifera (Bull.) P.D.Orton",
+  "Psathyrella piluliformis f. minima J.Aug.Schmitt",
+  "Psathyrella piluliformis var. rugosa J.Aug.Schmitt",
+  "Psathyrella piluliformis var. sterilis J.Aug.Schmitt",
+  "Psathyrella subpapillata (P.Karst.) Romagn.",
+  "Psathyrella subpapillata (P.Karst.) Schulm., 1955",
+  "Psilocybe hydrophilus (Bull.) Gillet",
+  "Psilocybe piluliforme (Bull.) Anon."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 14288,
+   "byMonth": [
+    238,
+    66,
+    89,
+    98,
+    103,
+    132,
+    172,
+    520,
+    3081,
+    6462,
+    2756,
+    571
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La psathyrelle hydrophile (Psathyrella piluliformis) est un champignonagaricomycète du genrePsathyrella et de la famille des Psathyrellaceae."
+  },
+  "en": {
+   "intro": "Psathyrella piluliformis, commonly known as the clustered brittlestem, is a species of agaric fungus in the family Psathyrellaceae.",
+   "description": "It produces fruit bodies (mushrooms) with broadly convex caps measuring 2–5 cm (3⁄4–2 inches) in diameter. The caps are chestnut to reddish brown, the color fading with age and with dry weather. Fragments of the partial veil may remain on the cap margin, and as a wispy band of hairs on the stipe.\nThe closely spaced gills have an adnate attachment to the stipe. They are initially tan until the spores mature, when the gills turn dark brown. The stipe is 2–7 cm tall and 3–7 mm wide, white, smooth, hollow, and bulging at the base. The spore print is dark brown, sometimes purplish.",
+   "habitat": "Fruiting occurs in clusters at the base of hardwood stumps.",
+   "lookalikes": "Similar species include Psathyrella carbonicola, P. longipes, P. longistriata, P. multipedata, P. spadicea, and Parasola conopilus."
+  }
+ },
+ "photo": {
+  "file": "photos/psathyrella-piluliformis.webp",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Psathyrella_piluliformis_G6.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2546601",
+  "gbifTaxonKey": 2534836,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Psathyrelle hydrophile",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=157720188"
+  },
+  "englishWikipedia": {
+   "title": "Psathyrella piluliformis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389443384"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

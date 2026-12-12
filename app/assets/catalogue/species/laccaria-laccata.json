@@ -1,0 +1,224 @@
+{
+ "id": "laccaria-laccata",
+ "scientificName": "Laccaria laccata",
+ "scientificNameAuthorship": "(Scop.) Cooke",
+ "family": "Hydnangiaceae",
+ "name": {
+  "fr": "Clitocybe laqué",
+  "en": "Deceiver"
+ },
+ "aliases": [
+  "Agaricus amethysteus Bull.",
+  "Agaricus amethysteus var. rubellus J.Kickx f.",
+  "Agaricus amethystinus var. incanus (Bull.) Pers.",
+  "Agaricus farinaceus Huds.",
+  "Agaricus farinaceus subsp. rosellus Pers., 1801",
+  "Agaricus farinaceus var. ochreorufus Alb. & Schwein.",
+  "Agaricus farinaceus var. rosellus Pers.",
+  "Agaricus incanus Bull.",
+  "Agaricus janthinus Batsch",
+  "Agaricus laccatus Scop.",
+  "Agaricus laccatus subsp. amethysteus (Bull.) Berk. & Broome, 1871",
+  "Agaricus laccatus subsp. laccatus",
+  "Agaricus laccatus var. amethysteus (Bull.) Berk. & Broome",
+  "Agaricus laccatus var. farinaceus (Huds.) Britzelm.",
+  "Agaricus laccatus var. minutulus Lasch",
+  "Agaricus laccatus var. subcarneus (Batsch) Duby",
+  "Agaricus laccatus var. umbilicatus Lasch",
+  "Agaricus rosellus Batsch",
+  "Agaricus roseus Bull., 1792",
+  "Agaricus roseus subsp. janthinus (Batsch) Pers., 1801",
+  "Agaricus roseus var. janthinus (Batsch) Pers.",
+  "Camarophyllus laccatus (Scop.) P.Karst.",
+  "Clitocybe amethystea (Bull.) Sacc.",
+  "Clitocybe laccata (Scop.) P.Kumm.",
+  "Clitocybe laccata Quél.",
+  "Clitocybe laccata f. liliputiana Rick",
+  "Clitocybe laccata subsp. pallidifolia Peck, 1890",
+  "Clitocybe laccata var. amethystea (Bull.) Bigeard & Guillemin",
+  "Clitocybe laccata var. amethystina Peck",
+  "Clitocybe laccata var. pallidifolia Peck",
+  "Clitocybe laccata var. retispora (Rolland) Sacc.",
+  "Clitocybe laccata var. tota-alba Lanzi",
+  "Collybia laccata (Scop.) Quél.",
+  "Laccaria affinis (Singer) Bon",
+  "Laccaria affinis subsp. anglica (Singer) Bon, 1983",
+  "Laccaria affinis subsp. scotica (Singer) Contu, 2003",
+  "Laccaria affinis subsp. subalpina (Singer) Bon, 1990",
+  "Laccaria affinis var. affinis",
+  "Laccaria affinis var. anglica (Singer) Bon",
+  "Laccaria affinis var. carbonicola (Singer) Courtec.",
+  "Laccaria affinis var. chilensis (Singer) Pázmány",
+  "Laccaria affinis var. intermedia (Singer) Pázmány",
+  "Laccaria affinis var. peladae (Singer) Pázmány",
+  "Laccaria affinis var. sardoa Bon & Contu",
+  "Laccaria affinis var. scotica (Singer) Contu",
+  "Laccaria affinis var. subalpina (Singer) Bon",
+  "Laccaria affinis var. tatrensis (Singer) Bon",
+  "Laccaria amethystea (Bull.) Murrill",
+  "Laccaria anglica (Singer) Bon & Haluwyn",
+  "Laccaria anglica (Singer) Pázmány",
+  "Laccaria bicolor subsp. subalpina (Singer) Pázmány, 1991",
+  "Laccaria bicolor var. subalpina (Singer) Pázmány",
+  "Laccaria carbonicola (Singer) Contu",
+  "Laccaria farinacea (Huds.) Singer",
+  "Laccaria laccata (Scop.) Berk. & Broome",
+  "Laccaria laccata (Scop.) Fr.",
+  "Laccaria laccata f. bispora Heinem.",
+  "Laccaria laccata f. minuta S.Imai",
+  "Laccaria laccata f. retispora Rolland",
+  "Laccaria laccata subsp. affinis Singer, 1967",
+  "Laccaria laccata subsp. amethystea (Bull.) Berk. & Broome, 1871",
+  "Laccaria laccata subsp. anglica Singer, 1967",
+  "Laccaria laccata subsp. moelleri Singer, 1973",
+  "Laccaria laccata subsp. pallidifolia (Peck) Peck, 1912",
+  "Laccaria laccata subsp. rosella (Batsch) Singer, 1943",
+  "Laccaria laccata subsp. subalpina Singer, 1977",
+  "Laccaria laccata var. affinis Singer",
+  "Laccaria laccata var. amethystea (Bull.) Anon.",
+  "Laccaria laccata var. anglica Singer",
+  "Laccaria laccata var. carbonicola Singer",
+  "Laccaria laccata var. chilensis Singer",
+  "Laccaria laccata var. crispa Thesleff",
+  "Laccaria laccata var. decurrens Peck",
+  "Laccaria laccata var. intermedia Singer",
+  "Laccaria laccata var. laccata",
+  "Laccaria laccata var. minuta (S.Imai) Hongo",
+  "Laccaria laccata var. moelleri (Boud.) Maire",
+  "Laccaria laccata var. moelleri Singer",
+  "Laccaria laccata var. montana F.H.Møller",
+  "Laccaria laccata var. pallidifolia (Peck) Peck",
+  "Laccaria laccata var. peladae (Singer) Singer",
+  "Laccaria laccata var. pusilla (P.Larsen) Singer",
+  "Laccaria laccata var. rosella (Batsch) Singer",
+  "Laccaria laccata var. subalpina Singer",
+  "Laccaria laccata var. tatrensis Singer",
+  "Laccaria scotica (Singer) Contu",
+  "Laccaria scotica var. aberrans (Singer) Pázmány",
+  "Laccaria scotica var. peullensis (Singer) Pázmány",
+  "Laccaria tetraspora subsp. major Singer, 1967",
+  "Laccaria tetraspora subsp. scotica Singer, 1967",
+  "Laccaria tetraspora subsp. tetraspora",
+  "Laccaria tetraspora var. aberrans Singer",
+  "Laccaria tetraspora var. peladae Singer",
+  "Laccaria tetraspora var. peullensis Singer",
+  "Laccaria tetraspora var. scotica Singer",
+  "Omphalia amethystea (Bull.) Gray",
+  "Omphalia amethystea subsp. incana (Bull.) Gray",
+  "Omphalia farinacea (Huds.) Gray",
+  "Omphalia laccata (Scop.) Quél.",
+  "Omphalia rosella (Batsch) Gray",
+  "Russuliopsis laccata (Scop.) J.Schröt.",
+  "Russuliopsis laccata f. pusilla P.Larsen",
+  "Russuliopsis laccata subsp. rosella (Batsch) P.Larsen, 1931",
+  "Russuliopsis laccata var. rosella (Batsch) P.Larsen",
+  "Russuliopsis laccata var. squamosa J.Podzimek"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 69871,
+   "byMonth": [
+    647,
+    87,
+    98,
+    119,
+    312,
+    820,
+    2907,
+    10333,
+    21626,
+    23365,
+    7950,
+    1607
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Laccaria laccata, le Laccaire laqué, est une espèce de champignonsbasidiomycètes, comestible, de la famille des Hydnangiacées. C'est l'espèce type du genreLaccaria.",
+   "description": "Le chapeau va de 2 à 5 cm. Il est globuleux puis convexe, légèrement ombiliqué, enfin étalé.\nLa cuticule est fauve-orangé, lisse et un peu pruineuse.\nLes lames sont inégales et espacées, rose-orangées, devenant pruineuses par la sporée blanche.\nLe stipe, de 5 à 8 cm, est grêle, ferme, fibreux, tortueux et strié, de la couleur du chapeau.\nLa chair est mince, rose carné\nL'odeur et sa saveur sont faibles.\nIl s'agit, comme tous les Laccaria, d'un champignon très hygrophane et donc, sans même parler de ses nombreuses variétés ni des espèces proches, extrêmement variable en consistance et en couleur selon le temps qu'il a fait.",
+   "habitat": "Assez commun, il pousse de l'été à l'automne dans les endroits les plus humides des bois de feuillus comme de conifères, souvent dans la mousse, parfois en troupes nombreuses et en compagnie de son cousin le Laccaire améthyste. Champignon pionnier, excellent mycorhizien.",
+   "edibility": "Bien que peu charnu, le laccaire laqué est un bon comestible, comparable au marasme des Oréades. Certains jugent le laccaire améthyste plus savoureux, il est surtout plus joli. L'un comme l'autre s'accommodent parfaitement en mélange avec d'autres espèces, idéalement quelques chanterelles en tube dont ils partagent parfois les emplacements. Ils en prennent alors aussi le parfum.\nL'espèce a la capacité de concentrer du césium 137.",
+   "lookalikes": "Outre une dizaine de variétés, le Laccaire laqué est le chef de file de plusieurs espèces proches telles que Laccaria proxima (comme son nom l'indique), Laccaria tortilis ou encore Laccaria bicolor, au pied violet, sorte d'état intermédiaire avec Laccaria amethystea. Au niveau macroscopique, elles ne se distinguent souvent que par des petits écarts de teinte ou de taille.\nIl peut également se confondre, plus ou moins dangereusement, avec des marasmes, des omphalines, voire des mycènes roses, de petits inocybes ou dermocybes. Le meilleur critère d'identification est sans doute l'aspect des lames, espacées, concolores au chapeau en plus clair, blanchissant par les spores, mais les risques de confusion subsistent : contrairement à l'améthyste, le laccaire laqué, que les Anglais appellent the deceiver (le trompeur), n'est pas un champignon pour des débutants."
+  },
+  "en": {
+   "intro": "Laccaria laccata, commonly known as the deceiver, lackluster laccaria, or waxy laccaria, is a species of fungus. It is a small but highly variable mushroom (hence 'deceiver'), and can look quite washed out, colorless and drab, but when younger it often assumes red, pinkish brown, and orange tones. It has white spores.\nFound throughout North America and Europe, the species is often considered by mushroom collectors to be a 'mushroom weed' because of its abundance and plain stature. The cap is edible.",
+   "description": "The deceiver is a small mushroom with a cap measuring 2–6 cm (1–2.5 in) in diameter, convex when young and later flattening or even depressed in the center. It can be various shades of salmon pink, brick-red, or shades of orange or brown when moist or young, and duller and paler when dry. The fibrous stipe is 2–10 cm (1–4 in) high and 3–10 mm (0–0.5 in) wide. The irregular gills are widely spaced and decurrent or adnexed, and of similar color to the cap, though whiten with spores as the mushroom matures. The spore print is white, and the round spiny spores are 7–10 μm in diameter. The flesh is thin and has little taste.",
+   "habitat": "Laccaria laccata is found in scattered troops in wooded areas, and on heathland often in poor soil. It is very common in all of the northern temperate zones, but tends to favor cool weather. It is mycorrhizal with several types of trees, including members of the Pinaceae (Pines), Fagaceae (Beech), and Betulaceae (Birch). It is found across Europe and North America, south into Mexico and Costa Rica. Laccaria species are mycorrhizal, and thought by some to be pioneer species. The roots of Corylus avellana (Hazel) are also used as a host for the fungus in Great Britain.",
+   "edibility": "Although small, the deceiver is edible and mild-tasting. The tough stalks are usually not eaten. It is one of many mushrooms traditionally eaten by the Zapotec people of Oaxaca in Mexico. However, it is important to distinguish it from potentially lethal small brown mushrooms.",
+   "lookalikes": "Formerly considered a subspecies by French mycologist René Maire, the close deceiver (L. proxima) is a European relative with a fine scaly cap and found in wetter habitats. Microscopically, its spores are narrower and more oval-shaped.\nIn California, what was thought to be L. laccata under eucalyptus has turned out to be the Australian species L. fraterna. Other similar species include L. amethysteo-occidentalis and L. bicolor."
+  }
+ },
+ "photo": {
+  "file": "photos/laccaria-laccata.webp",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_DK76.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q597340",
+  "gbifTaxonKey": 2530926,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Laccaria laccata",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241035675"
+  },
+  "englishWikipedia": {
+   "title": "Laccaria laccata",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381176232"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

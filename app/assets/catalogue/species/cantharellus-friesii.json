@@ -1,0 +1,106 @@
+{
+ "id": "cantharellus-friesii",
+ "scientificName": "Cantharellus friesii",
+ "scientificNameAuthorship": "Quél.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Girolle abricot",
+  "en": "Orange Chanterelle"
+ },
+ "aliases": [
+  "girolle de Fries",
+  "Craterellus friesii (Quél.) Quél.",
+  "Merulius friesii (Quél.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1663,
+   "byMonth": [
+    5,
+    0,
+    2,
+    43,
+    5,
+    72,
+    278,
+    513,
+    465,
+    236,
+    40,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Cantharellus friesii, la Girolle abricot, est une espèce de la famille des Hydnaceae. Elle est caractérisée par ses teintes orangées ou orange rosé.",
+   "description": "Son chapeau mesure 1 à 4 cm, il est d'abord convexe, puis déprimé, avec la marge irrégulière. Il est jaune orangé, rose orangé ou orange rosâtre abricot un plus pâle au bord ou en séchant.\nL'hyménophore est constitué de plis sinueux décurrents, fourchus, concolores au chapeau ou un peu plus pâles.\nSon stipe mesure 1 à 4 x 0,2 à 0,5 cm, il est court, fibreux concolore ou plus pâle, devenant jaune orangé à la pression.\nLa chair est jaunâtre, sa saveur est douce et son odeur est agréable, fruitée.\nSes spores mesurent 9 à 12 x 4,5 à 6 μm, elles sont elliptiques. L'épicutis est formé d'hyphes à paroi mince ou très peu épaissie.",
+   "habitat": "C'est une espèce mycorhizienne, poussant sous feuillus, sous le hêtre et les chênes, plus rarement sous le noisetier, les bouleaux, le charme et le châtaignier, dans les bois humides en été et en automne, souvent dans les forêts anciennes, plutôt sur sol non ou peu calcaire, neutre.",
+   "edibility": "C'est un comestible réputé. Il peut être préparé de la même manière que C. cibarius, mais sa qualité gastronomique est légèrement inférieure.",
+   "lookalikes": "• La Girolle (Cantharellus cibarius), qui est plus grande, jaune et plus odorante. Comestible réputé.\n• La Girolle naine (Cantharellus romagnesianus), qui est encore plus petite et frêle, d'un jaune nettement plus pâle. Comestible.\n• La Fausse Girolle (Hygrophoropsis aurantiaca), qui est plus uniformément orangée et qui a des plis plus lamelliformes et fourchus régulièrement. Sans intérêt alimentaire."
+  },
+  "en": {
+   "intro": "Cantharellus friesii, the orange or velvet chanterelle, is a fungus native to Asia and Europe. The cap color varies from deep yellow to reddish orange and is 2–4 cm wide. It occurs in beech, fir and spruce forests. C. friesii is considered a good edible mushroom, but because of its rarity, it deserves to be mindfully managed with limited use of fungicides if discovered on residential or commercial property. Harvesting the fruit bodies of the fungus will allow for further propagation of the species as its spores are dispersed along the collector's travels. The specific epithetfriesii honors the mycologist Elias Magnus Fries."
+  }
+ },
+ "photo": {
+  "file": "photos/cantharellus-friesii.webp",
+  "author": "Vavrin",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cantharellus_friesii_I_Posazavi_CZ.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q596896",
+  "gbifTaxonKey": 8010163,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Cantharellus friesii",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233845164"
+  },
+  "englishWikipedia": {
+   "title": "Cantharellus friesii",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1213143860"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

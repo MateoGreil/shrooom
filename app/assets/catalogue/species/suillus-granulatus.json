@@ -1,0 +1,162 @@
+{
+ "id": "suillus-granulatus",
+ "scientificName": "Suillus granulatus",
+ "scientificNameAuthorship": "(L.) Roussel",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet granuleux",
+  "en": "The Granulated Bolete"
+ },
+ "aliases": [
+  "Cèpe jaune des pins",
+  "Bolet granulé",
+  "Agaricus granulatus (L.) Lam.",
+  "Boletus campanulatus (J.Blum) J.Blum",
+  "Boletus circinans subsp. lactifluus (With.) Pers., 1801",
+  "Boletus circinans var. lactifluus (With.) Pers.",
+  "Boletus circinans var. leptopus",
+  "Boletus flavorufus Schaeff.",
+  "Boletus fusipes var. pictilis (Quél.) Bigeard & H.Guillemin",
+  "Boletus granulatus Fr.",
+  "Boletus granulatus L.",
+  "Boletus granulatus subsp. lactifluus (Pers.) J.Blum, 1965",
+  "Boletus granulatus var. campanulatus J.Blum",
+  "Boletus granulatus var. heterosporus J.Blum",
+  "Boletus granulatus var. longisporus J.Blum & Perr.-Bertr.",
+  "Boletus granulatus var. meridionalis J.Blum",
+  "Boletus granulatus var. rufopunctatus J.Blum",
+  "Boletus granulatus var. violaceopunctatus J.Blum & Azéma",
+  "Boletus heterosporus (J.Blum) J.Blum",
+  "Boletus lactifluus (With.) J.Blum",
+  "Boletus lactifluus Sowerby",
+  "Boletus lactifluus With.",
+  "Boletus longisporus (J.Blum & Perr.-Bertr.) J.Blum",
+  "Boletus meridionalis (J.Blum) J.Blum",
+  "Boletus miramar Rolland, 1904",
+  "Boletus pictilis (Quél.) Sacc. & Traverso",
+  "Boletus rufopunctatus (J.Blum) J.Blum",
+  "Boletus violaceopunctatus (J.Blum & Azéma) J.Blum",
+  "Ixocomus granulatus (L.) Quél.",
+  "Ixocomus leptopus (Pers.) E.-J.Gilbert, 1936",
+  "Ixocomus pictilis Quél.",
+  "Leccinum lactifluum (With.) Gray",
+  "Rostkovites granulatus (L.) P.Karst.",
+  "SH1555178.08FU",
+  "SH1555242.08FU",
+  "SH176745.07FU",
+  "SH176759.07FU",
+  "SH176768.07FU",
+  "SH3723649.08FU",
+  "SH3726955.08FU",
+  "SH531088.07FU",
+  "Suillus collinitus var. velatipes Contu, Lavorato & Simonini",
+  "Suillus granulatus (Fr.) O.Kunze",
+  "Suillus granulatus (L.) Kuntze",
+  "Suillus granulatus (L.) Snell",
+  "Suillus granulatus f. marchandii G.Moreno & Heykoop",
+  "Suillus granulatus subsp. leptopus Singer",
+  "Suillus granulatus subsp. snellii Singer",
+  "Suillus granulatus var. snellii (Singer) Blanco-Dios",
+  "Suillus granulatus var. velatipes (Contu, Lavorato & Simonini) Klofac",
+  "Suillus lactifluus (With.) A.H.Sm. & Thiers",
+  "Viscipellis granulata (L.) Quél."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 12000,
+   "byMonth": [
+    49,
+    6,
+    6,
+    28,
+    290,
+    773,
+    1388,
+    2662,
+    3728,
+    2347,
+    597,
+    126
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillus granulatus, le Bolet granulé, anciennement Boletus granulatus, est une espèce de champignonsbasidiomycètes du genre Suillus. Il est caractérisé par son pied blanchâtre orné de granulations, ses pores exsudant parfois des gouttelettes laiteuses et son habitat exclusivement sous pins.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de S. granulatus sont les suivantes :\nSon chapeau mesure 4 à 12 cm, il est d'abord globuleux, bientôt convexe, puis plat-convexe. Il est visqueux, de couleur brun-roux, brun rougeâtre, ocre rougeâtre à brun orangé ou jaune ochracé. La cuticule est entièrement détachable, fine, élastique, très visqueuse par temps humide, brillante et lisse. La marge est un peu enroulée, excédentaire, surtout chez les jeunes spécimens.\nL'hyménophore présente des tubes de 4 à 8 mm de large, séparables, fins, jaune clair, jaunâtres, jaunes, puis jaunâtres sales puis enfin jaune verdâtre. Ses pores sont fins à moyens, pores irréguliers, composés, plus ou moins atteignant jusqu'à 1 mm de largeur avec l'âge ; les jeunes sujets exsudent des gouttelettes opalescentes de couleur blanchâtre qui, au contact des vapeurs d'ammoniac, prennent une couleur rose. Sa sporée est brun orange à reflet olive.\nSon stipe mesure 4 à 10 cm x 1 à 3 cm, mince, cylindrique, presque toujours plus fin à la base, plein, dépourvu de toute trace de voile partiel, il est d'abord blanchâtre, blanc jaunâtre ou jaune puis jaune clair, jaune ocre à base teintée de roussâtre ou brun rougeâtre, et à moitié supérieure couverte de granulations ou fibrilles parfois allongées, de couleur blanchâtre à jaune souffre puis brunes, rousses ou ocracées à maturité. Dans la partie supérieure, il exsude des gouttes laiteuses comme les pores. Le mycélium basal est blanchâtre.\nLa chair est dense, blanche ou jaunâtre pâle, jaune à jaune citron dans le pied et sous les tubes, immuable, orange sale ou ocre sur les blessures causées par les larves. Sa saveur est douce, légèrement acidulée et son odeur est faible, agréable, légèrement fruitée.\nSes spores sont elliptiques fusoïdes, lisses, brun jaunâtre, mesurant 7 à 10 µm x 3,5 à 4,5 µm. Ses basides sont tétrasporiques, non bouclées. Les cheilocystides sont clavées, brunes, fasciculées, mesurant 45 à 60 µm x 9 à 12 µm. Ses pleurocystides sont absentes. Le pileipellis est de type ixotricodermis à hyphes entrelacées, gélifiées, longues, minces, ondulées, cylindriques, septées, jointes sans fibules, à articles terminaux cylindriques, allongés, couchés, certains relevés, à l'apex arrondi, de calibre 50 à 110 x 3 à 9 μm, Q = 9-20. Les éléments du pileipellis ontde fines incrustations granuleuses, pigmentées en brun dans du KOH à 3 %.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant uniquement sous les pins (Pinus sp), parfois en grand nombre, sur sol calcaire, surtout dans les jeunes plantations et dans les zones herbeuses ou éclaircies, principalement sous le Pin maritime (P. pinaster), le Pin sylvestre (P. sylvestris), le Pin d'Alep (P. halepensis) et le Pin de Monterey (Pinus radiata), plus rarement liée à d'autres conifères, du printemps à la fin de l'automne, très commun et largement répandu.\nIl est commun en Grande-Bretagne, en Europe continentale et en Amérique du Nord. Originaire de l'hémisphère nord, il a également été introduit en Australie dans les plantations de pins de Monterey (Pinus radiata) et à Madagascar. Il se rencontre dans les pays suivants : Allemagne, Andorre, Autriche, Belgique, Bulgarie, Canada, Chine, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Israël, Italie, Japon, Lettonie, Lituanie, Luxembourg, Mexique, Norvège, Palestine, Pays-Bas, Pologne, Portugal, Royaume-Uni, Russie, Taïwan, Serbie, Slovaquie, Slovénie, Suisse, Suède, Tchéquie, États-Unis.",
+   "edibility": "En Provence, le Bolet granulé est très recherché, comme les autres bolets du même groupe (S. mediterraneensis, S. collinitus, S. bellinii), sous le nom de \"pissacans\", S. granulatus pouvant être considéré comme l'espèce type pour ce terme\nC'est un comestible réputé consommé traditionnellement dans le Sud de la France, même si les opinions sur sa valeur culinaire sont divergentes. Comme tous les bolets du genre Suillus, le Bolet granulé est plus au moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la cuticule, de respecter une cuisson complète et de consommer une quantité modeste la première fois afin de vérifier que l'on ne possède pas d'intolérance particulière envers cette espèce, étant donné que l'effet laxatif est d'intensité variable selon la prédisposition de chaque consommateur.\nEn France (2016), la commercialisation de S. granulatus à l'état frais ne peut avoir lieu que si les champignons sont accompagnés d'informations claires pour le consommateur sur la nécessité d'une cuisson complète avant consommation. S. granulatus est parfois inclus dans les conserves de champignons produites commercialement. S. granulatus aurait provoqué des dermites de contact chez certaines personnes, néanmoins ces personnes étaient touchées par des allergies individuelles.",
+   "lookalikes": "• Le Bolet à base rose (Suillus collinitus), qui a un chapeau fibrilleux plus sombre et un mycélium rose. Comestible jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.\n• Le Bolet de Bellini (Suillus bellinii), qui a un chapeau décoloré par plages blanchâtres, des granules rouges et qui est surtout méditerranéen littoral. Comestible jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.\n• Le Bolet méditerranéen (Suillus mediterraneensis), qui a un chapeau décoloré par plages jaunâtres, une chair plus jaune, un mycélium rose et qui est surtout méditerranéen. Comestible jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.\n• Le Bolet jaune (Suillus luteus), qui a un chapeau marron, un anneau et dont le stipe est granulé uniquement au dessus de l'anneau. Comestible réputé jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs."
+  },
+  "en": {
+   "intro": "Suillus granulatus is a species of fungus in the genus Suillus. It has been commonly known as the weeping bolete or the granulated bolete. It is a pored mushroom similar to S. luteus, but can be distinguished by its ringless stalk.\nThe species often grows in a symbiosis (mycorrhiza) with pine. It is native to the Northern Hemisphere and has been introduced elsewhere. It is edible.",
+   "description": "The orange-brown, to brown-yellow cap is viscid (sticky) when wet, and shiny when dry, and is usually 4 to 12 centimetres (1+1⁄2 to 4+3⁄4 in) in diameter. The pale yellow stem is about 4–8 cm (1+1⁄2–3+1⁄4 in) tall 1–2 cm (3⁄8–3⁄4 in) wide, and of uniform thickness; it has tiny brownish granules at the apex and lacks a ring. The tubes and pores are small, pale yellow, and exude pale milky droplets when young. The flesh is also pale yellow.\nBioleaching is the industrial process of using living organisms to extract metals from ores, typically where there is only a trace amount of the metal to be extracted. It has been found that S. granulatus can extract trace elements (titanium, calcium, potassium, magnesium and lead) from wood ash and apatite.",
+   "habitat": "Suillus granulatus grows with Pinus (pine trees) on both calcareous and acidic soils, and sometimes occurs in large numbers. It is the most widespread pine-associating Suillus species in warm climates.\nThe species is native to the Northern Hemisphere. It is associated with Japanese red pine (Pinus densiflora) in South Korea. It has been introduced to South Africa, Hawaii, Australia, New Zealand, Argentina, and Chile, and the Falkland Islands.",
+   "edibility": "Suillus granulatus sometimes causes contact dermatitis to those who handle it.",
+   "lookalikes": "Suillus granulatus is often confused with S. luteus, which is another common and widely distributed species occurring in the same habitat. S. luteus has conspicuous a partial veil and ring, and lacks the milky droplets on the pores. Also similar is S. brevipes, which has a short stipe in relation to the cap, and which does not ooze droplets from the pore surface. S. pungens is also similar."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-granulatus.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6rnchen-R%C3%B6hrling_Suillus_granulatus_1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1142857",
+  "gbifTaxonKey": 8146046,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus granulatus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241454253"
+  },
+  "englishWikipedia": {
+   "title": "Suillus granulatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368705172"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

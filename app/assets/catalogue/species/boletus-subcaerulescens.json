@@ -1,0 +1,94 @@
+{
+ "id": "boletus-subcaerulescens",
+ "scientificName": "Boletus subcaerulescens",
+ "scientificNameAuthorship": "(E.A.Dick & Snell) Both, Bessette & A.R.Bessette",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": "almost bluing king bolete"
+ },
+ "aliases": [
+  "Boletus edulis f. subcaerulescens (E.A.Dick & Snell) Vassilkov",
+  "Boletus edulis subsp. subcaerulescens E.A.Dick & Snell",
+  "Boletus separans var. subcaerulescens (E.A.Dick & Snell) A.H.Sm. & Thiers"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "unknown"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 402,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    17,
+    48,
+    78,
+    89,
+    82,
+    81,
+    7,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus subcaerulescens, de son nom vernaculaire en français Cèpe à pores bleuissants est un champignon basidiomycètescomestible rare de la côte est de l'Amérique du Nord. Cèpe du genre Boletus de la famille des Boletaceae, il est morphologiquement proche de boletus edulis. La phylogénétique va le placer dans le clade de Boletus rex-veris, un des cinq clades des Boletus edulis sensu lato. Ce bolet se distingue des autres cèpes par une cuticule plissée et alvéolée et par ses pores bleuissant et son pied pourpré qui verdit à l'ammoniaque.",
+   "description": "Hyménophore (chapeau) de 6-12 cm de diam., hémisphérique puis largement convexe à subétalé, sec, glabre, souvent plissé-alvéolé, brun rougeâtre à brun pourpré, pâlissant avec l'âge, parfois jusqu'à jaunâtre-rosé, à marge relevée avec l'âge, avec bande étroite de tissu stérile.\nHyménium blanc puis jaune olivacé à maturité, bleuissant lentement au froissement chez les spécimens à mi développement, parfois pas plus jeune. les pores sont circulaires et petits, 2-3 par mm. Couche de tubes déprimée près du pied, concolore à la face poroïde, jusqu'à 1,5 cm de longueur.\nLe stipe (pied) est de 8 à 15 x 2 à 3 cm, subégal à clavé vers la base, parfois subbulbeux, parfois avec extension racinaire pointue, plein, sec, finement réticulé sur toute la longueur, brunâtre-jaunâtre, rosé ou pourpré par endroits, devenant bleu-vert à l'ammoniaque. Le voile partiel est absent.\nLa chair est blanche, vineux terne au-dessus des tubes, devenant vineuse près de la cuticule, ailleurs immuable, à odeur indistincte, parfois citronnée, et saveur douce, de noisette.",
+   "habitat": "Amérique du Nord, Côte est, solitaire, dispersé ou grégaire; sur sol surtout des plantations de pins sylvestres et des prucheraies ; rare",
+   "edibility": "excellent comestible, proche de boletus edulis européen."
+  },
+  "en": {
+   "intro": "Boletus subcaerulescens is a basidiomycetefungus of the genusBoletus found in northeastern North America. The fruiting bodies are found associated with pine and spruce. The cap is up to 18 cm wide, convex to flat, and brown in color. The tubes are yellow and stain blue (later becoming brown) when bruised, while the flesh is white to buff and does not stain when cut. The stem is brown like the cap and has a light-colored reticulate texture.\nThe specific epithet is from Latin: sub- + caeruleus + -escens, literally \"becoming dark blue beneath\".\nPhylogenetic analysis has shown B. subcaerulescens as a member of a clade, or closely related group, with B. pinophilus, B. regineus, B. rex-veris, B. fibrillosus, and Gastroboletus subalpinus."
+  }
+ },
+ "photo": null,
+ "taxon": {
+  "wikidataId": "Q2909374",
+  "gbifTaxonKey": 6015325,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus subcaerulescens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=210210166"
+  },
+  "englishWikipedia": {
+   "title": "Boletus subcaerulescens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1195444973"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noPhoto"
+  ]
+ }
+}

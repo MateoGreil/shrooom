@@ -1,0 +1,63 @@
+{
+ "id": "russula-japonica",
+ "scientificName": "Russula japonica",
+ "scientificNameAuthorship": "Hongo",
+ "family": "Russulaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": null,
+ "text": {
+  "fr": {
+   "intro": "Russula japonica, la Russule du Japon, est une espèce de champignonsbasidiomycètes de la famille des russulacées, décrite en 1954 comme endémique par le mycologue japonais Tsuguo Hongo, mais assortie du nom japonais シロハツモドキ [白初擬 shiro-hatsu-modoki] = Fausse russule sans lait, autrement dit « Russula pseudo-delica », ce qui traduit son hésitation, avant de la synonymiser à la R.pseudodelica de Lange en 1965. En 1982, elle retrouve son statut d'espèce japonaise endémique et donc distincte de l'espèce européenne.",
+   "description": "• Chapeau : 6-14 (20)cm, convexe mais avec le centre déjà déprimé, puis en entonnoir (mais moins creusé que 'R. delica' qui est dite \"en liseron\"). Surface sèche, lisse ou finement poudrée, d'abord blanc puis jaune sordide à brun sale. Marge souvent ondulée.\n• Lames : libres puis, le chapeau s'ouvrant, souvent décurrentes, blanches puis crème ocracé pâle (mais plus foncé que 'R. delica'), enfin beige sordide (sans reflets bleuâtres), vite tachées d'ocre-rouille très serrées, étroites (1-4 mm).\n• Réaction au sulfate de fer :Nulle/Subnulle. Réaction au phénol : Banale\n• Stipe : trapu, 3-6 x 1,2–2 cm, cylindrique ou atténué à la base, surface ridulée ou ruguleuse, blanc, plein puis spongieux.\n• Chair : Immuable, épaisse dans le chapeau, dure, blanche, presque insipide, parfois amariuscule. Odeur Faible ou nulle.\n• Couleur de la sporée: crème à ocre pâle (Pallidosporée, Ochrosporée).\n• Microscopie : Spore ovoïdes 6-7(8) x 4,7-6 µm, ornées de verrues minuscules plus ou moins coniques, parfois reliées entre elles. Cheilocystides et pleurocystides 40-60 x 9-10 µm, cylindriques à fusiformes ou en massue, atténuées en pointe au sommet, très allongées, minces et mucronées.",
+   "habitat": "Sous feuillus. Été-automne, pas rare en forêts tempérées à chaudes et humides, formant des ronds de fées sous divers feuillus, surtout Quercus serrata, Q. acutissima et Castanopsis cuspidata. Japon.",
+   "edibility": "Donnée comme comestible en 1965 (Imazeki & Hongo, vol. 2 p. 193), puis la toxicité est dite « variable selon les individus » en 1988 (Imazeki, Otani & Hongo p.579). Or, en juin 2001 à Kumamoto, il a suffi à deux ramasseurs d'en goûter et de recracher un petit morceau pour souffrir pendant 10 jours d'un œdème de la langue et de la bouche, accompagné de paresthésies de tout le corps avec affaiblissement général, malgré une saveur agréable. Ces récoltes toxiques évoquent l'existence de \"races chimiques\" dans le \"complexe Russula japonica\".",
+   "lookalikes": "C'est un sosie nippon de Russula delica, à lames extrêmement serrées et étroites, un pied toujours très court et appointi à la base (comme la Russula flavispora de Blum ex Romagnesi) et à chair insipide ou très légèrement amère. Se distingue de R. delica par :\n• le diamètre du chapeau supérieur (20 cm), moins creusé et contrastant avec le pied très court\n• la marge souvent festonnée-ondulée\n• le serrage extrême des lames (au point de simuler une surface unie)\n• des lames très étroites (1–4 mm), vite tachées d'ocre-rouille\n• jamais de reflets bleuâtres dans les lames\n• une sporée plus foncée, ocre, visible dans la couleur des lames à maturité Une espèce voisine du Costa Rica, sous Quercus et une autre possible, prioritaire si synonyme, est R. vesicatoria, qui est associée aux pins dans l'est des États-Unis, selon B. Buyck."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/russula-japonica.webp",
+  "author": "Daniel Guez (Japonica)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Russula_japonica_2000-07_a.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q89423907",
+  "gbifTaxonKey": 3360672,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russula japonica",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=238438704"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "id": "leccinum-holopus",
+ "scientificName": "Leccinum holopus",
+ "scientificNameAuthorship": "(Rostk.) Watling",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet blanc des marais",
+  "en": "Ghost Bolete"
+ },
+ "aliases": [
+  "Bolet blanc de neige",
+  "Bolet rude des marais",
+  "Boletus chioneus var. aerugineus Fr.",
+  "Boletus holopus Rostk.",
+  "Boletus holopus var. aerugineus (Fr.) J.Blum",
+  "Boletus scaber f. aerugineus Opatowski",
+  "Boletus scaber var. aerugineus (Fr.) Opat.",
+  "Gyroporus albus Pat.",
+  "Krombholzia holopus (Rostk.) Pilát",
+  "Krombholziella americana (A.H.Sm. & Thiers) Šutara",
+  "Krombholziella holopoda (Rostk.) Pil.",
+  "Krombholziella holopus (Rostk.) Šutara",
+  "Krombholziella leucophaea var. holopus (Rostk.) Imler",
+  "Leccinum aerugineum (Fr.) Lannoy & Estadès",
+  "Leccinum holopus (Rostkovius) Walting.",
+  "Leccinum holopus f. aerugineum (Fr.) Anon.",
+  "Leccinum holopus f. aerugineum (Fr.) Šutara",
+  "Leccinum holopus f. nucatum (Lannoy & Estadès) A.E.Hills",
+  "Leccinum holopus subsp. americanum A.H.Sm. & Thiers, 1971",
+  "Leccinum holopus subsp. nucatum (Lannoy & Estadès) Klofac, 2007",
+  "Leccinum holopus var. aerugineum (Fr.) Blanco-Dios",
+  "Leccinum holopus var. americanum A.H.Sm. & Thiers",
+  "Leccinum holopus var. majus (Singer) Singer",
+  "Leccinum holopus var. nucatum (Lannoy & Estadès) Klofac",
+  "Leccinum niveum s.Funga Nordica, 2012",
+  "Leccinum nucatum Lannoy & Estadès",
+  "Leccinum olivaceosum Lannoy & Estadès",
+  "Leccinum scabrum f. olivaceosum (Lannoy & Estadès) A.E.Hills",
+  "Trachypus holopus (Rostk.) Konrad & Maubl.",
+  "Trachypus scaber f. holopus (Rostk.) Romagn.",
+  "Trachypus scaber subsp. holopus (Rostk.) Romagn., 1939",
+  "Trachypus scaber var. holopus (Rostk.) Romagnesi"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5545,
+   "byMonth": [
+    8,
+    1,
+    0,
+    1,
+    1,
+    32,
+    220,
+    1656,
+    2705,
+    848,
+    60,
+    13
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leccinum holopus, le Bolet blanc des marais, est une espèce de champignons (Fungi) basidiomycètes du genre Leccinum dans la famille des Boletaceae. Il est caractérisé par ses teintes blanchâtres, sa chair légèrement rougissante, le bas de son pied parfois teinté de bleu et son habitat dans les milieux humides tels que les marais.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de L. holopus sont les suivantes :\nSon chapeau est de couleur blanche, crème à gris. Parfois avec de légères teintes vertes.\nL'hyménophore présente des pores blancs à crème devenant grisâtres.\nSon stipe est blanc à blanchâtre, orné de squamules de couleur blanche à gris clair, présentant parfois des colorations bleues à sa base.\nLa chair est de couleur blanche à crème, parfois un peu rougissante à la coupe, de saveur douce. Elle bleuit parfois faiblement à la base du pied.\nLa chair devient verdâtre au Fe et lentement rose au formol.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant en automne dans les marais et les tourbières, plus rarement dans des lieux plus secs, sous bouleaux (Betula). Plutôt rare.",
+   "edibility": "Le Bolet blanc des marais est comestible. Comme toutes les espèces de Leccinum au sens large, ce bolet est un comestible médiocre, au pied fibreux indigeste souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Les Bolets rudes sont à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. De par sa rareté et sa difficulté d'identification, le Bolet blanc des marais ne fait état d'aucune consommation traditionnelle ou occasionnelle notable, de sorte qu'il peut être considéré comme sans intérêt alimentaire .",
+   "lookalikes": "• Le Bolet rude des bouleaux nains (Leccinum rotundifoliae) a une taille plus petite, un chapeau sans teinte verte à maturité et pousse sous les bouleaux nains. Sans intérêt alimentaire.\n• Le Bolet rude à base bleue (Leccinum cyaneobasileucum) difficile à distinguer de L. holopus sans un recours à la microscopie (spores moins larges). Sans intérêt alimentaire.\n• Le Cèpe blanc (Boletus edulis var. albus) possède une chair immuable et un pied plus obèse sans squamules, orné d'un réseau."
+  },
+  "en": {
+   "intro": "Leccinum holopus, commonly known as the white birch bolete, white bog bolete, or ghost bolete, is a species of bolete fungus in the family Boletaceae found in northern Asia, Europe, and northeastern North America. It associates with birch trees and is typically found in boggy or swampy areas, often growing among sphagnum moss.\nFruitbodies (mushrooms) of L. holopus have convex caps measuring up to 10 cm (4 in) in diameter. Often pure white—especially in young fruitbodies—the caps sometimes become flushed with buff or brownish tints. The whitish surface of the stipe is covered with small, stiff, projecting scales (scabers) that become tan or darker in age. Some varieties of Leccinum holopus have been described that vary in cap color or staining reaction, but DNA evidence suggests that most are the same taxon. Although the fruitbodies are edible, opinions vary as to their culinary desirability.",
+   "description": "Fruitbodies of Leccinum holopus have convex to flattened caps measuring 3–10 cm (1.2–3.9 in) in diameter, with a narrow band of sterile tissue surrounding the margin. The caps are initially whitish, but can develop gray, buff, tan, or pinkish tints during maturity; the color may also darken and become greenish with age. The cap surface is initially covered with very fine hairs, but later becomes more or less smooth, often with a sticky texture in age or in moist conditions. The flesh is white and lacks any distinct odor or taste; it can have either little or no bruising color reaction with injury, or may become light pink in variety americanum. On the cap underside is a porous surface comprising pores numbering 2 to 3 per millimeter, each of which is the end of a tube that extends to 2.5 cm (1.0 in) deep. The color of the pore surface ranges from whitish to grayish to dingy brown, and has little color reaction to injury, although it may discolor yellowish or brownish. There is a depression where the pores meet the stipe. The stipe measures 8–14 cm (3.1–5.5 in) long by 1–2 cm (0.4–0.8 in) wide. Its whitish surface is covered with scabers that darken in age to tan or darker. The stipe base often stains bluish.\nLeccinum holopus produces a brown spore print. Spores are somewhat fusoid (spindle-shaped) and measure 14–20 by 5–6.5 μm. The basidia (spore-bearing cells) are four-spored and measure 28.5–36.5 by 11.5–12.5 μm. Cystidia on the pores are flask-shaped (lageniform) to fusiform, and 39.0–45.5 by 7.5–9.0 μm, while those of the stipe (caulocystidia) are fusiform, club-shaped, or cylindrical, measuring 39.0–54.5 x 9.1–13.5 μm. There are no clamp connections present in the hyphae of L. holopus. The cap cuticle is arranged in the form of a cutis—with hyphae that run parallel to the cap surface.\nSeveral chemical tests can be used to help verify an identification of L. holopus. A drop of ammonium hydroxide solution turns the cap cuticle a pinkish color, but has no reaction with the flesh. A drop of dilute potassium hydroxide (KOH) has no reaction on the cap surface, and either no reaction or a brownish reaction with the flesh. Application of iron(II) sulfate solution does not have a reaction on the cap surface, and either no reaction to slightly olive coloration on the flesh.",
+   "habitat": "Leccinum holopus is a mycorrhizal species. It fruits on the ground (often among Sphagnum moss), singly to scattered in wet areas like cedar swamps, bogs, or soggy forests. Like most Leccinum species, the fungus is highly host-specific and associates with birch (Betula). In North America, the range of Leccinum holopus extends from eastern Canada to New York, extending west to the northern Rocky Mountains, roughly coinciding with the distribution of the paper birch (Betula papyrifera). In this range, it is common and fruits from August to October.L. holopus var. americanum is known only from North America. The fungus is rare in southern Europe, but more common in the Sphagnum swamps in the north. In Asia, it has been recorded from Taiwan and Qinghai (China).\nFruitbodies of L. holopus are a source of food for fly species such as Pegomya winthemi (family Anthomyiidae) and Megaelia pygmaeoides (family Phoridae).",
+   "edibility": "Although commonly considered edible, opinions vary on the culinary appeal of Leccinum holopus fruitbodies. Michael Kuo, writing in 100 Edible Mushrooms, considers it a good edible; Peter Roberts and Shelley Evans in The Book of Fungi say \"it is edible, but is said to be tasteless and pappy, so is not recommended.\" Fruitbodies are optimally harvested when they are young, before the flesh becomes too spongy, and before insect larvae establish themselves. Minimal cleaning is required in the field. The mushroom has a mild, somewhat sweet flavor that is enhanced after brief sauteeing. Drying the mushrooms enhances the flavor, but diminishes the sweetness of fresh mushrooms.",
+   "lookalikes": "Leccinellum albellum is similar in appearance to L. holopus, but grows in association with oak and has a more southerly distribution.L. scabrum is a widely distributed lookalike that can be distinguished from L. holopus by its larger size and generally darker colors."
+  }
+ },
+ "photo": {
+  "file": "photos/leccinum-holopus.webp",
+  "author": "Olev Mihkelmaa, olev.ee; modified by Ak ccm",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010-09-02_Leccinum_holopus_crop.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1328979",
+  "gbifTaxonKey": 2524503,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Leccinum holopus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=236600061"
+  },
+  "englishWikipedia": {
+   "title": "Leccinum holopus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1292637392"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

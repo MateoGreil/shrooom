@@ -1,0 +1,117 @@
+{
+ "id": "tricholoma-columbetta",
+ "scientificName": "Tricholoma columbetta",
+ "scientificNameAuthorship": "(Fr.) P.Kumm.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Colombette",
+  "en": "Blue Spot Knight"
+ },
+ "aliases": [
+  "Tricholome colombette",
+  "Tricholoma columbetta",
+  "Agaricus columbetta Fr.",
+  "Agaricus impolitus Lasch",
+  "Cortinellus columbetta (Fr.) P.Karst.",
+  "Gyrophila columbetta (Fr.) Quél.",
+  "Gyrophila impolita (Lasch) Quél.",
+  "Tricholoma columbetta (Fr.) Gillet",
+  "Tricholoma columbetta var. impolitum (Lasch) P.Kumm.",
+  "Tricholoma impolitum (Lasch) Gillet",
+  "Tricholoma impolitum (Lasch) P.Kumm."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5694,
+   "byMonth": [
+    24,
+    1,
+    4,
+    79,
+    4,
+    13,
+    11,
+    325,
+    2684,
+    2161,
+    345,
+    43
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma columbetta, le Tricholome colombette, est une espèce de champignons (Fungi) de la famille des Tricholomataceae et du genreTricholoma. C'est un champignon charnu entièrement blanc à l'exception de la base de son pied parfois tachée de bleu. Présent sur l'hémisphère Nord, il est principalement associé aux hêtres sur sols acides et pauvres. Il s'agit d'un bon champignon comestible dont la rareté et la délicatesse incitent à une dégustation simple. Lors de sa cueillette, il est important de prendre garde à discriminer les Amanites blanches mortelles ainsi que l'Entolome livide.",
+   "description": "Le Tricholome colombette présente un chapeau mesurant de 40 à 100 mm de diamètre, d'abord conique à convexe, puis s'aplatissant avec l'âge, en conservant parfois un léger mamelon central. Sa cuticule brillante et gentiment visqueuse lorsque le temps est humide, est légèrement radialement fibrilleuse à soyeuse et se pèle très facilement. Colorée d'un blanc pur, elle peut parfois prendre une couleur jaune crème en son centre. Sa marge aiguë, parfois découpée et souvent duveteuse reste longtemps incurvée puis s'ondule avec l'âge. Sa chair est blanche et ferme exhale un léger parfum de farine, son goût étant à l'avenant. Ses lames larges et échancrées sont d'un blanc pur. Son pied pelucheux mesurant de 60 à 100 mm de long pour 15 à 30 mm de diamètre, est coloré de blanc se tachant parfois de bleu sur son extrémité radicante.\nLes spores, mesurant de 6 à 7 μm de long pour de 4 à 5 μm de large, sont elliptiques à ovoïdes voire presque larmiformes et présentent une grosse guttule. Elles sont portées par quatre par des basides serrées en forme de massue classique. Elles ne présentent qu’exceptionnellement une boucle de conjugaison à leur base. Il n'y a pas de cystides.",
+   "habitat": "Ectomycorhizien, le Tricholome colombette affectionne principalement les hêtraies mais également chênaies, et boulaies, plus rarement les forêts de conifères, principalement sur sol pauvres, silicieux, sableux et acide, jamais sur sol calcaire. Il pousse de août à octobre de façon isolée ou en petites troupes, tapis dans les feuilles et les mousses.\nPrésente sur l'ensemble de l'hémisphère Nord dont la majorité du territoire métropolitain français, la Colombette y est cependant considérée comme relativement rare. Elle est d'ailleurs classée comme espèce vulnérable en Belgique.",
+   "edibility": "Il s'agit d'un bon champignon comestible dont la vente est autorisée en France. Charnu, il dégage une odeur et un goût délicat de farine et n'est jamais gâté par les insectes. Sa rareté incite à le déguster seul. Il est récolté en France, particulièrement dans les Vosges ; cependant, sa consommation est rare et semble inconnue de nombreux peuples à travers l'hémisphère nord.",
+   "lookalikes": "Cette espèce se distingue des autres Tricholomes par son chapeau non mamelonné et entièrement blanc comme ses lames, sa cuticule soyeuse se pelant facilement et son pied blanc parfois taché de bleu à son extrémité.\nLe Tricholome colombette peut être confondu avec d'autres champignons blancs tels que certaines Amanites toxiques comme l'Amanite phalloïde et l'Amanite vireuse, mais la présence de volve et d'anneaux les discrimineront. Plus difficile est la ressemblance avec le très toxique Entolome livide qui se distingue par son chapeau fortement fibrilleux et ses lames jaune pâle se colorant de rose lors de la sporulation ; les jeunes spécimens peuvent être assez difficiles à déterminer.\nMoins dangereuses sont les confusions concernant Tricholoma albidum, plus petit et au chapeau mamelonné ainsi que la variété album de Tricholoma portentosum, également comestible, qui se distingue par ses teintes jaunes dans ses lames et sur son pied et Tricholoma umbonatum sous ses couleurs blanches, qui présente un chapeau plus foncé orné d'un umbo proéminent et des lames plus serrées à l'odeur plus faible. Inféodée au Hêtre, cette espèce pousse surtout sur sol calcaire."
+  },
+  "en": {
+   "intro": "Tricholoma columbetta, commonly known as dove-coloured tricholoma, is an edible mushroom of the large genus Tricholoma. It is found in Europe, where it is eaten in France.",
+   "description": "The fruit body (mushroom) is white or ivory-coloured, sometimes with a pale ochre tinge in the centre of the cap or pinkish, violet-blue or greenish spots. The cap is conical in young specimens, expanding to convex or flattish with a wavy margin, and is 4–10 cm in diameter. It can be a little sticky when wet. The centre of the cap may have a small boss or be depressed. The gills are adnate and widely spaced. The cylindrical stalk is 6–14 cm tall and 0,8–2 cm thick, and has no ring. The mushroom has a mealy smell, which is stronger when it is cut. The spore print is white. The spores are 5–7.5 x 3.5–5.5 μm.Tricholoma columbetta is edible, with a pleasant taste.\nTricholoma albidum is similar but stains yellow when cut or bruised.T. columbetta could be confused with paler specimens of the poisonous Entoloma lividum, though the latter has a more grey-white cap, yellow or pink gills.",
+   "habitat": "Widespread across Europe, Tricholoma columbetta forms mycorrhizal relationships with oak (Quercus) and is found in woodlands, parks, and rarely sand dunes on sandy mildly acidic soils. Mushrooms appear from August to November. In southern Finland, mushrooms appear in August and September.\nIn 2010, Roger Phillips reported what \"seems to be a first record of this species in North America.\""
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-columbetta.webp",
+  "author": "Gerhard Koller (Gerhard) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2012-10-12_Tricholoma_columbetta_(Fr.)_P._Kumm_318304.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2640522",
+  "gbifTaxonKey": 5241760,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholome colombette",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241838009"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma columbetta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1194763442"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "cerioporus-squamosus",
+ "scientificName": "Cerioporus squamosus",
+ "scientificNameAuthorship": "(Huds.) Quél.",
+ "family": "Polyporaceae",
+ "name": {
+  "fr": "Polypore écailleux",
+  "en": "Dryad's Saddle"
+ },
+ "aliases": [
+  "Cerioporus squamosus",
+  "polypore ecailleux",
+  "Agarico-pulpa ulmi Paulet",
+  "Boletus cellulosus Lightf.",
+  "Boletus juglandis Schaeff.",
+  "Boletus maximus Schumach.",
+  "Boletus michelii (Fr.) Pollini",
+  "Boletus platyporus Pers., 1794",
+  "Boletus polymorphus Bull.",
+  "Boletus squamosus Huds.",
+  "Boletus testaceus With.",
+  "Bresadolia caucasica Shestunov",
+  "Bresadolia paradoxa Speg.",
+  "Bresadolia squamosa (Huds.) Teixeira",
+  "Cerioporus michelii (Fr.) Quél.",
+  "Cerioporus rostkowii (Fr.) Quél.",
+  "Favolus squamosus (Huds.) A.Ames",
+  "Heteroporus biennis var. flabelliformis (Pers.) O.Fidalgo",
+  "Leucoporus lepidus Pat., 1917",
+  "Melanopus squamosus (Huds.) Pat.",
+  "Polyporellus rostkowii (Fr.) P.Karst.",
+  "Polyporellus squamatus (Lloyd) Pilát",
+  "Polyporellus squamosus (Huds.) P.Karst.",
+  "Polyporellus squamosus f. rostkowii (Fr.) Pilát",
+  "Polyporellus squamosus subsp. granulisquamosus Pilát",
+  "Polyporellus squamosus subsp. rostkowii (Fr.) Pilát, 1936",
+  "Polyporus alpinus Saut.",
+  "Polyporus biennis var. flabelliformis (Pers.) Mont.",
+  "Polyporus clusianus Britzelm., 1894",
+  "Polyporus dissectus Letell.",
+  "Polyporus flabelliformis Pers.",
+  "Polyporus flabelliformis subsp. flabelliformis",
+  "Polyporus flabelliformis subsp. tigrinus Pers.",
+  "Polyporus infundibiliformis Rostk., 1830",
+  "Polyporus infundibuliformis Rostk.",
+  "Polyporus juglandis (Schaeff.) Pers.",
+  "Polyporus juglandis subsp. juglandis",
+  "Polyporus juglandis var. pictus Pers.",
+  "Polyporus juglandis var. rangiferinus Pers.",
+  "Polyporus michelii Fr.",
+  "Polyporus pallidus Schulzer",
+  "Polyporus retirugis (Bres.) Ryvarden, 1980",
+  "Polyporus retirugus (Bres.) Ryvarden",
+  "Polyporus rostkowii Fr.",
+  "Polyporus squamatus Lloyd",
+  "Polyporus squamosus (Huds.) Fr.",
+  "Polyporus squamosus f. apodominuta Henn.",
+  "Polyporus squamosus f. erectus Anon.",
+  "Polyporus squamosus f. michelii (Fr.) Bondartsev",
+  "Polyporus squamosus f. rostkowii (Fr.) Bondartsev",
+  "Polyporus squamosus subsp. maculatus Velen., 1922",
+  "Polyporus squamosus subsp. michelii (Fr.) Bondartsev, 1953",
+  "Polyporus squamosus subsp. polymorphus (Bull.) P.W.Graff, 1936",
+  "Polyporus squamosus subsp. rostkowii (Fr.) Bondartsev, 1953",
+  "Polyporus squamosus var. crassipes J.Kickx f.",
+  "Polyporus squamosus var. glaber Battarra",
+  "Polyporus squamosus var. glaber Battarra ex P.W.Graff",
+  "Polyporus squamosus var. levipes J.Kickx f.",
+  "Polyporus squamosus var. maculatus Velen.",
+  "Polyporus squamosus var. maximus Pâque",
+  "Polyporus squamosus var. polymorphus (Bull.) P.W.Graff",
+  "Polyporus tigrinus Pers., 1825",
+  "Polyporus ulmi Paulet",
+  "Polyporus westii Murrill",
+  "Scenidium pallidum Kuntze",
+  "Trametes retirugis Bres., 1893",
+  "Trametes retirugus Bres."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "inedible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 31307,
+   "byMonth": [
+    355,
+    181,
+    259,
+    2226,
+    6412,
+    6297,
+    4229,
+    4051,
+    3851,
+    2420,
+    715,
+    311
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Polypore écailleux (Polyporus squamosus, syn.Cerioporus squamosus) est une espèce de champignonsbasidiomycèteslignicoles de la famille des Polyporacées.",
+   "description": "Le Polypore écailleux est un champignon de couleur jaune brun, parsemé de rangées concentriques de petites écailles brun foncé, qui a une forme circulaire pouvant prendre parfois l’aspect d’un rein aplani et qui en grandissant ressemble alors à un bel éventail (5-60 cm). Il a une chair épaisse, élastique et coriace de couleur blanche répandant une forte odeur de farine. Il pousse toute l’année (vivace) surtout sur les troncs des arbres fruitiers, des chênes, des frênes, des hêtres, des lilas et des peupliers mais plus rarement sur les sapins. Il parasite tous ces arbres et les fait lentement périr. Il ressemble beaucoup au Sarcodom imbricatus sauf que ce dernier pousse à même le sol.",
+   "habitat": "Le Polypore écailleux est un agent de la pourriture fibreuse décomposant le bois de l'arbre infesté, dont la larve du coléoptère Mycétophage du Peuplier se nourrit spécifiquement."
+  },
+  "en": {
+   "intro": "Cerioporus squamosus, synonymPolyporus squamosus, is a basidiomycetebracket fungus, with common names including dryad's saddle and pheasant's back mushroom. It has a widespread distribution, being found in Eurasia and North America. It causes a white rot in the heartwood of living and dead hardwood trees.",
+   "description": "Dryad's saddle is an annual mushroom commonly found attached to dead logs and stumps or on living hardwood trees at one point with a thick stem. Generally, the fruit body is round and between 8–30 centimetres (3–12 inches) across – exceptionally 60 cm (24 in) – and up to 10 cm (4 in) thick. The body can be yellow to brown and has \"squamules\" or scales on its upper side. On the underside one can see the pores that are characteristic of the genus Cerioporus; they are made up of tubes packed together closely. The tubes are between 1 and 12 mm (1⁄16 and 1⁄2 in) long. The stalk is 3–12 cm (1–4+1⁄2 in) long and 1.5–3.5 cm (1⁄2–1+1⁄2 in) thick. The mushroom's smell resembles that of watermelon rind.\nThe fruit body produces a white spore print. The spores are 11–15 x 4–5 μm and are long and smooth ellipsoids. They can be found alone, in clusters of two or three, or forming shelves. Young specimens are soft but toughen with age. It is particularly common on dead elm and is also found on living maple trees. The fruit bodies, or \"shelves\" can grow rapidly. One studied by pioneer botanist Sir William J. Hooker at Dalbeth, Scotland in 1810 grew to a circumference of 2.3 m (7 ft 7 in) and a weight of 15.5 kg (34 lb) in four weeks.",
+   "habitat": "The species is common and widespread, being found over much of Europe (July–November) and east of the Rocky Mountains in the United States (April–October). It is also found in Asia and Australia. It commonly fruits in the spring, occasionally during autumn, and rarely during other seasons. Many mushroom hunters stumble upon this substantially sized mushroom when looking for morels during the spring, as both have similar fruiting times.\nAs a white rot fungus, it plays an important role in woodland ecosystems by decomposing wood, usually elm or maple, but is occasionally a parasite on living trees. Other tree hosts include ash, beech, horse-chestnut, Persian walnut, lime, maple, plane, poplar, magnolia, and willow.\nThis species has been recorded as a favored food of the pleasing fungus beetlesDacne quadrimaculata and Tritoma humeralis; it is also often eaten by the larvae of Tritoma mimetica, while adults of that species generally seem to avoid it. In addition, adults of the related Aporotritoma pulchra and Rotitma sanguinipennis have been recorded from C.squamosus, but it does not seem to be a regular food source for them.",
+   "lookalikes": "In Polyporus tuberaster, the cap is rounder and the stipe more central, with the scales only dark at the tip."
+  }
+ },
+ "photo": {
+  "file": "photos/cerioporus-squamosus.webp",
+  "author": "Dan Molter",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Polyporus_squamosus_Molter.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q96934111",
+  "gbifTaxonKey": 2547092,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Polypore écailleux",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=213238573"
+  },
+  "englishWikipedia": {
+   "title": "Cerioporus squamosus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363059883"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

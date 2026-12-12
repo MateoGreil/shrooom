@@ -1,0 +1,134 @@
+{
+ "id": "neoboletus-luridiformis",
+ "scientificName": "Neoboletus luridiformis",
+ "scientificNameAuthorship": "(Rostk.) Gelardi, Simonini & Vizzini",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet à pied rouge",
+  "en": "Dotted Stem Bolete"
+ },
+ "aliases": [
+  "Bolet a pied rouge",
+  "Neoboletus luridiformis",
+  "Boletus discolor (Quél.) Bigeard & Guillem.",
+  "Boletus discolor (Quél.) Boud.",
+  "Boletus discolor (Quél.) Costantin & Dufour",
+  "Boletus erythropus subsp. discolor (Quél.) Dermek, Kuthan & Singer",
+  "Boletus erythropus subsp. discolor Anon.",
+  "Boletus erythropus var. discolor (Quél.)",
+  "Boletus luridiformis Rostk.",
+  "Boletus luridiformis subsp. discolor (Quél.) Rauschert",
+  "Boletus luridiformis subsp. discolor Anon.",
+  "Boletus luridiformis var. discolor (Quél.) Krieglst.",
+  "Boletus queletii var. discolor (Quél.) Alessio",
+  "Boletus queletii var. discolor (Quél.) Knudsen",
+  "Dictyopus discolor Quél.",
+  "Dictyopus luridus var. discolor (Quél.) Anon.",
+  "Suillus luridiformis (Rostk.) Kuntze",
+  "Sutorius luridiformis (Rostk.) G.Wu & Zhu L.Yang"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 5970,
+   "byMonth": [
+    5,
+    0,
+    2,
+    3,
+    40,
+    359,
+    588,
+    1419,
+    2466,
+    951,
+    128,
+    9
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Neoboletus erythropus, le Bolet à pied rouge, auparavant Boletus erythropus, est une espèce de champignonsbasidiomycètes, appartenant à la famille des Boletaceae. Commun dans l'hémisphère nord, il pousse dans les bois de feuillus ou de conifères, en été et en automne. Il est caractérisé par son chapeau marron chocolat, son pied rougeâtre ponctué et sa chair fortement bleuissante. C'est un bon comestible une fois cuit, il est toxique cru.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques du Bolet à pied rouge sont les suivantes :\nSon chapeau mesure de 5 à 20 cm, il est bien en chair, sec et souvent velouté, de couleur sombre, brunâtre, brun chocolat, brun châtain noirâtre, rarement presque noir, parfois brun rougeâtre, plus au moins bleuissant à la pression. Il peut occasionnellement être parsemé de taches ou de marbrures brunâtres, ocre à jaunâtres, plus ou moins étendues.\nL'hyménophore présente des tubes jaunes puis jaune olivâtre, fortement bleuissant, terminés par des pores fins, visibles en regardant sous le chapeau, de couleur rouge sang, rougeâtre, rouge à rouge orangé, fortement bleuissant eux aussi à la coupe ou à la pression. Les pores se décolorent souvent en orange rougeâtre à orangeâtre sur les vieux sporophores, surtout vers le bord du chapeau, ils peuvent cependant aussi prendre cette couleur à des stades antérieurs chez des spécimens décolorés. La sporée est de couleur brun olivâtre.\nSon pied (stipe) mesure 5 à 15 cm x 1,5 à 5 cm, d'apparence rougeâtre mais en fait jaune entièrement couvert de fines ponctuations rouge vif persistantes, sans aucun réseau, une ornementation de stipe appelée \"ponctuation\", c'est un stipe dit \"ponctué\". Cette ponctuation est une de ses caractéristiques d'identification les plus fiables, les autres espèces lui ressemblant possédant pour la grande partie d'entre elles un stipe orné d'un réseau. Les ponctuations peuvent être plus au moins agglomérées, typiquement résultant en un pied rouge à rougeâtre, mais parfois décoloré partiellement ou entièrement, devenant orangeâtre, jaune brun, brun jaunâtre, ou même crème brunâtre. Très rarement, les ponctuations peuvent s'agglomérer en formant de grossières veines saillantes sur le stipe, surtout sur sa partie supérieure, pour former une sorte de pseudo-réseau. La surface du pied est typiquement bleuissante-salissante à la manipulation.\nLa chair est de couleur jaune vif, épaisse et très ferme, bleuissant fortement à la coupe, assez uniformément. Le bleuissement s'estompe ensuite graduellement en une à quelques heures jusqu'à ce que la chair reprenne une couleur jaunâtre, ceci peut être étonnant dans les anciennes traces de morsures de limaces ou d'animaux sur les sporophores en forêt, présentant une chair jaune et non pas bleue dans leurs blessures, pourtant exposées à l'air. Son odeur est faiblement fruitée et sa saveur est douce.\nSes spores sont fusiformes, elles mesurent 12 à 18 µm × 4,5 à 6,5 µm. Ses basides mesurent 25 à 40 µm × 9 à 13 µm. Ses cystides ont une forme de bouteilles ou de fuseaux ventrus, ils sont dispersés parmi les pores et mesurent jusqu’à 50 µm. On observe sur la cuticule des terminaison d'hyphes (de 3 à 6 µm de diamètre) d'abord plus ou moins dressés puis rapidement couchés, légèrement gélatineux, surtout chez les exemplaires un peu âgés. Les terminaisons des cellules sont cylindriques ou un peu en forme de massue.",
+   "habitat": "Le Bolet à pied rouge est une espèce de champignon ectomycorhizienne, très commun, il est associé à différents arbres, poussant sur le sol dans les bois, mais aussi dans les clairières et les bords de chemins forestiers, aussi bien sous les résineux que sous les feuillus, dans les forêts monospécifiques et dans les forêts mixtes, surtout sous les épicéas (Picea abies), les sapins (Abies sp), les pins (Pinus sp), les chênes (Quercus sp, sous les espèces caduques comme non caduques (groupe de Q. ilex)) et les hêtres (Fagus sylvatica), et beaucoup plus rarement sous les bouleaux (Betula sp), les cèdres (Cedrus sp) et les châtaigniers (Castanea sativa). Il préfère les sols acides ou neutres, non calcaires ; il n'est pas rare en montagne, dans le sous-bois ou en association avec des plantes comme les Myrtilles. On le trouve de la plaine jusqu'aux zones montagnardes, jusqu'à 2 000 m de haut, devenant plus abondant à des altitudes relativement élevées. D'autres plantes indicatrices de l'espèce sont les Fougères, les Mousses et la Canneberge. Le Bolet à pied rouge préfère les climats tempérés et les sols humides. Il peut se développer dès la fin du printemps jusqu'à la fin de l'automne, de juin jusqu'en novembre, en solitaire ou en petits groupes d'individus. Il peut arriver que plusieurs sporophores poussent connés, reliés par leurs pieds.\nIl est bien présent dans tous les pays d'Europe, cependant, il est moins fréquent dans les régions du pourtour méditerranéen, là où il est souvent remplacé dans les forêts de feuillus par son espèce sœur très semblable le Bolet à pied jaune (Neoboletus xanthopus). On le retrouve sinon dans l'hémisphère nord, c'est un champignon assez cosmopolite, qui est présent un peu partout sur le globe dans les forêts d’Europe, d’Asie et d’Amérique du Nord. Sa présence a également été confirmée en Inde et au Pakistan.",
+   "edibility": "C'est un champignon comestible - et même excellent, égal ou supérieur aux Cèpes pour certains, mais à condition de prendre la précaution de bien le cuire car, tout comme les Morilles ou la Golmotte, il est toxique à l'état cru, mal cuit ou séché, pouvant entrainer des intoxications gastrointestinales de type gastro-entérite s'il n'est pas suffisamment cuit. Il contient des substances hémolytiques, mais ces substances, à l'origine de cette toxicité, sont thermolabiles, elles sont détruites par une cuisson prolongée. Les guides recommandent 15 à 20 minutes de cuisson afin de s'assurer que toutes les toxines soient bien détruites par la chaleur, une cuisson à feu fort ou vif pourra nécessiter un peu moins de temps. Dans tous les cas, il faut que toutes les parties coupées du champignon atteignent une température d'ébullition, il faut bien veiller à ce que la cuisson du champignon soit complète et totale.\nGénéralement considéré comme le meilleur (et le plus populaire) des Bolets à chair nettement bleuissante, il présente l'avantage d'avoir une chair toujours ferme et d'être peu attaqué par les vers. Il est conseillé de le trancher finement afin que sa cuisson correcte soit assurée. Sa texture est croquante. Le pied peut être fibreux quand il est vieux. La couleur bleue de la chair disparait totalement à la cuisson. En Suisse (2020), il est répertorié comme une espèce qui ne peut être mise sur le marché que si elle répond à l'exigence de l'indication d'une cuisson d'au moins 20 minutes.",
+   "lookalikes": "Le Bolet à pied rouge est souvent délaissé de peur de le confondre avec d'autres bolets bleuissants toxiques, ou alors en étant pris lui-même pour une espèce toxique pour cause de ses teintes rouges et sa chair vivement bleuissante. En réalité, même si ses couleurs sont impressionnantes, elles ne sont en rien un gage de non-comestibilité ou de toxicité, contrairement à ce que la croyance populaire peut laisser à penser.\nOn le prend souvent pour le toxique Bolet Satan (Rubroboletus satanas), ou bien on craint de le confondre avec. Mais cette crainte origine plus d'une frayeur collective ou d'une idée reçue que d'un réel danger de confusion entre ces deux espèces. Les deux espèces sont facilement séparables si on connait les bons critères. Bien que le Bolet à pied rouge possède un pied et des pores rougeâtres comme R. satanas, ce dernier a un chapeau clairement blanchâtre, blanc mastic, alors que N. erythropus a un chapeau nettement brunâtre foncé à marron chocolat. Un autre critère morphologique intégralement fiable pour séparer les deux espèces est l'ornementation de leur pied (stipe). La surface du pied de N. erythropus est ornée de ponctuations, de très petites et fines mouchetures plus au moins conglomérées sur toute la surface, alors que celui de R. satanas est orné d'un réseau, une sorte de fin maillage étendu. On peut également noter une odeur nauséabonde pour les spécimens de R. satanas matures, une taille généralement bien plus imposante (R. satanas est le plus grand des bolets d'Europe), et un bleuissement de la chair modéré, bleu ciel, alors que N. erythropus bleuit intensément à la coupe, bleu marine. Enfin, R. satanas est une espèce franchement rare, thermophile et méridionale, poussant sous feuillus sur sol calcaire, inversement N. erythropus est une espèce commune, assez largement répartie, préférant les sols acides, poussant sous feuillus ou sous conifères.\nOn peut cependant mentionner qu'une espèce proche du Bolet Satan, le Bolet rouge sang (Rubroboletus rubrosanguineus), ressemble un peu plus au Bolet à pied rouge. Cette espèce, également toxique, possède un chapeau plus sombre que celui de R. satanas ; grisâtre rougeâtre. Néanmoins, R. rubrosanguineus est aussi orné d'un réseau sur son stipe, rendant la différenciation simple avec N. erythropus de la même façon. Il s'agit d'une espèce rare, mais montagnarde, poussant sous épicéas, pertinente à mentionner dans le sens où elle peut se retrouver en compagnie du Bolet à pied rouge dans cet habitat qu'il affectionne lui aussi. Dans ce style d'autres espèces toxiques proches de R. satanas et ressembant beaucoup à ce dernier, on pourrait aussi mentionner le Bolet rouge et jaune (Rubroboletus rhodoxanthus), le Bolet chicorée (Rubroboletus legaliae) et le Bolet cuivré (Imperator luteocupreus). Ces autres bolets toxiques très similaire à R. satanas, peu communs à rares, ayant chacun leur milieu de préférence et leurs subtilités morphologiques, peuvent se ranger avec ce dernier concernant leur éventuelle confusion avec N. erythropus, leur réseau éliminant d'office de la même façon la possibilité qu'il puisse s'agir du Bolet à pied rouge.\nD'autres confusions possibles de N. erythropus, mais beaucoup plus anecdotiques, peuvent inclurent le Bolet de Dupain (Rubroboletus dupainii), qui a un pied rouge ponctué et des pores très ressemblants mais qui a un chapeau rouge laqué avec généralement une marginelle blanche, il est cependant très rare, et également le Bolet des loups (Rubroboletus lupinus) qui a un pied lisse beige, des pores rouges, et un chapeau rosé qui peut éventuellement tendre sur le brun sur quelques rares cas ou bien à cause de la sécheresse, il est peu commun et bleuit de façon modérée.\nSi l'on retient les simples critères de l'ornementation du pied et de la couleur du chapeau, le Bolet Satan n'est pas une espèce que l'on peut inclure avec beaucoup de gravité dans la liste des confusions possibles du Bolet à pied rouge, il s'en distingue finalement ainsi assez facilement, tout comme ses confrères en général. La crainte des cueilleurs par rapport à cette espèce vient plus de son statut d'espèce de Bolet toxique la plus connue plutôt que d'un réel danger légitime de confusion. Même si la confusion avec R. satanas est difficilement réalisable, il faut tout de même prendre garde aux confusions lors de l'identification de N. erythropus. En effet, le Bolet à pied rouge peut être plus facilement confondu avec les espèces suivantes :\n• Le Bolet blafard (Suillellus luridus), pour lequel un risque de confusion plus conséquent existe. Son chapeau typiquement brunâtre possède une variabilité de couleur assez importante pour parfois devenir aussi sombre que celui de N. erythropus. Cependant, les pores du Bolet blafard sont généralement orangés et son pied est brunâtre. Il possède lui aussi un réseau sur son pied, beaucoup plus saillant que celui de R. satanas par ailleurs, contrairement au Bolet à pied rouge qui a un pied ponctué, rendant de la même façon la différenciation fiable grâce à ce caractère. Sa comestibilité est la même que celle du Bolet à pied rouge, comestible sous réserve d'une cuisson complète, lui aussi toxique cru ou mal cuit. Une espèce très proche du Bolet blafard peut être listée avec lui, partageant sa comestibilité ; le Bolet menteur (Suillellus mendax), aux pores et pied plus rouges, ressemblant encore plus à N. erythropus, cependant S. mendax est typiquement orné d'un réseau sur la moitié supérieure de son pied.\n• Le Bolet à pied jaune (Neoboletus xanthopus), qui est l'espèce sœur du Bolet à pied rouge, est extrêmement difficile, voire impossible, à distinguer à l'œil nu de N. erythropus, dont la comestibilité est identique, car leur gamme de variabilité de coloration est telle que leurs apparences se chevauchent souvent. Ce sosie, plus pâle, décoloré et marbré de jaunâtre sous son aspect typique, est plus méditerranéen et calcicole, affectionnant les forêts thermophiles de feuillus de plaine, l'habitat étant plus fiable que l'apparence pour les différencier.\n• Le Bolet de Quélet (Suillellus queletii), quant à lui ne possède pas de réseau, mais un pied lisse ou ponctué comme celui de N. erythropus. Cependant, son chapeau est brunâtre orangé, ses pores sont jaunâtres à orangeâtres et son pied est jaunâtre brunâtre. Il se distingue surtout par une zone de couleur betterave à la base de son pied. Il est également toxique cru mais comestible bien cuit.\n• Le Bolet à beau pied (Caloboletus calopus), ressemble beaucoup à R. satanas, hormis pour ses pores jaunes et non pas rouges. Bien que son pied soit orné d'un réseau et que son chapeau soit blanchâtre, ce qui le différencie facilement de N. erythropus, il est pertinent de le mettre dans les confusions possibles dans le sens où ce dernier partage l'habitat typique du Bolet à pied rouge, notamment en zone montagnarde. À première vue en forêt, son chapeau brunâtre pourrait faire penser à celui de N. erythropus, cependant, une fois cueilli, la couleur des pores et le réseau écartent tout doute. Amer, non comestible, potentiellement émétique."
+  },
+  "en": {
+   "intro": "Neoboletus luridiformis, also previously known as Boletus luridiformis and (invalidly) as Boletus erythropus, is a fungus of the bolete family, most of which produce mushrooms with tubes and pores beneath their caps. It is commonly known as the scarletina bolete, for its red pores, which are yellow when young. Other common names include the red foot bolete, dotted stemmed bolete, or dotted stem bolete.\nIt is found in Northern Europe and North America. While edible when cooked properly, it can cause vomiting and diarrhea if not.",
+   "description": "The large, solid fungus has a bay-brown hemispherical to convex cap that can grow up to 20 cm (8 in) wide and is initially velvety. It has small orange-red pores, yellow when young and rusty with age (lending it the name 'scarletina bolete'); these bruise blue to black. The tubes are yellowish-green and become blue quickly on cutting. The fat, colourful, densely red-dotted yellow stem is 4–15 cm (1+1⁄2–6 in) long and has no network pattern (reticulation). The flesh stains dark blue when bruised; broken, or cut. There is little smell. The spore print is olive-brown.",
+   "habitat": "The fungus is common in Europe, growing in deciduous or coniferous woodland in summer and autumn. It is often found in the same places as Boletus edulis. It is also widely distributed in North America, and is especially common under spruce in its range from Northern California to Alaska. In Eastern North America it grows with both soft, and hardwood trees.",
+   "edibility": "The mild-flavored species is said to be edible after being well cooked, although some people are adversely affected by it. Mycologist David Arora reported that one man was poisoned after eating a sautéed specimen. Some literature recommends cooking it for 20 minutes. When raw or insufficiently cooked it can cause gastroenteritis, for this same reason it is not recommended for drying. Caution is advised as it resembles other potentially hazardous blue-staining boletes and should thus be avoided by novice mushroom hunters. It is commonly collected in several European countries.",
+   "lookalikes": "• Suillellus luridus has a network pattern on the stem, and seems to prefer chalky soil.\n• Rubroboletus satanas also has a stem network, but a very-pale whitish cap, and is moderately poisonous.\n• Rubroboletus pulcherrimus has a reticulate stipe, and is larger in size.\n• Rubroboletus dupainii has a reddish cap.\n• Rubroboletus lupinus has a smooth stem.\n• Imperator rhodopurpureus prefers neutral soil."
+  }
+ },
+ "photo": {
+  "file": "photos/neoboletus-luridiformis.webp",
+  "author": "George Chernilevsky",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_erythropus_2010_G3.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q26203718",
+  "gbifTaxonKey": 8208185,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet à pied rouge",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239957230"
+  },
+  "englishWikipedia": {
+   "title": "Neoboletus luridiformis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1360688316"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

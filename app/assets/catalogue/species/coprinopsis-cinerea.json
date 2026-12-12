@@ -1,0 +1,151 @@
+{
+ "id": "coprinopsis-cinerea",
+ "scientificName": "Coprinopsis cinerea",
+ "scientificNameAuthorship": "(Schaeff.) Redhead, Vilgalys & Moncalvo",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": "Coprin cendré",
+  "en": "Grey Inkcap"
+ },
+ "aliases": [
+  "Agaricus cinereus Schaeff.",
+  "Agaricus cinereus Schaeff. ex Fr.",
+  "Agaricus cinereus subsp. cinereus",
+  "Agaricus cinereus subsp. macrorhizus (Pers.) Fr.",
+  "Agaricus cinereus subsp. tomentosus (Bull.) Fr.",
+  "Agaricus cinereus var. macrorhizus (Pers.) Fr.",
+  "Agaricus cinereus var. pullatus (Bolton) Pers.",
+  "Agaricus cinereus var. tomentosus (Bull.) Alb. & Schwein.",
+  "Agaricus cinereus var. tomentosus Pers.",
+  "Agaricus fimetarius L., 1753",
+  "Agaricus fimetarius var. cinereus (Schaeff.) Rabenh.",
+  "Agaricus macrorhizus Pers.",
+  "Agaricus macrorhizus Pers. ex Fr.",
+  "Agaricus pullatus Bolton",
+  "Agaricus radians Batsch",
+  "Agaricus tomentosus Bull.",
+  "Coprinopsis cinerea var. foersterorum A.Melzer",
+  "Coprinus cinereus (Schaeff.) Gray",
+  "Coprinus cinereus f. microsporus (Hongo) Hongo",
+  "Coprinus cinereus subsp. pullatus (Bolton) Gray",
+  "Coprinus cinereus subsp. tomentosus (Bull.) Gray",
+  "Coprinus cinereus var. depressus Bogart",
+  "Coprinus cinereus var. pullatus (Bolton) Gray",
+  "Coprinus cinereus var. tomentosus Gray",
+  "Coprinus delicatulus Apinis",
+  "Coprinus fimetarius (L.) Fr.",
+  "Coprinus fimetarius subsp. cinereus (L.) Fr., 1838",
+  "Coprinus fimetarius subsp. macrorhizus (Pers.) Sacc., 1887",
+  "Coprinus fimetarius subsp. macrorhizus Pers.",
+  "Coprinus fimetarius subsp. pullatus (Bolton) Sacc.",
+  "Coprinus fimetarius var. cinereus (Schaeff.) Fr.",
+  "Coprinus fimetarius var. macrorhizus (Pers.) Fr.",
+  "Coprinus fimetarius var. pullatus (Bolton) Fr.",
+  "Coprinus macrorhizus (Pers.) Rea",
+  "Coprinus macrorhizus f. microsporus Hongo",
+  "Coprinus macrorhizus var. microsporus (Hongo) Bogart",
+  "Coprinus pullatus (Bolton) Fr.",
+  "Coprinus tomentosus (Bull.) Fr.",
+  "Lentispora tomentosa (Bull.) Fayod"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 832,
+   "byMonth": [
+    32,
+    19,
+    32,
+    69,
+    131,
+    94,
+    73,
+    78,
+    125,
+    112,
+    48,
+    19
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Coprinopsis cinerea, le Coprin cendré, est une espèce de champignonsbasidiomycètes de la famille des Psathyrellaceae.",
+   "description": "D'abord conique ou ovoïde, le chapeau est couvert de flocons ou de mèches blanchâtres/grisâtres, puis s'étale en devenant fin, strié et gris cendré.\nLes lames sont blanches au début, puis grises et enfin noires. Elles « fondent » (déliquescence) en libérant un liquide noir semblable à de l'encre.\nLe pied est fin, fragile et de couleur claire.\nCoprinopsis cinerea est un organisme modèle important pour l'étude de la sexualité fongique, des types sexuels, du développement des champignons et de l'évolution de la multicellularité chez les champignons. La séquence de son génome a été publiée en 2010. Il est considéré comme un organisme particulièrement adapté à l'étude de la méiose, en raison du caractère synchrone de son développement méiotique et de la durée prolongée de sa prophase.",
+   "habitat": "Le Coprin cendré est inféodé aux végétaux en décomposition. Il pousse en quelques heures et, en fin de journée, il est déjà déliquescent.",
+   "edibility": "Des traces d'ADN trouvées dans des plaques dentaires d'hommes de Neandertal laissent penser que ceux-ci, en Belgique au moins, mangeaient ce champignon.\nComestibiité : sans intérêt culinaire.\nCoprinopsis cinerea est inoffensif pour la santé humaine et animale dans des conditions normales. Cependant, cet organisme peut provoquer des infections opportunistes (mycoses) chez des patients immunodéprimés, notamment ceux ayant bénéficié d'une greffe de cellules souches hématopoïétiques ou suivant un traitement immunosuppresseur. La plupart des cas rapportés concernent des infections respiratoires, mais des atteintes cardiaques, cutanées, cérébrales ou intestinales ont également été décrites ; ces infections peuvent rapidement devenir systémiques. Bien qu'exceptionnellement rare, l'infection par Coprinopsis cinerea est difficile à traiter et souvent mortelle chez ce groupe de patients vulnérables. L'infection est causée par l'anamorphe — une forme asexuée (ne produisant pas de sporophores) ressemblant à une moisissure — de Coprinopsis cinerea, autrefois désignée sous le nom de Hormographiella aspergillata ; cette appellation peut d'ailleurs encore être utilisée dans la littérature clinique.",
+   "lookalikes": "• Coprin chevelu ;\n• Coprin noir d'encre."
+  },
+  "en": {
+   "intro": "Coprinopsis cinerea is a species of mushroom in the family Psathyrellaceae. Commonly known as the gray shag, it is edible, but must be used promptly after collecting.\nCoprinopsis cinerea is an important model organism for studying fungal sex and mating types, mushroom development, and the evolution of multicellularity of fungi. The genome sequence was published in 2010. It is considered to be particularly suited organism to study meiosis, due to its synchronous meiotic development and prolonged prophase."
+  }
+ },
+ "photo": {
+  "file": "photos/coprinopsis-cinerea.webp",
+  "author": "Jawahar Swaminathan and MSD staff at the European Bioinformatics Institute",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:PDB_1lyc_EBI.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q5168926",
+  "gbifTaxonKey": 5242754,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Coprinopsis cinerea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241960182"
+  },
+  "englishWikipedia": {
+   "title": "Coprinopsis cinerea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386299192"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

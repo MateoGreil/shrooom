@@ -1,0 +1,142 @@
+{
+ "id": "ramaria-botrytis",
+ "scientificName": "Ramaria botrytis",
+ "scientificNameAuthorship": "(Pers.) Bourdot",
+ "family": "Gomphaceae",
+ "name": {
+  "fr": "Clavaire choux-fleur",
+  "en": "Rosso Coral"
+ },
+ "aliases": [
+  "clavaire chou-fleur",
+  "clavaire à pointes roses",
+  "ramaire chou-fleur",
+  "Clavaria acroporphyrea Schaeff., 1774",
+  "Clavaria acroporphyria Schaeff., 1776",
+  "Clavaria botrytis Fr.",
+  "Clavaria botrytis Pers.",
+  "Clavaria botrytis subsp. alba A.Pearson, 1946",
+  "Clavaria botrytis var. alba A.Pearson",
+  "Clavaria botrytis var. albida Gillet",
+  "Clavaria botrytis var. communis Alb. & Schwein.",
+  "Clavaria botrytis var. crassicaulis Gillet",
+  "Clavaria botrytis var. incarnata Gillet",
+  "Clavaria botrytis var. latispora Leathers",
+  "Clavaria botrytis var. lutea Gillet",
+  "Clavaria botrytis var. plebeja (Wulfen) Pers.",
+  "Clavaria plebeja Wulfen",
+  "Clavaria purpurascens Paulet",
+  "Corallium botrytis (Pers.) G.Hahn",
+  "Merisma botrytis (Pers.) Spreng.",
+  "Ramaria acroporphyrea (Schaeff.) Quél.",
+  "Ramaria botrytis (Pers.) Ricken",
+  "Ramaria botrytis f. musicolor Schild",
+  "Ramaria botrytis var. compactospora Schild & G.Ricci",
+  "Ramaria botrytis var. inquinata (Schild) Franchi & M.Marchetti",
+  "Ramaria inquinata Schild",
+  "Ramaria pseudobotrys M.P.Christ.",
+  "Ramaria pseudobotrytis M.P.Christ."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3403,
+   "byMonth": [
+    14,
+    2,
+    5,
+    4,
+    4,
+    8,
+    36,
+    1055,
+    1793,
+    431,
+    42,
+    9
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Ramaria botrytis, la Clavaire chou-fleur, est une espèce de champignonscomestibles de la famille des Gomphaceae. C'est l'espèce type du genre Ramaria. La partie aérienne, pouvant mesurer 15 cm de diamètre et 20 cm de hauteur, ressemble à du corail. Son pied massif porte des branches denses, divisées au sommet en plusieurs petits rameaux, d'abord blanchâtres, mais devenant chamois ou bruns en vieillissant, avec des pointes roses à rougeâtres. La chair est épaisse et blanche. Les spores, jaunâtres, montrent des stries longitudinales caractéristiques. De forme elliptique, elles mesurent environ 13,8 sur 4,7 micromètres.\nL'espèce a été décrite pour la première fois en 1797 par le mycologue Christiaan Hendrik Persoon sous le nom Clavaria botrytis. Son nom actuel lui a été donné par Adalbert Ricken en 1918.\nLa Ramaire chou-fleur est cosmopolite, puisqu'elle est présente en Amérique du Nord, en Afrique du Nord, en Europe centrale et orientale, en Australie et en Asie. Elle vit en symbiose mycorhizienne avec des arbres feuillus. Deux variétés montrent une répartition restreinte et une écologie différente.\nIl existe plusieurs espèces de champignons coralloïdes similaires. La comparaison de l'habitat ou des caractéristiques comme la couleur ou la forme des ramules est souvent suffisante pour l'identification. Parfois la microscopie est nécessaire pour les distinguer avec certitude.\nRamaria botrytis est une espèce comestible, les jeunes spécimens ont même un léger goût fruité. Certains auteurs mettent en garde les individus sensibles contre des effets laxatifs. Ce champignon contient plusieurs composés chimiques ayant une activité biologique in vitro. Il présente également une activité antimicrobienne contre plusieurs espèces et souches de bactériespathogènes, résistantes aux médicaments.",
+   "description": "Le sporophore mesure 7 à 15 cm de large et 6 à 20 cm de haut. Il est constitué d'un pied central solide, se divisant en quelques ramules se divisant elles-mêmes densément en ramuscules, le tout ressemblant à un chou-fleur. Le pied est court et épais, entre 1,5 et 6 cm de diamètre et il se rétrécit vers le bas. Initialement blancs, le pied et les ramules passent du jaune pâle au chamois puis au fauve. En vieillissant, ils deviennent presque blancs ou ocre à la suite de la libération des spores. La ramification est irrégulière, avec quelques ramules primaires épaisses de 2 à 3 cm et des terminales minces 2 à 3 mm portant de cinq à sept ramuscules, de couleur rose à rouge vineux. La chair est ferme et blanche et possède une odeur décrite diversement comme légèrement fruitée ou indistincte. Une goutte de réactif de Melzer appliquée sur la chair du pied révèle une coloration amyloïde faible exigeant souvent plus de 30 minutes pour se développer. Cette réaction peut être utilisée pour aider à distinguer Ramaria botrytis d'autres champignons similaires.\nLes spores sont produites par des basides sur la surface extérieure des ramules. La sporée est jaune pâle. Au microscope, les spores montrent des stries longitudinales ou obliques fines qui fusionnent souvent pour former un réseau. Leur forme est sensiblement cylindrique ou courbe comme la lettre « S » et leurs dimensions sont 12 à 16 µm par 4 à 5 µm. Les basides possèdent quatre spores (parfois deux) et mesurent 59 à 82 µm par 8 à 11 µm. Les stérigmates (pointes au sommet de la baside portant chacune une spore) sont longues de 4 à 8 µm. L'hyménium et le subhyménium (la couche de tissu immédiatement sous l'hyménium) ont ensemble une épaisseur d'environ 80 µm. Les hyphes entrelacées formant le subhyménium, de 2,5 à 4,5 µm de diamètre, possèdent une paroi mince et sont septées, c'est-à-dire cloisonnées.\nLa variétéaurantiiramosa se différencie de la variété principale par la couleur orange des ramuscules. La variété compactospora possède quant à elle des ramuscules d'un rouge plus soutenu et des spores plus petites mesurant 9,2 à 12,8 µm par 4 à 5,4 µm.\nPlusieurs espèces ressemblent à Ramaria botrytis. L'excellenteRamaria rubripermanens diffère par ses spores plus petites. Ramaria formosa, souvent notée comme toxique, possède des ramules plus roses et des ramuscules jaunes. Celles de Ramaria caulifloriformis, comestible, découverte dans la région des Grands Lacs (Amérique du Nord), deviennent plus sombres en vieillissant. Ramaria strasseri porte des ramules de couleur jaune à brun. La couleur rose de Ramaria rubrievanescens, excellent champignon, disparaît après la cueillette ou sur les vieux sporophores. Ramaria botrytoides possède des spores lisses. L'espèce européenne Ramaria rielii, souvent confondue avec Ramaria botrytis au point d'être parfois considérée comme synonyme, s'en distingue par ses hyphes non septées et ses spores verruqueuses, plus longues et plus larges. L'espèce nord-américaine comestibleRamaria araiospora, qui pousse sous les Tsugas, possède des ramules rougeâtres à magenta et des ramuscules orange à jaunâtres ; elle est dépourvue d'odeur ; ses spores verruqueuses sont plus ou moins cylindriques et mesurent en moyenne 9,9 × 3,7 µm ; enfin le pied ne présente pas de tissus amyloïdes. De couleur rose brillant à rougeâtre, Ramaria subbotrytis possède des spores mesurant 7 à 9 µm par 3 à 3,5 µm.",
+   "habitat": "Ramaria botrytis forme des symbiosesectomycorhiziennes avec des feuillus, particulièrement les hêtres. Il est aussi très compétitif pour coloniser les racines d'Eucalyptus pellita et absorber les macronutriments. Les données indiquant la présence de Ramaria botrytis sous des conifères sont probablement liées à la confusion avec des espèces proches. Ce champignon pousse parmi les feuilles sur le sol, individuellement de manière dispersée, en petits groupes ou en rond de sorcières. Il apparaît au printemps à proximité des bancs de neige résiduels. En Corée, il est répandu dans les sites où pousse également l'excellent Matsutake (Tricholoma matsutake).\nLa Ramaire chou-fleur est présente en Afrique du Nord, en Australie, en Asie (Inde, Japon, Corée, Pakistan, Russie, Chine, Népal et Turquie), en Europe (Pays-Bas, Belgique, France, Bulgarie, Portugal, Grèce, Italie, Espagne et Suisse) et en Amérique centrale (Guatemala et Mexique). Largement distribuée en Amérique du Nord, elle est plus fréquente dans le Sud-Est et le long de la côte de l'océan Pacifique. La variété aurantiiramosa, dont la distribution est limitée au comté de Lewis (Washington), est associée à Pseudotsuga menziesii et à Tsuga heterophylla. La variété compactospora est connue en Sardaigne, où elle pousse sur les sols sableux des forêts à Arbousier (Arbutus unedo), Bruyère arborescente (Erica arborea) et Chêne vert (Quercus ilex).\nTout en étant commercialisable, la Ramaire chou-fleur est inscrite comme vulnérable sur la liste rouge suisse. En France, elle est également vulnérable en Franche-Comté et en danger critique d'extinction en Lorraine."
+  },
+  "en": {
+   "intro": "Ramaria botrytis, commonly known as the clustered coral, the pink-tipped coral mushroom, or the cauliflower coral, is a species of coral fungus in the family Gomphaceae. The type species of the genus Ramaria, R. botrytis was first described scientifically in 1797 by mycologist Christiaan Hendrik Persoon.\nThe robust fruit body can grow up to 15 cm (6 in) in diameter and 20 cm (8 in) tall, and resembles some marine coral. Its dense branches, which originate from a stout, massive base, are swollen at the tips and divided into several small branchlets. The branches are initially whitish but age to buff or tan, with tips that are pink to reddish. The flesh is thick and white. The spores, yellowish in deposit, are ellipsoid, feature longitudinal striations, and measure about 13.8 by 4.7 micrometers. It resembles several species of coral fungi, some of which require microscopy to reliably identify.\nA widely distributed species, it is found in North America, Australia, North Africa, central and eastern Europe, and Asia. The fungus is mycorrhizal with broadleaf trees, and fruits on the ground in wooded areas. The fruit bodies are edible and young specimens have a mild, fruity taste. Some authors warn of laxative effects in susceptible individuals. The fungus contains several chemical compounds with in vitro biological activity, and fruit bodies have antimicrobial activity against several species and strains of drug-resistant bacteria that cause disease in humans.",
+   "description": "The fruit bodies produced by the fungus are 6 to 20 cm (2+1⁄2 to 8 in) tall and 4 to 30 cm (1+1⁄2 to 12 in) wide. They are fleshy cauliflower-like masses with a stout central stem that splits into a few lower primary branches before branching densely above. The stem is short and thick—about 2–6 cm (3⁄4–2+1⁄4 in) long and 1.5–6 cm (1⁄2–2+1⁄4 in) in diameter—and tapers downward. Initially white, in age both the stem and branches turn pale yellow to buff to tan. Old fruit bodies can fade to become almost white, or may be ochre due to fallen spores. The branching pattern is irregular, with the primary branches few and thick—typically 2–3 cm (3⁄4–1+1⁄4 in)—and the final branches slender (2–3 mm), and usually terminated with five to seven branchlets. The branchlet tips are pink to purplish-red. The flesh is solid and white, and has an odor described variously as indistinct or pleasant. A drop of Melzer's reagent applied to the stem tissue reveals a weak amyloid staining reaction that often requires more than 30 minutes to develop. This reaction can be used to help distinguish R. botrytis from other similar fungi.\nSpores are produced by basidia on the outer surface of the branches. Viewed in deposit, the spores are pale yellow. Microscopically, they have fine longitudinal or oblique striations that often fuse together in a vein-like network. They range in shape from roughly cylindrical to sigmoid (curved like the letter \"S\"), and their dimensions are 12–16 by 4–5 μm. Basidia are four-spored (occasionally two-spored), and measure 59–82 by 8–11 μm. The sterigmata (slender projections of the basidia that attach to the spores) are 4–8 μm long. The hymenium and subhymenium (the tissue layer immediately under the hymenium) combined are about 80 μm thick. Hyphae comprising the subhymenium are interwoven, 2.5–4.5 μm in diameter, thin-walled, and clamped.\nThe variety R. botrytis var. aurantiiramosa is distinguished from the more common variety by the orange color of the upper branches. Variety compactospora tends to show a more pronounced wine-red, purple, or reddish color in the branch tips, and has smaller spores measuring 9.2–12.8 by 4–5.4 μm.",
+   "habitat": "An ectomycorrhizal species, R. botrytis forms mutualistic associations with broadleaf trees, particularly beech. In a study to determine the effectiveness of several edible ectomycorrhizal fungi in promoting growth and nutrient accumulation of large-fruited red mahogany (Eucalyptus pellita), R. botrytis was the best at improving root colonization and macronutrient uptake. Records of associations with conifers probably represent similar species. Fruit bodies grow on the ground singly, scattered, or in small groups among leaves in woods. They can also grow in fairy rings.Ramaria botrytis is a \"snowbank fungus\", meaning it commonly fruits near the edges of melting snowbanks in the spring. In Korea, it is prevalent at sites that also produce the choice edible species Tricholoma matsutake.\nRamaria botrytis is found in Africa (Tunisia), Australia, Chile, Asia (including the eastern Himalayas of India, Nepal, Japan, Korea, Pakistan, China, the Far East of Russia, and Turkey) and Europe (including the Netherlands, France, Portugal, Italy, Bulgaria, and Spain). It is widely distributed in North America (October–January on the West Coast and July–September elsewhere), where it is most common in the southeast and along the Pacific Coast but also appears in Mexico and Guatemala. The variety R. botrytis var. aurantiiramosa, limited in distribution to Lewis County, Washington, associates with Douglas-fir (Pseudotsuga menziesii) and western hemlock (Tsuga heterophylla). Variety compactospora is known from Sardinia, Italy, where it has been found growing in sandy soil in forests comprising strawberry tree (Arbutus unedo), tree heath (Erica arborea), and holm oak (Quercus ilex).",
+   "lookalikes": "Distinctive features of Ramaria botrytis include its large size, the orange, reddish, or purplish branchlets, striate spores with dimensions averaging 13.8 by 4.7 μm, and a weak amyloid staining reaction of the stem tissue.R. rubripermanens has reddish terminal branches, a stout form, and striate spores, but may be distinguished from R. botrytis by its much shorter spores. Other species with which R. botrytis may be confused include: R. formosa, which has branches that are pinker than R. botrytis, and yellow-tipped; R. caulifloriformis, found in the Great Lakes region of the United States, whose branch tips darken with age; R. strasseri, which has yellow to brown branch tips; R. rubrievanescens, which has branches in which the pink color fades after picking or in mature fruit bodies; and R. botrytoides, which is most reliably distinguished from R. botrytis by its smooth spores. The European species R. rielii, often confused with R. botrytis and sometimes considered synonymous, can be distinguished by microscopic characteristics: R. reilii lacks the clamped hyphae of R. botrytis, its spores are longer and wider, and they have warts instead of striations. The North American species R. araiospora, though superficially similar to R. botrytis, has several distinguishing characteristics: it grows under hemlock; it has reddish to magenta branches with orange to yellowish tips; it lacks any discernible odor; it has warted, somewhat cylindrical spores averaging 9.9 by 3.7 μm; and it has non-amyloid stem tissue. Uniformly colored bright pink to reddish, R. subbotrytis has spores measuring 7–9 by 3–3.5 μm."
+  }
+ },
+ "photo": {
+  "file": "photos/ramaria-botrytis.webp",
+  "author": "Jason Hollinger; modified by Ak ccm",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010-09-17_Ramaria_botrytis_crop.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1568901",
+  "gbifTaxonKey": 7486196,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Ramaria botrytis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240464727"
+  },
+  "englishWikipedia": {
+   "title": "Ramaria botrytis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385957115"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

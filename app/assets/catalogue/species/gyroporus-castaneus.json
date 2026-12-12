@@ -1,0 +1,144 @@
+{
+ "id": "gyroporus-castaneus",
+ "scientificName": "Gyroporus castaneus",
+ "scientificNameAuthorship": "(Bull.) Quél.",
+ "family": "Gyroporaceae",
+ "name": {
+  "fr": "Bolet châtain",
+  "en": "Chestnut Bolete"
+ },
+ "aliases": [
+  "Cèpe creux",
+  "Cèpe marron",
+  "Boletus castaneus Bull.",
+  "Boletus castaneus Bull. ex Fr.",
+  "Boletus castaneus var. fulvidus (Fr.) Bataille",
+  "Boletus castaneus var. minor Bres.",
+  "Boletus cyanescens subsp. fulvidus (Fr.) Fr., 1821",
+  "Boletus cyanescens var. fulvidus (Fr.) Fr.",
+  "Boletus fulvidus Fr.",
+  "Boletus rufocastaneus Ellis & Everh.",
+  "Boletus testaceus Gillet",
+  "Boletus testaceus Pers.",
+  "Gyroporus ammophilus (M.L.Castro & L.Freire) M.L.Castro & L.Freire",
+  "Gyroporus castaneus var. afibulatus Heinem. & Rammeloo",
+  "Gyroporus castaneus var. ammophilus M.L.Castro & L.Freire",
+  "Gyroporus castaneus var. congolensis Heinem.",
+  "Gyroporus castaneus var. fulvidus (Fr.) Quél.",
+  "Gyroporus castaneus var. microsporus Heinem.",
+  "Gyroporus castaneus var. pygmaeus Wichanský",
+  "Gyroporus castaneus var. velutinus Cetto",
+  "Gyroporus castaneus var. velutinus Cetto ex Estadès & Bidaud",
+  "Gyroporus fulvidus (Fr.) Pat.",
+  "Gyroporus microsporus var. congolensis (Heinem.) Heinem. & Rammeloo",
+  "Leucobolites castaneus (Bull.) Beck",
+  "Leucobolites fulvidus (Fr.) Beck",
+  "Suillus castaneus (Bull.) P.Karst.",
+  "Suillus fulvidus (Fr.) Henn., 1898",
+  "Suillus fulvidus (Fr.) P.Karst.",
+  "Suillus testaceus Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 3388,
+   "byMonth": [
+    32,
+    5,
+    5,
+    81,
+    5,
+    34,
+    193,
+    921,
+    1270,
+    642,
+    166,
+    34
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Gyroporus castaneus, le Bolet châtain, anciennement Boletus castaneus, est une espèce de champignons (Fungi) basidiomycètes du genre Gyroporus dans la famille des Gyroporaceae. Il est caractérisé par ses tons châtains et son pied lisse, caverneux à la coupe.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de G.castaneus sont les suivantes:\nSon chapeau mesure 3,5 à 12 cm. Il est charnu, convexe puis aplati à pulviné. Sa surface est sèche, lisse, mate, veloutée surtout dans la jeunesse, de couleur brun bai plus ou moins pâle avec une nuance orangée, roux châtain, parfois plus clair, brun orangé avec des décolorations blanchâtres ou plus sombre, presque noir avec le bord blanc. Sa marge est typiquement aiguë.\nL'hyménophore présente des tubes longs de 5 à 0 mm, blancs puis crème jaunâtre avec l'âge. Les pores sont fins puis moyennement amples avec l'âge, paraissant isolés, blancs puis crème et enfin ochracés. La sporée est jaune pâle.\nSon stipe mesure 4 à 8 cm x 1,5 à 3 cm, il est concolore au chapeau, légèrement ventru et souvent cabossé, fragile creux et caverneux, rempli de cavités, percé de grandes \"cavernes\".\nLa chair est blanche, épaisse, assez molle, immuable. Son odeur est faible ou légèrement acidulée. Sa saveur est douce.\nSes spores sont elliptiques, lisses, jaunâtres, à paroi épaisse, guttulées, mesurant 9 à 11,5 µm x 5,5 à 7,5 µm. Les basides sont clavées, tétrasporiques bouclées. les cheilocystides fusiformes, mesurant 25 à 43 µm x 5 à 7,5 µm. La cuticule trichodermique est faite d'hyphes bouclées à articles courts larges de 8 à 18 µm, aux extrémités cylindriques à subulées, pigmentées de brun.",
+   "habitat": "C'est une espèce ectomycorhizienne, poussant sous feuillus et sous conifères. Souvent sous chênes en milieu acidophile. Le Bolet châtain est parfois cespiteux.",
+   "edibility": "Le Bolet châtain aurait provoqué plusieurs intoxications. Des cas sporadiques d'intoxications avec syndrome gastro-intestinal ont été rapportées, peu documentées et en petit nombre par rapport à l'ampleur de la consommation de cette espèce, qui est par ailleurs communément consommée aux États-Unis, beaucoup plus qu'en Europe, l'aire de répartition de l'espèce comprenant les deux continents, mais sa consommation traditionnelle ne semblant pas très développée dans les pays européens. Elle est en tout cas présentée en France comme non comestible, non recommandée, indigeste selon la tolérance individuelle ou même toxique dans certains guides pour cause de ces intoxications.\nCes intoxications sont probablement dues à une difficulté à distinguer les symptômes d'altération et de pourrissement chez les Gyroporus. En effet, les espèces de la famille des Gyroporaceae, distincte de la famille des Boletaceae, sont sujettes à la déshydratation et à la dessiccation avant le pourrissement proprement dit, gardant une belle apparence et un aspect intact même à des stades de décomposition avancés. Cela favorise la récolte de spécimens impropres à la consommation faute de pouvoir correctement évaluer le réel état de conservation des sporophores cueillis, leur rapport à la décomposition n'étant pas le même que celui des Boletaceae auquel les cueilleurs sont habitués, là où la décomposition est rapide et facilement notable. Il devient alors facile de se laisser tromper par un spécimen ayant l'air en bon état, mais se trouvant en réalité à un stade de décomposition avancé, la caractéristique naturelle du pied creux caverneux des Gyroporus n'aidant pour l'évaluation fiable de l'état de conservation. En effet, la consommation d'un champignon dans un tel état provoque facilement une intoxication gastro-intestinale. Les intoxications liées G. castaneus peuvent également être dues à la consommation de spécimens insuffisamment cuits, à la place ou en addition d'une mauvaise estimation de l'état de conservation. Il ne semble pas que G. castaneus soit toxique en soi, mais qu'il souffre plutôt d'un problème de décomposition discrète typique de sa famille, caractéristique que l'on retrouve par ailleurs chez d'autres espèces de Gyroporus familières telles que le Bolet indigotier (Gyroporus cyanescens). Ce dernier est usuellement classé comme comestible, mais parfois non comestible, laxatif ou même légèrement toxique selon les guides pour cause de recensement d'intoxications sporadiques gastro-intestinales du même type que celles de G. castaneus, pouvant être attribuées à ce même problème de conservation du sporophore. Outre mesure, cette explication de toxicité est plausiblement aussi valable pour le rare Bolet des sables (Gyroporus ammophilus), classé jusque-là comme nettement toxique, mais au syndrome gastro-intestinal rappelant ceux des deux espèces précédentes.\nLe Bolet châtain peut être considéré comme comestible après une cuisson prolongée, en portant une attention particulière à l'évaluation de l'état de conservation des spécimens ramassés, donc comestible sous conditions , c'est-à-dire privilégier les jeunes sujets, au pied le moins creux possible, et être très attentif visuellement et olfactivement aux moindres signes de décomposition de la chair lors de son évaluation à la coupe. Dans l'idéal, le mieux serait de sélectionner des sporophores que l'on ait pu observer activement sortir de terre et pousser au cours des derniers jours.",
+   "lookalikes": "Avec ses teintes châtaines, sa surface lisse et son pied caverneux, le Bolet châtain est assez reconnaissable. De plus, il est relativement de petite taille. On pourrait éventuellement le confondre avec les espèces suivantes :\n• Le Bolet des sables (Gyroporus ammophilus), qui est généralement, mais pas toujours, plus clair que G.castaneus, surtout au niveau du stipe. Il est également typiquement plus grand et d'un aspect torturé, poussant dans les dunes atlantiques sous pins. C'est une espèce suspectée de toxicité. Bien qu'il soit extrêmement ressemblant, c'est une espèce rare. Comestibilité suspecte .\n• Le Bolet indigotier (Gyroporus cyanescens), peut lui ressembler par sa silhouette et son pied lisse, mais ce dernier est fortement bleuissant et ses teintes sont plus pâles. Comestible cuit, jeune, après évaluation approfondie de l'état de conservation.\n• Le Bolet moucheté (Suillus variegatus), qui peut rappeler ses teintes et sa morphologie. Cependant, son pied n'est pas creux, ses pores sont marron et son chapeau est moucheté. Comestible.\n• Les Cèpes (B. edulis, B. aereus, B. pinophilus, B. aestivalis) pourraient être confondus avec G. castaneus, mais son pied sans réseau à l'intérieur caverneux le trahit facilement. Comestibles réputés."
+  },
+  "en": {
+   "intro": "Gyroporus castaneus, commonly known as the chestnut bolete, is a small, white-pored mushroom in the Gyroporaceae of order Boletales. It has a brown cap, and is usually found with oak trees. It differs from the true boletes in that the spores are a pale straw colour.",
+   "description": "The cap is from 3 to 10 cm in diameter, and pale to rusty brown in colour, which becomes darker with age. The stem is a similar colour, although it may be lighter at the apex. If the stem is cut vertically, it is usual to find several cavities of differing sizes inside. Both the cap and the stem have a tendency to crack or split in dry periods, or with age. The pores are small and white, yellowing with age, and are not attached to the stem. They darken slightly when pressed. The tubes are also whitish, and the spore print is pale yellow to straw. The flesh is firm, and does not change colour on cutting.",
+   "habitat": "The mushroom is found occasionally in Britain and throughout continental Europe, as well as eastern North America, but it is rare in western North America. It grows in small groups, or singly, in an ectomycorrhizal relationship with oaks (Quercus). It prefers acid and sandy soils, and fruits from summer to autumn. In New Zealand, it is found in association with Leptospermum. In Asia, it has been recorded from Taiwan.\nGyroporus castaneus has been included in the Moscow Oblast's and the Russian Federation's Red Book and several other countries' Red Lists, including those of Norway and Montenegro.",
+   "edibility": "Gyroporus castaneus is edible and highly regarded by most authors. In 1987, Marcel Bon regarded it as suspect. There is a nearly identical but poisonous species known as Gyroporus ammophilus, it is sometimes considered a variety of Gyroporus castaneus."
+  }
+ },
+ "photo": {
+  "file": "photos/gyroporus-castaneus.webp",
+  "author": "George Chernilevsky",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Gyroporus_castaneus_2011_G1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1165913",
+  "gbifTaxonKey": 9133361,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Gyroporus castaneus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242053284"
+  },
+  "englishWikipedia": {
+   "title": "Gyroporus castaneus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1375995087"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

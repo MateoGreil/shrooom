@@ -1,0 +1,89 @@
+{
+ "id": "entoloma-aprile",
+ "scientificName": "Entoloma aprile",
+ "scientificNameAuthorship": "(Britzelm.) Sacc.",
+ "family": "Entolomataceae",
+ "name": {
+  "fr": "Entolome d'avril",
+  "en": "April Pinkgill"
+ },
+ "aliases": [
+  "? aprile Britzelm.",
+  "Agaricus aprilis Britzelm.",
+  "Entoloma clypeatum subsp. aprile (Britzelm.) Krieglst., 2003",
+  "Entoloma clypeatum var. aprile (Britzelm.) Krieglst.",
+  "Hyporrhodius aprilis (Britzelm.) Henn",
+  "Rhodophyllus aprilis (Britzelm.) Romagn.",
+  "Rhodophyllus plebejus (Kalchbr.) Romagn."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   4,
+   5,
+   6
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 437,
+   "byMonth": [
+    4,
+    2,
+    15,
+    114,
+    236,
+    49,
+    3,
+    2,
+    2,
+    6,
+    0,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Entoloma aprile est une espèce de champignonsbasidiomycètes de la famille des Entolomataceae."
+  },
+  "en": {}
+ },
+ "photo": {
+  "file": "photos/entoloma-aprile.webp",
+  "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2008-12-03_Entoloma_aprile_15146.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q10575514",
+  "gbifTaxonKey": 2539389,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Entoloma aprile",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=178061876"
+  },
+  "englishWikipedia": null
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

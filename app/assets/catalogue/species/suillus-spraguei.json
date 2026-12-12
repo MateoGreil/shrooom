@@ -1,0 +1,120 @@
+{
+ "id": "suillus-spraguei",
+ "scientificName": "Suillus spraguei",
+ "scientificNameAuthorship": "(Berk. & M.A.Curtis) Kuntze",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet peint",
+  "en": "Painted Suillus"
+ },
+ "aliases": [
+  "Boletinus pictus Peck",
+  "Boletinus pictus subsp. spraguei (Peck) Peck, 1889",
+  "Boletus murrayi Berk. & M.A.Curtis",
+  "Boletus pictus Peck",
+  "Boletus pictus subsp. spraguei Peck, 1872",
+  "Boletus spraguei Berk. & M.A.Curtis",
+  "Suillus murrayi (Berk. & M.A.Curtis) Kuntze",
+  "Suillus pictus (Peck) Kuntze",
+  "Suillus pictus subsp. spraguei (Peck) Smith & Thiers, 1964"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q19888537"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 9531,
+   "byMonth": [
+    3,
+    1,
+    1,
+    4,
+    131,
+    493,
+    2012,
+    3737,
+    2326,
+    796,
+    23,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillus spraguei ou Suillus pictus, le Bolet peint, est une espèce de champignons basidiomycètes du genre Suillus de la famille des Suillaceae. Il pousse principalement aux États-Unis et au Canada, mais a été trouvé en Europe et en Russie. Ce bolet est bien caractérisé par son chapeau rouge vin, sec et méchuleux, ses pores anguleux et par la présence d'un voile partiel.",
+   "description": "L'hyménophore mesure 3-10 cm de diam., il est convexe puis largement convexe à subétalé, parfois déprimé, sec, méchuleux, rouge vin, parfois noirâtre au pourtour, à marge souvent appendiculée de restes véliques blanchâtres. Jeune il peut être conique\nL'hyménium est jaune ocré pâle, brunissant avec l'âge et un peu au froissement.\nLes pores sont anguleux et un peu disposés radialement, larges, 0,5-5 mm de largeur.\nLes tubes sont souvent légèrement décurrents, non facilement détachables de la chair du chapeau, jaune ocré pâle, brunissant avec l'âge, 0,4-0,8 cm de longueur.\nLe stipe, de 4-10 x 0,8-2 cm est égal à élargi vers la base, plein, chiné-fibrilleux, rouge vineux sur fond jaunâtre\nLe voile partiel est blanchâtre ou rosé, fibrilleux-membraneux, laissant un petit anneau fibrilleux ou une zone annuliforme sur le pied.\nLa chair est jaunâtre, brunâtre dans le pied, rougissant puis brunissant légèrement à la coupe, à odeur et saveur indistinctes.\nLa sporée est brune.",
+   "habitat": "Dispersé ou grégaire ; sous le pin blanc, parfois parmi les sphaignes ; commun au Canada. Très rare en Europe.\nIl suit la distribution du pin blanc partout au sud du Québec.",
+   "edibility": "Comme tous les bolets du genre Suillus, le Bolet peint est un comestible médiocre, plus au moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la cuticule et de consommer une quantité modeste la première fois pour évaluer sa propre tolérance aux effets laxatifs.",
+   "lookalikes": "Suillus paluster, une espèce Américaine, diffère par sa petite taille, sa couche de tubes décurrente et son habitat sous le mélèze."
+  },
+  "en": {
+   "intro": "Suillus spraguei is a species of fungus in the family Suillaceae. It is known by a variety of common names, including the painted slipperycap, the painted suillus or the red and yellow suillus. Suillus spraguei has had a complex taxonomical history and is also frequently referred to as Suillus pictus. The readily identifiable fruit bodies have caps that are dark red when fresh, dry to the touch, and covered with mats of hairs and scales that are separated by yellow cracks. On the underside of the cap are small, yellow, angular pores that become brownish as the mushroom ages. The stalk bears a grayish cottony ring and is typically covered with soft hairs or scales. The species bears a resemblance to several other members of Suillus, including S. decipiens, but can be differentiated by variations in color and size.\nSuillus spraguei grows in a mycorrhizal association with several pine species, particularly eastern white pine, and the fruit bodies grow on the ground, appearing from early summer to autumn. It has a disjunct distribution, and is found in eastern Asia, northeastern North America, and Mexico throughout the range of the host tree. The mushroom is edible; opinions about its quality vary.",
+   "description": "The cap of the fruit body is 3 to 12 cm (1+1⁄4 to 4+3⁄4 in) in diameter, and depending on its age, is either conic to convex, to somewhat flattened at maturity. The cap margin is initially rolled downward before straightening out, often with hanging remnants of partial veil (appendiculate). The cap surface is covered with densely matted filaments that are rough and scale-like. The scales are pink to brownish red, fading to a pale brown-gray or dull yellow in maturity. Under the scales, the cap surface is yellow to pale yellow-orange. While many other Suillus species have a sticky or slimy cap, S. spraguei is dry. The flesh is yellow.\nThe pores on the underside of the cap are yellowish and angular, measuring 0.5 to 5 mm (1⁄32 to 3⁄16 in) wide, and formed by tubes that extend 4 to 8 mm (1⁄8 to 3⁄8 in) deep. These pores have a slightly decurrent attachment to the stem (extending down its length). Young specimens have a whitish fibrous partial veil that protects the developing pores; as the cap expands it rips the veil, which remains as a grayish ring on the stem. The stem is 4 to 12 cm (1+5⁄8 to 4+3⁄4 in) long, and 1 to 2.5 cm (3⁄8 to 1 in) thick, roughly cylindrical in shape, or sometimes with a bulbous bottom so as to be somewhat club-shaped. The stem surface is tomentose, with scales at the top, and a ring on the upper half of the stem. Below the ring the stem is fibrillose, covered with a mat of soft hairs. Its color at the top is yellow, but with wine-red to reddish-brown scales below, underlaid with a pale yellow to grayish color. The stem is usually solid, rarely hollow. The tissue of all parts of the fruit body—cap, pores, and stem—will turn brownish shortly after being bruised or injured.\nIn deposit, such as with a spore print, the spores of S. spraguei appear olive-brown in color; this changes to clay or tawny-olive after drying. Microscopically, the spores have smooth surfaces, measuring 9–11 by 3–4.5 μm; in side profile they have asymmetrical sides and a suprahilar depression (a surface indentation formed where the spore attaches to the basidia), while in face view they appear oblong. The spores are not amyloid, meaning that they do not absorb iodine when stained with Melzer's reagent. The basidia (the spore-bearing cells in the hymenium) are thin-walled, four-spored, and have dimensions of 17–19 by 5–7.8 μm. In the presence of potassium hydroxide, they appear hyaline (translucent), and they become pale yellow to nearly hyaline in Melzer's reagent.\nVarious parts of the mushroom display characteristic color reactions to chemical tests commonly used in mushroom identification. The cap cuticle will turn a blackish color with the application of a drop of potassium hydroxide (KOH), iron sulfate (FeSO4) solution, or ammonia solution. The mushroom flesh turns grayish-green to greenish black with a drop of FeSO4, and olive to greenish black with KOH or NH4OH.",
+   "habitat": "In nature, S. spraguei forms ectomycorrhizal relationships with five-needled pine species. This is a mutually beneficial relationship where the hyphae of the fungus grow around the roots of the trees, enabling the fungus to receive moisture, protection and nutritive byproducts of the tree, and affording the tree greater access to soil nutrients. S. spraguei produces tuberculate ectomycorrhizae (covered with wart-like projections) that are described as aggregates of ectomycorrhizal roots encased in a fungal rind, and rhizomorphs that are tubular fungal cords with a hard outer sheath. The fungus has ecological host specificity, and in natural soils can only associate with white pine, a grouping of trees classified in subgenusStrobus of the genus Pinus. Under controlled pure culture conditions in the laboratory, S. spraguei has also been shown to form associations with red pine, pitch pine, and loblolly pine. Asian populations have been associated with Korean pine, Chinese white pine,Siberian dwarf pine and Japanese white pine.\nIn North America, the fruit bodies appear as early as June, earlier than most other boletes (which generally begin to appear July–September), but they may be found as late as October. The mushrooms can be parasitized by the fungus Hypomyces completus. In the asexual stage of H. completus, it appears initially as patches of whitish mold on the surface of the cap or stem that rapidly spread to cover the entire mushroom surface and produce conidia (asexual spores). In the sexual stage, the mold changes color, progressing from yellow-brown to brown, greenish-brown and eventually black as it makes perithecia, asci-containing sexual structures that produce ascospores. The perithecia are pimply and give the surface a roughened texture.\nA Japanese field study found that S. spraguei was the dominant fungus in a 21-year-old stand of Korean pine, both in terms of ectomycorrhizae (measured as percentage of biomass present in soil samples) and by fruit body production (comprising over 90% of dry weight of total fruit bodies collected of all species). The production of S. spraguei fruit bodies averaged about one per square meter, without much variance during the four-year study period. The mushrooms appeared mostly from August to November, tended to grow in clumps, and the spatial distribution of clumps was random—the location of the clumps was not correlatable with appearances in previous years. The density of mushrooms along a forest road was higher than average, suggesting a preference for disturbed habitat. The results also suggested that S. spraguei prefers to produce fruit bodies in areas with low litter accumulation, a finding corroborated in a later publication. This study also determined that the fungus propagates mainly by vegetative growth (extension of underground mycelia), rather than by colonization of spores.\nSuillus spraguei has a disjunct distribution and is known from several localities in Asia, including China, Japan, Korea, and Taiwan. In North America, its range extends from eastern Canada (Nova Scotia) south to the Carolinas, and west to Minnesota. It has also been collected in Mexico (Coahuila and Durango). Furthermore, the species has been introduced to Europe (Germany, Lower Saxony; Netherlands).",
+   "lookalikes": "S. spraguei is a popular edible among novice mushroom hunters as it is readily identifiable due to both its appearance and its association with white pine. This renders it unlikely to be confused with other species, but it shares similar characteristics with several other Suillus species. S. spraguei bears some resemblance to the rosy larch bolete (S. ochraceoroseus), but the latter species has a darker spore print, a thicker stem, and grows in association with larch.S. cavipes, another associate of larch trees, is more brownish and has a hollow stalk.S. lakei is less brightly colored than S. spraguei, has a shorter stalk, and usually grows with Douglas-fir.S. decipiens has a less intensely red cap when young, but the color of older specimens fade and can resemble S. spraguei. S. decipiens generally has a smaller stature, with a cap ranging from 4 to 7 cm (1+1⁄2 to 2+3⁄4 in) in diameter, and stem that is typically 4–7 cm (1+1⁄2–2+3⁄4 in) long by 0.7–1.6 cm (1⁄4–5⁄8 in) thick. Further, its pores are irregular in shape, measuring 0.5–1 mm in diameter at maturity, and stain a shade of hazel rather than reddish to brownish. It is found in the southeastern U.S., from New Jersey south to Florida and west to Texas."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-spraguei.webp",
+  "author": "William Tanneberger",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_spraguei_58269.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q64681784",
+  "gbifTaxonKey": 7596307,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus spraguei",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=223846576"
+  },
+  "englishWikipedia": {
+   "title": "Suillus spraguei",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1339028131"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

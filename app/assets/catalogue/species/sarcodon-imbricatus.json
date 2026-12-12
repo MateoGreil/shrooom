@@ -1,0 +1,146 @@
+{
+ "id": "sarcodon-imbricatus",
+ "scientificName": "Sarcodon imbricatus",
+ "scientificNameAuthorship": "(L.) P.Karst.",
+ "family": "Bankeraceae",
+ "name": {
+  "fr": "Hydne imbriqué",
+  "en": "Scaly Tooth"
+ },
+ "aliases": [
+  "Aile de bécasse",
+  "Sarcodon imbriqué",
+  "Écailleux",
+  "Épervier",
+  "? gracilis Fr.",
+  "Bankera infundibulum (Sw.) Pouzar",
+  "Fungus imbricatus (L.) Paulet",
+  "Fungus subsquamosus (Batsch) Paulet",
+  "Hydnum adpressum Lloyd",
+  "Hydnum aspratum Berk.",
+  "Hydnum badium Pers.",
+  "Hydnum badium subsp. badium",
+  "Hydnum badium subsp. laevigatum (Sw.) Pers.",
+  "Hydnum badium var. subsquamosum (Batsch) Pers.",
+  "Hydnum gracile (Fr.) Fr.",
+  "Hydnum imbricatum L.",
+  "Hydnum imbricatum f. dolichopus C.Massal.",
+  "Hydnum imbricatum subsp. imbricatum",
+  "Hydnum imbricatum var. squamosum Pers.",
+  "Hydnum infundibulum Sw.",
+  "Hydnum laevigatum Sw.",
+  "Hydnum laevigatum var. brachypus Fr.",
+  "Hydnum laevigatum var. coriaceum Fr.",
+  "Hydnum laevigatum var. gracile Fr.",
+  "Hydnum squamosum Bres.",
+  "Hydnum subsquamosum Batsch",
+  "Hydnum subsquamosum var. badium (Pers.) Duby",
+  "Phaeodon aspratus (Berk.) Henn.",
+  "Phaeodon imbricatus (L.) J.Schröt.",
+  "Phaeodon subsquamosus (Batsch) J.Schröt.",
+  "Phellodon gracilis (Fr.) P.Karst.",
+  "Sarcodon aspratus (Berk.) S.Ito",
+  "Sarcodon gracilis (Fr.) Quél.",
+  "Sarcodon imbricatus subsp. badius (Pers.) Bourdot & Galzin",
+  "Sarcodon infundibulum (Sw.) Quél.",
+  "Sarcodon infundibulus (Sw.) P.Karst.",
+  "Sarcodon laevigatus (Sw.) P.Karst.",
+  "Sarcodon subsquamosus (Batsch) P.Karst.",
+  "Scutiger subsquamosus (Batsch) Paulet"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 20491,
+   "byMonth": [
+    38,
+    27,
+    28,
+    111,
+    74,
+    31,
+    282,
+    3095,
+    10955,
+    5215,
+    576,
+    59
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Sarcodon imbricatus, l'Hydne imbriqué ou Sarcodon imbriqué, est une espèce de champignons du genreSarcodon de la famille des Bankeraceae.",
+   "edibility": "Ce champignon est comestible, cependant son goût très puissant ne permet pas de le mélanger avec d'autres. Il très apprécié en Suisse et dans les départements frontaliers (notamment dans le Doubs) où il est connu sous les noms d'écailleux ou d'épervier. Il est mis en bocaux avec du vinaigre et servi par exemple avec de la raclette. Tout comme le Polypore écailleux, il peut être séché et réduit en poudre comme condiment. Dans le Haut-Doubs, il remplaçait le poivre durant les périodes de guerre."
+  },
+  "en": {
+   "intro": "Sarcodon imbricatus, commonly known as the shingled hedgehog or scaly hedgehog, is a species of tooth fungus in the order Thelephorales. The mushroom has a large, brownish cap with large brown scales and may reach 30 cm (12 in) in diameter. On the underside it sports greyish, brittle teeth instead of gills, and has white flesh. Its spore print is brown.\nIt ranges throughout Europe and North America, while collections from the British Isles are now assigned to Sarcodon squamosus. It appears in autumn and is associated with spruce (Picea). The mushroom is edible, but it may be bitter and possibly causes gastrointestinal upset.",
+   "description": "The brownish or buff cap measures up to 15 centimetres (6 in) in diameter and is covered with coarse darker brown scales, becoming darker and upturned with age. It is funnel-shaped. The underside bears soft, pale grey 'teeth' rather than gills. These are 0.5–1.5 cm (1⁄4–5⁄8 in) long, grayish brown (darkening with age), and brittle. The pale grey or brown stipe may reach 10 cm (4 in) high and 4 cm (1+1⁄2 in) wide, may be narrower at the base, and is sometimes eccentric. The soft flesh is whitish to tan. The spores are brown.",
+   "habitat": "The species is distributed throughout Europe and North America, but collections from the British Isles are now assigned to S. squamosus. In Europe, S. imbricatus fruits from August to October. In North America, it fruits from July to September except on the West Coast, where it appears from September to December.\nThe species can appear on sandy or chalk soils in fairy rings. It grows in association with firs (Abies), especially in hilly or mountainous areas.",
+   "lookalikes": "From above, it may be confused with Strobilomyces strobilaceus as both have a similar shaggy cap. The bitter and inedible Sarcodon amarascens can be distinguished by its bluish-black stripe. The bitter Hydnellum scabrosum (formerly placed in Sarcodon) has a turquoise-tinted base."
+  }
+ },
+ "photo": {
+  "file": "photos/sarcodon-imbricatus.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Habichtspilz-Sarcodon-imbricatus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q262105",
+  "gbifTaxonKey": 5238865,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Sarcodon imbricatus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241630243"
+  },
+  "englishWikipedia": {
+   "title": "Sarcodon imbricatus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1314289061"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

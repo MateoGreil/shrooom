@@ -1,0 +1,120 @@
+{
+ "id": "tremella-fuciformis",
+ "scientificName": "Tremella fuciformis",
+ "scientificNameAuthorship": "Berk.",
+ "family": "Tremellaceae",
+ "name": {
+  "fr": "Trémelle fucus",
+  "en": "Silver ear"
+ },
+ "aliases": [
+  "Nakaiomyces nipponicus Kobayasi",
+  "Tremella fuciformis f. corniculata Kobayasi",
+  "Tremella nipponica (Kobayasi) Wojewoda"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 11558,
+   "byMonth": [
+    270,
+    212,
+    336,
+    760,
+    1802,
+    2285,
+    2140,
+    1363,
+    899,
+    688,
+    468,
+    335
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tremella fuciformis, ou trémelle fucus est une espèce de champignonbasidiomycète de l'ordre des Tremellales, qui pousse en touffes importantes sur les arbres, de couleur blanc cassé et translucide.\nEn chinois 银耳 (pinyin : yín ěr, littéralement « oreille d'argent ») ou 白木耳 (pinyin : báimùěr, littéralement « oreille d'arbre blanche »), et en japonais シロキクラゲ = shiro kikurage (白木水母, littéralement « méduse des arbres blanche »). En chinois, le mot 木耳 (pinyin : mùěr, littéralement » oreille d'arbre ») désigne tous les champignons poussant sur les arbres [référence nécessaire] .\nUne confusion fréquente : \"fuciforme n'est pas fusiforme ! \"En forme de fucus\", donc souple et coriace comme l'algue marine\", nous explique Panckoucke (1808) dans le volume 8 de Botanique. Quant au nom de genre \"trémelle\", il a pour étymologie sa consistance de \"gelée tremblotante\".\nElle est consommée en Chine, surtout en soupe notamment avec de l'angélique verte, riz et d'autres graines, dans la célèbre soupe de riz.",
+   "description": "Sporophores gélatineux, blanchâtre aqueux, jusqu'à 7,5 cm (plus grands en culture), constitués frondes branchues minces mais dressées, semblables à des algues, souvent crispées à la marge.\nMicroscopie: les hyphes sont munies de boucles et se résolvent en matière gélatineuse dense. Les cellules des hyphes produisent des filaments pénétrant les hyphes de l'hôte. Basides tremelloïdes, ellipsoïdes à cloison oblique à verticale, 10–13 sur 6,5–10 μm, parfois stipitées. Basidiospores ellipsoïdes, lisses, 5–8 x 4–6 μm."
+  },
+  "en": {
+   "intro": "Tremella fuciformis is a species of fungus commonly known as snow fungus, snow ear, silver ear fungus, white ear fungus, white jelly mushroom, white fungus, or white cloud ears. It produces white, frond-like, gelatinous fruit bodies.\nThe species is widespread, especially in the tropics, where it can be found on the dead branches of broadleaf trees. It is a parasitic yeast, and grows as a slimy, mucus-like film until it encounters its preferred hosts, various species of Annulohypoxylon (or possibly Hypoxylon) fungi, whereupon it then invades, triggering the aggressive mycelial growth required to form the fruiting bodies.\nThis fungus is commercially cultivated and is one of the most popular fungi in the cuisine and medicine of China.",
+   "description": "The fruit bodies are gelatinous, watery white, up to 7 centimetres (3 inches) across (larger in cultivated specimens), and composed of thin but erect, seaweed-like, branching fronds, often crisped at the edges. Microscopically, the hyphae are clamped and occur in a dense gelatinous matrix. Haustorial cells arise on the hyphae, producing filaments that attach to and penetrate the hyphae of the host. The basidia are tremelloid (ellipsoid, with oblique to vertical septa), 10–13 μm × 6.5–10 μm, sometimes stalked. The spores are ellipsoid, smooth, 5–8 μm × 4–6 μm, and germinate by hyphal tube or by yeast cells.",
+   "habitat": "Tremella fuciformis is known to be a parasite of Hypoxylon, a genus of woodrot pathogens sometimes call \"cramp balls\". Many of these species were reassigned to a new genus, Annulohypoxylon, in 2005 including its preferred host, A. archeri, the species routinely used in commercial cultivation. Following its host, fruit bodies are typically found on dead, attached or recently fallen branches of broadleaf trees.\nThe species is mainly tropical and subtropical, but extends into temperate areas in Asia and North America. It is known in southern and eastern Asia,sub-Saharan Africa, North America (including Central America), South America, the Caribbean, the Pacific Islands, Australia, and New Zealand (where it may be another member of a species complex).",
+   "lookalikes": "Ductifera pululahuana is more opaque, as is Sebacina sparassoidea, which grows on the ground."
+  }
+ },
+ "photo": {
+  "file": "photos/tremella-fuciformis.webp",
+  "author": "Eric Guinther",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1309195",
+  "gbifTaxonKey": 5237434,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Trémelle fucus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=223713240"
+  },
+  "englishWikipedia": {
+   "title": "Tremella fuciformis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385710465"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

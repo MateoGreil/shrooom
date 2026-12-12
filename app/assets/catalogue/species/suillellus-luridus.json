@@ -1,0 +1,158 @@
+{
+ "id": "suillellus-luridus",
+ "scientificName": "Suillellus luridus",
+ "scientificNameAuthorship": "(Schaeff.) Murrill",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet blafard",
+  "en": "Kovara"
+ },
+ "aliases": [
+  "Boletus erythrentheron Bezdĕk",
+  "Boletus luridus Fr.",
+  "Boletus luridus Schaeff.",
+  "Boletus luridus f. lupinus Peltereau",
+  "Boletus luridus f. lupinus Peltereau ex E.-J.Gilbert",
+  "Boletus luridus f. primulicolor Simonini",
+  "Boletus luridus subsp. erythrentheron (Bezdĕk) Hlaváček",
+  "Boletus luridus var. erythrentheron (Bezdĕk) Pilát & Dermek",
+  "Boletus luridus var. lupiniformis J.Blum",
+  "Boletus luridus var. obscurus R.Schulz",
+  "Boletus luridus var. queletiformis J.Blum",
+  "Boletus luridus var. rubeolarius (Bull.) Gillet",
+  "Boletus luridus var. rubriceps (Maire) Dermek",
+  "Boletus luridus var. rubromaculatus R.Schulz",
+  "Boletus luridus var. tenuipes Velen.",
+  "Boletus luridus var. tuberosus (Bull.) Pers.",
+  "Boletus perniciosus Roques",
+  "Boletus rubeolarius Bull.",
+  "Boletus rubeolarius var. miniatus Alb. & Schwein.",
+  "Boletus rubeolarius var. sanguineus Pers.",
+  "Boletus rubeolarius var. tuberosus (Bull.) Mérat",
+  "Boletus satanas var. tuberosus (Bull.) Costantin & L.M.Dufour",
+  "Boletus sordarius Fr., 1838",
+  "Boletus subvescus J.F.Gmel.",
+  "Boletus tuberosus Bull.",
+  "Boletus xanthorhodius Schulzer",
+  "Dictyopus erythropus var. sordarius (Fr.) Quél., 1886",
+  "Dictyopus luridus (Schaeff.) Quél.",
+  "Dictyopus meyeri (Rostk.) Quél., 1886",
+  "Dictyopus tuberosus (Bull.) Quél.",
+  "Leccinum luridum (Schaeff.) Gray",
+  "Leccinum rubeolarium (Bull.) Gray",
+  "Polyporus meyeri Rostkovius",
+  "Suillellus luridus f. primulicolor (Simonini) Blanco-Dios",
+  "Suillellus luridus var. erythrentheron (Bezdĕk) Blanco-Dios",
+  "Suillellus luridus var. lupiniformis (J.Blum) Blanco-Dios",
+  "Suillellus luridus var. queletiformis (J.Blum) Blanco-Dios",
+  "Suillellus luridus var. rubriceps (Maire) Blanco-Dios",
+  "Suillus luridus (Schaeff.) Richon & Roze",
+  "Suillus rubeolarius (Bull.) Poiret",
+  "Tubiporus luridus (Schaeff.) P.Karst.",
+  "Tubiporus luridus var. rubriceps Maire"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 18798,
+   "byMonth": [
+    46,
+    10,
+    12,
+    94,
+    281,
+    2329,
+    4322,
+    5574,
+    4627,
+    1290,
+    176,
+    37
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillellus luridus, le Bolet blafard, anciennement Boletus luridus, est une espèce de champignons (Fungi) basidiomycètes de la famille des Boletaceae et du genre Suillellus. Très commun dans l'hémisphère nord, il a une forme rappelant la silhouette des Cèpes, mais il s'en distingue notamment par des teintes orangées et une chair bleuissante. Un autre caractère typique de l'espèce est sa « ligne de Bataille », une ligne rouge souvent présente entre l'hyménophore et la chair du chapeau, nommée à la mémoire de Frédéric Bataille, le poète mycologue qui la signala le premier.\nLe Bolet blafard est très variable d'apparence, tant concernant ses teintes que sa silhouette, il présente de nombreuses formes. C'est un champignon comestible cuit mais toxique cru ou mal cuit.",
+   "description": "Les bolets sont des champignons dont l'hyménophore à tubes, terminés par des pores, se sépare facilement de la chair du chapeau, avec un pied central assez épais et une chair compacte. Ils ont un chapeau rond, recouvert d'une cuticule, devenant convexe à mesure qu’ils vieillissent. Les caractéristiques morphologiques de Suillellus luridus, le Bolet blafard, sont les suivantes :\nSon chapeau mesure de 5 à 20 cm, il est sec et souvent velouté. La cuticule est mate, de couleur assez variable, de jaunâtre à brun olivacé, ochracé rosâtre à rose, brune, parfois teintée d'orange et parfois beaucoup plus rouge. Le bord du chapeau, de la même couleur, est régulier et dépasse légèrement les tubes.\nL'hyménophore présente des tubes jaune clair puis olivâtres et bleuissant. Les pores à leur bout sont fins, de couleur jaune puis rapidement rouge orangé, bleuissant également à la pression ou à la coupe. À la coupe on observera la plupart du temps ce que l'on appelle la « ligne de Bataille », une ligne rougeâtre entre la chair du chapeau et le haut des tubes (elle serait peu marquée dans les récoltes du sud de la Loire selon Alain Estades et Serge Poumarat).\nSon pied mesure 5 à 15 cm x 1,5 à 5 cm, de couleur jaune plus au moins orangé, orné d'un net réseau en relief. Sa silhouette peut être cylindrique, fusiforme ou obèse.\nLa chair est épaisse, blanchâtre ou jaunâtre et souvent rouge sous les tubes. Elle bleuit rapidement et fortement à la coupe du champignon, elle est dite cyanescente, le bleuissement devient ensuite noirâtre. Elle devient plus claire quand elle sèche. Sa saveur est douce et son odeur fongique est faible. La sporée est de couleur brun olivâtre.\nCertaines parties de Suillellus luridus vont prendre une couleur particulière après contact avec les réactifs suivants :\n• rouge foncé au KOH sur le chapeau.\n• orangé terne au KOH sur la chair.\n• négative, jaunâtre à orangée au NH4OH sur le chapeau.\n• jaune à orangée au NH4OH sur la chair.\n• gris olive au FeSO4 sur le chapeau.\n• négative à jaune olive terne au FeSO4 sur la chair.\n• bleu foncé en taches au Melzer après que le bleuissement naturel soit pâli sur la chair.\nSes spores mesurent 11,5 à 16 µm × 5-7,5 µm, elles sont elliptiques à fusiformes, lisses.",
+   "habitat": "Le bolet blafard est une espèce ectomycorhizique. Elle apparaît du début de l'été au début de l'automne sous feuillus et conifères mais avec une préfèrence pour les feuillus calcicoles, dans les bois mêlés, voire dans les pelouses ou au bord des chemins en milieux suburbain. Il apprécie particulièrement les sols calcaires. C'est un champignon assez courant, il n'est pas rare de le voir pousser aux mêmes endroits, parfois au même moment, que le Bolet de Quélet ou le Bolet radicant.\nLe bolet blafard est très répandu en Europe, dans la région à l'est de la mer Noire et dans la partie orientale de l'Anatolie en Turquie, et au Pakistan, où il a été découvert à partir de Khanspur, jusqu'à Kuzagali, Sudhan Gali et Hajinpir.\nEn Amérique du Nord, il est connu de l'est du Canada et des États-Unis à l'est des Grands Lacs, bien que dans un cas spécifique, il a été trouvé dans le Dakota du Nord. Son aire de répartition s'étend aussi dans le sud au Mexique et il a été trouvé une fois au Costa Rica.\nEn Asie, il a été trouvé dans la forêt Bar'am dans la Haute Galilée dans le nord d'Israël, en Inde, à Taïwan, et dans les forêts sèches de diptérocarpes dans la province de Nakhon Sakon en Thaïlande. Il est largement répandu en Chine, où on l'a trouvé dans le Hebei, le Jiangsu, l'Anhui, le Henan, et dans les provinces du Guangdong et du Yunnan.\nLa variété rubriceps a été spécifiquement trouvée sous les tilleuls (Tilia) en République tchèque.",
+   "edibility": "Le Bolet blafard est comestible bien cuit, mais toxique cru ou mal cuit , tout comme le Bolet à pied rouge ou les Morilles. Ses teintes orangées rougeâtres et son bleuissement intense à la coupe effrayent les amateurs, pensant qu'il s'agit du Bolet Satan ou d'une espèce proche, ou alors rejetant l'espèce de par l'idée reçue que les bolets à chair bleuissante seraient forcément toxiques.\nEn fait, s'il est toxique à l'état cru, c'est après une cuisson prolongée, qui fait d'ailleurs disparaître le bleuissement et détruit ses composés toxiques thermolabiles, qu'il devient un comestible tout à fait honorable, comparable pour certains aux meilleurs bolets à chair blanche (Cèpes). Le respect d'une cuisson prolongée est nécessaire car, insuffisamment cuite, cette espèce peut entrainer des intoxications gastro-intestinales (bien que sans grande gravité, pour un adulte en bonne santé). On veillera à cuire le Bolet blafard une quinzaine de minutes afin de laisser la chaleur bien détruire la totalité des composés toxiques (propriété thermolabile).\nComme pour tous les bolets, après un certain degré de développement, il est recommandé d'enlever les tubes qui sont souvent gluants et spongieux à la cuisson. Avec l'âge, ce champignon devient toutefois vite véreux. De plus, en dehors des forêts, il n'est pas rare de trouver le Bolet blafard dans les pelouses, les jardins et les parcs. Dans ces cas, il doit évité d'être consommé si le milieu de récolte est trop urbain, les sporophores absorbants les polluants et les métaux lourds du sol s'il y en a.\nLe Bolet blafard a été accusé d'avoir été impliqué dans des réactions néfastes semblables à celles provoquées par la coprine lorsqu'il est consommé avec de l'alcool, mais les tests de laboratoire n'ont pas mis en évidence de coprine dans le champignon. Dans l'ensemble, il semble que les intoxications, qui surviennent assez fréquemment dans les régions où la consommation de cette espèce est plus traditionnelle, soient presque toujours dues à une cuisson insuffisante. La coprine n'ayant pas été détectée après recherches, il est erroné d'inclure S. luridus parmi les espèces potentiellement responsables du syndrome de la coprine. De plus, la consommation de cette espèce dans les régions traditionnelles en question se fait souvent en association avec des substances alcoolisées.\nEn outre, l'histoire des cas d'intoxications attribuées à S. luridus et à d'autres espèces de Boletus section luridi n'a pas été vérifiée. Ces intoxications peuvent être attribuées à un syndrome gastro-intestinal. Il est donc probable que les quelques rapports historiques faisant état d'un syndrome de type antabuse pour S. luridus sont dus à d'autres phénomènes, y compris la consommation de spécimens mal cuits. Ces rapports concernant un présumé effet antabuse ont valu à cette espèce d'avoir été considérée durant des années comme toxique par certains auteurs et guides se basant sur cette suspicion, maintenant démentie. Aujourd'hui, le Bolet blafard a été réhabilité dans les espèces comestibles, mais sous conditions de cuisson prolongée, car il reste tout de même toxique si consommé cru ou mal cuit.",
+   "lookalikes": "Dans l'ensemble, les critères d'identification du bolet blafard restent sa couleur terne (son côté « blafard ») et surtout le réseau très marqué, étiré vers le bas de son pied, rougeâtre sur fond plus clair. Suillellus luridus n'est qu'un des nombreux bolets présentant des couleurs rouges ou rougeâtres au niveau du pied et/ou des tubes ainsi qu'un bleuissement plus ou moins intense de la chair. Il peut se confondre, entre autres, avec les espèces suivantes :\n• le Bolet menteur (Suillellus mendax) : espèce très proche de S. luridus et rare, quasiment impossible à séparer du Bolet blafard sans microscopie si le sporophore ne se tient pas à sa forme typique ; chapeau grisâtre, pores et stipe rougêatre, réseau se transformant généralement en ponctuation vers la moitié du stipe, pied typiquement un peu plus fin et fusiforme. Comestible cuit, toxique cru.\n• le Bolet terne (Suillellus comptus) : espèce très proche de S. luridus et très rare, quasiment impossible à séparer du Bolet blafard sans microscopie si le sporophore ne se tient pas à sa forme typique : chapeau gris-brun ou couleur peau, pores oranges, réseau uniquement tout en haut du stipe se transformant en ponctuation sur le reste du stipe, pied typiquement fusiforme. Sans intérêt alimentaire cuit, toxique cru.\n• le Bolet à pied rouge (Neoboletus erythropus) : chapeau plus marron foncé, pied plus rouge, moucheté (ponctué) sans réseau, très fort bleuissement. Comestible réputé cuit, toxique cru.\n• le Bolet odorant (Lanmaoa fragrans): chapeau marron, pores jaunâtres et pied fusiforme, stipe sans réseau, lisse, odeur de chicorée et bleuissement léger à intense, il partage la caractéristique de Suillellus luridus à pousser dans les chemins et les pelouses des jardins en milieux suburbain, à la même période qui plus est. Comestible.\n• le Bolet jaune sang (Neoboletus flavosanguineus) : espèce très rare, chapeau jaune à brun, pores jaune citron, stipe jaune terminant en pointe orné d'un réseau. Sans intérêt alimentaire cuit, toxique cru.\n• le Bolet polychrome (Cupreoboletus poikilochromus) : espèce très rare, chapeau brun-jaune devenant blanchâtre vers le bord, pores jaunâtres, stipe jaunâtre, orné d'un réseau, forme des cristaux au niveau des pores en séchant. Sans intérêt alimentaire cuit, toxique cru.\n• Le Bolet magnifique (Exsudoporus permagnificus) : espèce très rare, au chapeau rougeâtre, au réseau plus grossier, exsudant des gouttes de liquide jaunâtre au niveau des pores. Sans intérêt alimentaire cuit, toxique cru.\n• le Bolet à beau pied (Caloboletus calopus) : chapeau blanchâtre, réseau sur le pied et pores jaunes, bleuissement modéré à fort. Amer, non comestible, potentiellement émétique.\n• le Bolet radicant (Caloboletus radicans): chapeau blanchâtre à brunâtre, pores jaunes et pied blanchâtre à jaunâtre, réseau fin parfois limité au sommet, bleuissement léger à modéré. il partage la caractéristique de S. luridus à pousser dans les chemins et les pelouses des jardins en milieux suburbain, à la même période qui plus est. La sécheresse peut décolorer ses couleurs jaunâtres en brun, rendant la confusion avec Suillellus luridus plus facile. Amer, non comestible, potentiellement émétique.\n• le Bolet Satan (Rubroboletus satanas) : plus massif (obèse), généralement plus méridional, chapeau blanchâtre, pores et pied rouge, orné d'un réseau fin et limité, bleuissement léger à modéré. Toxique.\n• le Bolet vieux rose (Imperator rhodopurpureus) : chapeau rosâtre de texture grumeleuse et bosselée, pores rouges et pied jaune à rouge, réseau très fin, bleuissement intense. Toxique.\n• le Bolet de plomb(Imperator torosus): chapeau gris plombé à jaunâtre, pores jaunes, stipe jaunâtre, bleuissant intensément. Toxique."
+  },
+  "en": {
+   "intro": "Suillellus luridus (formerly Boletus luridus), commonly known as the lurid bolete, is a fungus of the family Boletaceae, found in calcareousbroadleaved woodlands in Europe. Fruit bodies appear in summer and autumn and may be locally abundant. It is a firm bolete with an olive-brown cap up to 20 cm (8 in) in diameter, with small orange or red pores on the underside (yellow when young). The stout ochre stem reaches 8–14 cm (3–6 in) high and 1–3 cm (0.4–1.2 in) wide, and is patterned with a red network. Like several other red-pored boletes, it stains blue when bruised or cut.\nWhile edible and good when cooked, it can cause gastric upset when eaten raw and can be confused with the poisonousBoletus satanas; as a result, some guidebooks recommend avoiding consumption altogether. When consumed with alcohol, Suillellus luridus has been implicated in causing adverse reactions similar to those caused by the compound coprine, though laboratory testing has not revealed any evidence of coprine in the mushroom.\nFirst described in 1774, the species has been transferred to various Boletaceae genera in its taxonomic history, although it retained the original name given to it by German botanist Jacob Christian Schaeffer until a transfer to genus Suillellus in 2014. Several varieties, a subspecies, and a form have been described by European mycologists. Suillellus luridus is mycorrhizal, forming a symbiotic association with broad-leaved trees trees as oak, chestnut, birch and beech, and has been found to have a growth-enhancing effect on conifers in experiments. The fruit bodies are highly attractive to, and often infested by, insects, and several species of fly have been recorded feeding on them. Chemical analyses have revealed some aspects of the mushroom's components, including its volatile flavour compounds, its fatty acid and amino acid compositions, and the identities of the carotenoid compounds responsible for its colour.",
+   "description": "Suillellus luridus is a stout fungus with a thick yellow-olive to olive-brown convex cushion-shaped cap that can reach 20 cm (8 in) in diameter. The cap colour tends to darken with age, and regions of red, orange, purple, brown, or olive-green can often be present. The cap surface is finely tomentose (velvety) at first, becoming smoother with old age, and viscid in wet weather. The pore surface is initially yellowish-orange or orange, before turning orange-red to sometimes red and stains strongly blue when injured or handled. The pore surface usually has a lighter-coloured zone encircling the margin, as the pores tend to darken from their point of attachment to the stem outwards. There are 2–3 rounded pores per millimetre, and the tubes are 1–2 cm (0.4–0.8 in) long. The tubes are shorter around the cap margin and close to the stem, where they form a circular depression. Initially pale yellow, the tubes gradually become olive-yellow and stain bluish-green upon exposure to air. A frequent feature is the presence of a maroon layer between the tubes and the flesh (known as Bataille’s line), but this is not always present and subhymenial flesh can occasionally be yellow or straw-coloured. The stem is 8–14 cm (3–6 in) tall and 1–3 cm (0.4–1.2 in) wide, and bears a distinctive, elongated (or \"stretched\") orange-red reticulum (network) pattern on a paler yellowish, orange, or ochre background, often becoming darker and vinaceous towards the base. The flesh is yellowish, sometimes with red patches in the cap but almost always rhubarb to vinaceous-red towards the stem base, and stains an intense dark blue when bruised or cut. There is a faint sour smell, and the taste is described as mild. The mycelium is an unusual yellow colour.\nVariety queletiformis can be distinguished from the main form by the reddish discolouration of the stem base that occurs both on the exterior surface and in the flesh. Variety rubriceps has a deep crimson red cap, while var. lupiniformis has a pale yellow or dirty ochre cap and pores, sometimes with pink tones throughout.\nThe spore print is olive to brownish olive. Under the microscope, the spores are elliptical to somewhat fusiform (spinde-shaped), measuring 11–15 μm long by 4.5–6.5 μm wide and have a median spore quotient of 2.2. The basidia (spore-bearing cells) are club-shaped and four-spored, and measure 29.2–36.5 by 11.0–12.4 μm. Cystidia on the sides of the tubes (pleurocystidia) are fuse-shaped with swollen middles and long necks, measuring 33–48 by 7.3–13.5 μm; cheilocystidia (on the edges of the pores) have a similar morphology. The cap cuticle is made of cylindrical hyphae 3.7–5.8 μm wide that are interwoven compactly, and the hyphal tips are erect and arranged in bundles. In contrast, the hyphae of the cap flesh is loosely interwoven with hyphae that are cylindrical and branched, measuring 3.7–8.8 μm. Hyphae do not contain clamp connections.\nSome chemical tests can be used to help identify the mushroom. A drop of dilute potassium hydroxide placed on the cap cuticle will stain dark red to blackish, and orange-yellow on the flesh, while ferrous sulfate solution turns the cuticle yellow and then greenish-yellow.Melzer's reagent will turn the flesh dark blue, after the natural bluing reaction to injury has faded.",
+   "habitat": "The fungus grows in a mycorrhizal association with broad-leaved trees such as oak (Quercus), birch (Betula), chestnut (Castanea) and beech (Fagus), on chalky (calcareous) soils. In the Czech Republic, the variety rubriceps has been reported growing under linden (Tilia). It is also suspected of being a mycorrhizal associate of subshrubrock roses in the genus Helianthemum.\nField studies indicate that the fungus, when paired as a mycorrhizal partner with seedlings of the conifer Cunninghamia lanceolata, increases the seedling's survival rate, augments its height and ground diameter, and increases the chlorophyll content in the leaves. A similar growth-enhancing effect had been noted earlier with Pinus taiwanensis seedlings. These beneficial effects on plant growth are a result of multiple interactions among the fungus, host plant, and indigenous soil microbes that increase the biomass of carbon, and increase the bacterial diversity in the mycorrhizosphere. In a study comparing the salinity resistance of three common ectomycorrhizal fungi (the others were Suillus bovinus and S. luteus), S. luridus was the most tolerant to high concentrations of salt, and is a good candidate species for the inoculation of tree seedlings to be planted on saline soil. Fruit bodies grow singly or scattered on the ground, from June to November after summer rains. S. luridus may occur in parks near a single tree, though it is very rarely found in acidic soils.\nThe predilection of insects for this mushroom was noted by 19th-century British mycologist Anna Maria Hussey, who wrote in 1847:\nthere are very few of the soft-fleshed tribes, all of which are the nurseries of innumerable insects, so much in favour as the poisonous Boletus luridus, on breaking an old one it is a living mass of larvae. Our present subject is so soon attacked by insects that it is very rare to find specimens devoid of wriggling life, and being a very common and abundant kind, it must be of great service in the economy of insect existence.\nSeveral fly species have been recorded feeding on the fruit bodies, including Phaonia boleticola, P. rufipalpis, Thricops diaphanus, and, in North America, Drosophila falleni, Pegomya mallochi, P. winthemi, Megaselia pygmaeoides, and Muscina assimilis. In contrast, slugs tend to avoid consuming this species.\nBased on phylogenetically verified collections and belowground DNA studies of mycelial distribution, the fungus appears to be native to Europe and has been so far documented in Austria, Cyprus, Denmark, Estonia, France, Italy, Montenegro and Sweden. Its distribution may extend east to the Black Sea and eastern Anatolia regions of Turkey, and south to the Bar'am Forest in the Upper Galilee region of northern Israel, although these reports are in need of molecular verification.\nA number of extra-European reports can be found in literature predating DNA studies, ranging from India and Pakistan, to Canada, the United States,Mexico,Costa Rica,China and Taiwan, but these have not been confirmed by molecular testing and are more likely to represent similar, misidentified taxa.",
+   "edibility": "Mild tasting, Suillellus luridus is often reported as edible after thorough cooking. It is highly regarded in France, while it is commonly consumed in Italy, the Czech Republic, and Slovakia as well as other parts of Europe. However, caution is advised if choosing this species for consumption, as it resembles some poisonous blue-staining boletes and some guidebooks recommend avoiding it altogether. If eaten raw or insufficiently cooked, symptoms of gastrointestinal poisoning can occur within 30 minutes to two hours, including nausea, vomiting, abdominal cramps, and diarrhoea. A full recovery can be expected within 24 to 48 hours if fluid losses are restored.\nSuillellus luridus has been suspected of causing an enhanced alcohol sensitivity similar to that caused by the common ink cap (Coprinopsis atramentaria), with gastric symptoms. A German mycologist reported having suffered symptoms himself upon imbibing alcohol with this \"otherwise excellent\" mushroom. A 1982 report of three cases from Switzerland further incriminated the species, yet a 1994 study casts doubt on this; researchers Ulrich Kiwitt and Hartmut Laatsch looked for antabuse-like compound coprine content in S. luridus and similar species, and found none in the historical suspect but did find indications for it in the rare Imperator torosus. They concluded that the most likely explanation for historical incidents was a misidentification of B. torosus with S. luridus, though they could not rule out S. luridus containing a hitherto unidentified compound causing alcohol-related reactions.",
+   "lookalikes": "Suillellus mendax, a species described from Italy in 2014 and subsequently confirmed in Cyprus and France, is very similar to S. luridus and found under the same host-trees. It produces more robust fruit bodies with a markedly tomentose cap, has a reticulum that is less pronounced and often restricted to the upper part of the stem, and is mostly found on acidic rather than calcareous soil. Microscopically, S. mendax has more elongated, narrowly fusiform (spinde-shaped) spores than S. luridus, measuring (12.4–)13.3–14.7(–15.5) × (4.5–)4.9– 5.5(–5.7) μm, and with a higher spore quotient of 2.7. Collections from southern Europe previously classified as Boletus caucasicus on the basis of a yellow subhymenial layer (the flesh in the cap tissue immediately above the tube layer known as Bataille’s line), have been shown to phylogenetically correspond to either S. luridus or S. mendax. As shown by Vizzini and colleagues, the name Boletus caucasicus has been invalidly published (nomen nudum) and the Bataille's line is not reliable for discriminating between species in the Luridi complex, as it can be randomly present or absent in both S. luridus and S. mendax.\nAnother similar species is Suillellus comptus, a Mediterraneanbolete sharing a lot of features with S. luridus and S. queletii. This uncommon species is also found on chalky soil under oak, but generally produces more slender and dull-coloured fruit bodies, with a rudimentary, incomplete, or at times completely absent reticulation, rarely extending below the top (apex) of the stem. Under the microscope, S. comptus has very similar spores to S. luridus, but the hyphae of its cap cuticle are more loose and prostrate, running more or less parallel to the cap. Also in the same genus, Suillellus queletii shares with S. luridus a vinaceous stem base and strongly bluing flesh, but completely lacks reticulation on the stem.\nThe edible Neoboletus luridiformis can be distinguished from S. luridus by its dark brown cap and absence of any reticulation on the stem; it also grows on sandy soils associated with conifers. In genus Rubroboletus, R. satanas is also found on chalky soils, but produces larger and more robust fruit bodies with a pale cap and differently patterned reticulation to S. luridus. Its flesh does not turn blue so intensely on bruising or cutting, while overripe mushrooms often carry a smell of decay. Another red-pored species in this genus, Rubroboletus rhodoxanthus, has characteristic pinkish tones in the cap and a very dense, differently patterned reticulation. When longitudinally cut, its flesh is bright yellow in the stem and stains blue only in the cap.\nA number of extra-European boletes share a similar appearance with S. luridus and have been a source of confusion in past. Suillellus hypocarycinus (found in North America) and Boletus subvelutipes (reported from North America and Asia and of yet unclear phylogenetic placement), can be somewhat similar, but lack reticulation on the stem. Initially collected in Michigan under oak, Boletus vinaceobasis resembles S. luridus, but has shorter spores and its cystidia are dark brown in Melzer's reagent. This species' phylogenetic position also remains unresolved. Also in North America, Rubroboletus pulcherrimus can be somewhat similar, but has a more robust stem and deeper red pores. The Chinese species Neoboletus sinensis, originally described as a form of S. luridus but now placed in a different genus, has considerably larger spores, reported to reach 12–17 by 5.5–7 μm. Collections closely resembling S. luridus have also been recorded in Australia, though later renamed Boletus barragensis as they differ in spore size and a preference for trees of the family Myrtaceae."
+  }
+ },
+ "photo": {
+  "file": "photos/suillellus-luridus.webp",
+  "author": "Steinpilz (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010-09-13_Boletus_luridus_Schaeff_104527_crop.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q752494",
+  "gbifTaxonKey": 3355021,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet blafard",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240699178"
+  },
+  "englishWikipedia": {
+   "title": "Suillellus luridus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1322971499"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

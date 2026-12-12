@@ -1,0 +1,112 @@
+{
+ "id": "lepiota-helveola",
+ "scientificName": "Lepiota helveola",
+ "scientificNameAuthorship": "Bres.",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote brune",
+  "en": "Star Dapperling"
+ },
+ "aliases": [
+  "Lépiote helvéolée",
+  "Lepiota cupreobrunnea Raithelh.",
+  "Lepiota helveola var. barlae Bres.",
+  "Lepiota helveola var. major Candusso",
+  "Mastocephalus helveolus (Bres.) Kuntze"
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 82,
+   "byMonth": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    2,
+    17,
+    36,
+    21,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lepiota helveola, la Lépiote brune, ou Lépiote helvéolée est une espèce de champignons (Fungi) de la famille des Agaricaceae et du genre Lepiota. Il s'agit d'un petit champignon jamais plus haut que 7 cm, fortement toxique et dans de rares cas, mortel. Sa taille et sa couleur rougissante permettent de le discriminer des Lépiotes comestibles, mais il peut ressembler au Marasme des Oréades dont le pied n'est jamais charnu. Il pousse dans les prés maigres à l'orée des bois en situation thermophile et plutôt en climat méditerranéen.",
+   "description": "Lepiota helveola produit un sporophore au chapeau, d'un diamètre mesurant de 1,5 à 3 cm de diamètre, peu charnu, convexe puis étalé. Il est orné d'une calotte étoilée brun chocolat à brun rouge brique et de fine squamules saumonée sur un fond crème. Son pied, mesurant en moyenne 7 cm de long pour 1 cm de diamètre, est grêle, fistuleux, fibrilleux et d'une couleur identique à celle du chapeau. Il porte un anneau fugace souvent furfuracé. Ses lames blanches, blanc crème voire saumonées, sont libres, serrées, ventrues et inodores à légèrement aigrelettes. Sa chair blanche rosie légèrement, puis rougit à la dessiccation. Les spores ovales à pruniformes, mesurent 8 par 5 µm. La sporée est blanche.\nLepiota helveola est proche d'autres petites Lépiotes telles que Lepiota brunneoincarnata, la Lépiote brun rose, Lepiota brunneolilacea, la Lépiote brun lilas, Lepiota cristata, la Lépiote crêtée, Lepiota josserandii, la Lépiote de Josserand.",
+   "habitat": "Lepiota helveola est une espèce thermophile qui pousse en solitaire ou dispersée plutôt en climat méditerranéen.Elle apprécie les prés maigres proches des bois ou des forêts, ou encore les taillis. Elle est saprotrophe, c'est-à-dire qu'elle se nourrit de matière organique en décomposition. La toxicité de cette espèce lui permet de lutter contre le parasitisme des larves de Diptères.\nCette espèce est présente en Algérie, au Maroc, en Espagne, au Portugal, en France (dont la Corse), en Belgique, en Allemagne, en Italie (dont la Sicile et la Sardaigne), en Ukraine, en Moldavie et en Turquie. Elle est également répertoriée en Amérique du Nord, principalement à l'Ouest des USA, rarement au Québec.",
+   "edibility": "Lepiota helveola est particulièrement toxique et parfois mortelle. Comme de nombreuses petites Lépiotes rougissantes, elle contient des cyclopeptides : les amatoxines. À poids égal, Lepiota helveola serait aussi toxique qu'Amanita phalloides. Ses effets sont d'ailleurs de type phalloïdien avec manifestations tardives de vertiges et de problèmes respiratoires puis de gastro-entérite aiguë. Après une rémission apparente, les cellules du foie se détruisent.\nCharles Ménier rapporte, en 1892, que des cueilleurs Vendéens de Coulemelles ont ramassé une centaine de petits champignon qu'ils ont pris pour des mousserons, les Marasme des Oréades. Leur consommation se traduira par le décès d'un enfant de 5 ans, les effets sérieux s'étant fait sentir 3 jours plus tard ; des crises de vomissements et de diarrhée durant une semaine pour un homme de 33 ans et durant une journée pour une femme de 30 ans. Un autre cas est celui d'une femme de 27 ans qui a dû subir une greffe de foie au CHU de Rennes en 1994. En 1990, en Turquie, ce sont 11 personnes qui sont mortes en deux intoxications."
+  },
+  "en": {
+   "intro": "Lepiota helveola is a gilled mushroom of the genus Lepiota in the order Agaricales. It was described by Italian mycologist Giacomo Bresadola in 1882.\nIt has white gills and spores. They typically have rings on the stems,\nLike several other species of the genus Lepiota, it contains amatoxins which may cause potentially fatal liver injury.",
+   "description": "Cap 1.5–3 cm in diameter, convex to spreading, often with flattened disc, sometimes depressed, fibrillose, with fibrous scales at disc on whitish ground, fine concentric scales recurved around edges, moderate reddish brown, sometimes tinged pink to vinous, with a straight or wavy margin, sometimes raised with age. Blades free, set on a dark collarium on one or two thirds, white then creamy buff, tight, with finely fringed edges. Stem 2–4 x 0.3–0.7 mm, equal, stuffed then hollow, with bands of appressed, encrusted, brown fibrous scales on a white to pink-tinged ground, turning brown on crumpling, with a sometimes fleeting ring, similar to foot scales. Smell and flavor very sweet, fungal and slightly fragrant odor, sometimes indistinct, and fungal then metallic flavor."
+  }
+ },
+ "photo": {
+  "file": "photos/lepiota-helveola.webp",
+  "author": "Charles Ménier",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Lepiota_helveola,_Soci%C3%A9t%C3%A9_des_sciences_naturelles_de_l%27Ouest_de_la_France,_M%C3%A9nier,_1892.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2720057",
+  "gbifTaxonKey": 2535393,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lepiota helveola",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242018727"
+  },
+  "englishWikipedia": {
+   "title": "Lepiota helveola",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1194772198"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

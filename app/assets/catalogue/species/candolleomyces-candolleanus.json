@@ -1,0 +1,168 @@
+{
+ "id": "candolleomyces-candolleanus",
+ "scientificName": "Candolleomyces candolleanus",
+ "scientificNameAuthorship": "(Fr.) D.Wächt. & A.Melzer",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": "Hypholome de De Candolle",
+  "en": "Pale Brittlestem"
+ },
+ "aliases": [
+  "Psathyrelle de Candolle",
+  "Psathyrelle de de Candolle",
+  "Agaricus appendiculatus Bull.",
+  "Agaricus appendiculatus var. lanatus Berk. & Broome",
+  "Agaricus candolleanus Fr.",
+  "Agaricus candolleanus var. nigrescens Lasch",
+  "Agaricus catarius Fr.",
+  "Agaricus coronatus Fr., 1874",
+  "Agaricus corrugis var. vinosus Cooke",
+  "Agaricus egenulus Berk. & Broome",
+  "Agaricus felinus Pass.",
+  "Agaricus stipatus var. appendiculatus (Bull.) Pers.",
+  "Agaricus stipatus var. candolleanus (Fr.) Pollini",
+  "Agaricus vinosus Corda",
+  "Agaricus violaceolamellatus DC., 1805",
+  "Drosophila appendiculata (Bull.) Quél.",
+  "Drosophila candolleana (Fr.) Quél.",
+  "Drosophila candolleana (Fr.) Romagn.",
+  "Drosophila cataria (Fr.) Romagn.",
+  "Hypholoma appendiculatum (Bull.) Fr.",
+  "Hypholoma appendiculatum (Bull.) Quél.",
+  "Hypholoma appendiculatum var. candolleanum (Fr.) R.Heim",
+  "Hypholoma appendiculatum var. coronatum (Fr.) Bigeard & Guillemin",
+  "Hypholoma appendiculatum var. floccosum Boud.",
+  "Hypholoma appendiculatum var. flocculosum Boud.",
+  "Hypholoma candolleanum (Fr.) Quél.",
+  "Hypholoma candolleanum var. annulatum Quél.",
+  "Hypholoma candolleanum var. floccosum (Boud.) Konrad & Maubl.",
+  "Hypholoma candolleanum var. platincola Speg.",
+  "Hypholoma candolleanum var. squarrosum Naveau",
+  "Hypholoma catarium (Fr.) Massee",
+  "Hypholoma egenulum (Berk. & Broome) Sacc.",
+  "Hypholoma felinum Pass.",
+  "Hypholomopsis appendiculatum (Bull.) Earle",
+  "Psathyra appendiculata (Bull.) G.Bertrand",
+  "Psathyra candolleana (Fr.) G.Bertrand",
+  "Psathyra corrugis var. vinosa (Berk. & Broome) Rea",
+  "Psathyra tuberosa P.Karst.",
+  "Psathyrella appendiculata (Bull.) G.Bertrand",
+  "Psathyrella appendiculata (Bull.) Maire & Werner",
+  "Psathyrella candolleana (Fr.) Maire",
+  "Psathyrella candolleana f. pallida Raithelh.",
+  "Psathyrella candolleana var. annulata Derbsch & Schmitt",
+  "Psathyrella candolleana var. solitaria A.H.Sm.",
+  "Psathyrella candolleana var. sterilis J.Aug.Schmitt",
+  "Psathyrella candolliana",
+  "Psathyrella corrugis var. vinosa Berk. & Broome",
+  "Psathyrella egenula (Berk. & Broome) M.M.Moser",
+  "Psathyrella egenula Berk. & Broome",
+  "Psathyrella elegans Romagn.",
+  "Psathyrella microlepidota P.D.Orton",
+  "Psathyrella proxima Romagn."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1169875"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 27407,
+   "byMonth": [
+    179,
+    46,
+    157,
+    504,
+    1372,
+    3590,
+    5168,
+    5744,
+    5764,
+    3736,
+    919,
+    228
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Candolleomyces candolleanus, l'Hypholome de De Candolle ou Psathyrelle de De Candolle, est une espèce de champignonsagaricomycètes de la famille des Psathyrellaceae.",
+   "description": "Le chapeau est brun clair lorsqu'il est jeune, s'éclaircissant jusqu'à devenir blanchâtre et atteignant un diamètre de 2 à 8 cm. Il est initialement conique, devient ensuite arrondi pour finir avec des bords relevés à maturité. La marge du chapeau est irrégulière et asymétrique par rapport au centre — une caractéristique déterminante de cette espèce. Il peut conserver des fragments de voile sur la marge et au centre.\nLe pied, de couleur blanche, mesure 4 à 10 cm de hauteur pour 3 à 7 mm de largeur.\nLa sporée est brun-pourpre tandis que les spores sont lisses et elliptiques, mesurant 6,5–8 μm sur 4–5 μm.",
+   "edibility": "Bien qu'il soit comestible et puisse présenter une saveur agréable, sa consommation est déconseillée en raison de sa chair mince, de sa piètre valeur culinaire, de sa consistance, ainsi que de la difficulté à l'identifier.",
+   "lookalikes": "Une espèce proche est Psathyrella gracilis. Certaines espèces peuvent présenter un chapeau plus sombre lorsqu'elles sont jeunes ; il s'éclaircit en séchant pour ressembler à celui de C. candolleanus.\nC. tuberculatus, Britzelmayria multipedata, ainsi que des espèces appartenant aux genres Coprinopsis et Psathyrella, présentent également des similitudes."
+  },
+  "en": {
+   "intro": "Candolleomyces candolleanus (formerly known as Psathyrella candolleana), commonly known as the common brittlestem, is a species of fungus in the family Psathyrellaceae. The color is tannish when young, fading to white. It is found in lawns in North America.",
+   "description": "The cap is tan when young, fading to whitish, and growing to 2–8 cm (1–3 in) in diameter; they are initially conical, later becoming rounded and finally with upturned margins in maturity. The cap margin is irregular and radially asymmetrical—a defining characteristic of this species. It can retain veil fragments on the edge and center. The white stalk is 4–10 cm (1.5–4 in) tall and 3–7 mm wide. The spore print is purple-brown, while spores are smooth and elliptical, measuring 6.5–8 by 4–5 μm.",
+   "habitat": "It is commonly found growing in small groups around stumps and tree roots on lawns and pastures in North America and Europe. In 2014, it was reported from Iraq.",
+   "edibility": "While it is edible and may have a good flavor, it is not recommended due to its thin flesh, alleged poor culinary value and consistency, as well as difficulty in identification.",
+   "lookalikes": "One similar species is Psathyrella gracilis. Some species may have darker caps when young, drying to match that of C. candolleanus. Also similar are C. tuberculatus, Britzelmayria multipedata, and members of Coprinopsis and Psathyrella."
+  }
+ },
+ "photo": {
+  "file": "photos/candolleomyces-candolleanus.webp",
+  "author": "User:Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Psathyrella_candolleana_060801wa.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q110745624",
+  "gbifTaxonKey": 12008655,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Candolleomyces candolleanus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241917796"
+  },
+  "englishWikipedia": {
+   "title": "Candolleomyces candolleanus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1321667257"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

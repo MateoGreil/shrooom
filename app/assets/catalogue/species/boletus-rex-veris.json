@@ -1,0 +1,106 @@
+{
+ "id": "boletus-rex-veris",
+ "scientificName": "Boletus rex-veris",
+ "scientificNameAuthorship": "D.Arora & Simonini",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": "Spring King"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "region": "World",
+  "observations": {
+   "total": 996,
+   "byMonth": [
+    3,
+    3,
+    5,
+    52,
+    438,
+    424,
+    58,
+    5,
+    4,
+    1,
+    2,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus rex-veris, de son nom vernaculaire le Cèpe Roi du printemps, est un champignon basidiomycète du genre Boletus de l'Ouest de l'Amérique du Nord de la Californie à l'Oregon. Boletus rex-veris est comestible et peut être conservé et cuit. Ses différences avec Boletus edulis sont caractérisées par un pied très clair et une cuticule rose.",
+   "description": "Le chapeau, comme avec d'autres bolets, la taille du sporophore est variable.\nCuticule: Il a une cuticule rose à brune.\nStipe: Le stipe est souvent large et enflé, et sa couleur générale peut avoir une teinte rouge-orange.",
+   "habitat": "Boletus rex-veris se trouve sous les pins (Pinus ponderosa, Pinus contorta subsp. murrayana) et sapins (Abies concolor et Abies sp.) à des altitudes de 900 à 2 000 m.\nIl est souvent enfoui sous les aiguilles de Mai à Juin, en Californie.\nDans l'Oregon, il se développe à faible altitude, et sa répartition se poursuit dans l'état de Washington, dans l'Idaho et la Colombie-Britannique.",
+   "edibility": "Boletus rex-veris est comestible et délicieux. Il a une valeur commerciale dans les zones où il est prolifique. Boletus rex-veris est comestible et peut être conservé et cuit."
+  },
+  "en": {
+   "intro": "Boletus rex-veris, commonly known as the spring king bolete, is a basidiomycetefungus of the genusBoletus found in western North America. The large, edible fruiting bodies known as mushrooms appear under pine trees, generally in May to June. It has a pinkish to brownish cap and its stem is often large and swollen, and the overall colour may have an orange-red tinge. As with other boletes, the size of the fruiting body is variable. Boletus rex-veris is edible, and may be preserved and cooked.\nFor many years, Boletus rex-veris was considered a subspecies or form of the porcini mushroom B. edulis. In 2008, a taxonomic revision of western North American populations of this species was published, formally establishing it as a distinct species, Boletus rex-veris.Phylogenetic analysis has shown B. rex-veris as a member of a clade, or closely related group, with B. fibrillosus, B. pinophilus, B. subcaerulescens, B. subalpinus, and B. regineus.",
+   "habitat": "Boletus rex-veris is found under pines (Pinus ponderosa, P. contorta subsp. murrayana) and firs (Abies concolor and Abies species) at elevations of 3,000 to 7,000 feet (910 to 2,130 m). It is often buried under needle duff and fruits from May to June in California. In Oregon it fruits at lower elevations, and its range continues into Washington, Idaho, and British Columbia.",
+   "edibility": "The Boletus rex-veris is edible and delicious. It has significant commercial value in areas where it fruits prolifically."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-rex-veris.webp",
+  "author": "Ron Pastorino",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_rex-veris_42967.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909370",
+  "gbifTaxonKey": 6016634,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus rex-veris",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233975902"
+  },
+  "englishWikipedia": {
+   "title": "Boletus rex-veris",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1180830576"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

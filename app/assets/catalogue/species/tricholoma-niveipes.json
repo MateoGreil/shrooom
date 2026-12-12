@@ -1,0 +1,93 @@
+{
+ "id": "tricholoma-niveipes",
+ "scientificName": "Tricholoma niveipes",
+ "scientificNameAuthorship": "Peck",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Melanoleuca niveipes (Peck) Murrill",
+  "Tricholoma niveipes var. australis Coker"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "World",
+  "observations": {
+   "total": 408,
+   "byMonth": [
+    1,
+    0,
+    0,
+    0,
+    24,
+    34,
+    82,
+    90,
+    58,
+    100,
+    18,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma niveipes est une espèce de champignons (Fungi) Basidiomycètes du genre Tricholoma. L'épithète « niveipes » fait référence à son pied coloré d'un beau blanc qui rappellerait la neige.\nIl produit un sporophore de taille petite à moyenne au chapeau convexe plutôt visqueux mais devenant sec avec l'âge, fribrilleux, coloré de brun grisâtre à noirâtre parfois violacé s'éclaircissant sur sa marge. Les lames et la chaire blanches puis légèrement grises sentent et goûtent la farine. Le pied droit à légèrement évasé vers le bas est coloré d'un blanc neige et prend une coloration grise à brune à la manipulation. Les spores presque cylindriques à allongées mesurent de 7 à 9 μm de long pour 3 à 4 μm de large.\nCette espèce forestière pousse en automne en solitaire, dispersée ou en troupe dans le sable en association avec les Pins tels que Pinus rigida et P. banksiana. Décrite depuis le Massachusetts, elle est largement distribuée dans l'Est de l'Amérique du Nord : de l'Ontario et du Québec vers le sud jusqu'en Floride et au Texas. Elle est localement commune.\nCette espèce se reconnaît à son chapeau visqueux noir grisâtre à noir violacé, à ses lamelles blanches à gris pâle et à ses spores longues et étroites. Elle est si proche de Tricholoma portentosum que leur synonymie est débattue. Le Tricholome prétentieux s'en distingue par ses spores plus larges et les tons jaunâtres de son chapeau, ses lames et son pied. T. myomyces, le Petit gris, est similaire, mais son chapeau est sec, gris à gris foncé, sa chair est inodore et insipide et une légère cortine est parfois présente sur les jeunes spécimens.\nÀ l'instar de ses espèces ressemblantes, il s'agit d'un champignon comestible, notamment récolté dans le Massachusetts."
+  },
+  "en": {
+   "intro": "Tricholoma niveipes is a mushroom of the agaric genus Tricholoma. It was formally described as new to science by American mycologist Charles Horton Peck in 1901."
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-niveipes.webp",
+  "author": "Dave W (Dave W)) (Mushroom Observer)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_niveipes_(New_Jersey,_USA)_01.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q15637344",
+  "gbifTaxonKey": 7242265,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholoma niveipes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241096020"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma niveipes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1331385827"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

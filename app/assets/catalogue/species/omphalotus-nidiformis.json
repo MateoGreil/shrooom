@@ -1,0 +1,106 @@
+{
+ "id": "omphalotus-nidiformis",
+ "scientificName": "Omphalotus nidiformis",
+ "scientificNameAuthorship": "(Berk.) O.K.Mill.",
+ "family": "Omphalotaceae",
+ "name": {
+  "fr": null,
+  "en": "ghost fungus"
+ },
+ "aliases": [
+  "Agaricus nidiformis Berk.",
+  "Pleurotus nidiformis (Berk.) Sacc."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "region": "World",
+  "observations": {
+   "total": 9166,
+   "byMonth": [
+    300,
+    319,
+    839,
+    2106,
+    2637,
+    1442,
+    656,
+    163,
+    125,
+    167,
+    220,
+    192
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Omphalotus nidiformis est une espèce de champignonsbasidiomycètes de la famille des Omphalotaceae, remarquable pour ses propriétés bioluminescentes. Il se trouve principalement dans le sud de l'Australie et en Tasmanie, mais il a été signalé en Inde, en 2012 et 2018. Le corps en forme d'éventail ou d'entonnoir, a jusqu'à 30 cm de diamètre, avec un chapeau de couleur crème recouvert de nuances d'orange, de brun, de violet ou de noir bleuté. Les lames blanches ou crème s'étendent sur toute la longueur du stipe, qui peut atteindre 8 cm de long et dont l'épaisseur diminue jusqu'à la base. Le champignon est à la fois saprotrophe et parasitaire et on trouve généralement ses organes fructifères en grappes superposées sur une grande variété d'arbres morts ou mourants.\nDécrit scientifiquement pour la première fois en 1844, le champignon est connu sous plusieurs noms au cours de son histoire taxonomique. Son nom actuel lui a été attribué par Orson Knapp Miller, en 1994. Son nom scientifique est dérivé du latin nidus nid, d'où en forme de nid. D'apparence similaire au pleurote comestible commun, il était auparavant considéré comme un membre du même genre, Pleurotus, et décrit sous les anciens noms Pleurotus nidiformis ou Pleurotus lampas. Contrairement aux pleurotes, Omphalotus nidiformis est toxique. Bien qu'il ne soit pas mortel, sa consommation provoque de graves crampes et des vomissements. Les propriétés toxiques du champignon sont attribuées à des composés appelés illudines. Omphalotus nidiformis est l'une des nombreuses espèces du genre cosmopoliteOmphalotus, qui ont toutes des propriétés bioluminescentes."
+  },
+  "en": {
+   "intro": "Omphalotus nidiformis, or ghost fungus, is a gilled basidiomycetemushroom most notable for its bioluminescent properties. It is known to be found primarily in southern Australia and Tasmania, but was reported from India in 2012 and 2018. The fan or funnel shaped fruit bodies are up to 30 cm (12 in) across, with cream-coloured caps overlain with shades of orange, brown, purple, or bluish-black. The white or cream gills run down the length of the stipe, which is up to 8 cm (3 in) long and tapers in thickness to the base. The fungus is both saprotrophic and parasitic, and its fruit bodies are generally found growing in overlapping clusters on a wide variety of dead or dying trees.\nFirst described scientifically in 1844, the fungus has been known by several names in its taxonomic history. It was assigned its current name by Orson K. Miller, Jr. in 1994. Its epithet name is derived from the Latinnidus \"nest\", hence 'nest shaped'. Similar in appearance to the common edible oyster mushroom, it was previously considered a member of the same genus, Pleurotus, and described under the former names Pleurotus nidiformis or Pleurotus lampas. Unlike oyster mushrooms, O. nidiformis is poisonous; while not lethal, its consumption leads to severe cramps and vomiting. The toxic properties of the mushroom are attributed to compounds called illudins.",
+   "description": "The fruit bodies of the ghost fungus can be found on dead or diseased wood. They may be first seen at night as a pale whitish glow at the base of trees in a eucalypt forest. The cap is very variable in colour, sometimes cream though often tinted with orange, brownish, greyish, purple or even bluish-black shades. The margin is lighter, generally cream, though brown forms have tan or brown edges. The centre generally has several darker shades, and younger specimens are often darker. Growing up to 30 cm (12 in) in diameter it is funnel-shaped or fan-shaped in appearance with inrolled margins. The cream-white gills are decurrent and often drip with moisture. They are up to 13 mm (0.5 in) deep, somewhat distant to closely spaced, and have a smooth edge until they erode in maturity. The stipe may be central to lateral in its attachment to the cap and is up to 8 cm (3 in) long and tapers to the base. The thin flesh is generally creamy white in colour, but can have reddish tones near the base of the stipe. There is no distinctive smell or taste. The spore print is white.\nThe spores are roughly elliptical, or, less commonly, somewhat spherical, and have dimensions of 7.5–9.5 by 5–7 μm. They are thin-walled, inamyloid, and have a smooth surface. Each features a prominent hilar appendage. The basidia (spore-bearing cells), measuring 32–42 by 6–9 μm, are club-shaped and four-spored, with sterigmata up to 7 μm long. Cheilocystidia (cystidia found on the gill edges) are abundant, and measure 15–40 by 3–6 μm; no pleurocystida (cystidia on the gill faces) are present. The cap cuticle comprises a thin layer of 3–6 μm-wide hyphae that are interwoven either loosely or tightly. All hyphae of O. nidiformis have clamp connections.\nThe bioluminescence of O. nidiformis fruit bodies is best seen in low-light conditions when the viewer's eyes have become dark-adapted. The gills are the most luminescent part of the fungus, emitting a greenish light that fades with age. Although the intensity of the luminescence is variable,William Henry Harvey once reported that it was bright enough to read a watch face by. It is not known if the mycelium is also luminescent.\nOmphalotus nidiformis may be confused with the edible brown oyster mushroom (Pleurotus australis), which is brown and does not glow in the dark. Confusion with another edible lookalike, Pleurotus ostreatus, common in the Northern Hemisphere and cultivated commercially, has been the source for at least one case of poisoning reported in the literature.",
+   "habitat": "Omphalotus nidiformis occurs in two disjunct ranges in southern Australia. In southwest Western Australia, it has been recorded from Perth and the Avon wheatbelt southwest to Augusta and east along the southern coastline to Esperance. In the southeast of the continent, it is found from eastern South Australia, where it has been recorded from Mount Gambier and the Fleurieu Peninsula, the Mount Lofty Ranges around Adelaide, the Murraylands, and north to the Flinders Ranges and from Lincoln National Park at the apex of the Eyre Peninsula, through to southeast Queensland. It also occurs in Tasmania. It can be found in eucalypt and pine forests, in habitats as diverse as the arid scrubland of Wyperfeld National Park and subalpine areas of Mount Buffalo National Park, as well as in urban parks and gardens. Fruit bodies can be numerous and occur in overlapping clusters on dead wood. Outside Australia, it has been recorded from Norfolk Island. In 2012, it was reported for the first time from Kerala, India, where it was discovered growing on a coconut tree stump."
+  }
+ },
+ "photo": {
+  "file": "photos/omphalotus-nidiformis.webp",
+  "author": "Cas Liber",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Omphalotus_nidiformis_Binnamittalong_2_email.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q892033",
+  "gbifTaxonKey": 2538075,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Omphalotus nidiformis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208069234"
+  },
+  "englishWikipedia": {
+   "title": "Omphalotus nidiformis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374108833"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

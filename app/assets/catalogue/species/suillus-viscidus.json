@@ -1,0 +1,138 @@
+{
+ "id": "suillus-viscidus",
+ "scientificName": "Suillus viscidus",
+ "scientificNameAuthorship": "(L.) Roussel",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet gris des mélèzes",
+  "en": "Sticky Bolete"
+ },
+ "aliases": [
+  "Boletopsis sordida Beck",
+  "Boletopsis viscida (L.) Henn.",
+  "Boletus aeruginascens Opat.",
+  "Boletus aeruginascens Secr.",
+  "Boletus britzelmayri Sacc. & Trotter",
+  "Boletus collariatus Pers.",
+  "Boletus elbensis Peck",
+  "Boletus indecisus Britzelm.",
+  "Boletus laricinus Berk.",
+  "Boletus sordidus Schwalb",
+  "Boletus viscidus Fr. & Hok",
+  "Boletus viscidus L.",
+  "Boletus viscidus f. obscurus (Kühner) Kühner, 2009",
+  "Boletus viscidus var. albidus Velen.",
+  "Fuscoboletinus aeruginascens (Secr. ex Snell) Pomerl. & A.H.Sm.",
+  "Fuscoboletinus aeruginascens Anon.",
+  "Fuscoboletinus laricinus (Berk.) Bessette, Roody & A.R.Bessette",
+  "Fuscoboletinus viscidus (L.) Grund & K.A.Harrison",
+  "Ixocomus viscidus (L.) Quél.",
+  "Ixocomus viscidus f. albus Kühner",
+  "Ixocomus viscidus f. intermedius Kühner",
+  "Ixocomus viscidus f. luteocyanescens Kühner",
+  "Ixocomus viscidus f. obscurus Kühner",
+  "Solenia viscida (L.) Kuntze",
+  "Strobilomyces viscidus (L.) P.Karst.",
+  "Suillus aeruginascens Secr.",
+  "Suillus aeruginascens Secr. ex Snell",
+  "Suillus aeruginascens var. brunneus (Cazzoli & Consiglio) Šutara",
+  "Suillus collariatus (Pers.) Redeuilh",
+  "Suillus laracinus (Berk.) Kuntze",
+  "Suillus laricinus (Berk.) Kuntze",
+  "Suillus viscidus (L.) Fr.",
+  "Suillus viscidus f. albus (Kühner) Klofac",
+  "Suillus viscidus f. obscurus (Kühner) Armada",
+  "Suillus viscidus var. brunneus Cazzoli & Consiglio",
+  "Viscipellis viscida (L.) Quél."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4301,
+   "byMonth": [
+    17,
+    1,
+    1,
+    0,
+    18,
+    92,
+    371,
+    1020,
+    1628,
+    1001,
+    132,
+    20
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillus viscidus, le Bolet gris des mélèzes, est une espèce de champignon (Fungi) basidiomycète du genre Suillus. Il est caractérisé par ses teintes grisâtres et son habitat sous mélèzes.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques de S. viscidus sont les suivantes :\nSon chapeau mesure 3 à 10 cm, il est visqueux, beige à gris-brun, puis en vieillissant souvent marbré d'olivâtre.\nL'hyménophore présente des tubes blanchâtres puis gris. Les pores sont amples, concolores aux tubes.\nSon stipe mesure 4 à 9 cm x 0,5 à 1,5 cm, il est concolore au chapeau, à anneau visqueux blanc puis gris-brun.\nLa chair est molle, blanchâtre. Sa saveur est douce et son odeur est faible, un peu fruitée.\nSes spores mesurent 9,5 à 12 μm x 3,5 à 5 μm, elles sont elliptiques-fusoïdes.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant uniquement sous les mélèzes, de juillet à octobre (mai-novembre). Rare à fréquent selon les régions.",
+   "edibility": "Comme tous les bolets du genre Suillus, le Bolet gris des Mélèzes est un comestible médiocre, plus au moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la cuticule et de consommer une quantité modeste la première fois pour évaluer sa propre tolérance aux effets laxatifs. Il ne fait état d'aucune consommation traditionnelle ou occasionnelle notable, de sorte qu'il peut être considéré comme sans intérêt alimentaire, sous les conditions citées précédemment .",
+   "lookalikes": "• Le Bolet hybride (Suillus bresadolae) a des pores gris ou gris-jaune, mais son chapeau est brun-jaune, son anneau blanc jaunit et sa chair plus au moins jaune a tendance à rosir. Sans intérêt alimentaire jeune, bien cuit."
+  },
+  "en": {
+   "intro": "Suillus viscidus (commonly known as the sticky bolete) is an edible, uncommon mushroom in the genus Suillus. It associates with larch and is found throughout Europe and in Japan.",
+   "description": "The cap is hemispherical when young, later convex to flat, whitish grey or darker. It is up to 12 cm in diameter. It is slimy, and blotchy when old. The large, angular pores on the underside of the cap are coloured pallid to yellowish at first, but become darker with maturity. Young specimens bear a whitish partial veil which soon shreds, sometimes leaving fragments on the cap edge. The tubes are concolorous, and have a slightly decurrent stem attachment. The stem bears a thin, slimy, dark-coloured ring in the uppermost part of the stem which is sometimes lost in mature specimens. The stem is divided by the ring into a short lighter, yellowish section above, and a duller, greyish section below, which is viscid. The flesh is whitish, staining bluish, very soft and has a mild or non-distinct taste.\nThe spores are clay-coloured and ellipsoid or subfusiform in shape. Their dimensions are 10–12 by 4–5.5 μm.\nIt is an edible mushroom of low quality.",
+   "habitat": "Suillus viscidus forms an ectomycorrhizal association with larch (Larix) specifically, and its distribution is thus limited by the range of the host tree. It occurs throughout Europe, and also in Japan. In Europe, it is considered an uncommon to rare fungus and it is to be found in the same habitat as the common larch bolete, Suillus grevillei, and also the rare Suillus tridentinus. Fruiting bodies are found in groups among grass under larch, from summer to autumn."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-viscidus.webp",
+  "author": "Dezidor",
+  "license": "CC BY-SA 2.5",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_viscidus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1543795",
+  "gbifTaxonKey": 5239873,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus viscidus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=235266743"
+  },
+  "englishWikipedia": {
+   "title": "Suillus viscidus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384742922"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

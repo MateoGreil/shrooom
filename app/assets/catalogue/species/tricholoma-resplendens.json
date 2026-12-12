@@ -1,0 +1,94 @@
+{
+ "id": "tricholoma-resplendens",
+ "scientificName": "Tricholoma resplendens",
+ "scientificNameAuthorship": "(Fr.) P.Karst.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Agaricus resplendens Fr.",
+  "Gyrophila resplendens Quél., 1886",
+  "Phlebophora campanulata Lév., 1841",
+  "Tricholoma resplendens (Fr.) P.Karst.",
+  "Tricholoma resplendens (Fr.) Quél.",
+  "Melanoleuca resplendens (Fr.) Murrill"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   9,
+   10,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 36,
+   "byMonth": [
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    12,
+    16,
+    1,
+    3
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Tricholoma resplendens est une espèce de champignons du genre des Tricholomes. On le trouve en Europe et en Amérique du Nord. Il a été décrit sous le nom Agaricus resplendens par Elias Magnus Fries en 1857, avant d’être transféré dans le genre Tricholoma par Petter Adolf Karsten en 1876."
+  },
+  "en": {
+   "intro": "Tricholoma resplendens is a fungus of the genus Tricholoma native to Europe and North America. It was originally described as Agaricus resplendens by Elias Magnus Fries in 1857 and was given its current name by Petter Adolf Karsten in 1876.\nThe white cap is up to 10 centimetres (4 in) wide, sometimes with a yellowish center. The stalk is up to 8 cm long and 2.5 cm thick.\nThe species has no odor and is part of a group of Tricholoma species containing toxins which can cause severe gastrointestinal upset."
+  }
+ },
+ "photo": {
+  "file": "photos/tricholoma-resplendens.webp",
+  "author": "O.K. & Hope Miller (Virginia Tech University, Massey Herbarium)",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Tricholoma_resplendens_(Herbarium_specimen).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q7840809",
+  "gbifTaxonKey": 5451519,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Melanoleuca resplendens (Fr.) Murrill"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Tricholoma resplendens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208170601"
+  },
+  "englishWikipedia": {
+   "title": "Tricholoma resplendens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1331150611"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

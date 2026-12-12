@@ -1,0 +1,114 @@
+{
+ "id": "inosperma-erubescens",
+ "scientificName": "Inosperma erubescens",
+ "scientificNameAuthorship": "(A.Blytt) Matheny & Esteve-Rav.",
+ "family": "Inocybaceae",
+ "name": {
+  "fr": "Inocybe de Patouillard",
+  "en": "Deadly fibrecap, Brick-red tear mushroom, Red-staining Inocybe"
+ },
+ "aliases": [
+  "Inocybe de Printemps",
+  "Inocybe erubescens",
+  "Inocybe erubescens A.Blytt",
+  "Inocybe patouillardii Bres.",
+  "Inocybe trinii var. rubescens Pat."
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1562,
+   "byMonth": [
+    11,
+    0,
+    0,
+    46,
+    136,
+    791,
+    288,
+    76,
+    92,
+    81,
+    29,
+    12
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Inosperma erubescens (aussi décrit sous les noms d'Inocybe patouillardii et d'Inocybe erubescens), appelé Inocybe de Patouillard est une espèce de champignonsbasidiomycètes du genre Inocybe extrêmement toxique contenant de la muscarine.",
+   "description": "Son chapeau, de 3 à 7 cm, est conique et campanulé, mamelonné, à marge irrégulière souvent fendillée, radialement fibrilleux, de couleur allant du blanc au jaune paille voire au brun vermillon. Ses lames sont libres et serrées, de couleur d'abord blanche puis devenant ocre, se tachant de rouge vermillon. Il n'a pas d'anneau. Son pied est cylindrique et strié, généralement profondément enterré, blanc, se tachant également de rouge vermillon."
+  },
+  "en": {
+   "intro": "Inosperma erubescens (formerly Inocybe erubescens, also formerly named I. patouillardii), and also commonly known as the deadly fibrecap, brick-red tear mushroom or red-staining Inocybe, is a poisonous basidiomycetefungus, one of many in the original genus Inocybe and one of the few known to have caused death. It is found growing in small groups on leaf litter in association with beech. All mushroom guidebooks as well as mushroom hunters advise that the entire Inocybaceae should be avoided for consumption. The fruit bodies (i.e., the mushrooms) appear in spring and summer; the bell-shaped caps are generally pale pinkish in colour with red stains, which can also be seen on the stipe and gills.",
+   "description": "The cap is hemispherical before flattening out and can reach 8 cm (3.4 in) in diameter. It is variable in colour, initially white though becoming yellow or brownish with age, and stained with pink-white and red marks or lines. The edge of the cap is often irregular with split edges and rough texture. The adnexed gills are reddish-pink. The stipe, dark red-pink, is thin with no ring. The flesh is initially yellowish, later dark pink. The colour tends to fade in direct sunlight. It may be mistaken for Calocybe gambosa, though the latter does not stain red, Agaricus species or Cortinarius caperatus.",
+   "habitat": "It is commonest in beech woods and chalky soils, but grows in other broad-leaved woodland as well. It mainly grows on leaf litter usually during the spring and summer seasons. It is found in southern Europe and has been recorded from eastern Anatolia in Turkey. In Israel, I. erubescens grows under Palestine oak (Quercus calliprinos) and pines, with mushrooms still appearing in periods of little or no rain as they are mycorrhizal.",
+   "edibility": "Inocybe erubescens contains a possibly fatal dose of the toxin muscarine. One fatality was recorded in Surrey in southern England in 1937. In Israel, it is confused with edible mushrooms of the genus Tricholoma, particularly Tricholoma terreum which grows in similar habitat.\nHigh dose intramuscular injections of atropine or diphenhydramine serve as an antidote to Inocybe poisoning."
+  }
+ },
+ "photo": {
+  "file": "photos/inosperma-erubescens.webp",
+  "author": "Andreas Kunze",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q107805287",
+  "gbifTaxonKey": 10776858,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Inocybe erubescens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=228602993"
+  },
+  "englishWikipedia": {
+   "title": "Inosperma erubescens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1352781715"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

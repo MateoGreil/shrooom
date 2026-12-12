@@ -1,0 +1,174 @@
+{
+ "id": "russula-emetica",
+ "scientificName": "Russula emetica",
+ "scientificNameAuthorship": "(Schaeff.) Pers.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule émétique",
+  "en": "Sickener"
+ },
+ "aliases": [
+  "Russula emetica",
+  "Russule emetique",
+  "Agaricus emeticus Schaeff.",
+  "Agaricus emeticus subsp. emeticus",
+  "Agaricus emeticus var. fallax (Fr.) Fr.",
+  "Agaricus fallax Fr.",
+  "Agaricus integer var. sanguineus Harzer",
+  "Agaricus linnaei subsp. emeticus (Schaeff.) Fr., 1815",
+  "Agaricus linnaei var. emeticus (Schaeff.) Fr.",
+  "Agaricus pectinatus var. fulvus DC.",
+  "Agaricus ruber (Lam.) Fr.",
+  "Agaricus silvaticus Lamarck",
+  "Amanita rubra Lam.",
+  "Russula alnijorullensis (Singer) Singer",
+  "Russula alpestris (Boud.) Singer",
+  "Russula alpina (A.Blytt & Rostr.) F.H.Møller & Jul.Schäff.",
+  "Russula atropurpurina (Singer) Crawshay",
+  "Russula clusii (Fr.) Gillet",
+  "Russula clusii (Fr.) Sacc.",
+  "Russula clusii Fr.",
+  "Russula emetica (Schaeff.) Gray",
+  "Russula emetica f. cordae Singer",
+  "Russula emetica f. lilacea Singer",
+  "Russula emetica f. truncigena (Britzelm.) Singer",
+  "Russula emetica subsp. alnijorullensis Singer",
+  "Russula emetica subsp. alpestris (Boud.) Singer",
+  "Russula emetica subsp. alpina A.Blytt",
+  "Russula emetica subsp. atropurpurina Singer",
+  "Russula emetica subsp. emetica",
+  "Russula emetica subsp. euemetica Singer",
+  "Russula emetica subsp. gregaria (Kauffm.) Sing.",
+  "Russula emetica subsp. gregaria Kauffman, 1918",
+  "Russula emetica subsp. lacustris Singer",
+  "Russula emetica subsp. silvestris Singer",
+  "Russula emetica var. alpestris Singer",
+  "Russula emetica var. alpina A.Blytt & Rostr.",
+  "Russula emetica var. atropurpurea Singer",
+  "Russula emetica var. clusii (Fr.) Cooke & Quél.",
+  "Russula emetica var. fumosa Gillot & Lucand",
+  "Russula emetica var. gregaria Kauffman",
+  "Russula emetica var. multifurcata R.Schulz",
+  "Russula emetica var. pineticola Melzer, 1944",
+  "Russula emetica var. pseudolongipes Moënne-Locc. & Reumaux",
+  "Russula emetica var. typica Kuhn. & Romagn.",
+  "Russula emetica var. violacea R.Schulz",
+  "Russula fallax (Fr.) Britz.",
+  "Russula fragilis var. alpestris Boud.",
+  "Russula gregaria (Kauffman) Moënne-Locc. & Reumaux",
+  "Russula nana var. alpina (A.Blytt & Rostr.) Bon",
+  "Russula nobilis var. fumosa (Gillot & Lucand) Reumaux",
+  "Russula pectinata var. truncigena (Britzelm.) Singer",
+  "Russula rubra (Lam.) Fr.",
+  "Russula rubra f. poliopus Romagn.",
+  "Russula rubra var. hymenocystidiata Atri & Kour",
+  "Russula sanguinea var. clusii (Fr.) Quél.",
+  "Russula silvestris var. lacustris (Singer) Moënne-Locc. & Reumaux",
+  "Russula truncigena Britzelm."
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 16699,
+   "byMonth": [
+    60,
+    7,
+    4,
+    37,
+    5,
+    105,
+    1141,
+    4360,
+    6238,
+    3795,
+    833,
+    114
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Russula emetica, la Russule émétique, est une espèce de champignonsbasidiomycètes de la famille des Russulacées.",
+   "description": "• Chapeau 3 à 10 cm, convexe puis aplati et légèrement déprimé, rouge cerise vif.\n• Lamesadnées, larges, serrées, blanchâtres à crème\n• Sporée blanche\n• Pied 5 à 9 cm, blanc, parfois renflé à la base.\n• Chair blanche, rosée sous la cuticule, cassante comme celle de toutes les russules ; odeur fruitée faible ; saveur extrêmement piquante.",
+   "habitat": "La russule émétique est un champignon mycorhizien. Il pousse sur les sols sablonneux, parmi les mousses et les sphaignes sous conifères, en particulier les pins. La période de fructification est entre juillet et octobre. C’est un champignon non comestible et rarement repérable.",
+   "edibility": "La Russule émétique est un champignon toxique qui peut créer des troubles gastro-intestinaux. Le symptôme le plus connu est le vomissement. En général, il apparaît très rapidement après ingestion.",
+   "lookalikes": "Le genre russula comporte de multiples spécimens, dont la russule charbonnière qui est un genre de russule comestible. La russule jolie et la russule du hêtre peuvent également être confondues. Certains sont même identifiés par des moyens d’identification microscopiques, afin d'assurer l’identification avec certitude. Il est conseillé d'éviter cette famille de champignons si on n'est pas spécialiste. Pour les distinguer, il suffit de goûter un petit morceau du champignon sans l'avaler."
+  },
+  "en": {
+   "intro": "Russula emetica, commonly known as the sickener, emetic russula, or vomiting russula, is a basidiomycete mushroom, and the type species of the genus Russula. It was first described in 1774.\nIt has a red, convex to flat cap up to 8.5 cm (3.3 in) in diameter, with a cuticle that can be peeled off almost to the centre. The gills are white to pale cream, and closely spaced. A smooth white stem measures up to 10.5 cm (4.1 in) long and 2.4 cm (0.9 in) thick. There are many similar russulas with a red cap and white stem and gills, some of which can be reliably distinguished only by microscopy. The mushroom has a wide distribution in the Northern Hemisphere, where it grows on the ground in damp woodlands in a mycorrhizal association with conifers, especially pine.\nThe mushroom's common names refer to the gastrointestinal distress which it causes when consumed raw. The flesh is extremely peppery, but this offensive taste, along with its toxicity, can be removed by parboiling or pickling. Although it used to be widely eaten in Russia and eastern European countries, it is generally not recommended for consumption.",
+   "description": "The sticky cap of R. emetica is 2.5–10 cm (1–4 in) wide, with a shape ranging from convex (in young specimens) to flattened, sometimes with a central depression, and sometimes with a shallow umbo. It is a bright scarlet or cherry red, and in maturity, the margins have fine radial grooves extending 2–7 mm (0.08–0.3 in) towards the center of the cap. The cuticle can be readily peeled from the cap almost to the centre. The brittle flesh is white (or tinged with red directly under the cap cuticle), measures 4–9 mm (0.2–0.4 in) thick, and has a very sharp and peppery taste. The gills are closely spaced, white to creamy-white, and adnate to adnexed or completely free. They are intervenose (containing cross-veins in the spaces between the gills) and occasionally forked near the cap margin.\nThe white stem measures 4.5–10.5 cm (1.8–4.1 in) long by 0.7–2.4 cm (0.3–0.9 in) thick, and is roughly the same width throughout its length, although it can be a bit thicker near the base. Its surface is dry and smooth, sometimes marked by faint longitudinal grooves. It is either stuffed (filled with a cottony pith) or partially hollow, and lacks a ring or partial veil. The fruit bodies have a slightly fruity or spicy smell.\nRussula emetica produces a white to yellowish-white spore print. The spores are roughly elliptical to egg-shaped, with a strongly warted and partially reticulate (web-like) surface. They have dimensions of 8.8–11.0 by 6.6–8 μm, and are amyloid, meaning that they will stain blue, bluish-grey, to blackish in Melzer's reagent. Basidia (spore-bearing cells) are club-shaped, four-spored, hyaline (translucent), and measure 32.9–50 by 9.0–11.6 μm. Cystidia located on the gill face (pleurocystidia) are somewhat cylindrical to club-shaped or somewhat spindle-shaped, and measure 35–88 by 7.3–12.4 μm. They are yellowish, and contain granular contents. Cheilocystidia (found on the edges of the gills), which are similar in shape to the pleurocystidia, are thin-walled, hyaline, and measure 14–24 by 4.4–7.3 μm. Clamp connections are absent from the hyphae.\nThe red pigments of this and other russulas are water-soluble to some degree, and fruit bodies will often bleach or fade with rain or sunlight; the cap colour of older specimens may fade to pink or orange, or develop white blotches. The main pigment responsible for the red colour of the fruit bodies is called russularhodin, but little is known of its chemical composition.",
+   "habitat": "Like all species of Russula, R. emetica is mycorrhizal, and forms mutually beneficial partnerships with roots of trees and certain herbaceous plants. Preferred host plants are conifers, especially pines. Fruit bodies grow singly, scattered, or in groups in sphagnum moss near bogs, and in coniferous and mixed forests. The fungus occasionally fruits on humus or on very rotten wood. The mushroom is known from North Africa, Asia and Europe and can be locally very common. There is some doubt over the extent of its range in North America, as some sightings refer to the related R. silvicola; initially the name \"Russula emetica\" was often applied to any red-capped white Russula. Sightings in Australia are now referred to the similarly coloured R. persanguinea.\nA multi-year field study of the growth of R. emetica production in a scots pine plantation in Scotland found that total productivity was 0.24–0.49 million mushrooms per hectare per year (roughly 0.1–0.2 million mushrooms/acre/year), corresponding to a fresh weight of 265–460 kg per hectare per year (49–85 lb/acre/year). Productivity was highest from August to October. The longevity of the mushrooms was estimated to be 4–7 days. In a study of the fungal diversity of ectomycorrhizal species in a Sitka spruce forest, R. emetica was one of the top five dominant fungi. Comparing the frequency of fruit body production between 10-, 20-, 30-, or 40-year-old forest stands, R. emetica was most prolific in the latter. It fruits from late summer until early winter.",
+   "edibility": "As its name implies, the sickener is inedible, though not as dangerous as sometimes described in older mushroom guides. The symptoms are mainly gastrointestinal in nature: nausea, diarrhoea, vomiting, and colicky abdominal cramps. These symptoms typically begin half an hour to three hours after ingestion of the mushroom, and usually subside spontaneously, or shortly after the ingested material has been expelled from the intestinal tract. The active agents have not been identified but are thought to be sesquiterpenes, which have been isolated from the related genus Lactarius and from Russula sardonia. Sesquiterpenoids that have been identified from R. emetica include the previously known compounds lactarorufin A, furandiol, methoxyfuranalcohol, and an unnamed compound unique to this species.",
+   "lookalikes": "Russula emetica is one of over 100 red-capped Russula species known worldwide. The related beechwood sickener (R. nobilis) is found under beech in Europe. Many, such as the bloody brittlegill (R. sanguinaria), are inedible; this species can be distinguished from R. emetica by the reddish flush in its stem. Among the edible lookalikes, there is R. paludosa, commonly found in Europe and North America. R. aurea has a yellow stem, gills and flesh under its red cap. The edible R. rugulosa—common in mixed woods in the eastern and northern United States—has a wrinkled and pimpled cap cuticle, cream spores, and mild taste. Another inedible species, R. fragilis, has notched gills, and its stem stains blue with naphthol. The uncommon European subspecies R. emetica longipes is distinguished by its longer stem and ochre gills. The paler European mushroom R. betularum, found in coniferous forests and moorland, is sometimes considered a subspecies of R. emetica.R. nana is restricted in distribution to arctic and subarctichighland meadows where dwarf willow (Salix herbacea) or alpine bearberry (Arctostaphylos alpina) are abundant."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-emetica.webp",
+  "author": "Bob (Bobzimmer) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Russula_emetica_117475.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q614625",
+  "gbifTaxonKey": 2551213,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russule émétique",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=206646941"
+  },
+  "englishWikipedia": {
+   "title": "Russula emetica",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1380496585"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

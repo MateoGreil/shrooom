@@ -1,0 +1,117 @@
+{
+ "id": "omphalotus-japonicus",
+ "scientificName": "Omphalotus japonicus",
+ "scientificNameAuthorship": "(Kawam.) Kirchm. & O.K.Mill.",
+ "family": "Omphalotaceae",
+ "name": {
+  "fr": "Tsukiyo-také",
+  "en": null
+ },
+ "aliases": [
+  "Lampteromyces japonicus",
+  "Acanthocystis harmandii (Har. & Pat.) Singer",
+  "Agaricus guepiniiformis Berk.",
+  "Armillaria japonica (Kawam.) S.Imai",
+  "Hohenbuehelia harmandii (Har. & Pat.) Singer",
+  "Lampteromyces japonicus (Kawam.) Singer",
+  "Lampteromyces luminescens M.Zang",
+  "Omphalotus japonicus (Kawam.) Kirchm. & O.K.Mill.",
+  "Pleurotus guepiniiformis (Berk.) Sacc.",
+  "Pleurotus harmandii Har. & Pat.",
+  "Pleurotus japonicus Kawam.",
+  "Omphalotus guepiniiformis (Berk.) Neda"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon toxique",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "World",
+  "observations": {
+   "total": 77,
+   "byMonth": [
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    7,
+    37,
+    21,
+    3
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Ce beau champignon aux allures de grand pleurote charnu est l'équivalent dans les hêtraies du Japon et d'Extrême-Orient de notre Pleurote de l'olivier d'Europe. Comme elle, toxique et bioluminescente, cette espèce a d'abord été considérée comme un Pleurote puis un Armillaire, avant de devenir le type du genre Lampteromyces, spécialement créé par le mycologue allemand Rolf Singer pour cette espèce, alors endémique du Japon, en 1947\nIl s'agit du Tsukiyo-také (ツキヨタケ, 月夜茸 = « champignon clair de lune »), publié en 1915 par le mycologue japonais Seiichi Kawamura sous le basionyme de Pleurotus japonicus. L'épithètejaponicus a été finalement jugé conservable. Une espèce voisine originaire du Tibet, Lampteromyces luminescens, a été placée dans le genre Lampteromyces par le mycologue chinois Mu Zang en 1979, jusqu'en 2004 où la biologie moléculaire les a finalement refondus dans un genre Omphalotus revisité issu d'une famille propre (Omphalotaceae) distincte des Marasmiacées.\nUne colonie de Tsukiyo-také (ツキヨタケ, 月夜茸 = « champignon clair de lune ») sur un tronc d'arbre la nuit est une vision féerique. Après adaptation de quelques minutes à l'obscurité, il est possible de lire les titres d'un journal avec la luminescence fournie par un seul exemplaire disposé à 20 cm de distance.",
+   "description": "Sporophore de grande taille, de 10 à 25 (30) cm de diamètre, semi-circulaire ou réniforme, d'abord brun jaunâtre puis brun datte brillant, devenant brun violet foncé avec l'âge, avec des écailles plus sombres, cuticule non séparable, visqueuse par temps humide, se maculant de bleu-vert vif au frottement.\nLes lames sont relativement larges, décurrentes, blanches à jaune pâle ou crème. Une fois les yeux accoutumés à l'obscurité, les lames émettent une faible lumière d'un vert fluorescent.\nLe pied est plus pâle que le chapeau, le plus souvent latéral, rarement presque central, épais, court, jaune-brun pâle, muni d'une crête annulaire basse à la frontière des lames, avec souvent des taches violet noirâtre à la base. Sporée jaune.\nChair presque blanche, épaisse près du stipe, mince à la périphérie, tachée de brun ou de violet foncé, de saveur douce mais insipide.\nSpores globuleuses, 9-14 × 8-14 µm, lisses, incolores, à parois minces, non amyloïdes. Boucles présentes. Hyphes à parois épaisses. Pas de cystides.\nRépartition géographique: Assez commun dans tout le Japon, signalé en Corée, en Chine et dans l’Extrême-Orient russe.\nHabitat: lignicole végétant en troupes sur troncs et branches ou arbres morts, de septembre à novembre, sur Fagus crenata dans les hêtraies de montagne. Plus rare sur d'autres feuillus comme Carpinus laxiflora, Acer mono, et conifères comme Abies sachalinensis etc., également récolté sur marronniers et châtaigniers (Castanea crenata).\nComestibilité: Espèce très toxique. Risque de confusion avec les pleurotes et ressemblants (Panus, Lentinula, etc.) Usage médicinal (voir ci-dessous).",
+   "edibility": "Confondu, jeune, avec le shiitaké, ou adulte, avec le mukitaké (Panellus serotinus) et le pleurote en huître, et parfois même mis en vente par méprise sur certains marchés (comme à Nagano en octobre 2005), il cause chaque année au Japon plusieurs intoxications gastro-intestinales subaiguës, rarement mortelles chez l'enfant et les personnes âgées.\nLes symptômes débutent 30 minutes à 3 heures après ingestion par une attaque digestive brutale de type cholériforme, avec vomissements intenses et diarrhées sanglantes, accompagnés de convulsions, sueurs froides et douleurs abdominales. Le patient est généralement rétabli en une dizaine de jours au plus tard. Dans les cas les plus graves, la déshydratation, l'hypothermie et l'hypotension peuvent occasionner des hallucinations colorées, entre autres troubles sensoriels, puis des troubles circulatoires qui se conjuguent pour provoquer un coma, ainsi qu'une atteinte hépatique et rénale. Le traitement classique au Japon est à base de perfusions intraveineuses.\nÉtude de cas: 6 personnes intoxiquées à Nagano en 2015. Les champignons ont été cueillis dans le voisinage et sautés au beurre ; tous les 6 souffrent de nausée 60 à 90 minutes après le repas. Les ambulanciers du service d'urgence pensent reconnaître Lampteromyces japonicus dans la description faite par les patients. Hospitalisés, ils reçoivent le traitement symptomatique classique et peuvent quitter l'hôpital le lendemain. Toutefois, l'un des intoxiqués a dû être ré-hospitalisé pour cause de douleurs abdominales et anorexie, puis un autre encore se plaignant de vomissements incoercibles et de selles sanglantes deux jours après sa sortie. Une tomographie révéla un épaississement marqué du duodénum et du jéjunum. Ainsi, aux symptômes typiques (vomissements, diarrhée et douleurs abdominales 30 minutes à 3 heures après ingestion) peut s'ajouter un œdème intestinal quelques jours plus tard dans les cas plus graves.\nUn premier principe toxique avait été isolé par K. Nakai en 1958, la lunamycine (ou lampterol), plus ou moins identifié aux sesquiterpènes décelés dans l'espèce américaine Clitocybe illudens, notamment ceux nommés illudine S et M, dont la dose létale 50 chez la souris est de 50 mg/kg). Les dernières recherches ont isolé de nouvelles substances: neoilludine A et B (cytotoxine), dihydroilludine S, deoxyilludine M, lampteroflavine (substance luminescente), lectine (molécule anti-bactérienne), atromentine, acide téléphorique, gyrocyanine (pigment).\nSubstances incriminées :\n• illudine S , illudine M (= empoisonnement gastro-intestinal) déhydroilludine M, néoilludine A, B (= cytotoxique) etc.\nNom IUPAC de l' illudine S : [(1R, 2S, 5R) -1,5-dihydroxy-2- (hydroxyméthyl) -2,5,7-triméthylspiro [1H- indène-6,1'-cyclopropane] -4-one]\nPoids moléculaire : 264,32 (g / mol) -- Formule moléculaire : C 15 H 20 O 4\nNom IUPAC d' illudin M : [(1S, 5R) -1,5-dihydroxy-2,2,5,7-tétraméthylspiro [1H-indène-6, 1'-cyclopropane] -4-one]\nPoids moléculaire: 248,32 (g / mol) -- Formule moléculaire: C 15 H 20 O 3"
+  },
+  "en": {
+   "intro": "Omphalotus japonicus, commonly known as the tsukiyotake(月夜茸), is an orange to brown-colored gilled mushroom native to Japan and Eastern Asia. It is a member of the cosmopolitan genus Omphalotus, the members of which have bioluminescent fruit bodies which glow in darkness. A 2004 molecular study shows it to be most closely related to a clade composed of Omphalotus nidiformis of Australia, Omphalotus olivascens of Western North America and Omphalotus olearius of Europe.\nOmphalotus japonicus is poisonous. Its consumption results in acute nausea and vomiting for several hours. It is often confused with edible fungi and mistakenly consumed in Japan.",
+   "description": "The fleshy fruit bodies have an eccentric stem rendering the cap kidney- or half-moon-shaped and only round when young. The cap is light brown when young and darkens with age, with yellow or pinkish tinges. The flesh is white and up to 2 cm (0.8 in) thick in the cap. The thick white gills are decurrent and can yellow with age. The stem is thick and fleshy and can be up to 2 cm (0.8 in) thick and 5 cm (2 in) long. The gills glow with a whitish light. Kawamura reported that the fungi can be seen from 30 m (100 ft) away at night, and that 100 square centimetres of glowing mushrooms allowed him to read Roman characters of 8 mm size by their light.\nThis fungus is mistaken for the commonly eaten oyster mushroom (Pleurotus ostreatus), Shiitake (Lentinula edodes), and Mukitake (Sarcomyxa serotina), but is poisonous. O. japonicus was responsible for 31.6% of mushroom poisoning cases in Japan between 1996 and 2005—more than any other mushroom. Symptoms of O. japonicus poisoning are nausea, vomiting and diarrhea. The most common treatment is fluid therapy.",
+   "habitat": "The fungus grows on dead beech trees, and is found in mountainous regions of Japan, the fruit bodies appearing in September and October. One of the most common mushrooms growing on decaying beech wood in that country, it is classified as \"Vulnerable\" because beech forests are being depleted. It is also found in Korea, China, and far eastern Russia."
+  }
+ },
+ "photo": {
+  "file": "photos/omphalotus-japonicus.webp",
+  "author": "あおもりくま（aomorikuma）",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Omphalotus_guepiniformis_Berk_Neda_02.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q7090731",
+  "gbifTaxonKey": 3321448,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Omphalotus guepiniiformis (Berk.) Neda"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Omphalotus japonicus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239537892"
+  },
+  "englishWikipedia": {
+   "title": "Omphalotus japonicus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1374462702"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

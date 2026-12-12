@@ -1,0 +1,115 @@
+{
+ "id": "suillus-placidus",
+ "scientificName": "Suillus placidus",
+ "scientificNameAuthorship": "(Bonord.) Singer",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Bolet ivoire",
+  "en": "Slippery White Bolete"
+ },
+ "aliases": [
+  "Bolet placide",
+  "Boletus albus Lambotte, 1880",
+  "Boletus fusipes Fr.",
+  "Boletus fusipes Heufl.",
+  "Boletus fusipes Quél.",
+  "Boletus lambottei Sacc. & Cub., 1888",
+  "Boletus oudemansii Hartsen, 1865",
+  "Boletus placidus Bonord.",
+  "Gyrodon fusipes (Fr.) Sacc.",
+  "Gyrodon placidus (Bonord.) Fr.",
+  "Ixocomus albus (Lambotte) E.-J.Gilbert",
+  "Ixocomus fusipes Quél.",
+  "Ixocomus placidus (Bonord.) E.-J.Gilbert",
+  "Suillus placidus f. fusipes (Fr.) Klofac",
+  "Suillus plorans subsp. placidus (Bonord.) Pilát, 1961",
+  "Uloporus placidus (Bonord.) Quél.",
+  "Viscipellis fusipes (Fr.) Quél."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 540,
+   "byMonth": [
+    6,
+    2,
+    1,
+    2,
+    4,
+    32,
+    67,
+    182,
+    148,
+    77,
+    17,
+    2
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillus placidus, le Bolet ivoire, est une espèce rare de champignon (Fungi) basidiomycète du genre Suillus. C'est une espèce quasi menacée. Il est caractérisé par ses teintes blanches, son pied plutôt long pour un Suillus et son habitat sous pins à 5 aiguilles.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de S. placidus sont les suivantes :\nSon chapeau mesure 4 à 14 cm, il est très visqueux, blanc d'ivoire à crème.\nL'hyménophore présente des tubes blancs à crème. Les pores sont fins à moyens, concolores aux tubes puis moutarde.\nSon stipe mesure 6 à 15 cm x 1 à 2,5 cm, blanc à blanc crème puis rapidement avec des granulations brun-rouge sur toute la surface.\nLa chair est blanche. Sa saveur est douce et son odeur est mêlée de Cèpe et de caoutchouc.\nSes spores mesurent 7,5 à 10 μm x 3 à 4 μm, elles sont elliptiques-fusoïdes.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant uniquement sous les pins à 5 aiguilles et surtout sous les pins Weymouth (Pinus strobus).",
+   "edibility": "Comme tous les bolets du genre Suillus, le Bolet ivoire est un comestible médiocre, plus au moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la cuticule et de consommer une quantité modeste la première fois pour évaluer sa propre tolérance aux effets laxatifs. Sa rareté devrait inciter à ne pas le consommer, il ne fait état d'aucune consommation traditionnelle ou occasionnelle notable, de sorte qu'il peut être considéré comme sans intérêt alimentaire .",
+   "lookalikes": "• La forme blanche du Bolet jaune (Suillus luteus) peut prêter à confusion, mais elle porte un anneau sur le pied.\n• Le Bolet de Bellini (Suillus bellinii) est aussi tout blanc au départ, mais il pousse sous les pins à deux aiguilles et est généralement moins élancé. Comestible jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs."
+  },
+  "en": {
+   "intro": "Suillus placidus is a species of fungus in the genus Suillus. It is an edible pored mushroom found in European and North American coniferous forests, growing in association with several species of pine of the subgenus Strobus.",
+   "description": "The cap of Suillus placidus is hemispherical when young, later becoming convex. It is ivory white in colour and very slimy, growing to 10 cm in diameter. The stem is slender, ringless and ivory white with grey granular dots or blotches near the top. The soft flesh is yellowish white with a mild taste. The spores are ochre.",
+   "habitat": "Suillus placidus is found in Asia, Europe and North America occurring exclusively alongside species of five-needled pine of the subgenus Strobus. The ectomycorrhizal association is beneficial for both fungus and tree, and is a form of symbiosis.\nIn Asia, it is known to occur in the Russian Far East with Siberian pine (Pinus sibirica), Siberian dwarf pine (P. pumila) and Korean pine (P. koraiensis). It has also been reported in China.\nIt is rarely seen in Europe, where it is known to form ectomycorrhizal associations with Swiss pine (Pinus cembra) and introduced eastern white pine (P. strobus). In north-eastern North America, its range coincides with that of the native eastern white pine (P. strobus).\nThe fungus fruits in summer and autumn with fruiting bodies occurring singly or in small groups.",
+   "edibility": "Suillus placidus is reportedly edible, but of mediocre quality."
+  }
+ },
+ "photo": {
+  "file": "photos/suillus-placidus.webp",
+  "author": "Karelj",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_placidus_1.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1328472",
+  "gbifTaxonKey": 5239925,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus placidus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=237117009"
+  },
+  "englishWikipedia": {
+   "title": "Suillus placidus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1337016181"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

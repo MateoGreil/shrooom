@@ -1,0 +1,87 @@
+{
+ "id": "amanita-ponderosa",
+ "scientificName": "Amanita ponderosa",
+ "scientificNameAuthorship": "Malençon & R.Heim",
+ "family": "Amanitaceae",
+ "name": {
+  "fr": "Amanite compacte",
+  "en": "Heavy Amidella"
+ },
+ "aliases": [
+  "Amanita curtipes var. ponderosa (Malençon & R.Heim) M.L.Castro"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   3,
+   4
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 71,
+   "byMonth": [
+    1,
+    1,
+    31,
+    36,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Amanita ponderosa est une espèce de champignons de la famille des Amanitaceae, présente uniquement dans le sud-ouest de la Péninsule ibérique et dans certaines régions d'Italie et d'Afrique du Nord. Amanita ponderosa, dont le nom vulgaire en espagnol est gurumelo, est un champignon comestible très apprécié en Espagne."
+  },
+  "en": {
+   "intro": "Amanita ponderosa, also known as heavy amidella or gurumelo in Spanish, is a mushroom-forming fungus in the family Amanitaceae."
+  }
+ },
+ "photo": {
+  "file": "photos/amanita-ponderosa.webp",
+  "author": "Cardoazul",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_ponderosa1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q8197035",
+  "gbifTaxonKey": 7241988,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Amanita ponderosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=211418193"
+  },
+  "englishWikipedia": {
+   "title": "Amanita ponderosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1195427238"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

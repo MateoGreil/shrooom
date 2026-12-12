@@ -1,0 +1,104 @@
+{
+ "id": "boletus-nobilis",
+ "scientificName": "Boletus nobilis",
+ "scientificNameAuthorship": "Peck",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": "noble bolete"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 346,
+   "byMonth": [
+    0,
+    1,
+    0,
+    0,
+    12,
+    27,
+    98,
+    99,
+    49,
+    54,
+    6,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Boletus nobilis, le bolet noble, est une espèce de champignons basidiomycètes, comestible, du genre Boletus de l'Est de l'Amérique du Nord de les Appalaches à l'Ohio. Morphologiquement proche de Boletus edulis, il s'en distingue par un pied allongé, une cuticule beige et des pores blancs même vieux.",
+   "description": "Hymenophore : comme avec d'autres bolets, la taille du sporophore est variable, mais il n'atteint pas l'importance de Boletus edulis.\nHymenium : pores blanches, même vieux.\nCuticule : une cuticule beige ou isabelle. plus claire au centre du chapeau\nStipe : le stipe est allongé, parfois bulbeux, et sa couleur générale de couleur blanche. Il est finement réticulé sous l'hymenium, la réticulation étant peu profonde.",
+   "habitat": "Boletus nobilis se trouve sous les chênes sur la côte Est de l'Amérique du Nord: Appalaches, Pennsylvanie, Ohio",
+   "edibility": "Boletus nobilis est comestible et excellent. Il peut être conservé et cuit ou surgelé.",
+   "lookalikes": "Boletus variipes et Boletus gertrudiae."
+  },
+  "en": {
+   "intro": "Boletus nobilis, the noble bolete, is a species of ediblebasidiomycete mushroom of the genus Boletus found in eastern United States. Morphologically close to Boletus edulis, it is distinguished by an elongated stem, a beige skin and white pores, even when old.",
+   "description": "Basidiocarp: as with other boletes, the size of the fruitbody is variable, but it does not reach the prominence of Boletus edulis. Flesh is \"thin even in very large specimens\"\nHymenium: pores white, even when old, without the \"greenish tint\" of B. edulis. Pores not depressed around the stipe.\nPileus:7-20cm wide, convex becoming plane with age, dry, with a yellowish to reddish brown skin, lighter in the center of the cap, becoming lighter with age to pale ochraceous.\nStipe: the stipe is elongated, sometimes bulbous, and its general color white, sometimes \"with a lilaceous tinge\". It is finely reticulated below the hymenium, the reticulation being shallow.\nSpore print: dull ochre brown to dull rusty brown.",
+   "habitat": "Boletus nobilis is found under oak and beech trees on the East Coast of the United States: Appalachia, Pennsylvania, Ohio from summer to fall.",
+   "edibility": "Boletus nobilis is edible, but not as desirable as the lookalike boletes. It can be preserved and cooked or frozen."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-nobilis.webp",
+  "author": "Bill (boletebill)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_nobilis_01.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2909353",
+  "gbifTaxonKey": 6015430,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus nobilis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240083172"
+  },
+  "englishWikipedia": {
+   "title": "Boletus nobilis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1302979696"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

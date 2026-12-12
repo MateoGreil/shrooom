@@ -1,0 +1,140 @@
+{
+ "id": "clitocybe-nebularis",
+ "scientificName": "Clitocybe nebularis",
+ "scientificNameAuthorship": "(Batsch) P.Kumm.",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Clitocybe nébuleux",
+  "en": "Clouded Agaric"
+ },
+ "aliases": [
+  "Clitocybe nebuleux",
+  "Mousseron d'automne",
+  "Lepista nebularis",
+  "Clitocybe nebularis",
+  "Gris de sapin",
+  "Agaricus nebularis Batsch",
+  "Agaricus nebularis subsp. brevipes Broome",
+  "Agaricus nebularis var. brevipes Broome",
+  "Agaricus pileolarius subsp. pileolarius",
+  "Clitocybe alba (Bataille) Singer",
+  "Clitocybe infundibuliformis var. alba Anon.",
+  "Clitocybe nebularis (Batsch) Quél.",
+  "Clitocybe nebularis f. alba S.Imai",
+  "Clitocybe nebularis subsp. alba Bataille, 1911",
+  "Clitocybe nebularis var. alba Bataille",
+  "Clitocybe nebularis var. alba J.E.Lange",
+  "Clitocybe nebularis var. stenophylla (P.Karst.) P.Karst.",
+  "Clitocybe stenophylla P.Karst.",
+  "Gymnopus nebularis (Batsch) Gray",
+  "Lepista nebularis (Batsch) Harmaja",
+  "Lepista nebularis f. alba (J.E.Lange)",
+  "Lepista nebularis var. stenophylla (P.Karst.) Bon",
+  "Omphalia nebularis (Batsch) Quél.",
+  "SH1647753.08FU",
+  "SH218329.07FU",
+  "SH3726949.08FU"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q19888537"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "not recommended"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 63158,
+   "byMonth": [
+    752,
+    54,
+    18,
+    118,
+    33,
+    72,
+    79,
+    435,
+    4848,
+    29815,
+    21827,
+    5107
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Clitocybe nebularis, le Clitocybe nébuleux, est une espèce de champignons de la division des basidiomycètes, du genre Clitocybe, et de la famille des Tricholomataceae.\nCette espèce forestière saprophyte de taille moyenne à grande est commune sur l'ensemble de l'hémisphère Nord. Tardive et ne craignant pas les premières gelées, elle apparaît dans les hêtraies et pessières à la fin de l'automne, essentiellement auprès des jeunes arbres.\nEspèce-type du genre Clitocybe, elle est pourtant très proche du genre Lepista. Son chapeau à marge enroulée, « gris comme un ciel légèrement nuageux », ses lamelles couleur crème, denses et faiblement décurrentes, son pied grisâtre en massue ainsi que son odeur caractéristique permettent de la distinguer assez facilement.\nCe champignon est régulièrement consommé, notamment dans le massif du Jura français et suisse, où il est nommé Gris de sapin. Sa comestibilité est controversée. Il est aujourd’hui considéré comme non-comestible ou comme comestible jeune, bien cuit et en petites quantités. Sa consommation est régulièrement déconseillée. La nébularine, un de ses métabolites secondaires, montre un fort intérêt thérapeutique.",
+   "description": "Le Clitocybe nébuleux est un champignon de taille moyenne à grande de 5 à 20 cm de diamètre au chapeau convexe et légèrement déprimé au centre et souvent mamelonné. Sa marge est enroulée. Sa cuticule, non hygrophane, lisse et non pruineuse, varie de gris à blanc, pour les jeunes sujets, au blanchâtre à « gris clair comme un ciel peu couvert ». Elle peut également prendre des teintes gris-brun et est souvent plus foncée dans son centre.\nL'hyménium présente des lamelles de couleur crème pâle, minces, très serrées et faiblement décurrentes ; c'est-à-dire qu'elles descendent légèrement le long du pied. Elles se détachent facilement lorsqu'on les gratte et laissent apparaître la chair lisse de l'hyménophore. Leur sporée est jaune. La chair est épaisse, de couleur beige clair. Le pied mesure de 5 à 10 cm de haut pour un diamètre de 2 à 4 cm. De couleur blanc à grisâtre, il s'élargit vers la base.\nCe champignon dégage une forte odeur très caractéristique et peu agréable. Elle est parfois comparée à celle des Pleurotes ou d'un poulailler, voire, selon un mycologue néerlandais, à celle d'un fromage français. Son goût est, au contraire, assez doux. L'étude des composés volatils du Clitocybe nébuleux montre que son odeur est formée de 28 composants différents offrant des parfums moisis-terreux, fécaux, fongiques, de fromage ainsi que de rose et d’amande amère.\nClitocybe nebularis présente des spores lisses mesurant de 6,5 à 8 μm de long pour de 3,5 à 4 μm de large. Elles sont réactives au bleu de méthyle et au rouge congo. Ces spores sont portées par quatre par des basides mesurant de 22 à 30 μm de long pour de 6 à 8 μm de large. Les cystides des bords des lamelles (cheilocystides) sont absentes. L'hyménophore est composé d'hyphes sans pigments formant une trame plus ou moins régulière.",
+   "habitat": "Clitocybe nebularis est, comme l'ensemble des Clytocybes et des Lépistes, un saprobionte se développant sous les feuillus comme sous les conifères. Cependant, il porte une préférence pour les hêtraies riches en humus telles les hêtraies à Luzules blanchâtres, les hêtraies à Aspérules odorantes, les hêtraies-sapinières mais aussi les chênaies-charmaies ainsi que les pessières. Les forêts présentant des arbres jeunes ou d'âge moyen sont préférées, quoique plus rarement, cette espèce est également présente en lisière forestière.\nL'espèce est particulièrement tolérante face à la valeur du pH du sol. Cependant, elle se restreint aux sols frais à modérément humides et riches en nutriments, spécialement en azote. À ce propos, ce champignon apprécie particulièrement les creux où l'épaisseur de la litière permet un fort développement du mycélium. Les sols argileux sont ainsi facilement colonisés, à l'inverse des zones sablonneuses et graveleuses ainsi que des zones marécageuses qui sont négligées.\nIl s'agit d'une espèce très commune sur l'ensemble de l'hémisphère Nord.",
+   "edibility": "Le Clitocybe nébuleux est un champignon consommé en tant que nourriture dans de nombreuses régions du monde ; particulièrement en Chine, en Russie, au Mexique, au Chili, en Espagne et en Ukraine. En Espagne, ce champignon populaire est récolté essentiellement à des fins de consommation personnelle en Castille-et-León, dans le Pays Basque et la Navarre. Dans le monde francophone, ce champignon est apprécié en Franche-Comté et en Suisse, notamment dans les croûtes aux champignons et sous forme de soupe.\nCertains mycologues affirment que retirer la cuticule suffit à limiter la toxicité de ce champignon. D'autres proposent de passer la récolte au vinaigre et de la conserver dans l'huile. D'autres encore pensent que les toxines peuvent être retirées par plusieurs blanchissements successifs. Enfin, un bon séchage et une réduction en poudre sont également évoqués.\nPar rapport à d'autres champignons régulièrement consommés tels que le Cèpe de Bordeaux, le Marasme des Oréades, l'Armillaire couleur de miel et la Girolle, le Clitocybe nébuleux est particulièrement riche en protéines et en phosphore, les taux de potassium et de calcium étant, quant à eux, similaires.\nDe nombreux cas d'intoxications avec le Clitocybe nébuleux sont retranscrits dans la littérature médicale. Les symptômes qui apparaissent en moins d'une heure et jusqu'à quatre heures après la consommation sont des malaises, des désordres intestinaux et des troubles psychiques. Souvent, ces intoxications ne touchent qu'une partie des convives ou encore des mangeurs ayant régulièrement consommé ces champignons auparavant, et ce sans dommages. Plus précisément, elles se traduisent par des nausées, des vomissements, des maux de tête, des diarrhées, des douleurs thoraciques et des douleurs abdominales, ainsi qu'une xérostomie. La perte de fluides et d'électrolytes peuvent causer une déshydratation avec des crampes musculaires et un collapsus cardiovasculaire.\nLes raisons invoquées pour expliquer ces intoxications sont un manque de cuisson, une allergie soudaine, une intolérance individuelle, une consommation de spécimens trop âgés ou altérés par des mycoparasites toxiques tels que certains hypomyces. En effet, les spécimens âgés de Clitocybe nébuleux – même soumis à l'action du gel – gardent un bel aspect très engageant, bien que la putréfaction ait commencé. Ensuite, la toxicité semble augmenter selon certaines conditions climatiques, stimulant ainsi la synthèse d'une plus grande quantité de toxines qu'à l'accoutumée. La pollution environnementale est également une éventualité à envisager ; Clitocybe nebularis concentrant d'ailleurs le plomb. Enfin, la possibilité de l'existence de variétés toxiques est timidement avancée.\nÀ cause des complications liées à sa consommation, la comestibilité de cette espèce est fréquemment revue. En France, elle est désormais considérée comme non-comestible ou fortement suspectée d'être toxique. En Suisse romande, sa comestibilité était controversée. Cependant, l'association suisse des organes officiels de contrôle des champignons (VAPKO) la présente systématiquement comme non-comestible depuis 2017 et a confirmé cette position officiellement en 2023. Des constats et recommandations identiques émanent des sociétés mycologiques d'Allemagne, d'Autriche, d'Italie et du Conseil nordique.\nTrois études récentes sur la comestibilité du clitocybe nébuleux considèrent que celui-ci ne provoque pas d’intoxication lorsqu’il est bien cuit (voire bouilli), cueilli jeune et consommé en petites quantités. L’une des études évoque l’éventualité d’une toxicité chronique due à un effet potentiellement mutagène de la nébularine. La seule étude sur le potentiel mutagène de la nébularine ne montre aucun effet mutagène de cette substance. Les deux autres études récentes sur la comestibilité du clitocybe nébuleux écartent la toxicité chronique et le considèrent donc comme comestible (bien cuit, jeune et en petites quantités). En revanche, ces deux études appuient sur le fort risque de confusion avec l’entolome livide, un champignon nettement toxique. L’une de ces études recommande ainsi de déconseiller la consommation du clitocybe nébuleux à cause de ce risque de confusion.",
+   "lookalikes": "Le Clitocybe nébuleux a pour caractères distinctifs un chapeau gris, une marge enroulée, des lamelles décurrentes crèmes, un pied grisâtre en massue et une odeur caractéristique.\nIl est possible de confondre le Clitocybe nébuleux avec l'Entolome livide, Entoloma sinuatum ; une confusion pouvant porter de lourdes conséquences, tant la toxicité de cette espèce est grande. Toutefois ses lamelles sont jaune beurre dans sa jeunesse, rosées à l'état mature et ne se détachent pas de l'hyménophore lorsqu'elles sont grattées. De plus, les lamelles sont adnées à échancrées et jamais décurrentes comme c'est le cas chez Clitocybe nebularis. Enfin l'entolome livide a une odeur farineuse agréable.\nL'hygrophore à odeur agréable, Hygrophorus agathosmus, a un port général ressemblant et des lamelles également décurrentes mais elles sont blanches et surtout écartées, caractéristique typique des hygrophores. De plus, elles sentent l'amande amère.\nLe Meunier, Clitopilus prunulus, bon comestible, a un port similaire et des lamelles également décurrentes, mais son chapeau est coloré de blanc-gris, sa chair est très fragile, dégage une odeur très forte de farine et sa sporée est rose.\nDe manière plus anodine, sous sa forme blanche, Clitocybe nebularis est distinguable de Clitocybe robusta uniquement par la coloration de sa sporée, blanche chez ce dernier."
+  },
+  "en": {
+   "intro": "Clitocybe nebularis or Lepista nebularis, commonly known as the clouded agaric, cloudy clitocybe, or cloud funnel, is an abundant gilled fungus which appears both in conifer-dominated forests and broad-leaved woodland in Europe and North America. Appearing in Britain from mid to late autumn, it is edible, but may cause gastrointestinal issues. In 1953, Clitocybe nebularis was used by Swedish chemists Nils Löfgren, Björn Lüning, and Harry Hedström to isolate nebularine.",
+   "description": "The cap of the mushroom is 5–25 centimetres (2–10 in) in diameter, convex with an incurved margin, becoming plane to depressed in shape. Cap colours are generally greyish to light brownish-grey, and often covered in a whitish bloom when young. The surface of the cap is usually dry to moist, and radially fibrillose. The gills are pale, adnate to short-decurrent, close and usually forked. The stem measures 5–10 cm (2–3+7⁄8 in) long and 2–4 cm wide; it is stout, swollen towards the base, becomes hollow with age, and is easily broken. It is usually somewhat lighter than the cap. The flesh is white, and very thick. It usually has a foul-smelling odour, which has been described as slightly farinaceous to spicy, or rancid.\nThe spores are yellow and elliptical. The spore print is light yellowish.",
+   "habitat": "This species is host to the parasitic gilled mushroom Volvariella surrecta, which is found on older specimens.",
+   "edibility": "The species is edible but even a small portion can cause gastrointestinal disturbances for some people. It also has an unpleasant odor that discourages many people from eating it.",
+   "lookalikes": "The species can resemble C. robusta which has a more solid white cap, C. irina which has a pinkish spore print, Ampulloclitocybe clavipes, and Harmajaea harperi.\nIt may also be confused with the poisonous Entoloma sinuatum both in Europe or North America, though this species has pink sinuate gills. It also resembles Leucopaxillus albissimus and Tricholoma saponaceum.Leucopaxillus giganteus is also similar in stature, but is whiter.Infundibulicybe geotropa has a pale brown cap."
+  }
+ },
+ "photo": {
+  "file": "photos/clitocybe-nebularis.webp",
+  "author": "Archenzo",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_Nebularis.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q757125",
+  "gbifTaxonKey": 2531072,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Clitocybe nébuleux",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242081671"
+  },
+  "englishWikipedia": {
+   "title": "Clitocybe nebularis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389765535"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

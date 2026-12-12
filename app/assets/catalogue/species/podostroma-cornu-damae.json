@@ -1,0 +1,109 @@
+{
+ "id": "podostroma-cornu-damae",
+ "scientificName": "Podostroma cornu-damae",
+ "scientificNameAuthorship": "(Pat.) Boedijn",
+ "family": "Hypocreaceae",
+ "name": {
+  "fr": "Trichoderma cornu-damae",
+  "en": "poison fire coral"
+ },
+ "aliases": [
+  "Hypocrea cornu-damae Pat.",
+  "Podocrea cornu-damae (Pat.) Sacc. & D.Sacc.",
+  "Podostroma cornu-damae (Pat.) Boedijn",
+  "Protocrea cornu-damae (Pat.) Sacc. & D.Sacc.",
+  "Trichoderma cornu-damae (Pat.) Z.X.Zhu & W.Y.Zhuang"
+ ],
+ "edibility": {
+  "value": "deadly",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Deadly fungi",
+    "value": "deadly"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "deadly"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "World",
+  "observations": {
+   "total": 214,
+   "byMonth": [
+    8,
+    10,
+    9,
+    14,
+    9,
+    9,
+    27,
+    35,
+    41,
+    41,
+    10,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Trichoderma cornu-damae, le corail de feu (japonais : kaén-také (カエンタケ, 火炎茸, 火焔茸), littéralement « Champignon de feu »), est une espèce de champignonsascomycètes de la famille des Hypocreaceae.",
+   "description": "La partie visible est constituée de plusieurs cônes provenant d'une base commune. Ce sont des cylindriques simples en forme de bois de daim ramifiés et aplatis sur le haut. Chacun mesure de 7 à 9 cm de haut, et de 0,5 à 0,7 cm d'épaisseur. Ils sont d'un orange chamoisé, leur surface étant glabre et lisse. Ces cônes sont des stromas, c'est-à-dire un réseau d'hyphes constituant une structure végétative portant un organe reproducteur.",
+   "habitat": "Cette espèce est un saprophyte de bois en décomposition.\nPlutôt rare, Trichoderma cornu-damae se rencontre sur l'ensemble de l'archipel japonais, en Corée du Sud et en Chine, au moins dans le Sichuan et au Tibet. Elle a récemment été découverte en Australie où elle est considérée comme nouvelle.",
+   "edibility": "Les fructifications de ce champignon sont très toxiques et ont causé plusieurs décès au Japon. Le champignon contient plusieurs mycotoxines de trichothécène. Au toucher, il peut causer une irritation de la peau et une dermatite. Sa consommation peut générer des vomissements, des diarrhées, de la fièvre et divers symptômes qui, sans traitement, peuvent se solder par des défaillances d'organes ou des dégâts au cerveau et entraîner la mort."
+  },
+  "en": {
+   "intro": "Trichoderma cornu-damae (Japanese: カエンタケ, Hepburn: kaentake), formerly Podostroma cornu-damae and also known as the poison fire coral, is a species of fungus in the family Hypocreaceae. The fruit bodies of the fungus are highly toxic if ingested, and have been responsible for several human fatalities as they contain an often fatal dose of the macrocyclicterpenoidmycotoxinsatratoxin-H.",
+   "description": "The conidiophores (specialized fungal hyphae that produce conidia) are up to 400 μm high and about 2–4 μm wide in the main axial hyphae. The phialides are arranged in tufts with narrow angles at the top, similar to the branching hyphae found in other Trichoderma species. The conidia are roughly spherical with a truncate base in each spore, pale green in color, and measure 2.5–3.5 μm in diameter. Their surfaces are almost smooth, but sometimes appearing very faintly roughened with light microscopy.",
+   "edibility": "Several poisonings have been reported in Japan resulting from the consumption of the fungus. In 1999, one of a group of five people from Niigata Prefecture died two days after consuming one or two grams of fruit body that had been soaked in sake. In 2000, an individual from Gunma Prefecture died after eating the fried mushroom. Symptoms associated with consumption in these cases include gastroenteritis, hemophagocytosis, leukocytopenia, thrombocytopenia, peeling skin on the face and hands, scalp hair loss, and damage to the cerebellum resulting in speech impediment and problems with voluntary movement. In another instance, an autopsy revealed acute kidney and liver damage with associated disseminated intravascular coagulation. In one case of poisoning, the patient suffered from hemophagocytosis, in addition to severe leukocytopenia and thrombocytopenia, seven days after ingesting the fungus. Plasmapheresis and administration of granulocyte colony-stimulating factor were used to treat the blood abnormalities. The authors suggested that these treatments, in addition to the large volume of administered intravenous saline—9 liters (2.0 imp gal; 2.4 U.S. gal) over a 12-hour period—were responsible for his successful recovery.\nHuman poisoning symptoms are similar to those observed previously with livestock that had consumed trichothecenemycotoxins. Japanese researchers detected the presence of the macrocyclic trichothecenes satratoxin H, satratoxin H 12′,13′-diacetate, satratoxin H 12′-acetate, and satratoxin H 13′-acetate. When grown in liquid culture the fungus additionally produces roridin E and verrucarin J. With the exception of verrucarin J, a 500 microgram (1/2 milligram) dose of any of these compounds, when injected into the abdomen of mice, will result in their death the following day.\nThere are unverified claims that touching this fungus will cause an uncomfortable rash or chemical burns, which may be based on a misunderstanding of the reports in the scientific literature that list peeling skin on the face and hands as a symptom of poisoning after eating this mushroom."
+  }
+ },
+ "photo": {
+  "file": "photos/podostroma-cornu-damae.webp",
+  "author": "Kouchan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Podostroma_cornu-damae.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q864070",
+  "gbifTaxonKey": 9698565,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Trichoderma cornu-damae (Pat.) Z.X.Zhu & W.Y.Zhuang"
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Trichoderma cornu-damae",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239930092"
+  },
+  "englishWikipedia": {
+   "title": "Trichoderma cornu-damae",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389368666"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

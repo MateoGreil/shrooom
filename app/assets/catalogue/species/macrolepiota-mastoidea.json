@@ -1,0 +1,162 @@
+{
+ "id": "macrolepiota-mastoidea",
+ "scientificName": "Macrolepiota mastoidea",
+ "scientificNameAuthorship": "(Fr.) Singer",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote mamelonnée",
+  "en": "Slender Parasol"
+ },
+ "aliases": [
+  "Lépiote de Konrad",
+  "Lépiote étoilée",
+  "Agaricus gracilentus Krombh.",
+  "Agaricus mastoideus Fr.",
+  "Agaricus umbonatus Schumach.",
+  "Lepiota affinis Velen.",
+  "Lepiota excoriata subsp. konradii Huijsman, 1943",
+  "Lepiota excoriata subsp. mastoidea (Fr.) Quél.",
+  "Lepiota excoriata var. gracilenta (Krombh.) Quél.",
+  "Lepiota excoriata var. konradii Huijsman",
+  "Lepiota excoriata var. mastoidea (Fr.) Quél.",
+  "Lepiota gracilenta (Krombh.) Quél.",
+  "Lepiota gracilenta Kromb.",
+  "Lepiota gracilenta Kromb. ex Fr.",
+  "Lepiota gracilenta var. queletii Schulzer",
+  "Lepiota konradii Huijsman",
+  "Lepiota konradii Huijsman ex P.D.Orton",
+  "Lepiota mastoidea (Fr.) P.Kumm.",
+  "Lepiota mastoidea var. coccineobasalis Locquin",
+  "Lepiota mastoidea var. pobudae Kavina",
+  "Lepiota pitereka Grgur.",
+  "Lepiota procera f. gracilenta (Krombh.) Rick",
+  "Lepiota rickenii Velen.",
+  "Lepiota subsquarrosa (Locq.) Gea & Honrubia",
+  "Lepiota umbonata Cleland",
+  "Lepiota umbonata J.Schröt.",
+  "Lepiota umbonata f. major J.E.Lange",
+  "Lepiotophyllum mastoideum (Fr.) Locq., 1942",
+  "Leucocoprinus affinis (Velen.) Locq.",
+  "Leucocoprinus coccineobasalis Locq., 1945",
+  "Leucocoprinus gracilentus (Krombh.) Locq.",
+  "Leucocoprinus gracilentus (Krombh.) Pat.",
+  "Leucocoprinus mastoideus (Fr.) Locq.",
+  "Leucocoprinus mastoideus (Fr.) Singer",
+  "Leucocoprinus subsquarrosus Locq.",
+  "Macrolepiota affinis (Velen.) Bon",
+  "Macrolepiota excoriata var. montana Quél.",
+  "Macrolepiota excoriata var. subsquarrosa (Locq.) Bon",
+  "Macrolepiota fuligineosquarrosa f. psammophila (Guinb.) Migl.",
+  "Macrolepiota gracilenta (Krombh.) Wasser",
+  "Macrolepiota gracilenta var. acuteumbonato Raithelh.",
+  "Macrolepiota konradii (Huijsman ex P.D.Orton) M.M.Moser",
+  "Macrolepiota konradii var. erubescens E.Ludw.",
+  "Macrolepiota mastoidea var. acuteumbonato (Raithelh.) Blanco-Dios",
+  "Macrolepiota mastoidea var. affinis (Velen.) E.Ludw.",
+  "Macrolepiota mastoidea var. atrobrunnea Dermek",
+  "Macrolepiota mastoidea var. coccineobasalis (Locq.) Bon",
+  "Macrolepiota mastoidea var. erubescens (E.Ludw.) Blanco-Dios",
+  "Macrolepiota mastoidea var. foetida Blanco-Dios",
+  "Macrolepiota mastoidea var. gracilenta (Krombh.) Blanco-Dios",
+  "Macrolepiota mastoidea var. konradii (Huijsman ex P.D.Orton) Blanco-Dios",
+  "Macrolepiota mastoidea var. psammophila (Guinb.) Blanco-Dios",
+  "Macrolepiota mastoidea var. rickenii (Velen.) Gminder",
+  "Macrolepiota mastoidea var. subsquarrosa (Locq.) Blanco-Dios",
+  "Macrolepiota procera subsp. konradii (Huijsman ex Orton) Gminder, 2003",
+  "Macrolepiota procera var. konradii (Huijsman ex P.D.Orton) Gminder",
+  "Macrolepiota psammophila Guinb.",
+  "Macrolepiota rickenii (Velen.) Bellù & Lanzoni",
+  "Macrolepiota subsquarrosa (Locq.) Bon",
+  "Macrolepiota umbonata (Schumach.) J.Schröt.",
+  "Mastocephalus mastoideus (Fr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 7131,
+   "byMonth": [
+    30,
+    7,
+    11,
+    138,
+    15,
+    71,
+    84,
+    300,
+    1427,
+    3420,
+    1411,
+    217
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Macrolepiota mastoidea, la Lépiote mammelonnée, est une espèce de champignons de la famille des Agaricaceae (règne des Fungi)."
+  },
+  "en": {
+   "intro": "Macrolepiota mastoidea is a species of mushroom producing fungus in the family Agaricaceae.",
+   "description": "It grows up to 15 centimetres (6 in) wide and tall. The cap is white with brown scales in the center. The stem has a ring and is enlarged at the base.",
+   "habitat": "This species is found in Europe from August to November.",
+   "edibility": "The species is reported to be edible, sans the tough stem, but it can appear similar to some toxic species.",
+   "lookalikes": "It can appear similar to some toxic Chlorophyllum species."
+  }
+ },
+ "photo": {
+  "file": "photos/macrolepiota-mastoidea.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Zitzen-Riesenschirmling_Macrolepiota_mastoidea.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q206727",
+  "gbifTaxonKey": 2536707,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Macrolepiota mastoidea",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=208035952"
+  },
+  "englishWikipedia": {
+   "title": "Macrolepiota mastoidea",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1268509459"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

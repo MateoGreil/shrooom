@@ -1,0 +1,95 @@
+{
+ "id": "boletus-subalpinus",
+ "scientificName": "Boletus subalpinus",
+ "scientificNameAuthorship": "(Trappe & Thiers) Nuhn, Manfr.Binder, A.F.S.Taylor, Halling & Hibbett",
+ "family": "Boletaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Gastroboletus subalpinus Trappe & Thiers"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "unknown"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "World",
+  "observations": {
+   "total": 98,
+   "byMonth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    22,
+    51,
+    18,
+    3,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Xerocomellus subalpinus, de son nom vernaculaire en français Cèpe subalpin est un champignon basidiomycètescomestible rare de la côte Ouest de l'Amérique du Nord. Cèpe du genre boletus de la famille des boletaceae, Ce bolet, proche de boletus edulis se distingue des autres cèpes par sa capacité à se développer à des altitudes très élevées dans la chaine des Montagnes Rocheuses en Oregon et en Californie.",
+   "description": "Chapeau de 60-100 mm de large, convexe, plane, profondément déprimé à plan-convexe.\nCuticule: subtomenteuse, chamois pâle au chamois olive pâle, immuable ou fonçant à brun avec l'âge; coloration rose au gris-lavande quand on la coupe.\nHyménium : petits tubes, moins de 1 mm de large, concolores, gris-jaune, chamois olive foncé, devenant brun-olive.\nStipe: pied est de 20-50 mm de long, 20-45 mm d'épaisseur à l'apex, Le voile partiel est absent.\nChair: chair blanche, immuable\nOdeur: odeurégère odeur farineuse.\nGoût : doux, agréable.\nSpores: Spore ellipsoïde.",
+   "habitat": "Amérique du Nord: Côte Ouest; Californie, Lassen Volcanic National Park, Shasta-Trinity National Forest et Oregon, Mount Hood; solitaire, haute altitude; Pinaceae diverses au-dessus de 1.600 mètres d'altitude, notamment Abies magnifica, Pinus albicaulis, Pinus contorta, et Tsuga mertensiana; rare",
+   "edibility": "Excellent comestible, proche de boletus edulis européen."
+  },
+  "en": {
+   "intro": "Boletus subalpinus, commonly known as the gasteroid king bolete, is a species of fungus in the family Boletaceae. The species was first described scientifically in 1969 by American mycologists Harry Delbert Thiers and James M. Trappe. It was originally named as a species of Gastroboletus but was found to be in Boletus sensu stricto in a 2013 molecular phylogenetics study.\nThe cap is 5–12 centimetres (2–4+3⁄4 in) wide, buff, convex and then flattening. The flesh is whitish, staining bluish or sometimes pink. The pores are pale then darken and produce no spore print. The stalk is up to 6 cm long and 5 cm thick, pale and darkening with age, sometimes darker at the base.\nThe species is found in California and Oregon."
+  }
+ },
+ "photo": {
+  "file": "photos/boletus-subalpinus.webp",
+  "author": "Ron Pastorino (Ronpast)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gastroboletus_subalpinus_171207.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q47091193",
+  "gbifTaxonKey": 7743732,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Boletus subalpinus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=216580146"
+  },
+  "englishWikipedia": {
+   "title": "Boletus subalpinus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1321667241"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

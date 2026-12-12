@@ -1,0 +1,132 @@
+{
+ "id": "russula-nigricans",
+ "scientificName": "Russula nigricans",
+ "scientificNameAuthorship": "Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Russule brûlée",
+  "en": "Blackening Russula"
+ },
+ "aliases": [
+  "Russule noircissante",
+  "Agaricus adustus Pers.",
+  "Agaricus adustus var. crassus Alb. & Schwein., 1805",
+  "Agaricus adustus var. elephantinus (Bolton) Fr.",
+  "Agaricus adustus var. elephantinus Pers.",
+  "Agaricus elephantinus Bolton",
+  "Agaricus elephantinus Sowerby",
+  "Agaricus nigrescens Bull.",
+  "Agaricus nigricans Bull.",
+  "Omphalia adusta (Pers.) Gray",
+  "Omphalia adusta subsp. adusta",
+  "Omphalia adusta subsp. elephantinus (Bolton) Gray",
+  "Omphalia adusta var. elephantinus (Pers.) Gray",
+  "Russula adusta f. gigantea Britzelm.",
+  "Russula adusta f. rubens Romagn.",
+  "Russula adusta var. coerulescens Fr.",
+  "Russula adusta var. coerulescens Fr. ex P.Karst.",
+  "Russula adusta var. sabulosa Bon",
+  "Russula eccentrica Peck",
+  "Russula elephantina (Bolton) Fr.",
+  "Russula nigrescens Anon.",
+  "Russula nigricans Fr.",
+  "Russula nigricans subsp. adusta (Pers.) Barbier, 1907",
+  "Russula nigricans subsp. eccentrica (Peck) Singer",
+  "Russula nigricans var. adusta (Pers.) Barbier",
+  "Russula nigricans var. eccentrica (Peck) Blanco-Dios",
+  "Russula adusta (Pers.) Fr."
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 38739,
+   "byMonth": [
+    245,
+    88,
+    58,
+    153,
+    61,
+    408,
+    1701,
+    7206,
+    15395,
+    10796,
+    2242,
+    386
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Russule noircissante, Russula nigricans est une espèce de champignonsbasidiomycètes de la famille des Russulacées."
+  },
+  "en": {
+   "intro": "Russula adusta, commonly known as the blackening brittlegill or blackening russula, is a species of gilledmushroom. It is a member of the Russula subgenus Compactae. The cap is brown to gray and somewhat shiny, with a mild taste and, reportedly, an odor of empty wine barrels. It has a propensity to turn black from cutting or bruising and has white spores. Similar species include Russula albonigra and R. densifolia.\nRussula adusta is found in woodlands of Europe and North America, growing under conifers.",
+   "description": "This is a large member of the genus Russula, and it has a cap that is dirty white when young, but swiftly turns brown, and then black on aging. It measures 5–20 cm (2–8 in) in diameter. There is usually a large depression in the centre of mature caps, which are three quarter peeling. The stem is white, firm, and straight, measuring 5–8 cm (2–3 in) long and 2–5 cm (1–2 in) wide; it too blackens with age. The gills are off-white initially, very widely spaced, and are adnate. These turn red; then grey, and finally black, when bruised. The flesh, which has a fruity smell, when cut turns pale Indian red, and then grey, and black within 20 minutes. The spore print is white, and the warty oval spores measure 7–8 x 6–7 μm.\nOld specimens are sometimes parasitised by fungi of the genus Asterophora or Nyctalis, in particular the species N. parasitica and N. asterophora (the pick-a-back toadstool).",
+   "habitat": "Russula adusta appears in late summer and autumn in both deciduous and coniferous woodland, under conifer trees, across Britain, northern Europe, and North America. In North America, it appears in the Pacific Northwest and northern California from October to February.",
+   "edibility": "The species contains toxins which could cause gastrointestinal upset. It is used in pickling, but must be parboiled first.",
+   "lookalikes": "Species that also bruise red then black include Russula acrifolia and R. dissimulans.\nRussula albonigra has closer gills and is far less common. It bruises directly to black, lacking the red intermediary phase."
+  }
+ },
+ "photo": {
+  "file": "photos/russula-nigricans.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dickbl%C3%A4ttrige_Schw%C3%A4rz-T%C3%A4ubling_Russula_nigricans.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q639524",
+  "gbifTaxonKey": 9223923,
+  "gbifStatus": "SYNONYM",
+  "gbifAcceptedName": "Russula adusta (Pers.) Fr."
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Russule noircissante",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=210235025"
+  },
+  "englishWikipedia": {
+   "title": "Russula adusta",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1313875142"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

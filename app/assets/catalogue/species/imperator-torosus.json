@@ -1,0 +1,114 @@
+{
+ "id": "imperator-torosus",
+ "scientificName": "Imperator torosus",
+ "scientificNameAuthorship": "(Fr.) Assyov, Bellanger, Bertéa, Courtec., Koller, Loizides, G.Marques, J.A.Muñoz, Oppicelli, D.Puddu, F.Rich. & P.-A.Moreau",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet de plomb",
+  "en": "Brawny bolete"
+ },
+ "aliases": [
+  "Bolet massif",
+  "Boletus torosus",
+  "Boletus appendiculatus subsp. torosus (Fr.) Konrad",
+  "Boletus torosus Fr.",
+  "Boletus torosus var. gallicus Romagn.",
+  "Dictyopus torosus (Fr.) Quél.",
+  "Suillellus torosus (Fr.) Blanco-Dios",
+  "Suillus torosus (Fr.) Kuntze",
+  "Tubiporus torosus (Fr.) Imler"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   4,
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 259,
+   "byMonth": [
+    2,
+    0,
+    0,
+    36,
+    0,
+    7,
+    61,
+    74,
+    57,
+    20,
+    1,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Imperator torosus, le Bolet de plomb ou Bolet massif, auparavant Boletus torosus, est une espèce toxique de champignon méditerranéen et calcicole rare du genre Imperator dans la famille des Boletaceae. C'est une espèce menacée. Il est caractérisé par son chapeau plombé, sa chair lourde et son bleuissement intense à la coupe ou à la pression.",
+   "description": "Les bolets sont des champignons dont l'hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de I. torosus sont les suivantes :\nSon chapeau est jaune ou blanchâtre dans la jeunesse, virant rapidement en jaunâtre gris sale, brunâtre à gris olivâtre, généralement bariolé de rougeâtre brunâtre à vineux dans les blessures.\nL'hyménophore présente des pores jaunes puis verdâtres à maturité, rarement avec un peu de rouge, bleuissants au toucher.\nSon stipe est jaune à légèrement orangé, maculé comme le chapeau de brun vineux dans les blessures, couvert d’un fin réseau concolore dans la moitié supérieure.\nLa chair est jaune, bleuissant vivement à la coupe, rouge betterave à la base, ferme, très dense et notablement lourde.\nSes spores mesurent 13,5 à 15,5 µm x 5,5 à 6,5 µm. Les basides mesurent 22 à 40 (50) µm x 8.0 à 9.0 (21) µm, elles sont cylindriques à clavées.",
+   "habitat": "C'est une espèce ectomycorhizienne, rare, thermophile et calcicole, poussant de l'été à l'automne, solitaire à grégaire, sous feuillus et conifères, notamment en altitude, jusqu'à 1500 m, particulièrement avec l'épicéa, les sapins ou le hêtre, mais il a aussi été documenté comme poussant sous divers chênes à tendance xérothermique.\nIl s'agit d'un des bolets les plus rares d'Europe, bien que sa distribution soit ample, présent dans les listes rouges nationales et placé à la protection dans beaucoup de pays. Il a été confirmé jusqu'ici en Autriche, Bulgarie, Bosnie-Herzégovine, Tchéquie, Croatie, France, Grèce, Allemagne, Hongrie, Italie, Liechtenstein, Luxembourg, Macédoine du Nord, Monténégro, Pologne, Roumanie, Slovaquie, Slovénie, Espagne, Suisse, Ukraine, Turquie et Russie.",
+   "edibility": "Le Bolet de plomb a été considéré longtemps comme comestible avant d'avoir provoqué des intoxications multiples en Charente-Maritime lors d'un début d'été particulièrement sec. Il provoque des symptômes gastro-intestinaux tels que douleurs abdominales, diarrhées et vomissements lorsqu'il est consommé cru ou mal cuit. Ces réactions peuvent également se produire chez certaines personnes lorsqu'il est consommé cuit.\nDans une étude de 1994, les chercheurs Ulrich Kiwitt et Hartmut Laatsch ont recherché de la coprine, un composé antabusique, chez S. luridus et des espèces similaires qui avaient été suspectées d'induire des réactions de type antabusique avec l'alcool. L'ingestion de coprine provoque des bouffées de chaleur notamment au visage, des picotements dans les bras et les jambes, des nausées et des vomissements ainsi qu'une accélération du rythme cardiaque dans les cinq à dix minutes suivant la consommation d'alcool. Ils n'en ont trouvé aucun chez S. luridus, mais en ont trouvé des traces chez I. torosus. Ils ont conclu que l'explication la plus probable des empoisonnements antérieurs était une mauvaise identification de I. torosus avec S. luridus, bien qu'ils n'aient pas pu exclure que cette dernière espèce contienne un composé jusqu'alors non identifié causant des réactions liées à l'alcool. Aucun cas clinique de sensibilité à l'alcool n'a été rapporté pour I. torosus.\nEn France, il est considéré toxique . Dans l'ensemble, son niveau de sécurité alimentaire est insuffisant et sa consommation est déconseillée, de plus, son statut d'espèce rare en danger devrait inciter à le cueillir uniquement à des fins d'études.",
+   "lookalikes": "Le Bolet de plomb est à comparer avec les espèces suivantes :\n• Le Bolet cuivré (Imperator luteocupreus), mais ce dernier a des pores rouges.\n• La forme jaune du Bolet vieux rose (Imperator rhodopurpureus f. xanthopurpureus), ressemble à I. torosus lorsqu'il est jeune et possède un chapeau blanchâtre, mais son chapeau est de texture ridée-grumeleuse,"
+  },
+  "en": {
+   "intro": "Imperator torosus, commonly known as the brawny bolete, is a species of bolete fungus in the family Boletaceae. It is native to southern Europe east to the Caucasus and Israel. It is generally associated with deciduous trees such as hornbeam, oak and beech in warm, dry locales. Although generally rare in Europe, it appears to be relatively common in Hungary. Appearing in summer and autumn on chalky soils, the stocky fruit bodies have an ochre cap up to 20 cm (8 in) across, yellow pores on the cap underside, and a wine-red to brown or blackish stipe up to 6–15 cm (2.4–5.9 in) long by 3–6 cm (1.2–2.4 in) wide. The pale yellow flesh changes to different colours when broken or bruised depending on age; younger mushrooms become reddish, and older ones additionally take on bluish tones.\nElias Magnus Fries and Christopher Theodor Hök first described this species as Boletus torosus in 1835, a name by which it came to be known for many years. Modern molecular phylogenetics shows that it is only distantly related to Boletus edulis—the type species of Boletus—and it was duly placed in the new genusImperator in 2015. Eating raw mushrooms of this species leads to gastroenteritis. Illness has also occurred after eating cooked specimens, though this does not always happen.",
+   "description": "Quite heavy compared with other mushrooms of similar size, the stocky fruit body contains relatively high amounts of chitin. Holding the brawny bolete has been described as \"having a stone in your hand\". The cap is 6–20 cm (2.4–7.9 in) in diameter. Hemispherical when young, it extends and flattens into a convex and finally a flattish shape, sometimes forming a slight depression in the centre. Initially curled downward and inward, the cap margin gradually turns outward, eventually flattening in maturity, and sometimes protruding beyond the pored undersurface. The surface texture starts slightly velvety, but becomes smoother and hairless with age; in moist weather, the cap is slightly sticky. Changing over time, the colour of the cap is initially vivid yellow or golden yellow, then ochre, then darkening in age to brown. However, if the cap cuticle is bruised, or even touched, there are sudden changes in the colour that depend on the age of the mushroom: young, yellow caps become cherry-red, while ochre-brown cap tissue bruises to reddish-purple. These colour changes soon give way to bluish or greyish tones, which, when combined, give the cap a variegated appearance.\nThe pores on the cap underside are round and small, the sulfur-yellow colour of the pore surface becoming less intense with age. The squat stipe measures 6–15 cm (2.4–5.9 in) long by 3–6 cm (1.2–2.4 in) thick. Egg-shaped when young, it lengthens somewhat as the mushroom grows, but is still bulbous in maturity; a mature stipe is typically a little shorter than the diameter of the cap. It is initially roughly the same colour as the cap, but as it matures, develops a wine-red colouration near the base and a dirty brown to bluish-black colouration elsewhere. The surface has a mesh-like pattern (reticulation) that has a colour development similar to that of the cap: initially yellow, then purplish, and finally dark brown. The flesh is thick and hard. It is yellow, except for the stipe base where it is deep red or dark brownish in older mushrooms. The pores, stipe and flesh turn greenish-blue with bruising or cutting. The smell is unpleasant, but the taste is mild.\nThe spore print is olive-brown. The smooth oval spores measure 12–15 by 5–6 μm, and sometimes have an internal oil drop. Basidia (spore-bearing cells) are club-shaped, four-spored, and measure 22–34 by 8–9 μm. The fusiform (fuse-shaped) cystidia are colourless with oil droplets, and have dimensions of 40–50 by 7–8 μm.Cap cuticle tissue is in the form of a trichoderm, where the outermost hyphae emerge roughly parallel, like hairs, perpendicular to the cap surface. These cylindrical, interwoven hyphae contain septa.",
+   "habitat": "Imperator torosus is native to southern Europe east to the Caucasus and Israel. A mycorrhizal species, the fungus is generally associated with deciduous trees such as hornbeam (Carpinus), oak (Quercus) and beech (Fagus) in warm, dry locales, and is generally rare in Europe. Russian mycologist Anna Kiyashko has proposed it be listed on the IUCN Red List due to ongoing threats to its habitat. In the United Kingdom, it is listed as a \"priority species\"—a threatened species requiring conservation action under the UK Biodiversity Action Plan. Similarly, it is on the list of protected species of macrofungi in Montenegro, and Italy, where it has a highly restricted range and is considered threatened by changed forest fire intervals and habitat degradation. It appears to be relatively common in Hungary. It is found under Quercus coccifera trees in the Bar'am forest of Upper Galilee. Fruitings typically occur from July to September in calcareous (chalky) soil, with fruit bodies appearing either singly or in small groups.",
+   "edibility": "Like many boletes, Imperator torosus causes gastrointestinal symptoms such as abdominal pain, diarrhoea, and vomiting when eaten raw. These reactions can also happen to some people when the mushroom is eaten cooked, though others have consumed it with no ill effects. In a 1994 study, researchers Ulrich Kiwitt and Hartmut Laatsch looked for the antabuse-like compound coprine in Suillellus luridus and similar species that had been suspected of inducing Antabuse-like reactions with alcohol. Coprine ingestion results in heat and flushing in the face, tingling in arms and legs, nausea and vomiting, and increased heart rate within five to ten minutes of consuming alcohol. They found none in the suspect species, but did find indications for it in Imperator torosus. They concluded that the most likely explanation for historical poisoning incidents was a misidentification of I. torosus with Suillellus luridus, though they could not rule out the latter species containing a hitherto unidentified compound causing alcohol-related reactions. No clinical cases of alcohol-related sensitivity have been recorded for I. torosus.",
+   "lookalikes": "The Mediterranean species Boletus poikilochromus somewhat resembles I. torosus, but can usually be distinguished by a smaller fruit body, a cylindrical stipe, and the lighter colours of younger mushrooms. Also, B. poikilochromus does not feature the colour change of the stipe base in mature fruit bodies that is seen in I. torosus.Imperator luteocupreus and Caloboletus radicans are also similar but the pores of the former are red, and the flesh of the latter has a bitter taste.\nSeveral chemical tests can be used to distinguish I. torosus from other similar boletes, such as I. rhodopurpureus. I. torosus displays the following characteristic colour changes with tests performed on cut flesh less than 12 hours old: ammonium hydroxide (NH4OH)–yellow centre bordered by a blue circular outer ring; potassium hydroxide (KOH)–deep buff (instantly); ferrous sulfate (FeS04)–no change; Melzer's reagent–dark blue; phenol–blue green (very slow); formalin–mid blue (slow)."
+  }
+ },
+ "photo": {
+  "file": "photos/imperator-torosus.webp",
+  "author": "Max Danz",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_torosus_1.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q590843",
+  "gbifTaxonKey": 7549601,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Imperator torosus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241097639"
+  },
+  "englishWikipedia": {
+   "title": "Imperator torosus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1347455710"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

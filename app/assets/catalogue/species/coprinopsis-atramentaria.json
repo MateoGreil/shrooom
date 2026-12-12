@@ -1,0 +1,140 @@
+{
+ "id": "coprinopsis-atramentaria",
+ "scientificName": "Coprinopsis atramentaria",
+ "scientificNameAuthorship": "(Bull.) Redhead, Vilgalys & Moncalvo",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": "Coprin noir d'encre",
+  "en": "Alcohol Inky Cap"
+ },
+ "aliases": [
+  "Coprinus atramentarius",
+  "Coprinopsis atramentaria",
+  "? soboliferus Fr.",
+  "? soboliferus Hoffm.",
+  "Agaricus atramentarius Bull.",
+  "Agaricus atramentarius Bull. ex Fr.",
+  "Agaricus fuscescens Schaeff.",
+  "Agaricus luridus Bolton",
+  "Agaricus plicatus Pers.",
+  "Agaricus sobolifer Hoffm.",
+  "Coprinus atramentarius (Bull.) Fr.",
+  "Coprinus atramentarius subsp. soboliferus (Fr.) Rea, 1922",
+  "Coprinus atramentarius var. sobolifer (Fr.) Rea",
+  "Coprinus atramentarius var. soboliferus (Fr.) Rea",
+  "Coprinus fuscescens (Schaeff.) Fr.",
+  "Coprinus fuscescens var. rimososquamosus Cooke",
+  "Coprinus fuscescens var. soboliferus (Hoffm.) Quél.",
+  "Coprinus luridus Fr.",
+  "Coprinus plicatus (Pers.) Gray, 1821",
+  "Coprinus plicatus Pers.",
+  "Coprinus sobolifer Fr.",
+  "Coprinus soboliferus (Hoffm.) Fr.",
+  "Hypophyllum atramentarium (Bull.) Paulet",
+  "Pselliophora atramentaria (Bull.) Fr., 1879",
+  "Pselliophora atramentaria (Bull.) P.Karst.",
+  "Pselliophora sobolifera (Fr.) P.Karst."
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 22369,
+   "byMonth": [
+    446,
+    99,
+    300,
+    891,
+    985,
+    651,
+    528,
+    1265,
+    5169,
+    7899,
+    3287,
+    849
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Coprin noir d'encre (Coprinopsis atramentaria) est une espèce de champignonsbasidiomycètes de la famille des Psathyrellaceae.",
+   "description": "Chapeau gris blanc à gris brun (3-7 cm), fortement plissé, en forme d'œuf, qui ne s'ouvre jamais et se liquéfie littéralement sur lui-même à partir de ses lamelles en se transformant en une encre particulièrement noire.\nLes lamelles qui sont libres et ventrues constituent presque entièrement tout le corps du champignon. Elles sont blanches, ensuite brunes et puis deviennent entièrement noires.\nPied blanc (8-15 × 1-1,5 cm), long, lisse, creux et à fibres, portant un anneau souvent impossible à voir. Le bas du pied est légèrement renflé.\nLa chair qui n'est visible que vers le dessus du chapeau, n’a pas d’odeur particulière mais a une agréable saveur.\nIl pousse sous tous les feuillus, dans les jardins et sur le bord des chemins de l'été à la fin de l'automne. Spores brunes (7 à 11 µm sur 4 à 6 µm).",
+   "habitat": "Les coprins sont des champignonssaprophytes fort communs vivant sur les sols fumés ou les bois en décomposition dont le chapeau et les lames pâles au début noircissent assez rapidement par déliquescence en se transformant ainsi en une espèce de liquide semblable à de l'encre de chine, et qui contient les spores du champignons, qui se propagent ainsi dans le sol.",
+   "edibility": "Selon l'ANSES, le Coprin noir d'encre est un champignon comestible à condition qu'il soit très jeune et que l'on ne consomme pas d'alcool pendant le repas ou dans les 72 heures qui suivent.\nLe syndrome coprinien est un empoisonnement dû à la coprine qui, associée à l'alcool, bloque l'acétaldéhyde déshydrogénase et a un effet Antabuse, entraînant une intolérance à l'alcool pendant 5–10 j. Ce syndrome « se traduit dans les 30 min à 2 h après la consommation d'alcool par une sensation de malaise, une érythrose cutanée (surtout du visage et de la partie supérieure du thorax), une céphalée, des sueurs, une tachycardie sinusale et une hypotension artérielle ». En raison de ce risque, certains mycologues déconseillent sa consommation.\nDes cas d'effets psychodysleptiques sont signalés après la consommation de 30 à 50 spécimens. Cette particularité du champignon serait assez connue en Pologne."
+  },
+  "en": {
+   "intro": "Coprinopsis atramentaria, commonly known as the alcohol inky cap,common ink cap, tippler's bane, or inky cap, is a species of fungus. It is the second best-known ink cap after Coprinus comatus, its former congener. The grey-brown cap is initially bell-shaped before opening, after which it flattens and disintegrates. The flesh is thin and the taste mild.\nIt is a widespread and common throughout the Northern Hemisphere. Clumps of mushrooms arise after rain from spring to autumn, commonly in urban and disturbed habitats such as vacant lots and lawns, as well as grassy areas. It can be eaten, but due to the presence of coprine within the mushroom, it is poisonous when consumed with alcohol, as it heightens the body's sensitivity to ethanol in a similar manner to the anti-alcoholism drug disulfiram.",
+   "description": "Measuring 3–10 centimetres (1+1⁄4–4 in) in diameter, the greyish or brownish-grey cap is furrowed, initially bell-shaped, and later more convex, splitting at the margin. It melts from the outside in. The very crowded gills are free; they are white at first, then grey or pinkish and turn black and deliquesce.\nThe stipe measures 5–17 cm (2–6+3⁄4 in) high by 1–2 cm thick, is grey in colour, and lacks a ring. In young groups, the stems may be obscured by the caps. The spore print is black and the almond-shaped spores measure 8–11 by 5–6 μm. The flesh is thin and pale grey in colour.",
+   "habitat": "Coprinopsis atramentaria occurs across the Northern Hemisphere, including Eurasia and North America, and has also been found in South Africa as well as Australia, where it has been recorded from such urban locations as the Royal Botanic Gardens in Sydney and around Lake Torrens.\nLike many ink caps, it grows in tufts. It is commonly associated with buried wood and is found in grassland, meadows, disturbed ground, and open terrain from late spring to autumn. Fruiting bodies have been known to push their way up through asphalt and even tennis courts. It is also common in urban areas and appears in vacant lots, and tufts of fungi can be quite large and fruit several times a year. If dug up, the mycelium can often be found originating on buried dead wood.",
+   "edibility": "The mushrooms are considered edible when young, but consuming them within a few hours of alcohol results in disulfiram-like symptoms. This interaction has only been known since the early part of the 20th century. Symptoms include facial reddening, nausea, vomiting, malaise, agitation, palpitations, and tingling in limbs, arising five to ten minutes after consumption of alcohol. If no more alcohol is consumed, they will generally subside over two or three hours. Symptom severity is proportional to the amount of alcohol consumed, becoming evident when blood alcohol concentration reaches 5 mg/dl, and prominent at concentrations of 50–100 mg/dl. Disulfiram has, however, been known to cause myocardial infarction (heart attack). The symptoms can occur if even a small amount of alcohol is consumed up to three days after eating the mushrooms, although they are milder as more time passes. Rarely, a cardiac arrhythmia, such as atrial fibrillation on top of supraventricular tachycardia, may develop. Because of these effects, in some cases, the mushroom has been used to cure alcoholism.\nThe fungus contains a cyclopropylglutamine compound called coprine. Its active metabolite, 1-aminocyclopropanol, blocks the action of an enzyme, acetaldehyde dehydrogenase, which breaks down acetaldehyde in the body. Acetaldehyde is an intermediate metabolite of ethanol and is responsible for most symptoms of a hangover; its effect on autonomic β receptors is responsible for the vasomotor symptoms.\nTreatment involves reassuring the patient that the often frightening symptoms will pass, rehydration (fluid replacement) for fluid loss from vomiting, and monitoring for cardiac arrhythmias.\nLarge and prolonged doses of coprine were found to have gonadotoxic effects on rats and dogs in testing.",
+   "lookalikes": "It can resemble several less common species in its genus."
+  }
+ },
+ "photo": {
+  "file": "photos/coprinopsis-atramentaria.webp",
+  "author": "Jean-Louis Lascoux",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Coprin_noir_d%27encre_41.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q728673",
+  "gbifTaxonKey": 5242740,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Coprin noir d'encre",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=202364103"
+  },
+  "englishWikipedia": {
+   "title": "Coprinopsis atramentaria",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1373248877"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

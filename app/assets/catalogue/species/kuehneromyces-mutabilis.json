@@ -1,0 +1,133 @@
+{
+ "id": "kuehneromyces-mutabilis",
+ "scientificName": "Kuehneromyces mutabilis",
+ "scientificNameAuthorship": "(Schaeff.) Singer & A.H.Sm.",
+ "family": "Strophariaceae",
+ "name": {
+  "fr": "Pholiote changeante",
+  "en": "Sheathed Woodtuft"
+ },
+ "aliases": [
+  "Kuehneromyces mutabilis",
+  "Agaricus mutabilis Schaeff.",
+  "Agaricus mutabilis Scop.",
+  "Dryophila mutabilis (Schaeff.) Quél.",
+  "Galerina leucolepidota P.D.Orton",
+  "Galerina mutabilis (Schaeff.) P.D.Orton",
+  "Kuehneromyces leucolepidotus (P.D.Orton) Pegler & T.W.K.Young",
+  "Kuehneromyces mutabilis f. major (Bon) Lécuru",
+  "Kuehneromyces mutabilis var. major Bon",
+  "Kuehneromyces mutabilis var. pallidosporus J.Aug.Schmitt",
+  "Lepiota caudicina Gray",
+  "Pholiota mutabilis (Schaeff.) P.Kumm.",
+  "Pholiota mutabilis f. leucolepidota (P.D.Orton) E.Ludw.",
+  "Pholiota mutabilis subsp. mutabilis",
+  "Pholiota unicolor var. tecticola Gillot & Lucand"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 35264,
+   "byMonth": [
+    312,
+    90,
+    168,
+    528,
+    1341,
+    2165,
+    2721,
+    5696,
+    9340,
+    9087,
+    3154,
+    662
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Kuehneromyces mutabilis, autrefois Pholiota mutabilis, la Pholiote changeante ou plus rarement, la souchette ou l'agaric à soupe, est une espèce de champignons basidiomycètes, excellents comestibles, du genre Kuehneromyces de la famille des Strophariaceae.",
+   "description": "Le chapeau des Pholiotes, de 3 à 8 cm, est hémisphérique et devient convexe puis s'étale rapidement, et présente une marge légèrement ondulée et finement striée. Elles sont souvent légèrement mamelonnées. La surface du champignon, est couverte au début de fines squamules plus claires. Saprophyte, elle est grégaire, elle peut être connée, cespiteuse, ou encore fasciculée soit se présenter sous des groupes de plusieurs spécimens dont les pieds sont soudés . Fortement hygrophane, elle gonfle avec l'eau et modifie sa couleur, elle peut être de couleur miel devenant plus foncé vers le centre puis marron-roux à centre brun et inverser ses couleurs. Elle présente donc pour la récolte de très nombreux aspects colorés qui la feront confondre facilement. Les lames sont adnées, serrées, de couleur jaunâtre ou cannelle devenant brun ochracé avec l'âge. La chair du chapeau est de consistance molle. L'anneau est léger, membraneux, affaissé et se déchirant, brun ochracé à roux, et disparaissant souvent avec la maturité. Son pied, stipe qui ne dépasse pas plus de 8 cm, est souvent courbé, fibrilleux, de couleur jaunâtre à beige jaunâtre et lisse au-dessus de l'anneau, brunâtre à brun ochracé et squamuleux vers la base. Les spores sont de couleur rouille.",
+   "habitat": "Le plus souvent sur bois mort et souches de feuillus ou des saules, plus rarement sur les résineux. Il pousse à partir de la fin du printemps et jusqu'à l'automne voire jusqu’à mi novembre.",
+   "edibility": "Excellent comestible, sauf le pied qui est fibreux. Ne pas confondre avec la Galère marginée qui est mortelle.",
+   "lookalikes": "Souvent confondu avec la galère d'automne, la galère marginée (Galerina marginata) extrêmement toxique voire mortelle, la pholiote dorée et parfois avec l'hypholome en touffe (Hypholoma fasciculare). Il se distingue de la galère par sa sociabilité : il ne pousse qu'en touffes de plusieurs individus."
+  },
+  "en": {
+   "intro": "Kuehneromyces mutabilis (synonym: Pholiota mutabilis), commonly known as the sheathed woodtuft, is a species of fungus that grows in clumps on dead wood. It is edible but strongly resembles the deadly poisonous Galerina marginata.",
+   "description": "The clustered shiny convex caps grow up to 8 centimetres (3+1⁄4 in) in diameter. They are very hygrophanous; in a damp state they are shiny and greasy with a deep orange-brown colour towards the rim; often there is a disc of lighter (less sodden) flesh in the middle. In a dry state they are cinnamon-coloured.\nThe gills are initially light then brown and are sometimes somewhat decurrent. The spore print is rusty brown.\nThe stipe is 4–9 cm long and under 1 cm in diameter with a ring which separates the bare, smooth light cinnamon upper part from the darker brown shaggily scaly lower part. This type of stem is sometimes described as \"booted\".",
+   "habitat": "Kuehneromyces mutabilis is found in North America, Australia, Asia (in the Caucuses, Siberia, and Japan), and Europe. In Europe, it can be found from Southern Europe to Iceland and Scandinavia.\nThis species always grows on wood, generally on stumps of broad-leaved trees (especially beech, birch and alder), and rarely on conifers.\nIt is found from April to late October, and also in the remaining winter months where conditions are mild. It is often seen at times when there are few other fungi in evidence.",
+   "edibility": "Some guides caution that K. mutabilis is not safe to consume as it could be confused with the deadly poisonous Galerina marginata, even by people who are quite knowledgeable.\nThe caps of this mushroom can be fried or used for flavouring in sauces and soups (the stems being too tough to eat). The flavour is best after cooking.",
+   "lookalikes": "It resembles the deadly poisonous Galerina marginata. Although a typical K. mutabilis is easily distinguished from a typical G. marginata by the \"booted\" stipe which is shaggy below the ring, this character is not reliable and G. marginata can also have scales. The main differences are:\n• While they are both hygrophanous, K. mutabilis dries from the centre outwards (so having a lighter colour in the centre) and G. marginata dries from the edge inwards.\n• the stem below the ring is scaly below the ring in K. mutabilis, but normally fibrously silky in G. marginata.\n• K. mutabilis has a pleasant mushroom smell and mild taste, whereas G. marginata tastes and smells mealy.\nAlso similar are K. lignicola, K. marginellus, Pholiota angustipes and P. terrestris."
+  }
+ },
+ "photo": {
+  "file": "photos/kuehneromyces-mutabilis.webp",
+  "author": "Danny Steaven",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fungus445.JPG",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q732640",
+  "gbifTaxonKey": 2533962,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Pholiote changeante",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240048734"
+  },
+  "englishWikipedia": {
+   "title": "Kuehneromyces mutabilis",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1295171820"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

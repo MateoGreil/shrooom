@@ -1,0 +1,123 @@
+{
+ "id": "butyriboletus-regius",
+ "scientificName": "Butyriboletus regius",
+ "scientificNameAuthorship": "(Krombh.) D.Arora & J.L.Frank",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Cèpe royal",
+  "en": "Royal Bolete"
+ },
+ "aliases": [
+  "Bolet royal",
+  "Boletus appendiculatus subsp. regius (Krombh.) Konrad",
+  "Boletus appendiculatus subsp. regius (Krombh.) Quel.",
+  "Boletus appendiculatus var. regius (Krombh.) Costantin & L.M.Dufour",
+  "Boletus regius (Krombh.) D.Arora & J.L.Frank",
+  "Boletus regius Krombh.",
+  "Boletus regius f. aureus M.Lamb. & Estadès",
+  "Boletus regius f. bispora Bon, 1972",
+  "Boletus regius f. citrinus A.Guerra, 1999",
+  "Boletus regius var. peltereaui J.Blum",
+  "Boletus subtomentosus subsp. cerasinus C.Martín",
+  "Butyriboletus regius f. aureus (M.Lamb. & Estadès) Klofac",
+  "Dictyopus appendiculatus var. regius (Krombh.) Quél.",
+  "Dictyopus regius (Krombh.) Quél.",
+  "Suillus regius (Krombh.) Kuntze",
+  "Tubiporus regius (Krombh.) P.Karst."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 444,
+   "byMonth": [
+    7,
+    0,
+    1,
+    1,
+    26,
+    71,
+    44,
+    62,
+    127,
+    86,
+    13,
+    6
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Butyriboletus regius, le Bolet royal, anciennement Boletus regius, est une espèce rare de champignonsbasidiomycètes du genre Butyriboletus dans la famille des Boletaceae. Il est caractérisé par son chapeau rosâtre et une absence ou quasi-absence de bleuissement.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de B. regius sont les suivantes :\nSon chapeau mesure 7 à 15 cm, robuste, il est feutré à méchuleux, rose pourpre à rose vineux, d'un beau rouge rosé à framboise, décolorant à carmin pâle, groseille ou rouge bigarreau sur fond jaune visible par endroits. La cuticule est entièrement séparable à maturité. La marge est épaisse, incurvée, légèrement débordante, un peu ondulée.\nL'hyménophore présentes des tubes jaune vif puis jaune verdâtre à la fin, non bleuissants, exceptionnellement légèrement bleuissants. Les pores sont serrés, concolores aux tubes. Sa sporée est de couleur brun olive.\nSon stipe mesure 5 à 10 cm x 2 à 5 cm, il est épais et trapu, relativement court, cylindro-clavé, rarement obèse, de couleur jaune à jaune soufre pâle, parfois lavé de lilacin à la base, se tachant de brunâtre à la manipulation. Il est orné d'un fin réseau concolore.\nLa chair est épaisse, ferme, de couleur jaune citron, immuable ou parfois légèrement bleuissante. Elle est souvent rose sous la cuticule et rouge vineux à la base du pied. Sa saveur est douce et son odeur est agréable, d'écale de noix puis un peu iodée.\nSes spores sont lisses, hyalines, elliptiques à subfusoïdes à plus ou moins cylindriques, elles mesurent 11 à 15 μm x 3,5 à 5 μm.",
+   "habitat": "Le Bolet royal est une espèce assez rare, méridionale à tendance acidophile, poussant dans les bois de feuillus, surtout sous châtaigniers en terrain siliceux, sur sol peu calcaire, plus rarement sous chênes et hêtres, de juillet à octobre. Il est plus rare au nord de la France et en Belgique. Il se trouve généralement dans les forêts tempérées mais, en Europe, sa distribution est plus concentrée dans les zones méditerranéennes humides, avec une prédilection particulière en Italie pour les environnements thermophiles. En France et en Espagne, il est observé dans les forêts mixtes de feuillus sur sols calcaires. Dans les châtaigneraies, il n'est présent que si les sols sont siliceux.\nEn Europe, il a connu un passé florissant mais, avec le changement climatique et la diminution des précipitations et des écosystèmes forestiers, il devient de plus en plus rare, à tel point qu'il figure sur les listes rouges des espèces menacées dans de nombreux États tels que la République tchèque, la Slovaquie, les républiques caucasiennes, la Grande-Bretagne et d'autres encore.",
+   "edibility": "La comestibilité du Bolet royal, jugée excellente, est légendaire. Il est consommé traditionnellement dans plusieurs régions d'Italie, là où il est inclus dans la liste des espèces pouvant être commercialisées à l'état frais et est très apprécié dans toutes les régions où il est encore présent et non menacé d'extinction. Sa chair a une excellente texture. Elle est tendre et jamais fibreuse. Légèrement parfumée, elle présente une excellente saveur sucrée, fongique et fruitée, ainsi qu'une odeur et un goût caractéristiques de brou de noix sur fond de saveur de Cèpe.\nSon classement de comestibilité ne connait qu'une seule exception ; R. Courtecuisse (2000) le donne toxique, mais ces anciens cas de rapports de toxicité isolés, comprenant ceux attribués de même à certains autres Butyriboletus, sont le résultat d'une confusion historique avec le toxique Bolet joli (Rubroboletus pulchrotinctus), l'espèce sœur du Bolet Satan (Rubroboletus satanas), décrite seulement dans les années 1980, qui présente des pores jaunes aux stades naissant et intermédiaire du développement du sporophore, et pouvant donc se confondre à ce stade avec le Bolet royal.\nLe Bolet royal est néanmoins sur la liste rouge dans de nombreux pays. En France, sa rareté devrait inciter à limiter la quantité de sporophores ramassés sur ses zones de pousse. C'est un comestible ramassé et consommé occasionellement .",
+   "lookalikes": "Le Bolet royal reste très reconnaissable avec son chapeau rose et sa chair jaune non bleuissante. La différence avec des espèces pouvant lui ressembler se fera surtout par la présence de bleuissement à la coupe :\n• Le Bolet faux royal (Butyriboletus fuscoroseus), pores bleuissants et chair bleuissante au niveau du chapeau à la coupe, chapeau vieux rose à fauve rougeâtre, stipe souvent orné d'une zone rose sur sa moitié inférieure. Comestible.\n• Le Bolet des Emile (Baorangia emileorum), espèce très rare à préserver, chapeau rouge carmin à rosé, moitié basse du stipe rouge, tubes souvent décurrents, bleuissant au niveau du stipe à la coupe. Sans interêt alimentaire.\n• Le Bolet joli (Rubroboletus pulchrotinctus), au chapeau rose feutré, aux pores jaunes ou orangés, au pied jaunâtre rosâtre et à la chair bleuissante, souvent plus vers le chapeau. Toxique."
+  },
+  "en": {
+   "intro": "Butyriboletus regius (formerly Boletus regius), commonly known as the royal bolete or red-capped butter bolete, is a basidiomycete species of fungus in the genus Butyriboletus. It has a pink cap, yellow flesh, and a reticulate pattern on the stem.\nThe mushroom is found in North America, Europe, and China. North America specimens stain blue when exposed to air, but European specimens do not, or only stain weakly. Both are edible and considered choice.",
+   "description": "The caps are convex or flat, reaching a diameter of 6–20 cm (2+1⁄4–7+3⁄4 in) wide. The cap surface is pink to red, occasionally with hints of yellow or brown, more so around the margin. Initially velvety to slightly tomentose (hairy) when young, these minute hairs tend to slough off with age, and the cap develops wrinkles and pits. The cap flesh is yellow, usually slowly and erratically bruising blue in North American specimens. In Europe, it does not stain when exposed to air or stains weakly.\nThe pores on the underside of the cap are angular and measure about 1–2 per millimetre. The color of the pore surface is bright yellow to start, but eventually darkens somewhat, and will stain blue with damage. The depth of the tubes comprising the pores extends to 0.8–2.5 cm (1⁄4–1 in).\nThe stem measures 5–14 cm (2–5+1⁄2 in) long and 2.5–6 cm (1–2+1⁄4 in) thick, typically with a thick, bulbous base. It is solid (i.e., not hollow), and a bright yellow color, often with reddish tones, particularly near the base of the stem. The stem surface can be covered with fine yellow reticulations either throughout its length, or just on the upper portion. The spore print is olive-brown. The smooth, hyaline (translucent) spores are roughly elliptical to somewhat fusoid (wider in the middle and tapering toward the ends) to more or less cylindrical, and have dimensions of 12–17 by 4–5 μm.\nChemical tests can be used to help identify B. regius in the field. The cap cuticle will stain a pale purple color if FeSO4 is applied; this same test will turn the flesh grayish.",
+   "habitat": "Butyriboletus regius is an ectomycorrhizal species with a broad host range, associating with oak and conifers, especially fir. The fruit bodies grow singly, scattered, or grouped together. In North America, they usually appear from August to November, although they also appear between May and June. The North American distribution includes the Pacific Northwest states of California, Oregon, and Washington, where its frequency of occurrence ranges from \"rare to locally abundant\". It is rare in Europe, appearing on the Regional Red List of several countries and being considered endangered in the Czech Republic. The species has also been recorded from China."
+  }
+ },
+ "photo": {
+  "file": "photos/butyriboletus-regius.webp",
+  "author": "Gerhard Koller (Gerhard) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_regius_37212.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q96637355",
+  "gbifTaxonKey": 7617313,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet royal",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240123761"
+  },
+  "englishWikipedia": {
+   "title": "Butyriboletus regius",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1296008845"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

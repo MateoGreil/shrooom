@@ -1,0 +1,109 @@
+{
+ "id": "lactarius-lignyotus",
+ "scientificName": "Lactarius lignyotus",
+ "scientificNameAuthorship": "Fr.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire velours",
+  "en": "Chocolate Milky"
+ },
+ "aliases": [
+  "Lactaire couleur de suie",
+  "Lactariella lignyota (Fr.) J.Schröt.",
+  "Lactarius geminus P.Karst.",
+  "Lactarius lignyotus f. gracilis Bres.",
+  "Lactarius lignyotus var. americanus A.H.Sm. & Hesler",
+  "Lactarius lignyotus var. canadensis A.H.Sm. & Hesler",
+  "Lactarius lignyotus var. hirtellus A.H.Sm. & Hesler",
+  "Lactarius lignyotus var. insignis A.H.Sm. & Hesler",
+  "Lactarius lignyotus var. parvulus A.H.Sm. & Hesler",
+  "Lactarius lignyotus var. tenuipes Peck",
+  "Lactifluus lignyotus (Fr.) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 4548,
+   "byMonth": [
+    19,
+    1,
+    3,
+    26,
+    5,
+    31,
+    405,
+    1779,
+    1872,
+    383,
+    20,
+    4
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lactarius lignyotus ou Lactaire velours ou Lactaire couleur de suie, est une espèce de champignonsbasidiomycètes de la famille des russulacées. Son épithète latine signifie \"cendré\". Il est réputé être un des meilleurs lactaires.",
+   "description": "• Chapeau 3 à 7–8 cm, convexe puis étalé et déprimé autour d'un petit mamelon. Cuticule mate, veloutée, brun bistre, non zonée contrairement à beaucoup de lactaires mais légèrement froncée radialement ; marge mince, enroulée au début, concolore.\n• Lames inégales, fourchues, décurrentes, blanches virant ocre clair par les spores vers la fin et rougissant aux endroits lésés.\n• Pied 4 à 8 cm, de la couleur du chapeau, resserré et plissé, voire alvéolé, au sommet.\n• Chair blanche, rougissant un peu à l'air, mince, cassante comme celle des russulacées mais cotonneuse et élastique. Lait blanc, aqueux, virant lentement couleur brique sur la chair. Saveur et odeur faibles.",
+   "habitat": "Le lactaire couleur de suie vient à l'automne, en moyenne montagne, sur terrains acides et notamment dans les sapinières. Vosges et Forêt-Noire sont notamment ses lieux de prédilection, on peut l'y trouver en troupes nombreuses.",
+   "edibility": "Il est réputé plus savoureux que les lactaires sanguins (sanguifluus, deliciosus, salmonicolor etc.) et serait donc la meilleure espèce du genre.",
+   "lookalikes": "Il ne peut guère se confondre, sans grand risque, qu'avec des espèces proches comme Lactarius picinus ou Lactarius fuliginus, dont les lames sont plus jaunes, mais se reconnaît facilement à son habitat, au contraste (rare chez les lactaires) entre le chapeau brun foncé et les lames blanches ainsi qu'à son pied plissé au sommet."
+  },
+  "en": {
+   "intro": "Lactarius lignyotus (chocolate milky) is a member of the large milk-cap genus Lactarius in the order Russulales. It was first described scientifically by Elias Magnus Fries in 1855.\nThe cap is up to 10 centimetres (4 in) wide and brown. The stalk is brown and white at the base. The flesh oozes a milky latex when split. It has a yellow or ochre spore print.\nIt can be found in coniferous woodland in eastern North America. It is considered edible, but of little interest."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-lignyotus.webp",
+  "author": "Gerhard Koller (Gerhard) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_lignyotus_41556_crop.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q80740",
+  "gbifTaxonKey": 7240050,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius lignyotus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=217452050"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius lignyotus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1233626401"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

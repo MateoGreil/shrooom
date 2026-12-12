@@ -1,0 +1,122 @@
+{
+ "id": "infundibulicybe-geotropa",
+ "scientificName": "Infundibulicybe geotropa",
+ "scientificNameAuthorship": "(Bull.) Harmaja",
+ "family": "Tricholomataceae",
+ "name": {
+  "fr": "Clitocybe géotrope",
+  "en": "Trooping Funnel"
+ },
+ "aliases": [
+  "Tête-de-moine",
+  "Clitocybe géotropa",
+  "Clitocybe geotropa",
+  "Clitocybe geotrope",
+  "Agaricus geotropus Bull.",
+  "Agaricus geotropus Bull. ex DC.",
+  "Agaricus gibbus subsp. major Fr.",
+  "Agaricus gibbus var. geotropus (Bull.) J.Becker",
+  "Agaricus gilvus var. geotropus (Bull.) Rabenh.",
+  "Agaricus infundibuliformis var. major (Fr.) Berk.",
+  "Agaricus pileolarius Sowerby",
+  "Clitocybe gangraenosa var. nigrescens (Lasch.) Cooke",
+  "Clitocybe geotropa (Bull.) Quél.",
+  "Clitocybe geotropa var. minor Singer",
+  "Clitocybe geotropa var. subinvoluta (W.G.Sm.)",
+  "Clitocybe gilva var. geotropa (Bull.) P.Kumm.",
+  "Omphalia geotropa (Bull.) Quél."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 13119,
+   "byMonth": [
+    178,
+    14,
+    6,
+    75,
+    18,
+    35,
+    49,
+    221,
+    1474,
+    5528,
+    4537,
+    984
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Infundibulicybe geotropa, la Tête-de-moine, est une espèce de champignonsbasidiomycètes du genreInfundibulicybe (genre placé par la phylogénétique entre deux clades : Marasmioïde et Tricholomatoïde).",
+   "description": "Hyménophore : chapeau de 7 à 20 cm, à l'état juvénile présente un aspect en forme de quille, puis il devient convexe à vaguement conico-campanulé devenant ensuite adulte plat et mamelonné puis se creusant en entonnoir, à marge lisse se fissurant à l'humidité, il se développe généralement en groupes de quelques individus, en cercles ou en lignes.\nCuticule : de couleur crème à beige ou cannelle à brun clair voire ocre pâle\nLames : fines et fortement décurrentes, à lamelles ou lamellules intercalées, de couleur crème à beige\nStipe : pied : solide, fibreux en surface, d'abord très renflé en forme de quille puis s'affinant et s'étirant en restant plus épais vers la base qui est feutrée, de même couleur que le chapeau; le pied ne porte pas d'anneau.\nSporée : spores blanches\nOdeur : cyanique ou de flouve (comme certains foins odorants) intense et parfois lourde, parfois mêlée à de vagues relents fétides sur la fin.",
+   "habitat": "Il pousse sur le sol dans les forêts caducifoliées jusqu'aux premières gelées, bois de feuillus bien aérés, en lisière et clairière de ceux-ci, mais aussi dans les prairies les bordant, plus rarement sous résineux, il apprécie les sols calcaires.",
+   "edibility": "C'est un comestible de valeur moyenne, dont le pied fibreux et généralement rejeté, devient assez coriace s'il n'est pas dégusté à l'état juvénile."
+  },
+  "en": {
+   "intro": "Infundibulicybe geotropa, also known as the trooping funnel or monk's head, is a large funnel-shaped mushroom with a sturdy cream or buff colour. It grows widely in Europe and (less commonly) in North America in mixed woodlands, often in troops or fairy rings, one of which is over half a mile wide. Although edible, it could be confused with some poisonous species of similar colouration and size.",
+   "description": "A cream- or buff-coloured mushroom, the cap may reach 20 cm (8 in) in diameter. It has a prominent boss and looks small in relation to the large stem in young specimens. As the mushroom ages, the cap changes from convex with inrolled margins to more funnel shaped. The decurrent gills are the same colour as the cap. The stipe is bulbous, larger at the base and 10–20 cm (4–8 in) high. The spore print is white. There is a sweet smell, which has been likened to the odour of bitter almonds. The white flesh is firm in young specimens.",
+   "habitat": "Trooping funnel is found in mixed woodlands, especially grassy clearings, in autumn. Often gregarious, it can form fairy rings, and has a complex mycelium. It is abundant and widespread in Europe (August to November), and less common in North America.\nOne fairy ring in Belfort, eastern France, has been reported at over half a mile in diameter and estimated at 800 years of age. It is thought to be the largest known fairy ring.",
+   "edibility": "Only young mushrooms are recommended for eating, as older ones lose their pleasant taste, and the flesh becomes leathery in consistency. The stipes of all aged specimens are generally discarded. The fungus is popular in northern Italy, where it is roasted or cooked in stews and frittatas, or preserved in oil.",
+   "lookalikes": "It can be mistaken for the similar-coloured and also edible miller (Clitopilus prunulus), but the latter species has pink spores. However, there are a number of similar white or pale mushrooms which are poisonous; young specimens of Entoloma sinuatum can be distinguished by their sinuate gills and mealy smell. The unpleasant-tasting Melanoleuca grammopodia is similar, but has a more pale brownish cap and musky odour."
+  }
+ },
+ "photo": {
+  "file": "photos/infundibulicybe-geotropa.webp",
+  "author": "Achim Lammerts (Syntaxys)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025-10-26_D500-1240_Achim-Lammerts_Infundibulicybe-geotropa.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1478465",
+  "gbifTaxonKey": 9186073,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Infundibulicybe geotropa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=201023483"
+  },
+  "englishWikipedia": {
+   "title": "Infundibulicybe geotropa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1318862415"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

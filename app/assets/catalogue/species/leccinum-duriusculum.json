@@ -1,0 +1,124 @@
+{
+ "id": "leccinum-duriusculum",
+ "scientificName": "Leccinum duriusculum",
+ "scientificNameAuthorship": "(Schulzer ex Kalchbr.) Singer",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet rude des trembles",
+  "en": "Slate Bolete"
+ },
+ "aliases": [
+  "Bolet des peupliers",
+  "Boletus duriusculus Schulz.",
+  "Boletus duriusculus Schulzer ex Kalchbr.",
+  "Boletus nigrescens Heinr.Huber, 1935",
+  "Boletus populinus Smotl.",
+  "Boletus rufus (Schulzer ex Kalchbr.) Bataille",
+  "Boletus rufus subsp. duriusculus (Schulzer ex Kalchbr.) Maubl.",
+  "Boletus scaber var. duriusculus (Schulzer ex Kalchbr.) Bigeard & Guillemin",
+  "Boletus scaber var. duriusculus (Schulzer ex Kalchbr.) Jacz.",
+  "Gyroporus duriusculus (Schulzer ex Kalchbr.) Quél.",
+  "Gyroporus rufus var. duriusculus (Schulzer ex Kalchbr.) Quél.",
+  "Krombholzia aurantiaca f. duriuscula (Schulzer ex Kalchbr.) Vassilkov",
+  "Krombholzia aurantiaca subsp. duriuscula Maire",
+  "Krombholzia duriuscula (Schulzer ex Kalchbr.) E.-J.Gilbert",
+  "Krombholziella duriuscula (Kalchbr.) Anon.",
+  "Krombholziella duriuscula (Schulzer ex Kalchbr.) Imler",
+  "Leccinum duriusculum f. robustum Lannoy & Estadès",
+  "Leccinum duriusculum f. tenerum Estadès & Bidaud",
+  "Leccinum duriusculum var. populinum J.Hlavácek",
+  "Leccinum duriusculum var. salicinum Wichanský",
+  "Suillus duriusculus (Schulzer ex Kalchbr.) Kuntze",
+  "Trashypus duriusculus (Schulzer) Konrad & Maubl."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2662,
+   "byMonth": [
+    18,
+    0,
+    1,
+    78,
+    40,
+    130,
+    342,
+    591,
+    847,
+    499,
+    107,
+    9
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leccinum duriusculum, le Bolet rude des trembles ou Bolet des peupliers, est une espèce de champignons (Fungi) basidiomycètes du genre Leccinum dans la famille des Boletaceae. Il est caractérisé par son habitat sous peupliers tremble, sa chair rosissante-grisonnante à la coupe et la base de son pied souvent tachée de bleu.",
+   "description": "Les bolets sont des champignons dont l'hyménophore à tubes, terminés par des pores, se sépare facilement de la chair du chapeau, avec un pied central assez épais et une chair compacte. Ils ont un chapeau rond, recouvert d'une cuticule, devenant convexe à mesure qu’ils vieillissent. Les caractéristiques morphologiques de L. duriusculum sont les suivantes :\nSon chapeau mesurant 7 à 15 cm est de forme hémisphérique puis convexe pulviné. Sa surface est lisse ou finement verruqueuse, mate, visqueuse par temps humide. Sa marge est obtuse, légèrement débordante. Il est de couleur gris-brun, brun grisâtre, café au lait, roussâtre à brun rougeâtre.\nL'hyménophore présente des pores fins, blancs puis grisâtres à grisâtres-rosâtres, brunissants au toucher. Les tubes sont longs de 15 à 30 mm, concolores, largement adnés.\nSon stipe mesure 7 à 16 cm x 2 à 5-5 cm, de forme cylindrique à ventru à base amincie, plein puis farci avec l'âge. Il est orné de squames grisâtres sur fond blanchâtre à ocre sale. La base est souvent tachée de bleuâtre. En effet, le pied de L. duriusculum est souvent plus trapu que ceux des autres Bolets rudes (Leccinum), particulièrement chez sa forme robustum qui pousse cette particularité à l'extrême.\nLa chair est blanchâtre, épaisse, rose à la coupe puis finalement gris noirâtre. Elle est souvent tachée de bleuâtre à la base du stipe. Sa saveur est douce et son odeur est faible. La sporée est jaune brunâtre.\nSa chair devient rouge intense au formol.\nSes spores sont elliptiques, lisses, guttulées, jaune pâle aux dimensions variables selon les récoltes et les auteurs : 9,2-12,6 x 3,4-5,8 (Breitenbach) ; 13-17 x 5-6 (Moser) ; 16-20 x 5-7 (Bon).\nLes basides sont clavées, tétrasporiques, non bouclées. Les cheilocystides et les pleurocystides sont fusiformes ventrues à sommet légèrement incrusté.\nLa cuticule est trichodermique, à hyphes non bouclées enchevêtrées à extrémités dressées, larges de 6-12 µm, incrustées de brun au sommet.",
+   "habitat": "Le Bolet rude des trembles est un champignon mycorhizien. On le rencontre sous les peupliers (Populus), surtout sous peuplier tremble (Populus tremula) et peuplier blanc (Populus alba).",
+   "edibility": "Le Bolet rude des trembles est comestible. Comme toutes les espèces de Leccinum au sens large, son pied fibreux et indigeste est souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Les Bolets rudes sont à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. Sa taille le rendant particulièrement intéressant pour un Leccinum, il est consommé occasionnellement , parfois de façon accidentelle en confusion avec un Cèpe.",
+   "lookalikes": "• Le Bolet rude (Leccinum scabrum), qui n'a pas de taches bleues à la base, sa chair est immuable et il vient sous bouleaux. Comestible.\n• Le Bolet ramoneur (Leccinum variicolor), qui a un chapeau marbré plus foncé et vient sous bouleaux. Rare, sans intérêt alimentaire.\n• Le Bolet rude à base bleue (Leccinum cyaneobasileucum), qui est bien plus pâle et vient sous bouleaux. Rare, sans intérêt alimentaire.\n• Le Bolet rude des schistes (Leccinum schistophilum), qui vient sur terrain schisteux sous bouleaux. Rare, sans intérêt alimentaire.\n• Le Bolet rude des bouleaux nains (Leccinum rotundifoliae), qui est plus pâle et vient sous bouleaux nains. Rare, sans intérêt alimentaire.\n• Les Cèpes (B. edulis, B. aereus, B. pinophilus, B. aestivalis) dont le pied est réticulé et non pas squamuleux et dont la chair est immuable (na change pas de couleur à la coupe). Comestibles réputés."
+  },
+  "en": {
+   "intro": "Leccinum duriusculum is a bolete mushroom in the genus Leccinum. Originally called Boletus duriusculus by Hungarian–Croatian mycologist Stephan Schulzer von Müggenburg in 1874, it was transferred to Leccinum by Rolf Singer in 1947."
+  }
+ },
+ "photo": {
+  "file": "photos/leccinum-duriusculum.webp",
+  "author": "Gerhard Koller (Gerhard)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Leccinum_duriusculum_254194.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2360294",
+  "gbifTaxonKey": 8562027,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Leccinum duriusculum",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=224508169"
+  },
+  "englishWikipedia": {
+   "title": "Leccinum duriusculum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1251128727"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

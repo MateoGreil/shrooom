@@ -1,0 +1,94 @@
+{
+ "id": "lactarius-paradoxus",
+ "scientificName": "Lactarius paradoxus",
+ "scientificNameAuthorship": "Beardslee & Burl.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": null,
+  "en": "Silver-blue Milkcap"
+ },
+ "aliases": [],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "World",
+  "observations": {
+   "total": 1161,
+   "byMonth": [
+    76,
+    6,
+    2,
+    2,
+    15,
+    18,
+    46,
+    85,
+    124,
+    386,
+    211,
+    190
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le Lactaire paradoxal, Lactarius paradoxus, est une espèce de champignonsbasidiomycètes de la famille des Russulaceae."
+  },
+  "en": {
+   "intro": "Lactarius paradoxus is a North American member of the large milk-cap genus, Lactarius, in the order Russulales. The mushroom is blue-green to gray, staining green and bleeding red latex. It is edible but becomes bitter with age.",
+   "description": "The cap is blue-green to gray and 4–8 centimetres (1+1⁄2–3+1⁄4 in) wide. The stipe is 1.5–3.5 cm (1⁄2–1+1⁄2 in) long and up to 1.3 cm wide.\nWhen damaged, the mushroom stains green and bleeds dark red latex. The flesh is bluish white, odorless, and mild tasting to slightly bitter. The spore print is light yellowish.",
+   "habitat": "Fruiting from early fall to late winter, the species is found in the southern and eastern United States. It appears in grass and under pines. It is mycorrhizal with pine and oak.",
+   "edibility": "The species is edible and mild, but bitter if too old.",
+   "lookalikes": "Lactarius indigo looks similar, but with a blue latex.Lactarius rubrilacteus has a reddish latex and does not appear blue. Additionally, L. chelidonium and L. subpurpureus are similar."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-paradoxus.webp",
+  "author": "Jason Hollinger",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2007-11-10_Lactarius_paradoxus_1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1944272",
+  "gbifTaxonKey": 5463479,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius paradoxus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=226984380"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius paradoxus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1325637448"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

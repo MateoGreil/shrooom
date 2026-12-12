@@ -1,0 +1,153 @@
+{
+ "id": "lactarius-torminosus",
+ "scientificName": "Lactarius torminosus",
+ "scientificNameAuthorship": "(Schaeff.) Pers.",
+ "family": "Russulaceae",
+ "name": {
+  "fr": "Lactaire à toison",
+  "en": "Woolly Milkcap"
+ },
+ "aliases": [
+  "Lactaire aux coliques",
+  "Lactaire aux tranchées",
+  "Agaricus cilicioides Fr.",
+  "Agaricus intermedius (Krombh. ex Sacc.) Mussat",
+  "Agaricus lactifluus subsp. torminosus (Schaeff.) Pers., 1801",
+  "Agaricus lactifluus var. torminosus",
+  "Agaricus torminosus Schaeff.",
+  "Galorrheus cilicioides (Fr.) P.Kumm.",
+  "Galorrheus torminosus (Schaeff.) P.Kumm.",
+  "Lactarius cilicioides (Fr.) Fr.",
+  "Lactarius cilicioides subsp. intermedius Krombh.",
+  "Lactarius cilicioides subsp. intermedius Krombh. ex Sacc.",
+  "Lactarius cilicioides var. albus Peck",
+  "Lactarius cilicioides var. intermedius (Berk. & Broome) Rea",
+  "Lactarius citriolens var. intermedius",
+  "Lactarius intermedius Krombh.",
+  "Lactarius intermedius Krombh. ex Berk. & Broome",
+  "Lactarius nordmanensis A.H.Sm.",
+  "Lactarius torminosus (Schaeff.) Gray",
+  "Lactarius torminosus f. albida Killerm.",
+  "Lactarius torminosus subsp. cilicioides (Fr.) Konrad & Maubl.",
+  "Lactarius torminosus subsp. sublateritius Kühner & Romagn., 1954",
+  "Lactarius torminosus subsp. torminosus",
+  "Lactarius torminosus var. cilicioides (Fr.) Quél.",
+  "Lactarius torminosus var. gracillimus J.E.Lange",
+  "Lactarius torminosus var. nordmanensis (A.H.Sm.) Hesler & A.H.Sm.",
+  "Lactarius torminosus var. sublateritius Kühner & Romagn.",
+  "Lactifluus cilicioides (Fr.) Kuntze",
+  "Lactifluus intermedius Krombh.",
+  "Lactifluus intermedius Krombh. ex Kuntze",
+  "Lactifluus torminosus (Schaeff.) Kuntze",
+  "SH1519107.08FU",
+  "SH1519180.08FU",
+  "SH1519236.08FU",
+  "SH176413.07FU",
+  "SH176436.07FU",
+  "SH176449.07FU",
+  "SH176456.07FU",
+  "SH176458.07FU",
+  "SH220109.07FU",
+  "SH220148.07FU",
+  "SH220158.07FU",
+  "SH220174.07FU",
+  "SH643592.07FU"
+ ],
+ "edibility": {
+  "value": "disputed",
+  "conflict": true,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q4317894"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 21296,
+   "byMonth": [
+    37,
+    3,
+    7,
+    10,
+    15,
+    39,
+    294,
+    3951,
+    10078,
+    6095,
+    686,
+    81
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Lactarius torminosus, Lactaire à toison, Lactaire aux coliques, Lactaire aux tranchées, est une espèce de grands champignonsbasidiomycètes du genre Lactarius. Il s'agit d'un champignon commun et largement diffusé, en Afrique du Nord, Asie du Nord, Europe du Nord et Amérique du Nord. L. torminosus est une espèce mycorhizienne, associée avec divers arbres, le plus souvent des bouleaux ; ses sporophores se développent à la surface du sol, seuls ou en groupes dans les forêts mixtes.",
+   "description": "Les chapeaux de L. torminosus sont convexes avec une dépression centrale, et atteignent un diamètre jusqu'à 10 cm. Leur couleur est un mélange de tons de rose et d'ocre, parfois avec des zones concentriques de teintes plus foncées. Le bord du chapeau est roulé vers l'intérieur, et quand il est jeune, hirsute. La face inférieure des chapeaux est étroite, de couleur chair, les lames se pressent en étroite collaboration. C'est sur ces surfaces fertiles que les cellules porteuses de spores, les basides se trouvent. Le pied cylindrique est d'une couleur chair pâle avec une surface finement duveteuse, atteignant une longueur jusqu'à 8 cm et une épaisseur de 0,6–2 cm. Lorsqu'elles sont coupées ou blessées, les fructifications laissent échapper un latex blanc qui ne change pas de couleur lors de l'exposition à l'air. La variété normandensis, en revanche, a un latex qui passe du blanc au jaune.",
+   "edibility": "Bien qu'il soit apprécié pour sa saveur poivrée et mangé après une préparation adéquate en Russie et en Finlande, il est très irritant pour le système digestif lorsqu'il est consommé cru. Les toxines responsables de la saveur âcre sont détruites par la cuisson. Des études ont identifié plusieurs produits chimiques présents dans ces champignons, y compris l'ergostérol et ses dérivés, et le velleral, un composé piquant considéré comme responsable de la toxicité du champignon cru."
+  },
+  "en": {
+   "intro": "Lactarius torminosus, commonly known as the woolly milkcap or the bearded milkcap, is a large species of agaric fungus. It was first described scientifically by Jacob Christian Schäffer in 1774 as an Agaricus, and later transferred to the genus Lactarius in 1821 by Samuel Frederick Gray. L. torminosus officially became the type species of Lactarius in 2011 after molecular studies prompted the taxonomic reshuffling of species between several Russulaceae genera.\nThe caps are convex with a central depression, and attain a diameter of up to 10 cm (4 in). A blend of pink and ochre hues, the cap sometimes has concentric zones of alternating lighter and darker shades. The edge of the cap is rolled inward, and shaggy when young. On the underside of the cap are narrow flesh-colored gills that are crowded closely together. The cylindrical stem is a pale flesh color with a delicately downy surface and brittle flesh; it is up to 8 cm (3 in) long and 0.6–2 cm (1⁄4–3⁄4 in) thick. When cut or injured, the fruit bodies ooze a bitter white latex that does not change color upon exposure to air. The varietynordmanensis, in contrast, has latex that changes from white to yellow. Similar species like L. pubescens or L. villosus differ in morphology and coloration, as well as microscopic characteristics like spore shape and size.\nA common and widely distributed species, L. torminosusmushrooms form on the ground singly or in groups in mixed forests of both the Old World and North America. A mycorrhizal species, it associates with various trees, most commonly birch. The species is highly irritating to the digestive system when eaten raw. The toxins, also responsible for the strongly bitter or acrid taste, are destroyed by cooking. It is valued for its peppery flavor and eaten in Russia and Finland. Studies have identified several chemicals present in the mushrooms, including ergosterol and derivatives thereof, and the pungent-tasting velleral.",
+   "description": "The cap is initially convex, but as it matures the center forms a depression and the outer edges rise until it assumes the shape of a shallow funnel; its final width is typically between 2 and 12 cm (3⁄4 and 4+3⁄4 in). The cap margin is strongly curled inward; when young, it is tomentose (covered with a thick matting of hairs), forming a veil-like structure that partly covers up the gills. This tomentum diminishes with age. The cap surface is at first similarly tomentose, but eventually, the hairs wear off, leaving the surface more or less smooth. The surface starts off somewhat sticky with clear concentric rings of darker shade (a zonate pattern); these rings, especially the outer ones, usually fade in maturity. The cap color is pinkish-orange to pale dull pink, becoming orange to whitish toward the margin as the pink gradually fades. The white to flesh-colored flesh is firm and brittle, but becomes flaccid in age. The latex that is produced when the mushroom tissue is cut or injured is white to cream, and does not change color with prolonged exposure to air, nor does it stain the gills. It has an acrid taste, with a slight to pungent odor.\nThe gills are subdecurrent (running only a small way down the length of the stem), close to crowded together, narrow, and sometimes forked near the stem. Their color is whitish, becoming pink-tinged, turning pale tan with age. The adult stem is 1.5–8 cm (1⁄2–3 in) long, 0.6–2 cm (1⁄4–3⁄4 in) thick, fragile, more or less equal in width throughout, and cylindrical or narrowed at the base. Its surface is dry, and either smooth to pruinose (covered with a very fine whitish powder on the surface). The color ranges from pale light pink to yellowish-tinged or slightly pinkish-orange to orange-white, sometimes spotted. The interior of the stem is firm, beige white, and filled with a soft pith, but it eventually becomes hollow. Occasionally, white mycelium is visible at the base of the stem where it meets the ground.\nThe fruit body formation of L. torminosus is pileostipitocarpic. In this type of development, the hymenium forms early on the underside of the cap and upper stem of the mushroom primordium. As the cap enlarges, the margin, made of flaring filamentous hyphae that grow outward and downward, tends to curve inward, eventually forming a flap of tissue roughly parallel to the stem surface. As further development takes place, these hyphae make contact with and adhere to the hymenial surface of the stem, covering basidia and macrocystidia (very long cystidia) already present. The junction between the two tissues produces a cavity that provides some temporary protection to the basidia, although they are already fertile when the cap margin starts to grow.\nThe spore print of L. torminosus is cream to pale yellow, and the spores 8–10.2 by 5.8–6.6 μm, roughly spherical to broadly elliptical in side view, and hyaline (translucent). Only the ornamentation on their surface is amyloid; it is partially reticulate (network-like) with interrupted ridges roughly 0.5–0.7 μm high, and a few isolated warts. Spores have a conspicuous apiculus, demarcating where it was once attached to the basidia via the sterigma. The basidia are four-spored, hyaline and club-shaped to cylindrical, measuring 30–47.7 by 7.3–8.2 μm.\nPleurocystidia are present only in the form of macrocystidia embedded and originating in the hymenium and just below it, they reach 40.3–80.0 by 5.1–9.5 μm. Macrocystidia are abundant in the hymenium. Characterized by their spindle-shaped to ventricose (swollen on one side) form that gradually tapers in width, they have granular hyaline contents. Gill edge cystidia (cheilocystidia) are smaller: 30–52 by 4.5–8.0 μm. The cap cuticle is made of gelatinized, interwoven hyphae arranged more or less parallel to the cap surface (a form known as ixocutis); the thin-walled, threadlike hyphae of this layer are 2.5–7.3 μm wide.\nLactarius nordmanensis was described by Alexander Smith in 1960 to account for a North American species closely resembling L. torminosus in appearance, but with a slightly larger range of spore sizes (9–11 by 6.5–8 μm). In contrast to the unchanging latex of L. torminosus, L. nordmanensis has whitish latex that slowly changes to pale yellow upon exposure to air; the latex also stains mushroom tissues and paper yellow. Hesler and Smith reduced L. nordmanensis to the status of a variety under L. torminosus in 1979.Lactarius torminosus var. nordmanensis has been recorded from California,Idaho, Michigan, and Wisconsin in the United States, Quebec in Canada, and Switzerland. The variety resembles Lactarius pubescens var. betulae, but differs in its longer pleurocystidia, larger spores with slightly different spore ornamentation, and strongly burning acrid taste. The holotype specimen of L. torminosus var. nordmanensis was collected by Smith in 1956 near Nordman, Idaho.",
+   "habitat": "Lactarius torminosus is found in northern temperate and boreal climates, penetrating sometimes into subarctic regions. It has been recorded from North Africa, northern Asia, Europe, and is common in North America, where it sometimes grows with aspen (Populus species). The North American distribution extends north into the Yukon and Alaska and south to Mexico.",
+   "edibility": "\"Its taste is biting, worse than Cayenne pepper ... Unless he possessed a stomach built for the purpose, the man who touched such food as this would have a singularly bad time before him.\"\n— Jean-Henri Fabre\nThe intensely peppery taste of the raw mushroom can blister the tongue if sampled in excess. Some authors have reported the species as outright poisonous, or causing \"mild to fatal gastroenteritis\". In a 1930 publication, Hans Steidle reported that although the mushroom was not toxic to \"unicellular and cold-blooded organisms\" when ingested, the liquid extract and the pressed juice of the fruit bodies, when injected under the skin of a frog, resulted in disturbed breathing, paralysis, and eventually death. Symptoms that are typically experienced after consuming raw mushrooms include nausea, vomiting, and severe diarrhea starting about one hour after ingestion. This combination can lead to dehydration, muscle spasms, and circulatory collapse. The gastroenteritis will usually resolve without treatment in a couple of days.",
+   "lookalikes": "The woolly cap margin, pinkish tones in the cap, acrid latex, and association with birch are reliable field characteristics to help identify L. torminosus. However, there are several hairy Lactarius species with which it is often confused, and sometimes examination of microscopic characteristics is necessary to distinguish between them. The closely related L. torminosulus is a dwarf version of L. torminosus, an arctic species associated with the birches Betula nana or B. glandulosa. Immature fruit bodies of L. scrobiculatus resemble L. torminosus, but they have a white latex that soon turns yellow upon exposure to air, and their stems have shiny depressed spots. The caps of the poorly known species L. cilicioides are not zonate, and its spores are smaller. L. pubescens is physically quite similar, but can be distinguished by its paler color and smaller spores (6.0–7.5 by 5.0–6.5 μm).L. controversus has a cap margin that is not as hairy, whitish to cream-colored gills, and larger spores measuring 7.5–10 by 6–7.5 μm.L. mairei has a coloration similar to L. torminosus, but is rarer and typically found associated with oak trees on calcareous soil. Known only from North Carolina and western Canada,L. subtorminosus was named for its similarity to L. torminosus. It can be distinguished by its mild-tasting latex and smaller, roughly spherical spores measuring 5.5–7 by 5.5–6.5 μm. In North America, L. psammicola grows with eastern hardwoods and L. subvillosus appears in tanoak-madrone woodland."
+  }
+ },
+ "photo": {
+  "file": "photos/lactarius-torminosus.webp",
+  "author": "Strobilomyces",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lactarius_torminosus_041031w.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q865540",
+  "gbifTaxonKey": 8122710,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Lactarius torminosus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=203134471"
+  },
+  "englishWikipedia": {
+   "title": "Lactarius torminosus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384689844"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

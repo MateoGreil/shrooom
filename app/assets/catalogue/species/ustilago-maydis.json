@@ -1,0 +1,100 @@
+{
+ "id": "ustilago-maydis",
+ "scientificName": "Ustilago maydis",
+ "scientificNameAuthorship": "(Pers.) Roussel",
+ "family": "Ustilaginaceae",
+ "name": {
+  "fr": "Charbon du maïs",
+  "en": "Corn Smut"
+ },
+ "aliases": [
+  "Cuitlacoche",
+  "Ustilago maydis",
+  "Charbon du mais",
+  "Huitlacoche"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 1566,
+   "byMonth": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    4,
+    91,
+    708,
+    656,
+    99,
+    5,
+    2
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Le charbon du maïs est une maladie du maïs causée par un champignon pathogène, Ustilago maydis.\nAu Mexique, les grains infectés sont appelés huitlacoche ; ils sont considérés comme un mets recherché. Il y est vendu sur les marchés, tandis que d'autres régions du monde (y compris les États-Unis) continuent de rejeter ce produit comme ingrédient alimentaire.\nUstilago maydis attaque aussi bien le maïs (Zea mays) que le genre voisin téosinte (Euchlena mexicana). Bien qu'il soit capable d'infecter n'importe quelle partie de la plante, les attaques les plus fréquentes touchent les ovaires et transforment les grains normaux de l'épi de maïs en grandes tumeurs difformes analogues à des champignons. Les spores noires produites par ces tumeurs donnent à l'épi un aspect roussi et brûlé. De fait, le nom du genre Ustilago dérive du verbe latinustilare (brûler)."
+  },
+  "en": {
+   "intro": "Corn smut is a plant disease caused by the pathogenic fungus Mycosarcoma maydis, synonymUstilago maydis. One of several cereal crop pathogens called smut, the fungus forms galls on all above-ground parts of corn species such as maize and teosinte. The infected corn is edible; in Mexico, it is considered a delicacy, called huitlacoche, often eaten as a filling in quesadillas and other tortilla-based dishes, as well as in soups.",
+   "description": "The fungus infects all parts of the host plant by invading the ovaries of its host. The infection causes the corn kernels to swell up into tumor-like galls, wherein the tissues, texture, and developmental pattern are mushroom-like. The galls grow to 4 to 5 inches in diameter. These galls are made up of hypertrophied cells of the infected plant, along with resulting fungal threads and blue-black spores. These dark-colored spores give the cob a burned, scorched appearance; the charred look is the origin of the fungus’s name Ustilago, derived from the Latin root word ustilare, meaning \"to burn\".\nWhen grown in the lab on very simple media, M. maydis behaves like baker's yeast, forming single cells called sporidia. These cells multiply by budding off daughter cells. When two compatible sporidia meet on the surface of the plant, however, they switch to a different mode of growth. First, they produce one or another pheromone, and begin producing one or the other type of pheromone receptor; this depends on mating typea or b, as determined by alleles at two unlinked mating loci. If this signaling is successful, they then send out conjugation tubes to find each other, after which they fuse and make a hypha to enter the corn plant. Hyphae growing in the plant are dikaryotic; they possess two haploid nuclei per hyphal compartment. In contrast to sporidia, the dikaryotic phase of M. maydis only occurs during successful infection of a corn plant, and cannot be maintained in the laboratory.\nMature tumors release spores that are dispersed by rain and wind. Under appropriate conditions, a metabasidium is formed in which meiosis occurs. Resulting haploid nuclei migrate into elongated single cells. These cells detach from the metabasidium to become the sporidia, thus completing the life cycle.",
+   "habitat": "Proliferation of the fungus inside the plant leads to disease symptoms such as chlorosis, anthocyanin formation, reduced growth, and the appearance of tumors harboring the developing teliospores. These teliospores help to overwinter the pathogen into the next season. They survive in the soil.\nPlants have evolved efficient defense systems against pathogenic microbes. A rapid plant defense reaction after pathogen attack is the oxidative burst, which involves the production of reactive oxygen species at the site of the attempted invasion. As a pathogen, M. maydis can respond by an oxidative stress response, regulated by gene YAP1. This response protects M. maydis from the host attack and is necessary for the pathogen's virulence. Moreover, M. maydis has a well-established recombinational DNA repair system. This repair system involves a homolog of Rad51 that has a very similar sequence and size to its mammalian counterparts. This system also involves a protein, Rec2, that is more distantly related to Rad51 and Brh2 proteins, and is a streamlined version of the mammalian Breast Cancer 2 (BRCA2) protein. When any of these proteins is inactivated, sensitivity of M. maydis to DNA damaging agents is increased. Also, mitotic recombination becomes deficient, mutation frequency increases, and meiosis fails to complete. These observations suggest that recombinational repair during mitosis and meiosis in M. maydis may assist the pathogen in surviving DNA damage arising from the host's oxidative defensive response to infection, as well as from other DNA damaging agents.\nM. maydis is known to produce four Gα proteins, and one each of Gβ and Gγ."
+  }
+ },
+ "photo": {
+  "file": "photos/ustilago-maydis.webp",
+  "author": "Kai Hirdes",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Builenbrand_cyclus_(Ustilago_maydis_life_cycle).jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q1430040",
+  "gbifTaxonKey": 8092646,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Charbon du maïs",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239892640"
+  },
+  "englishWikipedia": {
+   "title": "Corn smut",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1389010022"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

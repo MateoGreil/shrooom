@@ -1,0 +1,127 @@
+{
+ "id": "chlorophyllum-rhacodes",
+ "scientificName": "Chlorophyllum rhacodes",
+ "scientificNameAuthorship": "(Vittad.) Vellinga",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Lépiote déguenillée",
+  "en": "Shaggy Parasol"
+ },
+ "aliases": [
+  "Coulemelle rougissante",
+  "Lépiote vénéneuse",
+  "Macrolepiota rhacodes",
+  "Lepiote deguenillee",
+  "Chlorophyllum rhacodes",
+  "Agaricus procerus subsp. rhacodes (Vittad.) Rabenh.",
+  "Agaricus procerus var. rhacodes (Vittad.) Rabenh.",
+  "Agaricus rhacodes Vittad.",
+  "Agaricus rhacodes var. candidus Bagl.",
+  "Lepiota procera var. rhacodes (Vittad.) Massee",
+  "Lepiota procera var. rhacodes (Vittad.) Quél.",
+  "Lepiota rhacodes (Fr.) Sacc.",
+  "Lepiota rhacodes (Vittad.) Quél.",
+  "Lepiota rhacodes f. riograndensis Rick",
+  "Lepiotophyllum rhacodes (Vittad.) Locq., 1942",
+  "Leucocoprinus rhacodes (Vittad.) Pat.",
+  "Macrolepiota rachodes var. rachodes",
+  "Macrolepiota rhacodes (Vittad.) Singer"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution",
+   "choice"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q19888537"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 14188,
+   "byMonth": [
+    131,
+    8,
+    12,
+    11,
+    53,
+    177,
+    355,
+    941,
+    3439,
+    5985,
+    2671,
+    405
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "La Lépiote déguenillée ou Coulemelle rougissante, appelée Chlorophyllum rhacodes depuis 2002 (anciennement Lepiota rhacodes), est une espèce de champignonsbasidiomycètes de la famille des Agaricaceae, caractérisée par un chapeau couvert d'écailles laineuses et recourbées.\nLe genre Chlorophyllum est issu d'un des deux clades (tribus) de l'ancien genreMacrolepiota. Comme la plupart des macrolépiotes, cette espèce est comestible.",
+   "description": "La lépiote déguenillée est un champignon avec un chapeau (8-18 cm) ovoïde à l'état jeune, s’aplanissant avec l’âge pour devenir légèrement bombé, de couleur gris beige à brun ocre. Squameux, il est couvert d’écailles laineuses recourbées (mèches retroussées brun terne ou brun-gris sur fond à peine plus pâle, seul le centre restant lisse), avec des lames blanches très serrées rougissant au toucher et un long pied (10-20 × 1-1,5 cm) bulbeux, lisse et creux de couleur grise portant un anneau double, épais, coulissant, lisse et blanchâtre.\nSa chair est blanche, épaisse et tendre. Elle a une odeur agréable et une saveur douce. Tout le champignon se colore de rouge vif et safrané au grattage, à la coupe ou à la flétrissure puis il brunit. Il pousse aussi bien sur les sols des bois de feuillus que dans les bois de conifères, mais aussi dans les prairies situées à l’orée des bois, de la fin de l’été à l’automne."
+  },
+  "en": {
+   "intro": "Chlorophyllum rhacodes, one of at least 3 mushrooms commonly known as shaggy parasol, is a large saprobic mushroom in the family Agaricaceae.",
+   "description": "The cap measures 5 to 16 centimetres (2.0 to 6.3 in) across (occasionally up to 20 centimetres (7.9 in)), starting rounded to convex before expanding to broadly convex or flat. In young buttons the surface is smooth and brown to orangish-brown; as it expands, the cuticle breaks into concentric, shaggy brown scales over a starkly contrasting white to cream fibrillose ground, leaving a smooth brown central disc."
+  }
+ },
+ "photo": {
+  "file": "photos/chlorophyllum-rhacodes.webp",
+  "author": "Dominicus Johannes Bergsma",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Knolparasolzwammen._09-11-2023._(d.j.b).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q757119",
+  "gbifTaxonKey": 5955395,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Chlorophyllum rhacodes",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242135709"
+  },
+  "englishWikipedia": {
+   "title": "Chlorophyllum rhacodes",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390360677"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "id": "pleurotus-cornucopiae",
+ "scientificName": "Pleurotus cornucopiae",
+ "scientificNameAuthorship": "(Paulet) Quél.",
+ "family": "Pleurotaceae",
+ "name": {
+  "fr": null,
+  "en": null
+ },
+ "aliases": [
+  "Agaricus cornucopiae (Paulet) Pers.",
+  "Agaricus dimidiatus Bull.",
+  "Agaricus sapidus Schulzer",
+  "Clitocybe sapidus (Quél.) P.Karst.",
+  "Crepidopus cornucopiae (Paulet) Murrill",
+  "Crepidotus cornucopiae (Paulet) Murrill",
+  "Fungus cornucopiae Paulet",
+  "Pleurotus cornucopioides var. sapidus (Quél.) Costantin & L.M.Dufour",
+  "Pleurotus ostreatus f. cornucopiae (Paulet) Quél.",
+  "Pleurotus ostreatus var. cornucopiae (Paulet) Pilát",
+  "Pleurotus sapidus Quél.",
+  "Pocillaria cornucopioides (Paulet) Kuntze"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic",
+  "parasitic"
+ ],
+ "season": {
+  "months": [
+   1,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 444,
+   "byMonth": [
+    13,
+    5,
+    6,
+    18,
+    53,
+    84,
+    65,
+    60,
+    60,
+    46,
+    24,
+    10
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Pleurotus cornucopiae de son nom vernaculaire, le pleurote cornucopié, en forme de corne d'abondance, est un champignonbasidiomycète du genre Pleurotus de la famille des Pleurotacées. Comme Pleurotus ostreatus, il est cultivé.",
+   "description": "Chapeau de 3 à 7 cm, cornucopié, convexe, cette espèce est moins polymorphe que Pleurotus ostreatus.\nCuticule : grise ;\nMarge : enroulée.\nLames : blanches, peu serrées, inégales ;\nSporée : blanche.\nStipe ou pied : de 2 à 4 cm, épais, excentré.\nChair : épaisse, ferme, blanche.\nOdeur et saveur : odeur faible, saveur douce, très bon comestible à l'état jeune."
+  },
+  "en": {
+   "intro": "Pleurotus cornucopiae is a species of edible fungus in the genus Pleurotus, It is quite similar to the better-known Pleurotus ostreatus, and like that species is cultivated and sold in markets in Europe and China, but it is distinguished because its gills are very decurrent, forming a network on the stem.",
+   "description": "The following sections use the given references throughout.\n• The cap grows to about 15 centimetres (6 in) wide, whitish when young then darkening to brownish with age. At most there may be very slight traces of the veil.\n• The stem is always present, may be forked and can vary from excentric to fairly central. Each stem may be up to about 12 cm long and up to 2 cm thick.\n• The whitish gills are decurrent down the stem and anastomose (criss-cross), becoming a network of ridges at the bottom.\n• The flesh is firm and white. The strong smell has an aniseed element and is also floury when the mushroom is cut. The taste is floury.\n• The flesh may be monomitic (as with ordinary fragile mushrooms) or dimitic, having extra thick-walled hyphae which give the flesh a tougher consistency, especially when older.\n• The spores in the form of an rather elongated ellipsoid are around 8-12 μm by 3.5-5.5 μm.\n• There are no cystidia.",
+   "habitat": "This mushroom is saprobic on dead wood and can also be a weak parasite. It occurs on stumps and fallen trunks of oak, beech, elm, and other broad-leaved trees.\nAppearing from spring to late summer, it is distributed in the wild throughout Europe (from August to November), where it varies locally between common and fairly rare. It is also reported from the U.S. and Mexico.",
+   "lookalikes": "Pleurotus cornucopiae is quite similar to the well-known food mushroom Pleurotus ostreatus, being distinguished because in the latter case, the gills are not very decurrent and the cap colour is slate or bluish grey. Another species, P. pulmonarius has a comparable cap colour to P. cornucopiae but the gills on the stipe are similar to P. ostreatus.\nIt is even more closely related to the yellow-capped \"golden oyster mushroom\", Pleurotus citrinopileatus, which is native to eastern Asia. The forms are easily distinguishable by the cap colour, but they are sometimes considered to be just varieties of the same species, and as a consequence golden oyster mushrooms are sometimes identified using the older scientific name Pleurotus cornucopiae. However, according to the mycological reference \"Species Fungorum\", these are two separate species."
+  }
+ },
+ "photo": {
+  "file": "photos/pleurotus-cornucopiae.webp",
+  "author": "Unnamed contributor (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2011-06-30_Pleurotus_cornucopiae_5_70824_cropped.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q834124",
+  "gbifTaxonKey": 7830030,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Pleurotus cornucopiae",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=217977385"
+  },
+  "englishWikipedia": {
+   "title": "Pleurotus cornucopiae",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384662767"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

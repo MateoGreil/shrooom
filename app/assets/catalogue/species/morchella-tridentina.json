@@ -1,0 +1,99 @@
+{
+ "id": "morchella-tridentina",
+ "scientificName": "Morchella tridentina",
+ "scientificNameAuthorship": "Bres.",
+ "family": "Morchellaceae",
+ "name": {
+  "fr": "Morille du Trentin",
+  "en": "Mountain Blond Morel"
+ },
+ "aliases": [
+  "Morchella conica var. pseudoeximia Clowez",
+  "Morchella conica var. tridentina (Bres.) Clowez",
+  "Morchella elatoides var. elegans Jacquet.",
+  "Morchella frustrata M.Kuo",
+  "Morchella quercus-ilicis Clowez, L.Ballester & L.Romero"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 89,
+   "byMonth": [
+    0,
+    1,
+    5,
+    32,
+    42,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Morchella tridentina, la Morille du Trentin, est une espèce de la famille des Morchellaceae. Elle est caractérisée par ses côtes parallèles fendues en leur milieu, ses teintes d'abord sombres puis claires et sa capacité à roussir au toucher. C'est une espèce cosmopolite.",
+   "description": "Son chapeau mesure 5 à 10 (18) cm x 2,5 à 4 (5) cm. Il est conique à cylindrique à sommet obtus, d'abord sombre puis s'éclaircissant à maturité pour devenir gris ocre. Les alvéoles primaires sont parallèles longitudinaux et plus ou moins fendus en deux sur leur longueur. Il se tache de rouille orangé au toucher.\nLe pied mesure 2 à 6 cm x 1,5 à 2 (4) cm. Il est blanchâtre, souvent élargi à la base.\nLa chair a une odeur légère non caractéristique, sa saveur est douce.\nSes spores sont elliptiques et mesurent 20 à 26 μm par 13 à 18 μm.",
+   "habitat": "C'est une espèce saprosymbiotique, printanière, cosmopolite, commune sur tout le pourtour méditerranéen, plutôt thermophile et non calcicole, sous divers conifères et feuillus.",
+   "edibility": "C'est un comestible réputé, toxique cru ou mal cuit, devant être consommé après une cuisson complète, de préférence après dessication puis réhydratation.",
+   "lookalikes": "• La Morille commune (Morchella vulgaris), peut lui ressembler dans la jeunesse à cause de ses couleurs, mais M. tridentina n'a pas de crêtes verruqueuses."
+  },
+  "en": {
+   "intro": "Morchella tridentina is a cosmopolitan species of ascomycetefungus in the family Morchellaceae. Commonly referred to as the mountain blond or western blond morel in North America, it produces conical, grey to buff fruit bodies that are rufescent and grow up to 20 cm (7.9 in) tall and 5 cm (2.0 in) wide. This early-diverging species is distinct within the /Elata clade (black morels) due to its pale colours and has been described by many names in the past, including M. frustrata, M. quercus-ilicis, M. elatoides, M. elatoides var. elegans and M. conica var. pseudoeximia, all of which were shown to be synonyms. A widely distributed relict of the last Ice Age, M. tridentina is so far known from Argentina, Armenia, Chile, Cyprus, France, India, Israel, North America, Spain and Turkey.",
+   "description": "The fruit bodies are often rufescent and 9–20 cm (3.5–7.9 in) high. The conical cap is 4–6 cm (1.6–2.4 in) high and 2.5–4 cm (1.0–1.6 in) wide at the widest point. The cap surface features pits and ridges, which are formed from the intersection of 16–22 primary vertical ridges and few shorter, secondary vertical ridges, with frequent, sunken, horizontal ridges. The cap is attached to the stipe with a distinct sinus about 2–4 mm deep and 2–4 mm wide. The smooth, splitting ridges remain persistently pale throughout the maturity process, easily distinguishing this species from other species in section Distantes, or black morels, which have ridges that typically darken with age. Pits are usually elongated vertically. They are smooth and greyish when young, but later the entire fruit body fades to pale tan to pale ochre-tan. The stipe is 2–6 cm (0.8–2.4 in) high by 1–4 cm (0.4–1.6 in) wide and is more or less equal in width throughout its length or sometimes slightly enlarged at the base. Its white surface is smooth or finely mealy with whitish granules (having hyaline erect \"hairs\" when viewed under a microscope). The flesh is whitish and measures 1–2 mm thick in the hollow cap and the sterile inner surface of the cap is whitish and pubescent.\nThe ascospores are elliptical and measure 20–26 by 13–18 μm. Spores appear smooth in normal light microscopy, but when viewed under a scanning electron microscope or in the appropriate staining medium, they can be inconspicuously sculpted. The asci (spore-bearing cells) measure 225–330 by 15–25 μm and are cylindrical, eight-spored, and hyaline (translucent) when mounted in dilute (2%) potassium hydroxide (KOH). The paraphyses are cylindrical to capitate or moniliform, measuring 95–250 long by 10–25 μm wide, and are septate. Their tips are rounded to somewhat club-shaped or infrequently somewhat fuse-shaped. The acroparaphyses on the sterile ridges are cylindrical to club-shaped, septate, sometimes with incrustations at the apex, and measure 50–175 by 12.5–20 μm. The hyphoid hairs (terminal elements) of the stipe are abundant and form a regular palisade, measuring 65–100 by 12–15 μm.",
+   "habitat": "Morchella tridentina has a widespread but disjunct distribution. So far, its presence has been molecularly verified in Argentina,Armenia,Chile,Cyprus,France,India,Israel,North America,Spain and Turkey. Kuo suggests that it might be also widely distributed in western North America, but so far it has only been confirmed to be present in Oregon and California.\nIt is usually found in mountainous forests and Mediterranean shrubland, growing solitary, scattered, or in small groups in the spring. Its exact trophic mode is not yet known with certainty, but it is suspected to be facultatively biotrophic and may form endosymbiotic associations with a wide array of trees and shrubs. Tree species associated with the fungus in North America include pacific madrone (Arbutus menziesii), oaks (Quercus spp.), Douglas fir (Pseudotsuga menziesii), ponderosa pine (Pinus ponderosa), sugar pine (Pinus lambertiana), and white fir (Abies concolor). In Europe it is often found with holm oak (Quercus ilex), strawberry trees (Arbutus andrachne), olive trees (Olea europaea), Spanish fir (Abies pinsapo), Silver fir (Abies alba), Calabrian pine (Pinus brutia), and Scot's pine (P. sylvestris).\nAlthough it was initially hypothesised that collections of M. tridentina from Turkey might have been antrhopogenically introduced from the Pacific Northwest of North America, numerous collections reported since from remote and undisturbed areas in the Mediterranean and the Alps (including Bresadola's original collection from Trentino), suggest a long-time and well-established presence of this species in Europe. According to a 2021 study by Loizides and colleagues revising the evolutionary history of Morchella, this species is more likely to be a climatic relict, whose once wider distribution probably became fragmented during the Quaternary glaciations.",
+   "edibility": "Like all morels, Morchella tridentina is edible and choice. However, morels should not be eaten raw, as they can trigger allergic reactions in susceptible individuals. Their flavor is enhanced after they are fried, stuffed, or dried, and so is their safety for eating.\nConfusion with toxic species of genus Gyromitra, particularly G. esculenta, is rare but not unheard of.",
+   "lookalikes": "The light colors and pale ridges of M. tridentina make it easily distinguishable from other Distantes species, which have ridges that typically darken at maturity; as Kuo states, \"it looks like a black morel with the colors of a yellow morel.\" However, the vertically arranged pits and ridges, as well as the slight indentation where the cap meets the stem on M. tridentina, more closely resemble the black morels such as M. elata.\nMorchella tridentina is similar to Morchella rufobrunnea, another rufescent cosmopolitan species with pale colours, which is nonetheless found in urban and suburban areas. The latter is further distinguished by an adnate cap lacking a sinus and a distinct dark pruinescence on the stem, more pronounced in young fruit bodies.\nDue to its light coloration, M. tridentina may also be confused with Morchella americana, a yellow morel in section Morchella with an elongated stature. However, M. americana is not rufescent and has less regularly arranged ridges and pits.\nM. snyderi is somewhat similar in appearance to young specimens of M. tridentina, but mature specimens of the former species can be distinguished by the brown to black ridges on the cap, and the ridged and pocketed stipe."
+  }
+ },
+ "photo": {
+  "file": "photos/morchella-tridentina.webp",
+  "author": "Davide Puddu (Davide Puddu) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Morchella_tridentina_Bres_611878_2016-04-07.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q12954389",
+  "gbifTaxonKey": 3495681,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Morchella tridentina",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=232359576"
+  },
+  "englishWikipedia": {
+   "title": "Morchella tridentina",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368885196"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

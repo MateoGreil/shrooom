@@ -1,0 +1,113 @@
+{
+ "id": "hydnum-rufescens",
+ "scientificName": "Hydnum rufescens",
+ "scientificNameAuthorship": "Pers.",
+ "family": "Hydnaceae",
+ "name": {
+  "fr": "Pied-de-mouton roux",
+  "en": "Terracotta Hedgehog"
+ },
+ "aliases": [
+  "Dentinum rufescens (Pers.) Gray",
+  "Dentinum rufescens (Pers.) Pouzar, 1956",
+  "Hydnum carnosum Batsch",
+  "Hydnum repandum f. rufescens (Pers.) Nikol.",
+  "Hydnum repandum subsp. rufescens (Pers.) Pers.",
+  "Hydnum repandum var. rufescens (Pers.) Barla",
+  "Hydnum rufescens Fr.",
+  "Hydnum sulcatipes Peck",
+  "Sarcodon repandum var. rufescens (Pers.) Quél.",
+  "Tyrodon rufescens (Pers.) P.Karst."
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "requiresCooking"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 9514,
+   "byMonth": [
+    105,
+    19,
+    11,
+    3,
+    10,
+    60,
+    359,
+    1915,
+    3643,
+    2326,
+    828,
+    235
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "L'Hydne roussissant (Hydnum rufescens) est une espèce de champignonsbasidiomycètes de la famille des Hydnaceae. Comme tous les hydnes, il porte des aiguillons, plutôt que des lames ou des tubes. On l'a longtemps considéré comme une variété du Pied-de-mouton, dont il se distingue notamment par sa taille plus réduite et les couleurs rousses de son chapeau. Il est tout aussi comestible que ce dernier, mais pas aussi recherché car moins charnu et un peu plus amer. Alors qu'on le croyait plus largement réparti, c'est un champignon exclusivement européen, qui est surtout commun dans le Nord, sous les feuillus et les conifères.",
+   "description": "Le chapeau, qui est d'abord convexe puis s'étale, est souvent circulaire et bosselé, parfois troué en son centre. Il est orangé à roux orangé, devenant plus pâle en séchant, avec parfois des zones concentriques. Sa surface est finement tomenteuse au début, puis glabre et opaque. La marge est flexueuse, lobée, un peu veloutée et souvent plus claire. Les aiguillons sont fins, mous et cassants. Ils sont adnés et de couleur crème avec des reflets orangés. Le stipe est souvent central, plein puis creux à la fin. Il est blanc ou rose carné pâle, et devient jaune foncé au toucher. La chair est blanche, ferme et très cassante. Son odeur est agréable et fruitée, et sa saveur douce ou plus ou moins amère. La sporée est blanche.\nL'Hydne roussissant ressemble beaucoup au Pied-de-mouton (Hydnum repandum), mais il est plus petit et nettement moins robuste, et son pied étiré est bien plus grêle. Son chapeau a en outre une coloration plus foncée, et ses aiguillons ne sont pas décurrents. Il existe néanmoins des formes intermédiaires qui relient les deux espèces. L'Hydne ombiliqué (Hydnum umbilicatum) a une couleur similaire, mais il est plus grand et son chapeau est nettement ombiliqué.\nIl existe aussi d'autres champignons à aiguillons, dont certains sont couramment appelés hydnes : ceux des genres Phellodon, comme l'Hydne tomenteux, et Hydnellum, comme l'Hydne ferrugineux, ont une chair coriace parfaitement immangeable. Les Bankera sont très proches, mais se distinguent par leur chair qui dégage une forte odeur épicée en vieillissant, semblable à celle du bouillon cube. Les espèces de Sarcodon, comme l'Hydne imbriqué, ont quant à elles un chapeau couvert de grosses écailles dressées.\nIl est également possible de confondre certains spécimens avec des laccaires, mais ces derniers ont des lames à la place des aiguillons.",
+   "habitat": "C'est une espèce ectomycorhizienne, qui pousse plutôt isolée dans les forêts de feuillus ou de conifères, parfois dans les sphaignes. Elle forme parfois des ronds de sorcière dont le diamètre peut atteindre 10 m, et qui sont donc d'un âge considérable. Le champignon fructifie de juillet à octobre.\nL'Hydne roussissant est commun et largement distribué en Europe, surtout dans les régions tempérées et boréales du nord du continent. On l'a enregistré de l'Islande au Portugal, jusqu'en Turquie et dans l'Oural.",
+   "edibility": "C'est un champignon comestible, bien que moins estimé que le Pied-de-mouton. Aucun cas d'intoxication n'a été rapporté après sa consommation, et aucun constituant toxique n'a été identifié dans sa chair. Il est cependant probable qu'il contienne les mêmes composés bioactifsin vitro que l'espèce proche Hydnum repandum : un diépoxydeacétylénique, le repandiol, et deux diterpènes, la sarcodonine et la scabronine."
+  },
+  "en": {
+   "intro": "Hydnum rufescens, commonly known as the terracotta hedgehog, is an edible basidiomycete of the family Hydnaceae. It belongs to the small group of mushrooms often referred to as the tooth fungi, which produce fruit bodies whose cap undersurfaces are covered by hymenophores resembling spines or teeth, and not pores or gills.\nIt is very similar to the more common hedgehog fungus (Hydnum repandum), and was previously sometimes considered a variety of that species. However, the following differences have been noted:\n• the cap of H. rufescens is russet rather than beige,\n• the overall dimensions are smaller and more regular in shape, with a central stipe,\n• the spines are not decurrent, and\n• the spores are slightly larger.\nBoth species are found in European coniferous and deciduous forests growing on soil. It is reportedly ectomycorrhizal with Picea abies, Pinus sylvestris, Fagus sylvatica and Quercus robur."
+  }
+ },
+ "photo": {
+  "file": "photos/hydnum-rufescens.webp",
+  "author": "Th. Kuhnigk",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hydnum_rufescens_2.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2475470",
+  "gbifTaxonKey": 2544165,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hydnum rufescens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242073142"
+  },
+  "englishWikipedia": {
+   "title": "Hydnum rufescens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1194673365"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

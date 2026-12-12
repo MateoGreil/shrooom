@@ -1,0 +1,210 @@
+{
+ "id": "leccinum-scabrum",
+ "scientificName": "Leccinum scabrum",
+ "scientificNameAuthorship": "(Bull.) Gray",
+ "family": "Boletaceae",
+ "name": {
+  "fr": "Bolet rude",
+  "en": "Blushing Bolete"
+ },
+ "aliases": [
+  "Bolet raboteux",
+  "Leccinum scabrum",
+  "Cèpe rude",
+  "? melaena Smotlacha",
+  "? oxydabile Singer",
+  "? scabrum Bull.",
+  "Boletus albus Gillet",
+  "Boletus avellaneus J.Blum",
+  "Boletus duriusculus var. niveus (Fr.) Blum",
+  "Boletus gilletii Sacc. & Cub.",
+  "Boletus niveus Fr.",
+  "Boletus oxydabilis (Singer) J.Blum",
+  "Boletus oxydabilis Anon.",
+  "Boletus oxydabilis var. chioneoscaber J.Blum",
+  "Boletus oxydabilis var. immutabilis J.Blum",
+  "Boletus roseofractus (Watling) Hlaváček",
+  "Boletus rotundifoliae (Singer) S.Lundell",
+  "Boletus rotundifolius (Singer) Lundell",
+  "Boletus scaber Bull.",
+  "Boletus scaber f. aerugineus Killerm.",
+  "Boletus scaber f. chioneus (Fr.) Vassilkov",
+  "Boletus scaber f. oxydabilis (Singer) Vassilkov",
+  "Boletus scaber f. pileofuscus Bres.",
+  "Boletus scaber f. rotundifoliae (Singer) Vassilkov",
+  "Boletus scaber var. areolatus Peck",
+  "Boletus scaber var. brunneus Opat.",
+  "Boletus scaber var. chioneus Fr.",
+  "Boletus scaber var. cinnamomeus (Vassilkov) Hlaváček",
+  "Boletus scaber var. coloratipes (Singer) Anon.",
+  "Boletus scaber var. coloratipes Singer",
+  "Boletus scaber var. decipiens Pers.",
+  "Boletus scaber var. fuligineus Opat.",
+  "Boletus scaber var. fuscus Peck",
+  "Boletus scaber var. leuphaeus J.Blum",
+  "Boletus scaber var. niveus Opat.",
+  "Boletus scaber var. niveus Peck",
+  "Boletus scaber var. oxydabilis (Singer) Vassilkov",
+  "Boletus scaber var. rufus Pers.",
+  "Boletus scaber var. testaceus Opat.",
+  "Boletus viscidus var. scaber (Bull.) Duby",
+  "Ceriomyces scaber (Bull.) Murrill",
+  "Gyroporus scaber (Bull.) Quél.",
+  "Gyroporus scaber var. flavescens Quél.",
+  "Gyroporus scaber var. niveus (Opat.) Quél.",
+  "Krombholzia nivea (Opat.) E.-J.Gilbert",
+  "Krombholzia oxydabilis Singer",
+  "Krombholzia rotundifoliae Singer",
+  "Krombholzia rufa (Pers.) E.-J.Gilbert",
+  "Krombholzia scabra (Bull.) P.Karst.",
+  "Krombholzia scabra f. albida Vassilkov",
+  "Krombholzia scabra f. chionea Vassilkov",
+  "Krombholzia scabra f. cinnamomea Vassilkov",
+  "Krombholzia scabra f. lignicola Vassilkov",
+  "Krombholzia scabra f. media Vassilkov",
+  "Krombholzia scabra f. rotundifoliae (Singer) Vassilkov, 1956",
+  "Krombholzia scabra f. squamulosa Vassilkov",
+  "Krombholzia scabra f. versicolor Vassilkov",
+  "Krombholzia scabra var. coloratipes Singer",
+  "Krombholziella avellanea (J.Blum) Bon",
+  "Krombholziella melaena (Smotlacha) Sutara",
+  "Krombholziella nivea (Opat.) Alessio",
+  "Krombholziella nivea (Opat.) Bon, 1985",
+  "Krombholziella oxydabilis (Singer) Šutara",
+  "Krombholziella roseofracta (Watling) Šutara",
+  "Krombholziella rotundifoliae (Singer) Šutara",
+  "Krombholziella scabra (Bull.) Maire",
+  "Krombholziella scabra Anon.",
+  "Leccinum avellaneum (J.Blum) Bon",
+  "Leccinum melaenum (Smotlacha) Pilat & Dermek",
+  "Leccinum niveum (Opat.) Rauschert",
+  "Leccinum oxydabile (Singer) Singer",
+  "Leccinum oxydabile Watling",
+  "Leccinum rigidipes P.D.Orton",
+  "Leccinum roseofractum Watling",
+  "Leccinum rotundifoliae (Singer) A.H.Sm., Thiers & Watling",
+  "Leccinum scabrum f. avellaneum (J.Blum) Anon.",
+  "Leccinum scabrum f. cinnamomeum (Vassilkov) Krieglst.",
+  "Leccinum scabrum f. oxydabile (Singer) A.E.Hills",
+  "Leccinum scabrum f. subcinnamomeum (Pilát & Dermek) A.E.Hills",
+  "Leccinum scabrum subsp. niveum (Opat.) Singer",
+  "Leccinum scabrum subsp. tundrae Kallio",
+  "Leccinum scabrum var. avellaneum (J.Blum) J.A.Muñoz",
+  "Leccinum scabrum var. cinnamomeum (Vassilkov) Krieglst.",
+  "Leccinum scabrum var. coloratipes (Singer) Singer",
+  "Leccinum scabrum var. niveum (Fr.) E.Gerhardt",
+  "Leccinum scabrum var. pinguipedum Pilát",
+  "Leccinum scabrum var. roseofractum (Watling) Šutara",
+  "Leccinum scabrum var. rotundifoliae (Singer) Krieglst.",
+  "Leccinum scabrum var. scabrum",
+  "Leccinum subcinnamomeum Pilát & Dermek",
+  "Leccinum umbrinoides f. rigidipes (P.D.Orton) A.E.Hills",
+  "Suillus albus Henn.",
+  "Suillus gilletii (Sacc. & Cub.) Kuntze",
+  "Suillus scaber (Bull.) Poiret",
+  "Trachypus scaber (Bull.) Romagn.",
+  "Tubiporus scaber (Bull.) Ricken"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "fr.wikipedia:Catégorie:Champignon comestible",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "caution"
+   }
+  ]
+ },
+ "ecology": [
+  "mycorrhizal"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 45920,
+   "byMonth": [
+    88,
+    15,
+    14,
+    28,
+    161,
+    1280,
+    3613,
+    10664,
+    17423,
+    10879,
+    1604,
+    151
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Leccinum scabrum, le Bolet rude, autrefois Boletus scaber, est un champignonbasidiomycète de l'ordre des Boletales, de la famille des Boletaceae et du genreLeccinum. Il est l'espèce type du genre des Bolets rudes, le genre Leccinum. Il est caractérisé par son chapeau brunâtre, son long pied méchuleux et sa chair immuable.\nLe genre Leccinum des bolets rudes comprend une douzaine d'espèces en Europe unies par certaines caractéristiques ; un long stipe fibreux, recouvert de méchules, ainsi qu'un chapeau plutôt convexe et mou à maturité. Les autres bolets du genre Leccinum étant également des bolets rudes mais L. scabrum pouvant être considéré comme - Le - Bolet rude au sens strict au niveau du nom vernaculaire.",
+   "description": "Les bolets sont des champignons dont l'hyménophore à tubes, terminés par des pores, se sépare facilement de la chair du chapeau, avec un pied central assez épais et une chair compacte. Ils ont un chapeau rond, recouvert d'une cuticule, devenant convexe à mesure qu’ils vieillissent. Les caractéristiques morphologiques de L. scabrum sont les suivantes :\nSon chapeau, de consistance ferme puis molle à maturité, mesure 5 à 20 cm de diamètre, il est d'abord hémisphérique puis convexe à aplati. Sa cuticule est de couleur brun clair, brun chamois, brun moyen, brun marron à marron foncé, avec par endroits des nuances ochracées. Elle est légèrement veloutée ou lisse et peut prendre un aspect visqueux par temps pluvieux. Sa marge est aigüe.\nL'hyménophore présente des petits tubes très serrés de 15 à 30 mm de long, de couleur blanc sale, adnés et émarginés. Leurs pores sont blanchâtres dans la jeunesse puis gris clair, devenant brunâtres au toucher. Sa sporée est de couleur brun olive.\nSon stipe est généralement long, cylindrique ou en massue, faisant de 7 à 20 cm de haut avec un diamètre de 1 à 3 cm. Il est couvert d’une multitude de très petites mèches brun noirâtre sur un fond blanchâtre et a une chair ferme et fibreuse.\nLa chair est ferme puis molle, de couleur blanchâtre plus ou moins grisâtre, presque immuable, ne changeant généralement pas du tout de couleur à la coupe, sans trace de bleu-vert à la base. Sa saveur est douce, son odeur est faible.\nll réagit en gris bleuâtre au sulfate de fer et en plus ou moins rose, plus ou moins rapidement, au Formol.\nSes spores sont fusiformes, lisses, à paroi épaissie, guttulées, jaunâtres, mesurant 15 à 20 x 5 à 7µm. Ses basides sont clavées, tétrasporiques non bouclées. Cheilo et pleurocystides à paroi mince terminées plus ou moins en bec, mesurant 36 à 55 x 8 à 11 µm. La cuticule est formée d'hyphes ramifiées, irrégulièrement enchevêtrées en partie érigées larges de 3 à 7 µm.",
+   "habitat": "C'est une espèce ectomycorhizienne et commune qui se lie presque exclusivement aux bouleaux, en particulier au bouleau verruqueux (Betula pendula). Sa distribution est donc étroitement liée à la présence ou non de ces arbres. Il pousse de l'été à la fin de l'automne, isolé ou en groupe, de préférence dans les lieux humides.\nSon habitat idéal est la clairière de bouleaux, c'est une espèce qui n'aime pas l'ombre, pouvant être définie comme héliophile (par opposition à ombrophile). D'autre part, le bouleau, son hôte préféré, n'aime pas non plus l'ombre, mais préfère les endroits ouverts, aérés et bien ensoleillés. Les clairières herbeuses où poussent, des bruyères, des genêts, des buissons-arbustes et des plantes clairsemées sont les endroits idéaux pour la végétation et la fructification de cette espèce qui, après de bonnes pluies, avec des températures douces, peut fructifier soit sous forme solitaire, soit en véritables colonies, parfois même avec des pieds concrescents (unis entre eux à la base).\nTrès commun en Europe, il est absent des milieux méditerranéens et des endroits les plus chauds/secs où les bouleaux ont du mal à pousser. Des Alpes italiennes aux Alpes scandinaves, il s'associe presque exclusivement à différentes espèces de bouleaux, avec une préférence à pousser dans les clairières herbeuses, bien aérées et ensoleillées, de préférence à la lisière de bosquets de bouleaux, avec une présence importante également dans la toundra et dans la taïga dépourvue d'étangs et de conifères, mais caractérisée par une forte présence de bouleaux. Dans ces environnements nordiques, il pousse également en contact étroit avec le bouleau nain (Betula nana), tout comme le Bolet rude des bouleaux nains (Leccinum rotundifoliae) à tel point que, dans les pays russophones, ces bolets rudes sont appelés « arbres à bouleau », pour souligner le fait que leurs sporophores sont parfois plus hauts que les bouleaux nains eux-mêmes. Dans les pays alpins, il peut également être associé sporadiquement à de rares spécimens de hêtres et de noisetiers, mais l'association mycorhizienne prévoit toujours la présence de quelques bouleaux dans les environs.\nLe Bolet rude (Leccinum scabrum) et le Cèpe de bordeaux (Boletus edulis) se disputent très souvent la mycorhization des mêmes bouleaux. Cela se produit surtout en montagne, en bordure des pâturages où la forêt est protégée par des fils électrifiés, dans lesquels les vaches ou les moutons ne peuvent pas entrer pour paître, détruisant par leur piétinement lourd les mycéliums qui profitent de l'absence de couvertures foliaires trop denses, et donc de la précieuse rosée qui, pendant la nuit, se dépose entre les brins d'herbe, atteint le sol et désaltère les mycéliums. La présence simultanée du bolet rude et du Cèpe de bordeaux est souvent assurée à la fin de l'été, lorsque l'air devient plus vif et progressivement plus humide. La présence d'une espèce n'exclut toutefois pas la présence simultanée de son concurrent direct. Bien sûr, une fructification très abondante de L. scabrum laisse supposer que les arbres environnants ont été mieux et plus fortement mycorhizés par cette espèce, au détriment de son concurrent.\nIl est recensé dans toute l'Europe, l'Asie du Nord, le Japon, la côte Est et la côte Nord-Ouest de l'Amérique du Nord. C'est une espèce originellement européenne qui a été introduite dans diverses régions du monde, principalement dans les zones urbaines. Il devient également de plus en plus courant en Australie et en Nouvelle-Zélande (où il s'associe uniquement à Betula pendula) et où il a probablement été introduit. Il a aussi été trouvé en association avec des bouleaux d'ornement plantés en dehors de son aire de répartition naturelle, comme en Californie.",
+   "edibility": "Le Bolet rude est comestible. Comme toutes les espèces de Leccinum au sens large, c'est un comestible de valeur culinaire moyenne, au pied fibreux indigeste souvent rejeté. Il est fréquemment recommandé de le cueillir jeune et de ne garder que le chapeau. Il est important de respecter une bonne cuisson car les bolets rudes peuvent être à l'origine de troubles gastro-intestinaux s'ils sont consommés crus ou mal cuits. Il est couramment récolté pour l'alimentation en Finlande et en Russie. En France, il est ramassé occasionnellement à plus traditionnellement selon les régions sous une multitude de noms locaux. La chair du Bolet rude a une excellente consistance lorsqu'il est jeune, mais devient plus molle chez les spécimens adultes. Le pied est tendre mais très fibreux, il doit être jeté car il est coriace et indigeste, riche en fibres cellulosiques non digestibles par l'estomac humain. En réalité, un tiers, voire deux tiers du pied des spécimens très jeunes peuvent être consommés sans problème, tandis que pour les spécimens adultes, il est préférable de jeter tout le pied.\nLégèrement parfumé, avec un excellent goût de Cèpe beaucoup moins envahissant, ce champignon est très apprécié dans toutes les régions du nord de l'Italie où, dans de nombreux cas, il est préféré au Cèpe plus réputé, en raison de sa texture plus charnue et de sa moindre tendance à devenir pâteux et boueux à la cuisson. Idéal en accompagnement de polenta, de ragoûts et de rôtis. Le bolet rude a cependant tendance à noircir à la cuisson, c'est pourquoi certaines cultures l'ont longtemps considéré comme un champignon suspect ou à éviter. Dans les pays de l'Est, le bolet rude est un ingrédient essentiel de la « ciulama », un plat d'origine turque, typique de la cuisine roumaine et moldave, qui se prépare avec de la viande (généralement de la volaille) et/ou des bolets rudes ou des Cèpes, dans une sauce blanche (une sorte de béchamel à base de farine et de crème), avec des oignons, du persil et des carottes. Grâce à la bonne consistance des jeunes spécimens, ce champignon convient à la préparation d'aliments cuits à la vapeur, accompagnés de légumes. En Pologne et dans les républiques baltes, il est également cueilli en grandes quantités. Il peut être consommé frais, congelé ou séché. En Russie, il est également conservé dans de la saumure, salé, mariné ou au vinaigre.\nIl a été constaté que la consommation crue de ce champignon peut provoquer des intolérances. En particulier, certaines études menées en 2009 aux États-Unis suggèrent de prêter une attention particulière à la consommation crue, surtout chez les enfants, ainsi que chez les personnes ayant un système digestif sensible, en raison de l'apparition de légers troubles gastro-intestinaux. En Allemagne, où L. scabrum est considéré comme protégé, sa cueillette n'est autorisée qu'en petites quantités pour la consommation personnelle.",
+   "lookalikes": "Le Bolet rude ne peut généralement être confondu qu'avec d'autres espèces de Bolets rudes du genre Leccinum, de diverses raretés, mais partageant toujours sa comestibilité. On peut le confondre avec :\n• Le Bolet rude des charmes (Leccinellum pseudoscabrum) au chapeau ridé-cabossé, à la chair nettement noircissante à la coupe et venant principalement sous charmes. Comestible.\n• Le Bolet ramoneur (Leccinum variicolor) dont le chapeau est typiquement marbré de gris et de noirâtre lui ressemble également, mais ce dernier possède souvent des taches bleu-vert au bas du pied. Rare, sans pertinence alimentaire.\n• Le Bolet rude noir (Leccinum melaneum) lui ressemble en tout point si ce n'est la coloration de ses méchules et de son chapeau quasiment noir, bien plus sombres en tout cas. Rare, sans pertinence alimentaire.\n• Le Bolet rude des trembles (Leccinum duriusculum), va lui aussi avoir des taches bleues au niveau du bas du pied. Il pousse exclusivement sous peupliers, surtout sous peuplier tremble (Populus tremula), en ayant une stature habituellement beaucoup moins grêle. Comestible.\n• Le Bolet rude des schistes (Leccinum schistophilum) lui ressemble aussi beaucoup mais il aura des taches bleues à sa base. Rare, sans pertinence alimentaire.\n• Le Bolet rude des bouleaux nains (Leccinum rotundifoliae), qui a un chapeau plus clair et qui ne pousse que sous bouleau nain (Betula nana) dans les zones nordiques. Rare, sans pertinence alimentaire.\n• Le Bolet rude gris-brun (Leccinum cyaneobasileucumvar. brunneogriseolum), qui lui ressemble beaucoup mais qui a des mèches blanches lacuneuses et qui bleuit à la base de son pied. Rare, sans pertinence alimentaire."
+  },
+  "en": {
+   "intro": "Leccinum scabrum, commonly known as the birch bolete,rough-stemmed bolete, or scaber stalk, is a species of fungus in the family Boletaceae. It was formerly classified as Boletus scaber.\nThe birch bolete is widespread in Europe, in the Himalayas in Asia, and elsewhere in the Northern Hemisphere, occurring only in mycorrhizal association with birch trees. This mushroom is also becoming increasingly common in Australia and New Zealand where it is likely introduced. It is an edible mushroom if only firm specimens are used and cooked thoroughly.",
+   "description": "The cap is 4–10 cm (1+1⁄2–4 in) wide and convex before flattening. The skin of the cap is tan or brownish, usually with a lighter edge; it is smooth, bald, and dry to viscid.\nThe pores are whitish at a young age, later gray. In older specimens, the pores on the pileus can bulge out, while around the stipe they dent in strongly. The pore covering is easy to remove from the skin of the pileus. The spore print is brown. The spores measure 13–16 by 4–4.5 μm and are elliptical.\nThe stipe is 5–15 cm (2–6 in) long and 1–3.5 cm (3⁄8–1+3⁄8 in) wide and slim, with white and dark to black flakes; it tapers upward. The basic mycelium is white.\nThe flesh is whitish, sometimes darkening following exposure. In young specimens, the meat is relatively firm, but it very soon becomes spongy and holds water, especially in rainy weather. When cooked, the meat turns black.",
+   "habitat": "Leccinum scabrum is a European species that has been introduced to various areas of the world, mostly appearing in urban areas. In New Zealand, it associates solely with Betula pendula. In North America, it can be found from June to September, except on the West Coast, where it appears from September to November.\nIt grows in association with birch. It has been found in association with ornamental birch trees planted outside of its native range, such as in California.",
+   "edibility": "The species is edible when firm, but some guides consider it unworthwhile. It can be cooked in various mushroom dishes or be pickled in brine or vinegar. It is commonly harvested for food in Finland and Russia.",
+   "lookalikes": "Several different species of Leccinum mushrooms are found in mycorrhiza with birches, and can be confused by amateurs and mycologists alike. L. holopus is paler and whitish in all parts. L. alaskanum, common with birch in Alaska, has a dark and light, streaked or mottled cap.L. variicolor has a bluish stipe. L. oxydabile has firmer, pinkish flesh and a different pileus skin structure."
+  }
+ },
+ "photo": {
+  "file": "photos/leccinum-scabrum.webp",
+  "author": "vesna maric (kalipso) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2007-10-13_Leccinum_scabrum_(Bull.)_Gray_12300.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q628977",
+  "gbifTaxonKey": 9141390,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Bolet rude",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=241535686"
+  },
+  "englishWikipedia": {
+   "title": "Leccinum scabrum",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368590411"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

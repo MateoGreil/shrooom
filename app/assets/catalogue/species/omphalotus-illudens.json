@@ -1,0 +1,113 @@
+{
+ "id": "omphalotus-illudens",
+ "scientificName": "Omphalotus illudens",
+ "scientificNameAuthorship": "(Schwein.) Bresinsky & Besl",
+ "family": "Omphalotaceae",
+ "name": {
+  "fr": "Pleurote de l'olivier",
+  "en": "Jack O Lantern"
+ },
+ "aliases": [
+  "Agaricus illudens Schwein.",
+  "Clitocybe illudens (Schwein.) Sacc.",
+  "Lentinus illudens (Schwein.) Henn.",
+  "Monodelphus illudens (Schwein.) Earle, 1908",
+  "Omphalotus illudens (Schwein.) Sacc.",
+  "Omphalotus olearius subsp. illudens (Schwein.) A.Ortega & Esteve-Rav., 2000",
+  "Omphalotus olearius var. illudens (Schwein.) A.Ortega & Esteve-Rav.",
+  "Panus illudens (Schwein.) Fr.",
+  "Pocillaria illudens (Schwein.) Kuntze"
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 249,
+   "byMonth": [
+    6,
+    1,
+    0,
+    1,
+    0,
+    4,
+    31,
+    96,
+    76,
+    28,
+    5,
+    1
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Omphalotusilludens, le Clitocybeillusoire, Clitocybe trompeur ou Clitocybe lumineux, est une espèce de champignonsbasidiomycètes de la famille des Omphalotaceae. C'est une espèce très toxique caractérisée par sa grande taille, ses teintes jaunes à orangées, et sa pousse en touffe sur bois de feuillus. Elle est parfois confondue avec la Girolle, causant de graves intoxications.",
+   "description": "Son chapeau est petit à grand de 4 à 15 cm de diamètre voire 20 cm pour les plus grands, se creusant rapidement en un entonnoir lisse de couleur jaune vif à jaune orangé.\nL'hyménophore est constitué de lames décurrentes, denses et de couleur jaune devenant jaune orangées.\nSon stipe est fibreux, de la même couleur que les lames, il est souvent décentré. Il mesure de 5 à 12 cm de long pour 1 à 2 cm de large.\nLa chair est de couleur similaire, elle est de saveur douce et agréable.\nSes spores mesurent 7 x 6µm, elles sont arrondies, blanches.",
+   "habitat": "C'est un champignon lignicole et cespiteux, c'est-à-dire qu'il pousse en touffe sur le bois en décomposition, majoritairement sur les feuillus (notamment les chênescaducifoliés et le châtaignier, parfois le hêtre). Très souvent à la base des troncs ou depuis des racines enfouies dans le sol, jamais trop haut. Il peut plus rarement pousser de façon isolée.",
+   "edibility": "C'est une espèce toxique. Présence d'illudine qui provoque un dysfonctionnement gastro-intestinal sévère (sueurs, vertiges, crampes, douleurs abdominales, vomissements, diarrhées).",
+   "lookalikes": "• La Girolle (Cantharellus cibarius), peut être confondue avec. Cependant la Girolle est moins grande, possède des plis et non pas des vraies lames, a une odeur d'abricot, ne pousse pas de façon cespiteuse et surtout ne pousse pas sur bois.\n• Le Clitocybe de l'olivier (Omphalotus olearius), qui est très semblable mais qui est plus orangé-sombre et qui est exclusivement méditerranéen, très commun dans ces régions.\n• La Fausse girolle (Hygrophoropsis aurantiaca), qui a des lames fourchues, est plus petite et ne pousse pas en touffe."
+  },
+  "en": {
+   "intro": "Omphalotus illudens, commonly known as the eastern jack-o'lantern mushroom, is a North American species of fungus.",
+   "description": "It forms a large, orange mushroom. The caps grow up to 15 centimetres (6 in) wide. The gills are decurrent and the stem is up to 15 cm long. The flesh is orange and the spore print is white to cream.\nIts gills often exhibit a weak green bioluminescence when fresh. This green glow has been mentioned in several journal articles, which state that the phenomenon can persist up to 40–50 hours after the mushroom has been picked. It is believed that this display serves to attract insects to the mushroom's gills at night, which can then distribute its spores across a wider area.",
+   "habitat": "Omphalotus illudens is often found in clumps on decaying stumps, buried roots, or at the base of hardwood trees in eastern North America (June–November).\nThis species has been recorded – often still under O.olearius – as the main food of adults and larvae of the pleasing fungus beetleTritoma unicolor, as well as suitable larval food of the related T.atriventris and T.erythrocephala (which may be conspecific).",
+   "edibility": "The poisonous chemical compounds illudin S and illudin M were isolated from O. illudens. In addition to their antibacterial and antifungal effects, illudins appear to be the cause of human toxicity when these mushrooms are eaten raw or cooked, causing vomiting, cramps, and diarrhea. Muscarine has also been indirectly implicated in toxicity, but modern studies to demonstrate its presence in O. illudens are needed.\nThe cytotoxic effect of illudin is of interest for treating some cancers, but illudin itself is too poisonous to use directly so it must first be chemically modified. Inside human cells, illudin S reacts with DNA and creates a type of DNA damage that blocks transcription. This block can only be relieved by a repair system called nucleotide excision repair. Damage in non-transcribed DNA areas is left unrepaired by the cell. This property was exploited by the company MGI Pharma to develop an illudin-derivative called Irofulven for use as a cancer treatment. Its application is still in the experimental phase.",
+   "lookalikes": "Omphalotusilludens is replaced by O. subilludens on the Gulf Coast, and O. olivascens is found in California.Desarmillaria tabescens forms small, dull orange caps.\nOmphalotus illudens is sometimes confused with edible chanterelles, but can be distinguished by its thicker, fleshier appearance, tendency to form large clusters, and clearly separated caps when young. Unlike chanterelles, O. illudens is poisonous to humans when eaten, whether raw or cooked. Although some older literature claims the name is synonymous with O. olearius, phylogenetic analysis confirms the two as distinct species."
+  }
+ },
+ "photo": {
+  "file": "photos/omphalotus-illudens.webp",
+  "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Omphalotus_illudens_78007.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q7090729",
+  "gbifTaxonKey": 2538084,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Omphalotus illudens",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=239183555"
+  },
+  "englishWikipedia": {
+   "title": "Omphalotus illudens",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1363808312"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

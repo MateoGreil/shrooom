@@ -1,0 +1,144 @@
+{
+ "id": "peziza-vesiculosa",
+ "scientificName": "Peziza vesiculosa",
+ "scientificNameAuthorship": "Bull.",
+ "family": "Pezizaceae",
+ "name": {
+  "fr": "Pézize vésiculeuse",
+  "en": "Blistered Cup"
+ },
+ "aliases": [
+  "Aleuria isochroa (Pers.) Gillet",
+  "Aleuria vesiculosa (Bull.) Fr.",
+  "Aleuria vesiculosa (Bull.) Gillet",
+  "Aleuria vesiculosa var. coriaria (Pers.) Boud.",
+  "Aleuria vesiculosa var. minor (Fr.) Boud.",
+  "Aleuria vesiculosa var. saccata (Fr.) Boud.",
+  "Aleuria vesiculosa var. succinea (Bres.) Boud.",
+  "Galactinia vesiculosa (Bull.) Le Gal",
+  "Helvella vesiculosa (Bull.) Anon.",
+  "Helvella vesiculosa (Bull.) Bolton",
+  "Oedecephalum pallidum (Berk. & Br.) Constanin",
+  "Oedocephalum pallidum (Berk. & Broome) Cost.",
+  "Oedocephalum pallidum (Berk. & Broome) Costantin ex Thaxt.",
+  "Patellea coriariae (Pers.) Sacc.",
+  "Peziza isochroa (Pers.) Sacc.",
+  "Peziza lycoperdioides",
+  "Peziza lycoperdoides DC.",
+  "Peziza plumbea var. isochroa (Fr.) Quél.",
+  "Peziza stevensoniana Ellis",
+  "Peziza vesiculosa f. coriaria (Pers.) Fr.",
+  "Peziza vesiculosa f. isochroa (Pers.) Fr.",
+  "Peziza vesiculosa f. minor Fr.",
+  "Peziza vesiculosa f. saccata Fr.",
+  "Peziza vesiculosa f. undulata Fr.",
+  "Peziza vesiculosa var. aparaphysata Speg.",
+  "Peziza vesiculosa var. coriaria Pers.",
+  "Peziza vesiculosa var. isochroa Pers.",
+  "Peziza vesiculosa var. succinea Bres.",
+  "Plicaria vesiculosa (Bull.) D.S.Hone",
+  "Plicaria vesiculosa (Bull.) Fuckel",
+  "Plicaria vesiculosa Bull.",
+  "Pustularia stevensoniana Ellis",
+  "Pustularia stevensoniana Ellis ex Rehm",
+  "Pustularia vesiculosa (Bull.) Fuckel",
+  "Pustularia vesiculosa var. stevensoniana (Ellis ex Rehm) Keissl.",
+  "Rhopalomyces pallidus Berk. & Broome",
+  "Scodellina vesiculosa (Bull.) Gray",
+  "Urnula minor Fr."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 2252,
+   "byMonth": [
+    145,
+    108,
+    160,
+    309,
+    378,
+    165,
+    86,
+    97,
+    151,
+    268,
+    229,
+    156
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Peziza vesiculosa, la Pézize vésiculeuse, est un champignonascomycète de la famille des pézizacées."
+  },
+  "en": {
+   "intro": "Peziza vesiculosa, commonly known as the common dung cup, is a species of apothecial fungus belonging to the family Pezizaceae.",
+   "description": "The pale, cup-shaped ascocarps grow to 1–6 centimetres (1⁄2–2+1⁄2 inches) in width and often form clusters. The spore print is white.",
+   "habitat": "The species can be found year-round throughout North America; usually within its December–April season on the West Coast. It is common in Europe, with scattered records in other parts of the world. It is found on nutrient-rich soils, e.g. manure and compost.",
+   "edibility": "The species is considered poisonous, although cooking may neutralize the toxins.",
+   "lookalikes": "The species is difficult to identify from other Peziza without microscopy. Species with purplish tints, particularly within the cup, have been split off into Geoscypha. Similar species may also be found in the Tarzetta and Jafnea genera, as well as purplish species of Legaliana and Phylloscypha."
+  }
+ },
+ "photo": {
+  "file": "photos/peziza-vesiculosa.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Blasenbecherling_Peziza_vesiculosa.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q881801",
+  "gbifTaxonKey": 5259242,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Peziza vesiculosa",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=177863300"
+  },
+  "englishWikipedia": {
+   "title": "Peziza vesiculosa",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1330761356"
+  }
+ },
+ "quality": {
+  "warnings": [
+   "noFrenchDescription"
+  ]
+ }
+}

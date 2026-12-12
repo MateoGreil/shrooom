@@ -1,0 +1,158 @@
+{
+ "id": "hypholoma-fasciculare",
+ "scientificName": "Hypholoma fasciculare",
+ "scientificNameAuthorship": "(Huds.) P.Kumm.",
+ "family": "Strophariaceae",
+ "name": {
+  "fr": "Hypholome en touffes",
+  "en": "Sulphur Tuft"
+ },
+ "aliases": [
+  "Hypholome fasciculé",
+  "Géophile",
+  "Nématolome en touffes",
+  "Hypholome en touffe",
+  "Hypholoma fasciculare",
+  "? fasciculare Huds.",
+  "? subviride Berk. & M.A.Curtis",
+  "Agaricus elaeodes Fr.",
+  "Agaricus fascicularis Huds.",
+  "Agaricus fascicularis subsp. megapotamicus Speg.",
+  "Agaricus fascicularis var. praticola Pers.",
+  "Agaricus fascicularis var. primulus Pers.",
+  "Agaricus praticola (Pers.) J.Otto",
+  "Agaricus sadleri Berk. & Broome",
+  "Agaricus subviridis Berk. & M.A.Curtis",
+  "Clitocybe sadleri (Berk. & Broome) Sacc.",
+  "Dryophila fascicularis (Huds.) Quél.",
+  "Dryophyila fascicularis (Huds.) Quél.",
+  "Geophila fascicularis (Huds.) Quél.",
+  "Geophila fascicularis var. elaeodes (Fr.) Quél.",
+  "Hypholoma elaeodes (Fr.) Gillet",
+  "Hypholoma fasciculare f. ceratophorum Pilát",
+  "Hypholoma fasciculare f. foedinarum Pilát",
+  "Hypholoma fasciculare f. radicata Killerm.",
+  "Hypholoma fasciculare f. sterilis J.E.Lange",
+  "Hypholoma fasciculare var. armeniacum (Y.S.Chang & A.K.Mills) Y.S.Chang, A.K.Mills, G.M.Gates & Ratkowsky",
+  "Hypholoma fasciculare var. griseophyllum J.Aug.Schmitt",
+  "Hypholoma fasciculare var. luteolamellatum Blanco-Dios",
+  "Hypholoma fasciculare var. mitis Raithelh.",
+  "Hypholoma fasciculare var. obtusum Schulzer",
+  "Hypholoma fasciculare var. pusillum J.E.Lange",
+  "Hypholoma fasciculare var. subviride (Berk. & M.A.Curtis) Krieglst.",
+  "Hypholoma megapotamicum (Speg.) Sacc.",
+  "Hypholoma subviride (Berk. & M.A.Curtis) Dennis",
+  "Hypholoma sulphureum G.M.Taylor & P.K.Buchanan",
+  "Naemateloma fasciculare (Hudson) Karst.",
+  "Naematoloma elaeodes (Fr.) P.Karst.",
+  "Naematoloma fasciculare (Huds.) P.Karst.",
+  "Naematoloma fasciculare var. elaeodes (Fr.) L.Corb.",
+  "Naematoloma subviride (Berk. & M.A.Curtis) A.H.Sm.",
+  "Nematoloma elaeodes (Fr.) Konrad & Maubl.",
+  "Nematoloma fasciculare (Huds.) P.Karst.",
+  "Pratella fascicularis (Huds.) Gray",
+  "Psilocybe fascicularis (Huds.) Kühner",
+  "Psilocybe fascicularis (Huds.) Noordel.",
+  "Psilocybe fascicularis subsp. fascicularis",
+  "Psilocybe fascicularis var. armeniaca Y.S.Chang & A.K.Mills",
+  "Psilocybe fascicularis var. pusilla (J.E.Lange) Noordel.",
+  "Psilocybe subviridis (Berk. & M.A.Curtis) Sacc."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Poisonous fungi",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "poisonous"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 107625,
+   "byMonth": [
+    1846,
+    598,
+    1184,
+    2768,
+    3864,
+    3226,
+    3175,
+    7681,
+    24369,
+    39101,
+    15552,
+    4261
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Hypholoma fasciculare (Hypholome fasciculé), l’Hypholome en touffe, Géophile, Nématolome en touffes, est une espèce de champignonsbasidiomycètes de la famille des Strophariaceae.\nSon épithète spécifique, dérivée du latinfasces, « faisceau », fait référence aux bouquets réunis par la base qu'il forme.\nC'est l'un des champignons les plus courants en Europe. Le plus fréquent par exemple en Grande-Bretagne selon Ronald Rayner de la British Mycological Society avec une présence dans la moitié des observations.",
+   "description": "• Chapeau de 3 à 7 cm, globuleux puis longtemps convexe avant de s'aplanir.\n• Cuticule jaune soufre à brun clair, plus foncé au centre\n• Marge fine, reliée au pied par une cortine fugace au tout début, dont il ne reste rapidement que quelques mèches noirâtres.\n• Lames serrées, jaunâtres à verdâtres, fonçant à la fin par la sporée, brune.\n• Pied élancé, 5 à 10 cm, courbé, de la couleur du chapeau, sans véritable anneau mais pouvant présenter des restes de cortine en haut.\n• Chair mince, jaune soufre.\n• Odeur faible de rave et saveur amère.\nCette espèce est extrêmement variable, notamment au niveau des couleurs, et il existe plusieurs variétés ou espèces proches.",
+   "habitat": "L'hypholome pousse pratiquement toute l'année, sur les souches ou les racines de feuillus (hêtres) ou de conifères (épicéas, pins). Il forme, comme son nom l'indique, des touffes de plusieurs individus soudés entre eux par le pied. Champignon saprotrophe, il est responsable de la pourriture blanche.",
+   "edibility": "Outre son amertume, l'hypholome fasciculé est un champignon vénéneux contenant en faible dose des toxines communes avec l'amanite phalloïde et pouvant pour le moins causer un syndrome gastro-intestinal.",
+   "lookalikes": "Il existe de nombreuses espèces d'Hypholomes proches, dont Hypholoma capnoides aux lames blanches puis gris-pourpres, qui est comestible, Hypholoma sublateritium aux lames blanches puis gris-brun, également toxique, et Hypholoma epixanthum, à la couleur de brique et vénéneux.\nLes débutants pourront également le confondre avec des Pholiotes, généralement plus écailleuses, ou des Collybies en fuseau, comestibles, dont les pieds ne sont pas soudés entre eux et présentent une forme et des cannelures caractéristiques. Un bon critère de détermination de l'hypholome est l'aspect de ses lames, très serrées et (du moins pour l'espèce-type fasciculare) d'un peu appétissant jaune verdâtre. L'hypholome en touffe dégage une odeur désagréable, comme iodée ou soufrée.\nÀ titre général, il est recommandé la plus grande prudence avec les champignons en touffes (cespiteux ou fasciculés)."
+  },
+  "en": {
+   "intro": "Hypholoma fasciculare, commonly known as the sulphur tuft or clustered woodlover, is a common woodland mushroom, often in evidence when hardly any other mushrooms are to be found. This saprotrophic small gill fungus grows prolifically in large clumps on stumps, dead roots or rotting trunks of broadleaved trees.\nThe \"sulphur tuft\" is bitter and poisonous; consuming it can cause vomiting, diarrhea and convulsions.",
+   "description": "The hemispherical cap ranges from 2–8 cm (3⁄4–3+1⁄8 in) in diameter. It is smooth and sulphur yellow with an orange-brown centre and whitish margin. The crowded gills are initially yellow but darken to a distinctive green colour as the blackish spores develop on the yellow flesh. It has a purple-brown spore print. The stipe is 3–12 cm (1+1⁄8–4+3⁄4 in) tall and 3–10 mm wide, light yellow, orange-brown below, often with an indistinct ring zone coloured dark by the spores. The taste is very bitter.\nThe spores are purple-black in colour. The spores are 6–8 × 3.5–5 μm in size and are shaped like an egg.",
+   "habitat": "Hypholoma fasciculare grows prolifically on the dead wood of both deciduous and coniferous trees. It is more commonly found on decaying deciduous wood due to the lower lignin content of this wood relative to coniferous wood. Hypholoma fasciculare is widespread and abundant in northern Europe and North America. It has been recorded from Iran, and also eastern Anatolia in Turkey. It can appear anytime from spring to autumn.",
+   "edibility": "The toxicity of sulfur tuft mushrooms has been attributed, at least partially, to the toxic steroids fasciculol E and fasciculol F (in mice, with LD50(i.p.) values of 50 mg/kg and 168 mg/kg, respectively). These fasciculols have been shown to be calmodulin inhibitors. In humans, symptoms may be delayed for 5–10 hours after consumption, after which time there may be diarrhea, nausea, vomiting, proteinuria and collapse. Paralysis and impaired vision have been recorded. Symptoms generally resolve over a few days. The autopsy of one fatality revealed fulminant hepatitis reminiscent of amatoxin poisoning, along with involvement of kidneys and myocardium. The mushroom was consumed in a dish with other species so the death cannot be attributed to sulfur tuft with certainty.",
+   "lookalikes": "The edible Hypholoma capnoides is similar, but lacks the greenish-yellow gills and bitter taste.H. sublateritium is similar as well, with a reddish cap. Members of Pyrrhulomyces may also appear similar."
+  }
+ },
+ "photo": {
+  "file": "photos/hypholoma-fasciculare.webp",
+  "author": "Jörg Hempel",
+  "license": "CC BY-SA 2.0 de",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Hypholoma_fasciculare_LC0091.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q752507",
+  "gbifTaxonKey": 3293632,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Hypholoma fasciculare",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=237168134"
+  },
+  "englishWikipedia": {
+   "title": "Hypholoma fasciculare",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1367301003"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}

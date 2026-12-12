@@ -1,0 +1,130 @@
+{
+ "id": "meripilus-giganteus",
+ "scientificName": "Meripilus giganteus",
+ "scientificNameAuthorship": "(Pers.) P.Karst.",
+ "family": "Meripilaceae",
+ "name": {
+  "fr": "Polypore géant",
+  "en": "Black-staining Polypore"
+ },
+ "aliases": [
+  "Meripilus giganteus",
+  "Agaricus aequivocus (Holmsk.) E.H.L.Krause",
+  "Agaricus multiplex Dill., 1719",
+  "Boletus cornutus J.F.Gmel.",
+  "Boletus giganteus Pers.",
+  "Boletus giganteus Schumach.",
+  "Cladomeris gigantea var. fumosa Gillot & Lucand",
+  "Cladomeris giganteus (Pers.) Quél.",
+  "Clavaria aequivoca Holmsk.",
+  "Flabellopilus giganteus (Pers.) Kotl. & Pouzar",
+  "Grifola gigantea (Pers.) Pilát",
+  "Grifola lentifrondosa Murrill",
+  "Meripilus lentifrondosus (Murrill) M.J.Larsen & Lombard",
+  "Merisma giganteum (Pers.) Gillet",
+  "Polypilus frondosus var. intybaceus Bondartsev",
+  "Polypilus giganteus (Pers.) Donk",
+  "Polyporus aequivocus (Holmsk.) E.H.L.Krause",
+  "Polyporus frondosus Fr.",
+  "Polyporus giganteus (Pers.) Fr.",
+  "Polyporus giganteus Pers.",
+  "Polyporus giganteus f. simplex Bourdot & Galzin",
+  "Polyporus lentifrondosus (Murrill) Murrill"
+ ],
+ "edibility": {
+  "value": "edible",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "en.wikipedia:Category:Edible fungi",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195"
+   },
+   {
+    "source": "en.wikipedia:Mycomorphbox",
+    "value": "edible"
+   }
+  ]
+ },
+ "ecology": [
+  "saprotrophic"
+ ],
+ "season": {
+  "months": [
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 55751,
+   "byMonth": [
+    279,
+    116,
+    80,
+    85,
+    44,
+    160,
+    2426,
+    12098,
+    17212,
+    18921,
+    3822,
+    508
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Meripilus giganteus, le Polypore géant, est une espèce de champignons (Fungi) basidiomycètes de la famille des Meripilaceae.",
+   "description": "Le Polypore géant est un champignon de très grande taille, pouvant atteindre 20 à 80 cm de largeur. Il est constitué de plusieurs chapeaux ayant la forme d’un éventail, disposés en rosette sur une base commune et mesurant chacun de 10 à 35 cm de long sur 1 à 3 cm d’épaisseur, dont la partie supérieure beige striée concentriquement de brun roux est également bordée de cette couleur.\nJeune, il a une chair blanchâtre et molle, qui devient rapidement fibreuse et coriace en se teintant de rouge, puis de brun foncé et finalement de noir, d'odeur agréable et de saveur acidulée.\nIl pousse du milieu de l’été à l'automne, principalement sur la base du tronc et les racines du hêtre et du chêne. C'est un parasite \"opportuniste\", profitant de la faiblesse d'un arbre vieux et accélérant son déclin. Il provoque une pourriture de type blanche qui dégrade la lignine présente dans le bois.\nCette espèce se distingue de Meripilus applanatus par ses spores plus grandes et moins globuleuses, ainsi que par ses pores plus visibles à l’œil nu et typiquement des basidiomes plus grands et plus épais.",
+   "habitat": "M. giganteus présente une répartition circumboréale dans l'hémisphère nord. Il a été récolté en Europe, en Scandinavie, dans l'ancienne URSS, en Iran et en Turquie. Bien que de nombreux guides de terrain indiquent sa présence en Amérique du Nord, cela résulte d'une confusion avec une espèce apparentée, M. sumstinei ; M. giganteus n'est pas présent en Amérique du Nord. Une étude sur la fréquence d'apparition des champignons lignivores sur les arbres d'alignement et les arbres des parcs à Hambourg, en Allemagne, a révélé que M. « giganteus » était l'espèce la plus fréquente.\nCe champignon se développe sur les feuillus, et plus rarement sur les conifères. Selon Ryvarden et Gilbertson, dans leur monographie consacrée aux polypores d'Europe, M. giganteus pousse principalement sur des arbres des genres Quercus et Fagus. Il a toutefois été observé sur divers autres feuillus, notamment Acer, Aesculus, Alnus, Betula, Castanea, Celtis, Corylus, Eucalyptus, Laurus, Myrica, Persea, Pittosporum, Platanus, Populus, Prunus, Pyrus, Tilia et Ulmus ; il a également été trouvé sur des conifères des genres Abies, Larix et Pinus.\nDes adultes du coléoptère ''Tritoma atriventris'' (famille des Erotylidae), endémique des USA, ont été observés sur ce champignon, mais celui-ci ne semble pas constituer une source de nourriture habituelle pour eux.",
+   "lookalikes": "• La taille exceptionnelle de ce champignon, son hyménium lisse qui ne devient poreux qu’à un stade avancé de son développement, ainsi que le noircissement de sa chair à la coupe, en font une espèce facile à identifier. Il existe toutefois une forme, associée aux sapins et classée sous le nom de Bondarzewia mesenterica qui ne noircit ni au séchage ni à la coupe.\n• Grifola frondosa et Polyporus umbellatus, de plus petite taille, sont pourvus d’un pied."
+  },
+  "en": {
+   "intro": "Meripilus giganteus is a polyporefungus in the family Meripilaceae. It causes a white rot in various types of broadleaved trees, particularly beech (Fagus), but also Abies, Picea, Pinus, Quercus and Ulmus species. This bracket fungus, commonly known as the giant polypore or black-staining polypore, is often found in large clumps at the base of trees, although fruiting bodies are sometimes found some distance away from the trunk, parasitizing the roots. M. giganteus has a circumboreal distribution in the northern Hemisphere, and is widely distributed in Europe. In the field, it is recognizable by the large, multi-capped fruiting body, as well as its pore surface that quickly darkens black when bruised or injured.",
+   "description": "The basidiocarps consist of numerous rosette-like flattened fan-shaped pilei; they are typically 50–150 centimetres (20–59 in), rarely 250 centimetres (98 in) in diameter and 10–50 centimetres (3.9–19.7 in), rarely 90 centimetres (35 in) high. The individual caps, up to 10–50 centimetres (3.9–19.7 in), rarely 90 centimetres (35 in) in diameter and 1–5 centimetres (0.39–1.97 in) thick, arise from a common basal stem.\nThe weight is 10–50 kilograms (22–110 lb), but the heaviest specimen can reach 90 kilograms (200 lb).\nThe color of the cap surface is pale tan to dull chestnut brown in young specimens but darkens in age to become concentric zones (zonate) of various shades of brown.\nThe surface is also finely fibrillose with tiny scales (squamules). There are 3 to 6 pores per millimeter on the underside; the pore surface bruises brown and black, helping to distinguish it from the similar species Grifola frondosa. The fruiting body appears in autumn but does not persist and collapses into a slimy black mass after the first frosts of the year.\nInfection of a tree is often through a dead tap root, and decay is largely restricted to roots, and then mainly on the underside. Infected trees often show thinning of the outer crown due to impaired root function. Whole tree failure is due to brittle fracture of degraded lateral roots. The fungus carries on fructifying on stumps or in surface roots for some years after the felling of infected hosts.\nMicroscopic features :\nSpores are roughly spherical to ovoid or ellipsoid in shape, with typical dimensions of 6–6.5 × 5.5–6 μm. Under a microscope, they appear translucent (hyaline), smooth, and nonamyloid, meaning that they do not absorb stain from Melzer's reagent. The basidia—the spore-bearing cells—are club-shaped, 4-spored, and are 22–40 by 7–8 μm.\nPolypore fungi may be further distinguished by the type of hyphae that makes up their fruiting body. M. giganteus has a so-called monomitic hyphal system, as its fruiting body is composed of only vegetative hyphae.",
+   "habitat": "M. giganteus has a circumboreal distribution in the northern hemisphere. It has been collected from Europe, Scandinavia, the area formerly known as the USSR, Iran and Turkey. Although many field guides list it as occurring in North America, this is due to confusion with the related M. sumstinei; M. giganteus is not found in North America. A study of the frequency of occurrence of wood-decay fungi on street trees and park trees in Hamburg, Germany found that M. giganteus was the most common species.\nThis mushroom can be found growing on hardwoods, more rarely on conifers. According to Ryvarden and Gilbertson in their monograph on the polypores of Europe, M. giganteus grows especially on Quercus and Fagus tree species, but it has also been collected on the hardwoods Acer, Aesculus, Alnus, Betula, Castanea, Celtis, Corylus, Eucalyptus, Laurus, Myrica, Persea, Pittosporum, Platanus, Populus, Prunus, Pyrus, Tilia, Ulmus; it has also been found growing on the coniferous species Abies, Larix, and Pinus.\nAdults of the pleasing fungus beetleTritoma atriventris have been recorded from this fungus, but it does not seem to be a regular food source for them.",
+   "edibility": "The giant polypore was previously considered inedible, due to its very coarse flesh and mildly acidic taste, but more recent sources list it as edible. Younger specimens may be more palatable; one author notes that it is \"eaten in Japan\". Also, it may be mistakenly consumed because of its resemblance with the edible species commonly known as Hen of the Woods (Grifola frondosa) which is regarded as much better tasting.",
+   "lookalikes": "The polypore fungus Grifola frondosa is similar in overall appearance, but may be distinguished by its more greyish cap, and larger pores.Bondarzewia berkeleyi or \"Berkeley's polypore\" is often confused with M. giganteus (or M. sumstinei) in eastern North America but can be distinguished by its lack of black-bruising and much larger pores."
+  }
+ },
+ "photo": {
+  "file": "photos/meripilus-giganteus.webp",
+  "author": "Achim Lammerts (Syntaxys)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026-09-15_Meripilus_giganteus_(Z5-11000E)_by_Achim_Lammerts.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ },
+ "taxon": {
+  "wikidataId": "Q2030825",
+  "gbifTaxonKey": 2540761,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Polypore géant",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=242128874"
+  },
+  "englishWikipedia": {
+   "title": "Meripilus giganteus",
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1390065688"
+  }
+ },
+ "quality": {
+  "warnings": []
+ }
+}
