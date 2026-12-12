@@ -1,4 +1,5 @@
 import 'catalog_model.dart';
+import 'species_status_filter.dart';
 
 const _letterByAccent = {
   'à': 'a',
@@ -48,43 +49,46 @@ class CatalogQuery {
   const CatalogQuery({
     this.search = '',
     this.edibility,
-    this.inSeason = false,
     this.favoritesOnly = false,
+    this.inSeason = false,
   });
 
   final String search;
   final CatalogEdibility? edibility;
-  final bool inSeason;
   final bool favoritesOnly;
+  final bool inSeason;
 
-  bool get isActive =>
-      search.trim().isNotEmpty ||
-      edibility != null ||
-      inSeason ||
-      favoritesOnly;
+  SpeciesStatusFilter get status => SpeciesStatusFilter(
+    edibility: edibility,
+    favoritesOnly: favoritesOnly,
+    inSeason: inSeason,
+  );
+
+  bool get isActive => search.trim().isNotEmpty || status.isActive;
 
   CatalogQuery withSearch(String value) => _copyWith(search: value);
 
-  CatalogQuery withEdibility(CatalogEdibility? value) => _copyWith(
-    edibility: value,
-    clearEdibility: value == null || value == edibility,
+  CatalogQuery withEdibility(CatalogEdibility? value) =>
+      _copyWithStatus(status.withEdibility(value));
+
+  CatalogQuery withInSeason(bool value) =>
+      _copyWithStatus(status.withInSeason(value));
+
+  CatalogQuery withFavoritesOnly(bool value) =>
+      _copyWithStatus(status.withFavoritesOnly(value));
+
+  CatalogQuery _copyWith({String? search}) => CatalogQuery(
+    search: search ?? this.search,
+    edibility: edibility,
+    favoritesOnly: favoritesOnly,
+    inSeason: inSeason,
   );
 
-  CatalogQuery withInSeason(bool value) => _copyWith(inSeason: value);
-
-  CatalogQuery withFavoritesOnly(bool value) => _copyWith(favoritesOnly: value);
-
-  CatalogQuery _copyWith({
-    String? search,
-    CatalogEdibility? edibility,
-    bool? inSeason,
-    bool? favoritesOnly,
-    bool clearEdibility = false,
-  }) => CatalogQuery(
-    search: search ?? this.search,
-    edibility: clearEdibility ? null : edibility ?? this.edibility,
-    inSeason: inSeason ?? this.inSeason,
-    favoritesOnly: favoritesOnly ?? this.favoritesOnly,
+  CatalogQuery _copyWithStatus(SpeciesStatusFilter status) => CatalogQuery(
+    search: search,
+    edibility: status.edibility,
+    favoritesOnly: status.favoritesOnly,
+    inSeason: status.inSeason,
   );
 }
 
@@ -105,24 +109,16 @@ List<CatalogSpecies> filterCatalog(
       .split(RegExp(r'\s+'))
       .where((term) => term.isNotEmpty)
       .toList();
+  final status = query.status;
   return [
     for (final entry in species)
-      if ((!query.favoritesOnly || favoriteIds.contains(entry.id)) &&
-          _matches(entry, query, currentMonth, terms))
+      if (status.matches(entry, currentMonth, favoriteIds: favoriteIds) &&
+          _matchesTerms(entry, terms))
         entry,
   ];
 }
 
-bool _matches(
-  CatalogSpecies entry,
-  CatalogQuery query,
-  int currentMonth,
-  List<String> terms,
-) {
-  if (query.edibility != null && entry.edibility != query.edibility) {
-    return false;
-  }
-  if (query.inSeason && !entry.season.contains(currentMonth)) return false;
+bool _matchesTerms(CatalogSpecies entry, List<String> terms) {
   if (terms.isEmpty) return true;
   final haystack = searchTerms(entry);
   return terms.every(haystack.contains);

@@ -1,6 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../data/catalog/catalog_model.dart';
+import '../../data/catalog/species_status_filter.dart';
 
 class MapFilters {
   const MapFilters({
@@ -15,39 +16,41 @@ class MapFilters {
   final bool favoritesOnly;
   final bool inSeason;
 
-  bool get isActive =>
-      speciesId != null || edibility != null || favoritesOnly || inSeason;
+  SpeciesStatusFilter get status => SpeciesStatusFilter(
+    edibility: edibility,
+    favoritesOnly: favoritesOnly,
+    inSeason: inSeason,
+  );
+
+  bool get isActive => speciesId != null || status.isActive;
 }
 
 class MapFiltersController extends Notifier<MapFilters> {
   @override
   MapFilters build() => const MapFilters();
 
+  MapFilters _wrap(SpeciesStatusFilter status) => MapFilters(
+    speciesId: state.speciesId,
+    edibility: status.edibility,
+    favoritesOnly: status.favoritesOnly,
+    inSeason: status.inSeason,
+  );
+
   void selectSpecies(String? id) => state = MapFilters(
     speciesId: id,
-    edibility: state.edibility,
-    favoritesOnly: state.favoritesOnly,
-    inSeason: state.inSeason,
+    edibility: state.status.edibility,
+    favoritesOnly: state.status.favoritesOnly,
+    inSeason: state.status.inSeason,
   );
 
-  void selectEdibility(CatalogEdibility? value) => state = MapFilters(
-    speciesId: state.speciesId,
-    edibility: value == null || value == state.edibility ? null : value,
-    favoritesOnly: state.favoritesOnly,
-    inSeason: state.inSeason,
-  );
+  void selectEdibility(CatalogEdibility? value) =>
+      state = _wrap(state.status.withEdibility(value));
 
-  void toggleInSeason() => state = _copyWith(inSeason: !state.inSeason);
+  void toggleInSeason() =>
+      state = _wrap(state.status.withInSeason(!state.status.inSeason));
 
   void selectFavoritesOnly(bool value) =>
-      state = _copyWith(favoritesOnly: value);
-
-  MapFilters _copyWith({bool? inSeason, bool? favoritesOnly}) => MapFilters(
-    speciesId: state.speciesId,
-    edibility: state.edibility,
-    favoritesOnly: favoritesOnly ?? state.favoritesOnly,
-    inSeason: inSeason ?? state.inSeason,
-  );
+      state = _wrap(state.status.withFavoritesOnly(value));
 }
 
 final mapFiltersProvider = NotifierProvider<MapFiltersController, MapFilters>(
@@ -61,16 +64,12 @@ Set<String>? allowedSpeciesIds({
   required int month,
 }) {
   final speciesId = filters.speciesId;
-  final statusActive =
-      filters.edibility != null || filters.favoritesOnly || filters.inSeason;
-  if (!statusActive) return speciesId == null ? null : {speciesId};
+  final status = filters.status;
+  if (!status.isActive) return speciesId == null ? null : {speciesId};
   if (catalog == null) return speciesId == null ? null : {speciesId};
   final allowed = <String>{
     for (final species in catalog)
-      if ((filters.edibility == null ||
-              species.edibility == filters.edibility) &&
-          (!filters.favoritesOnly || favoriteIds.contains(species.id)) &&
-          (!filters.inSeason || species.season.contains(month)))
+      if (status.matches(species, month, favoriteIds: favoriteIds))
         species.id,
   };
   if (speciesId == null) return allowed;

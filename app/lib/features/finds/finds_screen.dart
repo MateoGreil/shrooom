@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
 import '../../core/theme/app_theme.dart';
+import '../../data/catalog/catalog_favorites_repository.dart';
 import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
@@ -59,7 +60,9 @@ class FindsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     ref.listen(tabIndexProvider, (previous, next) {
-      if (previous != 1 && next == 1) {
+      if (previous == 1 || next != 1) return;
+      final favorites = ref.read(catalogFavoriteIdsProvider).value;
+      if (favorites != null && favorites.isNotEmpty) {
         ref.read(catalogueFiltersProvider.notifier).selectFavoritesOnly(true);
       }
     });

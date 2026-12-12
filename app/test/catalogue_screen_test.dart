@@ -163,11 +163,15 @@ void main() {
         ),
       ),
     );
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Champignons'));
     await tester.pumpAndSettle();
     if (showAll) {
-      await tester.tap(find.widgetWithText(FilterChip, 'Favoris'));
-      await tester.pumpAndSettle();
+      final favorites = find.widgetWithText(FilterChip, 'Favoris');
+      if (tester.widget<FilterChip>(favorites).selected) {
+        await tester.tap(favorites);
+        await tester.pumpAndSettle();
+      }
     }
   }
 
@@ -204,14 +208,21 @@ void main() {
   );
 
   testWidgets(
-    'Espèces opens with the Favoris filter checked, even after leaving the tab',
+    'Espèces opens with the Favoris filter checked when favorites exist',
     (tester) async {
+      await db
+          .into(db.catalogFavoritesTable)
+          .insert(
+            CatalogFavoritesTableCompanion.insert(
+              speciesId: 'amanita-phalloides',
+            ),
+          );
       await openCatalogue(tester, showAll: false);
       final favorites = find.widgetWithText(FilterChip, 'Favoris');
 
       expect(tester.widget<FilterChip>(favorites).selected, isTrue);
-      expect(find.text('Amanite phalloïde'), findsNothing);
-      expect(find.textContaining('Aucun favori'), findsOneWidget);
+      expect(find.text('Amanite phalloïde'), findsOneWidget);
+      expect(find.text('Cèpe de Bordeaux'), findsNothing);
 
       await tester.tap(favorites);
       await tester.pumpAndSettle();
@@ -224,7 +235,25 @@ void main() {
       await tester.tap(find.text('Champignons'));
       await tester.pumpAndSettle();
       expect(tester.widget<FilterChip>(favorites).selected, isTrue);
-      expect(find.textContaining('Aucun favori'), findsOneWidget);
+      expect(find.text('Cèpe de Bordeaux'), findsNothing);
+
+      await close(tester);
+    },
+  );
+
+  testWidgets(
+    'a fresh install without favorites leaves the catalogue unfiltered',
+    (tester) async {
+      await openCatalogue(tester, showAll: false);
+
+      expect(
+        tester
+            .widget<FilterChip>(find.widgetWithText(FilterChip, 'Favoris'))
+            .selected,
+        isFalse,
+      );
+      expect(find.text('Amanite phalloïde'), findsOneWidget);
+      expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
 
       await close(tester);
     },
@@ -409,6 +438,8 @@ void main() {
       await openCatalogue(tester, showAll: false);
       final favorites = find.widgetWithText(FilterChip, 'Favoris');
 
+      await tester.tap(favorites);
+      await tester.pumpAndSettle();
       expect(find.textContaining('Aucun favori'), findsOneWidget);
 
       await tester.tap(favorites);

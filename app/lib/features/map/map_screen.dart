@@ -7,7 +7,7 @@ import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/catalog/catalog_favorites_repository.dart';
-import '../../data/catalog/catalog_model.dart';
+
 import '../../data/catalog/catalog_repository.dart';
 import '../../data/db/database.dart';
 import '../../data/geolocation.dart';
@@ -19,6 +19,7 @@ import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../catalogue/edibility_presentation.dart';
+import '../catalogue/status_filter_chips.dart';
 import '../harvest/harvest_screen.dart';
 import 'map_filters.dart';
 import 'map_overlays.dart';
@@ -545,14 +546,15 @@ class _MapFilterSheet extends ConsumerWidget {
           ),
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 10, 20, 0),
-            child: _StatusChips(
-              filters: filters,
-              catalogLoaded: catalogLoaded,
+            child: StatusFilterChips(
+              status: filters.status,
               onEdibility: controller.selectEdibility,
               onInSeason: controller.toggleInSeason,
               onFavorites: favoritesLoaded
                   ? controller.selectFavoritesOnly
                   : null,
+              statusEnabled: catalogLoaded,
+              inSeasonEnabled: catalogLoaded,
             ),
           ),
           Padding(
@@ -588,61 +590,6 @@ class _MapFilterSheet extends ConsumerWidget {
               ),
         ],
       ),
-    );
-  }
-}
-
-class _StatusChips extends StatelessWidget {
-  const _StatusChips({
-    required this.filters,
-    required this.catalogLoaded,
-    required this.onEdibility,
-    required this.onInSeason,
-    this.onFavorites,
-  });
-
-  final MapFilters filters;
-  final bool catalogLoaded;
-  final ValueChanged<CatalogEdibility?> onEdibility;
-  final VoidCallback onInSeason;
-  final ValueChanged<bool>? onFavorites;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    final chips = [
-      (null, l10n.catalogueFilterAll),
-      (CatalogEdibility.edible, l10n.edibilityEdible),
-      (CatalogEdibility.poisonous, l10n.edibilityPoisonous),
-      (CatalogEdibility.deadly, l10n.edibilityDeadly),
-      (CatalogEdibility.disputed, l10n.edibilityDisputed),
-      (CatalogEdibility.unknown, l10n.edibilityUnknown),
-    ];
-    return Wrap(
-      spacing: 8,
-      runSpacing: 8,
-      children: [
-        FilterChip(
-          avatar: const Icon(Icons.star_outline_rounded, size: 18),
-          label: Text(l10n.catalogueFilterFavorites),
-          selected: filters.favoritesOnly,
-          showCheckmark: false,
-          onSelected: onFavorites,
-        ),
-        for (final (edibility, label) in chips)
-          FilterChip(
-            label: Text(label),
-            selected: filters.edibility == edibility,
-            showCheckmark: false,
-            onSelected: catalogLoaded ? (_) => onEdibility(edibility) : null,
-          ),
-        FilterChip(
-          label: Text(l10n.catalogueFilterInSeason),
-          selected: filters.inSeason,
-          showCheckmark: false,
-          onSelected: catalogLoaded ? (_) => onInSeason() : null,
-        ),
-      ],
     );
   }
 }

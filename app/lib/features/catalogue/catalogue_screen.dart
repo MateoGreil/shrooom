@@ -13,6 +13,7 @@ import '../../shared/widgets/shroom_back_button.dart';
 import 'catalog_favorite_button.dart';
 import 'edibility_presentation.dart';
 import 'species_sheet_screen.dart';
+import 'status_filter_chips.dart';
 
 void openSpeciesSheet(BuildContext context, String id) {
   Navigator.of(
@@ -36,6 +37,7 @@ Future<CatalogSpecies?> pickCatalogSpecies(BuildContext context) {
               ),
               Expanded(
                 child: CatalogueBrowser(
+                  filtersProvider: pickerFiltersProvider,
                   onSelected: (species) => Navigator.pop(context, species),
                 ),
               ),
@@ -91,10 +93,16 @@ class CatalogueFilters extends Notifier<CatalogQuery> {
 final catalogueFiltersProvider =
     NotifierProvider<CatalogueFilters, CatalogQuery>(CatalogueFilters.new);
 
+final pickerFiltersProvider = NotifierProvider<CatalogueFilters, CatalogQuery>(
+  CatalogueFilters.new,
+  isAutoDispose: true,
+);
+
 class CatalogueBrowser extends ConsumerStatefulWidget {
-  const CatalogueBrowser({super.key, this.onSelected});
+  const CatalogueBrowser({super.key, this.onSelected, this.filtersProvider});
 
   final ValueChanged<CatalogSpecies>? onSelected;
+  final NotifierProvider<CatalogueFilters, CatalogQuery>? filtersProvider;
 
   @override
   ConsumerState<CatalogueBrowser> createState() => _CatalogueBrowserState();
@@ -102,8 +110,11 @@ class CatalogueBrowser extends ConsumerStatefulWidget {
 
 class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
   late final _searchController = TextEditingController(
-    text: ref.read(catalogueFiltersProvider).search,
+    text: ref.read(_filtersProvider).search,
   );
+
+  NotifierProvider<CatalogueFilters, CatalogQuery> get _filtersProvider =>
+      widget.filtersProvider ?? catalogueFiltersProvider;
 
   @override
   void dispose() {
@@ -115,10 +126,11 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
   Widget build(BuildContext context) {
     final index = ref.watch(catalogIndexProvider);
     final month = ref.watch(currentMonthProvider);
-    final query = ref.watch(catalogueFiltersProvider);
+    final provider = _filtersProvider;
+    final query = ref.watch(provider);
     final favoritesAsync = ref.watch(catalogFavoriteIdsProvider);
     final favoriteIds = favoritesAsync.value ?? const <String>{};
-    final filters = ref.read(catalogueFiltersProvider.notifier);
+    final filters = ref.read(provider.notifier);
     return Column(
       children: [
         _CatalogueHeader(
@@ -126,8 +138,9 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
           searchController: _searchController,
           onSearch: filters.search,
         ),
-        _FilterRow(
-          query: query,
+        StatusFilterChips(
+          status: query.status,
+          layout: StatusFilterChipsLayout.scroll,
           onEdibility: filters.selectEdibility,
           onInSeason: filters.toggleInSeason,
           onFavorites: favoritesAsync.isLoading
@@ -239,65 +252,6 @@ class _CatalogueHeader extends StatelessWidget {
             hint: l10n.catalogueSearchHint,
             clearLabel: l10n.semanticsClearSearch,
             onChanged: onSearch,
-          ),
-        ],
-      ),
-    );
-  }
-}
-
-class _FilterRow extends StatelessWidget {
-  const _FilterRow({
-    required this.query,
-    required this.onEdibility,
-    required this.onInSeason,
-    required this.onFavorites,
-  });
-
-  final CatalogQuery query;
-  final ValueChanged<CatalogEdibility?> onEdibility;
-  final VoidCallback onInSeason;
-  final ValueChanged<bool>? onFavorites;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
-    final chips = [
-      (null, l10n.catalogueFilterAll),
-      (CatalogEdibility.edible, l10n.edibilityEdible),
-      (CatalogEdibility.poisonous, l10n.edibilityPoisonous),
-      (CatalogEdibility.deadly, l10n.edibilityDeadly),
-      (CatalogEdibility.disputed, l10n.edibilityDisputed),
-      (CatalogEdibility.unknown, l10n.edibilityUnknown),
-    ];
-    return SizedBox(
-      height: 52,
-      child: ListView(
-        scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 16),
-        children: [
-          FilterChip(
-            avatar: const Icon(Icons.star_outline_rounded, size: 18),
-            label: Text(l10n.catalogueFilterFavorites),
-            selected: query.favoritesOnly,
-            showCheckmark: false,
-            onSelected: onFavorites,
-          ),
-          const SizedBox(width: 8),
-          for (final (edibility, label) in chips) ...[
-            FilterChip(
-              label: Text(label),
-              selected: query.edibility == edibility,
-              showCheckmark: false,
-              onSelected: (_) => onEdibility(edibility),
-            ),
-            const SizedBox(width: 8),
-          ],
-          FilterChip(
-            label: Text(l10n.catalogueFilterInSeason),
-            selected: query.inSeason,
-            showCheckmark: false,
-            onSelected: (_) => onInSeason(),
           ),
         ],
       ),
