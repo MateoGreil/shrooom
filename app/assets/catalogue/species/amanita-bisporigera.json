@@ -4,10 +4,10 @@
  "scientificNameAuthorship": "G.F.Atk.",
  "family": "Amanitaceae",
  "name": {
-  "fr": "Ange de la mort"
+  "fr": "Amanite bisporigère"
  },
  "aliases": [
-  "Amanite bisporigère",
+  "Ange de la mort",
   "Amanitina bisporigera (G.F.Atk.) E.-J.Gilbert"
  ],
  "edibility": {
@@ -61,14 +61,11 @@
    "intro": "Amanita bisporigera est une espèce de champignons Agaricomycetes mortel de la famille des Amanitaceae et qui se rencontre sur la côte Est de l'Amérique du Nord."
   }
  },
- "photo": {
-  "file": "photos/amanita-bisporigera.webp",
-  "author": "Dan Molter (shroomydan)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Amanita_bisporigera_17932.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Amanita bisporigera</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <i><a title=\"Agaricomycetes\" href=\"https://fr.wikipedia.org/wiki/Agaricomycetes\">Agaricomycetes</a></i> <a title=\"Intoxication par les champignons\" href=\"https://fr.wikipedia.org/wiki/Intoxication_par_les_champignons\">mortel</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i> et qui se rencontre sur la côte Est de l'<a title=\"Amérique du Nord\" href=\"https://fr.wikipedia.org/wiki/Am%C3%A9rique_du_Nord\">Amérique du Nord</a>.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=232628142#cite_ref-MycoBank14_novembre_2025_1-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=232628142#cite_ref-MycoBank14_novembre_2025_1-1\">b</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=232628142#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>14 novembre 2025</time>.</a>\n</li>\n</ol></div>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q4033858",
@@ -86,12 +83,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Amanita bisporigera</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <i><a title=\"Agaricomycetes\" href=\"https://fr.wikipedia.org/wiki/Agaricomycetes\">Agaricomycetes</a></i> <a title=\"Intoxication par les champignons\" href=\"https://fr.wikipedia.org/wiki/Intoxication_par_les_champignons\">mortel</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i> et qui se rencontre sur la côte Est de l'<a title=\"Amérique du Nord\" href=\"https://fr.wikipedia.org/wiki/Am%C3%A9rique_du_Nord\">Amérique du Nord</a>.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=232628142#cite_ref-MycoBank14_novembre_2025_1-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=232628142#cite_ref-MycoBank14_novembre_2025_1-1\">b</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=232628142#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>14 novembre 2025</time>.</a>\n</li>\n</ol></div>\n</div>"
-  }
  },
  "photos": [
   {
@@ -184,5 +175,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/amanita-bisporigera.webp",
+  "author": "Dan Molter (shroomydan)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_bisporigera_17932.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

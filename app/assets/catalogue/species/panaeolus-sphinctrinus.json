@@ -4,7 +4,7 @@
  "scientificNameAuthorship": "(Fr.) Quél.",
  "family": "Bolbitiaceae",
  "name": {
-  "fr": "Panéole papilionacé"
+  "fr": null
  },
  "aliases": [
   "Agaricus campanulatus Bull.",
@@ -104,7 +104,13 @@
    "description": "Le chapeau (1–5 cm de diamètre) est gris-cendré à gris-brunâtre. Il est caractérisé par sa forme en cloche dite de téton. Les lamelles sont gris bleuâtre. Le pied (4–15 cm de long x 0,4 cm) est gris rouillé ou semblable au chapeau. C'est une espèce à sporée noire."
   }
  },
- "photo": null,
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Panaeolus sphinctrinus</b></i>, le <b>panéole à gaine</b>, aussi connu sous le nom de panéole du fumier, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> humicoles croissant en été et à l'automne, dans les champs bien fertilisés par les bouses ou autres crottins.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le chapeau (1–5 cm de diamètre) est gris-cendré à gris-brunâtre. Il est caractérisé par sa forme en cloche dite <i>de téton</i>.\nLes lamelles sont gris bleuâtre. \nLe pied (4–15 cm de long x 0,4 <abbr title=\"centimètre\">cm</abbr>) est gris rouillé ou semblable au chapeau. \nC'est une espèce à <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">sporée</a> noire.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=171391970#cite_ref-1\">↑</a> <a href=\"http://mycorance.free.fr/valchamp/champi152.htm\">Panéole à gaine sur site mycorance.free.fr</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=171391970#cite_ref-2\">↑</a> <a title=\"Marcel Bon\" href=\"https://fr.wikipedia.org/wiki/Marcel_Bon\">Marcel Bon</a>, <i>Champignons de France et d'Europe occidentale</i> (Flammarion, 2004, 2012), 368 p.  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-0812-8821-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-0812-8821-8\">978-2-0812-8821-8</a>)</small>\n</li>\n</ol></div>\n</div>"
+  }
+ },
  "taxon": {
   "wikidataId": "Q14426282",
   "gbifTaxonKey": 3317061,
@@ -122,12 +128,6 @@
    "noPhoto"
   ]
  },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Panaeolus sphinctrinus</b></i>, le <b>panéole à gaine</b>, aussi connu sous le nom de panéole du fumier, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> humicoles croissant en été et à l'automne, dans les champs bien fertilisés par les bouses ou autres crottins.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Le chapeau (1–5 cm de diamètre) est gris-cendré à gris-brunâtre. Il est caractérisé par sa forme en cloche dite <i>de téton</i>.\nLes lamelles sont gris bleuâtre. \nLe pied (4–15 cm de long x 0,4 <abbr title=\"centimètre\">cm</abbr>) est gris rouillé ou semblable au chapeau. \nC'est une espèce à <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">sporée</a> noire.\n</p>",
-   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=171391970#cite_ref-1\">↑</a> <a href=\"http://mycorance.free.fr/valchamp/champi152.htm\">Panéole à gaine sur site mycorance.free.fr</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=171391970#cite_ref-2\">↑</a> <a title=\"Marcel Bon\" href=\"https://fr.wikipedia.org/wiki/Marcel_Bon\">Marcel Bon</a>, <i>Champignons de France et d'Europe occidentale</i> (Flammarion, 2004, 2012), 368 p.  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-0812-8821-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-0812-8821-8\">978-2-0812-8821-8</a>)</small>\n</li>\n</ol></div>\n</div>"
-  }
- },
- "photos": []
+ "photos": [],
+ "photo": null
 }

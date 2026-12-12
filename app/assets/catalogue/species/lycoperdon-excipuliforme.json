@@ -1,0 +1,249 @@
+{
+ "id": "lycoperdon-excipuliforme",
+ "scientificName": "Lycoperdon excipuliforme",
+ "scientificNameAuthorship": "(Scop.) Pers.",
+ "family": "Lycoperdaceae",
+ "name": {
+  "fr": "Calvatie en coupe"
+ },
+ "aliases": [
+  "Calvatia excipuliformis",
+  "Handkea excipuliformis",
+  "? excipuliformis Scop.",
+  "? pistilliformis Bonord.",
+  "? pseudoflavescens Hollós",
+  "Calvatia elata (Massee) Morgan",
+  "Calvatia excipuliformis (Scop.) Perdeck",
+  "Calvatia excipuliformis f. brevipes (Hollós) Kreisel",
+  "Calvatia excipuliformis f. capitata (Hollós) Kreisel",
+  "Calvatia excipuliformis f. elata (Massee) Kreisel",
+  "Calvatia excipuliformis f. pistilliformis (Bonord.) Kreisel",
+  "Calvatia excipuliformis var. alpina (Th.Fr.) F.Šmarda",
+  "Calvatia excipuliformis var. apiocarpa (Hazsl.) F.Šmarda",
+  "Calvatia excipuliformis var. brevipes (Hollós) F.Šmarda",
+  "Calvatia excipuliformis var. obclaviformis Zerova",
+  "Calvatia excipuliformis var. pistilliformis (Bonord.) F.Šmarda",
+  "Calvatia excipuliformis var. pseudoflavescens (Hollós) F.Šmarda",
+  "Calvatia saccata (Vahl) Morgan",
+  "Calvatia saccata var. aculeata (Rostk.) Hollós",
+  "Calvatia saccata var. alpina Th.Fr.",
+  "Calvatia saccata var. apiocarpa Hazsl.",
+  "Calvatia saccata var. brevipes Hollós",
+  "Calvatia saccata var. pistilliforme (Bonord.) Hollós",
+  "Handkea excipuliformis (Scop.) Kreisel",
+  "Handkea excipuliformis Pers.",
+  "Lycoperdon boletiforme Batsch",
+  "Lycoperdon bovista var. excipuliforme (Scop.) Lightf.",
+  "Lycoperdon caelatum var. flavescens (Rostk.) Rabenh.",
+  "Lycoperdon elatatum",
+  "Lycoperdon elatum Massee",
+  "Lycoperdon excipuliforme f. flavescens Quél.",
+  "Lycoperdon excipuliforme var. autumnale Alb. & Schwein.",
+  "Lycoperdon excipuliforme var. flavescens (Quél.) Rea",
+  "Lycoperdon excipuliforme var. platense (Speg.) Speg.",
+  "Lycoperdon excipuliformis Pers.",
+  "Lycoperdon gemmatum subsp. excipuliformis (Scop.) Speg.",
+  "Lycoperdon gemmatum var. excipuliforme (Scop.) Fr.",
+  "Lycoperdon gemmatum var. platense Speg.",
+  "Lycoperdon macrorhizon Pers., 1809",
+  "Lycoperdon pistilliforme Bonord.",
+  "Lycoperdon polymorphum var. excipuliforme Scop.",
+  "Lycoperdon proteus var. excipuliforme (Scop.) Bull.",
+  "Lycoperdon proteus var. exipuliforme (Scop.) Bull.",
+  "Lycoperdon pyriforme var. excipuliforme (Scop.) Desm.",
+  "Lycoperdon saccatum Schaeff",
+  "Lycoperdon saccatum Schaeff ex Fr.",
+  "Lycoperdon saccatum Vahl",
+  "Lycoperdon saccatum var. apiocarpum (Hazsl.) Sacc. & Traverso",
+  "Lycoperdon saccatum var. brevipes (Hollós) Sacc. & Traverso",
+  "Lycoperdon saccatum var. capitatum Hollós",
+  "Lycoperdon saccatum var. pseudoflavescens (Hollós) Sacc. & Traverso",
+  "Utraria excipuliformis (Scop.) Quél.",
+  "Utraria excipuliformis var. flavescens Quél.",
+  "Utraria saccata (Vahl) Quél."
+ ],
+ "edibility": {
+  "value": "unknown",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "fc9948b2302465734136d24913449f3a32e70327",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q851354$3D34D497-FA60-4738-B998-F7A9CBAED244",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q851354$069F0FC4-0F08-4BB4-87EC-8D6AEF26FB4A",
+    "rank": "normal"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 21186,
+   "byMonth": [
+    406,
+    299,
+    394,
+    468,
+    229,
+    164,
+    280,
+    1302,
+    4604,
+    9039,
+    3413,
+    588
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Calvatia excipuliformis est une espèce de champignons basidiomycètes de la famille des Lycoperdaceae ou des Agaricaceae selon la classification retenue.",
+   "description": "Carpophore de 3 à 8 cm de haut, en forme de massue, blanchâtre, devenant progressivement de couleur crème, puis brunâtre en vieillissant. Les spores sont libérées par la déchirure de la partie supérieure du carpophore.",
+   "habitat": "Il se développe aussi bien sous résineux que sous feuillus."
+  }
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Calvatie en coupe</p>\n\n<p><i><b>Calvatia excipuliformis</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycota\" href=\"https://fr.wikipedia.org/wiki/Basidiomycota\">basidiomycètes</a> de la famille des <i><a title=\"Lycoperdaceae\" href=\"https://fr.wikipedia.org/wiki/Lycoperdaceae\">Lycoperdaceae</a></i> ou des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i> selon la classification retenue.\n</p>",
+   "description": "<h2>Description</h2>\n<figure><figcaption>Calvatie en coupe   </figcaption></figure>\n<p>Carpophore de 3 à 8 cm de haut, en forme de massue, blanchâtre, devenant progressivement de couleur crème, puis brunâtre en vieillissant.\nLes spores sont libérées par la déchirure de la partie supérieure du carpophore.\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Il se développe aussi bien sous résineux que sous feuillus.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233333324#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Kreisel H, « <cite style=\"font-style:normal\" lang=\"en\">Studies in the <i>Calvatia</i> complex (basidiomycetes)</cite> », <i><span lang=\"en\">Nova Hegwigia</span></i>, <abbr title=\"volume\">vol.</abbr> 48, <abbr title=\"numéros\">n<sup>os</sup></abbr> 3–4,‎ <time>1989</time>, <abbr title=\"pages\">p.</abbr> 281–96\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233333324#cite_ref-isbn0-947643-81-8_2-0\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Laessøe T, Pegler DN, Spooner B, <cite lang=\"en\">British puffballs, earthstars and stinkhorns : an account of the British gasteroid fungi</cite>, Kew, Royal Botanic Gardens, <time>1995</time>, 255 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/0-947643-81-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/0-947643-81-8\">0-947643-81-8</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233333324#cite_ref-pmid18207380_3-0\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> E. Larsson et M. Jeppson, « <cite style=\"font-style:normal\" lang=\"en\">Phylogenetic relationships among species and genera of Lycoperdaceae based on ITS and LSU sequence data from north European taxa</cite> », <i><span lang=\"en\">Mycological Research</span></i>, <abbr title=\"volume\">vol.</abbr> 112, <abbr title=\"numéro\">n<sup>o</sup></abbr> Pt 1,‎ <time>2008</time>, <abbr title=\"pages\">p.</abbr> 4–22 <small>(<a title=\"PubMed\" href=\"https://fr.wikipedia.org/wiki/PubMed\">PMID</a> <a href=\"https://www.ncbi.nlm.nih.gov/pubmed/18207380\">18207380</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1016/j.mycres.2007.10.018\">10.1016/j.mycres.2007.10.018</a>, <a href=\"https://linkinghub.elsevier.com/retrieve/pii/S0953-7562(07)00286-9\">lire en ligne</a>, consulté le <time><abbr title=\"premier\">1<sup>er</sup></abbr> avril 2009</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233333324#cite_ref-pmid18342242_4-0\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Krüger D, Gargas A, « <cite style=\"font-style:normal\" lang=\"en\">Secondary structure of ITS2 rRNA provides taxonomic characters for systematic studies—a case in Lycoperdaceae (Basidiomycota)</cite> », <i><span lang=\"en\">Mycological Research</span></i>, <abbr title=\"volume\">vol.</abbr> 112, <abbr title=\"numéro\">n<sup>o</sup></abbr> Pt 3,‎ <time>2008</time>, <abbr title=\"pages\">p.</abbr> 316–30 <small>(<a title=\"PubMed\" href=\"https://fr.wikipedia.org/wiki/PubMed\">PMID</a> <a href=\"https://www.ncbi.nlm.nih.gov/pubmed/18342242\">18342242</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1016/j.mycres.2007.10.019\">10.1016/j.mycres.2007.10.019</a>, <a href=\"https://linkinghub.elsevier.com/retrieve/pii/S0953-7562(07)00291-2\">lire en ligne</a>)</small>\n</li>\n</ol></div>\n</div>"
+  }
+ },
+ "taxon": {
+  "wikidataId": "Q851354",
+  "gbifTaxonKey": 5243279,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Calvatia excipuliformis",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=233333324"
+  }
+ },
+ "quality": {
+  "warnings": []
+ },
+ "photos": [
+  {
+   "file": "photos/lycoperdon-excipuliforme.webp",
+   "author": "Rosser1954",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Handkea_excipuliformis_(Scop.)_Kreisel,_1989_(Pestle_Puffball)_(2).jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-11468722.webp",
+   "author": "Puchatech K",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grzyb010.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-11468761.webp",
+   "author": "Puchatech K",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Grzyb011.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-12293146.webp",
+   "author": "Des Colhoun",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calvatia_excipuliformis,_from_the_Puffball_family._-_geograph.org.uk_-_274756.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-16338132.webp",
+   "author": "Rosser1954",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Handkea_excipuliformis_(Scop.)_Kreisel,_1989_(Pestle_Puffball)_-_upper_surface.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-16347694.webp",
+   "author": "Rosser1954",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Handkea_excipuliformis_(Scop.)_Kreisel,_1989_(Pestle_Puffball)_overwintered_stipe.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-16347826.webp",
+   "author": "Rosser1954",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Handkea_excipuliformis_(Scop.)_Kreisel,_1989_(Pestle_Puffball)_Top_of_stipe.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-16355952.webp",
+   "author": "Amadej Trnkoczy (amadej)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calvatia_excipuliformis_spores.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-16356009.webp",
+   "author": "Gerhard Koller (Gerhard)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calvatia_excipuliformis,_Katoomba.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lycoperdon-excipuliforme-16356203.webp",
+   "author": "Eva Skific (Evica)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Calvatia_excipuliformis,_Port_Dover.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ],
+ "photo": {
+  "file": "photos/lycoperdon-excipuliforme.webp",
+  "author": "Rosser1954",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Handkea_excipuliformis_(Scop.)_Kreisel,_1989_(Pestle_Puffball)_(2).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
+}

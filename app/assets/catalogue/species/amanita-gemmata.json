@@ -8,7 +8,6 @@
  },
  "aliases": [
   "Amanite a pierreries",
-  "Amanita junquillea",
   "Agaricus adnatus W.G.Sm.",
   "Agaricus gemmatus Fr.",
   "Agaricus gemmatus var. lapponicus P.Karst.",
@@ -95,14 +94,12 @@
    "edibility": "C'est une espèce psychotrope potentiellement toxique. Elle provoque les mêmes symptômes que l'Amanite panthère et l'Amanite tue-mouches."
   }
  },
- "photo": {
-  "file": "photos/amanita-gemmata.webp",
-  "author": "Hans-Martin Scheibner",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Amanita_gemmata_von_hms.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i>Amanita gemmata</i></p>\n\n<p>L'<b>Amanite jonquille</b> (<i><b>Amanita gemmata</b></i>) est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> basidiomycètes de l'hémisphère nord du genre <i><a title=\"Amanita\" href=\"https://fr.wikipedia.org/wiki/Amanita\">Amanita</a></i> dans la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i>.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Cette amanite est de port et de stature très variables. Elle se développe <sup><a title=\"Aide:Préciser un fait\" href=\"https://fr.wikipedia.org/wiki/Aide:Pr%C3%A9ciser_un_fait\"><span title=\"Ce passage nécessite une précision ; voir l&#x27;aide.\">[Où ?]</span></a></sup>  normalement d'avril à novembre, mais aussi éventuellement en hiver quand il fait doux, surtout sur les sols acides et sableux. Le chapeau (5–11 <abbr title=\"centimètre\">cm</abbr>) est jaune clair, ochracé, parfois blanchâtre, et porte des plaques mollement collées provenant du déchirement de la <a title=\"Volve\" href=\"https://fr.wikipedia.org/wiki/Volve\">volve</a> blanche. Le pied, assez court, est quelquefois renflé en bas, où il est entouré d'une collerette membraneuse, entière ou déchirée, basse, qui peut se réduire à une ligne ou un bourrelet peu marqué, surtout si le pied est plutôt atténué inférieurement. La volve est fragile, blanche comme les lames.\n</p>\n<ul><li>Dimension : jusqu'à 11 <abbr title=\"centimètre\">cm</abbr></li>\n<li>Couleur : jaune de beurre clair</li>\n<li>Pied et lamelle : blancs</li>\n<li>Anneau : blanc, fragile</li>\n<li>Volve : fragile</li></ul>",
+   "edibility": "<h2>Toxicité</h2>\n<p>C'est une espèce psychotrope potentiellement toxique. Elle provoque les mêmes symptômes que l'<a title=\"Amanite panthère\" href=\"https://fr.wikipedia.org/wiki/Amanite_panth%C3%A8re\">Amanite panthère</a> et l'<a title=\"Amanite tue-mouches\" href=\"https://fr.wikipedia.org/wiki/Amanite_tue-mouches\">Amanite tue-mouches</a>.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1063083",
@@ -118,13 +115,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i>Amanita gemmata</i></p>\n\n<p>L'<b>Amanite jonquille</b> (<i><b>Amanita gemmata</b></i>) est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> basidiomycètes de l'hémisphère nord du genre <i><a title=\"Amanita\" href=\"https://fr.wikipedia.org/wiki/Amanita\">Amanita</a></i> dans la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i>.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Cette amanite est de port et de stature très variables. Elle se développe <sup><a title=\"Aide:Préciser un fait\" href=\"https://fr.wikipedia.org/wiki/Aide:Pr%C3%A9ciser_un_fait\"><span title=\"Ce passage nécessite une précision ; voir l&#x27;aide.\">[Où ?]</span></a></sup>  normalement d'avril à novembre, mais aussi éventuellement en hiver quand il fait doux, surtout sur les sols acides et sableux. Le chapeau (5–11 <abbr title=\"centimètre\">cm</abbr>) est jaune clair, ochracé, parfois blanchâtre, et porte des plaques mollement collées provenant du déchirement de la <a title=\"Volve\" href=\"https://fr.wikipedia.org/wiki/Volve\">volve</a> blanche. Le pied, assez court, est quelquefois renflé en bas, où il est entouré d'une collerette membraneuse, entière ou déchirée, basse, qui peut se réduire à une ligne ou un bourrelet peu marqué, surtout si le pied est plutôt atténué inférieurement. La volve est fragile, blanche comme les lames.\n</p>\n<ul><li>Dimension : jusqu'à 11 <abbr title=\"centimètre\">cm</abbr></li>\n<li>Couleur : jaune de beurre clair</li>\n<li>Pied et lamelle : blancs</li>\n<li>Anneau : blanc, fragile</li>\n<li>Volve : fragile</li></ul>",
-   "edibility": "<h2>Toxicité</h2>\n<p>C'est une espèce psychotrope potentiellement toxique. Elle provoque les mêmes symptômes que l'<a title=\"Amanite panthère\" href=\"https://fr.wikipedia.org/wiki/Amanite_panth%C3%A8re\">Amanite panthère</a> et l'<a title=\"Amanite tue-mouches\" href=\"https://fr.wikipedia.org/wiki/Amanite_tue-mouches\">Amanite tue-mouches</a>.\n</p>"
-  }
  },
  "photos": [
   {
@@ -217,5 +207,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/amanita-gemmata.webp",
+  "author": "Hans-Martin Scheibner",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_gemmata_von_hms.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

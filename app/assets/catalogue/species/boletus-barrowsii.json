@@ -4,7 +4,7 @@
  "scientificNameAuthorship": "Thiers & A.H.Sm.",
  "family": "Boletaceae",
  "name": {
-  "fr": "Boletus barowsii"
+  "fr": null
  },
  "aliases": [],
  "edibility": {
@@ -59,14 +59,14 @@
    "lookalikes": "• Boletus satanas présente la même couleur de cuticule"
   }
  },
- "photo": {
-  "file": "photos/boletus-barrowsii.webp",
-  "author": "Katja Schulz from Washington, D. C., USA",
-  "license": "CC BY 2.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-  "source": "https://commons.wikimedia.org/wiki/File:White_King_Bolete_(229637275).jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus barowsii</b></i>, le <b>Bolet de Barrow</b> ou <b>Roi des bolets blancs</b> (en anglais : <i><span lang=\"en\">the white king bolete</span></i>), est une espèce de champignons <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a>, excellent comestible, du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> dans la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Comme <i><a title=\"Boletus persoonii\" href=\"https://fr.wikipedia.org/wiki/Boletus_persoonii\">Boletus persoonii</a></i> en Europe, lui aussi parfaitement blanc, il a longtemps été considéré comme une variété, avant d'être reconnu comme une espèce à part entière lors des analyses phylogénétiques du groupe des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">edulis sensu lato</a></i>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Le chapeau est de 6 à 25 cm de diamètre, initialement de forme convexe, avant de s'aplatir en vieillissant. \n</p>\n<h3>Cuticule</h3>\n<p>La surface est lisse ou légèrement <a title=\"wikt:tomenteux\" href=\"https://fr.wiktionary.org/wiki/tomenteux\">tomenteuse</a>, la couleur de la <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a> est gris-blanc, blanc ou chamois.\n</p>\n<h3>Chair</h3>\n<p>La chair épaisse est blanche et ne bleuit pas quand on l'écrase.\n</p>\n<h3>Hyménium</h3>\n<p>Les pores sont d'abord blanchâtres, puis jaunes. \n</p>\n<h3>Stipe</h3>\n<p>Le stipe est ventru blanc avec un motif <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a> brun, et peut atteindre 6 à 20 cm de hauteur avec un diamètre apical de 2–6 cm. \n</p>\n<h3>Sporée</h3>\n<p>L'impression de spores est brun olive, les spores sont elliptiques à fusiformes<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_note-2\">[2]</a></sup>.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est un excellent comestible, même cru. Il est malheureusement souvent véreux.\n</p>",
+   "lookalikes": "<h2>Confusion possible</h2>\n<ul><li><i><a title=\"Boletus satanas\" href=\"https://fr.wikipedia.org/wiki/Boletus_satanas\">Boletus satanas</a></i> présente la même couleur de cuticule</li></ul>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-1\">↑</a> Il a été officiellement décrite par Harry D. Thiers et Alexander H. Smith en 1976 à partir d'un spécimen collecté près de Jacob Lake, Arizona, le 21 août 1971 par le mycologue amateur Charles «Chuck» Barrows, qui avait étudié ce champignon au Nouveau-Mexique\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-2\">↑</a> Arora, David (1986). Mushrooms demystified: a comprehensive guide to the fleshy fungi (2nd ed.). Berkeley: Ten Speed Press. p. 529.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-3\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Thiers HD, Smith AH (1976). \"Boletes of the Southwestern United States\". Mycotaxon 3 (2): 261–73.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-4\">↑</a> Holmgren M, Stone T,Kelly M (2001). \"A Plan for the Preservation and Stewardship of San Marcos Foothills Coalition,Santa Barbara, California\" (PDF). Santa Barbara: San Marcos Foothills Coalition. pp. 1–94.\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1102113",
@@ -82,15 +82,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus barowsii</b></i>, le <b>Bolet de Barrow</b> ou <b>Roi des bolets blancs</b> (en anglais : <i><span lang=\"en\">the white king bolete</span></i>), est une espèce de champignons <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a>, excellent comestible, du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> dans la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Comme <i><a title=\"Boletus persoonii\" href=\"https://fr.wikipedia.org/wiki/Boletus_persoonii\">Boletus persoonii</a></i> en Europe, lui aussi parfaitement blanc, il a longtemps été considéré comme une variété, avant d'être reconnu comme une espèce à part entière lors des analyses phylogénétiques du groupe des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">edulis sensu lato</a></i>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Le chapeau est de 6 à 25 cm de diamètre, initialement de forme convexe, avant de s'aplatir en vieillissant. \n</p>\n<h3>Cuticule</h3>\n<p>La surface est lisse ou légèrement <a title=\"wikt:tomenteux\" href=\"https://fr.wiktionary.org/wiki/tomenteux\">tomenteuse</a>, la couleur de la <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a> est gris-blanc, blanc ou chamois.\n</p>\n<h3>Chair</h3>\n<p>La chair épaisse est blanche et ne bleuit pas quand on l'écrase.\n</p>\n<h3>Hyménium</h3>\n<p>Les pores sont d'abord blanchâtres, puis jaunes. \n</p>\n<h3>Stipe</h3>\n<p>Le stipe est ventru blanc avec un motif <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a> brun, et peut atteindre 6 à 20 cm de hauteur avec un diamètre apical de 2–6 cm. \n</p>\n<h3>Sporée</h3>\n<p>L'impression de spores est brun olive, les spores sont elliptiques à fusiformes<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_note-2\">[2]</a></sup>.\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est un excellent comestible, même cru. Il est malheureusement souvent véreux.\n</p>",
-   "lookalikes": "<h2>Confusion possible</h2>\n<ul><li><i><a title=\"Boletus satanas\" href=\"https://fr.wikipedia.org/wiki/Boletus_satanas\">Boletus satanas</a></i> présente la même couleur de cuticule</li></ul>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-1\">↑</a> Il a été officiellement décrite par Harry D. Thiers et Alexander H. Smith en 1976 à partir d'un spécimen collecté près de Jacob Lake, Arizona, le 21 août 1971 par le mycologue amateur Charles «Chuck» Barrows, qui avait étudié ce champignon au Nouveau-Mexique\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-2\">↑</a> Arora, David (1986). Mushrooms demystified: a comprehensive guide to the fleshy fungi (2nd ed.). Berkeley: Ten Speed Press. p. 529.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-3\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Thiers HD, Smith AH (1976). \"Boletes of the Southwestern United States\". Mycotaxon 3 (2): 261–73.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=216580138#cite_ref-4\">↑</a> Holmgren M, Stone T,Kelly M (2001). \"A Plan for the Preservation and Stewardship of San Marcos Foothills Coalition,Santa Barbara, California\" (PDF). Santa Barbara: San Marcos Foothills Coalition. pp. 1–94.\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -111,5 +102,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-barrowsii.webp",
+  "author": "Katja Schulz from Washington, D. C., USA",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:White_King_Bolete_(229637275).jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

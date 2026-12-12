@@ -9,7 +9,7 @@
  "aliases": [
   "Polypore en touffe",
   "Poule des Bois",
-  "polypore en touffe; poule des bois",
+  "Polypore en touffe; poule des bois",
   "Maitaké",
   "Agaricus frondosus (Dicks.) Schrank",
   "Boletus cristatus Gouan",
@@ -117,14 +117,12 @@
    "description": "Sa fructification forme une masse pouvant aller jusqu'à 50 cm de diamètre, constituée par de nombreux chapeaux issus des ramifications d'un tronc très court. Les chapeaux charnus (contrairement aux chapeaux coriaces pluriannuels des autres polypores) sont plats, en forme de spatule ou d'éventail. Leur face supérieure est gris-brun et striée. La face inférieure est constituée de pores courts et très fins. Les pores sont décurrents jusqu'à l'insertion aux branches.\nAdulte, ce champignon peut peser jusqu'à plusieurs dizaines de kilos.\nLa chair est blanche et un peu fibreuse. Récolté jeune, c'est un champignon comestible très prisé en raison de son abondance et de son identification aisée, avant que sa chair ne devienne vite coriace à élastique."
   }
  },
- "photo": {
-  "file": "photos/grifola-frondosa.webp",
-  "author": "Pethan",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Eikhaas.JPG",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Grifola frondosa</b></i> (syn. <i>Polyporus frondosus</i> Dicks. ex Fr.), le <b>Polypore en touffe</b> ou <b>Poule des bois</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Meripilaceae\" href=\"https://fr.wikipedia.org/wiki/Meripilaceae\">Meripilaceae</a></i>. Blanc ou brun, il ressemble à un corail.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Sa fructification forme une masse pouvant aller jusqu'à 50 cm de diamètre, constituée par de nombreux chapeaux issus des ramifications d'un tronc très court. Les chapeaux charnus (contrairement aux chapeaux coriaces pluriannuels des autres polypores) sont plats, en forme de spatule ou d'éventail. Leur face supérieure est gris-brun et striée. La face inférieure est constituée de pores courts et très fins. Les pores sont décurrents jusqu'à l'insertion aux branches.<br>Adulte, ce champignon peut peser jusqu'à plusieurs dizaines de kilos.<br>La chair est blanche et un peu fibreuse. Récolté jeune, c'est un <a title=\"Champignon comestible\" href=\"https://fr.wikipedia.org/wiki/Champignon_comestible\">champignon comestible</a> très prisé en raison de son abondance et de son identification aisée, avant que sa chair ne devienne vite coriace à élastique<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_note-Harding-2\">[2]</a></sup>.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Georges M. Halpern, <cite lang=\"en\">Healing Mushrooms</cite>, Square One Publishers, <time>2007</time>, <abbr title=\"page\">p.</abbr> 35\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-Harding_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-Harding_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-Harding_2-2\">c</a></sup> <abbr title=\"Langue : anglais\">(en)</abbr> Patrick Harding, Tony Lyon et Gill Tomblin, <cite lang=\"en\">How to Identify Edible Mushrooms</cite>, Collins, <time>2007</time>, <abbr title=\"page\">p.</abbr> 144.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-3\">↑</a> Bruno Donatini, « <cite style=\"font-style:normal\">Le Grifola frondosa (maïtaké) : un régulateur du syndrome métabolique: poids, cholestérol, glycémie et hypertension artérielle; accessoirement un immunostimulant</cite> », <i>Phytothérapie</i>, <abbr title=\"volume\">vol.</abbr> 9, <abbr title=\"numéro\">n<sup>o</sup></abbr> 6,‎ <time>décembre 2011</time>, <abbr title=\"pages\">p.</abbr> 376–379 <small>(<a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1007/s10298-011-0669-7\">10.1007/s10298-011-0669-7</a>)</small>\n</li>\n</ol></div>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1165686",
@@ -140,13 +138,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Grifola frondosa</b></i> (syn. <i>Polyporus frondosus</i> Dicks. ex Fr.), le <b>Polypore en touffe</b> ou <b>Poule des bois</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Meripilaceae\" href=\"https://fr.wikipedia.org/wiki/Meripilaceae\">Meripilaceae</a></i>. Blanc ou brun, il ressemble à un corail.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Sa fructification forme une masse pouvant aller jusqu'à 50 cm de diamètre, constituée par de nombreux chapeaux issus des ramifications d'un tronc très court. Les chapeaux charnus (contrairement aux chapeaux coriaces pluriannuels des autres polypores) sont plats, en forme de spatule ou d'éventail. Leur face supérieure est gris-brun et striée. La face inférieure est constituée de pores courts et très fins. Les pores sont décurrents jusqu'à l'insertion aux branches.<br>Adulte, ce champignon peut peser jusqu'à plusieurs dizaines de kilos.<br>La chair est blanche et un peu fibreuse. Récolté jeune, c'est un <a title=\"Champignon comestible\" href=\"https://fr.wikipedia.org/wiki/Champignon_comestible\">champignon comestible</a> très prisé en raison de son abondance et de son identification aisée, avant que sa chair ne devienne vite coriace à élastique<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_note-Harding-2\">[2]</a></sup>.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Georges M. Halpern, <cite lang=\"en\">Healing Mushrooms</cite>, Square One Publishers, <time>2007</time>, <abbr title=\"page\">p.</abbr> 35\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-Harding_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-Harding_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-Harding_2-2\">c</a></sup> <abbr title=\"Langue : anglais\">(en)</abbr> Patrick Harding, Tony Lyon et Gill Tomblin, <cite lang=\"en\">How to Identify Edible Mushrooms</cite>, Collins, <time>2007</time>, <abbr title=\"page\">p.</abbr> 144.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240298166#cite_ref-3\">↑</a> Bruno Donatini, « <cite style=\"font-style:normal\">Le Grifola frondosa (maïtaké) : un régulateur du syndrome métabolique: poids, cholestérol, glycémie et hypertension artérielle; accessoirement un immunostimulant</cite> », <i>Phytothérapie</i>, <abbr title=\"volume\">vol.</abbr> 9, <abbr title=\"numéro\">n<sup>o</sup></abbr> 6,‎ <time>décembre 2011</time>, <abbr title=\"pages\">p.</abbr> 376–379 <small>(<a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1007/s10298-011-0669-7\">10.1007/s10298-011-0669-7</a>)</small>\n</li>\n</ol></div>\n</div>"
-  }
  },
  "photos": [
   {
@@ -239,5 +230,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/grifola-frondosa.webp",
+  "author": "Pethan",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Eikhaas.JPG",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

@@ -4,11 +4,11 @@
  "scientificNameAuthorship": "Vittad.",
  "family": "Tuberaceae",
  "name": {
-  "fr": "Truffe"
+  "fr": "Truffe musquée"
  },
  "aliases": [
+  "Truffe",
   "Rougeotte",
-  "Truffe musquée",
   "Hyperrhiza moschata (Bull.) Kuntze",
   "Oogaster brumalis (Vittad.) Corda",
   "Tuber brumale var. gorii Della Maggiora",
@@ -69,14 +69,11 @@
    "intro": "La Tuber brumale, en abrégé brumale, est une espèce de champignons comestibles de la famille des Tuberaceae dans la classe des ascomycètes. Ce champignon est hypogé et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc mycorhizé, ce qui veut dire qu'il a besoin d'un arbre hôte aux racines duquel il s'associe."
   }
  },
- "photo": {
-  "file": "photos/tuber-brumale.webp",
-  "author": "moi-même",
-  "license": "Domaine public",
-  "licenseUrl": null,
-  "source": "https://commons.wikimedia.org/wiki/File:Tuber_brumale_-_Vue_sur_la_tranche_coup%C3%A9e.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>La <b>Tuber brumale</b>, en abrégé brumale, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> comestibles de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Tuberaceae\" href=\"https://fr.wikipedia.org/wiki/Tuberaceae\">Tuberaceae</a></i> dans la classe des <a title=\"Ascomycètes\" href=\"https://fr.wikipedia.org/wiki/Ascomyc%C3%A8tes\">ascomycètes</a>. Ce champignon est <a title=\"wikt:hypogé\" href=\"https://fr.wiktionary.org/wiki/hypog%C3%A9\">hypogé</a> et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">mycorhizé</a>, ce qui veut dire qu'il a besoin d'un arbre hôte aux racines duquel il s'associe.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-3\">d</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-4\">e</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-5\">f</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-6\">g</a></sup> <a href=\"http://melano.free.fr/index.php/Varietes/La-Tuber-Brumale.html\">La tuber brumale sur le site melano.free.fr</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-T&amp;T_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-T&amp;T_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-T&amp;T_2-2\">c</a></sup> « <a href=\"http://www.truffle-and-truffe.com/especes.htm\"><cite style=\"font-style:normal\">La tuber brumale sur le site truffle-and-truffe.com</cite></a> », sur <i>Truffle and Truffe</i> <small>(consulté le <time>3 septembre 2026</time>)</small>.\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-tachenon_3-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-tachenon_3-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-tachenon_3-2\">c</a></sup> « <a href=\"http://www.tachenon.com/Fiches/truffe12.html\"><cite style=\"font-style:normal\">Truffe brumale ou truffe d'hiver</cite></a> », sur <i>tachenon.com</i> <small>(consulté le <time>3 septembre 2026</time>)</small>.\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-INTERFEL_4-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-INTERFEL_4-1\">b</a></sup> « <a href=\"https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.truffes-en-tricastin.fr%2Faccueil%2Findex.html\"><cite style=\"font-style:normal\">                                        Marché aux truffes en Tricastin</cite></a> », sur <i>truffes-en-tricastin.fr via <a title=\"Wikiwix\" href=\"https://fr.wikipedia.org/wiki/Wikiwix\">Wikiwix</a></i> <small>(consulté le <time>3 septembre 2026</time>)</small>\n</li>\n</ol></div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q370009",
@@ -94,12 +91,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>La <b>Tuber brumale</b>, en abrégé brumale, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> comestibles de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Tuberaceae\" href=\"https://fr.wikipedia.org/wiki/Tuberaceae\">Tuberaceae</a></i> dans la classe des <a title=\"Ascomycètes\" href=\"https://fr.wikipedia.org/wiki/Ascomyc%C3%A8tes\">ascomycètes</a>. Ce champignon est <a title=\"wikt:hypogé\" href=\"https://fr.wiktionary.org/wiki/hypog%C3%A9\">hypogé</a> et vit en symbiose avec un arbre (chêne, noisetier, pin, tilleul…). Il est donc <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">mycorhizé</a>, ce qui veut dire qu'il a besoin d'un arbre hôte aux racines duquel il s'associe.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-3\">d</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-4\">e</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-5\">f</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-MFF_1-6\">g</a></sup> <a href=\"http://melano.free.fr/index.php/Varietes/La-Tuber-Brumale.html\">La tuber brumale sur le site melano.free.fr</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-T&amp;T_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-T&amp;T_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-T&amp;T_2-2\">c</a></sup> « <a href=\"http://www.truffle-and-truffe.com/especes.htm\"><cite style=\"font-style:normal\">La tuber brumale sur le site truffle-and-truffe.com</cite></a> », sur <i>Truffle and Truffe</i> <small>(consulté le <time>3 septembre 2026</time>)</small>.\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-tachenon_3-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-tachenon_3-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-tachenon_3-2\">c</a></sup> « <a href=\"http://www.tachenon.com/Fiches/truffe12.html\"><cite style=\"font-style:normal\">Truffe brumale ou truffe d'hiver</cite></a> », sur <i>tachenon.com</i> <small>(consulté le <time>3 septembre 2026</time>)</small>.\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-INTERFEL_4-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239183328#cite_ref-INTERFEL_4-1\">b</a></sup> « <a href=\"https://archive.wikiwix.com/cache/index2.php?url=http%3A%2F%2Fwww.truffes-en-tricastin.fr%2Faccueil%2Findex.html\"><cite style=\"font-style:normal\">                                        Marché aux truffes en Tricastin</cite></a> », sur <i>truffes-en-tricastin.fr via <a title=\"Wikiwix\" href=\"https://fr.wikipedia.org/wiki/Wikiwix\">Wikiwix</a></i> <small>(consulté le <time>3 septembre 2026</time>)</small>\n</li>\n</ol></div>"
-  }
  },
  "photos": [
   {
@@ -147,5 +138,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/tuber-brumale.webp",
+  "author": "moi-même",
+  "license": "Domaine public",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Tuber_brumale_-_Vue_sur_la_tranche_coup%C3%A9e.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

@@ -4,10 +4,9 @@
  "scientificNameAuthorship": "Fr.",
  "family": "Russulaceae",
  "name": {
-  "fr": "Russule brûlée"
+  "fr": "Russule noircissante"
  },
  "aliases": [
-  "Russule noircissante",
   "Agaricus adustus Pers.",
   "Agaricus adustus var. crassus Alb. & Schwein., 1805",
   "Agaricus adustus var. elephantinus (Bolton) Fr.",
@@ -97,14 +96,11 @@
    "intro": "La Russule noircissante, Russula nigricans est une espèce de champignons basidiomycètes de la famille des Russulacées."
   }
  },
- "photo": {
-  "file": "photos/russula-nigricans.webp",
-  "author": "Holger Krisp",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Dickbl%C3%A4ttrige_Schw%C3%A4rz-T%C3%A4ubling_Russula_nigricans.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i>Russula nigricans</i></p>\n\n<p>La <b>Russule noircissante</b><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_note-OEPP3_d%C3%A9cembre_2023-1\">[1]</a></sup>, <i><b>Russula nigricans</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Russulacée\" href=\"https://fr.wikipedia.org/wiki/Russulac%C3%A9e\">Russulacées</a>.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-OEPP3_d%C3%A9cembre_2023_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q639524",
@@ -122,12 +118,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i>Russula nigricans</i></p>\n\n<p>La <b>Russule noircissante</b><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_note-OEPP3_d%C3%A9cembre_2023-1\">[1]</a></sup>, <i><b>Russula nigricans</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Russulacée\" href=\"https://fr.wikipedia.org/wiki/Russulac%C3%A9e\">Russulacées</a>.\n</p>",
-   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-OEPP3_d%C3%A9cembre_2023_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#cite_ref-MycoBank3_d%C3%A9cembre_2023_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=210235025#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>3 décembre 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
-  }
  },
  "photos": [
   {
@@ -220,5 +210,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/russula-nigricans.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dickbl%C3%A4ttrige_Schw%C3%A4rz-T%C3%A4ubling_Russula_nigricans.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

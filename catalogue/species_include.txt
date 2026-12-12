@@ -1,10 +1,19 @@
 # Extra species, one scientific name per line. They are added to the catalogue
 # when they have a French Wikipedia article.
+Agaricus augustus
+Armillaria mellea
 Boletus reticulatus
+Calvatia excipuliformis
 Clitocybe rivulosa
+Craterellus cornucopioides
 Galerina marginata
 Inocybe erubescens
+Lactarius sanguifluus
+Leccinum versipelle
 Lepiota brunneoincarnata
 Lepiota castanea
 Paxillus involutus
 Podostroma cornu-damae
+Russula cyanoxantha
+Russula vesca
+Suillus luteus

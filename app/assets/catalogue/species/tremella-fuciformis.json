@@ -80,14 +80,12 @@
    "description": "Sporophores gélatineux, blanchâtre aqueux, jusqu'à 7,5 cm (plus grands en culture), constitués frondes branchues minces mais dressées, semblables à des algues, souvent crispées à la marge.\nMicroscopie: les hyphes sont munies de boucles et se résolvent en matière gélatineuse dense. Les cellules des hyphes produisent des filaments pénétrant les hyphes de l'hôte. Basides tremelloïdes, ellipsoïdes à cloison oblique à verticale, 10–13 sur 6,5–10 μm, parfois stipitées. Basidiospores ellipsoïdes, lisses, 5–8 x 4–6 μm."
   }
  },
- "photo": {
-  "file": "photos/tremella-fuciformis.webp",
-  "author": "Marshman",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i>Tremella fuciformis</i></p>\n\n<p><i><b>Tremella fuciformis</b></i>, ou <b>trémelle <a title=\"Fucus\" href=\"https://fr.wikipedia.org/wiki/Fucus\">fucus</a></b> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de l'ordre des <i><a title=\"Tremellales\" href=\"https://fr.wikipedia.org/wiki/Tremellales\">Tremellales</a>,</i> qui pousse en touffes importantes sur les arbres, de couleur blanc cassé et translucide.  \n</p><p>En chinois 银耳 (pinyin : <i>yín ěr</i>, littéralement « oreille d'argent ») ou 白木耳 (pinyin : <i>báimùěr</i>, littéralement « oreille d'arbre blanche »), et en japonais シロキクラゲ = <i>shiro kikurage</i> (白木水母, littéralement « méduse des arbres blanche »). En chinois, le mot 木耳 (pinyin : <i>mùěr</i>, littéralement » oreille d'arbre ») désigne tous les champignons poussant sur les arbres [référence nécessaire] .\n</p><p>Une confusion fréquente : \"fuciforme n'est pas fusiforme ! \"En forme de fucus\", donc souple et coriace comme l'algue marine\", nous explique Panckoucke (1808) dans le volume 8 de Botanique. Quant au nom de genre \"trémelle\", il a pour étymologie sa consistance de \"gelée tremblotante\". \n</p><p>\nElle est consommée en <a title=\"Chine\" href=\"https://fr.wikipedia.org/wiki/Chine\">Chine</a>, surtout en soupe notamment avec de l'<a title=\"Angelica archangelica\" href=\"https://fr.wikipedia.org/wiki/Angelica_archangelica\">angélique verte</a>, riz et d'autres graines, dans la célèbre soupe de riz<sup><a title=\"Aide:Référence incomplète\" href=\"https://fr.wikipedia.org/wiki/Aide:R%C3%A9f%C3%A9rence_incompl%C3%A8te\"><span title=\"Un complément est nécessaire pour cette référence ; voir l&#x27;aide.\">[réf. incomplète]</span></a></sup>.</p><figure><figcaption>Tremella en forme de fucus (gros plan)</figcaption></figure>",
+   "description": "<h2>Description</h2>\n<p>Sporophores gélatineux, blanchâtre aqueux, jusqu'à 7,5 cm (plus grands en culture), constitués frondes branchues minces mais dressées, semblables à des algues, souvent crispées à la marge. \n</p><p>Microscopie: les hyphes sont munies de boucles et se résolvent en matière gélatineuse dense. Les cellules des hyphes produisent des filaments pénétrant les hyphes de l'hôte. Basides tremelloïdes, ellipsoïdes à cloison oblique à verticale, 10–13 sur 6,5–10 μm, parfois stipitées. Basidiospores ellipsoïdes, lisses, 5–8 x 4–6 μm.\n</p>",
+   "references": "<h2>Références</h2>\n<ul><li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=173606\"><i>Tremella fuciformis</i> </a></li></ul>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1309195",
@@ -103,13 +101,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i>Tremella fuciformis</i></p>\n\n<p><i><b>Tremella fuciformis</b></i>, ou <b>trémelle <a title=\"Fucus\" href=\"https://fr.wikipedia.org/wiki/Fucus\">fucus</a></b> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de l'ordre des <i><a title=\"Tremellales\" href=\"https://fr.wikipedia.org/wiki/Tremellales\">Tremellales</a>,</i> qui pousse en touffes importantes sur les arbres, de couleur blanc cassé et translucide.  \n</p><p>En chinois 银耳 (pinyin : <i>yín ěr</i>, littéralement « oreille d'argent ») ou 白木耳 (pinyin : <i>báimùěr</i>, littéralement « oreille d'arbre blanche »), et en japonais シロキクラゲ = <i>shiro kikurage</i> (白木水母, littéralement « méduse des arbres blanche »). En chinois, le mot 木耳 (pinyin : <i>mùěr</i>, littéralement » oreille d'arbre ») désigne tous les champignons poussant sur les arbres [référence nécessaire] .\n</p><p>Une confusion fréquente : \"fuciforme n'est pas fusiforme ! \"En forme de fucus\", donc souple et coriace comme l'algue marine\", nous explique Panckoucke (1808) dans le volume 8 de Botanique. Quant au nom de genre \"trémelle\", il a pour étymologie sa consistance de \"gelée tremblotante\". \n</p><p>\nElle est consommée en <a title=\"Chine\" href=\"https://fr.wikipedia.org/wiki/Chine\">Chine</a>, surtout en soupe notamment avec de l'<a title=\"Angelica archangelica\" href=\"https://fr.wikipedia.org/wiki/Angelica_archangelica\">angélique verte</a>, riz et d'autres graines, dans la célèbre soupe de riz<sup><a title=\"Aide:Référence incomplète\" href=\"https://fr.wikipedia.org/wiki/Aide:R%C3%A9f%C3%A9rence_incompl%C3%A8te\"><span title=\"Un complément est nécessaire pour cette référence ; voir l&#x27;aide.\">[réf. incomplète]</span></a></sup>.</p><figure><figcaption>Tremella en forme de fucus (gros plan)</figcaption></figure>",
-   "description": "<h2>Description</h2>\n<p>Sporophores gélatineux, blanchâtre aqueux, jusqu'à 7,5 cm (plus grands en culture), constitués frondes branchues minces mais dressées, semblables à des algues, souvent crispées à la marge. \n</p><p>Microscopie: les hyphes sont munies de boucles et se résolvent en matière gélatineuse dense. Les cellules des hyphes produisent des filaments pénétrant les hyphes de l'hôte. Basides tremelloïdes, ellipsoïdes à cloison oblique à verticale, 10–13 sur 6,5–10 μm, parfois stipitées. Basidiospores ellipsoïdes, lisses, 5–8 x 4–6 μm.\n</p>",
-   "references": "<h2>Références</h2>\n<ul><li><abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=173606\"><i>Tremella fuciformis</i> </a></li></ul>"
-  }
  },
  "photos": [
   {
@@ -202,5 +193,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/tremella-fuciformis.webp",
+  "author": "Marshman",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

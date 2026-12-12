@@ -66,14 +66,10 @@
    "intro": "Lepiota castanea, la lépiote châtain, est une espèce de champignons basidiomycètes de la famille des Agaricaceae.\nMoyennement toxique, il est préférable de ne pas la consommer."
   }
  },
- "photo": {
-  "file": "photos/lepiota-castanea.webp",
-  "author": "Ryane Snow (snowman) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_70848.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Lepiota castanea</b></i>, la <b>lépiote châtain</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p><p>Moyennement toxique, il est préférable de ne pas la consommer.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2640668",
@@ -91,11 +87,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Lepiota castanea</b></i>, la <b>lépiote châtain</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p><p>Moyennement toxique, il est préférable de ne pas la consommer.\n</p>"
-  }
  },
  "photos": [
   {
@@ -179,5 +170,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/lepiota-castanea.webp",
+  "author": "Ryane Snow (snowman) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_70848.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

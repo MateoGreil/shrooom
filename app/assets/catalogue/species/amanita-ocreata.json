@@ -52,14 +52,10 @@
    "intro": "Amanita ocreata est une amanite toxique de l'ouest des États-Unis. Elle est connue là-bas sous le surnom de death angel (« ange de la mort »)."
   }
  },
- "photo": {
-  "file": "photos/amanita-ocreata.webp",
-  "author": "Ryane Snow (snowman) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_79782.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Amanita ocreata</b></i> est une <a title=\"Amanite\" href=\"https://fr.wikipedia.org/wiki/Amanite\">amanite</a> toxique de l'ouest des <a title=\"États-Unis\" href=\"https://fr.wikipedia.org/wiki/%C3%89tats-Unis\">États-Unis</a>. Elle est connue là-bas sous le surnom de <i><b>death angel</b></i> (« ange de la mort »).\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q588770",
@@ -77,11 +73,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Amanita ocreata</b></i> est une <a title=\"Amanite\" href=\"https://fr.wikipedia.org/wiki/Amanite\">amanite</a> toxique de l'ouest des <a title=\"États-Unis\" href=\"https://fr.wikipedia.org/wiki/%C3%89tats-Unis\">États-Unis</a>. Elle est connue là-bas sous le surnom de <i><b>death angel</b></i> (« ange de la mort »).\n</p>"
-  }
  },
  "photos": [
   {
@@ -156,5 +147,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/amanita-ocreata.webp",
+  "author": "Ryane Snow (snowman) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_79782.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

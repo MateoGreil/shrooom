@@ -56,14 +56,13 @@
    "edibility": "Souvent vendu hors de Chine comme Boletus edulis séché."
   }
  },
- "photo": {
-  "file": "photos/boletus-gertrudiae.webp",
-  "author": "Bill (boletebill)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96343.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus gertrudiae</b></i>, de son nom vernaculaire en français <b>cèpe de Gertrude</b>, est une espèce de champignons basidiomycètes, comestible, d'Amérique du Nord du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Il est proche du groupe des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i>, mais l'analyse phylogénétique tend à prouver qu'il s'agit d'une espèce différente.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<dl><dt>Hyménophore</dt></dl>\n<dl><dt>Hymenium</dt></dl>\n<dl><dt>Stipe</dt></dl>\n<dl><dt>Chair</dt></dl>\n<dl><dt>Sporée</dt>\n</dl>\n<p>Spores :\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Souvent vendu hors de Chine comme <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> séché.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909348",
@@ -79,14 +78,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus gertrudiae</b></i>, de son nom vernaculaire en français <b>cèpe de Gertrude</b>, est une espèce de champignons basidiomycètes, comestible, d'Amérique du Nord du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Il est proche du groupe des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i>, mais l'analyse phylogénétique tend à prouver qu'il s'agit d'une espèce différente.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<dl><dt>Hyménophore</dt></dl>\n<dl><dt>Hymenium</dt></dl>\n<dl><dt>Stipe</dt></dl>\n<dl><dt>Chair</dt></dl>\n<dl><dt>Sporée</dt>\n</dl>\n<p>Spores :\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Souvent vendu hors de Chine comme <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> séché.\n</p>"
-  }
  },
  "photos": [
   {
@@ -107,5 +98,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-gertrudiae.webp",
+  "author": "Bill (boletebill)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96343.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

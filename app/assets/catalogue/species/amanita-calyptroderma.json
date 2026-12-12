@@ -53,14 +53,13 @@
    "edibility": "Ce champignon est comestible, mais il faut prendre des précautions en ramassant Amanita capyotroderma, car il se confond facilement avec d'autres espèces du genre Amanita qui comprend quelques-uns des champignons les plus vénéneux, notamment Amanita phalloides et Amanita ocreata."
   }
  },
- "photo": {
-  "file": "photos/amanita-calyptroderma.webp",
-  "author": "Alan Rockefeller",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Amanita_capyotroderma_group_Oakland.JPG",
-  "selectedBy": "commons:category",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Amanita calyptroderma</b></i> est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> comestibles de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i>. Il pousse dans les forêts littorales de l'ouest des <a title=\"États-Unis\" href=\"https://fr.wikipedia.org/wiki/%C3%89tats-Unis\">États-Unis</a> pendant l'automne et l'hiver. À cause de sa similarité avec l'<a title=\"Oronge\" href=\"https://fr.wikipedia.org/wiki/Oronge\">oronge</a> vraie européenne, les Californiens d'origine nord-italienne l'appellent <b>Coccora</b> ou <b>Coccoli</b> (« oronge » dans un dialecte Ligurien). L'espèce est pourtant distinct de l'<a title=\"Oronge\" href=\"https://fr.wikipedia.org/wiki/Oronge\">oronge</a>.\n</p>",
+   "description": "<h2>Description du <a title=\"Sporophore\" href=\"https://fr.wikipedia.org/wiki/Sporophore\">sporophore</a></h2>\n<p>Ce champignon se reconnaît à son large <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> orange-brun, partiellement couvert d'une plaque épaisse de tissu blanc de sa volve, dont la <a title=\"Marge (champignon)\" href=\"https://fr.wikipedia.org/wiki/Marge_(champignon)\">marge</a> est nettement striée, jaune d'or. Ses lames et son <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">stipe</a> sont jaune de beurre, en net contraste avec la <a title=\"Volve (mycology) (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Volve_(mycology)&amp;action=edit&amp;redlink=1\">volve</a>, qui est épaisse et blanche. Le stipe est robuste, souvent plus de 30 <abbr title=\"centimètre\">cm</abbr> et droit ou légèrement courbé, et partiellement creux ou bien rempli d'une chair blanche cotonneuse.\n</p><p>Les spores de cette espèce ne changent pas de couleur dans une solution <a title=\"Réactif de Melzer\" href=\"https://fr.wikipedia.org/wiki/R%C3%A9actif_de_Melzer\">Réactif de Melzer</a>, et sont donc appelées <a title=\"Inamyloïde (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Inamylo%C3%AFde&amp;action=edit&amp;redlink=1\">inamyloïde</a>.  Ce caractère, associé avec la présence de l'anneau, et l'absence d'un bulbe à la base du stipe situent ce champignon dans la section <i>Caesareae</i>.\n</p>",
+   "habitat": "<h2>Habitat et répartition</h2>\n<figure><figcaption><i>Amanita calyptroderma</i> à Oakland, Californie.</figcaption></figure>\n<p>Ce champignon forme des <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">mycorhizes</a> avec l'<a title=\"Arbousier d&#x27;Amérique\" href=\"https://fr.wikipedia.org/wiki/Arbousier_d%27Am%C3%A9rique\">arbousier d'Amérique</a> (<i>Arbutus menziesii)</i> dans son aire méridionale (Californie centrale jusqu'à l'état de Washington). Pourtant, dans la partie septentrionale de son aire (Washington jusqu'au sud de Canada), son allié préféré est le Sapin de Douglas (<i><a title=\"Pseudotsuga menziesii\" href=\"https://fr.wikipedia.org/wiki/Pseudotsuga_menziesii\">Pseudotsuga menziesii</a></i>).\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est comestible, mais il faut prendre des précautions en ramassant <i>Amanita capyotroderma</i>, car il se confond facilement avec d'autres espèces du genre <i>Amanita</i> qui comprend quelques-uns des champignons les plus vénéneux, notamment <i><a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">Amanita  phalloides</a></i> et <i><a title=\"Amanita ocreata\" href=\"https://fr.wikipedia.org/wiki/Amanita_ocreata\">Amanita ocreata</a></i>.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1947934",
@@ -76,14 +75,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Amanita calyptroderma</b></i> est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> comestibles de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i>. Il pousse dans les forêts littorales de l'ouest des <a title=\"États-Unis\" href=\"https://fr.wikipedia.org/wiki/%C3%89tats-Unis\">États-Unis</a> pendant l'automne et l'hiver. À cause de sa similarité avec l'<a title=\"Oronge\" href=\"https://fr.wikipedia.org/wiki/Oronge\">oronge</a> vraie européenne, les Californiens d'origine nord-italienne l'appellent <b>Coccora</b> ou <b>Coccoli</b> (« oronge » dans un dialecte Ligurien). L'espèce est pourtant distinct de l'<a title=\"Oronge\" href=\"https://fr.wikipedia.org/wiki/Oronge\">oronge</a>.\n</p>",
-   "description": "<h2>Description du <a title=\"Sporophore\" href=\"https://fr.wikipedia.org/wiki/Sporophore\">sporophore</a></h2>\n<p>Ce champignon se reconnaît à son large <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> orange-brun, partiellement couvert d'une plaque épaisse de tissu blanc de sa volve, dont la <a title=\"Marge (champignon)\" href=\"https://fr.wikipedia.org/wiki/Marge_(champignon)\">marge</a> est nettement striée, jaune d'or. Ses lames et son <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">stipe</a> sont jaune de beurre, en net contraste avec la <a title=\"Volve (mycology) (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Volve_(mycology)&amp;action=edit&amp;redlink=1\">volve</a>, qui est épaisse et blanche. Le stipe est robuste, souvent plus de 30 <abbr title=\"centimètre\">cm</abbr> et droit ou légèrement courbé, et partiellement creux ou bien rempli d'une chair blanche cotonneuse.\n</p><p>Les spores de cette espèce ne changent pas de couleur dans une solution <a title=\"Réactif de Melzer\" href=\"https://fr.wikipedia.org/wiki/R%C3%A9actif_de_Melzer\">Réactif de Melzer</a>, et sont donc appelées <a title=\"Inamyloïde (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Inamylo%C3%AFde&amp;action=edit&amp;redlink=1\">inamyloïde</a>.  Ce caractère, associé avec la présence de l'anneau, et l'absence d'un bulbe à la base du stipe situent ce champignon dans la section <i>Caesareae</i>.\n</p>",
-   "habitat": "<h2>Habitat et répartition</h2>\n<figure><figcaption><i>Amanita calyptroderma</i> à Oakland, Californie.</figcaption></figure>\n<p>Ce champignon forme des <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">mycorhizes</a> avec l'<a title=\"Arbousier d&#x27;Amérique\" href=\"https://fr.wikipedia.org/wiki/Arbousier_d%27Am%C3%A9rique\">arbousier d'Amérique</a> (<i>Arbutus menziesii)</i> dans son aire méridionale (Californie centrale jusqu'à l'état de Washington). Pourtant, dans la partie septentrionale de son aire (Washington jusqu'au sud de Canada), son allié préféré est le Sapin de Douglas (<i><a title=\"Pseudotsuga menziesii\" href=\"https://fr.wikipedia.org/wiki/Pseudotsuga_menziesii\">Pseudotsuga menziesii</a></i>).\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est comestible, mais il faut prendre des précautions en ramassant <i>Amanita capyotroderma</i>, car il se confond facilement avec d'autres espèces du genre <i>Amanita</i> qui comprend quelques-uns des champignons les plus vénéneux, notamment <i><a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">Amanita  phalloides</a></i> et <i><a title=\"Amanita ocreata\" href=\"https://fr.wikipedia.org/wiki/Amanita_ocreata\">Amanita ocreata</a></i>.\n</p>"
-  }
  },
  "photos": [
   {
@@ -122,5 +113,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/amanita-calyptroderma.webp",
+  "author": "Alan Rockefeller",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_capyotroderma_group_Oakland.JPG",
+  "selectedBy": "commons:category",
+  "modified": true
+ }
 }

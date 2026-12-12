@@ -1,0 +1,207 @@
+{
+ "id": "agaricus-augustus",
+ "scientificName": "Agaricus augustus",
+ "scientificNameAuthorship": "Fr.",
+ "family": "Agaricaceae",
+ "name": {
+  "fr": "Agaric impérial"
+ },
+ "aliases": [
+  "Psalliote impérial",
+  "Agaric auguste",
+  "Psalliote impériale",
+  "Agaricus augustus var. albus M.M.Moser",
+  "Agaricus augustus var. perrarus (Schulzer) Bon & Cappelli",
+  "Agaricus peronatus Massee",
+  "Agaricus perrarus Schulzer",
+  "Agaricus subrufescens J.E.Lange",
+  "Fungus augustus (Fr.) Kuntze",
+  "Fungus peronatus Kuntze",
+  "Orcella augusta (Fr.) Kuntze",
+  "Pratella augusta (Fr.) Gillet",
+  "Psalliota augusta (Fr.) Quél.",
+  "Psalliota perrara (Schulzer) Bres."
+ ],
+ "edibility": {
+  "value": "unknown",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "30b1f07d8037832d758111c266e7faea4a99d8b9",
+     "1e74e329b4ae62986b517f23bba35f1872f38b17",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q267538$232E136D-AF30-438A-86C6-09D3A6D95C71",
+    "rank": "normal"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 8455,
+   "byMonth": [
+    43,
+    6,
+    4,
+    74,
+    74,
+    552,
+    1455,
+    1982,
+    2492,
+    1351,
+    366,
+    56
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "L'agaric auguste ou agaric impérial (Agaricus augustus) est un champignon basidiomycète du genre Agaricus et de la famille des Agaricaceae.",
+   "description": "Le sporophore de ce champignon a un chapeau dont le diamètre est généralement compris en 10 et 20 cm. Il est couvert de mèches brun-roux sur fond crème.\nLes lames de l'agaric auguste sont libres, de couleur crème et gris-rose puis brunes comme la majorité des champignons de cette famille.\nLe stipe est assez élancé et mesure en moyenne 8 - 15 cm de longueur et 2 - 3 cm d'épaisseur. Il est plus large à la base, souvent un peu en massue. Le stipe présente un large anneau blanc en jupe à face inférieure floconneuse ; il n'est pas lisse sous l'anneau, mais couvert de bourrelets cotonneux crème ou roussâtres.\nLa chair d'agaricus augustus est blanche, un peu jaunissante dans le chapeau et rosissant à la base du pied. Elle est jaunissante au touché. Elle dégage une odeur d'amandes amères ou anisée.",
+   "habitat": "On trouve l'agaric auguste dans les bois de feuillus et de conifères, parfois en lisière, ainsi que dans les endroits herbeux comme les parcs ou les bordures de chemins. Il se développe généralement sur des sols calcaires et sableux. On observe de champignon de juillet à octobre en Europe et d'avril à décembre en Amérique du Nord.",
+   "edibility": "L'agaric auguste a longtemps été considéré comme un bon comestible. Toutefois, sa situation a évolué et il est maintenant recommandé d'éviter la consommation de ce champignon.\nEntre 2010 et 2020, la publication de plusieurs études a contribué a remettre en question le statut de l'agaric auguste en tant que comestible. Certains travaux ont mis en évidence le risque liée à la présence d'une substance (agaritine), aux effets faiblement cancérogènes pour la souris, dans plusieurs espèces du genre Agaricus. Ces publications concluent à la nécessité d'études supplémentaires sur le sujet.\nD'autres articles soulignent également l'importante capacité de bioaccumulation de certains agarics, notamment concernant certains métaux lourds.\nAinsi, au regard de ces différents élément et à titre de précaution, depuis 2017 l'agaric auguste est considéré comme un champignon toxique, dont la consommation est à rejeter.",
+   "lookalikes": "L'agaric auguste peut-être confondu avec d'autres agarics. Il s'agit notamment d'Agaricus impudicus mais dont les squames sont moins marqués et plus foncés, dAgaricus bellanniae qui est de taille plus petites et que l'on peut différencier grâces aux caractéristiques microscopiques de ses spores, d'Agaricus salicophilus dont les spores sont plus larges, d'Agaricus silvaticus qui pousse surtout dans les forêts de conifères, dAgaricus koelerionensis, dAgaricus silvicola ou encore dAgaricus phaeolepidotus."
+  }
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p>L'<b>agaric auguste</b> ou <b>agaric impérial</b> (<i>Agaricus augustus</i>) est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Agaricus\" href=\"https://fr.wikipedia.org/wiki/Agaricus\">Agaricus</a></i> et de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le sporophore de ce champignon a un chapeau dont le diamètre est généralement compris en 10 et 20 cm. Il est couvert de mèches brun-roux sur fond crème<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:2-3\">[3]</a></sup>.\n</p><p>\nLes lames de l'agaric auguste sont libres, de couleur crème et gris-rose puis brunes comme la majorité des champignons de cette famille<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:2-3\">[3]</a></sup>.</p><ul>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Jeune sporophore d'agaric auguste</div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Agaric auguste lorsque ses lames sont rosées</div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Agaric auguste lorsque ses lames sont brunes</div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Agaric auguste lorsque ses lames sont grises</div>\n\t\t</li>\n</ul><p>Le stipe est assez élancé et mesure en moyenne 8 - 15 cm de longueur et 2 - 3 cm d'épaisseur. Il est plus large à la base, souvent un peu en massue<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:0-1\">[1]</a></sup>. Le stipe présente un large anneau blanc en jupe à face inférieure floconneuse ; il n'est pas lisse sous l'anneau, mais couvert de bourrelets cotonneux crème ou roussâtres<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:2-3\">[3]</a></sup>.\n</p><p>La chair d'agaricus augustus est blanche, un peu jaunissante dans le chapeau et rosissant à la base du pied. Elle est jaunissante au touché<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:0-1\">[1]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:2-3\">[3]</a></sup>. Elle dégage une odeur d'amandes amères<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:2-3\">[3]</a></sup> ou anisée<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-4\">[4]</a></sup>.\n</p>",
+   "habitat": "<h2>Habitat et répartition</h2>\n<p>On trouve l'agaric auguste dans les bois de feuillus et de conifères, parfois en lisière, ainsi que dans les endroits herbeux comme les parcs ou les bordures de chemins<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:0-1\">[1]</a></sup>. Il se développe généralement sur des sols calcaires et sableux<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup>. On observe de champignon de juillet à octobre en Europe<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-5\">[5]</a></sup> et d'avril à décembre en Amérique du Nord<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-6\">[6]</a></sup>.\n</p>",
+   "edibility": "<h2>Comestibilité et toxicité</h2>\n<p>L'agaric auguste a longtemps été considéré comme un bon comestible<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup><sup>,</sup>. Toutefois, sa situation a évolué et il est maintenant recommandé d'éviter la consommation de ce champignon.\n</p><p>Entre 2010 et 2020, la publication de plusieurs études a contribué a remettre en question le statut de l'agaric auguste en tant que comestible. Certains travaux ont mis en évidence le risque liée à la présence d'une substance (agaritine), aux effets faiblement cancérogènes pour la souris, dans plusieurs espèces du genre <i>Agaricus</i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:3-7\">[7]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:4-8\">[8]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:5-9\">[9]</a></sup>. Ces publications concluent à la nécessité d'études supplémentaires sur le sujet<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:3-7\">[7]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:4-8\">[8]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:5-9\">[9]</a></sup>.\n</p><p>D'autres articles soulignent également l'importante capacité de bioaccumulation de certains agarics, notamment concernant certains métaux lourds<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-10\">[10]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-11\">[11]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-12\">[12]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:6-13\">[13]</a></sup>.\n</p><p>Ainsi, au regard de ces différents élément et à titre de précaution, depuis 2017 l'agaric auguste est considéré comme un champignon toxique, dont la consommation est à rejeter<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:1-2\">[2]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:6-13\">[13]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:0-1\">[1]</a></sup>.\n</p>",
+   "lookalikes": "<h2>Confusions possibles</h2>\n<p>\nL'agaric auguste peut-être confondu avec d'autres agarics. Il s'agit notamment d'<i><a title=\"Agaricus impudicus (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Agaricus_impudicus&amp;action=edit&amp;redlink=1\">Agaricus impudicus</a></i> mais dont les squames sont moins marqués et plus foncés, d<b><a title=\"Agaricus bellanniae (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Agaricus_bellanniae&amp;action=edit&amp;redlink=1\">Agaricus bellanniae</a><i> qui est de taille plus petites et que l'on peut différencier grâces aux caractéristiques microscopiques de ses spores, </i>d'<a title=\"Agaricus salicophilus (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Agaricus_salicophilus&amp;action=edit&amp;redlink=1\">Agaricus salicophilus</a><i> dont les spores sont plus larges, </i>d'<a title=\"Agaricus silvaticus\" href=\"https://fr.wikipedia.org/wiki/Agaricus_silvaticus\">Agaricus silvaticus</a><i> qui pousse surtout dans les forêts de conifères<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:7-14\">[14]</a></sup>, d</i></b><i><a title=\"Agaricus koelerionensis (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Agaricus_koelerionensis&amp;action=edit&amp;redlink=1\">Agaricus koelerionensis</a></i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_note-:7-14\">[14]</a></sup>, d<b><a title=\"Agaric des bois\" href=\"https://fr.wikipedia.org/wiki/Agaric_des_bois\">Agaricus silvicola</a><i> ou encore d</i></b><i><a title=\"Agaricus phaeolepidotus (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Agaricus_phaeolepidotus&amp;action=edit&amp;redlink=1\">Agaricus phaeolepidotus</a></i>.</p><ul>\n\t\t<li>\n\t\t\t\n\t\t\t<div><i>Agaricus augustus</i></div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div><i>Agaricus impudicus</i></div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div><i>Agaricus silvaticus</i></div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div><i>Agaricus silvicola</i></div>\n\t\t</li>\n</ul>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:0_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:0_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:0_1-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:0_1-3\">d</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:0_1-4\">e</a></sup> « <a href=\"https://www.mycodb.fr/fiche.php?genre=Agaricus&amp;espece=augustus\"><cite style=\"font-style:normal\">Agaricus augustus</cite></a> », sur <i>Myco DB</i> <small>(consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-3\">d</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-4\">e</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-5\">f</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:1_2-6\">g</a></sup> « <a href=\"https://www.carpophore.ch/jo25/les-champignons/index-alphabetique/9-a-lames/16-agaricaceae/17-agaricus/28-agaric-auguste\"><cite style=\"font-style:normal\">Agaric auguste, Agaric impérial</cite></a> », sur <i>Carpophore.ch</i> <small>(consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:2_3-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:2_3-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:2_3-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:2_3-3\">d</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:2_3-4\">e</a></sup> Jean-Marie Polese, <cite>Champignons : 360 espèces à découvrir</cite>, Vichy, Aedis, <abbr title=\"collection\">coll.</abbr> « Super guide », <time>2018</time>, 429 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-84259-849-5\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-84259-849-5\">978-2-84259-849-5</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-4\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> William F. Wood, Richard L. Watson et David L. Largent, « <cite style=\"font-style:normal\" lang=\"en\">The Odor of Agaricus Augustus</cite> », <i><span lang=\"en\">Mycologia</span></i>, <abbr title=\"volume\">vol.</abbr> 82, <abbr title=\"numéro\">n<sup>o</sup></abbr> 2,‎ <time>mars 1990</time>, <abbr title=\"pages\">p.</abbr> 276–278 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/0027-5514\">0027-5514</a> et <a href=\"https://portal.issn.org/resource/ISSN/1557-2536\">1557-2536</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1080/00275514.1990.12025878\">10.1080/00275514.1990.12025878</a>, <a href=\"https://www.tandfonline.com/doi/full/10.1080/00275514.1990.12025878\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-5\">↑</a> Michael Jordan, <cite>The encyclopedia of fungi of Britain and Europe</cite>, David &amp; Charles, <abbr title=\"collection\">coll.</abbr> « A David &amp; Charles Book », <time>1995</time> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-0-7153-0129-6\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-0-7153-0129-6\">978-0-7153-0129-6</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-6\">↑</a> <cite>National Audubon Society mushrooms of North America</cite>, <a title=\"Alfred A. Knopf\" href=\"https://fr.wikipedia.org/wiki/Alfred_A._Knopf\">Alfred A. Knopf</a>, <abbr title=\"collection\">coll.</abbr> « National Audubon Society field guides », <time>2023</time> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-0-593-31998-7\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-0-593-31998-7\">978-0-593-31998-7</a>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:3_7-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:3_7-1\">b</a></sup> Matěj Malík, Lucie Malá, Uday Kumar Killi et Bohumír Plucar, « <cite style=\"font-style:normal\">AGARITINE: A NATURAL TOXIC AMINO ACID OF CULTIVATED MUSHROOM AGARICUS SPP. AND ITS POTENTIAL HEALTH RISK</cite> », <i>Military Medical Science Letters</i>, <abbr title=\"volume\">vol.</abbr> 94, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time><abbr title=\"premier\">1<sup>er</sup></abbr> septembre 2025</time>, <abbr title=\"pages\">p.</abbr> 115–121 <small>(<a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.31482/mmsl.2024.008\">10.31482/mmsl.2024.008</a>, <a href=\"https://mmsl.cz/doi/10.31482/mmsl.2024.008.html\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:4_8-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:4_8-1\">b</a></sup> Peter Roupas, Jennifer Keogh, Manny Noakes et Christine Margetts, « <cite style=\"font-style:normal\">Mushrooms and agaritine: A mini-review</cite> », <i>Journal of Functional Foods</i>, <abbr title=\"volume\">vol.</abbr> 2, <abbr title=\"numéro\">n<sup>o</sup></abbr> 2,‎ <time><abbr title=\"premier\">1<sup>er</sup></abbr> avril 2010</time>, <abbr title=\"pages\">p.</abbr> 91–98 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/1756-4646\">1756-4646</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1016/j.jff.2010.04.003\">10.1016/j.jff.2010.04.003</a>, <a href=\"https://www.sciencedirect.com/science/article/pii/S1756464610000241\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:5_9-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:5_9-1\">b</a></sup> <abbr title=\"Langue : anglais\">(en)</abbr> Emmeline Lagrange et Jean-Paul Vernoux, « <cite style=\"font-style:normal\" lang=\"en\">Warning on False or True Morels and Button Mushrooms with Potential Toxicity Linked to Hydrazinic Toxins: An Update</cite> », <i><span lang=\"en\">Toxins</span></i>, <abbr title=\"volume\">vol.</abbr> 12, <abbr title=\"numéro\">n<sup>o</sup></abbr> 8,‎ <time>29 juillet 2020</time>, <abbr title=\"page\">p.</abbr> 482 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/2072-6651\">2072-6651</a>, <a title=\"PubMed\" href=\"https://fr.wikipedia.org/wiki/PubMed\">PMID</a> <a href=\"https://www.ncbi.nlm.nih.gov/pubmed/32751277\">32751277</a>, <a title=\"PubMed Central\" href=\"https://fr.wikipedia.org/wiki/PubMed_Central\">PMCID</a> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/7472412\">7472412</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.3390/toxins12080482\">10.3390/toxins12080482</a>, <a href=\"https://www.mdpi.com/2072-6651/12/8/482\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-10\">↑</a> A. R. Byrne, M. Dermelj et T. Vakselj, « <cite style=\"font-style:normal\">Silver accumulation by fungi</cite> », <i>Chemosphere</i>, <abbr title=\"volume\">vol.</abbr> 8, <abbr title=\"numéro\">n<sup>o</sup></abbr> 10,‎ <time><abbr title=\"premier\">1<sup>er</sup></abbr> janvier 1979</time>, <abbr title=\"pages\">p.</abbr> 815–821 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/0045-6535\">0045-6535</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1016/0045-6535%2879%2990043-2\">10.1016/0045-6535(79)90043-2</a>, <a href=\"https://www.sciencedirect.com/science/article/pii/0045653579900432\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-11\">↑</a> J.P. Quinche, « <cite style=\"font-style:normal\">L'Agaricus silvicola, un champignon accumulateur de métaux lourds</cite> », <i>Schweizerische Zeitschrift für Pilzkunde = Bulletin suisse de mycologie</i>, <abbr title=\"volume\">vol.</abbr> 58, <abbr title=\"numéro\">n<sup>o</sup></abbr> 9,‎ <time>1980</time>, <abbr title=\"page\">p.</abbr> 138 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/0373-2959\">0373-2959</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.5169/seals-937278\">10.5169/seals-937278</a>, <a href=\"https://www.e-periodica.ch/digbib/view?pid=szp-001:1980:58::352\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-12\">↑</a> Pavel Kalač et Lubomı́r Svoboda, « <cite style=\"font-style:normal\">A review of trace element concentrations in edible mushrooms</cite> », <i>Food Chemistry</i>, <abbr title=\"volume\">vol.</abbr> 69, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>15 mai 2000</time>, <abbr title=\"pages\">p.</abbr> 273–281 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/0308-8146\">0308-8146</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.1016/S0308-8146%2899%2900264-2\">10.1016/S0308-8146(99)00264-2</a>, <a href=\"https://www.sciencedirect.com/science/article/pii/S0308814699002642\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:6_13-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:6_13-1\">b</a></sup> Jean-Pierre Monti, Yves Delamadeleine et Katharina Schenk-Jäger, « <cite style=\"font-style:normal\">Mise au point quant à la toxicité présumée d'Agaricus augustus</cite> », <i>Schweizerische Zeitschrift für Pilzkunde = Bulletin suisse de mycologie</i>, <abbr title=\"volume\">vol.</abbr> 98, <abbr title=\"numéro\">n<sup>o</sup></abbr> 1,‎ <time>2020</time>, <abbr title=\"page\">p.</abbr> 26 <small>(<a title=\"International Standard Serial Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Serial_Number\">ISSN</a> <a href=\"https://portal.issn.org/resource/ISSN/0373-2959\">0373-2959</a>, <a title=\"Digital Object Identifier\" href=\"https://fr.wikipedia.org/wiki/Digital_Object_Identifier\">DOI</a> <a href=\"https://dx.doi.org/10.5169/seals-958422\">10.5169/seals-958422</a>, <a href=\"https://www.e-periodica.ch/digbib/view?pid=szp-001:2020:98::186\">lire en ligne</a>, consulté le <time>24 février 2026</time>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:7_14-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240090771#cite_ref-:7_14-1\">b</a></sup> « <a href=\"http://mycorance.free.fr/valchamp/champi98.htm\"><cite style=\"font-style:normal\">Agaric auguste</cite></a> », sur <i>Memento des champignons</i> <small>(consulté le <time>24 février 2026</time>)</small>\n</li>\n</ol></div>\n</div>"
+  }
+ },
+ "taxon": {
+  "wikidataId": "Q267538",
+  "gbifTaxonKey": 5243429,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Agaric auguste",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240090771"
+  }
+ },
+ "quality": {
+  "warnings": []
+ },
+ "photos": [
+  {
+   "file": "photos/agaricus-augustus.webp",
+   "author": "George Chernilevsky",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_2011_G1.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-1861055.webp",
+   "author": "Photo by Nathan Wilson",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-2588202.webp",
+   "author": "Strobilomyces",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_young_20070817w.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-8543762.webp",
+   "author": "Paffka",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus2.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-8543791.webp",
+   "author": "Paffka",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus3.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-10632638.webp",
+   "author": "mushroomexplorer (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_89389.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-10632643.webp",
+   "author": "mushroomexplorer (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_89390.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-10632648.webp",
+   "author": "mushroomexplorer (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_89392.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-10632650.webp",
+   "author": "mushroomexplorer (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_89393.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-augustus-11181387.webp",
+   "author": "Szabi237",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus4.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ],
+ "photo": {
+  "file": "photos/agaricus-augustus.webp",
+  "author": "George Chernilevsky",
+  "license": "Domaine public",
+  "licenseUrl": null,
+  "source": "https://commons.wikimedia.org/wiki/File:Agaricus_augustus_2011_G1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
+}

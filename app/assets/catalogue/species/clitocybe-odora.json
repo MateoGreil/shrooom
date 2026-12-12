@@ -4,10 +4,9 @@
  "scientificNameAuthorship": "(Bull.) P.Kumm.",
  "family": "Tricholomataceae",
  "name": {
-  "fr": "Clitocybe odorant"
+  "fr": null
  },
  "aliases": [
-  "Clitocybe anisé",
   "Agaricus anisatus Pers.",
   "Agaricus moschatus J.F.Gmel.",
   "Agaricus odorus Bull.",
@@ -90,14 +89,15 @@
    "lookalikes": "Peu probable dans des conditions normales en raison de la couleur qui le distingue des autres membres de la famille ainsi que son odeur anisée typique. Il existe toutefois d'autres clitocybes sentant plus ou moins l'anis tels que Clitocybe anisata, cistophila, fragrans, obsoleta, rufuloalutacea ou suaveolens"
   }
  },
- "photo": {
-  "file": "photos/clitocybe-odora.webp",
-  "author": "Holger Krisp",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Clitocybe-odora.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Clitocybe odorant</p>\n\n<figure><figcaption><i>Clitocybe odora</i></figcaption></figure>\n<p><i><b>Clitocybe odora</b></i>, de son nom vernaculaire, le <b>Clitocybe odorant</b> ou <b>Clitocybe anisé</b>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Agaricomycetes\" href=\"https://fr.wikipedia.org/wiki/Agaricomycetes\">agaricomycète</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Clitocybe\" href=\"https://fr.wikipedia.org/wiki/Clitocybe\">Clitocybe</a></i> et de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Tricholomataceae\" href=\"https://fr.wikipedia.org/wiki/Tricholomataceae\">Tricholomataceae</a></i>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<dl><dt>Hyménophore</dt></dl>\n<p>(chapeau) : de 3 à 7 cm, convexe puis s'aplatissant, à marge finement enroulée \n</p>\n<dl><dt>Cuticule</dt></dl>\n<p>hygrophane, de couleur bleu verdâtre à gris verdâtre, parfois partiellement décolorée et paraissant givrée ou pruineuse\n</p>\n<dl><dt>Lames</dt>\n</dl>\n<p>fines et espacées, légèrement décurrentes, à lamelle et lamellules intercalées, de couleur blanche à blanchâtre à reflets glauques : néant\n</p>\n<dl><dt>Stipe</dt></dl>\n<p>(pied) fibrilleux et pruineux, souvent flexueux, s'épaississant plus ou moins à la base, de couleur bleu verdâtre pâle, plus clair vers la base, sans anneau\n</p>\n<dl><dt>Odeur</dt></dl>\n<p>exhalaison fortement et suavement anisée, même lorsqu'il est séché\n</p>\n<dl><dt>Sporée</dt></dl>\n<p>spores blanches\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p><a title=\"Saprophyte\" href=\"https://fr.wikipedia.org/wiki/Saprophyte\">Saprophyte</a>, principalement dans les bois de feuillus, moins fréquemment sous les conifères et parfois en lisière de ceux-ci, à partir du milieu de l'été et jusqu'à la fin de l'automne.\n</p>",
+   "lookalikes": "<h2>Confusions</h2>\n<p>Peu probable dans des conditions normales en raison de la couleur qui le distingue des autres membres de la famille ainsi que son odeur anisée typique. Il existe toutefois d'autres clitocybes sentant plus ou moins l'anis tels que <i>Clitocybe anisata, cistophila, fragrans, obsoleta, rufuloalutacea</i> ou <i>suaveolens</i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241613308#cite_note-1\">[1]</a></sup>\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Comestible de bonne qualité, il est le plus souvent utilisé comme condiment. Il est possible comme avec la truffe, de le mettre dans un bocal avec œuf qui en prendra le parfum.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241613308#cite_ref-1\">↑</a> « <a href=\"https://www.mycodb.fr/guide_odeur.php#Anis\"><cite style=\"font-style:normal\">MycoDB : Guide des odeurs</cite></a> », sur <i>mycodb.fr</i>.\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q913466",
@@ -113,16 +113,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>Clitocybe odorant</p>\n\n<figure><figcaption><i>Clitocybe odora</i></figcaption></figure>\n<p><i><b>Clitocybe odora</b></i>, de son nom vernaculaire, le <b>Clitocybe odorant</b> ou <b>Clitocybe anisé</b>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Agaricomycetes\" href=\"https://fr.wikipedia.org/wiki/Agaricomycetes\">agaricomycète</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Clitocybe\" href=\"https://fr.wikipedia.org/wiki/Clitocybe\">Clitocybe</a></i> et de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Tricholomataceae\" href=\"https://fr.wikipedia.org/wiki/Tricholomataceae\">Tricholomataceae</a></i>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<dl><dt>Hyménophore</dt></dl>\n<p>(chapeau) : de 3 à 7 cm, convexe puis s'aplatissant, à marge finement enroulée \n</p>\n<dl><dt>Cuticule</dt></dl>\n<p>hygrophane, de couleur bleu verdâtre à gris verdâtre, parfois partiellement décolorée et paraissant givrée ou pruineuse\n</p>\n<dl><dt>Lames</dt>\n</dl>\n<p>fines et espacées, légèrement décurrentes, à lamelle et lamellules intercalées, de couleur blanche à blanchâtre à reflets glauques : néant\n</p>\n<dl><dt>Stipe</dt></dl>\n<p>(pied) fibrilleux et pruineux, souvent flexueux, s'épaississant plus ou moins à la base, de couleur bleu verdâtre pâle, plus clair vers la base, sans anneau\n</p>\n<dl><dt>Odeur</dt></dl>\n<p>exhalaison fortement et suavement anisée, même lorsqu'il est séché\n</p>\n<dl><dt>Sporée</dt></dl>\n<p>spores blanches\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p><a title=\"Saprophyte\" href=\"https://fr.wikipedia.org/wiki/Saprophyte\">Saprophyte</a>, principalement dans les bois de feuillus, moins fréquemment sous les conifères et parfois en lisière de ceux-ci, à partir du milieu de l'été et jusqu'à la fin de l'automne.\n</p>",
-   "lookalikes": "<h2>Confusions</h2>\n<p>Peu probable dans des conditions normales en raison de la couleur qui le distingue des autres membres de la famille ainsi que son odeur anisée typique. Il existe toutefois d'autres clitocybes sentant plus ou moins l'anis tels que <i>Clitocybe anisata, cistophila, fragrans, obsoleta, rufuloalutacea</i> ou <i>suaveolens</i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241613308#cite_note-1\">[1]</a></sup>\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Comestible de bonne qualité, il est le plus souvent utilisé comme condiment. Il est possible comme avec la truffe, de le mettre dans un bocal avec œuf qui en prendra le parfum.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241613308#cite_ref-1\">↑</a> « <a href=\"https://www.mycodb.fr/guide_odeur.php#Anis\"><cite style=\"font-style:normal\">MycoDB : Guide des odeurs</cite></a> », sur <i>mycodb.fr</i>.\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -215,5 +205,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/clitocybe-odora.webp",
+  "author": "Holger Krisp",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clitocybe-odora.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

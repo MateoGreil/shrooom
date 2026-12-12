@@ -50,6 +50,31 @@ class BundleTest(unittest.TestCase):
         self.assertEqual(digest.hexdigest()[:12], self.index["contentHash"])
         self.assertEqual({path.relative_to(ASSETS).as_posix() for path in (ASSETS / "photos").glob("*.webp")}, photos)
 
+    def test_french_names_are_unique_per_species_except_documented_shared_names(self):
+        from collections import defaultdict
+        index = json.loads((ASSETS / "catalogue.json").read_text(encoding="utf-8"))
+        by_name = defaultdict(list)
+        for entry in index["species"]:
+            sheet = json.loads((ASSETS / entry["sheet"]).read_text(encoding="utf-8"))
+            if sheet["name"]["fr"]:
+                by_name[sheet["name"]["fr"]].append(sheet["scientificName"])
+        shared = {name: species for name, species in by_name.items() if len(species) > 1}
+        self.assertEqual(shared, {})
+        betulicola = json.loads((ASSETS / "species/boletus-betulicola.json").read_text(encoding="utf-8"))
+        self.assertEqual(betulicola["name"]["fr"], "Cèpe des bouleaux")
+        self.assertNotIn("Cèpe de Bordeaux", betulicola["aliases"])
+
+    def test_the_included_french_classics_are_bundled(self):
+        index = json.loads((ASSETS / "catalogue.json").read_text(encoding="utf-8"))
+        by_id = {entry["id"] for entry in index["species"]}
+        self.assertIn("craterellus-cornucopioides", by_id)
+        sheet = json.loads((ASSETS / "species/craterellus-cornucopioides.json").read_text(encoding="utf-8"))
+        self.assertTrue(sheet["name"]["fr"], "la trompette doit avoir un nom français")
+        for species in ("armillaria-mellea", "lactarius-sanguifluus", "russula-cyanoxantha",
+                       "russula-vesca", "suillus-luteus", "leccinum-versipelle",
+                       "agaricus-augustus", "lycoperdon-excipuliforme"):
+            self.assertIn(species, by_id, species)
+
     def test_lepiota_castanea_keeps_the_lethal_ars_warning(self):
         entry = self.entries["lepiota-castanea"]
         sheet = json.loads((ASSETS / entry["sheet"]).read_text(encoding="utf-8"))

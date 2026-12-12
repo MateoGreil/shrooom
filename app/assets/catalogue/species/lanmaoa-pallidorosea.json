@@ -55,14 +55,13 @@
    "habitat": "Mycorhiziens avec les feuillus - peut-être exclusivement de chênes; seul ou dispersés, parfois grégaire. Connu dans les états de New York, en Virginie occidentale, Caroline du Nord, et dans l'Illinois."
   }
  },
- "photo": {
-  "file": "photos/lanmaoa-pallidorosea.webp",
-  "author": "I. G. Safonov (IGSafonov) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_245628.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletinellus pallidoroseus</b></i>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de champignons <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Il ressemble à un hybride entre <i><a title=\"Boletus bicolor (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Boletus_bicolor&amp;action=edit&amp;redlink=1\">Boletus bicolor</a></i> et <i><a title=\"Boletus pseudosensibilis (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Boletus_pseudosensibilis&amp;action=edit&amp;redlink=1\">Boletus pseudosensibilis</a></i>. Cette espèce assez récemment décrite se caractérise par des couleurs rose, bleu comme des <a title=\"Ecchymoses\" href=\"https://fr.wikipedia.org/wiki/Ecchymoses\">ecchymoses</a>, et présente une réaction verte à l'<a title=\"Ammoniaque\" href=\"https://fr.wikipedia.org/wiki/Ammoniaque\">ammoniaque</a>.  On le trouve en <a title=\"Caroline du Nord\" href=\"https://fr.wikipedia.org/wiki/Caroline_du_Nord\">Caroline du Nord</a>, <a title=\"Virginie-Occidentale\" href=\"https://fr.wikipedia.org/wiki/Virginie-Occidentale\">Virginie-Occidentale</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_note-1\">[1]</a></sup>, dans l'<a title=\"État de New York\" href=\"https://fr.wikipedia.org/wiki/%C3%89tat_de_New_York\">État de New York</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_note-2\">[2]</a></sup>, et dans l'<a title=\"Illinois\" href=\"https://fr.wikipedia.org/wiki/Illinois\">Illinois</a>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménohore</h3>\n<p>Hyménohore de  6 à 17 cm; convexe, devenant largement convexe ou presque plat et sec; lisse ou finement veloutée par endroits; rose pur quand il est jeune, devenant beige rosé.\n</p>\n<h3>Hyménium</h3>\n<p>Surface des pores: jaune, devenant jaune olive; ecchymoses bleu; pores circulaires, 1-2 par mm; des tubes superficiels de moins de 1 cm de profondeur.\n</p>\n<h3>Stipe</h3>\n<p>Le stipe va de 5-8 cm de long, de 2-3 cm d'épaisseur, plus ou moins égaux, non <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulée</a>, ou légèrement à l'apex; assez lisse, jaunâtre au-dessus; rose clair en dessous, le bleu des ecchymoses, puis, lentement, brunâtre; le mycélium basal est blanchâtre.\n</p>\n<h3>Chair</h3>\n<p>Chair blanche à jaunâtre dans l'<a title=\"Hyménophore\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nophore\">hyménophore</a>, jaune dans je stipe. Elle bleuit dans les endroits où il a été tranché.\n</p>\n<h3>Odeur et goût</h3>\n<p>Odeur proche du bouillon de bœuf, goût fade.\n</p>\n<h3>Spores</h3>\n<p>Sporée : brun olive. Caractéristiques microscopiques : Spores de 9-12 x 3.5 à 5.5 μ; lisse; subfusiforme; jaune dans le KOH.\n</p>\n<h3>Saison</h3>\n<p>Été et automne.\n</p>",
+   "habitat": "<h3>Habitat</h3>\n<p>Mycorhiziens avec les feuillus - peut-être exclusivement de chênes; seul ou dispersés, parfois grégaire. \nConnu dans les états de New York, en Virginie occidentale, Caroline du Nord, et dans l'Illinois.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_ref-1\">↑</a> Selon Bessette et collaborateurs (2000)\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_ref-2\">↑</a> Ernst Both (1998)\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q107891476",
@@ -78,14 +77,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletinellus pallidoroseus</b></i>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de champignons <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Il ressemble à un hybride entre <i><a title=\"Boletus bicolor (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Boletus_bicolor&amp;action=edit&amp;redlink=1\">Boletus bicolor</a></i> et <i><a title=\"Boletus pseudosensibilis (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Boletus_pseudosensibilis&amp;action=edit&amp;redlink=1\">Boletus pseudosensibilis</a></i>. Cette espèce assez récemment décrite se caractérise par des couleurs rose, bleu comme des <a title=\"Ecchymoses\" href=\"https://fr.wikipedia.org/wiki/Ecchymoses\">ecchymoses</a>, et présente une réaction verte à l'<a title=\"Ammoniaque\" href=\"https://fr.wikipedia.org/wiki/Ammoniaque\">ammoniaque</a>.  On le trouve en <a title=\"Caroline du Nord\" href=\"https://fr.wikipedia.org/wiki/Caroline_du_Nord\">Caroline du Nord</a>, <a title=\"Virginie-Occidentale\" href=\"https://fr.wikipedia.org/wiki/Virginie-Occidentale\">Virginie-Occidentale</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_note-1\">[1]</a></sup>, dans l'<a title=\"État de New York\" href=\"https://fr.wikipedia.org/wiki/%C3%89tat_de_New_York\">État de New York</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_note-2\">[2]</a></sup>, et dans l'<a title=\"Illinois\" href=\"https://fr.wikipedia.org/wiki/Illinois\">Illinois</a>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménohore</h3>\n<p>Hyménohore de  6 à 17 cm; convexe, devenant largement convexe ou presque plat et sec; lisse ou finement veloutée par endroits; rose pur quand il est jeune, devenant beige rosé.\n</p>\n<h3>Hyménium</h3>\n<p>Surface des pores: jaune, devenant jaune olive; ecchymoses bleu; pores circulaires, 1-2 par mm; des tubes superficiels de moins de 1 cm de profondeur.\n</p>\n<h3>Stipe</h3>\n<p>Le stipe va de 5-8 cm de long, de 2-3 cm d'épaisseur, plus ou moins égaux, non <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulée</a>, ou légèrement à l'apex; assez lisse, jaunâtre au-dessus; rose clair en dessous, le bleu des ecchymoses, puis, lentement, brunâtre; le mycélium basal est blanchâtre.\n</p>\n<h3>Chair</h3>\n<p>Chair blanche à jaunâtre dans l'<a title=\"Hyménophore\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nophore\">hyménophore</a>, jaune dans je stipe. Elle bleuit dans les endroits où il a été tranché.\n</p>\n<h3>Odeur et goût</h3>\n<p>Odeur proche du bouillon de bœuf, goût fade.\n</p>\n<h3>Spores</h3>\n<p>Sporée : brun olive. Caractéristiques microscopiques : Spores de 9-12 x 3.5 à 5.5 μ; lisse; subfusiforme; jaune dans le KOH.\n</p>\n<h3>Saison</h3>\n<p>Été et automne.\n</p>",
-   "habitat": "<h3>Habitat</h3>\n<p>Mycorhiziens avec les feuillus - peut-être exclusivement de chênes; seul ou dispersés, parfois grégaire. \nConnu dans les états de New York, en Virginie occidentale, Caroline du Nord, et dans l'Illinois.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_ref-1\">↑</a> Selon Bessette et collaborateurs (2000)\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=154419675#cite_ref-2\">↑</a> Ernst Both (1998)\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -178,5 +169,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/lanmaoa-pallidorosea.webp",
+  "author": "I. G. Safonov (IGSafonov) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_pallidoroseus_245628.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

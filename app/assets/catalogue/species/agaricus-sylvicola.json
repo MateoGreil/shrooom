@@ -10,7 +10,6 @@
   "Agaric anisé des bois",
   "Psalliote anisé des bois",
   "Agaric des bois",
-  "Agaricus silvicola",
   "Agaricus arvensis subsp. silvicolus (Vittad.) Pilát",
   "Agaricus campestris subsp. sylvicola (Vittad.) Fr.",
   "Agaricus campestris var. sylvicola Vittad.",
@@ -94,14 +93,15 @@
    "lookalikes": "L'agaric des bois présente pour les débutants de vrais risques de confusion avec les amanites mortelles et notamment l'amanite phalloïde dans ses formes blanches. On peut rappeler que ces amanites présentent une volve à la base du pied, des lames immuablement blanches et ne sentent pas l'anis."
   }
  },
- "photo": {
-  "file": "photos/agaricus-sylvicola.webp",
-  "author": "Luridiformis",
-  "license": "CC BY 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Agaricus_silvicola_father_and_son.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Agaricus silvicola</b></i> (parfois orthographié <i>A. sylvicola</i>), l'<b>agaric des bois</b>, encore appelé boule de neige des bois ou rosé des bois<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=232276307#cite_note-1\">[1]</a></sup>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p>",
+   "description": "<h2>Description</h2>\n<ul><li><b><a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">Chapeau</a></b> 6 à 9 (parfois 12) cm, d'abord globuleux et fermé par un voile puis étalé, blanc crème, maculé de jaune avec l'âge ou au contact ;</li>\n<li><b><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a></b> serrées, crème clair puis rosées et enfin graduellement brun chocolat. <b><a title=\"Sporée\" href=\"https://fr.wikipedia.org/wiki/Spor%C3%A9e\">Sporée</a></b> brun foncé ;</li>\n<li><b><a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">Pied</a></b> 6 à 10-12 cm, élancé, blanc-gris, portant un <b>bulbe</b>  à la base et un <b><a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a></b> fragile, pendant, blanc-jaune ;</li>\n<li><b>Chair</b> mince, blanchâtre, jaunissant dans le pied. <b>Saveur</b> douce et <b>odeur</b> <i><b>forte d'anis</b></i> ou d'amande ;</li>\n<li><b>Anneau</b> très ample, descendant, floconneux en dessous, de même couleur que le chapeau puis devenant également jaunâtre.</li></ul>",
+   "habitat": "<h2>Habitat</h2>\n<p>Cet agaric pousse en petits groupes dans les bois de l'été à l'automne. Il est commun.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Il s'agit d'un bon comestible à condition de laisser les exemplaires âgés ou imbus et de le rapporter dans des conditions optimales, du fait de sa fragilité.\n</p><p>Il est à déconseiller toutefois aux novices du fait des confusions possibles.\n</p>",
+   "lookalikes": "<h2>Risque de confusion</h2>\n<p>L'agaric des bois présente pour les débutants de vrais risques de confusion avec les <a title=\"Amanite\" href=\"https://fr.wikipedia.org/wiki/Amanite\">amanites</a> mortelles et notamment l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">amanite phalloïde</a> dans ses formes blanches. On peut rappeler que ces amanites présentent une <a title=\"Volve\" href=\"https://fr.wikipedia.org/wiki/Volve\">volve</a> à la base du pied, des lames immuablement blanches et ne sentent pas l'anis.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=232276307#cite_ref-1\">↑</a> H. Chaumeton <i><abbr title=\"et alii (« et d&#x27;autres »)\" lang=\"la\">et al.</abbr></i>, <i>Les champignons de France</i>, guide vert Solar, Paris, 2000  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-03078-6\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-03078-6\">2-263-03078-6</a>)</small>\n</li>\n</ol></div>\n</div>\n<h2>Sources</h2>\n<ul><li>Roger Phillips, <i>Les Champignons</i>, éditions Solar  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-263-00640-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-263-00640-1\">978-2-263-00640-1</a>)</small></li>\n<li>André Marchand, <i>Champignons du Nord et du Midi</i>, tome I / IX, Hachette  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-84-499-0649-7\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-84-499-0649-7\">978-84-499-0649-7</a>)</small></li></ul>"
+  }
  },
  "taxon": {
   "wikidataId": "Q384480",
@@ -117,16 +117,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Agaricus silvicola</b></i> (parfois orthographié <i>A. sylvicola</i>), l'<b>agaric des bois</b>, encore appelé boule de neige des bois ou rosé des bois<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=232276307#cite_note-1\">[1]</a></sup>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p>",
-   "description": "<h2>Description</h2>\n<ul><li><b><a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">Chapeau</a></b> 6 à 9 (parfois 12) cm, d'abord globuleux et fermé par un voile puis étalé, blanc crème, maculé de jaune avec l'âge ou au contact ;</li>\n<li><b><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a></b> serrées, crème clair puis rosées et enfin graduellement brun chocolat. <b><a title=\"Sporée\" href=\"https://fr.wikipedia.org/wiki/Spor%C3%A9e\">Sporée</a></b> brun foncé ;</li>\n<li><b><a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">Pied</a></b> 6 à 10-12 cm, élancé, blanc-gris, portant un <b>bulbe</b>  à la base et un <b><a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a></b> fragile, pendant, blanc-jaune ;</li>\n<li><b>Chair</b> mince, blanchâtre, jaunissant dans le pied. <b>Saveur</b> douce et <b>odeur</b> <i><b>forte d'anis</b></i> ou d'amande ;</li>\n<li><b>Anneau</b> très ample, descendant, floconneux en dessous, de même couleur que le chapeau puis devenant également jaunâtre.</li></ul>",
-   "habitat": "<h2>Habitat</h2>\n<p>Cet agaric pousse en petits groupes dans les bois de l'été à l'automne. Il est commun.\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Il s'agit d'un bon comestible à condition de laisser les exemplaires âgés ou imbus et de le rapporter dans des conditions optimales, du fait de sa fragilité.\n</p><p>Il est à déconseiller toutefois aux novices du fait des confusions possibles.\n</p>",
-   "lookalikes": "<h2>Risque de confusion</h2>\n<p>L'agaric des bois présente pour les débutants de vrais risques de confusion avec les <a title=\"Amanite\" href=\"https://fr.wikipedia.org/wiki/Amanite\">amanites</a> mortelles et notamment l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">amanite phalloïde</a> dans ses formes blanches. On peut rappeler que ces amanites présentent une <a title=\"Volve\" href=\"https://fr.wikipedia.org/wiki/Volve\">volve</a> à la base du pied, des lames immuablement blanches et ne sentent pas l'anis.\n</p>",
-   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=232276307#cite_ref-1\">↑</a> H. Chaumeton <i><abbr title=\"et alii (« et d&#x27;autres »)\" lang=\"la\">et al.</abbr></i>, <i>Les champignons de France</i>, guide vert Solar, Paris, 2000  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-03078-6\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-03078-6\">2-263-03078-6</a>)</small>\n</li>\n</ol></div>\n</div>\n<h2>Sources</h2>\n<ul><li>Roger Phillips, <i>Les Champignons</i>, éditions Solar  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-263-00640-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-263-00640-1\">978-2-263-00640-1</a>)</small></li>\n<li>André Marchand, <i>Champignons du Nord et du Midi</i>, tome I / IX, Hachette  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-84-499-0649-7\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-84-499-0649-7\">978-84-499-0649-7</a>)</small></li></ul>"
-  }
  },
  "photos": [
   {
@@ -219,5 +209,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/agaricus-sylvicola.webp",
+  "author": "Luridiformis",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Agaricus_silvicola_father_and_son.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

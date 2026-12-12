@@ -181,14 +181,15 @@
    "lookalikes": "Outre une dizaine de variétés, le Laccaire laqué est le chef de file de plusieurs espèces proches telles que Laccaria proxima (comme son nom l'indique), Laccaria tortilis ou encore Laccaria bicolor, au pied violet, sorte d'état intermédiaire avec Laccaria amethystea. Au niveau macroscopique, elles ne se distinguent souvent que par des petits écarts de teinte ou de taille.\nIl peut également se confondre, plus ou moins dangereusement, avec des marasmes, des omphalines, voire des mycènes roses, de petits inocybes ou dermocybes. Le meilleur critère d'identification est sans doute l'aspect des lames, espacées, concolores au chapeau en plus clair, blanchissant par les spores, mais les risques de confusion subsistent : contrairement à l'améthyste, le laccaire laqué, que les Anglais appellent the deceiver (le trompeur), n'est pas un champignon pour des débutants."
   }
  },
- "photo": {
-  "file": "photos/laccaria-laccata.webp",
-  "author": "Jerzy Opioła",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_DK76.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Laccaire laqué, Clitocybe laqué</p>\n\n<p><i><b>Laccaria laccata</b></i>, le <b><a title=\"Laccaire\" href=\"https://fr.wikipedia.org/wiki/Laccaire\">Laccaire</a> laqué</b>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a>  <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a>, comestible, de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Hydnangiacées\" href=\"https://fr.wikipedia.org/wiki/Hydnangiac%C3%A9es\">Hydnangiacées</a>. C'est l'<a title=\"Espèce type\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce_type\">espèce type</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Laccaria\" href=\"https://fr.wikipedia.org/wiki/Laccaria\">Laccaria</a></i>.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> va de 2 à 5 cm. Il est globuleux puis convexe, légèrement <a title=\"wikt:ombiliqué\" href=\"https://fr.wiktionary.org/wiki/ombiliqu%C3%A9\">ombiliqué</a>, enfin étalé.\n</p><p>La <a title=\"Cuticule (champignon)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(champignon)\">cuticule</a> est fauve-orangé, lisse et un peu pruineuse.\n</p><p>Les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> sont inégales et espacées, rose-orangées, devenant pruineuses par la sporée blanche.\n</p><p>Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">stipe</a>, de 5 à 8 cm, est grêle, ferme, fibreux, tortueux et strié, de la couleur du chapeau.\n</p><p>La chair est mince, rose carné\n</p><p>L'odeur et sa saveur sont faibles.\n</p>\n\n<h3>Caractéristique hygrophane</h3>\n<p>Il s'agit, comme tous les <i><a title=\"Laccaria\" href=\"https://fr.wikipedia.org/wiki/Laccaria\">Laccaria</a></i>, d'un champignon très <a title=\"wikt:hygrophane\" href=\"https://fr.wiktionary.org/wiki/hygrophane\">hygrophane</a> et donc, sans même parler de ses nombreuses variétés ni des espèces proches, extrêmement variable en consistance et en couleur selon le temps qu'il a fait.\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Assez commun, il pousse de l'été à l'automne dans les endroits les plus humides des bois de <a title=\"Feuillus\" href=\"https://fr.wikipedia.org/wiki/Feuillus\">feuillus</a> comme de <a title=\"Conifère\" href=\"https://fr.wikipedia.org/wiki/Conif%C3%A8re\">conifères</a>, souvent dans la mousse, parfois en troupes nombreuses et en compagnie de son cousin le <a title=\"Laccaire améthyste\" href=\"https://fr.wikipedia.org/wiki/Laccaire_am%C3%A9thyste\">Laccaire améthyste</a>. Champignon pionnier, excellent mycorhizien.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Bien que peu charnu, le laccaire laqué est un bon comestible, comparable au <a title=\"Marasme des Oréades\" href=\"https://fr.wikipedia.org/wiki/Marasme_des_Or%C3%A9ades\">marasme des Oréades</a>. Certains jugent le laccaire améthyste plus savoureux, il est surtout plus joli. L'un comme l'autre s'accommodent parfaitement en mélange avec d'autres espèces, idéalement quelques <a title=\"Cantharellus tubaeformis\" href=\"https://fr.wikipedia.org/wiki/Cantharellus_tubaeformis\">chanterelles en tube</a> dont ils partagent parfois les emplacements. Ils en prennent alors aussi le parfum.\n</p><p>L'espèce a la capacité de concentrer du <a title=\"Césium 137\" href=\"https://fr.wikipedia.org/wiki/C%C3%A9sium_137\">césium 137</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241035675#cite_note-1\">[1]</a></sup>.\n</p>",
+   "lookalikes": "<h2>Espèces proches et risques de confusion</h2>\n<p>Outre une dizaine de variétés, le Laccaire laqué est le chef de file de plusieurs espèces proches telles que <i><a title=\"Laccaria proxima\" href=\"https://fr.wikipedia.org/wiki/Laccaria_proxima\">Laccaria proxima</a></i> (comme son nom l'indique), <i><a title=\"Laccaria tortilis (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Laccaria_tortilis&amp;action=edit&amp;redlink=1\">Laccaria tortilis</a></i> ou encore <i><a title=\"Laccaria bicolor\" href=\"https://fr.wikipedia.org/wiki/Laccaria_bicolor\">Laccaria bicolor</a></i>, au pied violet, sorte d'état intermédiaire avec <i><a title=\"Laccaria amethystea\" href=\"https://fr.wikipedia.org/wiki/Laccaria_amethystea\">Laccaria amethystea</a></i>. Au niveau macroscopique, elles ne se distinguent souvent que par des petits écarts de teinte ou de taille.\n</p><p>Il peut également se confondre, plus ou moins dangereusement, avec des <a title=\"Marasmius\" href=\"https://fr.wikipedia.org/wiki/Marasmius\">marasmes</a>, des <a title=\"Omphaline\" href=\"https://fr.wikipedia.org/wiki/Omphaline\">omphalines</a>, voire des <a title=\"Mycène\" href=\"https://fr.wikipedia.org/wiki/Myc%C3%A8ne\">mycènes</a> roses, de petits <a title=\"Inocybe\" href=\"https://fr.wikipedia.org/wiki/Inocybe\">inocybes</a> ou <a title=\"Dermocybe (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Dermocybe&amp;action=edit&amp;redlink=1\">dermocybes</a>. Le meilleur critère d'identification est sans doute l'aspect des lames, espacées, concolores au chapeau en plus clair, blanchissant par les spores, mais les risques de confusion subsistent : contrairement à l'améthyste, le laccaire laqué, que les Anglais appellent <i>the deceiver</i> (le trompeur), n'est pas un champignon pour des débutants.\n</p>",
+   "references": "<h2>Bibliographie</h2>\n<ul><li><i>Champignons du Nord et du Midi</i>, <a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, tome II / IX, Hachette 1973,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-5721-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-5721-1\">84-399-5721-1</a>)</small></li></ul>\n<h2>Références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241035675#cite_ref-1\">↑</a> <a title=\"Commission de recherche et d&#x27;information indépendantes sur la radioactivité\" href=\"https://fr.wikipedia.org/wiki/Commission_de_recherche_et_d%27information_ind%C3%A9pendantes_sur_la_radioactivit%C3%A9\">CRIIRAD</a>, « <a href=\"http://www.criirad.org/tchernobyl/fiche-champignons.pdf\"><cite style=\"font-style:normal\">Radioactivité, contamination des champignons</cite></a> », sur <i>www.criirad.org</i>, <time>novembre 1997</time>\n</li>\n</ol></div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q597340",
@@ -203,19 +204,7 @@
   }
  },
  "quality": {
-  "warnings": [
-   "photoDownloadFailed"
-  ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>Laccaire laqué, Clitocybe laqué</p>\n\n<p><i><b>Laccaria laccata</b></i>, le <b><a title=\"Laccaire\" href=\"https://fr.wikipedia.org/wiki/Laccaire\">Laccaire</a> laqué</b>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a>  <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a>, comestible, de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Hydnangiacées\" href=\"https://fr.wikipedia.org/wiki/Hydnangiac%C3%A9es\">Hydnangiacées</a>. C'est l'<a title=\"Espèce type\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce_type\">espèce type</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Laccaria\" href=\"https://fr.wikipedia.org/wiki/Laccaria\">Laccaria</a></i>.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> va de 2 à 5 cm. Il est globuleux puis convexe, légèrement <a title=\"wikt:ombiliqué\" href=\"https://fr.wiktionary.org/wiki/ombiliqu%C3%A9\">ombiliqué</a>, enfin étalé.\n</p><p>La <a title=\"Cuticule (champignon)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(champignon)\">cuticule</a> est fauve-orangé, lisse et un peu pruineuse.\n</p><p>Les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> sont inégales et espacées, rose-orangées, devenant pruineuses par la sporée blanche.\n</p><p>Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">stipe</a>, de 5 à 8 cm, est grêle, ferme, fibreux, tortueux et strié, de la couleur du chapeau.\n</p><p>La chair est mince, rose carné\n</p><p>L'odeur et sa saveur sont faibles.\n</p>\n\n<h3>Caractéristique hygrophane</h3>\n<p>Il s'agit, comme tous les <i><a title=\"Laccaria\" href=\"https://fr.wikipedia.org/wiki/Laccaria\">Laccaria</a></i>, d'un champignon très <a title=\"wikt:hygrophane\" href=\"https://fr.wiktionary.org/wiki/hygrophane\">hygrophane</a> et donc, sans même parler de ses nombreuses variétés ni des espèces proches, extrêmement variable en consistance et en couleur selon le temps qu'il a fait.\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Assez commun, il pousse de l'été à l'automne dans les endroits les plus humides des bois de <a title=\"Feuillus\" href=\"https://fr.wikipedia.org/wiki/Feuillus\">feuillus</a> comme de <a title=\"Conifère\" href=\"https://fr.wikipedia.org/wiki/Conif%C3%A8re\">conifères</a>, souvent dans la mousse, parfois en troupes nombreuses et en compagnie de son cousin le <a title=\"Laccaire améthyste\" href=\"https://fr.wikipedia.org/wiki/Laccaire_am%C3%A9thyste\">Laccaire améthyste</a>. Champignon pionnier, excellent mycorhizien.\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Bien que peu charnu, le laccaire laqué est un bon comestible, comparable au <a title=\"Marasme des Oréades\" href=\"https://fr.wikipedia.org/wiki/Marasme_des_Or%C3%A9ades\">marasme des Oréades</a>. Certains jugent le laccaire améthyste plus savoureux, il est surtout plus joli. L'un comme l'autre s'accommodent parfaitement en mélange avec d'autres espèces, idéalement quelques <a title=\"Cantharellus tubaeformis\" href=\"https://fr.wikipedia.org/wiki/Cantharellus_tubaeformis\">chanterelles en tube</a> dont ils partagent parfois les emplacements. Ils en prennent alors aussi le parfum.\n</p><p>L'espèce a la capacité de concentrer du <a title=\"Césium 137\" href=\"https://fr.wikipedia.org/wiki/C%C3%A9sium_137\">césium 137</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241035675#cite_note-1\">[1]</a></sup>.\n</p>",
-   "lookalikes": "<h2>Espèces proches et risques de confusion</h2>\n<p>Outre une dizaine de variétés, le Laccaire laqué est le chef de file de plusieurs espèces proches telles que <i><a title=\"Laccaria proxima\" href=\"https://fr.wikipedia.org/wiki/Laccaria_proxima\">Laccaria proxima</a></i> (comme son nom l'indique), <i><a title=\"Laccaria tortilis (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Laccaria_tortilis&amp;action=edit&amp;redlink=1\">Laccaria tortilis</a></i> ou encore <i><a title=\"Laccaria bicolor\" href=\"https://fr.wikipedia.org/wiki/Laccaria_bicolor\">Laccaria bicolor</a></i>, au pied violet, sorte d'état intermédiaire avec <i><a title=\"Laccaria amethystea\" href=\"https://fr.wikipedia.org/wiki/Laccaria_amethystea\">Laccaria amethystea</a></i>. Au niveau macroscopique, elles ne se distinguent souvent que par des petits écarts de teinte ou de taille.\n</p><p>Il peut également se confondre, plus ou moins dangereusement, avec des <a title=\"Marasmius\" href=\"https://fr.wikipedia.org/wiki/Marasmius\">marasmes</a>, des <a title=\"Omphaline\" href=\"https://fr.wikipedia.org/wiki/Omphaline\">omphalines</a>, voire des <a title=\"Mycène\" href=\"https://fr.wikipedia.org/wiki/Myc%C3%A8ne\">mycènes</a> roses, de petits <a title=\"Inocybe\" href=\"https://fr.wikipedia.org/wiki/Inocybe\">inocybes</a> ou <a title=\"Dermocybe (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Dermocybe&amp;action=edit&amp;redlink=1\">dermocybes</a>. Le meilleur critère d'identification est sans doute l'aspect des lames, espacées, concolores au chapeau en plus clair, blanchissant par les spores, mais les risques de confusion subsistent : contrairement à l'améthyste, le laccaire laqué, que les Anglais appellent <i>the deceiver</i> (le trompeur), n'est pas un champignon pour des débutants.\n</p>",
-   "references": "<h2>Bibliographie</h2>\n<ul><li><i>Champignons du Nord et du Midi</i>, <a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, tome II / IX, Hachette 1973,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-5721-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-5721-1\">84-399-5721-1</a>)</small></li></ul>\n<h2>Références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=241035675#cite_ref-1\">↑</a> <a title=\"Commission de recherche et d&#x27;information indépendantes sur la radioactivité\" href=\"https://fr.wikipedia.org/wiki/Commission_de_recherche_et_d%27information_ind%C3%A9pendantes_sur_la_radioactivit%C3%A9\">CRIIRAD</a>, « <a href=\"http://www.criirad.org/tchernobyl/fiche-champignons.pdf\"><cite style=\"font-style:normal\">Radioactivité, contamination des champignons</cite></a> », sur <i>www.criirad.org</i>, <time>novembre 1997</time>\n</li>\n</ol></div>"
-  }
+  "warnings": []
  },
  "photos": [
   {
@@ -234,6 +223,15 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_041024.jpg",
    "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/laccaria-laccata-3565965.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Galerina.autumnalis.-.lindsey.jpg",
+   "selectedBy": "commons:category",
    "modified": true
   },
   {
@@ -298,15 +296,15 @@
    "source": "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_(7996889472).jpg",
    "selectedBy": "commons:category",
    "modified": true
-  },
-  {
-   "file": "photos/laccaria-laccata-44458295.webp",
-   "author": "natureluvr01",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_(7986241509).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/laccaria-laccata.webp",
+  "author": "Jerzy Opioła",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Laccaria_laccata_DK76.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

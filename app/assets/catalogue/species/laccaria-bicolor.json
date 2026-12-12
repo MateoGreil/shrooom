@@ -59,14 +59,12 @@
    "lookalikes": "On peut le confondre avec le laccaire laqué (Laccaria laccata) et le laccaire farineux ou encore avec Laccaria laccata var.pseudobicolor dont la base du pied n'est pas violette."
   }
  },
- "photo": {
-  "file": "photos/laccaria-bicolor.webp",
-  "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:2012-09-22_Laccaria_bicolor_(Maire)_P.D._Orton_270921_crop.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Le <b><a title=\"Laccaire\" href=\"https://fr.wikipedia.org/wiki/Laccaire\">laccaire</a> bicolore </b> (<i>Laccaria bicolor</i>) est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Hydnangiacée\" href=\"https://fr.wikipedia.org/wiki/Hydnangiac%C3%A9e\">hydnangiacées</a>.\n</p><p>C'est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">ectomycorhizien</a>, vivant en <a title=\"Symbiose\" href=\"https://fr.wikipedia.org/wiki/Symbiose\">symbiose</a> avec la plupart des <a title=\"Arbre\" href=\"https://fr.wikipedia.org/wiki/Arbre\">arbres</a> de nos forêts (notamment le <a title=\"Sapin de Douglas\" href=\"https://fr.wikipedia.org/wiki/Sapin_de_Douglas\">sapin de Douglas</a>, première espèce de reboisement en France) ; le champignon assure l'essentiel de la nutrition minérale de l'arbre en lui fournissant de l’<a title=\"Azote\" href=\"https://fr.wikipedia.org/wiki/Azote\">azote</a>, l’arbre, lui, alimente le champignon en <a title=\"Carbone\" href=\"https://fr.wikipedia.org/wiki/Carbone\">carbone</a>.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le chapeau de 3 à 7 cm, hémisphérique devient vite convexe puis étalé et mamelonné, à <a title=\"Cuticule\" href=\"https://fr.wikipedia.org/wiki/Cuticule\">cuticule</a> glabre ou finement duveteuse, à marge très ondulée et irrégulière en vieillissant, de couleur brun-rose à ocre.\n</p><p>Les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> adnées à échancrées sont espacées, doublées de lamelles et de lamellules, de couleur lilas clair ou rose lilacin mais parfois plus foncées.\n</p><p>Pas d'anneau.\n</p><p>Le pied est long, souvent flexueux ou tordu, de même couleur ou un peu plus foncé que le chapeau, de couleur lilas à violet à la base.\n</p><p>L'odeur est faiblement fruitée.\n</p><p>Période de cueillette : à partir de la fin du printemps et jusqu'à la fin de l'automne.\n</p><p><a title=\"Biotope\" href=\"https://fr.wikipedia.org/wiki/Biotope\">Biotopes</a> : lisières, clairières et bords des chemins des bois de <a title=\"Conifère\" href=\"https://fr.wikipedia.org/wiki/Conif%C3%A8re\">conifères</a> mais aussi des bois de <a title=\"Feuillu\" href=\"https://fr.wikipedia.org/wiki/Feuillu\">feuillus</a>, bois de feuillus où il apprécie la présence des <a title=\"Chêne\" href=\"https://fr.wikipedia.org/wiki/Ch%C3%AAne\">chênes</a> et des <a title=\"Hêtre commun\" href=\"https://fr.wikipedia.org/wiki/H%C3%AAtre_commun\">hêtres</a>.\n</p><p>Ce champignon se développe le plus souvent en groupes de quelques individus disséminés. Quoique moins apprécié que son cousin, le « laqué », il est parfaitement comestible.\n</p>",
+   "lookalikes": "<h3>Confusions possibles</h3>\n<p>On peut le confondre avec le <a title=\"Laccaire laqué\" href=\"https://fr.wikipedia.org/wiki/Laccaire_laqu%C3%A9\">laccaire laqué</a> (<i>Laccaria laccata</i>) et le <a title=\"Laccaire farineux (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Laccaire_farineux&amp;action=edit&amp;redlink=1\">laccaire farineux</a> ou encore avec <i>Laccaria laccata var.pseudobicolor</i> dont la base du pied n'est pas violette.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q373625",
@@ -82,13 +80,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>Le <b><a title=\"Laccaire\" href=\"https://fr.wikipedia.org/wiki/Laccaire\">laccaire</a> bicolore </b> (<i>Laccaria bicolor</i>) est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Hydnangiacée\" href=\"https://fr.wikipedia.org/wiki/Hydnangiac%C3%A9e\">hydnangiacées</a>.\n</p><p>C'est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Mycorhize\" href=\"https://fr.wikipedia.org/wiki/Mycorhize\">ectomycorhizien</a>, vivant en <a title=\"Symbiose\" href=\"https://fr.wikipedia.org/wiki/Symbiose\">symbiose</a> avec la plupart des <a title=\"Arbre\" href=\"https://fr.wikipedia.org/wiki/Arbre\">arbres</a> de nos forêts (notamment le <a title=\"Sapin de Douglas\" href=\"https://fr.wikipedia.org/wiki/Sapin_de_Douglas\">sapin de Douglas</a>, première espèce de reboisement en France) ; le champignon assure l'essentiel de la nutrition minérale de l'arbre en lui fournissant de l’<a title=\"Azote\" href=\"https://fr.wikipedia.org/wiki/Azote\">azote</a>, l’arbre, lui, alimente le champignon en <a title=\"Carbone\" href=\"https://fr.wikipedia.org/wiki/Carbone\">carbone</a>.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Le chapeau de 3 à 7 cm, hémisphérique devient vite convexe puis étalé et mamelonné, à <a title=\"Cuticule\" href=\"https://fr.wikipedia.org/wiki/Cuticule\">cuticule</a> glabre ou finement duveteuse, à marge très ondulée et irrégulière en vieillissant, de couleur brun-rose à ocre.\n</p><p>Les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> adnées à échancrées sont espacées, doublées de lamelles et de lamellules, de couleur lilas clair ou rose lilacin mais parfois plus foncées.\n</p><p>Pas d'anneau.\n</p><p>Le pied est long, souvent flexueux ou tordu, de même couleur ou un peu plus foncé que le chapeau, de couleur lilas à violet à la base.\n</p><p>L'odeur est faiblement fruitée.\n</p><p>Période de cueillette : à partir de la fin du printemps et jusqu'à la fin de l'automne.\n</p><p><a title=\"Biotope\" href=\"https://fr.wikipedia.org/wiki/Biotope\">Biotopes</a> : lisières, clairières et bords des chemins des bois de <a title=\"Conifère\" href=\"https://fr.wikipedia.org/wiki/Conif%C3%A8re\">conifères</a> mais aussi des bois de <a title=\"Feuillu\" href=\"https://fr.wikipedia.org/wiki/Feuillu\">feuillus</a>, bois de feuillus où il apprécie la présence des <a title=\"Chêne\" href=\"https://fr.wikipedia.org/wiki/Ch%C3%AAne\">chênes</a> et des <a title=\"Hêtre commun\" href=\"https://fr.wikipedia.org/wiki/H%C3%AAtre_commun\">hêtres</a>.\n</p><p>Ce champignon se développe le plus souvent en groupes de quelques individus disséminés. Quoique moins apprécié que son cousin, le « laqué », il est parfaitement comestible.\n</p>",
-   "lookalikes": "<h3>Confusions possibles</h3>\n<p>On peut le confondre avec le <a title=\"Laccaire laqué\" href=\"https://fr.wikipedia.org/wiki/Laccaire_laqu%C3%A9\">laccaire laqué</a> (<i>Laccaria laccata</i>) et le <a title=\"Laccaire farineux (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Laccaire_farineux&amp;action=edit&amp;redlink=1\">laccaire farineux</a> ou encore avec <i>Laccaria laccata var.pseudobicolor</i> dont la base du pied n'est pas violette.\n</p>"
-  }
  },
  "photos": [
   {
@@ -181,5 +172,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/laccaria-bicolor.webp",
+  "author": "Alan Rockefeller (Alan Rockefeller) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2012-09-22_Laccaria_bicolor_(Maire)_P.D._Orton_270921_crop.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

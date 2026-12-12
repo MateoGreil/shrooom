@@ -104,14 +104,13 @@
    "lookalikes": "L'habitat de l'agaric des trottoirs limite beaucoup les risques de confusion.\nSeul l'agaric champêtre, ou rosé-des-près (Agaricus campestris), se trouve parfois sur la terre nue lui aussi.\nCependant, sa chair est beaucoup moins ferme, son anneau bien moins développé, et son pied en fuseau à la base."
   }
  },
- "photo": {
-  "file": "photos/agaricus-bitorquis.webp",
-  "author": "Nathan Wilson",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>L'<b>agaric des trottoirs</b> (<i><b>Agaricus bitorquis</b></i>) est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> comestibles, de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Ce champignon est facile à reconnaître en raison de son anneau caractéristique et de son habitat bien particulier.\n</p><p>L'anneau sur son pied est en effet à double bord: à la fois ascendant - comme une chaussette - et descendant - comme une jupe -, rappelant, chez l'adulte, la jante d'une roue de voiture.\n</p><p>La chair très ferme de cet agaric, qui parvient à percer les revêtements les plus résistants, n'est pas du goût de tout le monde.\n</p><p>En outre, elle tend à accumuler les polluants, plus abondants en ville et sur les bords de route qu'en rase campagne.\n</p>",
+   "habitat": "<h2>Habitat et saison</h2>\n<p>Ce champignon pousse sur les sols très durs et piétinés, aux abords des chemins, voire au milieu d'un trottoir ou d'une allée goudronnée dont il perce le bitume.\n</p><p>On le rencontre surtout en automne mais aussi lors de printemps pluvieux.\n</p><p>Dans son milieu typique, cette espèce a souvent des difficultés à soulever la terre ou à faire éclater le goudron qui la recouvre.\n</p>",
+   "lookalikes": "<h2>Risque de confusion</h2>\n<p>L'habitat de l'agaric des trottoirs limite beaucoup les risques de confusion.\n</p><p>Seul l'agaric champêtre, ou rosé-des-près (Agaricus campestris), se trouve parfois sur la terre nue lui aussi.\n</p><p>Cependant, sa chair est beaucoup moins ferme, son anneau bien moins développé, et son pied en fuseau à la base.\n</p>\n<ul>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Agaric des trottoirs perçant le macadam en été près de <a title=\"Paris\" href=\"https://fr.wikipedia.org/wiki/Paris\">Paris</a></div>\n\t\t</li>\n</ul>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1423834",
@@ -127,14 +126,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>L'<b>agaric des trottoirs</b> (<i><b>Agaricus bitorquis</b></i>) est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> comestibles, de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Agaricaceae\" href=\"https://fr.wikipedia.org/wiki/Agaricaceae\">Agaricaceae</a></i>.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Ce champignon est facile à reconnaître en raison de son anneau caractéristique et de son habitat bien particulier.\n</p><p>L'anneau sur son pied est en effet à double bord: à la fois ascendant - comme une chaussette - et descendant - comme une jupe -, rappelant, chez l'adulte, la jante d'une roue de voiture.\n</p><p>La chair très ferme de cet agaric, qui parvient à percer les revêtements les plus résistants, n'est pas du goût de tout le monde.\n</p><p>En outre, elle tend à accumuler les polluants, plus abondants en ville et sur les bords de route qu'en rase campagne.\n</p>",
-   "habitat": "<h2>Habitat et saison</h2>\n<p>Ce champignon pousse sur les sols très durs et piétinés, aux abords des chemins, voire au milieu d'un trottoir ou d'une allée goudronnée dont il perce le bitume.\n</p><p>On le rencontre surtout en automne mais aussi lors de printemps pluvieux.\n</p><p>Dans son milieu typique, cette espèce a souvent des difficultés à soulever la terre ou à faire éclater le goudron qui la recouvre.\n</p>",
-   "lookalikes": "<h2>Risque de confusion</h2>\n<p>L'habitat de l'agaric des trottoirs limite beaucoup les risques de confusion.\n</p><p>Seul l'agaric champêtre, ou rosé-des-près (Agaricus campestris), se trouve parfois sur la terre nue lui aussi.\n</p><p>Cependant, sa chair est beaucoup moins ferme, son anneau bien moins développé, et son pied en fuseau à la base.\n</p>\n<ul>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Agaric des trottoirs perçant le macadam en été près de <a title=\"Paris\" href=\"https://fr.wikipedia.org/wiki/Paris\">Paris</a></div>\n\t\t</li>\n</ul>"
-  }
  },
  "photos": [
   {
@@ -227,5 +218,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/agaricus-bitorquis.webp",
+  "author": "Nathan Wilson",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

@@ -53,14 +53,14 @@
    "edibility": "Excellent comestible, proche de boletus edulis européen."
   }
  },
- "photo": {
-  "file": "photos/boletus-regineus.webp",
-  "author": "Ryane Snow",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_regineus_28082.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus regineus</b></i>, de son nom vernaculaire en français <b>Cèpe des reines </b> est un champignon <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> <a title=\"Comestible\" href=\"https://fr.wikipedia.org/wiki/Comestible\">comestible</a> de <a title=\"Californie\" href=\"https://fr.wikipedia.org/wiki/Californie\">Californie</a>. Cèpe du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Ce bolet défini en 2008 comme une nouvelle espèce avec <a title=\"Boletus rex-veris\" href=\"https://fr.wikipedia.org/wiki/Boletus_rex-veris\">Boletus rex-veris</a> et <i>boletus grandedulis</i>, proche de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> ressemble morphologiquement à <i><a title=\"Boletus aereus\" href=\"https://fr.wikipedia.org/wiki/Boletus_aereus\">Boletus aereus</a></i> et distingue des autres cèpes par une pruine blanchâtre chez les spécimens jeunes. \n</p>",
+   "description": "<h2>Description</h2>\n<p><a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">Chapeau</a> de 7,0 à 14,0 (17) cm de large, convexe, en s'élargissant en plan-convexe, <a title=\"Marge (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Marge_(mycologie)\">marge</a> incurvée et plus âgée, recourbée, ne se chevauchent pas à la couche de tubes; surface humide, plus ou moins glabres jeune, devenant irrégulière ou ridées; \n</p><p><a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">Cuticule</a>: couleurs au premier abord inégalement brun chamois pâle à brun-châtain, recouvert d'abord d'une pruine blanchâtre, devenant à l'âge moyen brun à brun foncé, <a title=\"wikt:viscidule\" href=\"https://fr.wiktionary.org/wiki/viscidule\">viscidule</a>; \n</p><p><a title=\"Hyménium\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nium\">Hyménium</a>: pores de 3 mm quand il est jeune, de couleur blanchâtre, devenant crème à jaune pâle terne, terne jaunâtre éventuellement olive, pas bleuissement, s'assombrissant un peu là où ils sont manipulés; tubes jusqu'à 2,0 cm d'épaisseur, parfois brunâtre, décoloré quand on les coupe, et sans bleuissement, déprimé près du stipe.\n</p><p><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a>: pied de 7,0 à 13,0 cm de long, de 3,0 à 4,0 cm d'épaisseur, solide, <a title=\"wikt:claviforme\" href=\"https://fr.wiktionary.org/wiki/claviforme\">claviforme</a> ou ventru dans sa jeunesse, sa surface de <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">éticulée</a> à l'apex, blanchâtres, glabres à légèrement ridée; sans bleuissement, mais assombrissant légèrement quand on le coupe; le voile partiel est absent.\n</p><p>Chair: jusqu'à 2,0 cm d'épaisseur blanche, immuable, ferme dans la jeunesse, doux au maturité, teintée rose-vinacé sous de la cuticule, parfois jaunâtre au-dessus de la couche du tube;\n</p><p>Goût et odeur: doux, agréable.\n</p><p>Spores: les spores de 11,5 à 13,5 x 3.5 à 4.5 um, lisses, à paroi mince, étroitement ellipsoïde <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_note-5\">[5]</a></sup>\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord, Côte Ouest, Solitaire au dispersés dans mixtes bois / forêts de conifères; rare\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr>|Arora, <i>Three new taxa ...</i>; 2008: Etymology: regineus, with the quality of a queen; queenly\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-2\">↑</a> Arora, Economic Botany 63(3): 374. 2008. \n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-3\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-4\">↑</a> Dentinger, Bryn T.M. et. al,  <i>Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</i>. Molecular Phylogenetics and Evolution 57: 1276–1292. 2010\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-5\">↑</a> Arora, D. (2008). California Porcini: Three New Taxa, Observations on Their Harvest, and the Tragedy of No Commons. Economic Botany 62(3): 356-375\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909367",
@@ -77,15 +77,6 @@
  "quality": {
   "warnings": []
  },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus regineus</b></i>, de son nom vernaculaire en français <b>Cèpe des reines </b> est un champignon <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> <a title=\"Comestible\" href=\"https://fr.wikipedia.org/wiki/Comestible\">comestible</a> de <a title=\"Californie\" href=\"https://fr.wikipedia.org/wiki/Californie\">Californie</a>. Cèpe du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Ce bolet défini en 2008 comme une nouvelle espèce avec <a title=\"Boletus rex-veris\" href=\"https://fr.wikipedia.org/wiki/Boletus_rex-veris\">Boletus rex-veris</a> et <i>boletus grandedulis</i>, proche de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> ressemble morphologiquement à <i><a title=\"Boletus aereus\" href=\"https://fr.wikipedia.org/wiki/Boletus_aereus\">Boletus aereus</a></i> et distingue des autres cèpes par une pruine blanchâtre chez les spécimens jeunes. \n</p>",
-   "description": "<h2>Description</h2>\n<p><a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">Chapeau</a> de 7,0 à 14,0 (17) cm de large, convexe, en s'élargissant en plan-convexe, <a title=\"Marge (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Marge_(mycologie)\">marge</a> incurvée et plus âgée, recourbée, ne se chevauchent pas à la couche de tubes; surface humide, plus ou moins glabres jeune, devenant irrégulière ou ridées; \n</p><p><a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">Cuticule</a>: couleurs au premier abord inégalement brun chamois pâle à brun-châtain, recouvert d'abord d'une pruine blanchâtre, devenant à l'âge moyen brun à brun foncé, <a title=\"wikt:viscidule\" href=\"https://fr.wiktionary.org/wiki/viscidule\">viscidule</a>; \n</p><p><a title=\"Hyménium\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nium\">Hyménium</a>: pores de 3 mm quand il est jeune, de couleur blanchâtre, devenant crème à jaune pâle terne, terne jaunâtre éventuellement olive, pas bleuissement, s'assombrissant un peu là où ils sont manipulés; tubes jusqu'à 2,0 cm d'épaisseur, parfois brunâtre, décoloré quand on les coupe, et sans bleuissement, déprimé près du stipe.\n</p><p><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a>: pied de 7,0 à 13,0 cm de long, de 3,0 à 4,0 cm d'épaisseur, solide, <a title=\"wikt:claviforme\" href=\"https://fr.wiktionary.org/wiki/claviforme\">claviforme</a> ou ventru dans sa jeunesse, sa surface de <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">éticulée</a> à l'apex, blanchâtres, glabres à légèrement ridée; sans bleuissement, mais assombrissant légèrement quand on le coupe; le voile partiel est absent.\n</p><p>Chair: jusqu'à 2,0 cm d'épaisseur blanche, immuable, ferme dans la jeunesse, doux au maturité, teintée rose-vinacé sous de la cuticule, parfois jaunâtre au-dessus de la couche du tube;\n</p><p>Goût et odeur: doux, agréable.\n</p><p>Spores: les spores de 11,5 à 13,5 x 3.5 à 4.5 um, lisses, à paroi mince, étroitement ellipsoïde <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_note-5\">[5]</a></sup>\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord, Côte Ouest, Solitaire au dispersés dans mixtes bois / forêts de conifères; rare\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr>|Arora, <i>Three new taxa ...</i>; 2008: Etymology: regineus, with the quality of a queen; queenly\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-2\">↑</a> Arora, Economic Botany 63(3): 374. 2008. \n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-3\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-4\">↑</a> Dentinger, Bryn T.M. et. al,  <i>Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</i>. Molecular Phylogenetics and Evolution 57: 1276–1292. 2010\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=163315447#cite_ref-5\">↑</a> Arora, D. (2008). California Porcini: Three New Taxa, Observations on Their Harvest, and the Tragedy of No Commons. Economic Botany 62(3): 356-375\n</li>\n</ol>\n</div>"
-  }
- },
  "photos": [
   {
    "file": "photos/boletus-regineus.webp",
@@ -96,5 +87,14 @@
    "selectedBy": "wikidata:P18",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-regineus.webp",
+  "author": "Ryane Snow",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_regineus_28082.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

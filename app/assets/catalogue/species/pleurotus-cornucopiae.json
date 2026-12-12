@@ -89,14 +89,12 @@
    "description": "Chapeau de 3 à 7 cm, cornucopié, convexe, cette espèce est moins polymorphe que Pleurotus ostreatus.\nCuticule : grise ;\nMarge : enroulée.\nLames : blanches, peu serrées, inégales ;\nSporée : blanche.\nStipe ou pied : de 2 à 4 cm, épais, excentré.\nChair : épaisse, ferme, blanche.\nOdeur et saveur : odeur faible, saveur douce, très bon comestible à l'état jeune."
   }
  },
- "photo": {
-  "file": "photos/pleurotus-cornucopiae.webp",
-  "author": "Струјајое",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Pleurotus-cornocopiae_Brestovaca.jpg",
-  "selectedBy": "commons:category",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<figure><figcaption><i>Pleurotus cornucopiae</i></figcaption></figure>\n<p><i><b>Pleurotus cornucopiae</b></i> de son nom vernaculaire, le <b>pleurote cornucopié</b>, <i>en forme de corne d'abondance</i>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> du genre <i><a title=\"Pleurotus\" href=\"https://fr.wikipedia.org/wiki/Pleurotus\">Pleurotus</a></i> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Pleurotacées\" href=\"https://fr.wikipedia.org/wiki/Pleurotac%C3%A9es\">Pleurotacées</a>. Comme <i><a title=\"Pleurotus ostreatus\" href=\"https://fr.wikipedia.org/wiki/Pleurotus_ostreatus\">Pleurotus ostreatus</a></i>, il est cultivé.\n</p>",
+   "description": "<h2>Description</h2>\n<p><a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">Chapeau</a> de 3 à 7 cm, <a title=\"wikt:cornucopié\" href=\"https://fr.wiktionary.org/wiki/cornucopi%C3%A9\">cornucopié</a>, <a title=\"wikt:convexe\" href=\"https://fr.wiktionary.org/wiki/convexe\">convexe</a>, cette espèce est moins <a title=\"wikt:polymorphe\" href=\"https://fr.wiktionary.org/wiki/polymorphe\">polymorphe</a> que <i><a title=\"Pleurotus ostreatus\" href=\"https://fr.wikipedia.org/wiki/Pleurotus_ostreatus\">Pleurotus ostreatus</a></i>.\n</p><p><a title=\"Cuticule (champignon)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(champignon)\">Cuticule</a> : grise ;\n</p><p>Marge : enroulée.\n</p><p><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a> : blanches, peu serrées, inégales ;\n</p><p><a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">Sporée</a> : blanche.\n</p><p><a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">Stipe</a> ou pied : de 2 à 4 cm, épais, <a title=\"wikt:excentré\" href=\"https://fr.wiktionary.org/wiki/excentr%C3%A9\">excentré</a>.\n</p><p>Chair : épaisse, ferme, blanche.\n</p><p>Odeur et saveur : odeur faible, saveur douce, très bon comestible à l'état jeune.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=217977385#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=355897\"><i>Pleurotus cornucopiae (Paulet) Rolland (1910)</i> </a>\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q834124",
@@ -112,13 +110,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<figure><figcaption><i>Pleurotus cornucopiae</i></figcaption></figure>\n<p><i><b>Pleurotus cornucopiae</b></i> de son nom vernaculaire, le <b>pleurote cornucopié</b>, <i>en forme de corne d'abondance</i>, est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> du genre <i><a title=\"Pleurotus\" href=\"https://fr.wikipedia.org/wiki/Pleurotus\">Pleurotus</a></i> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Pleurotacées\" href=\"https://fr.wikipedia.org/wiki/Pleurotac%C3%A9es\">Pleurotacées</a>. Comme <i><a title=\"Pleurotus ostreatus\" href=\"https://fr.wikipedia.org/wiki/Pleurotus_ostreatus\">Pleurotus ostreatus</a></i>, il est cultivé.\n</p>",
-   "description": "<h2>Description</h2>\n<p><a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">Chapeau</a> de 3 à 7 cm, <a title=\"wikt:cornucopié\" href=\"https://fr.wiktionary.org/wiki/cornucopi%C3%A9\">cornucopié</a>, <a title=\"wikt:convexe\" href=\"https://fr.wiktionary.org/wiki/convexe\">convexe</a>, cette espèce est moins <a title=\"wikt:polymorphe\" href=\"https://fr.wiktionary.org/wiki/polymorphe\">polymorphe</a> que <i><a title=\"Pleurotus ostreatus\" href=\"https://fr.wikipedia.org/wiki/Pleurotus_ostreatus\">Pleurotus ostreatus</a></i>.\n</p><p><a title=\"Cuticule (champignon)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(champignon)\">Cuticule</a> : grise ;\n</p><p>Marge : enroulée.\n</p><p><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a> : blanches, peu serrées, inégales ;\n</p><p><a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">Sporée</a> : blanche.\n</p><p><a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">Stipe</a> ou pied : de 2 à 4 cm, épais, <a title=\"wikt:excentré\" href=\"https://fr.wiktionary.org/wiki/excentr%C3%A9\">excentré</a>.\n</p><p>Chair : épaisse, ferme, blanche.\n</p><p>Odeur et saveur : odeur faible, saveur douce, très bon comestible à l'état jeune.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=217977385#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> <i><a title=\"Index Fungorum\" href=\"https://fr.wikipedia.org/wiki/Index_Fungorum\">Index Fungorum</a></i> : <a href=\"https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=355897\"><i>Pleurotus cornucopiae (Paulet) Rolland (1910)</i> </a>\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -211,5 +202,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/pleurotus-cornucopiae.webp",
+  "author": "Струјајое",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pleurotus-cornocopiae_Brestovaca.jpg",
+  "selectedBy": "commons:category",
+  "modified": true
+ }
 }

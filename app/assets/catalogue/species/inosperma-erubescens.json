@@ -61,14 +61,11 @@
    "description": "Son chapeau, de 3 à 7 cm, est conique et campanulé, mamelonné, à marge irrégulière souvent fendillée, radialement fibrilleux, de couleur allant du blanc au jaune paille voire au brun vermillon. Ses lames sont libres et serrées, de couleur d'abord blanche puis devenant ocre, se tachant de rouge vermillon. Il n'a pas d'anneau. Son pied est cylindrique et strié, généralement profondément enterré, blanc, se tachant également de rouge vermillon."
   }
  },
- "photo": {
-  "file": "photos/inosperma-erubescens.webp",
-  "author": "Andreas Kunze",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Inosperma erubescens</b></i> (aussi décrit sous les noms d'<i><b>Inocybe patouillardii</b></i> et <i><b>d'Inocybe erubescens</b></i>), appelé <b>Inocybe de Patouillard</b> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> du genre <i><a title=\"Inocybe\" href=\"https://fr.wikipedia.org/wiki/Inocybe\">Inocybe</a></i> extrêmement toxique contenant de la <a title=\"Muscarine\" href=\"https://fr.wikipedia.org/wiki/Muscarine\">muscarine</a>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<p>Son chapeau, de 3 à 7 <abbr title=\"centimètre\">cm</abbr>, est conique et campanulé, mamelonné, à marge irrégulière souvent fendillée, radialement fibrilleux, de couleur allant du blanc au jaune paille voire au brun vermillon.  Ses lames sont libres et serrées, de couleur d'abord blanche puis devenant ocre, se tachant de rouge vermillon. Il n'a pas d'anneau. Son pied est cylindrique et strié, généralement profondément enterré, blanc, se tachant également de rouge vermillon. \n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q107805287",
@@ -84,12 +81,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Inosperma erubescens</b></i> (aussi décrit sous les noms d'<i><b>Inocybe patouillardii</b></i> et <i><b>d'Inocybe erubescens</b></i>), appelé <b>Inocybe de Patouillard</b> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> du genre <i><a title=\"Inocybe\" href=\"https://fr.wikipedia.org/wiki/Inocybe\">Inocybe</a></i> extrêmement toxique contenant de la <a title=\"Muscarine\" href=\"https://fr.wikipedia.org/wiki/Muscarine\">muscarine</a>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<p>Son chapeau, de 3 à 7 <abbr title=\"centimètre\">cm</abbr>, est conique et campanulé, mamelonné, à marge irrégulière souvent fendillée, radialement fibrilleux, de couleur allant du blanc au jaune paille voire au brun vermillon.  Ses lames sont libres et serrées, de couleur d'abord blanche puis devenant ocre, se tachant de rouge vermillon. Il n'a pas d'anneau. Son pied est cylindrique et strié, généralement profondément enterré, blanc, se tachant également de rouge vermillon. \n</p>"
-  }
  },
  "photos": [
   {
@@ -182,5 +173,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/inosperma-erubescens.webp",
+  "author": "Andreas Kunze",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

@@ -11,7 +11,7 @@ import toxicity
 import wikimedia
 from gallery import is_acceptable_photo
 from http_cache import FetchError
-from sync_catalogue import Candidate, add_synonyms, authorship, build_names
+from sync_catalogue import Candidate, add_synonyms, authorship, build_names, resolve_shared_names, _vernacular
 
 
 def statement(value, rank="normal", **details):
@@ -202,15 +202,80 @@ class SheetPartsTest(unittest.TestCase):
             {"language": "fr", "name": "Cèpe", "source": "Catalogue of Life"},
             {"language": "eng", "name": "Penny bun", "source": "Catalogue of Life"},
         ]
-        names, aliases = build_names(candidate, vernacular)
+        names, aliases, _ = build_names(candidate, vernacular, {"boletus edulis"})
         self.assertEqual(names, {"fr": "Cèpe de Bordeaux"})
         self.assertEqual(aliases, ["Cèpe du Périgord", "Cèpe"])
 
     def test_french_title_is_used_when_no_database_has_a_name(self):
         candidate = Candidate("Q3", {}, "Sparassis crispa", "Sparassis crépu", [])
-        names, aliases = build_names(candidate, [])
+        names, aliases, _ = build_names(candidate, [], {"sparassis crispa"})
         self.assertEqual(names, {"fr": "Sparassis crépu"})
         self.assertEqual(aliases, [])
+
+    def test_scientific_names_never_become_french_names(self):
+        candidate = Candidate("Q5", {}, "Lycoperdon pyriforme", "Lycoperdon pyriforme", [])
+        scientific = {"lycoperdon pyriforme", "apioperdon pyriforme (schaeff.) vizzini", "apioperdon pyriforme"}
+        names, _, candidates = build_names(
+            candidate,
+            [
+                {"language": "fr", "name": "Apioperdon pyriforme", "source": "TAXREF"},
+                {"language": "fr", "name": "Vesse de loup en poire", "source": "Catalogue of Life"},
+            ],
+            scientific,
+            genus="Apioperdon",
+        )
+        self.assertEqual(names, {"fr": "Vesse de loup en poire"})
+        self.assertEqual(candidates, ["Vesse de loup en poire"])
+        wikidata_label = Candidate("Q8", {}, "Lycoperdon pyriforme", "Lycoperdon pyriforme", [])
+        names, _, candidates = build_names(
+            wikidata_label, [], scientific, genus="Apioperdon",
+        )
+        self.assertEqual(names, {"fr": None})
+        self.assertEqual(candidates, [])
+        hapalopilus = Candidate("Q9", {}, "Hapalopilus nidulans", "Hapalopilus nidulans", [])
+        names, _, candidates = build_names(
+            hapalopilus,
+            [{"language": "fr", "name": "Polypore rutilant nimbe", "source": "TAXREF"}],
+            {"hapalopilus nidulans", "hapalopilus rutilans"},
+            genus="Hapalopilus",
+        )
+        self.assertEqual(names, {"fr": "Polypore rutilant nimbe"})
+
+    def test_infraspecific_titles_and_trailing_articles_are_cleaned(self):
+        candidate = Candidate("Q6", {}, "Boletus clavipes", "Boletus edulis var. clavipes", [])
+        names, _, candidates = build_names(candidate, [], {"boletus clavipes"})
+        self.assertEqual(names, {"fr": None})
+        self.assertEqual(candidates, [])
+        candidate = Candidate("Q7", {}, "Lactarius sanguifluus", "Lactaire sanguin", [])
+        names, _, candidates = build_names(
+            candidate, [{"language": "fr", "name": "Sanguin (Le)", "source": "TAXREF"}], {"lactarius sanguifluus"},
+        )
+        self.assertEqual(names, {"fr": "Sanguin"})
+        self.assertEqual(candidates, ["Sanguin", "Lactaire sanguin"])
+
+    def test_a_species_sharing_a_name_takes_an_unused_one(self):
+        def sheet(sid, name, candidates, aliases):
+            return {"id": sid, "scientificName": sid.title(), "name": {"fr": name},
+                    "aliases": list(aliases), "scientificName": sid.title()}
+        brumale = sheet("tuber-brumale", "Truffe", ["Truffe", "Rougeotte", "Truffe musquée"], ["Rougeotte", "Truffe musquée"])
+        mesentericum = sheet("tuber-mesentericum", "Truffe", ["Truffe", "Truffe de Lorraine"], ["Truffe de Lorraine"])
+        uncinatum = sheet("tuber-uncinatum", "Truffe", ["Truffe"], [])
+        resolve_shared_names(
+            [brumale, mesentericum, uncinatum],
+            {s["id"]: c for s, c in zip((brumale, mesentericum, uncinatum),
+                                        (["Truffe", "Rougeotte", "Truffe musquée"], ["Truffe", "Truffe de Lorraine"], ["Truffe"]))},
+        )
+        self.assertEqual(brumale["name"]["fr"], "Truffe musquée")
+        self.assertIn("Truffe", brumale["aliases"])
+        self.assertEqual(mesentericum["name"]["fr"], "Truffe de Lorraine")
+        self.assertEqual(uncinatum["name"]["fr"], "Truffe")
+
+    def test_vernacular_names_come_from_the_species_own_usage(self):
+        taxon = {"usageKey": 6016370, "taxonKey": 5954958}
+        fetcher = Mock()
+        with patch.object(sync_catalogue.gbif, "vernacular_names", return_value=[]) as vernacular_names:
+            self.assertEqual(_vernacular(fetcher, taxon), [])
+        vernacular_names.assert_called_once_with(fetcher, 6016370)
 
     def test_a_name_equal_to_the_scientific_name_is_not_a_common_name(self):
         candidate = Candidate("Q4", {}, "Agaricus urinascens", "Agaricus urinascens", [])
@@ -218,7 +283,7 @@ class SheetPartsTest(unittest.TestCase):
             {"language": "fra", "name": "Agaricus urinascens", "source": "TAXREF"},
             {"language": "eng", "name": "almost bluing king bolete", "source": "Catalogue of Life"},
         ]
-        names, aliases = build_names(candidate, vernacular)
+        names, aliases, _ = build_names(candidate, vernacular, {"agaricus urinascens"})
         self.assertEqual(names, {"fr": None})
         self.assertEqual(aliases, [])
 

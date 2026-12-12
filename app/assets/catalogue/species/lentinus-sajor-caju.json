@@ -105,14 +105,10 @@
    "intro": "Lentinus sajor-caju (jadis Pleurotus sajor-caju) est un champignon basidiomycète de la famille des Polyporaceae.\nC'est un champignon qui fait l'objet d'une culture sur des déchets végétaux, notamment en Asie."
   }
  },
- "photo": {
-  "file": "photos/lentinus-sajor-caju.webp",
-  "author": "Steve Fitzgerald",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-02.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Lentinus sajor-caju</b></i> (jadis <i>Pleurotus sajor-caju</i>) est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Polyporaceae\" href=\"https://fr.wikipedia.org/wiki/Polyporaceae\">Polyporaceae</a></i>.\n</p><p>C'est un champignon qui fait l'objet d'une <a title=\"Myciculture\" href=\"https://fr.wikipedia.org/wiki/Myciculture\">culture</a> sur des déchets végétaux, notamment en Asie.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1611629",
@@ -130,11 +126,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Lentinus sajor-caju</b></i> (jadis <i>Pleurotus sajor-caju</i>) est un <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignon</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Polyporaceae\" href=\"https://fr.wikipedia.org/wiki/Polyporaceae\">Polyporaceae</a></i>.\n</p><p>C'est un champignon qui fait l'objet d'une <a title=\"Myciculture\" href=\"https://fr.wikipedia.org/wiki/Myciculture\">culture</a> sur des déchets végétaux, notamment en Asie.\n</p>"
-  }
  },
  "photos": [
   {
@@ -209,5 +200,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/lentinus-sajor-caju.webp",
+  "author": "Steve Fitzgerald",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-02.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

@@ -50,14 +50,11 @@
    "intro": "Amanita ponderosa est une espèce de champignons de la famille des Amanitaceae, présente uniquement dans le sud-ouest de la Péninsule ibérique et dans certaines régions d'Italie et d'Afrique du Nord. Amanita ponderosa, dont le nom vulgaire en espagnol est gurumelo, est un champignon comestible très apprécié en Espagne."
   }
  },
- "photo": {
-  "file": "photos/amanita-ponderosa.webp",
-  "author": "Cardoazul",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Amanita_ponderosa1.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Amanita ponderosa</b></i> est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> de la famille des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i>, présente uniquement dans le sud-ouest de la <a title=\"Péninsule ibérique\" href=\"https://fr.wikipedia.org/wiki/P%C3%A9ninsule_ib%C3%A9rique\">Péninsule ibérique</a> et dans certaines régions d'<a title=\"Italie\" href=\"https://fr.wikipedia.org/wiki/Italie\">Italie</a> et d'<a title=\"Afrique du Nord\" href=\"https://fr.wikipedia.org/wiki/Afrique_du_Nord\">Afrique du Nord</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_note-1\">[1]</a></sup>. <i>Amanita ponderosa</i>, dont le <a title=\"Nom vulgaire\" href=\"https://fr.wikipedia.org/wiki/Nom_vulgaire\">nom vulgaire</a> en <a title=\"Espagnol\" href=\"https://fr.wikipedia.org/wiki/Espagnol\">espagnol</a> est <i>gurumelo</i>, est un <a title=\"Champignon comestible\" href=\"https://fr.wikipedia.org/wiki/Champignon_comestible\">champignon comestible</a> très apprécié en <a title=\"Espagne\" href=\"https://fr.wikipedia.org/wiki/Espagne\">Espagne</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_note-abc-2\">[2]</a></sup>.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_ref-1\">↑</a> Daza, A. et al., 2007, <a href=\"http://www.inia.es/gcontrec/pub/089-094-(1276)-Distribucio_1175075753453.pdf\">Distribución espacial de la fructificación del hongo ECM comestible Amanita ponderosa Malençon &amp; R. Heim durante seis años consecutivos en un encinar adehesado de la Sierra de Aracena (Huelva)</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_ref-abc_2-0\">↑</a> <a href=\"http://www.abc.es/viajar/gastronomia/abci-diez-mejores-setas-otono-espana-201511130305_noticia.html\">Las diez mejores setas del otoño en España</a>, <i>ABC</i>\n</li>\n</ol></div>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q8197035",
@@ -75,12 +72,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Amanita ponderosa</b></i> est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> de la famille des <i><a title=\"Amanitaceae\" href=\"https://fr.wikipedia.org/wiki/Amanitaceae\">Amanitaceae</a></i>, présente uniquement dans le sud-ouest de la <a title=\"Péninsule ibérique\" href=\"https://fr.wikipedia.org/wiki/P%C3%A9ninsule_ib%C3%A9rique\">Péninsule ibérique</a> et dans certaines régions d'<a title=\"Italie\" href=\"https://fr.wikipedia.org/wiki/Italie\">Italie</a> et d'<a title=\"Afrique du Nord\" href=\"https://fr.wikipedia.org/wiki/Afrique_du_Nord\">Afrique du Nord</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_note-1\">[1]</a></sup>. <i>Amanita ponderosa</i>, dont le <a title=\"Nom vulgaire\" href=\"https://fr.wikipedia.org/wiki/Nom_vulgaire\">nom vulgaire</a> en <a title=\"Espagnol\" href=\"https://fr.wikipedia.org/wiki/Espagnol\">espagnol</a> est <i>gurumelo</i>, est un <a title=\"Champignon comestible\" href=\"https://fr.wikipedia.org/wiki/Champignon_comestible\">champignon comestible</a> très apprécié en <a title=\"Espagne\" href=\"https://fr.wikipedia.org/wiki/Espagne\">Espagne</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_note-abc-2\">[2]</a></sup>.\n</p>",
-   "references": "<h2>Références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_ref-1\">↑</a> Daza, A. et al., 2007, <a href=\"http://www.inia.es/gcontrec/pub/089-094-(1276)-Distribucio_1175075753453.pdf\">Distribución espacial de la fructificación del hongo ECM comestible Amanita ponderosa Malençon &amp; R. Heim durante seis años consecutivos en un encinar adehesado de la Sierra de Aracena (Huelva)</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=211418193#cite_ref-abc_2-0\">↑</a> <a href=\"http://www.abc.es/viajar/gastronomia/abci-diez-mejores-setas-otono-espana-201511130305_noticia.html\">Las diez mejores setas del otoño en España</a>, <i>ABC</i>\n</li>\n</ol></div>\n</div>"
-  }
  },
  "photos": [
   {
@@ -173,5 +164,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/amanita-ponderosa.webp",
+  "author": "Cardoazul",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Amanita_ponderosa1.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

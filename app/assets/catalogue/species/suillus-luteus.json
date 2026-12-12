@@ -1,0 +1,224 @@
+{
+ "id": "suillus-luteus",
+ "scientificName": "Suillus luteus",
+ "scientificNameAuthorship": "(L.) Roussel",
+ "family": "Suillaceae",
+ "name": {
+  "fr": "Nonnette voilée"
+ },
+ "aliases": [
+  "Nonette voilée",
+  "Cèpe jaune",
+  "Bolet jaune",
+  "Boletopsis lutea (L.) Henn.",
+  "Boletus annularius Bull., 1791",
+  "Boletus luteus Fr.",
+  "Boletus luteus Grev.",
+  "Boletus luteus L.",
+  "Boletus luteus f. volvacea Buchs & Ulbr.",
+  "Boletus luteus var. sericeus Fr.",
+  "Boletus luteus var. subconicus Velen.",
+  "Boletus luteus var. virgatus Fr.",
+  "Boletus volvatus Batsch",
+  "Cricunopus luteus (L.) P.Karst.",
+  "Ixocomus luteus (L.) Quél.",
+  "SH1555244.08FU",
+  "SH3723588.08FU",
+  "Solenia lutea (L.) Kuntze",
+  "Suillus annulatus Poiret",
+  "Suillus luteus (L.) Gray",
+  "Suillus luteus f. albus Wasser & Soldatova",
+  "Suillus luteus f. decolorans Estadès & Lannoy",
+  "Suillus luteus f. ochraceobrunneolus Estadès & Lannoy",
+  "Suillus luteus var. albus Wasser & Soldatova",
+  "Viscipellis lutea (L.) Quél."
+ ],
+ "edibility": {
+  "value": "unknown",
+  "conflict": false,
+  "flags": [],
+  "votes": [
+   {
+    "source": "wikidata:P789",
+    "value": "edible",
+    "references": [
+     "6df0affed3afdfa74fccdc4ed62344f6b455d8fa",
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q816730$DD75784B-B7D6-475B-AC92-8748DE4012C3",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q816730$D557F77A-E7FD-4EBE-BB7F-B404E2DD08C6",
+    "rank": "normal"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   8,
+   9,
+   10,
+   11
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 27348,
+   "byMonth": [
+    61,
+    7,
+    5,
+    106,
+    97,
+    208,
+    738,
+    4786,
+    10671,
+    8339,
+    2157,
+    173
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Suillus luteus, le Bolet jaune, appelé aussi Nonnette voilée, Bolet beurré ou encore Bolet baveux, autrefois Boletus luteus, est une espèce de champignon (Fungi) basidiomycète du genre Suillus. Il est caractérisé par son pied orné d'un anneau et son habitat exclusivement sous pins.",
+   "description": "Les bolets sont des champignons dont l’hyménophore, constitué de tubes et terminés par des pores, se sépare facilement de la chair du chapeau. Ce chapeau d'abord rond, recouvert d'une cuticule, devient convexe à mesure qu’il vieillit. Ils ont un pied (stipe) central assez épais et une chair compacte. Les caractéristiques morphologiques de S. luteus sont les suivantes :\nSon chapeau mesure 4 à 15 cm, il est fortement visqueux puis fibrilleux en séchant, de couleur brun marron, brun chocolat à brun-rouge. La cuticule est séparable jusqu'à mi-rayon. La marge est débordante.\nL'hyménophore présente des tubes jaune clair puis jaune verdâtre à la fin, longs de 8 à 12 mm. Les pores sont fins, jaune.\nSon stipe mesure 4 à 12 cm x 1 à 3 cm, de couleur blanc puis jaune citron et enfin jaunâtre, orné d'un anneau ample et membraneux, blanc dessus et parfois brun violacé dessous ; au-dessus de l'anneau, le pied est couvert de granulations roussâtres.\nLa chair est épaisse, molle, crème à jaunâtre. Sa saveur est douce, mais un peu acidulée. Son odeur est faible, agréable, un peu fruitée.\n• Gris foncé au KOH sur le chapeau.\n• Rosâtre puis bleu-gris au KOH sur la chair.\n• Olive grisâtre au FeSO4 sur le chapeau.\n• Bleu grisâtre à olive au FeSO4 sur la chair.\nSes spores sont elliptiques, fusiformes, lisses, guttulées, jaune pâle, mesurant 7 à 9,5 µm x 2,7 à 3,5 µm. Ses basides sont cylindriques clavées, tétrasporiques, non bouclées. Ses cheilocystides sont cylindriques clavées, mesurant 37 à 52 µm x 5 à 7,5 µm. Sa cuticule est constituée d'hyphes parallèles couchées pigmentées de brun, de 2 à 5 µm de large enrobées dans une masse gélatineuse.",
+   "habitat": "Il s'agit un champignon ectomycorhizien, poussant uniquement sous les pin. C'est une espèce plutôt tardive, qui vient d'août à décembre sous les pinèdes en plaine et en montagne. Il est assez commun et apprécie les sols sableux et calcaires.\nCe taxon se rencontre dans les pays suivants : Allemagne, Andorre, Autriche, Belgique, Bulgarie, Chine, Corée du Nord, Corée du Sud, Danemark, Espagne, Estonie, Finlande, France, Irlande, Islande, Italie, Japon, Lituanie, Luxembourg, Norvège, Pays-Bas, Pologne, Portugal, Royaume-Uni, Russie, Taïwan, Serbie, Slovaquie, Slovénie, Suisse, Suède, Tchéquie, Ukraine, Île de Man, Îles Féroé.",
+   "edibility": "Cette espèce est réputée pour être la plus intéressante gustativement du genre Suillus. Le Bolet jaune est plus ou moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la cuticule et de consommer une quantité modeste la première fois pour évaluer sa propre tolérance aux effets laxatifs .\nSa consistance fait qu'il est souvent utilisé pour la fabrication de potages et crèmes de champignons. Cette espèce est aussi souvent utilisée dans le commerce dans les conserves de champignons ou les mélanges congelés. Elle peut cependant provoquer des allergies.\nLe Bolet jaune a une forte capacité de concentration du césium 137.",
+   "lookalikes": "Très reconnaissable à son chapeau chocolat et à son ample anneau blanc, il ne peut guère se confondre, sans grand danger, qu'avec d'autres membres du genre Suillus (dont il est l'espèce type) :\n• Le Bolet granulé (Suillus granulatus), qui n'a pas d'anneau. Comestible réputé jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.\n• Le Bolet élégant (Suillus grevillei) au chapeau jaune orangé et venant sous mélèzes. Comestible jeune, bien cuit."
+  }
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Bolet jaune, Nonnette voilée</p>\n\n\n<p><i><b>Suillus luteus</b></i>, le <b>Bolet jaune</b>, appelé aussi <b>Nonnette voilée</b>, Bolet beurré ou encore Bolet baveux, autrefois <i>Boletus luteus</i>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de champignon (<i><a title=\"Fungi\" href=\"https://fr.wikipedia.org/wiki/Fungi\">Fungi</a></i>) <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycète</a> du genre <i><a title=\"Suillus\" href=\"https://fr.wikipedia.org/wiki/Suillus\">Suillus</a>.</i> Il est caractérisé par son <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">pied</a> orné d'un <a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a> et son habitat exclusivement sous <a title=\"Pin (plante)\" href=\"https://fr.wikipedia.org/wiki/Pin_(plante)\">pins</a>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<p>Les <a title=\"Bolet\" href=\"https://fr.wikipedia.org/wiki/Bolet\">bolets</a> sont des <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> dont l’<a title=\"Hyménophore\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nophore\">hyménophore</a>, constitué de <a title=\"Tube (champignon)\" href=\"https://fr.wikipedia.org/wiki/Tube_(champignon)\">tubes</a> et terminés par des <a title=\"Pore (biologie)\" href=\"https://fr.wikipedia.org/wiki/Pore_(biologie)\">pores</a>, se sépare facilement de la <a title=\"Chair\" href=\"https://fr.wikipedia.org/wiki/Chair\">chair</a> du <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a>. Ce chapeau d'abord rond, recouvert d'une <a title=\"Cuticule\" href=\"https://fr.wikipedia.org/wiki/Cuticule\">cuticule</a>, devient convexe à mesure qu’il vieillit. Ils ont un <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">pied</a> (<a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">stipe</a>) central assez épais et une chair compacte. Les caractéristiques morphologiques de <i>S. luteus</i> sont les suivantes :\n</p><p>Son <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> mesure 4 à 15 cm, il est fortement visqueux puis fibrilleux en séchant, de couleur brun marron, brun chocolat à brun-rouge<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:0-5\">[5]</a></sup>. La <a title=\"Cuticule\" href=\"https://fr.wikipedia.org/wiki/Cuticule\">cuticule</a> est séparable jusqu'à mi-rayon. La marge est débordante<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:1-6\">[6]</a></sup>.\n</p><p>L'<a title=\"Hyménophore\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nophore\">hyménophore</a> présente des <a title=\"Tube (champignon)\" href=\"https://fr.wikipedia.org/wiki/Tube_(champignon)\">tubes</a> jaune clair puis jaune verdâtre à la fin<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:0-5\">[5]</a></sup>, longs de 8 à 12 mm<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:1-6\">[6]</a></sup>. Les <a title=\"Pore (biologie)\" href=\"https://fr.wikipedia.org/wiki/Pore_(biologie)\">pores</a> sont fins, jaune<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:0-5\">[5]</a></sup>.\n</p><p>Son <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">stipe</a> mesure 4 à 12 cm x 1 à 3 cm, de couleur blanc puis jaune citron et enfin jaunâtre, orné d'un <a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a> ample et membraneux, blanc dessus et parfois brun violacé dessous ; au-dessus de l'anneau, le pied est couvert de granulations roussâtres<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:0-5\">[5]</a></sup>.\n</p><p>\nLa <a title=\"Chair\" href=\"https://fr.wikipedia.org/wiki/Chair\">chair</a> est épaisse, molle, crème à jaunâtre. Sa saveur est douce, mais un peu acidulée. Son odeur est faible, agréable, un peu fruitée<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:0-5\">[5]</a></sup>.</p><ul>\n\t<li>Principaux caractères distinctifs</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Jeune, l'anneau encore attaché cache les pores.</div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Le <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">pied</a> est orné d'un anneau, il est également granulé au-dessus de cet anneau.</div>\n\t\t</li>\n\t\t<li>\n\t\t\t\n\t\t\t<div>Évolution de la croissance de <i>S. luteus</i>. Chapeau brun chocolat plus au moins visqueux et pores jaunes. L'anneau commence attaché aux bords du chapeau pour se déployer ensuite. La chair est blanchâtre, ne change pas de couleur.</div>\n\t\t</li>\n</ul>\n\n<h3>Réactions chimiques</h3>\n<div>\n<ul><li>Gris foncé au <a title=\"KOH\" href=\"https://fr.wikipedia.org/wiki/KOH\">KOH</a> sur le chapeau.</li>\n<li>Rosâtre puis bleu-gris au KOH sur la chair.</li>\n<li>Olive grisâtre au <a title=\"FeSO4\" href=\"https://fr.wikipedia.org/wiki/FeSO4\">FeSO4</a> sur le chapeau.</li>\n<li>Bleu grisâtre à olive au FeSO4 sur la chair<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-7\">[7]</a></sup>.</li></ul>\n</div>\n<h3>Caractéristiques microscopiques</h3>\n<p>Ses <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">spores</a> sont elliptiques, fusiformes, lisses, guttulées, jaune pâle, mesurant 7 à 9,5 µm x 2,7 à 3,5 µm. Ses <a title=\"Baside\" href=\"https://fr.wikipedia.org/wiki/Baside\">basides</a> sont cylindriques clavées, tétrasporiques, non bouclées. Ses <a title=\"Cheilocystide\" href=\"https://fr.wikipedia.org/wiki/Cheilocystide\">cheilocystides</a> sont cylindriques clavées, mesurant 37 à 52 µm x 5 à 7,5 µm. Sa cuticule est constituée d'<a title=\"Hyphe\" href=\"https://fr.wikipedia.org/wiki/Hyphe\">hyphes</a> parallèles couchées pigmentées de brun, de 2 à 5 µm de large enrobées dans une masse gélatineuse<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:1-6\">[6]</a></sup>.\n</p>",
+   "habitat": "<h2>Habitat et distribution</h2>\n<figure><figcaption><i>S. luteus</i> poussant en troupe sous un <a title=\"Pin (plante)\" href=\"https://fr.wikipedia.org/wiki/Pin_(plante)\">Pin</a>.</figcaption></figure>\n<p>Il s'agit un champignon <a title=\"Ectomycorhize\" href=\"https://fr.wikipedia.org/wiki/Ectomycorhize\">ectomycorhizien</a>, poussant uniquement sous les <a title=\"Pin (plante)\" href=\"https://fr.wikipedia.org/wiki/Pin_(plante)\">pin</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-:0-5\">[5]</a></sup>. C'est une espèce plutôt tardive, qui vient d'août à décembre sous les <a title=\"Conifère\" href=\"https://fr.wikipedia.org/wiki/Conif%C3%A8re\">pinèdes</a> en plaine et en montagne. Il est assez commun et apprécie les sols sableux et calcaires<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-Vigot-9\">[9]</a></sup>.\n</p><p>Ce taxon se rencontre dans les pays suivants<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-UICN25_mars_2024-10\">[10]</a></sup> : <a title=\"Allemagne\" href=\"https://fr.wikipedia.org/wiki/Allemagne\">Allemagne</a>, <a title=\"Andorre\" href=\"https://fr.wikipedia.org/wiki/Andorre\">Andorre</a>, <a title=\"Autriche\" href=\"https://fr.wikipedia.org/wiki/Autriche\">Autriche</a>, <a title=\"Belgique\" href=\"https://fr.wikipedia.org/wiki/Belgique\">Belgique</a>, <a title=\"Bulgarie\" href=\"https://fr.wikipedia.org/wiki/Bulgarie\">Bulgarie</a>, <a title=\"Chine\" href=\"https://fr.wikipedia.org/wiki/Chine\">Chine</a>, <a title=\"Corée du Nord\" href=\"https://fr.wikipedia.org/wiki/Cor%C3%A9e_du_Nord\">Corée du Nord</a>, <a title=\"Corée du Sud\" href=\"https://fr.wikipedia.org/wiki/Cor%C3%A9e_du_Sud\">Corée du Sud</a>, <a title=\"Danemark\" href=\"https://fr.wikipedia.org/wiki/Danemark\">Danemark</a>, <a title=\"Espagne\" href=\"https://fr.wikipedia.org/wiki/Espagne\">Espagne</a>, <a title=\"Estonie\" href=\"https://fr.wikipedia.org/wiki/Estonie\">Estonie</a>, <a title=\"Finlande\" href=\"https://fr.wikipedia.org/wiki/Finlande\">Finlande</a>, <a title=\"France\" href=\"https://fr.wikipedia.org/wiki/France\">France</a>, <a title=\"Irlande (pays)\" href=\"https://fr.wikipedia.org/wiki/Irlande_(pays)\">Irlande</a>, <a title=\"Islande\" href=\"https://fr.wikipedia.org/wiki/Islande\">Islande</a>, <a title=\"Italie\" href=\"https://fr.wikipedia.org/wiki/Italie\">Italie</a>, <a title=\"Japon\" href=\"https://fr.wikipedia.org/wiki/Japon\">Japon</a>, <a title=\"Lituanie\" href=\"https://fr.wikipedia.org/wiki/Lituanie\">Lituanie</a>, <a title=\"Luxembourg\" href=\"https://fr.wikipedia.org/wiki/Luxembourg\">Luxembourg</a>, <a title=\"Norvège\" href=\"https://fr.wikipedia.org/wiki/Norv%C3%A8ge\">Norvège</a>, <a title=\"Pays-Bas\" href=\"https://fr.wikipedia.org/wiki/Pays-Bas\">Pays-Bas</a>, <a title=\"Pologne\" href=\"https://fr.wikipedia.org/wiki/Pologne\">Pologne</a>, <a title=\"Portugal\" href=\"https://fr.wikipedia.org/wiki/Portugal\">Portugal</a>, <a title=\"Royaume-Uni\" href=\"https://fr.wikipedia.org/wiki/Royaume-Uni\">Royaume-Uni</a>, <a title=\"Russie\" href=\"https://fr.wikipedia.org/wiki/Russie\">Russie</a>, <a title=\"République de Chine (Taïwan)\" href=\"https://fr.wikipedia.org/wiki/R%C3%A9publique_de_Chine_(Ta%C3%AFwan)\">Taïwan</a>, <a title=\"Serbie\" href=\"https://fr.wikipedia.org/wiki/Serbie\">Serbie</a>, <a title=\"Slovaquie\" href=\"https://fr.wikipedia.org/wiki/Slovaquie\">Slovaquie</a>, <a title=\"Slovénie\" href=\"https://fr.wikipedia.org/wiki/Slov%C3%A9nie\">Slovénie</a>, <a title=\"Suisse\" href=\"https://fr.wikipedia.org/wiki/Suisse\">Suisse</a>, <a title=\"Suède\" href=\"https://fr.wikipedia.org/wiki/Su%C3%A8de\">Suède</a>, <a title=\"Tchéquie\" href=\"https://fr.wikipedia.org/wiki/Tch%C3%A9quie\">Tchéquie</a>, <a title=\"Ukraine\" href=\"https://fr.wikipedia.org/wiki/Ukraine\">Ukraine</a>, <a title=\"Île de Man\" href=\"https://fr.wikipedia.org/wiki/%C3%8Ele_de_Man\">Île de Man</a>, <a title=\"Îles Féroé\" href=\"https://fr.wikipedia.org/wiki/%C3%8Eles_F%C3%A9ro%C3%A9\">Îles Féroé</a>.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<figure><figcaption>Illustration de <i>S. luteus</i> par <a title=\"Albin Schmalfuß. (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Albin_Schmalfu%C3%9F.&amp;action=edit&amp;redlink=1\">Albin Schmalfuß.</a></figcaption></figure>\n<p>Cette espèce est réputée pour être la plus intéressante gustativement du genre <i><a title=\"Suillus\" href=\"https://fr.wikipedia.org/wiki/Suillus\">Suillus</a></i>. Le Bolet jaune est plus ou moins laxatif selon la tolérance individuelle, la quantité consommée et le degré de maturité des spécimens consommés. Pour cela il est préconisé de ne cueillir que des jeunes spécimens, de retirer le pied fibreux, de peler la <a title=\"Cuticule\" href=\"https://fr.wikipedia.org/wiki/Cuticule\">cuticule</a> et de consommer une quantité modeste la première fois pour évaluer sa propre tolérance aux effets laxatifs <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-11\">[11]</a></sup>.\n</p><p>Sa consistance fait qu'il est souvent utilisé pour la fabrication de potages et crèmes de champignons. Cette espèce est aussi souvent utilisée dans le commerce dans les conserves de champignons ou les mélanges congelés. Elle peut cependant provoquer des allergies<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-Vigot-9\">[9]</a></sup>.\n</p><p>Le Bolet jaune a une forte capacité de concentration du <a title=\"Césium 137\" href=\"https://fr.wikipedia.org/wiki/C%C3%A9sium_137\">césium 137</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_note-12\">[12]</a></sup>.\n</p>",
+   "lookalikes": "<h2>Confusions possibles</h2>\n<p>Très reconnaissable à son chapeau chocolat et à son ample anneau blanc, il ne peut guère se confondre, sans grand danger, qu'avec d'autres membres du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Suillus\" href=\"https://fr.wikipedia.org/wiki/Suillus\">Suillus</a></i> (dont il est l'espèce type) :\n</p>\n<ul><li> Le <a title=\"Suillus granulatus\" href=\"https://fr.wikipedia.org/wiki/Suillus_granulatus\">Bolet granulé</a> (<i><a title=\"Suillus granulatus\" href=\"https://fr.wikipedia.org/wiki/Suillus_granulatus\">Suillus granulatus</a></i>), qui n'a pas d'anneau. Comestible réputé jeune, bien cuit, en quantité limitée, après évaluation de sa tolérance aux effets laxatifs.</li>\n<li> Le <a title=\"Bolet élégant\" href=\"https://fr.wikipedia.org/wiki/Bolet_%C3%A9l%C3%A9gant\">Bolet élégant</a> (<i><a title=\"Suillus grevillei\" href=\"https://fr.wikipedia.org/wiki/Suillus_grevillei\">Suillus grevillei</a></i>) au chapeau jaune orangé et venant sous <a title=\"Mélèze\" href=\"https://fr.wikipedia.org/wiki/M%C3%A9l%C3%A8ze\">mélèzes</a>. Comestible jeune, bien cuit.</li></ul>",
+   "references": "<h3>Bibliographie</h3>\n<ul><li><a title=\"Guillaume Eyssartier\" href=\"https://fr.wikipedia.org/wiki/Guillaume_Eyssartier\">Guillaume Eyssartier</a> &amp; <a title=\"Pierre Roux (mycologue) (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Pierre_Roux_(mycologue)&amp;action=edit&amp;redlink=1\">Pierre Roux</a> <i>: Guide des champignons – France et Europe – <abbr title=\"Quatrième\">4<sup>e</sup></abbr> édition</i>, Belin, 2017.</li>\n<li><a title=\"Régis Courtecuisse\" href=\"https://fr.wikipedia.org/wiki/R%C3%A9gis_Courtecuisse\">Régis Courtecuisse</a> &amp; <a title=\"Bernard Duhem (mycologue) (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Bernard_Duhem_(mycologue)&amp;action=edit&amp;redlink=1\">Bernard Duhem</a> : <i>Champignons de France et d'Europe</i>, Delachaux, 2013.</li>\n<li><a title=\"Thomas Læssøe (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Thomas_L%C3%A6ss%C3%B8e&amp;action=edit&amp;redlink=1\">Thomas Læssøe</a> &amp; <a title=\"Jens H. Petersen (Mycologue) (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Jens_H._Petersen_(Mycologue)&amp;action=edit&amp;redlink=1\">Jens H. Petersen</a> : <i>Les champignons d’Europe tempérée</i>, volume 1 et 2, Biotope, 2020.</li>\n<li><a title=\"Jean-Claude Gerber (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Jean-Claude_Gerber&amp;action=edit&amp;redlink=1\">Jean-Claude Gerber</a> &amp; <a title=\"Nicolas Schwab (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Nicolas_Schwab&amp;action=edit&amp;redlink=1\">Nicolas Schwab</a> : <i>Champignons, guide de terrain : <abbr title=\"Deuxième\">2<sup>e</sup></abbr> édition revue et augmentée</i>, Rossolis, 2023.</li></ul>\n<h2>Notes et références</h2>\n<p>Notamment : <i>Champignons du Nord et du Midi</i>, <a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, tome II/XI, Hachette 1973,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-5721-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-5721-1\">84-399-5721-1</a>)</small>\n</p>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-MycoBank25_mars_2024_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-MycoBank25_mars_2024_1-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-MycoBank25_mars_2024_1-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>25 mars 2024</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-2\">↑</a> HFA Roussel, <cite>Flore du Calvados et terrains adjacents, composée suivant la méthode de Jussieu (in French). Caen, France: L.-J. Poisson. p. 34.</cite>, <time>1796</time>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-INPN25_mars_2024_3-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#INPN\">MNHN &amp; OFB [Ed]. 2003-présent. <i>Inventaire national du patrimoine naturel</i> (INPN), Site web : https://inpn.mnhn.fr, consulté le <time>25 mars 2024</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-OEPP25_mars_2024_4-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>25 mars 2024</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:0_5-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:0_5-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:0_5-2\">c</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:0_5-3\">d</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:0_5-4\">e</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:0_5-5\">f</a></sup> <cite>Guillaume Eyssartier &amp; Pierre Roux : Guide des champignons – France et Europe – <abbr title=\"Quatrième\">4<sup>e</sup></abbr> édition, Belin, 2017.</cite>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:1_6-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:1_6-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:1_6-2\">c</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-:1_6-3\">d</a></sup> « <a href=\"https://www.mycodb.fr/fiche.php?genre=Suillus&amp;espece=luteus\"><cite style=\"font-style:normal\">MycoDB : Fiche de Suillus luteus</cite></a> », sur <i>www.mycodb.fr</i> <small>(consulté le <time>25 mars 2024</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-7\">↑</a> « <a href=\"https://www.mycoquebec.org/\"><cite style=\"font-style:normal\">Les champignons du Québec</cite></a> », sur <i>www.mycoquebec.org</i> <small>(consulté le <time>25 mars 2024</time>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-8\">↑</a> « <cite style=\"font-style:normal\">Quelques champignons rares ou intéressants, récoltés dans le sud-est de la France en 2008, 2009 et 2010 (3e partie *)</cite> », <i>Bulletin mycologique et botanique DAUPHINÉ-SAVOIE</i>, <abbr title=\"numéro\">n<sup>o</sup></abbr> 219,‎ <time>2015</time> <small>(<a href=\"https://fmbds.org/wp-content/uploads/2025/12/Bull219.pdf\">lire en ligne</a>)</small>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-Vigot_9-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-Vigot_9-1\">b</a></sup> Dr Ewald Gerhardt, <i>Guide Vigot des champignons</i>, 1999, <abbr title=\"page\">p.</abbr> 490  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2 7114 1413 2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2_7114_1413_2\">2 7114 1413 2</a>)</small>.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-UICN25_mars_2024_10-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#UICN\"><i>UICN</i>, consulté le <time>25 mars 2024</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-11\">↑</a> italien, « <a href=\"https://www.regione.piemonte.it/web/sites/default/files/media/documenti/2021-09/guida_commestibilita_funghi_isbn_979-12-200-9297-5.pdf\"><cite style=\"font-style:normal\">GUIDA RAGIONATA ALLA COMMESTIBILITÀ DEI FUNGHI</cite></a> »\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240681404#cite_ref-12\">↑</a> <a title=\"Commission de recherche et d&#x27;information indépendantes sur la radioactivité\" href=\"https://fr.wikipedia.org/wiki/Commission_de_recherche_et_d%27information_ind%C3%A9pendantes_sur_la_radioactivit%C3%A9\">CRIIRAD</a>, « <a href=\"http://www.criirad.org/tchernobyl/fiche-champignons.pdf\"><cite style=\"font-style:normal\">Radioactivité, contamination des champignons</cite></a> », sur <i>www.criirad.org</i>, <time>novembre 1997</time>\n</li>\n</ol></div>\n</div>"
+  }
+ },
+ "taxon": {
+  "wikidataId": "Q816730",
+  "gbifTaxonKey": 7777157,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Suillus luteus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=240681404"
+  }
+ },
+ "quality": {
+  "warnings": []
+ },
+ "photos": [
+  {
+   "file": "photos/suillus-luteus.webp",
+   "author": "Wilhelm Zimmerling PAR",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstra%C3%9Fe_bei_Hausnr._1,_Butterpilz_am_Parkplatzrand,_Entwicklungsreihe,_Herbst,_02.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-3568124.webp",
+   "author": "23vladimir",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Moxovik2.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-3568134.webp",
+   "author": "23vladimir",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Moxovik1.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-3613299.webp",
+   "author": "23vladimir",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Maslenok.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-5589775.webp",
+   "author": "Tony Wills",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Sticky_bun_mushroom_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-9367721.webp",
+   "author": "Aubrey Dale",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slippery_Jack,_Dundrum_-_geograph.org.uk_-_246566.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-10300243.webp",
+   "author": "Pit1233",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Puszcza_Bydgoska_ma%C5%9Blak.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-13078626.webp",
+   "author": "David Baird",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slippery_Jack_-_geograph.org.uk_-_542518.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-13122661.webp",
+   "author": "Anne Burgess",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slippery_Jack_(Sullius_luteus)_%5E_-_geograph.org.uk_-_581872.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-luteus-15948915.webp",
+   "author": "Jason Hollinger",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Slippery_Jack.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ],
+ "photo": {
+  "file": "photos/suillus-luteus.webp",
+  "author": "Wilhelm Zimmerling PAR",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ruhland,_Grenzstra%C3%9Fe_bei_Hausnr._1,_Butterpilz_am_Parkplatzrand,_Entwicklungsreihe,_Herbst,_02.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
+}

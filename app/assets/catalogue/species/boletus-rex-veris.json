@@ -53,14 +53,14 @@
    "edibility": "Boletus rex-veris est comestible et délicieux. Il a une valeur commerciale dans les zones où il est prolifique. Boletus rex-veris est comestible et peut être conservé et cuit."
   }
  },
- "photo": {
-  "file": "photos/boletus-rex-veris.webp",
-  "author": "Ron Pastorino",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_rex-veris_42967.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus rex-veris</b></i>, de son <a title=\"Nom vernaculaire\" href=\"https://fr.wikipedia.org/wiki/Nom_vernaculaire\">nom vernaculaire</a> le <b>Cèpe Roi du printemps</b><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_note-2\">[2]</a></sup>, est un champignon basidiomycète du genre <a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a> de l'Ouest de l'Amérique du Nord de la Californie à l'Oregon. Boletus rex-veris est comestible et peut être conservé et cuit. Ses différences avec <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> sont caractérisées par un pied très clair et une cuticule rose.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a>, comme avec d'autres bolets, la taille du sporophore est variable. \n</p><p><a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">Cuticule</a>: Il a une cuticule rose à brune. \n</p><p><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a>: Le stipe est souvent large et enflé, et sa couleur générale peut avoir une teinte rouge-orange.\n</p>",
+   "habitat": "<h2>Distribution et habitat</h2>\n<p><i>Boletus rex-veris</i> se trouve sous les pins (<i><a title=\"Pinus ponderosa\" href=\"https://fr.wikipedia.org/wiki/Pinus_ponderosa\">Pinus ponderosa</a></i>, <i><a title=\"Pinus contorta\" href=\"https://fr.wikipedia.org/wiki/Pinus_contorta\">Pinus contorta</a> subsp. murrayana</i>) et sapins (<i><a title=\"Abies concolor\" href=\"https://fr.wikipedia.org/wiki/Abies_concolor\">Abies concolor</a></i> et <i>Abies sp.</i>) à des altitudes de 900 à 2 000 m.\n</p><p>Il est souvent enfoui sous les aiguilles de Mai à Juin, en <a title=\"Californie\" href=\"https://fr.wikipedia.org/wiki/Californie\">Californie</a>. \n</p><p>Dans l'<a title=\"Oregon\" href=\"https://fr.wikipedia.org/wiki/Oregon\">Oregon</a>, il se développe à faible altitude, et sa répartition se poursuit dans l'état de Washington, dans l'<a title=\"Idaho\" href=\"https://fr.wikipedia.org/wiki/Idaho\">Idaho</a> et la <a title=\"Colombie-Britannique\" href=\"https://fr.wikipedia.org/wiki/Colombie-Britannique\">Colombie-Britannique</a>.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Boletus rex-veris est comestible et délicieux. Il a une valeur commerciale dans les zones où il est prolifique. Boletus rex-veris est comestible et peut être conservé et cuit.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-1\">↑</a> Arora, D.. California Porcini: Three New Taxa, Observations on Their Harvest, and the Tragedy of No Commons. Economic Botany 62(3): 356-375, 2008\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-2\">↑</a> USA: Spring king bolete.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-3\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-4\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> BTM Dentinger <i><abbr title=\"et alii (et d’autres)\">et al.</abbr></i>, « <cite style=\"font-style:normal\" lang=\"en\">Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</cite> », <i><span lang=\"en\">Molecular Phylogenetics and Evolution</span></i>, <abbr title=\"volume\">vol.</abbr> 57, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>2010</time>, <abbr title=\"pages\">p.</abbr> 1276–1292 <small>(<a href=\"http://www.sciencedirect.com/science/article/pii/S1055790310004100\">lire en ligne</a>)</small>\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909370",
@@ -76,15 +76,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus rex-veris</b></i>, de son <a title=\"Nom vernaculaire\" href=\"https://fr.wikipedia.org/wiki/Nom_vernaculaire\">nom vernaculaire</a> le <b>Cèpe Roi du printemps</b><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_note-2\">[2]</a></sup>, est un champignon basidiomycète du genre <a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a> de l'Ouest de l'Amérique du Nord de la Californie à l'Oregon. Boletus rex-veris est comestible et peut être conservé et cuit. Ses différences avec <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> sont caractérisées par un pied très clair et une cuticule rose.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a>, comme avec d'autres bolets, la taille du sporophore est variable. \n</p><p><a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">Cuticule</a>: Il a une cuticule rose à brune. \n</p><p><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a>: Le stipe est souvent large et enflé, et sa couleur générale peut avoir une teinte rouge-orange.\n</p>",
-   "habitat": "<h2>Distribution et habitat</h2>\n<p><i>Boletus rex-veris</i> se trouve sous les pins (<i><a title=\"Pinus ponderosa\" href=\"https://fr.wikipedia.org/wiki/Pinus_ponderosa\">Pinus ponderosa</a></i>, <i><a title=\"Pinus contorta\" href=\"https://fr.wikipedia.org/wiki/Pinus_contorta\">Pinus contorta</a> subsp. murrayana</i>) et sapins (<i><a title=\"Abies concolor\" href=\"https://fr.wikipedia.org/wiki/Abies_concolor\">Abies concolor</a></i> et <i>Abies sp.</i>) à des altitudes de 900 à 2 000 m.\n</p><p>Il est souvent enfoui sous les aiguilles de Mai à Juin, en <a title=\"Californie\" href=\"https://fr.wikipedia.org/wiki/Californie\">Californie</a>. \n</p><p>Dans l'<a title=\"Oregon\" href=\"https://fr.wikipedia.org/wiki/Oregon\">Oregon</a>, il se développe à faible altitude, et sa répartition se poursuit dans l'état de Washington, dans l'<a title=\"Idaho\" href=\"https://fr.wikipedia.org/wiki/Idaho\">Idaho</a> et la <a title=\"Colombie-Britannique\" href=\"https://fr.wikipedia.org/wiki/Colombie-Britannique\">Colombie-Britannique</a>.\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Boletus rex-veris est comestible et délicieux. Il a une valeur commerciale dans les zones où il est prolifique. Boletus rex-veris est comestible et peut être conservé et cuit.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-1\">↑</a> Arora, D.. California Porcini: Three New Taxa, Observations on Their Harvest, and the Tragedy of No Commons. Economic Botany 62(3): 356-375, 2008\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-2\">↑</a> USA: Spring king bolete.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-3\">↑</a> Most Recent Common Ancestor\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233975902#cite_ref-4\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> BTM Dentinger <i><abbr title=\"et alii (et d’autres)\">et al.</abbr></i>, « <cite style=\"font-style:normal\" lang=\"en\">Molecular phylogenetics of porcini mushrooms (Boletus section Boletus)</cite> », <i><span lang=\"en\">Molecular Phylogenetics and Evolution</span></i>, <abbr title=\"volume\">vol.</abbr> 57, <abbr title=\"numéro\">n<sup>o</sup></abbr> 3,‎ <time>2010</time>, <abbr title=\"pages\">p.</abbr> 1276–1292 <small>(<a href=\"http://www.sciencedirect.com/science/article/pii/S1055790310004100\">lire en ligne</a>)</small>\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -132,5 +123,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-rex-veris.webp",
+  "author": "Ron Pastorino",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_rex-veris_42967.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

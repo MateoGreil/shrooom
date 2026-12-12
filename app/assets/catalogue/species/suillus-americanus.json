@@ -64,14 +64,10 @@
    "intro": "Le Bolet d'Amérique, Suillus americanus, est une espèce de champignons basidiomycètes de la famille de Suillaceae."
   }
  },
- "photo": {
-  "file": "photos/suillus-americanus.webp",
-  "author": "Dan Molter (shroomydan) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_61328.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Bolet d'Amérique</p>\n\n<p>Le <b>Bolet d'Amérique</b>, <i><b>Suillus americanus</b></i>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycota\" href=\"https://fr.wikipedia.org/wiki/Basidiomycota\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> de <i><a title=\"Suillaceae\" href=\"https://fr.wikipedia.org/wiki/Suillaceae\">Suillaceae</a></i>.\n</p>"
+  }
  },
  "taxon": {
   "wikidataId": "Q10683512",
@@ -89,11 +85,6 @@
   "warnings": [
    "noFrenchDescription"
   ]
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>Bolet d'Amérique</p>\n\n<p>Le <b>Bolet d'Amérique</b>, <i><b>Suillus americanus</b></i>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycota\" href=\"https://fr.wikipedia.org/wiki/Basidiomycota\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> de <i><a title=\"Suillaceae\" href=\"https://fr.wikipedia.org/wiki/Suillaceae\">Suillaceae</a></i>.\n</p>"
-  }
  },
  "photos": [
   {
@@ -186,5 +177,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/suillus-americanus.webp",
+  "author": "Dan Molter (shroomydan) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_61328.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

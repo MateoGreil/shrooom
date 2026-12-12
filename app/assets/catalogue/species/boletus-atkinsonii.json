@@ -55,14 +55,14 @@
    "lookalikes": "Boletus nobilissimus, récemment décrit, paraît être à peu près identique à Boletus atkinsonii.\nBoletus variipes, proche, diffère par une stature moins élancée et un stipe avec des réticulations plus évidentes."
   }
  },
- "photo": {
-  "file": "photos/boletus-atkinsonii.webp",
-  "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_347687.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus atkinsonii</b></i>, <b>Bolet d'Atkinson</b>, est une espèce de champignons <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a>, comestible rare, du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i>, de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. <span title=\"Ce passage manque de clarté ; plus de précisions sont nécessaires.\">Comme <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> en Europe, dont il présente la même morphologie tout en se distinguant par un chapeau gris, rugueux et froissé, il a longtemps été considéré comme une variété, pour devenir une espèce à part entière lors des analyses phylogénétiques dans un des clades du groupe des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">edulis sensu lato</a></i></span><sup><a title=\"Wikipédia:Contenu évasif\" href=\"https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Contenu_%C3%A9vasif\">[précision nécessaire]</a></sup>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Le chapeau est de 6 à 25 <abbr title=\"centimètre\">cm</abbr> de diamètre, initialement de forme convexe, avant de s'aplatir en vieillissant, presque plat et sec ; finement rugueux, un peu ridé ; devenant souvent craqué en âge. Un peu alvéolé, <a title=\"wikt:tomenteux\" href=\"https://fr.wiktionary.org/wiki/tomenteux\">tomenteux</a>, puis souvent craquelé-aréolé avec l'âge, brun ou brun jaunâtre, à marge unie<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_note-2\">[2]</a></sup>.\n</p>\n<h3>Cuticule</h3>\n<p>La surface est rugueuse ou légèrement <a title=\"wikt:tomenteux\" href=\"https://fr.wiktionary.org/wiki/tomenteux\">tomenteuse</a>, de couleur brun grisâtre au brun jaunâtre.\n</p>\n<h3>Chair</h3>\n<p>La chair épaisse est blanc et ne bleuit pas quand on l'écrase, elle réagit à l'ammoniaque et devient pourpre.\n</p>\n<h3>Hyménium</h3>\n<p>Les pores sont blancs quand ils sont jeunes, devenant jaunâtres ou jaune brunâtre.\n</p>\n<h3>Stipe</h3>\n<p>Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">stipe</a> va de 5 à 12 <abbr title=\"centimètre\">cm</abbr> de long et de 1 à 3 <abbr title=\"centimètre\">cm</abbr> d'épaisseur. Il est sec, solide, blanchâtre ou brunâtre et présente des proéminences <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulées</a> aux arêtes brunâtres.\n</p>\n<h3>Sporée</h3>\n<p>L'impression de la sporée  est brun jaunâtre.\n</p>\n<h3>Spores</h3>\n<p>Les spores sont ellipsoïdes à subfusiformes, lisses, jaune pâle, 11,5-13,5 x 4-5 µm\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est un excellent comestible, même cru, mais souvent véreux.\n</p>",
+   "lookalikes": "<h2>Confusion possible</h2>\n<p><i><a title=\"Boletus nobilissimus\" href=\"https://fr.wikipedia.org/wiki/Boletus_nobilissimus\">Boletus nobilissimus</a></i>, récemment décrit, paraît être à peu près identique à <i>Boletus atkinsonii</i>.\n</p><p><i><a title=\"Boletus variipes\" href=\"https://fr.wikipedia.org/wiki/Boletus_variipes\">Boletus variipes</a></i>, proche, diffère par une stature moins élancée et un stipe avec des <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulations</a> plus évidentes.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Peck Ch, <i>in</i>: Bull. N.Y. State Museum 94: 20, Rept, 58, 1905.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_ref-2\">↑</a> Alexander H. Smith and Harry D. Thiers:  <i>The boletes of Michigan</i>, University of Michigan Herbarium Fungus Monographs, An Harbor, 1971, p. 368\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909339",
@@ -78,15 +78,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus atkinsonii</b></i>, <b>Bolet d'Atkinson</b>, est une espèce de champignons <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a>, comestible rare, du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i>, de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. <span title=\"Ce passage manque de clarté ; plus de précisions sont nécessaires.\">Comme <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> en Europe, dont il présente la même morphologie tout en se distinguant par un chapeau gris, rugueux et froissé, il a longtemps été considéré comme une variété, pour devenir une espèce à part entière lors des analyses phylogénétiques dans un des clades du groupe des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">edulis sensu lato</a></i></span><sup><a title=\"Wikipédia:Contenu évasif\" href=\"https://fr.wikipedia.org/wiki/Wikip%C3%A9dia:Contenu_%C3%A9vasif\">[précision nécessaire]</a></sup>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Le chapeau est de 6 à 25 <abbr title=\"centimètre\">cm</abbr> de diamètre, initialement de forme convexe, avant de s'aplatir en vieillissant, presque plat et sec ; finement rugueux, un peu ridé ; devenant souvent craqué en âge. Un peu alvéolé, <a title=\"wikt:tomenteux\" href=\"https://fr.wiktionary.org/wiki/tomenteux\">tomenteux</a>, puis souvent craquelé-aréolé avec l'âge, brun ou brun jaunâtre, à marge unie<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_note-2\">[2]</a></sup>.\n</p>\n<h3>Cuticule</h3>\n<p>La surface est rugueuse ou légèrement <a title=\"wikt:tomenteux\" href=\"https://fr.wiktionary.org/wiki/tomenteux\">tomenteuse</a>, de couleur brun grisâtre au brun jaunâtre.\n</p>\n<h3>Chair</h3>\n<p>La chair épaisse est blanc et ne bleuit pas quand on l'écrase, elle réagit à l'ammoniaque et devient pourpre.\n</p>\n<h3>Hyménium</h3>\n<p>Les pores sont blancs quand ils sont jeunes, devenant jaunâtres ou jaune brunâtre.\n</p>\n<h3>Stipe</h3>\n<p>Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">stipe</a> va de 5 à 12 <abbr title=\"centimètre\">cm</abbr> de long et de 1 à 3 <abbr title=\"centimètre\">cm</abbr> d'épaisseur. Il est sec, solide, blanchâtre ou brunâtre et présente des proéminences <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulées</a> aux arêtes brunâtres.\n</p>\n<h3>Sporée</h3>\n<p>L'impression de la sporée  est brun jaunâtre.\n</p>\n<h3>Spores</h3>\n<p>Les spores sont ellipsoïdes à subfusiformes, lisses, jaune pâle, 11,5-13,5 x 4-5 µm\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Ce champignon est un excellent comestible, même cru, mais souvent véreux.\n</p>",
-   "lookalikes": "<h2>Confusion possible</h2>\n<p><i><a title=\"Boletus nobilissimus\" href=\"https://fr.wikipedia.org/wiki/Boletus_nobilissimus\">Boletus nobilissimus</a></i>, récemment décrit, paraît être à peu près identique à <i>Boletus atkinsonii</i>.\n</p><p><i><a title=\"Boletus variipes\" href=\"https://fr.wikipedia.org/wiki/Boletus_variipes\">Boletus variipes</a></i>, proche, diffère par une stature moins élancée et un stipe avec des <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulations</a> plus évidentes.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_ref-1\">↑</a> <abbr title=\"Langue : anglais\">(en)</abbr> Peck Ch, <i>in</i>: Bull. N.Y. State Museum 94: 20, Rept, 58, 1905.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219307718#cite_ref-2\">↑</a> Alexander H. Smith and Harry D. Thiers:  <i>The boletes of Michigan</i>, University of Michigan Herbarium Fungus Monographs, An Harbor, 1971, p. 368\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -125,5 +116,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-atkinsonii.webp",
+  "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_atkinsonii_347687.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

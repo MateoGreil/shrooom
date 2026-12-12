@@ -37,14 +37,12 @@
    "description": "Le chapeau est brun fortement réticulé à crêtes blanches. Stipe : pied blanc et réticulé."
   }
  },
- "photo": {
-  "file": "photos/boletus-reticuloceps.webp",
-  "author": "Alok Mahendroo (alok)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_reticuloceps_112289.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus reticuloceps</b></i>, le <b>Cèpe réticulé</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Il est très proche de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> et se rencontre au <a title=\"Tibet\" href=\"https://fr.wikipedia.org/wiki/Tibet\">Tibet</a> et dans l'Ouest de la <a title=\"Chine\" href=\"https://fr.wikipedia.org/wiki/Chine\">Chine</a>.\n</p>",
+   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> est brun fortement réticulé à crêtes blanches. <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a> : pied blanc et réticulé.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>18 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909375",
@@ -61,13 +59,6 @@
  "quality": {
   "warnings": []
  },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus reticuloceps</b></i>, le <b>Cèpe réticulé</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>. Il est très proche de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> et se rencontre au <a title=\"Tibet\" href=\"https://fr.wikipedia.org/wiki/Tibet\">Tibet</a> et dans l'Ouest de la <a title=\"Chine\" href=\"https://fr.wikipedia.org/wiki/Chine\">Chine</a>.\n</p>",
-   "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> est brun fortement réticulé à crêtes blanches. <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a> : pied blanc et réticulé.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#cite_ref-MycoBank18_f%C3%A9vrier_2023_1-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201493607#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>18 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>"
-  }
- },
  "photos": [
   {
    "file": "photos/boletus-reticuloceps.webp",
@@ -78,5 +69,14 @@
    "selectedBy": "wikidata:P18",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-reticuloceps.webp",
+  "author": "Alok Mahendroo (alok)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_reticuloceps_112289.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

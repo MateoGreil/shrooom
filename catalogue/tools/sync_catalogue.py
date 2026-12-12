@@ -137,9 +137,17 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
     if not text["fr"].get("description") and not text["fr"].get("habitat"):
         warnings.append("noFrenchDescription")
     vernacular = _guarded(warnings, "gbifNamesFailed", [], lambda: _vernacular(fetcher, taxon))
-    names, aliases = build_names(candidate, vernacular)
     synonyms = _guarded(warnings, "gbifSynonymsFailed", [], lambda: gbif.synonyms(fetcher, taxon["taxonKey"]) if taxon else [])
     accepted = _guarded(warnings, "gbifAcceptedNameFailed", None, lambda: _accepted_name(fetcher, taxon))
+    scientific_names = {candidate.scientific_name.casefold()}
+    scientific_names |= {name.casefold() for name in synonyms}
+    if accepted:
+        scientific_names.add(accepted["scientificName"].casefold())
+        if accepted.get("canonicalName"):
+            scientific_names.add(accepted["canonicalName"].casefold())
+    names, aliases, candidates = build_names(
+        candidate, vernacular, scientific_names, taxon["genus"] if taxon else None,
+    )
     aliases = add_synonyms(aliases, synonyms, accepted)
     season = _guarded(warnings, "gbifSeasonFailed", None, lambda: build_season(fetcher, taxon))
 
@@ -168,7 +176,7 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
     }
     report.sheets[f"edibility:{edibility['value']}"] += 1
     report.sheets["withFrenchDescription"] += 1 if text["fr"].get("description") else 0
-    return sheet
+    return sheet, candidates
 
 
 def _guarded(warnings: list[str], failure: str, default, action):
@@ -181,7 +189,7 @@ def _guarded(warnings: list[str], failure: str, default, action):
 
 
 def _vernacular(fetcher: Fetcher, taxon: dict | None) -> list[dict]:
-    return gbif.vernacular_names(fetcher, taxon["taxonKey"]) if taxon else []
+    return gbif.vernacular_names(fetcher, taxon["usageKey"]) if taxon else []
 
 
 def _accepted_name(fetcher: Fetcher, taxon: dict | None) -> dict | None:
@@ -253,7 +261,29 @@ def extract_formatted_text(page: dict | None) -> dict[str, str]:
     return wikiformat.extract(page["text"], page["title"], wikipedia_source(page)["url"])
 
 
-def build_names(candidate: Candidate, vernacular: list[dict]) -> tuple[dict[str, str | None], list[str]]:
+SCIENTIFIC_NAME_FORM = re.compile(r"\b(?:var|subsp|f|fo)\.|\u00d7", re.IGNORECASE)
+TRAILING_ARTICLE = re.compile(r"\s*\((?:le|la|les|l)\s?\)\s*$", re.IGNORECASE)
+
+
+def _common_candidates(ordered: list[str], scientific_names: set[str], genus: str | None) -> list[str]:
+    genus_prefix = f"{genus.casefold()} " if genus else None
+    candidates = []
+    for value in ordered:
+        name = TRAILING_ARTICLE.sub("", value).strip()
+        if not name or SCIENTIFIC_NAME_FORM.search(name) or name.casefold() in scientific_names:
+            continue
+        if genus_prefix and name.casefold().startswith(genus_prefix):
+            continue
+        candidates.append(rules.capitalize(rules.clean_name(name)))
+    return rules.dedupe(candidates)
+
+
+def build_names(
+    candidate: Candidate,
+    vernacular: list[dict],
+    scientific_names: set[str],
+    genus: str | None = None,
+) -> tuple[dict[str, str | None], list[str], list[str]]:
     taxref: list[str] = []
     other_french: list[str] = []
     for record in vernacular:
@@ -265,23 +295,47 @@ def build_names(candidate: Candidate, vernacular: list[dict]) -> tuple[dict[str,
         else:
             other_french.extend(pieces)
 
-    scientific = candidate.scientific_name.casefold()
-    fr_title = candidate.fr_title if candidate.fr_title.casefold() != scientific else None
     label = wikimedia.label(candidate.entity, "fr")
-    ordered = taxref + other_french + [fr_title]
+    ordered = taxref + other_french + [candidate.fr_title]
     ordered += wikimedia.common_names(candidate.entity, "fr") + wikimedia.aliases(candidate.entity, "fr")
-    ordered += [label] if label and label.casefold() != scientific else []
+    ordered += [label] if label else []
 
-    french_names = [
-        name
-        for name in map(rules.clean_name, ordered)
-        if name and name.casefold() != scientific
-    ]
-    french = rules.capitalize(french_names[0]) if french_names else None
-    aliases = rules.dedupe(
-        [name for name in french_names if name.casefold() != (french or "").casefold()]
-    )
-    return {"fr": french}, aliases
+    candidates = _common_candidates(ordered, scientific_names, genus)
+    french = candidates[0] if candidates else None
+    aliases = [name for name in candidates if name.casefold() != (french or "").casefold()]
+    return {"fr": french}, aliases, candidates
+
+
+def resolve_shared_names(sheets: list[dict], candidates_by_id: dict[str, list[str]]) -> None:
+    chosen = {sheet["id"]: sheet["name"]["fr"] for sheet in sheets if sheet["name"]["fr"]}
+    used = [name.casefold() for name in chosen.values()]
+    for sheet in sheets:
+        current = sheet["name"]["fr"]
+        if not current or used.count(current.casefold()) < 2:
+            continue
+        alternatives = [
+            name
+            for name in candidates_by_id.get(sheet["id"], [])
+            if name.casefold() != current.casefold() and name.casefold() not in used
+        ]
+        multiword = [name for name in alternatives if len(name.split()) > 1] or alternatives
+        if not multiword:
+            continue
+        replacement = multiword[0]
+        sheet["name"]["fr"] = replacement
+        used.remove(current.casefold())
+        used.append(replacement.casefold())
+        sheet["aliases"] = rules.dedupe(
+            [
+                name
+                for name in [current, *sheet["aliases"]]
+                if name.casefold() != replacement.casefold()
+            ]
+        )
+        print(
+            f"  {sheet['scientificName']}: « {current} » partagé, remplacé par « {replacement} »",
+            file=sys.stderr,
+        )
 
 
 def add_synonyms(aliases: list[str], synonyms: list[str], accepted: dict | None) -> list[str]:
@@ -345,7 +399,7 @@ def print_report(report: Report, index: dict, photo_bytes_total: int, sheets_byt
         print(f"ERROR {error}")
 
 
-def targets(fetcher: Fetcher, args: argparse.Namespace, report: Report) -> Iterator[tuple[dict, dict]]:
+def targets(fetcher: Fetcher, args: argparse.Namespace, report: Report) -> Iterator[tuple[dict, dict, list[str]]]:
     if args.from_bundle:
         sheets = bundle.read_sheets(args.from_bundle)
         if args.only:
@@ -357,21 +411,30 @@ def targets(fetcher: Fetcher, args: argparse.Namespace, report: Report) -> Itera
         if args.limit:
             sheets = sheets[: args.limit]
         report.selection["selected"] = len(sheets)
-        entities = wikimedia.entities(fetcher, [sheet["taxon"]["wikidataId"] for sheet in sheets])
+        entities = wikidata_entities(fetcher, sheets, report)
         for sheet in sheets:
             qid = sheet["taxon"]["wikidataId"]
             if qid not in entities:
                 report.errors.append(f"Missing Wikidata item {qid} for {sheet['id']}")
             else:
-                yield sheet, entities[qid]
+                yield sheet, entities[qid], []
         return
     exclude = {name.casefold() for name in read_names(args.exclude)}
     selected = select_species(fetcher, read_names(args.include), exclude, report.selection)
     for candidate in filter_candidates(selected, args.only, args.limit):
         try:
-            yield build_sheet(fetcher, candidate, report), candidate.entity
+            sheet, candidates = build_sheet(fetcher, candidate, report)
         except FetchError as error:
             report.errors.append(f"{candidate.scientific_name}: {error}")
+        else:
+            yield sheet, candidate.entity, candidates
+
+
+def wikidata_entities(fetcher: Fetcher, sheets: list[dict], report: Report) -> dict[str, dict]:
+    entities = wikimedia.entities(fetcher, [sheet["taxon"]["wikidataId"] for sheet in sheets])
+    if len(entities) != len(sheets):
+        raise FetchError("Incomplete Wikidata response for the bundled species")
+    return entities
 
 
 def attach_gallery(sheet: dict, result: gallery.GalleryResult, report: Report) -> None:
@@ -409,12 +472,15 @@ def write_report(report: Report, args: argparse.Namespace, generated_on: str) ->
 
 def collect_galleries(fetcher: Fetcher, args: argparse.Namespace, report: Report, staging: Path) -> list[dict]:
     selected: dict[str, tuple[dict, dict]] = {}
-    for sheet, entity in targets(fetcher, args, report):
+    candidates_by_id: dict[str, list[str]] = {}
+    for sheet, entity, candidates in targets(fetcher, args, report):
         sheet_id = sheet["id"]
         if sheet_id in selected:
             report.errors.append(f"{sheet['scientificName']}: duplicate id {sheet_id}")
         else:
             selected[sheet_id] = (sheet, entity)
+            candidates_by_id[sheet_id] = candidates
+    resolve_shared_names([sheet for sheet, _ in selected.values()], candidates_by_id)
 
     def load(target: tuple[dict, dict]) -> tuple[dict, gallery.GalleryResult | FetchError]:
         sheet, entity = target

@@ -57,14 +57,15 @@
    "lookalikes": "Jeune, la confusion est possible avec Boletus aurantioruber, dont la cuticule est typiquement rouge-orangée et le pied nettement plus réticulé."
   }
  },
- "photo": {
-  "file": "photos/boletus-chippewaensis.webp",
-  "author": "Erlon (Herbert Baker) (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_371997.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus chippewaensis</b></i>, de son nom vernaculaire en français <b>Bolet du <a title=\"Chippewa\" href=\"https://fr.wikipedia.org/wiki/Chippewa\">Chippewa</a></b> et plus généralement <b>Cèpe d'Amérique</b> est un champignon <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> <a title=\"Comestible\" href=\"https://fr.wikipedia.org/wiki/Comestible\">comestible</a> de la région du <a title=\"Michigan\" href=\"https://fr.wikipedia.org/wiki/Michigan\">Michigan</a>. C'est un cèpe du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>, Classé dans le groupe de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i>, une analyse phylogénétique récente a précisé qu'il s'agit d'une espèce différente de <i>Boletus edulis</i> et pas d'une variété, mais classée dans le clade de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> <i>sensu stricto</i>.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<p>Hyménophore : 6-20 cm de diam., convexe à largement convexe puis subétalé, parfois légèrement alvéolé à <a title=\"Marge (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Marge_(mycologie)\">marge</a> unie. Morphologiquement semblable au <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> européen.\n</p><p>Cuticule : <a title=\"wikt:viscidule\" href=\"https://fr.wiktionary.org/wiki/viscidule\">viscidule</a>, glabre, lisse, brun jaunâtre à brun ocré ou jaune taché de rouille vers le centre.\n</p><p>Hymenium : Face poroïde blanche puis jaune olivacé à maturité, immuable ou brunissant un peu au froissement. Pores circulaires et petits, 2-3 par mm. Couche de tubes concolore à la face poroïde, 1-2 cm de longueur.\n</p><p>Stipe : Le stipe va de 8 à 15 x 2 à 4 cm, est égal à clavé vers la base, parfois bulbeux, plein, lisse ou avec fines réticulations pâles sur fond blanchâtre, crème à brunâtre, au moins dans la partie supérieure. Le stipe est plus jaune que <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i>. Le voile partiel est absent.\n</p><p>Chair : Chair blanche, immuable à la coupe, à odeur et saveur indistinctes.\n</p><p>Sporée : brun olive\n</p><p>Spores : ellipsoïdes à fusiformes, lisses, brun pâle, 12-18 x 4,5-6 µm\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Solitaire ou dispersé; il se rencontre sur sol sous les feuillus du genre <i><a title=\"Quercus\" href=\"https://fr.wikipedia.org/wiki/Quercus\">Quercus</a></i> et <i><a title=\"Fagus\" href=\"https://fr.wikipedia.org/wiki/Fagus\">Fagus</a></i> régionaux.\n</p>",
+   "lookalikes": "<h2>Confusion possible</h2>\n<p>Jeune, la confusion est possible avec <i><a title=\"Boletus aurantioruber\" href=\"https://fr.wikipedia.org/wiki/Boletus_aurantioruber\">Boletus aurantioruber</a></i>, dont la cuticule est typiquement rouge-orangée et le pied nettement plus <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a>.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=197383963#cite_ref-1\">↑</a> Persoonia 7(2): 366, 1973.\n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909341",
@@ -80,16 +81,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus chippewaensis</b></i>, de son nom vernaculaire en français <b>Bolet du <a title=\"Chippewa\" href=\"https://fr.wikipedia.org/wiki/Chippewa\">Chippewa</a></b> et plus généralement <b>Cèpe d'Amérique</b> est un champignon <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> <a title=\"Comestible\" href=\"https://fr.wikipedia.org/wiki/Comestible\">comestible</a> de la région du <a title=\"Michigan\" href=\"https://fr.wikipedia.org/wiki/Michigan\">Michigan</a>. C'est un cèpe du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>, Classé dans le groupe de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i>, une analyse phylogénétique récente a précisé qu'il s'agit d'une espèce différente de <i>Boletus edulis</i> et pas d'une variété, mais classée dans le clade de <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> <i>sensu stricto</i>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<p>Hyménophore : 6-20 cm de diam., convexe à largement convexe puis subétalé, parfois légèrement alvéolé à <a title=\"Marge (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Marge_(mycologie)\">marge</a> unie. Morphologiquement semblable au <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i> européen.\n</p><p>Cuticule : <a title=\"wikt:viscidule\" href=\"https://fr.wiktionary.org/wiki/viscidule\">viscidule</a>, glabre, lisse, brun jaunâtre à brun ocré ou jaune taché de rouille vers le centre.\n</p><p>Hymenium : Face poroïde blanche puis jaune olivacé à maturité, immuable ou brunissant un peu au froissement. Pores circulaires et petits, 2-3 par mm. Couche de tubes concolore à la face poroïde, 1-2 cm de longueur.\n</p><p>Stipe : Le stipe va de 8 à 15 x 2 à 4 cm, est égal à clavé vers la base, parfois bulbeux, plein, lisse ou avec fines réticulations pâles sur fond blanchâtre, crème à brunâtre, au moins dans la partie supérieure. Le stipe est plus jaune que <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis</a></i>. Le voile partiel est absent.\n</p><p>Chair : Chair blanche, immuable à la coupe, à odeur et saveur indistinctes.\n</p><p>Sporée : brun olive\n</p><p>Spores : ellipsoïdes à fusiformes, lisses, brun pâle, 12-18 x 4,5-6 µm\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Solitaire ou dispersé; il se rencontre sur sol sous les feuillus du genre <i><a title=\"Quercus\" href=\"https://fr.wikipedia.org/wiki/Quercus\">Quercus</a></i> et <i><a title=\"Fagus\" href=\"https://fr.wikipedia.org/wiki/Fagus\">Fagus</a></i> régionaux.\n</p>",
-   "lookalikes": "<h2>Confusion possible</h2>\n<p>Jeune, la confusion est possible avec <i><a title=\"Boletus aurantioruber\" href=\"https://fr.wikipedia.org/wiki/Boletus_aurantioruber\">Boletus aurantioruber</a></i>, dont la cuticule est typiquement rouge-orangée et le pied nettement plus <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a>.\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=197383963#cite_ref-1\">↑</a> Persoonia 7(2): 366, 1973.\n</li>\n</ol>\n</div>"
-  }
  },
  "photos": [
   {
@@ -146,5 +137,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-chippewaensis.webp",
+  "author": "Erlon (Herbert Baker) (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_371997.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

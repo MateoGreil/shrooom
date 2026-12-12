@@ -81,14 +81,14 @@
    "edibility": "C'est un comestible de valeur moyenne, dont le pied fibreux et généralement rejeté, devient assez coriace s'il n'est pas dégusté à l'état juvénile."
   }
  },
- "photo": {
-  "file": "photos/infundibulicybe-geotropa.webp",
-  "author": "© Achim Lammerts (Syntaxys) / Wikimedia Commons",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:2025-10-26_D500-1240_Achim-Lammerts_Infundibulicybe-geotropa.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p>Tête-de-moine</p>\n\n<figure><figcaption><i>Infundibulicybe geotropa</i>.</figcaption></figure>\n<figure><figcaption><i>Infundibulicybe geotropa</i>, <a title=\"Rond de sorcière\" href=\"https://fr.wikipedia.org/wiki/Rond_de_sorci%C3%A8re\">formation annulaire</a>.</figcaption></figure>\n<p><i><b>Infundibulicybe geotropa</b></i>, la <b>Tête-de-moine</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Infundibulicybe\" href=\"https://fr.wikipedia.org/wiki/Infundibulicybe\">Infundibulicybe</a></i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_note-1\">[1]</a></sup> (genre placé par la phylogénétique entre deux clades : <a title=\"Marasmioïde\" href=\"https://fr.wikipedia.org/wiki/Marasmio%C3%AFde\">Marasmioïde</a> et <a title=\"Tricholomatoïde\" href=\"https://fr.wikipedia.org/wiki/Tricholomato%C3%AFde\">Tricholomatoïde</a>).\n</p>",
+   "description": "<h2>Description</h2>\n<p>Hyménophore : chapeau de 7 à 20 <abbr title=\"centimètre\">cm</abbr>, à l'état juvénile présente un aspect en forme de quille, puis il devient convexe à vaguement <a title=\"wikt:conique\" href=\"https://fr.wiktionary.org/wiki/conique\">conico</a>-<a title=\"wikt:campanulé\" href=\"https://fr.wiktionary.org/wiki/campanul%C3%A9\">campanulé</a> devenant ensuite adulte plat et mamelonné puis se creusant en entonnoir, à marge lisse se fissurant à l'humidité, il se développe généralement en groupes de quelques individus, en cercles ou en lignes.\n</p><p>Cuticule : de couleur crème à beige ou cannelle à brun clair voire ocre pâle\n</p><p>Lames : fines et fortement décurrentes, à lamelles ou lamellules intercalées, de couleur crème à beige\n</p><p>Stipe : pied : solide, fibreux en surface, d'abord très renflé en forme de quille puis s'affinant et s'étirant en restant plus épais vers la base qui est feutrée, de même couleur que le chapeau; le pied ne porte pas d'<a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a>.\n</p><p>Sporée : <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">spores</a> blanches\n</p><p>Odeur : cyanique ou de flouve (comme certains foins odorants) intense et parfois lourde, parfois mêlée à de vagues relents fétides sur la fin.\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Il pousse sur le sol dans les forêts <a title=\"Plante décidue\" href=\"https://fr.wikipedia.org/wiki/Plante_d%C3%A9cidue\">caducifoliées</a> jusqu'aux premières gelées, bois de feuillus bien aérés, en lisière et clairière de ceux-ci, mais aussi dans les prairies les bordant, plus rarement sous résineux, il apprécie les sols calcaires.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>C'est un comestible de valeur moyenne, dont le pied fibreux et généralement rejeté, devient assez coriace s'il n'est pas dégusté à l'état juvénile.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-1\">↑</a> Species Fungorum, 9.0, Sep 2010\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>2 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>\n<h2>Bibliographie</h2>\n<ul><li>Régis Courtecuisse et Bernard Duhem : <i>Guide des champignons de France et d'Europe</i> (Delachaux &amp; Niestlé, 1994), <abbr title=\"page\">p.</abbr> 172.</li></ul>"
+  }
  },
  "taxon": {
   "wikidataId": "Q1478465",
@@ -104,15 +104,6 @@
  },
  "quality": {
   "warnings": []
- },
- "formattedText": {
-  "fr": {
-   "intro": "<p>Tête-de-moine</p>\n\n<figure><figcaption><i>Infundibulicybe geotropa</i>.</figcaption></figure>\n<figure><figcaption><i>Infundibulicybe geotropa</i>, <a title=\"Rond de sorcière\" href=\"https://fr.wikipedia.org/wiki/Rond_de_sorci%C3%A8re\">formation annulaire</a>.</figcaption></figure>\n<p><i><b>Infundibulicybe geotropa</b></i>, la <b>Tête-de-moine</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> du <a title=\"Genre (biologie)\" href=\"https://fr.wikipedia.org/wiki/Genre_(biologie)\">genre</a> <i><a title=\"Infundibulicybe\" href=\"https://fr.wikipedia.org/wiki/Infundibulicybe\">Infundibulicybe</a></i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_note-1\">[1]</a></sup> (genre placé par la phylogénétique entre deux clades : <a title=\"Marasmioïde\" href=\"https://fr.wikipedia.org/wiki/Marasmio%C3%AFde\">Marasmioïde</a> et <a title=\"Tricholomatoïde\" href=\"https://fr.wikipedia.org/wiki/Tricholomato%C3%AFde\">Tricholomatoïde</a>).\n</p>",
-   "description": "<h2>Description</h2>\n<p>Hyménophore : chapeau de 7 à 20 <abbr title=\"centimètre\">cm</abbr>, à l'état juvénile présente un aspect en forme de quille, puis il devient convexe à vaguement <a title=\"wikt:conique\" href=\"https://fr.wiktionary.org/wiki/conique\">conico</a>-<a title=\"wikt:campanulé\" href=\"https://fr.wiktionary.org/wiki/campanul%C3%A9\">campanulé</a> devenant ensuite adulte plat et mamelonné puis se creusant en entonnoir, à marge lisse se fissurant à l'humidité, il se développe généralement en groupes de quelques individus, en cercles ou en lignes.\n</p><p>Cuticule : de couleur crème à beige ou cannelle à brun clair voire ocre pâle\n</p><p>Lames : fines et fortement décurrentes, à lamelles ou lamellules intercalées, de couleur crème à beige\n</p><p>Stipe : pied : solide, fibreux en surface, d'abord très renflé en forme de quille puis s'affinant et s'étirant en restant plus épais vers la base qui est feutrée, de même couleur que le chapeau; le pied ne porte pas d'<a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a>.\n</p><p>Sporée : <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">spores</a> blanches\n</p><p>Odeur : cyanique ou de flouve (comme certains foins odorants) intense et parfois lourde, parfois mêlée à de vagues relents fétides sur la fin.\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Il pousse sur le sol dans les forêts <a title=\"Plante décidue\" href=\"https://fr.wikipedia.org/wiki/Plante_d%C3%A9cidue\">caducifoliées</a> jusqu'aux premières gelées, bois de feuillus bien aérés, en lisière et clairière de ceux-ci, mais aussi dans les prairies les bordant, plus rarement sous résineux, il apprécie les sols calcaires.\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>C'est un comestible de valeur moyenne, dont le pied fibreux et généralement rejeté, devient assez coriace s'il n'est pas dégusté à l'état juvénile.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-1\">↑</a> Species Fungorum, 9.0, Sep 2010\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#cite_ref-MycoBank2_f%C3%A9vrier_2023_2-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=201023483#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>2 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>\n<h2>Bibliographie</h2>\n<ul><li>Régis Courtecuisse et Bernard Duhem : <i>Guide des champignons de France et d'Europe</i> (Delachaux &amp; Niestlé, 1994), <abbr title=\"page\">p.</abbr> 172.</li></ul>"
-  }
  },
  "photos": [
   {
@@ -205,5 +196,14 @@
    "selectedBy": "commons:category",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/infundibulicybe-geotropa.webp",
+  "author": "© Achim Lammerts (Syntaxys) / Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2025-10-26_D500-1240_Achim-Lammerts_Infundibulicybe-geotropa.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

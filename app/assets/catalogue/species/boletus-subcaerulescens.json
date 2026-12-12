@@ -59,14 +59,14 @@
    "edibility": "excellent comestible, proche de boletus edulis européen."
   }
  },
- "photo": {
-  "file": "photos/boletus-subcaerulescens.webp",
-  "author": "Dave in NE PA (Mushroom Observer)",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Boletus_subcaerulescens_35861.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i><b>Boletus subcaerulescens</b></i>, de son nom vernaculaire en français <b>Cèpe à pores bleuissants</b> est un champignon <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> <a title=\"Comestible\" href=\"https://fr.wikipedia.org/wiki/Comestible\">comestible</a> rare de la côte est de l'<a title=\"Amérique du Nord\" href=\"https://fr.wikipedia.org/wiki/Am%C3%A9rique_du_Nord\">Amérique du Nord</a>. Cèpe du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>, il est morphologiquement proche de boletus edulis. La phylogénétique va le placer dans le clade de <i><a title=\"Boletus rex-veris\" href=\"https://fr.wikipedia.org/wiki/Boletus_rex-veris\">Boletus rex-veris</a></i>, un des cinq clades des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis sensu lato</a></i>. Ce bolet se distingue des autres cèpes par une <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a> plissée et alvéolée et par ses pores bleuissant et son pied pourpré qui verdit à l'ammoniaque.\n</p>",
+   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Hyménophore (chapeau) de 6-12 cm de diam., hémisphérique puis largement convexe à subétalé, sec, glabre, souvent plissé-alvéolé, brun rougeâtre à brun pourpré, pâlissant avec l'âge, parfois jusqu'à jaunâtre-rosé, à marge relevée avec l'âge, avec bande étroite de tissu stérile.\n</p>\n<h3>Hyménium</h3>\n<p>Hyménium blanc puis jaune olivacé à maturité, bleuissant lentement au froissement chez les spécimens à mi développement, parfois pas plus jeune. les pores sont circulaires et petits, 2-3 par mm. Couche de tubes déprimée près du pied, concolore à la face poroïde, jusqu'à 1,5 cm de longueur.\n</p>\n<h3>Stipe</h3>\n<p>Le stipe (pied) est de 8 à 15 x 2 à 3 cm, subégal à <a title=\"Clavé\" href=\"https://fr.wikipedia.org/wiki/Clav%C3%A9\">clavé</a> vers la base, parfois subbulbeux, parfois avec extension racinaire pointue, plein, sec, finement <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a> sur toute la longueur, brunâtre-jaunâtre, rosé ou pourpré par endroits, devenant bleu-vert à l'ammoniaque. Le voile partiel est absent.\n</p>\n<h3>Chair</h3>\n<p>La chair est blanche, vineux terne au-dessus des tubes, devenant vineuse près de la <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a>, ailleurs immuable, à odeur indistincte, parfois citronnée, et saveur douce, de noisette.\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord, Côte est, solitaire, dispersé ou grégaire; sur sol surtout des plantations de <a title=\"Pin sylvestre\" href=\"https://fr.wikipedia.org/wiki/Pin_sylvestre\">pins sylvestres</a> et des <a title=\"Prucheraie\" href=\"https://fr.wikipedia.org/wiki/Prucheraie\">prucheraies</a> ; rare\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<p>excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-1\">↑</a> North American Boletes, A Color Guide to the Fleshy Pored Mushrooms (Syracuse): 161, 2000.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-2\">↑</a> Lamoureux Yves &amp; Després Jean, <i>Champignons du Québec</i>, Tome 1, Les bolets, Cercle des mycologues de Montréal inc., Montréal 1997. \n</li>\n</ol>\n</div>"
+  }
  },
  "taxon": {
   "wikidataId": "Q2909374",
@@ -83,15 +83,6 @@
  "quality": {
   "warnings": []
  },
- "formattedText": {
-  "fr": {
-   "intro": "<p><i><b>Boletus subcaerulescens</b></i>, de son nom vernaculaire en français <b>Cèpe à pores bleuissants</b> est un champignon <a title=\"Basidiomycètes\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8tes\">basidiomycètes</a> <a title=\"Comestible\" href=\"https://fr.wikipedia.org/wiki/Comestible\">comestible</a> rare de la côte est de l'<a title=\"Amérique du Nord\" href=\"https://fr.wikipedia.org/wiki/Am%C3%A9rique_du_Nord\">Amérique du Nord</a>. Cèpe du genre <i><a title=\"Boletus\" href=\"https://fr.wikipedia.org/wiki/Boletus\">Boletus</a></i> de la famille des <i><a title=\"Boletaceae\" href=\"https://fr.wikipedia.org/wiki/Boletaceae\">Boletaceae</a></i>, il est morphologiquement proche de boletus edulis. La phylogénétique va le placer dans le clade de <i><a title=\"Boletus rex-veris\" href=\"https://fr.wikipedia.org/wiki/Boletus_rex-veris\">Boletus rex-veris</a></i>, un des cinq clades des <i><a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">Boletus edulis sensu lato</a></i>. Ce bolet se distingue des autres cèpes par une <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a> plissée et alvéolée et par ses pores bleuissant et son pied pourpré qui verdit à l'ammoniaque.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Hyménophore (chapeau) de 6-12 cm de diam., hémisphérique puis largement convexe à subétalé, sec, glabre, souvent plissé-alvéolé, brun rougeâtre à brun pourpré, pâlissant avec l'âge, parfois jusqu'à jaunâtre-rosé, à marge relevée avec l'âge, avec bande étroite de tissu stérile.\n</p>\n<h3>Hyménium</h3>\n<p>Hyménium blanc puis jaune olivacé à maturité, bleuissant lentement au froissement chez les spécimens à mi développement, parfois pas plus jeune. les pores sont circulaires et petits, 2-3 par mm. Couche de tubes déprimée près du pied, concolore à la face poroïde, jusqu'à 1,5 cm de longueur.\n</p>\n<h3>Stipe</h3>\n<p>Le stipe (pied) est de 8 à 15 x 2 à 3 cm, subégal à <a title=\"Clavé\" href=\"https://fr.wikipedia.org/wiki/Clav%C3%A9\">clavé</a> vers la base, parfois subbulbeux, parfois avec extension racinaire pointue, plein, sec, finement <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a> sur toute la longueur, brunâtre-jaunâtre, rosé ou pourpré par endroits, devenant bleu-vert à l'ammoniaque. Le voile partiel est absent.\n</p>\n<h3>Chair</h3>\n<p>La chair est blanche, vineux terne au-dessus des tubes, devenant vineuse près de la <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a>, ailleurs immuable, à odeur indistincte, parfois citronnée, et saveur douce, de noisette.\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord, Côte est, solitaire, dispersé ou grégaire; sur sol surtout des plantations de <a title=\"Pin sylvestre\" href=\"https://fr.wikipedia.org/wiki/Pin_sylvestre\">pins sylvestres</a> et des <a title=\"Prucheraie\" href=\"https://fr.wikipedia.org/wiki/Prucheraie\">prucheraies</a> ; rare\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<p>excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-1\">↑</a> North American Boletes, A Color Guide to the Fleshy Pored Mushrooms (Syracuse): 161, 2000.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-2\">↑</a> Lamoureux Yves &amp; Després Jean, <i>Champignons du Québec</i>, Tome 1, Les bolets, Cercle des mycologues de Montréal inc., Montréal 1997. \n</li>\n</ol>\n</div>"
-  }
- },
  "photos": [
   {
    "file": "photos/boletus-subcaerulescens.webp",
@@ -102,5 +93,14 @@
    "selectedBy": "wikidata:P18",
    "modified": true
   }
- ]
+ ],
+ "photo": {
+  "file": "photos/boletus-subcaerulescens.webp",
+  "author": "Dave in NE PA (Mushroom Observer)",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Boletus_subcaerulescens_35861.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true
+ }
 }

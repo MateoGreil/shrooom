@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "generatedOn": "2026-12-12",
- "contentHash": "2689c6615cbc",
+ "contentHash": "7797f51a0d0e",
  "license": {
   "name": "CC BY-SA 4.0",
   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -126,14 +126,49 @@
    "sheet": "species/agaricus-arvensis.json"
   },
   {
+   "id": "agaricus-augustus",
+   "scientificName": "Agaricus augustus",
+   "name": {
+    "fr": "Agaric impérial"
+   },
+   "aliases": [
+    "Psalliote impérial",
+    "Agaric auguste",
+    "Psalliote impériale",
+    "Agaricus augustus var. albus M.M.Moser",
+    "Agaricus augustus var. perrarus (Schulzer) Bon & Cappelli",
+    "Agaricus peronatus Massee",
+    "Agaricus perrarus Schulzer",
+    "Agaricus subrufescens J.E.Lange",
+    "Fungus augustus (Fr.) Kuntze",
+    "Fungus peronatus Kuntze",
+    "Orcella augusta (Fr.) Kuntze",
+    "Pratella augusta (Fr.) Gillet",
+    "Psalliota augusta (Fr.) Quél.",
+    "Psalliota perrara (Schulzer) Bres."
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "photo": "photos/agaricus-augustus.webp",
+   "sheet": "species/agaricus-augustus.json"
+  },
+  {
    "id": "agaricus-bisporus",
    "scientificName": "Agaricus bisporus",
    "name": {
     "fr": "Champignon de Paris"
    },
    "aliases": [
-    "agaric bispore",
-    "champignon blanc",
+    "Agaric bispore",
+    "Champignon blanc",
     "Agaricus bisporus (J.Lange) Pilat",
     "Agaricus bisporus f. conicopodus Bohus",
     "Agaricus bisporus f. depressus Bohus",
@@ -271,7 +306,6 @@
     "Agaric anisé des bois",
     "Psalliote anisé des bois",
     "Agaric des bois",
-    "Agaricus silvicola",
     "Agaricus arvensis subsp. silvicolus (Vittad.) Pilát",
     "Agaricus campestris subsp. sylvicola (Vittad.) Fr.",
     "Agaricus campestris var. sylvicola Vittad.",
@@ -373,7 +407,7 @@
    "id": "amanita-arocheae",
    "scientificName": "Amanita arocheae",
    "name": {
-    "fr": "Amanita arochea"
+    "fr": null
    },
    "aliases": [],
    "edibility": "deadly",
@@ -395,10 +429,10 @@
    "id": "amanita-bisporigera",
    "scientificName": "Amanita bisporigera",
    "name": {
-    "fr": "Ange de la mort"
+    "fr": "Amanite bisporigère"
    },
    "aliases": [
-    "Amanite bisporigère",
+    "Ange de la mort",
     "Amanitina bisporigera (G.F.Atk.) E.-J.Gilbert"
    ],
    "edibility": "deadly",
@@ -578,7 +612,6 @@
    },
    "aliases": [
     "Amanite a pierreries",
-    "Amanita junquillea",
     "Agaricus adnatus W.G.Sm.",
     "Agaricus gemmatus Fr.",
     "Agaricus gemmatus var. lapponicus P.Karst.",
@@ -1178,6 +1211,66 @@
    "sheet": "species/amanita-zambiana.json"
   },
   {
+   "id": "armillaria-mellea",
+   "scientificName": "Armillaria mellea",
+   "name": {
+    "fr": "Armillaire couleur de miel"
+   },
+   "aliases": [
+    "Armillaire des feuillus",
+    "Agaricites melleus (Vahl) Mesch.",
+    "Agaricus annularis Bull., 1788",
+    "Agaricus annularius DC.",
+    "Agaricus melleus Vahl",
+    "Agaricus melleus var. fuscopallidus (Bolton) Schulzer",
+    "Agaricus sulphureus Weinm.",
+    "Agaricus versicolor With.",
+    "Armillaria mellea f. sabulicola A.Ortega & G.Moreno",
+    "Armillaria mellea subsp. glabra Gillet, 1874",
+    "Armillaria mellea subsp. maxima Barla, 1887",
+    "Armillaria mellea subsp. minor Barla, 1887",
+    "Armillaria mellea subsp. nipponica J.Y.Cha & Igarashi",
+    "Armillaria mellea subsp. sulphurea (Weinm.) Fr., 1879",
+    "Armillaria mellea var. exannulata Peck",
+    "Armillaria mellea var. flava Gillet",
+    "Armillaria mellea var. glabra Gillet",
+    "Armillaria mellea var. javanica Henn.",
+    "Armillaria mellea var. maxima Barla",
+    "Armillaria mellea var. minor Barla",
+    "Armillaria mellea var. nipponica (J.Y.Cha & Igarashi) Blanco-Dios",
+    "Armillaria mellea var. radicata Peck",
+    "Armillaria mellea var. sulfurea Weinm.",
+    "Armillaria mellea var. sulfurea Weinm. ex P.Karst.",
+    "Armillaria mellea var. sulphurea (Weinm.) Fr.",
+    "Armillaria mellea var. sulphurea (Weinm.) P.Karst.",
+    "Armillaria mellea var. versicolor (With.) W.G.Sm.",
+    "Armillaria mellea var. viridiflava Barla",
+    "Armillariella cerasi Velen.",
+    "Armillariella mellea (Vahl) P.Karst.",
+    "Armillariella mellea (Vahl) Singer",
+    "Armillariella mellea f. gigantea Wichanský",
+    "Armillariella nigritula P.D.Orton",
+    "Armillariella puiggarii f. olivacea (Rick) Singer",
+    "Clitocybe mellea (Vahl) Ricken",
+    "Fungus versicolor (With.) Kuntze",
+    "Geophila versicolor (With.) Quél.",
+    "Lepiota mellea (Vahl) J.E.Lange",
+    "Mastoleucomyces melleus (Vahl) Kuntze",
+    "Omphalia mellea (Vahl) Quél.",
+    "Polymyces melleus (Vahl) Earle",
+    "Stropharia versicolor (With.) Fr."
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    9,
+    10,
+    11
+   ],
+   "photo": "photos/armillaria-mellea.webp",
+   "sheet": "species/armillaria-mellea.json"
+  },
+  {
    "id": "auricularia-auricula-judae",
    "scientificName": "Auricularia auricula-judae",
    "name": {
@@ -1423,7 +1516,7 @@
    "id": "boletus-barrowsii",
    "scientificName": "Boletus barrowsii",
    "name": {
-    "fr": "Boletus barowsii"
+    "fr": null
    },
    "aliases": [],
    "edibility": "unknown",
@@ -1447,13 +1540,9 @@
    "id": "boletus-betulicola",
    "scientificName": "Boletus betulicola",
    "name": {
-    "fr": "Cèpe de Bordeaux"
+    "fr": "Cèpe des bouleaux"
    },
    "aliases": [
-    "Cèpe du Périgord",
-    "Cèpe",
-    "Boletus edulis f. betulicola",
-    "Cèpe des bouleaux",
     "Boletus betulicola (Vassilkov) Pilát & Dermek",
     "Boletus bulbosus Schaeff.",
     "Boletus citrinus A.Venturi",
@@ -1560,12 +1649,9 @@
    "id": "boletus-clavipes",
    "scientificName": "Boletus clavipes",
    "name": {
-    "fr": "Cèpe de Bordeaux"
+    "fr": null
    },
    "aliases": [
-    "Cèpe du Périgord",
-    "Cèpe",
-    "Boletus edulis var. clavipes",
     "Boletus betulicola (Vassilkov) Pilát & Dermek",
     "Boletus bulbosus Schaeff.",
     "Boletus citrinus A.Venturi",
@@ -1840,12 +1926,9 @@
    "id": "boletus-persoonii",
    "scientificName": "Boletus persoonii",
    "name": {
-    "fr": "Cèpe de Bordeaux"
+    "fr": "Cèpe blanc"
    },
    "aliases": [
-    "Cèpe du Périgord",
-    "Cèpe",
-    "Cèpe blanc",
     "Boletus betulicola (Vassilkov) Pilát & Dermek",
     "Boletus bulbosus Schaeff.",
     "Boletus citrinus A.Venturi",
@@ -1931,7 +2014,7 @@
    "id": "boletus-pusteriensis",
    "scientificName": "Boletus pusteriensis",
    "name": {
-    "fr": "Boletus edulis var. pusteriensis"
+    "fr": null
    },
    "aliases": [],
    "edibility": "unknown",
@@ -1987,7 +2070,6 @@
    "aliases": [
     "Cèpe réticulé",
     "Bolet réticulé",
-    "Boletus aestivalis",
     "Boletus aestivalis (Paulet) Fr.",
     "Boletus carpinaceus Velen.",
     "Boletus edulis f. reticulatus (Boud.) Konrad & Maubl.",
@@ -2103,7 +2185,6 @@
     "fr": "Cèpe à pied variable"
    },
    "aliases": [
-    "Boletus fagicola",
     "Boletus variipes var. fagicola A.H.Sm. & Thiers"
    ],
    "edibility": "unknown",
@@ -2524,7 +2605,7 @@
     "fr": "Polypore écailleux"
    },
    "aliases": [
-    "polypore ecailleux",
+    "Polypore ecailleux",
     "Agarico-pulpa ulmi Paulet",
     "Boletus cellulosus Lightf.",
     "Boletus juglandis Schaeff.",
@@ -2726,10 +2807,9 @@
    "id": "clitocybe-odora",
    "scientificName": "Clitocybe odora",
    "name": {
-    "fr": "Clitocybe odorant"
+    "fr": null
    },
    "aliases": [
-    "Clitocybe anisé",
     "Agaricus anisatus Pers.",
     "Agaricus moschatus J.F.Gmel.",
     "Agaricus odorus Bull.",
@@ -2771,10 +2851,9 @@
    "id": "clitocybe-rivulosa",
    "scientificName": "Clitocybe rivulosa",
    "name": {
-    "fr": "Clitocybe du bord des routes"
+    "fr": null
    },
    "aliases": [
-    "Clitocybe dealbata",
     "? dealbata Sow. ex Fr.",
     "Agaricus dealbatus Sowerby",
     "Agaricus rivulosus Pers.",
@@ -3041,6 +3120,58 @@
    ],
    "photo": "photos/cortinarius-rubellus.webp",
    "sheet": "species/cortinarius-rubellus.json"
+  },
+  {
+   "id": "craterellus-cornucopioides",
+   "scientificName": "Craterellus cornucopioides",
+   "name": {
+    "fr": "Trompette des morts"
+   },
+   "aliases": [
+    "Trompette de la Mort",
+    "Trompettes de la mort",
+    "Agaricus cinereus Batsch",
+    "Cantharellus cornucopiae Wallr.",
+    "Cantharellus cornucopioides (L.) Fr.",
+    "Cantharellus cornucopioides L.",
+    "Cantharellus konradii (Bourdot & Maire) Romagnesi",
+    "Craterella cornucopioides (L.) Pers.",
+    "Craterella nigrescens Pers.",
+    "Craterellus cornucopioides subsp. roseus R.Heim",
+    "Craterellus cornucopioides var. cornucopioides",
+    "Craterellus cornucopioides var. crispus Sacc.",
+    "Craterellus cornucopioides var. flavicans Sacc.",
+    "Craterellus cornucopioides var. mediosporus Corner",
+    "Craterellus cornucopioides var. parvisporus Heinem.",
+    "Craterellus cornucopioides var. rosea R.Heim",
+    "Craterellus fallax A.H.Sm.",
+    "Craterellus konradii Bourdot & Maire",
+    "Craterellus ochrosporus Burt",
+    "Dendrosarcus cornucopioides (Pers.) Kuntze, 1898",
+    "Helvella cornucopioides (L.) Bull., 1791",
+    "Helvella cornucopioides (L.) Scop.",
+    "Helvella punctata Schaeff.",
+    "Merulius cornucopioides (L.) With.",
+    "Merulius cornucopioides Pers.",
+    "Merulius pezizoides J.F.Gmel.",
+    "Merulius purpureus With.",
+    "Octospora cornucopioides (L.) Timm",
+    "Pezicula cornucopioides (L.) Paulet",
+    "Peziza cornucopioides L.",
+    "Pleurotus cornucopioides (L.) Gillet",
+    "Sterbeeckia cornucopioides (L.) Dumort.",
+    "Trombetta cornucopioides (L.) Kuntze"
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "photo": "photos/craterellus-cornucopioides.webp",
+   "sheet": "species/craterellus-cornucopioides.json"
   },
   {
    "id": "craterellus-melanoxeros",
@@ -3726,7 +3857,7 @@
    "aliases": [
     "Polypore en touffe",
     "Poule des Bois",
-    "polypore en touffe; poule des bois",
+    "Polypore en touffe; poule des bois",
     "Maitaké",
     "Agaricus frondosus (Dicks.) Schrank",
     "Boletus cristatus Gouan",
@@ -3881,10 +4012,9 @@
    "id": "hapalopilus-nidulans",
    "scientificName": "Hapalopilus nidulans",
    "name": {
-    "fr": "Polypore rutilant"
+    "fr": null
    },
    "aliases": [
-    "Hapalopilus rutilans",
     "Agaricus nidulans (Fr.) E.H.L.Krause",
     "Boletus nidulans (Fr.) Spreng.",
     "Boletus resupinatus Bolton",
@@ -4621,6 +4751,39 @@
    "sheet": "species/lactarius-lignyotus.json"
   },
   {
+   "id": "lactarius-sanguifluus",
+   "scientificName": "Lactarius sanguifluus",
+   "name": {
+    "fr": "Sanguin"
+   },
+   "aliases": [
+    "Lactaire sanguin",
+    "Safrané sanguin",
+    "Agaricus deliciosus var. violaceus Barla",
+    "Hypophyllum sanguifluum Paulet",
+    "Lactarius sanguifluus f. roseus Lalli & Pacioni",
+    "Lactarius sanguifluus f. vinosus (Quél.) Lalli & Pacioni",
+    "Lactarius sanguifluus var. asiaticus Dörfelt, Kiet & A.Berg bis",
+    "Lactarius sanguifluus var. vinosus Quél.",
+    "Lactarius sanguifluus var. violaceus (Barla) Basso",
+    "Lactarius sanguifluus var. yvreus C.Martín",
+    "Lactarius vinosus (Quél.) Bataille",
+    "Lactarius vinosus Maire, Dumée & L.Lutz",
+    "Lactarius violaceus (Barla) Bon, 1980",
+    "Lactifluus sanguifluus (Paulet) Kuntze"
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "photo": "photos/lactarius-sanguifluus.webp",
+   "sheet": "species/lactarius-sanguifluus.json"
+  },
+  {
    "id": "lactarius-torminosus",
    "scientificName": "Lactarius torminosus",
    "name": {
@@ -5180,6 +5343,71 @@
    "sheet": "species/leccinum-scabrum.json"
   },
   {
+   "id": "leccinum-versipelle",
+   "scientificName": "Leccinum versipelle",
+   "name": {
+    "fr": "Bolet roux"
+   },
+   "aliases": [
+    "Bolet orangé des bouleaux",
+    "Bolet rude changeant",
+    "Boletus atrostipitatus (A.H.Sm., Thiers & Watling) Hlaváček",
+    "Boletus aurantiacus f. percandidus (Vassilkov) Vassilkov",
+    "Boletus floccopus Rostk.",
+    "Boletus percandidus J.Blum",
+    "Boletus percandidus Vassilkov",
+    "Boletus roseotinctus (Watling) Hlaváček",
+    "Boletus rufescens Secr.",
+    "Boletus rufescens Secr. ex Konrad",
+    "Boletus scaber var. versipellis (Fr.) Kavina",
+    "Boletus testaceoscaber Secr.",
+    "Boletus versipellis Fr.",
+    "Boletus versipellis var. niveus Pat.",
+    "Boletus versipellis var. percandidus (Vassilkov) Vassilkov",
+    "Boletus versipellis var. rufescens Secr.",
+    "Boletus versipellis var. rufescens Secr. ex Vassilkov",
+    "Ceriomyces viscidus Murrill",
+    "Krombholzia aurantiaca f. percandida (Vassilkov) Vassilkov",
+    "Krombholzia aurantiaca f. rufescens (Secr. ex Konrad) Vassilkov",
+    "Krombholzia rufescens (Secr. ex Konrad) Singer",
+    "Krombholzia rufescens f. griseotomentosa Herink",
+    "Krombholzia rufescens f. percandida (Vassilkov) Herink",
+    "Krombholzia rufescens var. percandida (Vassilkov) Pilát",
+    "Krombholziella atrostipitata (A.H.Sm., Thiers & Watling) Šutara",
+    "Krombholziella percandida (Vassilkov) Šutara",
+    "Krombholziella roseotincta (Watling) Šutara",
+    "Krombholziella rufescens (Secr. ex Konrad) Šutara",
+    "Krombholziella versipellis (Fr.) Bon",
+    "Leccinum atrostipitatum A.H.Sm., Thiers & Watling",
+    "Leccinum percandidum (Vassilkov) Watling",
+    "Leccinum percandidum Lannoy & Estadès",
+    "Leccinum roseotinctum Watling",
+    "Leccinum rufescens (Secr. ex Konrad) Šutara",
+    "Leccinum rufescens Pilát",
+    "Leccinum rufescens f. griseotomentosum (Herink) Klofac",
+    "Leccinum rufescens var. pallidicute Pilát",
+    "Leccinum testaceoscabrum Secr.",
+    "Leccinum testaceoscabrum Secr. ex Singer",
+    "Leccinum testaceoscabrum var. olivaceoviride Wichanský",
+    "Leccinum testaceoscabrum var. viridescens Wichanský",
+    "Leccinum versipelle var. atrostipitatum (A.H.Sm., Thiers & Watling) Redeuilh",
+    "Leccinum versipelle var. glandaceum Gray",
+    "Suillus versipellis (Fr.) Kuntze",
+    "Trachypus rufescens (Secr. ex Konrad) Romagn.",
+    "Trachypus rufescens (Secrétan ex Konrad) Konrad & Maubl."
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "photo": "photos/leccinum-versipelle.webp",
+   "sheet": "species/leccinum-versipelle.json"
+  },
+  {
    "id": "lentinula-edodes",
    "scientificName": "Lentinula edodes",
    "name": {
@@ -5442,9 +5670,10 @@
    "id": "lepista-flaccida",
    "scientificName": "Lepista flaccida",
    "name": {
-    "fr": "Clitocybe inversé"
+    "fr": "Clitocybe inverse des feuillus"
    },
    "aliases": [
+    "Clitocybe inversé",
     "Agaricus extenuatus Britzelm.",
     "Agaricus fimbriatus subsp. lobatus Fr., 1821",
     "Agaricus fimbriatus var. lobatus Fr.",
@@ -5666,6 +5895,79 @@
    "sheet": "species/leucoagaricus-leucothites.json"
   },
   {
+   "id": "lycoperdon-excipuliforme",
+   "scientificName": "Lycoperdon excipuliforme",
+   "name": {
+    "fr": "Calvatie en coupe"
+   },
+   "aliases": [
+    "Calvatia excipuliformis",
+    "Handkea excipuliformis",
+    "? excipuliformis Scop.",
+    "? pistilliformis Bonord.",
+    "? pseudoflavescens Hollós",
+    "Calvatia elata (Massee) Morgan",
+    "Calvatia excipuliformis (Scop.) Perdeck",
+    "Calvatia excipuliformis f. brevipes (Hollós) Kreisel",
+    "Calvatia excipuliformis f. capitata (Hollós) Kreisel",
+    "Calvatia excipuliformis f. elata (Massee) Kreisel",
+    "Calvatia excipuliformis f. pistilliformis (Bonord.) Kreisel",
+    "Calvatia excipuliformis var. alpina (Th.Fr.) F.Šmarda",
+    "Calvatia excipuliformis var. apiocarpa (Hazsl.) F.Šmarda",
+    "Calvatia excipuliformis var. brevipes (Hollós) F.Šmarda",
+    "Calvatia excipuliformis var. obclaviformis Zerova",
+    "Calvatia excipuliformis var. pistilliformis (Bonord.) F.Šmarda",
+    "Calvatia excipuliformis var. pseudoflavescens (Hollós) F.Šmarda",
+    "Calvatia saccata (Vahl) Morgan",
+    "Calvatia saccata var. aculeata (Rostk.) Hollós",
+    "Calvatia saccata var. alpina Th.Fr.",
+    "Calvatia saccata var. apiocarpa Hazsl.",
+    "Calvatia saccata var. brevipes Hollós",
+    "Calvatia saccata var. pistilliforme (Bonord.) Hollós",
+    "Handkea excipuliformis (Scop.) Kreisel",
+    "Handkea excipuliformis Pers.",
+    "Lycoperdon boletiforme Batsch",
+    "Lycoperdon bovista var. excipuliforme (Scop.) Lightf.",
+    "Lycoperdon caelatum var. flavescens (Rostk.) Rabenh.",
+    "Lycoperdon elatatum",
+    "Lycoperdon elatum Massee",
+    "Lycoperdon excipuliforme f. flavescens Quél.",
+    "Lycoperdon excipuliforme var. autumnale Alb. & Schwein.",
+    "Lycoperdon excipuliforme var. flavescens (Quél.) Rea",
+    "Lycoperdon excipuliforme var. platense (Speg.) Speg.",
+    "Lycoperdon excipuliformis Pers.",
+    "Lycoperdon gemmatum subsp. excipuliformis (Scop.) Speg.",
+    "Lycoperdon gemmatum var. excipuliforme (Scop.) Fr.",
+    "Lycoperdon gemmatum var. platense Speg.",
+    "Lycoperdon macrorhizon Pers., 1809",
+    "Lycoperdon pistilliforme Bonord.",
+    "Lycoperdon polymorphum var. excipuliforme Scop.",
+    "Lycoperdon proteus var. excipuliforme (Scop.) Bull.",
+    "Lycoperdon proteus var. exipuliforme (Scop.) Bull.",
+    "Lycoperdon pyriforme var. excipuliforme (Scop.) Desm.",
+    "Lycoperdon saccatum Schaeff",
+    "Lycoperdon saccatum Schaeff ex Fr.",
+    "Lycoperdon saccatum Vahl",
+    "Lycoperdon saccatum var. apiocarpum (Hazsl.) Sacc. & Traverso",
+    "Lycoperdon saccatum var. brevipes (Hollós) Sacc. & Traverso",
+    "Lycoperdon saccatum var. capitatum Hollós",
+    "Lycoperdon saccatum var. pseudoflavescens (Hollós) Sacc. & Traverso",
+    "Utraria excipuliformis (Scop.) Quél.",
+    "Utraria excipuliformis var. flavescens Quél.",
+    "Utraria saccata (Vahl) Quél."
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "photo": "photos/lycoperdon-excipuliforme.webp",
+   "sheet": "species/lycoperdon-excipuliforme.json"
+  },
+  {
    "id": "lycoperdon-perlatum",
    "scientificName": "Lycoperdon perlatum",
    "name": {
@@ -5704,12 +6006,9 @@
    "id": "lycoperdon-pyriforme",
    "scientificName": "Lycoperdon pyriforme",
    "name": {
-    "fr": "Vesse de loup en poire"
+    "fr": null
    },
    "aliases": [
-    "Vesse de loup en forme de poire",
-    "Apioperdon pyriformis",
-    "Apioperdon pyriforme",
     "? pyriformis Schaeff.",
     "Lycoperdon betulinum Velen.",
     "Lycoperdon oviforme Pat., 1898",
@@ -5758,7 +6057,6 @@
    },
    "aliases": [
     "Lyophylle en touffes",
-    "Lyophyllum aggregatum",
     "? cinerascens Bull. ex St Amans",
     "Agaricus aggregatus Schaeff.",
     "Agaricus aggregatus var. parvus Fr.",
@@ -6302,7 +6600,7 @@
    "id": "panaeolus-sphinctrinus",
    "scientificName": "Panaeolus sphinctrinus",
    "name": {
-    "fr": "Panéole papilionacé"
+    "fr": null
    },
    "aliases": [
     "Agaricus campanulatus Bull.",
@@ -6667,7 +6965,7 @@
    "id": "podostroma-cornu-damae",
    "scientificName": "Podostroma cornu-damae",
    "name": {
-    "fr": "Trichoderma cornu-damae"
+    "fr": null
    },
    "aliases": [
     "Hypocrea cornu-damae Pat.",
@@ -6725,7 +7023,6 @@
     "fr": "Polypore en ombelle"
    },
    "aliases": [
-    "Polyporus ombellatus",
     "Boletus polycephalus Pers. ex Krombh.",
     "Boletus polycephalus Pers., 1801",
     "Boletus ramosissimus Scop.",
@@ -6799,9 +7096,9 @@
     "fr": "Clavaire choux-fleur"
    },
    "aliases": [
-    "clavaire chou-fleur",
-    "clavaire à pointes roses",
-    "ramaire chou-fleur",
+    "Clavaire chou-fleur",
+    "Clavaire à pointes roses",
+    "Ramaire chou-fleur",
     "Clavaria acroporphyrea Schaeff., 1774",
     "Clavaria acroporphyria Schaeff., 1776",
     "Clavaria botrytis Fr.",
@@ -6994,6 +7291,60 @@
    "sheet": "species/russula-crustosa.json"
   },
   {
+   "id": "russula-cyanoxantha",
+   "scientificName": "Russula cyanoxantha",
+   "name": {
+    "fr": "Russule charbonnière"
+   },
+   "aliases": [
+    "Russule charbonniere",
+    "Agaricus cyanoxanthus Schaeff.",
+    "Agaricus lividus var. angustatus Pers., 1801",
+    "Agaricus pectinatus var. cyanoxanthus (Schaeff.) Duby",
+    "Hypophyllum virens Paulet",
+    "Russula angustata (Pers.) Cooke",
+    "Russula cutefracta Cooke",
+    "Russula cutifracta Cooke",
+    "Russula cyanoxantha f. cutefracta (Cooke) Sarnari",
+    "Russula cyanoxantha f. pallida Singer",
+    "Russula cyanoxantha f. peltereaui Singer",
+    "Russula cyanoxantha subsp. cutefracta (Cooke) Sarnari, 1992",
+    "Russula cyanoxantha subsp. pallida Singer, 1923",
+    "Russula cyanoxantha subsp. peltereaui (Singer) Anon.",
+    "Russula cyanoxantha var. cremeoalba Derbsch & Schmitt",
+    "Russula cyanoxantha var. cutefracta (Cooke) Sarnari",
+    "Russula cyanoxantha var. cyanoxantha",
+    "Russula cyanoxantha var. flavoviridis (Romagn.) Sarnari",
+    "Russula cyanoxantha var. hondurensis Anon.",
+    "Russula cyanoxantha var. pallida (Singer) Cooke",
+    "Russula cyanoxantha var. peltereaui (Singer) Anon.",
+    "Russula cyanoxantha var. peltereaui (Singer) Konrad & Maubl.",
+    "Russula cyanoxantha var. peltereaui Maire",
+    "Russula cyanoxantha var. subacerba Reumaux",
+    "Russula cyanoxantha var. variata (Banning) Singer",
+    "Russula flavoviridis Romagn.",
+    "Russula furcata (Fr.) Fr.",
+    "Russula lilacina Quél.",
+    "Russula lilacina Quél. ex Gillet",
+    "Russula peltereaui (Singer) Moreau",
+    "Russula subacerba (Reumaux) Bon",
+    "Russula variata Banning",
+    "Russula vesca var. cyanoxantha (Schaeff.) Fr."
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "photo": "photos/russula-cyanoxantha.webp",
+   "sheet": "species/russula-cyanoxantha.json"
+  },
+  {
    "id": "russula-emetica",
    "scientificName": "Russula emetica",
    "name": {
@@ -7168,10 +7519,9 @@
    "id": "russula-nigricans",
    "scientificName": "Russula nigricans",
    "name": {
-    "fr": "Russule brûlée"
+    "fr": "Russule noircissante"
    },
    "aliases": [
-    "Russule noircissante",
     "Agaricus adustus Pers.",
     "Agaricus adustus var. crassus Alb. & Schwein., 1805",
     "Agaricus adustus var. elephantinus (Bolton) Fr.",
@@ -7212,14 +7562,44 @@
    "sheet": "species/russula-nigricans.json"
   },
   {
+   "id": "russula-vesca",
+   "scientificName": "Russula vesca",
+   "name": {
+    "fr": "Russule vieux-rose"
+   },
+   "aliases": [
+    "Russule comestible",
+    "Russula heterophylla var. vesca (Fr.) Bohus & Babos, 1960",
+    "Russula heterophylla var. vesca (Fr.) Melz. & Zvára",
+    "Russula mitis Rea",
+    "Russula vesca f. lactea Anon.",
+    "Russula vesca f. pectinata Britzelm.",
+    "Russula vesca f. tenuis Jul.Schäff.",
+    "Russula vesca f. viridata Singer",
+    "Russula vesca var. alba Derbsch & Schmitt",
+    "Russula vesca var. major Bon",
+    "Russula vesca var. neglecta Singer",
+    "Russula vesca var. romellii Singer"
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "photo": "photos/russula-vesca.webp",
+   "sheet": "species/russula-vesca.json"
+  },
+  {
    "id": "russula-viridirubrolimbata",
    "scientificName": "Russula viridirubrolimbata",
    "name": {
-    "fr": "Palomet"
+    "fr": "Palomet bicolore"
    },
    "aliases": [
-    "Russule verdoyante",
-    "Palomet bicolore",
     "Agaricus integer var. virescens (Schaeff.) Harzer",
     "Agaricus pectinatus var. virescens (Schaeff.) Duby",
     "Agaricus virescens Schaeff.",
@@ -7444,10 +7824,9 @@
    "id": "sparassis-crispa",
    "scientificName": "Sparassis crispa",
    "name": {
-    "fr": "Sparassis crépu"
+    "fr": "Clavaire crépue"
    },
    "aliases": [
-    "Clavaire crépue",
     "Morille des pins",
     "Clavaria crispa (Scop.) Sacc.",
     "Clavaria crispa Wulfen",
@@ -7578,13 +7957,56 @@
    "sheet": "species/suillus-americanus.json"
   },
   {
+   "id": "suillus-luteus",
+   "scientificName": "Suillus luteus",
+   "name": {
+    "fr": "Nonnette voilée"
+   },
+   "aliases": [
+    "Nonette voilée",
+    "Cèpe jaune",
+    "Bolet jaune",
+    "Boletopsis lutea (L.) Henn.",
+    "Boletus annularius Bull., 1791",
+    "Boletus luteus Fr.",
+    "Boletus luteus Grev.",
+    "Boletus luteus L.",
+    "Boletus luteus f. volvacea Buchs & Ulbr.",
+    "Boletus luteus var. sericeus Fr.",
+    "Boletus luteus var. subconicus Velen.",
+    "Boletus luteus var. virgatus Fr.",
+    "Boletus volvatus Batsch",
+    "Cricunopus luteus (L.) P.Karst.",
+    "Ixocomus luteus (L.) Quél.",
+    "SH1555244.08FU",
+    "SH3723588.08FU",
+    "Solenia lutea (L.) Kuntze",
+    "Suillus annulatus Poiret",
+    "Suillus luteus (L.) Gray",
+    "Suillus luteus f. albus Wasser & Soldatova",
+    "Suillus luteus f. decolorans Estadès & Lannoy",
+    "Suillus luteus f. ochraceobrunneolus Estadès & Lannoy",
+    "Suillus luteus var. albus Wasser & Soldatova",
+    "Viscipellis lutea (L.) Quél."
+   ],
+   "edibility": "unknown",
+   "ecology": [],
+   "season": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "photo": "photos/suillus-luteus.webp",
+   "sheet": "species/suillus-luteus.json"
+  },
+  {
    "id": "suillus-sibiricus",
    "scientificName": "Suillus sibiricus",
    "name": {
-    "fr": "Bolet d'Amérique"
+    "fr": "Bolet de sibérie"
    },
    "aliases": [
-    "Bolet de l'arolle",
     "Boletus americanus Peck",
     "Boletus sibiricus (Singer) A.H.Sm.",
     "Ixocomus americanus (Peck) E.-J.Gilbert",
@@ -7734,7 +8156,6 @@
     "fr": "Guépinie en helvelle"
    },
    "aliases": [
-    "Guepinia helvelloides",
     "Guepinia rufa (Jacq.) Beck",
     "Gyrocephalus helvelloides (DC.) Keissl.",
     "Gyrocephalus rufus (Jacq.) Bref.",
@@ -8008,8 +8429,6 @@
     "Bise d'hiver",
     "Noirot",
     "Nératou",
-    "Tricholoma protentosum",
-    "Gyrophila sejuncta var. portentosa",
     "Gyrophila portentosa",
     "Melanoleuca portentosa",
     "Agaricus portentosus",
@@ -8186,11 +8605,11 @@
    "id": "tuber-brumale",
    "scientificName": "Tuber brumale",
    "name": {
-    "fr": "Truffe"
+    "fr": "Truffe musquée"
    },
    "aliases": [
+    "Truffe",
     "Rougeotte",
-    "Truffe musquée",
     "Hyperrhiza moschata (Bull.) Kuntze",
     "Oogaster brumalis (Vittad.) Corda",
     "Tuber brumale var. gorii Della Maggiora",
@@ -8241,7 +8660,7 @@
     "Truffe du Périgord",
     "Truffe noire du Périgord",
     "Truffe à spore noire",
-    "truffes noires",
+    "Truffes noires",
     "Tuber brumale var. melanosporum (Vittad.) E.Fisch.",
     "Tuber hiemalbum Chatin",
     "Tuber melanosporum var. hiemalbum (Chatin) Della Maggiora",
@@ -8265,10 +8684,10 @@
    "id": "tuber-mesentericum",
    "scientificName": "Tuber mesentericum",
    "name": {
-    "fr": "Truffe"
+    "fr": "Truffe de Lorraine"
    },
    "aliases": [
-    "Truffe de Lorraine",
+    "Truffe",
     "Tuber aestivum var. mesentericum (Vittad.) E.Fisch.",
     "Tuber culinare var. mesentericum (Vittad.) Zobel"
    ],
@@ -8293,7 +8712,7 @@
    "id": "tuber-uncinatum",
    "scientificName": "Tuber uncinatum",
    "name": {
-    "fr": "Truffe d'été"
+    "fr": "Truffe"
    },
    "aliases": [
     "Truffe de Bourgogne",
