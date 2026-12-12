@@ -25,6 +25,15 @@ import 'package:shrooom/features/record/record_controller.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/shroom_map.dart';
 
+class _SeededMapFilter extends MapFilter {
+  _SeededMapFilter(this.initial);
+
+  final String? initial;
+
+  @override
+  String? build() => initial;
+}
+
 class _NoNetworkHttpOverrides extends HttpOverrides {
   @override
   HttpClient createHttpClient(SecurityContext? context) =>
@@ -112,7 +121,7 @@ Future<void> _disposeApp(WidgetTester tester, AppDatabase db) async {
   await db.close();
 }
 
-Widget _mapApp(MapTestEnv env, {Widget? home}) {
+Widget _mapApp(MapTestEnv env, {Widget? home, String? seededFilter}) {
   return ProviderScope(
     overrides: [
       databaseProvider.overrideWithValue(env.db),
@@ -123,6 +132,8 @@ Widget _mapApp(MapTestEnv env, {Widget? home}) {
       currentLocationProvider.overrideWith(
         (ref) async => const LatLng(48.405, 2.701),
       ),
+      if (seededFilter != null)
+        mapFilterProvider.overrideWith(() => _SeededMapFilter(seededFilter)),
     ],
     child: MaterialApp(
       localizationsDelegates: const [
@@ -231,24 +242,12 @@ void main() {
   });
 
   testWidgets(
-    'variante filtrée : puce espèce, retrait → pop vers la carte globale',
+    'variante filtrée : puce espèce, retrait → filtre vidé (plus de pop)',
     (tester) async {
       final semanticsHandle = tester.ensureSemantics();
       final env = await _seededEnv();
 
-      await tester.pumpWidget(
-        _mapApp(
-          env,
-          home: const Scaffold(body: Center(child: Text('Underlying route'))),
-        ),
-      );
-      tester
-          .state<NavigatorState>(find.byType(Navigator))
-          .push(
-            MaterialPageRoute<void>(
-              builder: (_) => MapScreen(speciesFilter: env.speciesId),
-            ),
-          );
+      await tester.pumpWidget(_mapApp(env, seededFilter: env.speciesId));
       await tester.pumpAndSettle();
 
       expect(
@@ -261,10 +260,12 @@ void main() {
       await tester.tap(find.bySemanticsLabel('Remove filter'));
       await tester.pumpAndSettle();
       expect(
-        find.text('Underlying route'),
-        findsOneWidget,
-        reason: 'retirer le filtre revient à la carte globale (pop)',
+        find.bySemanticsLabel('Remove filter'),
+        findsNothing,
+        reason:
+            'retirer le filtre vide le filtre et revient à la carte globale',
       );
+      expect(find.text('Girolle'), findsNothing);
 
       await _disposeApp(tester, env.db);
       semanticsHandle.dispose();

@@ -29,10 +29,17 @@ final speciesProvider = StreamProvider<List<SpeciesEntry>>(
   (ref) => ref.watch(speciesRepositoryProvider).watchAll(),
 );
 
-class MapScreen extends ConsumerStatefulWidget {
-  const MapScreen({super.key, this.speciesFilter});
+class MapFilter extends Notifier<String?> {
+  @override
+  String? build() => null;
 
-  final String? speciesFilter;
+  void set(String? value) => state = value;
+}
+
+final mapFilterProvider = NotifierProvider<MapFilter, String?>(MapFilter.new);
+
+class MapScreen extends ConsumerStatefulWidget {
+  const MapScreen({super.key});
 
   @override
   ConsumerState<MapScreen> createState() => _MapScreenState();
@@ -61,7 +68,6 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   final MapController _mapController = MapController();
   bool _userMoved = false;
   bool _didFitCamera = false;
-  String? _filter;
 
   @override
   void initState() {
@@ -90,7 +96,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final visiblePoints = _visiblePoints(
       spots: spots,
       finds: finds,
-      filter: widget.speciesFilter ?? _filter,
+      filter: ref.read(mapFilterProvider),
     );
     if (visiblePoints.isNotEmpty) {
       _mapController.fitCamera(
@@ -116,12 +122,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   }
 
   void _removeFilter() {
-    if (widget.speciesFilter != null) {
-      final navigator = Navigator.of(context);
-      if (navigator.canPop()) navigator.pop();
-      return;
-    }
-    setState(() => _filter = null);
+    ref.read(mapFilterProvider.notifier).set(null);
   }
 
   Future<void> _openFilterSheet() async {
@@ -156,9 +157,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
                       color: null,
                       onTap: () {
                         Navigator.pop(sheetContext);
-                        if (widget.speciesFilter == null) {
-                          setState(() => _filter = null);
-                        }
+                        ref.read(mapFilterProvider.notifier).set(null);
                       },
                     ),
                     for (final entry in species)
@@ -167,9 +166,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
                         color: SpotPalette.colorFor(entry.id, species),
                         onTap: () {
                           Navigator.pop(sheetContext);
-                          if (widget.speciesFilter == null) {
-                            setState(() => _filter = entry.id);
-                          }
+                          ref.read(mapFilterProvider.notifier).set(entry.id);
                         },
                       ),
                   ],
@@ -301,13 +298,18 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     ref.listen(spotsProvider, (_, _) => _maybeFitCamera());
     ref.listen(findsProvider, (_, _) => _maybeFitCamera());
     ref.listen(currentLocationProvider, (_, _) => _maybeFitCamera());
+    ref.listen(mapFilterProvider, (_, _) {
+      _userMoved = false;
+      _didFitCamera = false;
+      _maybeFitCamera();
+    });
 
     final spots = ref.watch(spotsProvider).value ?? const <SpotWithParts>[];
     final finds = ref.watch(findsProvider).value ?? const <FindWithDetails>[];
     final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
     final userLocation = ref.watch(currentLocationProvider).value;
 
-    final effectiveFilter = widget.speciesFilter ?? _filter;
+    final effectiveFilter = ref.watch(mapFilterProvider);
     final dominantBySpot = _dominantSpeciesBySpot(finds);
     final filterSpecies = effectiveFilter == null
         ? null
