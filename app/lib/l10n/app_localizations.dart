@@ -259,8 +259,8 @@ abstract class AppLocalizations {
   /// No description provided for @recordStep1Subtitle.
   ///
   /// In fr, this message translates to:
-  /// **'Optionnelles — prenez-en autant que vous voulez : une par champignon, ou plusieurs angles.'**
-  String get recordStep1Subtitle;
+  /// **'Optionnelles — jusqu’à {max} photos, prises ou choisies dans la galerie : une par champignon, ou plusieurs angles.'**
+  String recordStep1Subtitle(int max);
 
   /// No description provided for @recordTakePhoto.
   ///
@@ -534,7 +534,7 @@ abstract class AppLocalizations {
   /// No description provided for @harvestUncertainLabel.
   ///
   /// In fr, this message translates to:
-  /// **'Identification incertaine'**
+  /// **'Identification à vérifier'**
   String get harvestUncertainLabel;
 
   /// No description provided for @harvestNoLocation.
@@ -618,7 +618,7 @@ abstract class AppLocalizations {
   /// Spot page
   ///
   /// In fr, this message translates to:
-  /// **'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.'**
+  /// **'Voulez-vous vraiment supprimer ce spot ? Ses récoltes conserveront leur position et resteront dans le journal.'**
   String get spotDeleteConfirm;
 
   /// Spot page: shape row of the edit sheet, then title of the shape editor
@@ -816,7 +816,7 @@ abstract class AppLocalizations {
   /// No description provided for @catalogueLoadError.
   ///
   /// In fr, this message translates to:
-  /// **'Le guide des espèces n’a pas pu être chargé.'**
+  /// **'Le catalogue n’a pas pu être chargé.'**
   String get catalogueLoadError;
 
   /// No description provided for @catalogueRetry.
@@ -1070,6 +1070,36 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Photo : {author} · {license} · Wikimedia Commons{modified, select, yes{ (redimensionnée)} other{}}'**
   String sheetPhotoCredit(String author, String license, String modified);
+
+  /// No description provided for @sheetSourceEntry.
+  ///
+  /// In fr, this message translates to:
+  /// **'{source} — « {title} »'**
+  String sheetSourceEntry(String source, String title);
+
+  /// No description provided for @sheetSeasonSummary.
+  ///
+  /// In fr, this message translates to:
+  /// **'{months} · {source}'**
+  String sheetSeasonSummary(String months, String source);
+
+  /// No description provided for @sheetListSeparator.
+  ///
+  /// In fr, this message translates to:
+  /// **' · '**
+  String get sheetListSeparator;
+
+  /// No description provided for @sheetSeasonRangeSeparator.
+  ///
+  /// In fr, this message translates to:
+  /// **', '**
+  String get sheetSeasonRangeSeparator;
+
+  /// Map: shown when active filters hide every spot and harvest
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun spot ne correspond aux filtres.'**
+  String get mapNoMatch;
 
   /// No description provided for @sheetLinkError.
   ///

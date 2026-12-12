@@ -14,6 +14,7 @@ import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../species/species_screen.dart';
 import 'catalog_favorite_button.dart';
+import 'catalog_image_placeholder.dart';
 import 'edibility_presentation.dart';
 
 class SpeciesSheetScreen extends ConsumerWidget {
@@ -179,16 +180,6 @@ class _SheetViewState extends State<_SheetView> {
         ],
         const SizedBox(height: 15),
         _EdibilityBanner(edibility: sheet.edibility),
-        const SizedBox(height: 10),
-        Text(
-          l10n.sheetSafetyWarning,
-          style: const TextStyle(
-            fontSize: 13.5,
-            fontWeight: FontWeight.w600,
-            color: AppColors.muted,
-            height: 1.45,
-          ),
-        ),
         const SizedBox(height: 14),
         _PhotoGallery(key: ObjectKey(sheet.photos), photos: sheet.photos),
         const SizedBox(height: 14),
@@ -211,6 +202,16 @@ class _SheetViewState extends State<_SheetView> {
           const SizedBox(height: 14),
           section,
         ],
+        const SizedBox(height: 14),
+        Text(
+          l10n.sheetSafetyWarning,
+          style: const TextStyle(
+            fontSize: 13.5,
+            fontWeight: FontWeight.w600,
+            color: AppColors.muted,
+            height: 1.45,
+          ),
+        ),
         const SizedBox(height: 14),
         _SourcesCard(sheet: sheet),
       ],
@@ -346,9 +347,10 @@ class _PhotoGalleryState extends State<_PhotoGallery>
           text: l10n.sheetPhotoCredit(
             current.author,
             current.license,
-            current.modified ? 'yes' : 'no',
+            (current.modified ? _Modified.yes : _Modified.no).name,
           ),
           url: current.source,
+          layout: _LinkLayout.centered,
         ),
       ],
     );
@@ -371,55 +373,84 @@ class _SheetPhoto extends StatelessWidget {
   }
 }
 
+enum _Modified { yes, no }
+
 class _MissingPhoto extends StatelessWidget {
   const _MissingPhoto();
 
   @override
   Widget build(BuildContext context) {
-    return Semantics(
-      label: AppLocalizations.of(context).sheetPhotoMissing,
-      child: Container(
-        height: 180,
-        decoration: const BoxDecoration(
-          color: AppColors.surfaceAlt,
-          borderRadius: BorderRadius.all(Radius.circular(AppRadius.lg)),
-        ),
-        child: const Center(
-          child: ShroomIcon('mushroom-large', size: 48, color: AppColors.muted),
-        ),
-      ),
+    return CatalogImagePlaceholder(
+      height: 180,
+      radius: AppRadius.lg,
+      icon: 'mushroom-large',
+      iconSize: 48,
+      semanticLabel: AppLocalizations.of(context).sheetPhotoMissing,
     );
   }
 }
 
+enum _LinkLayout { centered, chevron }
+
 class _LinkLine extends StatelessWidget {
-  const _LinkLine({required this.text, required this.url});
+  const _LinkLine({
+    required this.text,
+    required this.url,
+    this.layout = _LinkLayout.chevron,
+  });
 
   final String text;
   final String url;
+  final _LinkLayout layout;
 
   @override
   Widget build(BuildContext context) {
     return Semantics(
       link: true,
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(minHeight: 48),
-        child: InkWell(
-          onTap: () => _openLink(context, url),
-          child: Center(
-            child: Text(
-              text,
-              style: const TextStyle(
-                fontSize: 13,
-                fontWeight: FontWeight.w600,
-                color: AppColors.muted,
-                height: 1.4,
-                decoration: TextDecoration.underline,
-                decorationColor: AppColors.lineStrong,
+      child: InkWell(
+        onTap: () => _openLink(context, url),
+        borderRadius: BorderRadius.circular(6),
+        child: switch (layout) {
+          _LinkLayout.centered => ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 48),
+            child: Center(
+              child: Text(
+                text,
+                style: const TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w600,
+                  color: AppColors.muted,
+                  height: 1.4,
+                  decoration: TextDecoration.underline,
+                  decorationColor: AppColors.lineStrong,
+                ),
               ),
             ),
           ),
-        ),
+          _LinkLayout.chevron => Padding(
+            padding: const EdgeInsets.symmetric(vertical: 2),
+            child: Row(
+              spacing: 6,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  child: Text(
+                    text,
+                    style: Theme.of(context).textTheme.bodySmall,
+                  ),
+                ),
+                const Padding(
+                  padding: EdgeInsets.only(top: 2),
+                  child: ShroomIcon(
+                    'chevron-right',
+                    size: 16,
+                    color: AppColors.muted,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        },
       ),
     );
   }
@@ -462,7 +493,7 @@ class _EdibilityBanner extends StatelessWidget {
           ),
           if (flags.isNotEmpty)
             Text(
-              flags.join(' · '),
+              flags.join(l10n.sheetListSeparator),
               style: TextStyle(
                 fontSize: 14,
                 fontWeight: FontWeight.w700,
@@ -521,7 +552,7 @@ class _FactsCard extends StatelessWidget {
                 [
                   for (final ecology in sheet.ecology)
                     ecologyLabel(l10n, ecology),
-                ].join(' · '),
+                ].join(l10n.sheetListSeparator),
                 style: Theme.of(context).textTheme.bodyMedium,
               ),
             ],
@@ -532,12 +563,14 @@ class _FactsCard extends StatelessWidget {
   }
 }
 
+List<String> _monthNames(AppLocalizations l10n) => [
+  for (var month = 1; month <= 12; month++)
+    DateFormat.MMMM(l10n.localeName).format(DateTime(2024, month)),
+];
+
 String _seasonSummary(BuildContext context, SeasonInfo season) {
   final l10n = AppLocalizations.of(context);
-  final names = [
-    for (var month = 1; month <= 12; month++)
-      DateFormat.MMMM(l10n.localeName).format(DateTime(2024, month)),
-  ];
+  final names = _monthNames(l10n);
   final ranges = [
     for (final (from, to) in seasonRanges(season.months))
       from == to
@@ -549,7 +582,10 @@ String _seasonSummary(BuildContext context, SeasonInfo season) {
   final region = season.region == 'Europe'
       ? l10n.sheetSeasonRegionEurope
       : l10n.sheetSeasonRegionWorld;
-  return '${ranges.join(', ')} · ${l10n.sheetSeasonSource(total, region)}';
+  return l10n.sheetSeasonSummary(
+    ranges.join(l10n.sheetSeasonRangeSeparator),
+    l10n.sheetSeasonSource(total, region),
+  );
 }
 
 class _FactLabel extends StatelessWidget {
@@ -578,7 +614,7 @@ class _SeasonStrip extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context);
+    final names = _monthNames(AppLocalizations.of(context));
     return ExcludeSemantics(
       child: Row(
         spacing: 3,
@@ -595,10 +631,7 @@ class _SeasonStrip extends StatelessWidget {
                   borderRadius: BorderRadius.circular(6),
                 ),
                 child: Text(
-                  DateFormat.MMM(l10n.localeName)
-                      .format(DateTime(2024, month))
-                      .substring(0, 1)
-                      .toUpperCase(),
+                  names[month - 1].substring(0, 1).toUpperCase(),
                   style: TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.w800,
@@ -639,12 +672,6 @@ class _TextSection extends StatelessWidget {
     final article = articleUrl;
     return article != null && url.startsWith('$article#cite_note');
   }
-
-  static const _titleStyle = TextStyle(
-    fontSize: 16,
-    fontWeight: FontWeight.w800,
-    color: AppColors.ink,
-  );
 
   List<Widget> _body(BuildContext context) {
     final theme = Theme.of(context);
@@ -700,7 +727,10 @@ class _TextSection extends StatelessWidget {
           tilePadding: const EdgeInsets.fromLTRB(16, 4, 12, 4),
           childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
           expandedCrossAxisAlignment: CrossAxisAlignment.start,
-          title: Text(title ?? '', style: _titleStyle),
+          title: Text(
+            title ?? '',
+            style: Theme.of(context).textTheme.titleMedium,
+          ),
           children: _body(context),
         ),
       );
@@ -712,7 +742,8 @@ class _TextSection extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           spacing: 8,
           children: [
-            if (title != null) Text(title!, style: _titleStyle),
+            if (title != null)
+              Text(title!, style: Theme.of(context).textTheme.titleMedium),
             ..._body(context),
           ],
         ),
@@ -774,15 +805,14 @@ class _SourcesCard extends StatelessWidget {
           children: [
             Text(
               l10n.sheetSources,
-              style: const TextStyle(
-                fontSize: 16,
-                fontWeight: FontWeight.w800,
-                color: AppColors.ink,
-              ),
+              style: Theme.of(context).textTheme.titleMedium,
             ),
             if (textSource != null)
-              _SourceLine(
-                text: '${l10n.sheetSourceTexts} — « ${textSource.title} »',
+              _LinkLine(
+                text: l10n.sheetSourceEntry(
+                  l10n.sheetSourceTexts,
+                  textSource.title,
+                ),
                 url: textSource.url,
               )
             else
@@ -791,50 +821,12 @@ class _SourcesCard extends StatelessWidget {
                 style: Theme.of(context).textTheme.bodySmall,
               ),
             for (final source in edibilitySources.entries)
-              _SourceLine(text: source.key, url: source.value),
+              _LinkLine(text: source.key, url: source.value),
             Text(
               l10n.sheetSourceNames,
               style: Theme.of(context).textTheme.bodySmall,
             ),
           ],
-        ),
-      ),
-    );
-  }
-}
-
-class _SourceLine extends StatelessWidget {
-  const _SourceLine({required this.text, required this.url});
-
-  final String text;
-  final String url;
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      link: true,
-      child: InkWell(
-        onTap: () => _openLink(context, url),
-        borderRadius: BorderRadius.circular(6),
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 2),
-          child: Row(
-            spacing: 6,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Expanded(
-                child: Text(text, style: Theme.of(context).textTheme.bodySmall),
-              ),
-              const Padding(
-                padding: EdgeInsets.only(top: 2),
-                child: ShroomIcon(
-                  'chevron-right',
-                  size: 16,
-                  color: AppColors.muted,
-                ),
-              ),
-            ],
-          ),
         ),
       ),
     );

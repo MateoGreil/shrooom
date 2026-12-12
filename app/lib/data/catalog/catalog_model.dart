@@ -46,6 +46,15 @@ String foldText(String text) {
 
 enum CatalogEcology { mycorrhizal, saprotrophic, parasitic }
 
+List<String> _strings(Map<String, dynamic> json, String key) => [
+  for (final value in json[key] as List? ?? const []) value as String,
+];
+
+List<CatalogEcology> _ecology(Map<String, dynamic> json) => [
+  for (final value in _strings(json, 'ecology'))
+    CatalogEcology.values.byName(value),
+];
+
 class CatalogNames {
   const CatalogNames({this.fr});
 
@@ -92,14 +101,9 @@ class CatalogSpecies {
     id: json['id'] as String,
     scientificName: json['scientificName'] as String,
     name: CatalogNames.fromJson(json['name'] as Map<String, dynamic>? ?? {}),
-    aliases: [
-      for (final alias in json['aliases'] as List? ?? const []) alias as String,
-    ],
+    aliases: _strings(json, 'aliases'),
     edibility: CatalogEdibility.values.byName(json['edibility'] as String),
-    ecology: [
-      for (final value in json['ecology'] as List? ?? const [])
-        CatalogEcology.values.byName(value as String),
-    ],
+    ecology: _ecology(json),
     season: [
       for (final month in json['season'] as List? ?? const []) month as int,
     ],
@@ -127,7 +131,7 @@ class EdibilityVote {
     source: json['source'] as String,
     value: json['value'] as String,
     statement: json['statement'] as String?,
-    references: List<String>.from(json['references'] as List? ?? const []),
+    references: _strings(json, 'references'),
   );
 
   String? get sourceUrl {
@@ -160,9 +164,7 @@ class SpeciesEdibility {
       SpeciesEdibility(
         value: CatalogEdibility.values.byName(json['value'] as String),
         conflict: json['conflict'] as bool,
-        flags: [
-          for (final flag in json['flags'] as List? ?? const []) flag as String,
-        ],
+        flags: _strings(json, 'flags'),
         votes: [
           for (final vote in json['votes'] as List? ?? const [])
             EdibilityVote.fromJson(vote as Map<String, dynamic>),
@@ -286,10 +288,7 @@ class SpeciesSheet {
       edibility: SpeciesEdibility.fromJson(
         json['edibility'] as Map<String, dynamic>,
       ),
-      ecology: [
-        for (final value in json['ecology'] as List? ?? const [])
-          CatalogEcology.values.byName(value as String),
-      ],
+      ecology: _ecology(json),
       season: json['season'] == null
           ? null
           : SeasonInfo.fromJson(json['season'] as Map<String, dynamic>),
@@ -305,10 +304,7 @@ class SpeciesSheet {
           : TextSource.fromJson(
               sources['frenchWikipedia'] as Map<String, dynamic>,
             ),
-      warnings: [
-        for (final warning in quality['warnings'] as List? ?? const [])
-          warning as String,
-      ],
+      warnings: _strings(quality, 'warnings'),
       texts: Map<String, String>.from(texts['fr'] as Map? ?? const {}),
       formattedTexts: {
         if (formattedFrench != null)

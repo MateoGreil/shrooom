@@ -276,7 +276,7 @@ void main() {
 
     expect(attempts, 1);
     expect(
-      find.text('Le guide des espèces n’a pas pu être chargé.'),
+      find.text('Le catalogue n’a pas pu être chargé.'),
       findsOneWidget,
     );
     expect(find.text('Réessayer'), findsOneWidget);
@@ -289,7 +289,7 @@ void main() {
     expect(find.text('2 espèces'), findsOneWidget);
     expect(find.text('Amanite phalloïde'), findsOneWidget);
     expect(
-      find.text('Le guide des espèces n’a pas pu être chargé.'),
+      find.text('Le catalogue n’a pas pu être chargé.'),
       findsNothing,
     );
 

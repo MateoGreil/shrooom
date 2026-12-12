@@ -1241,4 +1241,36 @@ void main() {
 
     await _disposeApp(tester, env.db);
   });
+
+  testWidgets('filtres sans résultat : message « aucun spot »', (tester) async {
+    final env = await _seededEnv();
+
+    await tester.pumpWidget(
+      _mapApp(
+        env,
+        catalog: [fixtureGirolle],
+        seededFilters: const MapFilters(edibility: CatalogEdibility.deadly),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Aucun spot ne correspond aux filtres.'), findsOneWidget);
+
+    await _disposeApp(tester, env.db);
+  });
+
+  testWidgets('filtre avec résultats : pas de message « aucun spot »', (
+    tester,
+  ) async {
+    final env = await _seededEnv();
+
+    await tester.pumpWidget(
+      _mapApp(env, seededFilters: MapFilters(speciesId: env.speciesId)),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.text('Aucun spot ne correspond aux filtres.'), findsNothing);
+
+    await _disposeApp(tester, env.db);
+  });
 }

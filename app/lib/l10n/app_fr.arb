@@ -27,7 +27,12 @@
   "recordStepSpecies": "Espèce",
   "recordStepLocation": "Lieu",
   "recordStep1Title": "Ajoutez des photos",
-  "recordStep1Subtitle": "Optionnelles — prenez-en autant que vous voulez : une par champignon, ou plusieurs angles.",
+  "recordStep1Subtitle": "Optionnelles — jusqu’à {max} photos, prises ou choisies dans la galerie : une par champignon, ou plusieurs angles.",
+  "@recordStep1Subtitle": {
+    "placeholders": {
+      "max": {"type": "int"}
+    }
+  },
   "recordTakePhoto": "Prendre une photo",
   "recordPickFromGallery": "Choisir dans la galerie",
   "recordStep2Title": "Quelle espèce avez-vous trouvée ?",
@@ -72,7 +77,7 @@
   "harvestDeleteConfirm": "Supprimer cette récolte ? Cette action est définitive.",
   "harvestQuantity": "Quantité",
   "harvestSpeciesLabel": "Espèce",
-  "harvestUncertainLabel": "Identification incertaine",
+  "harvestUncertainLabel": "Identification à vérifier",
   "harvestNoLocation": "Aucune localisation",
   "harvestAddPhoto": "Ajouter une photo",
   "harvestEditPosition": "Modifier la position",
@@ -125,7 +130,7 @@
   "@spotDelete": {
     "description": "Spot page"
   },
-  "spotDeleteConfirm": "Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.",
+  "spotDeleteConfirm": "Voulez-vous vraiment supprimer ce spot ? Ses récoltes conserveront leur position et resteront dans le journal.",
   "@spotDeleteConfirm": {
     "description": "Spot page"
   },
@@ -247,7 +252,7 @@
   "catalogueFavoriteSaveError": "Impossible de modifier les favoris. Réessayez.",
   "catalogueFavoritesEmpty": "Aucun favori pour le moment. Touchez l’étoile d’une espèce pour l’ajouter.",
   "catalogueEmpty": "Aucune espèce ne correspond à la recherche.",
-  "catalogueLoadError": "Le guide des espèces n’a pas pu être chargé.",
+  "catalogueLoadError": "Le catalogue n’a pas pu être chargé.",
   "catalogueRetry": "Réessayer",
   "edibilityEdible": "Comestible",
   "edibilityPoisonous": "Toxique",
@@ -314,6 +319,26 @@
       "license": {"type": "String"},
       "modified": {"type": "String"}
     }
+  },
+  "sheetSourceEntry": "{source} — « {title} »",
+  "@sheetSourceEntry": {
+    "placeholders": {
+      "source": {"type": "String"},
+      "title": {"type": "String"}
+    }
+  },
+  "sheetSeasonSummary": "{months} · {source}",
+  "@sheetSeasonSummary": {
+    "placeholders": {
+      "months": {"type": "String"},
+      "source": {"type": "String"}
+    }
+  },
+  "sheetListSeparator": " · ",
+  "sheetSeasonRangeSeparator": ", ",
+  "mapNoMatch": "Aucun spot ne correspond aux filtres.",
+  "@mapNoMatch": {
+    "description": "Map: shown when active filters hide every spot and harvest"
   },
   "sheetLinkError": "Impossible d’ouvrir le lien.",
   "sheetLoadError": "Cette fiche n’a pas pu être chargée."

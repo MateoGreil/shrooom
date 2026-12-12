@@ -11,6 +11,7 @@ import '../../shared/widgets/search_field.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_back_button.dart';
 import 'catalog_favorite_button.dart';
+import 'catalog_image_placeholder.dart';
 import 'edibility_presentation.dart';
 import 'species_sheet_screen.dart';
 import 'status_filter_chips.dart';
@@ -154,6 +155,7 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
                 filterCatalog(value, query, month, favoriteIds: favoriteIds),
               ),
               filtering: query.isActive,
+              total: value.length,
               noFavorites:
                   query.favoritesOnly &&
                   !value.any((species) => favoriteIds.contains(species.id)),
@@ -205,11 +207,8 @@ class _Message extends ConsumerWidget {
               _MessageKey.noFavorites => l10n.catalogueFavoritesEmpty,
             },
             textAlign: TextAlign.center,
-            style: const TextStyle(
-              fontSize: 15,
-              color: AppColors.muted,
-              height: 1.5,
-            ),
+            style: Theme.of(context).textTheme.bodyMedium!
+                .copyWith(color: AppColors.muted, height: 1.5),
           ),
           if (textKey == _MessageKey.loadError) ...[
             const SizedBox(height: 16),
@@ -263,6 +262,7 @@ class _Results extends StatelessWidget {
   const _Results({
     required this.species,
     required this.filtering,
+    required this.total,
     required this.noFavorites,
     required this.onSelected,
     this.onInfo,
@@ -270,6 +270,7 @@ class _Results extends StatelessWidget {
 
   final List<CatalogSpecies> species;
   final bool filtering;
+  final int total;
   final bool noFavorites;
   final ValueChanged<CatalogSpecies> onSelected;
   final ValueChanged<CatalogSpecies>? onInfo;
@@ -284,12 +285,14 @@ class _Results extends StatelessWidget {
         ),
       );
     }
+    final showCount = filtering && species.length != total;
     return ListView.separated(
       padding: const EdgeInsets.fromLTRB(16, 2, 16, 24),
-      itemCount: species.length + (filtering ? 1 : 0),
-      separatorBuilder: (_, index) => SizedBox(height: index == 0 ? 8 : 10),
+      itemCount: species.length + (showCount ? 1 : 0),
+      separatorBuilder: (_, index) =>
+          SizedBox(height: showCount && index == 0 ? 8 : 10),
       itemBuilder: (context, index) {
-        if (filtering) {
+        if (showCount) {
           if (index == 0) return _ResultCount(count: species.length);
           index -= 1;
         }
@@ -318,11 +321,8 @@ class _ResultCount extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 4),
       child: Text(
         l10n.speciesCount(count),
-        style: const TextStyle(
-          fontSize: 14,
-          fontWeight: FontWeight.w400,
-          color: AppColors.muted,
-        ),
+        style: Theme.of(context).textTheme.bodySmall!
+            .copyWith(fontSize: 14, fontWeight: FontWeight.w400),
       ),
     );
   }
@@ -345,6 +345,7 @@ class _SpeciesTile extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final shownName = species.displayName;
     final pill = edibilityPillStyle(species.edibility);
+    final textTheme = Theme.of(context).textTheme;
     final subtitle = shownName == species.scientificName
         ? null
         : species.scientificName;
@@ -372,21 +373,16 @@ class _SpeciesTile extends StatelessWidget {
                       shownName,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(
-                        fontSize: 17.5,
-                        fontWeight: FontWeight.w800,
-                        color: AppColors.ink,
-                      ),
+                      style: textTheme.titleMedium!.copyWith(fontSize: 17.5),
                     ),
                     if (subtitle != null)
                       Text(
                         subtitle,
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
+                        style: textTheme.bodySmall!.copyWith(
                           fontSize: 14,
                           fontStyle: FontStyle.italic,
-                          color: AppColors.muted,
                         ),
                       ),
                     Container(
@@ -402,7 +398,7 @@ class _SpeciesTile extends StatelessWidget {
                         edibilityLabel(l10n, species.edibility),
                         maxLines: 1,
                         overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
+                        style: textTheme.labelSmall!.copyWith(
                           fontSize: 12.5,
                           fontWeight: FontWeight.w800,
                           color: pill.foreground,
@@ -439,8 +435,9 @@ class _CatalogThumb extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    const placeholder = CatalogImagePlaceholder(width: 56, height: 56);
     final source = thumbnail ?? photo;
-    if (source == null) return const _MissingThumb();
+    if (source == null) return placeholder;
     return ClipRRect(
       borderRadius: BorderRadius.circular(10),
       child: Image.asset(
@@ -449,26 +446,7 @@ class _CatalogThumb extends StatelessWidget {
         height: 56,
         fit: BoxFit.cover,
         cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
-        errorBuilder: (_, _, _) => const _MissingThumb(),
-      ),
-    );
-  }
-}
-
-class _MissingThumb extends StatelessWidget {
-  const _MissingThumb();
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: 56,
-      height: 56,
-      decoration: const BoxDecoration(
-        color: AppColors.surfaceAlt,
-        borderRadius: BorderRadius.all(Radius.circular(10)),
-      ),
-      child: const Center(
-        child: ShroomIcon('mushroom', size: 24, color: AppColors.muted),
+        errorBuilder: (_, _, _) => placeholder,
       ),
     );
   }

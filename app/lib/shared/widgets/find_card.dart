@@ -80,19 +80,13 @@ class FindSectionTitle extends StatelessWidget {
       children: [
         Text(
           label,
-          style: const TextStyle(
-            fontSize: 16.5,
-            fontWeight: FontWeight.w800,
-            color: AppColors.ink,
-          ),
+          style: Theme.of(context).textTheme.titleMedium!
+              .copyWith(fontSize: 16.5),
         ),
         Text(
           l10n.mushroomCount(count),
-          style: const TextStyle(
-            fontSize: 14,
-            fontWeight: FontWeight.w400,
-            color: AppColors.muted,
-          ),
+          style: Theme.of(context).textTheme.bodySmall!
+              .copyWith(fontSize: 14, fontWeight: FontWeight.w400),
         ),
       ],
     );

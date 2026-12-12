@@ -26,12 +26,14 @@ class MapOverlays extends StatelessWidget {
     required this.onRecenter,
     required this.species,
     this.onOpenFilters,
+    this.showNoMatch = false,
   });
 
   final List<MapFilterChipData> activeFilters;
   final List<SpeciesEntry> species;
   final VoidCallback? onOpenFilters;
   final VoidCallback onRecenter;
+  final bool showNoMatch;
 
   @override
   Widget build(BuildContext context) {
@@ -40,6 +42,7 @@ class MapOverlays extends StatelessWidget {
     return SizedBox.expand(
       child: Stack(
         children: [
+          if (showNoMatch) const Center(child: MapNoMatchMessage()),
           Positioned(
             top: topInset + 10,
             left: 16,
@@ -372,6 +375,30 @@ class MapFab extends StatelessWidget {
               ),
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+class MapNoMatchMessage extends StatelessWidget {
+  const MapNoMatchMessage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return IgnorePointer(
+      child: Container(
+        margin: const EdgeInsets.symmetric(horizontal: 32),
+        padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+        decoration: BoxDecoration(
+          color: AppColors.surface,
+          borderRadius: BorderRadius.circular(AppRadius.md),
+          boxShadow: AppColors.cardShadow,
+        ),
+        child: Text(
+          AppLocalizations.of(context).mapNoMatch,
+          textAlign: TextAlign.center,
+          style: Theme.of(context).textTheme.bodyMedium,
         ),
       ),
     );

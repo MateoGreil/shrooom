@@ -108,8 +108,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get recordStep1Title => 'Ajoutez des photos';
 
   @override
-  String get recordStep1Subtitle =>
-      'Optionnelles — prenez-en autant que vous voulez : une par champignon, ou plusieurs angles.';
+  String recordStep1Subtitle(int max) {
+    return 'Optionnelles — jusqu’à $max photos, prises ou choisies dans la galerie : une par champignon, ou plusieurs angles.';
+  }
 
   @override
   String get recordTakePhoto => 'Prendre une photo';
@@ -259,7 +260,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get harvestSpeciesLabel => 'Espèce';
 
   @override
-  String get harvestUncertainLabel => 'Identification incertaine';
+  String get harvestUncertainLabel => 'Identification à vérifier';
 
   @override
   String get harvestNoLocation => 'Aucune localisation';
@@ -306,7 +307,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get spotDeleteConfirm =>
-      'Le spot est supprimé. Ses récoltes conservent leur position et restent dans le journal.';
+      'Voulez-vous vraiment supprimer ce spot ? Ses récoltes conserveront leur position et resteront dans le journal.';
 
   @override
   String get spotShapeLabel => 'Forme du spot';
@@ -432,8 +433,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get catalogueEmpty => 'Aucune espèce ne correspond à la recherche.';
 
   @override
-  String get catalogueLoadError =>
-      'Le guide des espèces n’a pas pu être chargé.';
+  String get catalogueLoadError => 'Le catalogue n’a pas pu être chargé.';
 
   @override
   String get catalogueRetry => 'Réessayer';
@@ -582,6 +582,25 @@ class AppLocalizationsFr extends AppLocalizations {
     });
     return 'Photo : $author · $license · Wikimedia Commons$_temp0';
   }
+
+  @override
+  String sheetSourceEntry(String source, String title) {
+    return '$source — « $title »';
+  }
+
+  @override
+  String sheetSeasonSummary(String months, String source) {
+    return '$months · $source';
+  }
+
+  @override
+  String get sheetListSeparator => ' · ';
+
+  @override
+  String get sheetSeasonRangeSeparator => ', ';
+
+  @override
+  String get mapNoMatch => 'Aucun spot ne correspond aux filtres.';
 
   @override
   String get sheetLinkError => 'Impossible d’ouvrir le lien.';

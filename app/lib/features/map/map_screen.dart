@@ -416,6 +416,16 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         ),
     ];
 
+    final spotShapes = _spotShapes(
+      spots: spots,
+      dominantBySpot: dominantBySpot,
+      speciesBySpot: speciesBySpot,
+      species: species,
+      allowed: allowed,
+      l10n: l10n,
+    );
+    final markers = _isolatedFindMarkers(finds: finds, allowed: allowed);
+
     return Scaffold(
       bottomNavigationBar: const ShroomTabBar(),
       body: Stack(
@@ -424,15 +434,8 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             controller: _mapController,
             center: userLocation ?? _defaultCenter,
             zoom: _initialZoom,
-            spotShapes: _spotShapes(
-              spots: spots,
-              dominantBySpot: dominantBySpot,
-              speciesBySpot: speciesBySpot,
-              species: species,
-              allowed: allowed,
-              l10n: l10n,
-            ),
-            markers: _isolatedFindMarkers(finds: finds, allowed: allowed),
+            spotShapes: spotShapes,
+            markers: markers,
             userLocation: userLocation,
             onTap: _openSpotAt,
           ),
@@ -441,6 +444,8 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             activeFilters: activeFilters,
             onOpenFilters: _openFilterSheet,
             onRecenter: _recenter,
+            showNoMatch:
+                allowed != null && spotShapes.isEmpty && markers.isEmpty,
           ),
         ],
       ),
@@ -487,8 +492,7 @@ class _SpeciesSheetOption extends StatelessWidget {
             Expanded(
               child: Text(
                 label,
-                style: TextStyle(
-                  fontSize: 16,
+                style: Theme.of(context).textTheme.titleMedium!.copyWith(
                   fontWeight: FontWeight.w700,
                   color: selected ? AppColors.forest : AppColors.ink,
                 ),
@@ -531,11 +535,8 @@ class _MapFilterSheet extends ConsumerWidget {
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 4),
             child: Text(
               l10n.mapFilterByStatus,
-              style: const TextStyle(
-                fontSize: 16.5,
-                fontWeight: FontWeight.w800,
-                color: AppColors.ink,
-              ),
+              style: Theme.of(context).textTheme.titleMedium!
+                  .copyWith(fontSize: 16.5),
             ),
           ),
           Padding(
@@ -555,11 +556,8 @@ class _MapFilterSheet extends ConsumerWidget {
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 4),
             child: Text(
               l10n.mapFilterBySpecies,
-              style: const TextStyle(
-                fontSize: 16.5,
-                fontWeight: FontWeight.w800,
-                color: AppColors.ink,
-              ),
+              style: Theme.of(context).textTheme.titleMedium!
+                  .copyWith(fontSize: 16.5),
             ),
           ),
           _SpeciesSheetOption(

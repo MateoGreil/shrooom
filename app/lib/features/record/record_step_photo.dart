@@ -71,7 +71,7 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
     return RecordStepScaffold(
       step: 0,
       title: l10n.recordStep1Title,
-      subtitle: l10n.recordStep1Subtitle,
+      subtitle: l10n.recordStep1Subtitle(maxRecordPhotos),
       onCancel: widget.onCancel,
       cancelLabel: widget.cancelLabel,
       footer: FlowFooter(
