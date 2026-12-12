@@ -73,6 +73,24 @@ class CatalogSpeciesField extends StatelessWidget {
   }
 }
 
+class CatalogueFilters extends Notifier<CatalogQuery> {
+  @override
+  CatalogQuery build() => const CatalogQuery();
+
+  void search(String value) => state = state.withSearch(value);
+
+  void selectEdibility(CatalogEdibility? value) =>
+      state = state.withEdibility(value);
+
+  void toggleInSeason() => state = state.withInSeason(!state.inSeason);
+
+  void selectFavoritesOnly(bool value) =>
+      state = state.withFavoritesOnly(value);
+}
+
+final catalogueFiltersProvider =
+    NotifierProvider<CatalogueFilters, CatalogQuery>(CatalogueFilters.new);
+
 class CatalogueBrowser extends ConsumerStatefulWidget {
   const CatalogueBrowser({super.key, this.onSelected});
 
@@ -83,8 +101,9 @@ class CatalogueBrowser extends ConsumerStatefulWidget {
 }
 
 class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
-  final _searchController = TextEditingController();
-  CatalogQuery _query = const CatalogQuery();
+  late final _searchController = TextEditingController(
+    text: ref.read(catalogueFiltersProvider).search,
+  );
 
   @override
   void dispose() {
@@ -96,36 +115,32 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
   Widget build(BuildContext context) {
     final index = ref.watch(catalogIndexProvider);
     final month = ref.watch(currentMonthProvider);
+    final query = ref.watch(catalogueFiltersProvider);
     final favorites = ref.watch(catalogFavoriteIdsProvider).value;
     final favoriteIds = favorites ?? const <String>{};
+    final filters = ref.read(catalogueFiltersProvider.notifier);
     return Column(
       children: [
         _CatalogueHeader(
           count: index.value?.length,
           searchController: _searchController,
-          onSearch: (value) =>
-              setState(() => _query = _query.withSearch(value)),
+          onSearch: filters.search,
         ),
         _FilterRow(
-          query: _query,
-          onEdibility: (value) =>
-              setState(() => _query = _query.withEdibility(value)),
-          onInSeason: () =>
-              setState(() => _query = _query.withInSeason(!_query.inSeason)),
-          onFavorites: favorites == null
-              ? null
-              : (value) =>
-                    setState(() => _query = _query.withFavoritesOnly(value)),
+          query: query,
+          onEdibility: filters.selectEdibility,
+          onInSeason: filters.toggleInSeason,
+          onFavorites: favorites == null ? null : filters.selectFavoritesOnly,
         ),
         Expanded(
           child: switch (index) {
             AsyncData(:final value) => _Results(
               species: sortCatalog(
-                filterCatalog(value, _query, month, favoriteIds: favoriteIds),
+                filterCatalog(value, query, month, favoriteIds: favoriteIds),
               ),
-              filtering: _query.isActive,
+              filtering: query.isActive,
               noFavorites:
-                  _query.favoritesOnly &&
+                  query.favoritesOnly &&
                   !value.any((species) => favoriteIds.contains(species.id)),
               onSelected: (species) {
                 FocusScope.of(context).unfocus();
@@ -136,6 +151,12 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
                   onSelected(species);
                 }
               },
+              onInfo: widget.onSelected == null
+                  ? null
+                  : (species) {
+                      FocusScope.of(context).unfocus();
+                      openSpeciesSheet(context, species.id);
+                    },
             ),
             AsyncError() => const _Message(textKey: _MessageKey.loadError),
             _ => const _Message(textKey: _MessageKey.loading),
@@ -148,29 +169,41 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
 
 enum _MessageKey { loading, loadError, empty, noFavorites }
 
-class _Message extends StatelessWidget {
+class _Message extends ConsumerWidget {
   const _Message({required this.textKey});
 
   final _MessageKey textKey;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
     return Padding(
       padding: const EdgeInsets.fromLTRB(24, 40, 24, 24),
-      child: Text(
-        switch (textKey) {
-          _MessageKey.loading => l10n.catalogueLoading,
-          _MessageKey.loadError => l10n.catalogueLoadError,
-          _MessageKey.empty => l10n.catalogueEmpty,
-          _MessageKey.noFavorites => l10n.catalogueFavoritesEmpty,
-        },
-        textAlign: TextAlign.center,
-        style: const TextStyle(
-          fontSize: 15,
-          color: AppColors.muted,
-          height: 1.5,
-        ),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Text(
+            switch (textKey) {
+              _MessageKey.loading => l10n.catalogueLoading,
+              _MessageKey.loadError => l10n.catalogueLoadError,
+              _MessageKey.empty => l10n.catalogueEmpty,
+              _MessageKey.noFavorites => l10n.catalogueFavoritesEmpty,
+            },
+            textAlign: TextAlign.center,
+            style: const TextStyle(
+              fontSize: 15,
+              color: AppColors.muted,
+              height: 1.5,
+            ),
+          ),
+          if (textKey == _MessageKey.loadError) ...[
+            const SizedBox(height: 16),
+            OutlinedButton(
+              onPressed: () => ref.invalidate(catalogIndexProvider),
+              child: Text(l10n.catalogueRetry),
+            ),
+          ],
+        ],
       ),
     );
   }
@@ -276,12 +309,14 @@ class _Results extends StatelessWidget {
     required this.filtering,
     required this.noFavorites,
     required this.onSelected,
+    this.onInfo,
   });
 
   final List<CatalogSpecies> species;
   final bool filtering;
   final bool noFavorites;
   final ValueChanged<CatalogSpecies> onSelected;
+  final ValueChanged<CatalogSpecies>? onInfo;
 
   @override
   Widget build(BuildContext context) {
@@ -303,10 +338,12 @@ class _Results extends StatelessWidget {
           index -= 1;
         }
         final entry = species[index];
+        final onInfo = this.onInfo;
         return _SpeciesTile(
           key: ValueKey(entry.id),
           species: entry,
           onTap: () => onSelected(entry),
+          onInfo: onInfo == null ? null : () => onInfo(entry),
         );
       },
     );
@@ -336,10 +373,16 @@ class _ResultCount extends StatelessWidget {
 }
 
 class _SpeciesTile extends StatelessWidget {
-  const _SpeciesTile({super.key, required this.species, required this.onTap});
+  const _SpeciesTile({
+    super.key,
+    required this.species,
+    required this.onTap,
+    this.onInfo,
+  });
 
   final CatalogSpecies species;
   final VoidCallback onTap;
+  final VoidCallback? onInfo;
 
   @override
   Widget build(BuildContext context) {
@@ -363,7 +406,7 @@ class _SpeciesTile extends StatelessWidget {
           child: Row(
             spacing: 12,
             children: [
-              _CatalogThumb(photo: species.photo),
+              _CatalogThumb(photo: species.photo, thumbnail: species.thumbnail),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -417,6 +460,13 @@ class _SpeciesTile extends StatelessWidget {
                 speciesId: species.id,
                 speciesName: shownName,
               ),
+              if (onInfo != null)
+                IconButton(
+                  tooltip: l10n.catalogueViewSheet(shownName),
+                  color: AppColors.forest,
+                  icon: const Icon(Icons.info_outline_rounded),
+                  onPressed: onInfo,
+                ),
             ],
           ),
         ),
@@ -426,22 +476,22 @@ class _SpeciesTile extends StatelessWidget {
 }
 
 class _CatalogThumb extends StatelessWidget {
-  const _CatalogThumb({this.photo});
+  const _CatalogThumb({this.photo, this.thumbnail});
 
   final String? photo;
+  final String? thumbnail;
 
   @override
   Widget build(BuildContext context) {
-    final photo = this.photo;
-    if (photo == null) return const _MissingThumb();
+    final source = thumbnail ?? photo;
+    if (source == null) return const _MissingThumb();
     return ClipRRect(
       borderRadius: BorderRadius.circular(10),
       child: Image.asset(
-        '${AssetCatalogRepository.assetRoot}/$photo',
+        '${AssetCatalogRepository.assetRoot}/$source',
         width: 56,
         height: 56,
         fit: BoxFit.cover,
-        cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
         errorBuilder: (_, _, _) => const _MissingThumb(),
       ),
     );

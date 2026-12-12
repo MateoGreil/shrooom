@@ -4,7 +4,7 @@ The app bundles generated species sheets in `app/assets/catalogue/`. The sources
 
 ## Scope and sources
 
-The sync discovers species from the French Wikipedia categories *Champignon comestible* and *Champignon toxique*, plus explicit additions in `species_include.txt`. A taxon needs a Wikidata scientific name (`P225`), an active species or subspecies rank (`P105`), and a French Wikipedia article. The list is not exhaustive and does not imply geographic presence in France.
+The sync discovers species from the French Wikipedia categories *Champignon comestible* and *Champignon toxique*, plus explicit additions in `species_include.txt` and taxa resolved from the MNHN and ARS Normandie lists. A taxon needs a Wikidata scientific name (`P225`), an active species or subspecies rank (`P105`), and a French Wikipedia article. The three unresolved ARS names (*Lepiota felina*, *L. grangei*, *L. pseudohelveola*) are explicitly tracked; the catalogue is not exhaustive and does not imply occurrence in France.
 
 | Sheet field | Source | Licence / credit |
 |---|---|---|
@@ -20,7 +20,7 @@ The sync discovers species from the French Wikipedia categories *Champignon come
 
 - A positive category membership is not enough for `edible`. It must be backed by an independently referenced, unqualified Wikidata `P789` edible statement, with a French article available and no conflicting precaution. Unreferenced, deprecated, and Wikipedia-import-only statements do not verify the category.
 - A conditional edible statement or a clear consumption precaution in the French article cannot produce `edible`, even if another statement is unqualified. For example, cooked-only morels are `unknown` unless there is separate evidence of toxicity.
-- An independently supported `deadly` warning takes precedence. The French MNHN list, for instance, confirms this for *Gyromitra esculenta*. A positive category never weakens `poisonous` or `deadly` evidence. If a confirmed edible verdict and a poisonous verdict disagree and there is no lethal warning, the value is `disputed`.
+- `deadly` warnings take precedence, then `poisonous` signals. Unreferenced adverse claims are kept as precautionary signals, never as evidence of edibility. If confirmed edible and poisonous verdicts disagree without a lethal warning or a precaution blocking the positive verdict, the value is `disputed`.
 - With no decisive evidence the value is `unknown`. Neither `unknown` nor `edible` is a consumption recommendation. The catalogue is not a substitute for an expert identification or advice.
 
 `edibility` records the value, flags, conflicts, and votes. Wikidata votes carry the statement ID, rank, and independent reference hashes so a reviewer can locate the exact references without importing their text. French article, MNHN, and ARS votes link to their evidence. Flags are `requiresCooking`, `caution`, `allergenic`, and `choice`.
@@ -31,7 +31,7 @@ The sync discovers species from the French Wikipedia categories *Champignon come
 app/assets/catalogue/
 ├── catalogue.json     # index: licence notice, sources, one short entry per species
 ├── species/<id>.json  # one sheet per species
-└── photos/            # cover and gallery photos, WebP, longest side at most 640 px by default
+└── photos/            # square 160 px thumbnails and WebP galleries (512 px maximum side by default)
 ```
 
 The index holds the fields needed for lists and search. `name`, `text`, and `formattedText` contain only the `fr` key. A missing French vernacular name is `null`; the app can display the scientific name. Aliases also include scientific synonyms. `text.fr` remains the original plaintext extraction and fallback. `formattedText.fr` contains sanitized HTML fragments keyed by `intro`, `description`, `habitat`, `edibility`, `lookalikes`, or `references`, omitting empty excerpts. Both come from the exact revision stored in `sources.frenchWikipedia`; the rich text is not used for edibility decisions.
@@ -42,6 +42,8 @@ The rich excerpts keep original headings and subsections in the selected roles, 
 
 The species `id` is derived from the scientific name. If a species is renamed, add its old id to the app's migration rather than relying on ids never to change.
 
+The sync refuses to replace the bundle when a species would lose edibility severity (for example deadly → poisonous) or disappear from the catalogue, unless its id is passed with `--allow-safety-regression`.
+
 ## Running the sync
 
 Requirements: Python 3.10 or later, Pillow for photos, and pypdf to read the ARS table.
@@ -51,7 +53,7 @@ python3 -m pip install -r catalogue/requirements.txt
 python3 catalogue/tools/sync_catalogue.py
 ```
 
-A gallery import keeps at most ten photos per species: Wikidata primary images first, then files from the species categories. Exact and near-duplicate images (recompressions, resizes, rotations, mirrors) are skipped before counting towards the cap. A full run over the 213 species takes a while; use `--photo-jobs` to download several galleries in parallel. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists counts, warnings, conflicts, and files that could not be downloaded or decoded.
+A gallery import keeps at most ten photos per species: Wikidata primary images first, then files from the species categories. Exact and near-duplicate images (recompressions, resizes, rotations, mirrors, and the same plate in PNG and JPEG) are skipped before counting towards the cap. File titles naming another catalogue species, another catalogue genus, maps, distributions, plates or chemical structures are excluded, plus the substrings listed in `catalogue/photo_exclude.txt`; only files whose title names the exact species are eligible. This is a screening rule, not verification of a specimen or visual identification. Review new galleries before release, especially those of edible and deadly species. A full run takes a while; use `--photo-jobs` to download several galleries in parallel. HTTP responses are cached in `catalogue/.cache/` for seven days by default. The report in `catalogue/.cache/report.json` lists counts, warnings, conflicts, and files that could not be downloaded or decoded.
 
 | Option | Effect |
 |---|---|
@@ -76,29 +78,6 @@ python3 catalogue/tools/sync_catalogue.py \
 
 `--only` and `--limit` require `--out` or `--dry-run`. `--dry-run` still downloads and encodes selected photos to measure their size.
 
-### Adding rich text to an existing bundle
-
-```bash
-python3 catalogue/tools/sync_text_formatting.py
-```
-
-This replaces the existing `app/assets/catalogue` bundle only after the entire run succeeds. It updates `formattedText` and the index content hash, leaving plaintext, source revisions, species identities and order, edibility, photo metadata, and photo files intact. It neither downloads photos nor reselects species. It reuses a cached title response from `catalogue/.cache/http` only if its revision matches the sheet. Otherwise it requests the saved `oldid`, never the current article. A failed or mismatched revision aborts the write.
-
-| Option | Effect |
-|---|---|
-| `--from-bundle DIR` | Read this existing bundle instead of `app/assets/catalogue` |
-| `--out DIR` | Write elsewhere instead of replacing the input bundle |
-| `--cache DIR` | Use HTTP responses from `DIR/http` |
-| `--only 'Amanita phalloides,Boletus edulis'` | Select by sheet ID, scientific name, French name, or French article title; requires `--dry-run` or a separate output directory |
-| `--dry-run` | Extract and report without writing a bundle |
-
-For a preview with copied photos, not a replacement of the original:
-
-```bash
-python3 catalogue/tools/sync_text_formatting.py \
-  --only 'Amanita phalloides' --out /tmp/shrooom-rich-text-preview
-```
-
 ## Adding or removing species
 
 List scientific names, one per line, in `species_include.txt` or `species_exclude.txt`. Included names may use a scientific synonym if that is the name French Wikipedia recognizes. Exclusions use the scientific name on the generated sheet and take precedence. Missing French articles and ineligible ranks are reported during selection.
@@ -109,4 +88,4 @@ List scientific names, one per line, in `species_include.txt` or `species_exclud
 python3 -m unittest discover -s catalogue/tests
 ```
 
-Tests run without a network. They cover plaintext and rich text extraction, HTML sanitization, pinned revision requests and cache reuse, non-destructive enrichment and previews, conservative edibility rules and provenance, season and licence filters, and the checked-in bundle contract.
+Tests run without a network. They cover plaintext and rich text extraction, HTML sanitization, pinned revision requests and cache reuse, and non-destructive previews, conservative edibility rules and provenance, season and licence filters, and the checked-in bundle contract.

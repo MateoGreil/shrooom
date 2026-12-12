@@ -48,12 +48,11 @@ class _CatalogFavoriteButtonState extends ConsumerState<CatalogFavoriteButton> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final isFavorite = ref.watch(
-      catalogFavoriteIdsProvider.select(
-        (ids) => ids.value?.contains(widget.speciesId),
-      ),
-    );
-    final selected = isFavorite ?? false;
+    final favorites = ref.watch(catalogFavoriteIdsProvider);
+    final errored = favorites is AsyncError;
+    final selected =
+        !errored && (favorites.value?.contains(widget.speciesId) ?? false);
+    final loading = !errored && !favorites.hasValue;
     return IconButton(
       tooltip: selected
           ? l10n.catalogueRemoveFavorite(widget.speciesName)
@@ -62,7 +61,7 @@ class _CatalogFavoriteButtonState extends ConsumerState<CatalogFavoriteButton> {
       color: selected ? AppColors.ocreInk : AppColors.muted,
       icon: const Icon(Icons.star_outline_rounded),
       selectedIcon: const Icon(Icons.star_rounded),
-      onPressed: _saving || isFavorite == null ? null : _toggle,
+      onPressed: _saving || loading ? null : _toggle,
     );
   }
 }

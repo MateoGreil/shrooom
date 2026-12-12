@@ -105,30 +105,13 @@
  "photos": [
   {
    "file": "photos/tremella-fuciformis.webp",
-   "author": "Marshman",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "source": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
-   "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/tremella-fuciformis-15784724.webp",
-   "author": "Eric Guinther",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Tremella_222.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tremella-fuciformis-17860100.webp",
    "author": "Eduardo A. Esquivel Rios (Eduardo27) (Mushroom Observer)",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:2011-11-18_Tremella_fuciformis_Berk_192184.jpg",
    "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/tremella-fuciformis-thumb.webp"
   },
   {
    "file": "photos/tremella-fuciformis-17860108.webp",
@@ -192,15 +175,34 @@
    "source": "https://commons.wikimedia.org/wiki/File:Tremella_fuciformis_(4802614064).jpg",
    "selectedBy": "commons:category",
    "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-52227195.webp",
+   "author": "Herbario Nacional de Bolivia - Univ. Mayor de San Andrés (LPB.UMSA) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2008-02-04_Tremella_fuciformis_Berk_16592.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tremella-fuciformis-52405494.webp",
+   "author": "Σ64",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tremella_fuciformis_01.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
   }
  ],
  "photo": {
   "file": "photos/tremella-fuciformis.webp",
-  "author": "Marshman",
+  "author": "Eduardo A. Esquivel Rios (Eduardo27) (Mushroom Observer)",
   "license": "CC BY-SA 3.0",
-  "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "source": "https://commons.wikimedia.org/wiki/File:Tremella_closeup.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2011-11-18_Tremella_fuciformis_Berk_192184.jpg",
+  "selectedBy": "commons:category",
+  "modified": true,
+  "thumbnail": "photos/tremella-fuciformis-thumb.webp"
  }
 }

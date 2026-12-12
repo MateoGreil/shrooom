@@ -75,26 +75,70 @@ class _MessageText extends StatelessWidget {
   }
 }
 
-class _SheetView extends StatelessWidget {
+class _SheetView extends StatefulWidget {
   const _SheetView({required this.sheet, required this.hasHarvests});
 
   final SpeciesSheet sheet;
   final bool hasHarvests;
 
   @override
+  State<_SheetView> createState() => _SheetViewState();
+}
+
+class _SheetViewState extends State<_SheetView> {
+  final _referencesController = ExpansibleController();
+  final _referencesKey = GlobalKey();
+
+  @override
+  void dispose() {
+    _referencesController.dispose();
+    super.dispose();
+  }
+
+  Future<void> _revealReferences() async {
+    _referencesController.expand();
+    final context = _referencesKey.currentContext;
+    if (context == null) return;
+    await Scrollable.ensureVisible(
+      context,
+      duration: const Duration(milliseconds: 220),
+      curve: Curves.easeOutCubic,
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final sheet = widget.sheet;
+    final hasHarvests = widget.hasHarvests;
     final l10n = AppLocalizations.of(context);
     final scientificName = [
       sheet.scientificName,
       sheet.scientificNameAuthorship,
     ].nonNulls.join(' ');
+    final hasReferences =
+        (sheet.formattedTexts['references']?.trim() ?? '').isNotEmpty ||
+        sheet.texts['references'] != null;
+    final citeNote = hasReferences && sheet.frenchWikipedia != null
+        ? _revealReferences
+        : null;
     final sections = <_TextSection>[];
     for (final role in SpeciesSheet.textRoles) {
       final html = sheet.formattedTexts[role]?.trim() ?? '';
       final text = sheet.texts[role];
       if (html.isNotEmpty || text != null) {
         sections.add(
-          _TextSection(title: _roleTitle(l10n, role), html: html, text: text),
+          _TextSection(
+            key: role == 'references' ? _referencesKey : null,
+            title: _roleTitle(l10n, role),
+            html: html,
+            text: text,
+            collapsible: role == 'references',
+            expansionController: role == 'references'
+                ? _referencesController
+                : null,
+            articleUrl: sheet.frenchWikipedia?.url,
+            onCiteNote: citeNote,
+          ),
         );
       }
     }
@@ -321,10 +365,7 @@ class _SheetPhoto extends StatelessWidget {
     return Image.asset(
       '${AssetCatalogRepository.assetRoot}/${photo.file}',
       fit: BoxFit.contain,
-      cacheWidth:
-          (MediaQuery.sizeOf(context).width *
-                  MediaQuery.devicePixelRatioOf(context))
-              .round(),
+      excludeFromSemantics: true,
       errorBuilder: (_, _, _) => const _MissingPhoto(),
     );
   }
@@ -361,17 +402,22 @@ class _LinkLine extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       link: true,
-      child: InkWell(
-        onTap: () => _openLink(context, url),
-        child: Text(
-          text,
-          style: const TextStyle(
-            fontSize: 13,
-            fontWeight: FontWeight.w600,
-            color: AppColors.muted,
-            height: 1.4,
-            decoration: TextDecoration.underline,
-            decorationColor: AppColors.lineStrong,
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(minHeight: 48),
+        child: InkWell(
+          onTap: () => _openLink(context, url),
+          child: Center(
+            child: Text(
+              text,
+              style: const TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: AppColors.muted,
+                height: 1.4,
+                decoration: TextDecoration.underline,
+                decorationColor: AppColors.lineStrong,
+              ),
+            ),
           ),
         ),
       ),
@@ -389,52 +435,51 @@ class _EdibilityBanner extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final style = edibilityBannerStyle(edibility.value);
     final explanation = edibilityExplanation(l10n, edibility);
-    final flags = edibility.value == CatalogEdibility.edible
-        ? edibilityFlagLabels(l10n, edibility.flags)
-        : const <String>[];
-    return Semantics(
-      label: edibilityLabel(l10n, edibility.value),
-      child: Container(
-        width: double.infinity,
-        padding: const EdgeInsets.all(16),
-        decoration: BoxDecoration(
-          color: style.background,
-          borderRadius: BorderRadius.circular(AppRadius.lg),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          spacing: 5,
-          children: [
+    final flags = edibilityFlagLabels(l10n, [
+      for (final flag in edibility.flags)
+        if (flag != 'choice' || edibility.value == CatalogEdibility.edible)
+          flag,
+    ]);
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: style.background,
+        borderRadius: BorderRadius.circular(AppRadius.lg),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        spacing: 5,
+        children: [
+          Text(
+            edibilityLabel(l10n, edibility.value).toUpperCase(),
+            style: TextStyle(
+              fontSize: 22,
+              fontWeight: FontWeight.w800,
+              letterSpacing: 0.6,
+              color: style.foreground,
+            ),
+          ),
+          if (flags.isNotEmpty)
             Text(
-              edibilityLabel(l10n, edibility.value).toUpperCase(),
+              flags.join(' · '),
               style: TextStyle(
-                fontSize: 22,
-                fontWeight: FontWeight.w800,
-                letterSpacing: 0.6,
+                fontSize: 14,
+                fontWeight: FontWeight.w700,
                 color: style.foreground,
               ),
             ),
-            if (flags.isNotEmpty)
-              Text(
-                flags.join(' · '),
-                style: TextStyle(
-                  fontSize: 14,
-                  fontWeight: FontWeight.w700,
-                  color: style.foreground,
-                ),
+          if (explanation != null)
+            Text(
+              explanation,
+              style: TextStyle(
+                fontSize: 14.5,
+                fontWeight: FontWeight.w600,
+                color: style.foreground,
+                height: 1.4,
               ),
-            if (explanation != null)
-              Text(
-                explanation,
-                style: TextStyle(
-                  fontSize: 14.5,
-                  fontWeight: FontWeight.w600,
-                  color: style.foreground,
-                  height: 1.4,
-                ),
-              ),
-          ],
-        ),
+            ),
+        ],
       ),
     );
   }
@@ -534,54 +579,132 @@ class _SeasonStrip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return Row(
-      spacing: 3,
-      children: [
-        for (var month = 1; month <= 12; month++)
-          Expanded(
-            child: Container(
-              height: 30,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(
-                color: months.contains(month)
-                    ? AppColors.forest
-                    : AppColors.surfaceAlt,
-                borderRadius: BorderRadius.circular(6),
-              ),
-              child: Text(
-                DateFormat.MMM(l10n.localeName)
-                    .format(DateTime(2024, month))
-                    .substring(0, 1)
-                    .toUpperCase(),
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w800,
+    return ExcludeSemantics(
+      child: Row(
+        spacing: 3,
+        children: [
+          for (var month = 1; month <= 12; month++)
+            Expanded(
+              child: Container(
+                height: 30,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(
                   color: months.contains(month)
-                      ? AppColors.onForest
-                      : AppColors.muted,
+                      ? AppColors.forest
+                      : AppColors.surfaceAlt,
+                  borderRadius: BorderRadius.circular(6),
+                ),
+                child: Text(
+                  DateFormat.MMM(l10n.localeName)
+                      .format(DateTime(2024, month))
+                      .substring(0, 1)
+                      .toUpperCase(),
+                  style: TextStyle(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w800,
+                    color: months.contains(month)
+                        ? AppColors.onForest
+                        : AppColors.muted,
+                  ),
                 ),
               ),
             ),
-          ),
-      ],
+        ],
+      ),
     );
   }
 }
 
 class _TextSection extends StatelessWidget {
   const _TextSection({
+    super.key,
     required this.html,
     required this.text,
     required this.title,
+    this.collapsible = false,
+    this.expansionController,
+    this.articleUrl,
+    this.onCiteNote,
   });
 
   final String html;
   final String? text;
   final String? title;
+  final bool collapsible;
+  final ExpansibleController? expansionController;
+  final String? articleUrl;
+  final Future<void> Function()? onCiteNote;
+
+  bool _isCiteNote(String url) {
+    final article = articleUrl;
+    return article != null && url.startsWith('$article#cite_note');
+  }
+
+  static const _titleStyle = TextStyle(
+    fontSize: 16,
+    fontWeight: FontWeight.w800,
+    color: AppColors.ink,
+  );
+
+  List<Widget> _body(BuildContext context) {
+    final theme = Theme.of(context);
+    return [
+      if (html.isNotEmpty)
+        HtmlWidget(
+          html,
+          textStyle: theme.textTheme.bodyMedium,
+          factoryBuilder: _SheetHtmlFactory.new,
+          customStylesBuilder: (element) => switch (element.localName) {
+            'table' => const {'border-collapse': 'collapse'},
+            'th' || 'td' => const {
+              'border': '1px solid currentcolor',
+              'padding': '4px 6px',
+            },
+            _ => null,
+          },
+          customWidgetBuilder: (element) => switch (element.localName) {
+            'audio' ||
+            'embed' ||
+            'iframe' ||
+            'object' ||
+            'picture' ||
+            'svg' ||
+            'video' => const InlineCustomWidget(child: SizedBox.shrink()),
+            _ => null,
+          },
+          onTapUrl: (url) async {
+            final citeNote = onCiteNote;
+            if (_isCiteNote(url) && citeNote != null) {
+              await citeNote();
+              return true;
+            }
+            await _openLink(context, url);
+            return true;
+          },
+        )
+      else if (text case final plainText?)
+        for (final line in plainText.split('\n'))
+          if (line.trim().isNotEmpty)
+            Text(line.trim(), style: theme.textTheme.bodyMedium),
+    ];
+  }
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
+    if (collapsible) {
+      return Card(
+        child: ExpansionTile(
+          controller: expansionController,
+          shape: const Border(),
+          collapsedShape: const Border(),
+          tilePadding: const EdgeInsets.fromLTRB(16, 4, 12, 4),
+          childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+          expandedCrossAxisAlignment: CrossAxisAlignment.start,
+          title: Text(title ?? '', style: _titleStyle),
+          children: _body(context),
+        ),
+      );
+    }
     return Card(
       child: Padding(
         padding: const EdgeInsets.all(16),
@@ -589,47 +712,8 @@ class _TextSection extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           spacing: 8,
           children: [
-            if (title != null)
-              Text(
-                title!,
-                style: const TextStyle(
-                  fontSize: 16,
-                  fontWeight: FontWeight.w800,
-                  color: AppColors.ink,
-                ),
-              ),
-            if (html.isNotEmpty)
-              HtmlWidget(
-                html,
-                textStyle: theme.textTheme.bodyMedium,
-                factoryBuilder: _SheetHtmlFactory.new,
-                customStylesBuilder: (element) => switch (element.localName) {
-                  'table' => const {'border-collapse': 'collapse'},
-                  'th' || 'td' => const {
-                    'border': '1px solid currentcolor',
-                    'padding': '4px 6px',
-                  },
-                  _ => null,
-                },
-                customWidgetBuilder: (element) => switch (element.localName) {
-                  'audio' ||
-                  'embed' ||
-                  'iframe' ||
-                  'object' ||
-                  'picture' ||
-                  'svg' ||
-                  'video' => const InlineCustomWidget(child: SizedBox.shrink()),
-                  _ => null,
-                },
-                onTapUrl: (url) async {
-                  await _openLink(context, url);
-                  return true;
-                },
-              )
-            else if (text case final plainText?)
-              for (final line in plainText.split('\n'))
-                if (line.trim().isNotEmpty)
-                  Text(line.trim(), style: theme.textTheme.bodyMedium),
+            if (title != null) Text(title!, style: _titleStyle),
+            ..._body(context),
           ],
         ),
       ),

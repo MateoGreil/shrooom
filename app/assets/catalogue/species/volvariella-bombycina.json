@@ -87,7 +87,7 @@
  "formattedText": {
   "fr": {
    "intro": "<p><i><b>Volvariella bombycina</b></i> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la famille des <i><a title=\"Pluteaceae\" href=\"https://fr.wikipedia.org/wiki/Pluteaceae\">Pluteaceae</a></i>.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=208173425#cite_ref-CatalogueofLife23_mars_2014_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=208173425#CatalogueofLife\"><i>Catalogue of Life Checklist</i>, consulté le <time>23 mars 2014</time>.</a>\n</li>\n</ol></div>\n</div>"
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li id=\"cite_note-CatalogueofLife23_mars_2014-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=208173425#cite_ref-CatalogueofLife23_mars_2014_1-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=208173425#CatalogueofLife\"><i>Catalogue of Life Checklist</i>, consulté le <time>23 mars 2014</time>.</a>\n</li>\n</ol></div>\n</div>"
   }
  },
  "taxon": {
@@ -115,7 +115,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina1.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/volvariella-bombycina-thumb.webp"
   },
   {
    "file": "photos/volvariella-bombycina-10498204.webp",
@@ -132,24 +133,6 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_(spore)_mo57841.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/volvariella-bombycina-18926249.webp",
-   "author": "Jan Kops",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v19.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/volvariella-bombycina-20288691.webp",
-   "author": "Cartread",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Silky_Rosegill,_maple_tree_of_Vermont,_USA,_July_2012.jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -181,20 +164,38 @@
    "modified": true
   },
   {
-   "file": "photos/volvariella-bombycina-31582379.webp",
-   "author": "Thomas Pruß",
+   "file": "photos/volvariella-bombycina-33871954.webp",
+   "author": "Anthony (art2312) (Mushroom Observer)",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Scheidling_Wolliger001.JPG",
+   "source": "https://commons.wikimedia.org/wiki/File:2014-07-02_Volvariella_bombycina_(Schaeff.)_Singer_432428.jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
   {
-   "file": "photos/volvariella-bombycina-31582389.webp",
-   "author": "Thomas Pruß",
+   "file": "photos/volvariella-bombycina-63554386.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:H%C3%B6sel_23.07.2017_Silky_Sheath_-_Volvariella_bombycina_(36183069104).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-63554395.webp",
+   "author": "Björn S",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:H%C3%B6sel_23.07.2017_Silky_Sheath_-_Volvariella_bombycina_(37018835185).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/volvariella-bombycina-71215702.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Scheidling_Wolliger002_(1).JPG",
+   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina_(Schaeff.)_Singer_182801.jpg",
    "selectedBy": "commons:category",
    "modified": true
   }
@@ -206,6 +207,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Volvariella_bombycina1.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/volvariella-bombycina-thumb.webp"
  }
 }

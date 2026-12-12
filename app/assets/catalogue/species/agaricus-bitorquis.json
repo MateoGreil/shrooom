@@ -135,16 +135,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/agaricus-bitorquis-2169932.webp",
-   "author": "Tomasz Przechlewski",
-   "license": "CC BY 2.5",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_in_concrete.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/agaricus-bitorquis-thumb.webp"
   },
   {
    "file": "photos/agaricus-bitorquis-6761483.webp",
@@ -152,15 +144,6 @@
    "license": "Domaine public",
    "licenseUrl": null,
    "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis_25October2008_DehesaBoyaldePuertollano.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/agaricus-bitorquis-7889093.webp",
-   "author": "Tangopaso",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Pop-up_mushroom.jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -201,20 +184,38 @@
    "modified": true
   },
   {
-   "file": "photos/agaricus-bitorquis-10211833.webp",
-   "author": "Zonda Grattus",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Agar_bi.jpg",
+   "file": "photos/agaricus-bitorquis-25813972.webp",
+   "author": "Grzegorz \"Spike\" Rendchen",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis_01.JPG",
    "selectedBy": "commons:category",
    "modified": true
   },
   {
-   "file": "photos/agaricus-bitorquis-12726147.webp",
-   "author": "Nathan Wilson ; modifiée par Ak ccm",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan-2011-17-01.jpg",
+   "file": "photos/agaricus-bitorquis-78926459.webp",
+   "author": "Hans5560",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Straatchampignon_(Agaricus_bitorquis).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-93616738.webp",
+   "author": "Lukas from London, England",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pavement_mushroom_(Agaricus_bitorquis)_(48009223356).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/agaricus-bitorquis-97671445.webp",
+   "author": "Dr. Hans-Günter Wagner",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_bitorquis_(24473588658).jpg",
    "selectedBy": "commons:category",
    "modified": true
   }
@@ -226,6 +227,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Agaricus.bitorquis.nathan.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/agaricus-bitorquis-thumb.webp"
  }
 }

@@ -3,6 +3,7 @@ from __future__ import annotations
 import io
 import re
 import unicodedata
+from dataclasses import dataclass
 
 from http_cache import FetchError, Fetcher
 from rules import DEADLY, POISONOUS
@@ -21,12 +22,23 @@ SENTENCE_BREAK = re.compile(r"[.!?]\s+(?=[A-ZÀ-Ö])|\n+")
 REQUIRES_COOKING = re.compile(
     r"\b(?:toxiques? (?:à l['’]état )?cru(?:e|s|es)?(?:\b|,)|"
     r"comestibles? (?:uniquement |seulement )?(?:une fois |bien )?cuit(?:e|s|es)?\b|"
-    r"comestibles?[^.\n]{0,60}à condition d['’]être (?:bien )?cuit(?:e|s|es)?\b)",
+    r"comestibles?[^.\n]{0,60}à condition d['’]être (?:bien )?cuit(?:e|s|es)?\b|"
+    r"consommation crue\b|"
+    r"insuffisamment cuit(?:e|s|es)?\b|"
+    r"ne pas (?:la |le |les |être )?consomm(?:er|é|ée)[^.\n]{0,60}cru(?:e|s|es)?\b|"
+    r"à l['’]état cru(?:e|s|es)?\b)",
     re.IGNORECASE,
 )
 CONSUMPTION_CAUTION = re.compile(
     r"\b(?:consommation (?:est |en est )?(?:(?:fortement|vivement) )?déconseillée|"
-    r"déconseillé(?:e|s|es)? à la consommation|non comestibles?)\b",
+    r"déconseillé(?:e|s|es)? à la consommation|non comestibles?|"
+    r"cueillette[^.\n]{0,40}déconseillée|"
+    r"est (?:plutôt )?déconseillée?\b|"
+    r"déconseill(?:é|e)(?:e|s|es)? d['’]en (?:manger|consommer)|"
+    r"déconseill\w*|"
+    r"intolérances?\b|"
+    r"grandes? quantités?\b|"
+    r"à éviter\b)",
     re.IGNORECASE,
 )
 
@@ -62,26 +74,55 @@ def ars_lethal_names(fetcher: Fetcher) -> set[str]:
 
     document = PdfReader(io.BytesIO(fetcher.get(ARS_URL)))
     for page in document.pages:
-        names = phalloid_table_names(page.extract_text())
-        if names:
-            return names
+        table = phalloid_table_names(page.extract_text())
+        if table.bullets:
+            if table.parsed_bullets != table.bullets:
+                raise FetchError(
+                    f"ARS phalloid syndrome table incomplete: {table.parsed_bullets}/{table.bullets} entries"
+                )
+            return table.names
     raise FetchError(f"ARS phalloid syndrome table missing: {ARS_URL}")
 
 
-def phalloid_table_names(page: str) -> set[str]:
+@dataclass(frozen=True)
+class ArsTable:
+    names: set[str]
+    bullets: int
+    parsed_bullets: int
+
+
+def _binomial_forms(spelling: str) -> list[str]:
+    forms = [spelling]
+    parts = spelling.split()
+    if len(parts) == 3 and parts[0][:1].isupper() and parts[1].islower() and parts[2].islower():
+        forms.append(f"{parts[0]} {parts[1]}{parts[2]}")
+    if len(parts) == 4 and parts[2] in {"var.", "f.", "subsp."} and parts[3].islower():
+        forms.append(" ".join(parts[:2]))
+    return forms
+
+
+def phalloid_table_names(page: str) -> ArsTable:
     start = ARS_LETHAL_HEADING.search(page)
     end = ARS_SECTION_END.search(page, start.end()) if start else None
     if not start or not end:
-        return set()
-    names = set()
+        return ArsTable(set(), 0, 0)
+    names: set[str] = set()
+    bullets = 0
+    parsed_bullets = 0
     for line in re.findall(r"^\s*•\s*([^\n]+)", page[start.end() : end.start()], re.MULTILINE):
         if "suspect" in line.casefold():
             continue
+        bullets += 1
+        entry_names = set()
         for spelling in line.split("(", 1)[0].split("="):
             unaccented = unicodedata.normalize("NFKD", spelling).encode("ascii", "ignore").decode().strip()
-            if BINOMIAL.fullmatch(unaccented):
-                names.add(unaccented.casefold())
-    return names
+            for form in _binomial_forms(unaccented):
+                if BINOMIAL.fullmatch(form):
+                    entry_names.add(form.casefold())
+        if entry_names:
+            parsed_bullets += 1
+            names.update(entry_names)
+    return ArsTable(names, bullets, parsed_bullets)
 
 
 def article_indications(passages: list[str], scientific_name: str, french_title: str) -> tuple[str | None, set[str]]:

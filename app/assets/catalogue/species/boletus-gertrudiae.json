@@ -87,7 +87,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96343.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/boletus-gertrudiae-thumb.webp"
   },
   {
    "file": "photos/boletus-gertrudiae-12561427.webp",
@@ -106,6 +107,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Boletus_gertrudiae_96343.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/boletus-gertrudiae-thumb.webp"
  }
 }

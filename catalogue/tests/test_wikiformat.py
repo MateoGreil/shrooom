@@ -129,6 +129,51 @@ class WikiFormattingTest(unittest.TestCase):
             with self.subTest(excluded=excluded):
                 self.assertNotIn(excluded, intro)
 
+    def test_hidden_style_and_red_links_do_not_become_visible_or_active(self):
+        html = (
+            '<p>Visible <span style=" DISPLAY : /* details */ NONE !important;">hidden one</span>'
+            '<span style="color:red; visibility:Hidden">hidden two</span>'
+            '<span style="font-style:italic;--display:none">italic</span> '
+            '<a class="new" href="/w/index.php?title=Missing&amp;redlink=1">red link</a> '
+            '<a href="/w/index.php?title=Missing&amp;action=edit&amp;redlink=1">another red link</a></p>'
+        )
+        self.assertEqual(wikiformat.extract(html, TITLE, REVISION), {
+            "intro": '<p>Visible <span style="font-style:italic">italic</span> red link another red link</p>',
+        })
+
+    def test_preserves_safe_citation_ids_and_links_to_the_pinned_source(self):
+        html = (
+            '<p>Intro <sup id="cite_ref-Émile_&amp;_Cie_1-0" class="reference">'
+            '<a href="#cite_note-%C3%89mile_%26_Cie-1">[1]</a></sup>.</p>'
+            '<h2>Notes</h2><ol class="references">'
+            '<li id="cite_note-Émile_&amp;_Cie-1" onclick="bad()">'
+            '<a href="/wiki/Exemple_de_champignon#cite_ref-%C3%89mile_%26_Cie_1-0">↑</a> Une étude</li>'
+            '<li><a id="cite_note-empty-2"></a>Anchor</li>'
+            '</ol>'
+        )
+        rich = wikiformat.extract(html, TITLE, REVISION)
+        self.assertEqual(rich["intro"], (
+            f'<p>Intro <sup id="cite_ref-Émile_&amp;_Cie_1-0">'
+            f'<a href="{REVISION}#cite_note-%C3%89mile_%26_Cie-1">[1]</a></sup>.</p>'
+        ))
+        self.assertIn('<li id="cite_note-Émile_&amp;_Cie-1">', rich["references"])
+        self.assertIn(f'<a href="{REVISION}#cite_ref-%C3%89mile_%26_Cie_1-0">↑</a>', rich["references"])
+        self.assertIn('<li><span id="cite_note-empty-2"></span>Anchor</li>', rich["references"])
+        self.assertNotIn('onclick', rich["references"])
+
+    def test_unrelated_or_unsafe_ids_are_removed_but_anchor_text_survives(self):
+        html = (
+            '<p id="unrelated">Text <span id="cite_note-stuff other">one</span> '
+            '<span id="cite_note-evil&quot; onclick=&quot;bad()">two</span> '
+            '<span id="cite_ref-">three</span> <span id="cite_ref-abc&amp;lt;">four</span> '
+            '<a id="cite_ref-safe" href="javascript:bad()">five</a> '
+            '<a id="cite_ref-red" class="new" href="#cite_note-1">six</a></p>'
+        )
+        self.assertEqual(wikiformat.extract(html, TITLE, REVISION), {"intro": (
+            '<p>Text one two three four <span id="cite_ref-safe">five</span> '
+            '<span id="cite_ref-red">six</span></p>'
+        )})
+
     def test_rich_extraction_does_not_change_plaintext(self):
         page = {"title": TITLE, "revisionId": 123, "text": (
             '<p>Fungus<sup><a href="#cite_note-1">1</a></sup>.</p>'

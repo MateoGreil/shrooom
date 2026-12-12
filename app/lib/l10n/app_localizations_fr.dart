@@ -382,6 +382,11 @@ class AppLocalizationsFr extends AppLocalizations {
   }
 
   @override
+  String catalogueViewSheet(String species) {
+    return 'Voir la fiche de $species';
+  }
+
+  @override
   String catalogueRemoveFavorite(String species) {
     return 'Retirer $species des favoris';
   }
@@ -402,6 +407,9 @@ class AppLocalizationsFr extends AppLocalizations {
       'Le guide des espèces n’a pas pu être chargé.';
 
   @override
+  String get catalogueRetry => 'Réessayer';
+
+  @override
   String get edibilityEdible => 'Comestible';
 
   @override
@@ -411,10 +419,10 @@ class AppLocalizationsFr extends AppLocalizations {
   String get edibilityDeadly => 'Mortel';
 
   @override
-  String get edibilityDisputed => 'Discutée';
+  String get edibilityDisputed => 'Discuté';
 
   @override
-  String get edibilityUnknown => 'Non renseignée';
+  String get edibilityUnknown => 'Non renseigné';
 
   @override
   String get edibilityDisputedExplain =>
@@ -423,6 +431,10 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get edibilityDeadlyConflictExplain =>
       'Les sources divergent, mais le risque mortel est signalé. Ne pas consommer.';
+
+  @override
+  String get edibilityToxicConflictExplain =>
+      'Les sources divergent, mais une toxicité est signalée. Ne pas consommer.';
 
   @override
   String get edibilityUnknownExplain =>
@@ -467,7 +479,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get sheetEcology => 'Écologie';
 
   @override
-  String get sheetEcologyMycorrhizal => 'Mychorhizien';
+  String get sheetEcologyMycorrhizal => 'Mycorhizien';
 
   @override
   String get sheetEcologySaprotrophic => 'Saprotrophe';

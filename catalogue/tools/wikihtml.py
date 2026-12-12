@@ -75,7 +75,10 @@ BLOCK_TAGS = {
 
 ROLE_PATTERNS = {
     "lookalikes": re.compile(r"confusion|ressemblance|similair", re.IGNORECASE),
-    "edibility": re.compile(r"comestib|toxicit|poison|intoxication|syndr", re.IGNORECASE),
+    "edibility": re.compile(
+        r"comestib|toxicit|poison|intoxication|syndr|consomm|gastronom|culinaire|cuisine|usage",
+        re.IGNORECASE,
+    ),
     "habitat": re.compile(r"habitat|distribution|écologi", re.IGNORECASE),
     "description": re.compile(r"description", re.IGNORECASE),
 }

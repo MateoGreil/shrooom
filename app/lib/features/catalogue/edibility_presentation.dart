@@ -77,9 +77,11 @@ String? edibilityExplanation(
     return l10n.edibilityUnknownExplain;
   }
   if (edibility.conflict) {
-    return edibility.value == CatalogEdibility.deadly
-        ? l10n.edibilityDeadlyConflictExplain
-        : l10n.edibilityDisputedExplain;
+    return switch (edibility.value) {
+      CatalogEdibility.deadly => l10n.edibilityDeadlyConflictExplain,
+      CatalogEdibility.poisonous => l10n.edibilityToxicConflictExplain,
+      _ => l10n.edibilityDisputedExplain,
+    };
   }
   return null;
 }

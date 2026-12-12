@@ -31,13 +31,21 @@
   "Lactifluus vellereus (Fr.) Kuntze"
  ],
  "edibility": {
-  "value": "edible",
+  "value": "unknown",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon comestible",
     "value": "edible"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q4317894",
+    "statement": "Q1349054$5ED8B2E4-DF7B-4C8D-AF1A-F3349D99B367",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
@@ -115,7 +123,8 @@
    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/lactarius-vellereus-thumb.webp"
   },
   {
    "file": "photos/lactarius-vellereus-2885147.webp",
@@ -172,29 +181,29 @@
    "modified": true
   },
   {
-   "file": "photos/lactarius-vellereus-4393002.webp",
-   "author": "James Sowerby",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Coloured_Figures_of_English_Fungi_or_Mushrooms_-_t._104.png",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lactarius-vellereus-4871143.webp",
-   "author": "Danny Steaven",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Fungus002.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
    "file": "photos/lactarius-vellereus-8683114.webp",
    "author": "Игорь Лебединский",
    "license": "CC BY 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus0.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vellereus-8720341.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus_-_Lindsey_1b.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/lactarius-vellereus-8720356.webp",
+   "author": "James Lindsey at Ecology of Commanster",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus_-_Lindsey_1a.jpg",
    "selectedBy": "commons:category",
    "modified": true
   }
@@ -206,6 +215,7 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Lactarius_vellereus.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/lactarius-vellereus-thumb.webp"
  }
 }

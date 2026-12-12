@@ -41,11 +41,13 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 - **Simplification à chaque sauvegarde** : toute partie intégralement recouverte par une autre est supprimée (ex. un cercle recouvert par une zone disparaît)
 - Affichage précis des spots sur la carte : à définir
 
-### 💡 Journal — Mes champignons
+### ✅ Journal — Mes champignons
 
 - **Espèces** : catalogue hors ligne, avec recherche et filtres. Les espèces peuvent être mises en favoris et retrouvées avec le filtre **Favoris**, y compris lors de la saisie d’une récolte. Chaque fiche affiche les informations disponibles (photos, description, habitat, saison, comestibilité) et leurs sources. Les extraits Wikipédia gardent leur mise en forme éditoriale et leurs liens ; les pages liées s’ouvrent dans le navigateur.
 - **Récoltes** : trouvailles personnelles par date, avec compteurs et mention « Peut-être ? » sur les identifications incertaines.
 - Depuis une fiche, accès à ses récoltes de cette espèce et à la carte filtrée sur l'espèce.
+- Le sélecteur se limite volontairement aux espèces du catalogue, sans création libre ni entrée générique. Le catalogue n’est pas exhaustif.
+- **Passage au catalogue** *(changement incompatible)* : la mise à jour depuis l’ancien schéma supprime les espèces en texte libre, leurs récoltes et leurs photos. Les spots nommés restent en place.
 
 ### 💡 Accueil
 
@@ -59,7 +61,6 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 ### Apprendre les champignons
 
-- **Passage au catalogue** *(changement incompatible)* — à la première mise à jour, les anciennes espèces saisies librement et leurs récoltes sont supprimées, sans rattachement automatique. Les spots nommés sont conservés.
 - **Quiz d'entraînement** — quiz d'identification, révision des espèces du catalogue…
 
 ### Reconnaissance IA

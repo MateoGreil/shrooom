@@ -29,11 +29,26 @@
  "edibility": {
   "value": "poisonous",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
+   },
+   {
+    "source": "fr.wikipedia:article",
+    "value": "caution",
+    "references": [
+     "https://fr.wikipedia.org/w/index.php?oldid=240092965"
+    ]
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous",
+    "statement": "Q1210127$ABB67808-8E90-40C8-9BA4-74EAAA25BFCA",
+    "rank": "normal"
    },
    {
     "source": "wikidata:P789",
@@ -88,11 +103,11 @@
  "formattedText": {
   "fr": {
    "intro": "<p>Scléroderme vulgaire</p>\n\n<p><i><b>Scleroderma citrinum</b></i>, le <b>Scléroderme vulgaire</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Sclérodermatacée\" href=\"https://fr.wikipedia.org/wiki/Scl%C3%A9rodermatac%C3%A9e\">Sclérodermatacées</a>. Il se présente sous forme d'un sac qui finit par craquer pour libérer les <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">spores</a> qu'il contient. C'est le plus gros et le plus commun des sclérodermes, presque sans <a title=\"Stipe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(champignon)\">pied</a>, légèrement enfoui dans le sol. La couche externe (nommée <a title=\"Gleba (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Gleba_(mycologie)\">péridium</a>) est simple, épaisse d'environ 5 <abbr title=\"millimètre\">mm</abbr>, grossièrement et fortement <a title=\"wikt:squame\" href=\"https://fr.wiktionary.org/wiki/squame\">squameuse</a>, squames brunes sur fond jaune citron ou brun-jaune pâle, coriace, tenace, se déchirant à maturité. Il se nourrit de matière organique en décomposition et vit dans les bois de feuillus ou de conifères, sur sol exclusivement acide. Sa chair est toxique.\n</p>",
-   "description": "<h2>Description</h2>\n<figure><figcaption>Sclérodermes vulgaires. La coupe montre le péridium entourant la gléba.</figcaption></figure>\n<figure><figcaption><i>Scleroderma citrinum</i> en décomposition dans le <i><a title=\"De Famberhorst (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=De_Famberhorst&amp;action=edit&amp;redlink=1\">De Famberhorst</a> <a title=\"nl:De Famberhorst\" href=\"https://nl.wikipedia.org/wiki/De_Famberhorst\"><span title=\"Article en néerlandais : « De Famberhorst »\">(nl)</span></a></i>.</figcaption></figure>\n<p>Le <a title=\"Sporophore\" href=\"https://fr.wikipedia.org/wiki/Sporophore\">sporophore</a> de ce champignon est <a title=\"Champignon gastéroïde\" href=\"https://fr.wikipedia.org/wiki/Champignon_gast%C3%A9ro%C3%AFde\">gastéroïde</a>, irrégulièrement globuleux, souvent comprimé aux pôles, de 2 à 12 <abbr title=\"centimètre\">cm</abbr> de diamètre, attaché à même le sol par une touffe de filaments <a title=\"Mycélium\" href=\"https://fr.wikipedia.org/wiki/Myc%C3%A9lium\">mycéliens</a> radicants.\n</p><p>Son enveloppe, le <a title=\"Gleba\" href=\"https://fr.wikipedia.org/wiki/Gleba#Péridium\">péridium</a>, très épais, d'1 à 5 <abbr title=\"millimètre\">mm</abbr>, est de couleur crème, jaune ochracé à l'extérieur et craquelé en verrues pyramidales irrégulières et brunissantes. À l'intérieur, la <a title=\"Gleba\" href=\"https://fr.wikipedia.org/wiki/Gleba\">gleba</a> est dense, grisâtre pâle, puis noir violacé à noir brunâtre, marbrée de veines blanchâtres et pulvérulente à la fin. La <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">sporée</a> est brun olivâtre sombre.\n</p><p>Le champignon dégage une odeur désagréable, aigre, dite vireuse, qui rappelle celle des vieux oignons, de chambre à air ou de caoutchouc<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-1\">[1]</a></sup>. On la retrouve chez d'autres espèces, telles que le <a title=\"Suillus variegatus\" href=\"https://fr.wikipedia.org/wiki/Suillus_variegatus\">Bolet tacheté</a>, mais elle peut être masquée.\n</p>",
-   "habitat": "<h2>Écologie</h2>\n<p><a title=\"Saprobionte\" href=\"https://fr.wikipedia.org/wiki/Saprobionte\">Saprobionte</a>, le Scléroderme vulgaire vient à la fin de l'été et en automne sur substrat acide, dans les bois de feuillus ou de conifères humides, l'humus moussu ou sableux, les tourbières et les marécages en voie d'assèchement<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-2\">[2]</a></sup>. Il est parfois l'hôte du <a title=\"Bolet parasite\" href=\"https://fr.wikipedia.org/wiki/Bolet_parasite\">Bolet parasite</a> (<i>Pseudoboletus parasiticus</i>).\n</p>",
-   "edibility": "<h2>Comestibilité</h2>\n<figure><figcaption><i>Scleroderma citrinum</i> après ouverture du péridium.</figcaption></figure>\n<figure><figcaption><a title=\"Bolet parasite\" href=\"https://fr.wikipedia.org/wiki/Bolet_parasite\">Bolets parasites</a> (<i>Pseudoboletus parasiticus</i>) sur un scléroderme commun.</figcaption></figure>\n<p>Bien que l'aspect et la consistance de sa gléba puisse le faire passer pour de la <a title=\"Truffe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Truffe_(champignon)\">truffe</a>, le Scléroderme vulgaire a non seulement mauvais goût, mais est toxique s'il est consommé en grande quantité, provocant vomissements et diarrhées — inoffensif en petite quantité<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-3\">[3]</a></sup>.\n</p>\n\n<h3>Utilisation frauduleuse</h3>\n<p>Le Scléroderme (dont la chair noire, marbrée de blanc, avant maturité, rappelle un peu celle des <a title=\"Truffe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Truffe_(champignon)\">truffes</a>) peut être inséré dans du foie gras, le faisant passer pour de la vraie truffe. Cette pratique frauduleuse a duré de nombreuses années, un examen au microscope des spores permet de dévoiler l'escroquerie<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-4\">[4]</a></sup>.\n</p>",
+   "description": "<h2>Description</h2>\n<figure><figcaption>Sclérodermes vulgaires. La coupe montre le péridium entourant la gléba.</figcaption></figure>\n<figure><figcaption><i>Scleroderma citrinum</i> en décomposition dans le <i>De Famberhorst <a title=\"nl:De Famberhorst\" href=\"https://nl.wikipedia.org/wiki/De_Famberhorst\"><span title=\"Article en néerlandais : « De Famberhorst »\">(nl)</span></a></i>.</figcaption></figure>\n<p>Le <a title=\"Sporophore\" href=\"https://fr.wikipedia.org/wiki/Sporophore\">sporophore</a> de ce champignon est <a title=\"Champignon gastéroïde\" href=\"https://fr.wikipedia.org/wiki/Champignon_gast%C3%A9ro%C3%AFde\">gastéroïde</a>, irrégulièrement globuleux, souvent comprimé aux pôles, de 2 à 12 <abbr title=\"centimètre\">cm</abbr> de diamètre, attaché à même le sol par une touffe de filaments <a title=\"Mycélium\" href=\"https://fr.wikipedia.org/wiki/Myc%C3%A9lium\">mycéliens</a> radicants.\n</p><p>Son enveloppe, le <a title=\"Gleba\" href=\"https://fr.wikipedia.org/wiki/Gleba#Péridium\">péridium</a>, très épais, d'1 à 5 <abbr title=\"millimètre\">mm</abbr>, est de couleur crème, jaune ochracé à l'extérieur et craquelé en verrues pyramidales irrégulières et brunissantes. À l'intérieur, la <a title=\"Gleba\" href=\"https://fr.wikipedia.org/wiki/Gleba\">gleba</a> est dense, grisâtre pâle, puis noir violacé à noir brunâtre, marbrée de veines blanchâtres et pulvérulente à la fin. La <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">sporée</a> est brun olivâtre sombre.\n</p><p>Le champignon dégage une odeur désagréable, aigre, dite vireuse, qui rappelle celle des vieux oignons, de chambre à air ou de caoutchouc<sup id=\"cite_ref-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-1\">[1]</a></sup>. On la retrouve chez d'autres espèces, telles que le <a title=\"Suillus variegatus\" href=\"https://fr.wikipedia.org/wiki/Suillus_variegatus\">Bolet tacheté</a>, mais elle peut être masquée.\n</p>",
+   "habitat": "<h2>Écologie</h2>\n<p><a title=\"Saprobionte\" href=\"https://fr.wikipedia.org/wiki/Saprobionte\">Saprobionte</a>, le Scléroderme vulgaire vient à la fin de l'été et en automne sur substrat acide, dans les bois de feuillus ou de conifères humides, l'humus moussu ou sableux, les tourbières et les marécages en voie d'assèchement<sup id=\"cite_ref-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-2\">[2]</a></sup>. Il est parfois l'hôte du <a title=\"Bolet parasite\" href=\"https://fr.wikipedia.org/wiki/Bolet_parasite\">Bolet parasite</a> (<i>Pseudoboletus parasiticus</i>).\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<figure><figcaption><i>Scleroderma citrinum</i> après ouverture du péridium.</figcaption></figure>\n<figure><figcaption><a title=\"Bolet parasite\" href=\"https://fr.wikipedia.org/wiki/Bolet_parasite\">Bolets parasites</a> (<i>Pseudoboletus parasiticus</i>) sur un scléroderme commun.</figcaption></figure>\n<p>Bien que l'aspect et la consistance de sa gléba puisse le faire passer pour de la <a title=\"Truffe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Truffe_(champignon)\">truffe</a>, le Scléroderme vulgaire a non seulement mauvais goût, mais est toxique s'il est consommé en grande quantité, provocant vomissements et diarrhées — inoffensif en petite quantité<sup id=\"cite_ref-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-3\">[3]</a></sup>.\n</p>\n\n<h3>Utilisation frauduleuse</h3>\n<p>Le Scléroderme (dont la chair noire, marbrée de blanc, avant maturité, rappelle un peu celle des <a title=\"Truffe (champignon)\" href=\"https://fr.wikipedia.org/wiki/Truffe_(champignon)\">truffes</a>) peut être inséré dans du foie gras, le faisant passer pour de la vraie truffe. Cette pratique frauduleuse a duré de nombreuses années, un examen au microscope des spores permet de dévoiler l'escroquerie<sup id=\"cite_ref-4\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_note-4\">[4]</a></sup>.\n</p>",
    "lookalikes": "<h2>Espèces proches et confusions possibles</h2>\n<p>Les débutants pourront confondre les sclérodermes avec des <a title=\"Vesse-de-loup\" href=\"https://fr.wikipedia.org/wiki/Vesse-de-loup\">vesses-de-loup</a> qui ont parfois le même aspect globuleux et le même mode de dissémination des spores. Le scléroderme, jeune, est beaucoup plus ferme et ne part pas aussi vite en fumée.\n</p><p>Plus proches, il existe plusieurs autres espèces de sclérodermes, de taille plus petite et aux écailles moins marquées, comme <i><a title=\"Scleroderma verrucosum\" href=\"https://fr.wikipedia.org/wiki/Scleroderma_verrucosum\">Scleroderma verrucosum</a></i>.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-1\">↑</a> Marcel Bon, <cite>Champignons de France et d'Europe occidentale</cite>, Paris, <a title=\"Groupe Flammarion\" href=\"https://fr.wikipedia.org/wiki/Groupe_Flammarion\">Flammarion</a>, <time>2004</time>, 368 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-08-201321-9\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-08-201321-9\">2-08-201321-9</a>)</small>, <abbr title=\"page\">p.</abbr> 47.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-2\">↑</a> André Marchand, pl. 351- 1976 : Champignons du nord et du midi, Tome 4, Aphyllophorales, hydnaceae, gastéromycètes, ascomycètes<i>,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-4768-2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-4768-2\">84-399-4768-2</a>)</small></i>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-3\">↑</a> Hervé Chaumeton et collaborateurs, <i>Les champignons de France</i>, Guide vert Solar 2000, 510 p.  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-03078-6\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-03078-6\">2-263-03078-6</a>)</small>, p. 382\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-4\">↑</a> Christian Deconchat et Jean-Marie Polèse, <cite>Champignons : l'encyclopédie</cite>, <a title=\"Éditions Artémis\" href=\"https://fr.wikipedia.org/wiki/%C3%89ditions_Art%C3%A9mis\">Artemis</a>, <time>2002</time>, 607 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-84416-145-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-84416-145-1\">978-2-84416-145-1</a>, <a href=\"https://books.google.be/books?id=zRH1yzMYsx4C&amp;pg=PA541&amp;dq=truffe+scleroderme\">lire en ligne</a>)</small>, <abbr title=\"page\">p.</abbr> 541\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-MycoBank7_f%C3%A9vrier_2023_5-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-MycoBank7_f%C3%A9vrier_2023_5-1\">b</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>7 février 2023</time>.</a>\n</li>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-OEPP7_f%C3%A9vrier_2023_6-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-OEPP7_f%C3%A9vrier_2023_6-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-OEPP7_f%C3%A9vrier_2023_6-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>7 février 2023</time>.</a>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-Fungorum7_f%C3%A9vrier_2023_7-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#Fungorum\"><i>Index Fungorum</i>, consulté le <time>7 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>\n<h2>Bibliographie</h2>\n<ul><li><a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, <i>Champignons du Nord et du Midi</i>, tome IV/IX, Hachette 1976,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-4768-2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-4768-2\">84-399-4768-2</a>)</small></li>\n<li>Jean-Louis Lamaison et Jean-Marie Polese, <i>Grand Guide Encyclopédique des Champignons</i>, Artemis 1998,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-84416-005-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-84416-005-0\">2-84416-005-0</a>)</small></li>\n<li><a title=\"Marcel Bon\" href=\"https://fr.wikipedia.org/wiki/Marcel_Bon\">Marcel Bon</a>, <i>Champignons de France et d'Europe occidentale,</i> Flammarion, (2004, 2012), 368 p.  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-0812-8821-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-0812-8821-8\">978-2-0812-8821-8</a>)</small></li></ul>"
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-1\">↑</a> Marcel Bon, <cite>Champignons de France et d'Europe occidentale</cite>, Paris, <a title=\"Groupe Flammarion\" href=\"https://fr.wikipedia.org/wiki/Groupe_Flammarion\">Flammarion</a>, <time>2004</time>, 368 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-08-201321-9\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-08-201321-9\">2-08-201321-9</a>)</small>, <abbr title=\"page\">p.</abbr> 47.\n</li>\n<li id=\"cite_note-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-2\">↑</a> André Marchand, pl. 351- 1976 : Champignons du nord et du midi, Tome 4, Aphyllophorales, hydnaceae, gastéromycètes, ascomycètes<i>,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-4768-2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-4768-2\">84-399-4768-2</a>)</small></i>\n</li>\n<li id=\"cite_note-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-3\">↑</a> Hervé Chaumeton et collaborateurs, <i>Les champignons de France</i>, Guide vert Solar 2000, 510 p.  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-03078-6\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-03078-6\">2-263-03078-6</a>)</small>, p. 382\n</li>\n<li id=\"cite_note-4\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-4\">↑</a> Christian Deconchat et Jean-Marie Polèse, <cite>Champignons : l'encyclopédie</cite>, <a title=\"Éditions Artémis\" href=\"https://fr.wikipedia.org/wiki/%C3%89ditions_Art%C3%A9mis\">Artemis</a>, <time>2002</time>, 607 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-84416-145-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-84416-145-1\">978-2-84416-145-1</a>, <a href=\"https://books.google.be/books?id=zRH1yzMYsx4C&amp;pg=PA541&amp;dq=truffe+scleroderme\">lire en ligne</a>)</small>, <abbr title=\"page\">p.</abbr> 541\n</li>\n<li id=\"cite_note-MycoBank7_février_2023-5\">↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-MycoBank7_f%C3%A9vrier_2023_5-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-MycoBank7_f%C3%A9vrier_2023_5-1\">b</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#MycoBank\">V. Robert, G. Stegehuis and J. Stalpers. 2005. <i>The MycoBank engine and related databases. https://www.mycobank.org/</i>, consulté le <time>7 février 2023</time>.</a>\n</li>\n<li id=\"cite_note-OEPP7_février_2023-6\">↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-OEPP7_f%C3%A9vrier_2023_6-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-OEPP7_f%C3%A9vrier_2023_6-1\">b</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-OEPP7_f%C3%A9vrier_2023_6-2\">c</a></sup> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#OEPP\">Base de données mondiale de l'OEPP, <i>https://gd.eppo.int</i>, consulté le <time>7 février 2023</time>.</a>\n</li>\n<li id=\"cite_note-Fungorum7_février_2023-7\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#cite_ref-Fungorum7_f%C3%A9vrier_2023_7-0\">↑</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=240092965#Fungorum\"><i>Index Fungorum</i>, consulté le <time>7 février 2023</time>.</a>\n</li>\n</ol></div>\n</div>\n<h2>Bibliographie</h2>\n<ul><li><a title=\"André Marchand (mycologue)\" href=\"https://fr.wikipedia.org/wiki/Andr%C3%A9_Marchand_(mycologue)\">André Marchand</a>, <i>Champignons du Nord et du Midi</i>, tome IV/IX, Hachette 1976,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-4768-2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-4768-2\">84-399-4768-2</a>)</small></li>\n<li>Jean-Louis Lamaison et Jean-Marie Polese, <i>Grand Guide Encyclopédique des Champignons</i>, Artemis 1998,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-84416-005-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-84416-005-0\">2-84416-005-0</a>)</small></li>\n<li><a title=\"Marcel Bon\" href=\"https://fr.wikipedia.org/wiki/Marcel_Bon\">Marcel Bon</a>, <i>Champignons de France et d'Europe occidentale,</i> Flammarion, (2004, 2012), 368 p.  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-0812-8821-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-0812-8821-8\">978-2-0812-8821-8</a>)</small></li></ul>"
   }
  },
  "taxon": {
@@ -118,43 +133,8 @@
    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Scleroderma_citrinum.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/scleroderma-citrinum-1294352.webp",
-   "author": "Albin Schmalfuß",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Kartoffelbovist-1.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/scleroderma-citrinum-1399479.webp",
-   "author": "Konrad Lackerbeck",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Dickschaliger_Kartoffelbovist_23._November_2006_006.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/scleroderma-citrinum-4305668.webp",
-   "author": "Danny Steaven",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Mushroom011.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/scleroderma-citrinum-4393338.webp",
-   "author": "James Sowerby",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Coloured_Figures_of_English_Fungi_or_Mushrooms_-_t._268.png",
-   "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/scleroderma-citrinum-thumb.webp"
   },
   {
    "file": "photos/scleroderma-citrinum-11514626.webp",
@@ -200,6 +180,42 @@
    "source": "https://commons.wikimedia.org/wiki/File:Boletus_parasiticus_on_Scleroderma_citrinum_(underside).jpg",
    "selectedBy": "commons:category",
    "modified": true
+  },
+  {
+   "file": "photos/scleroderma-citrinum-20529638.webp",
+   "author": "Herbert Baker (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2009-09-03_Scleroderma_citrinum_Pers_55647.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/scleroderma-citrinum-20529801.webp",
+   "author": "Herbert Baker (Herbert Baker) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2009-09-03_Scleroderma_citrinum_Pers_55647_crop.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/scleroderma-citrinum-20529892.webp",
+   "author": "Ron Pastorino (Ronpast) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2010-09-21_Scleroderma_citrinum_Pers_108904.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/scleroderma-citrinum-22450338.webp",
+   "author": "Holger Krisp",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gemeiner_Kartoffelbovist_Scleroderma_citrinum.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
   }
  ],
  "photo": {
@@ -209,6 +225,7 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Scleroderma_citrinum.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/scleroderma-citrinum-thumb.webp"
  }
 }

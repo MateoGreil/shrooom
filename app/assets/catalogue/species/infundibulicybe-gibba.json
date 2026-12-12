@@ -47,8 +47,8 @@
   "Omphalia gibba (Pers.) Gray"
  ],
  "edibility": {
-  "value": "unknown",
-  "conflict": false,
+  "value": "poisonous",
+  "conflict": true,
   "flags": [
    "caution"
   ],
@@ -74,6 +74,18 @@
      "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
     ],
     "statement": "Q765631$C892EB36-3488-4C3A-AD8E-B4FDB5F8809A",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1169875",
+    "statement": "Q765631$135095fb-4d09-4816-dcc6-960aadbc19b5",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous",
+    "statement": "Q765631$b991a75f-43f7-77d2-af41-1a3a2a9f2183",
     "rank": "normal"
    }
   ]
@@ -117,11 +129,11 @@
  },
  "formattedText": {
   "fr": {
-   "intro": "<p><i><b>Infundibulicybe gibba</b></i> (autrefois <i>Clitocybe gibba</i>), le <b>Clitocybe en entonnoir</b>  ou <b>Coupe bocagère</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> en forme d'entonnoir et lamellé du genre <i><a title=\"Infundibulicybe\" href=\"https://fr.wikipedia.org/wiki/Infundibulicybe\">Infundibulicybe</a></i> (genre proche du clade <a title=\"Marasmioïde\" href=\"https://fr.wikipedia.org/wiki/Marasmio%C3%AFde\">Marasmioïde</a> et probablement <a title=\"Dernier ancêtre commun\" href=\"https://fr.wikipedia.org/wiki/Dernier_anc%C3%AAtre_commun\">MRCA</a><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_note-1\">[1]</a></sup> du clade <a title=\"Tricholomatoïde\" href=\"https://fr.wikipedia.org/wiki/Tricholomato%C3%AFde\">Tricholomatoïde</a><i><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_note-2\">[2]</a></sup>).</i>\n</p>",
+   "intro": "<p><i><b>Infundibulicybe gibba</b></i> (autrefois <i>Clitocybe gibba</i>), le <b>Clitocybe en entonnoir</b>  ou <b>Coupe bocagère</b>, est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> en forme d'entonnoir et lamellé du genre <i><a title=\"Infundibulicybe\" href=\"https://fr.wikipedia.org/wiki/Infundibulicybe\">Infundibulicybe</a></i> (genre proche du clade <a title=\"Marasmioïde\" href=\"https://fr.wikipedia.org/wiki/Marasmio%C3%AFde\">Marasmioïde</a> et probablement <a title=\"Dernier ancêtre commun\" href=\"https://fr.wikipedia.org/wiki/Dernier_anc%C3%AAtre_commun\">MRCA</a><sup id=\"cite_ref-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_note-1\">[1]</a></sup> du clade <a title=\"Tricholomatoïde\" href=\"https://fr.wikipedia.org/wiki/Tricholomato%C3%AFde\">Tricholomatoïde</a><i><sup id=\"cite_ref-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_note-2\">[2]</a></sup>).</i>\n</p>",
    "description": "<h2>Description</h2>\n<figure><figcaption><i>Infundibulicybe gibba</i> vers <a title=\"Bamberg\" href=\"https://fr.wikipedia.org/wiki/Bamberg\">Bamberg</a> en Allemagne. Octobre 2019.</figcaption></figure>\n<p>Hyménophore : chapeau de 4 à 10 cm, <a title=\"wikt:grégaire\" href=\"https://fr.wiktionary.org/wiki/gr%C3%A9gaire\">grégaire</a>, convexe devenant rapidement plat à marge enroulée puis <a title=\"wikt:Infundibuliforme\" href=\"https://fr.wiktionary.org/wiki/Infundibuliforme\">infundibuliforme</a>, le plus souvent orné au centre d'un petit mamelon, à marge lisse, hygrophane,\n</p><p>Cuticule : cuticule mate ou finement veloutée, de couleur crème à beige ochracé ou beige à brun clair\n</p><p>Lames : lames blanches,  moyennement espacées, de couleur blanchâtre et décurrentes\n</p><p>Stipe : le pied ne porte pas d'<a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a>, creux, cylindrique et fibrilleux, d'abord blanchâtre puis devenant beige à roussâtre pâle en prenant de l'âge, abondamment orné de feutrage blanchâtre à la base\n</p><p>Sporée : <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">spores</a> blanches\n</p><p>Odeur : exhalaison de foin ou cyanique (amandes amères).\n</p>",
    "habitat": "<h2>Habitat</h2>\n<p>Il pousse sur le sol dans les forêts caducifoliées jusqu'aux premières gelées.\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>S'il est considéré comme un comestible moyen, de saveur douce, il est toutefois préférable d'en rejeter le pied qui est trop fibreux.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-1\">↑</a> \n<abbr title=\"Langue : anglais\">(en)</abbr> P.B. Matheny, J.M. Curtis, V. Hofstetter, M-C. Aime, J-M. Moncalvo, Z.W. Ge, J.C. Slot, J.F. Ammirati, T.J. Baroni, N.L. Bougher, K.W. Hughes, D.J. Lodge, R.W. Kerrigan, M.T. Seidl, D.K. Aanen, M. De Nitis, G.M. Daniele, D.E. Desjardin, B.R. Kropp, L.L. Novell, A. Parker, E.C. Vellinga, R. Vilgalys et D.S. Hibbetts, « <cite style=\"font-style:normal\" lang=\"en\">Major clades of Agaricales: a multilocus phylogenetic overview</cite> », <i><span lang=\"en\">Mycologia</span></i>, <abbr title=\"volume\">vol.</abbr> 98, <abbr title=\"numéro\">n<sup>o</sup></abbr> 6,‎ <time>novembre-décembre 2006</time>, <abbr title=\"pages\">p.</abbr> 982–995 <small>(<a href=\"https://www.ncbi.nlm.nih.gov/pubmed/17486974\">lire en ligne</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-2\">↑</a> Species Fungorum, 9.0, Sep 2010\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-3\">↑</a> Clitocybe en forme d'entonnoir (<i>vide</i> <a title=\"wikt:Infundibuliforme\" href=\"https://fr.wiktionary.org/wiki/Infundibuliforme\">Infundibuliforme</a>)\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-4\">↑</a> Harmaja, H.,2003, Notes sur Clitocybe sensu lato ( Agaricales ) in: Ann. bot. Fenn. 40 (3) :213-218\n</li>\n</ol>\n</div>\n<h2>Bibliographie</h2>\n<ul><li>Régis Courtecuisse et Bernard Duhem, <cite>Guide des champignons de France et d'Europe</cite>, Paris, <a title=\"Delachaux et Niestlé\" href=\"https://fr.wikipedia.org/wiki/Delachaux_et_Niestl%C3%A9\">Delachaux et Niestlé</a>, <time>second semestre 1994</time>, 480 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-603-00953-2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-603-00953-2\">2-603-00953-2</a>)</small>, <abbr title=\"page\">p.</abbr> 172.</li></ul>"
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-1\">↑</a> \n<abbr title=\"Langue : anglais\">(en)</abbr> P.B. Matheny, J.M. Curtis, V. Hofstetter, M-C. Aime, J-M. Moncalvo, Z.W. Ge, J.C. Slot, J.F. Ammirati, T.J. Baroni, N.L. Bougher, K.W. Hughes, D.J. Lodge, R.W. Kerrigan, M.T. Seidl, D.K. Aanen, M. De Nitis, G.M. Daniele, D.E. Desjardin, B.R. Kropp, L.L. Novell, A. Parker, E.C. Vellinga, R. Vilgalys et D.S. Hibbetts, « <cite style=\"font-style:normal\" lang=\"en\">Major clades of Agaricales: a multilocus phylogenetic overview</cite> », <i><span lang=\"en\">Mycologia</span></i>, <abbr title=\"volume\">vol.</abbr> 98, <abbr title=\"numéro\">n<sup>o</sup></abbr> 6,‎ <time>novembre-décembre 2006</time>, <abbr title=\"pages\">p.</abbr> 982–995 <small>(<a href=\"https://www.ncbi.nlm.nih.gov/pubmed/17486974\">lire en ligne</a>)</small>\n</li>\n<li id=\"cite_note-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-2\">↑</a> Species Fungorum, 9.0, Sep 2010\n</li>\n<li id=\"cite_note-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-3\">↑</a> Clitocybe en forme d'entonnoir (<i>vide</i> <a title=\"wikt:Infundibuliforme\" href=\"https://fr.wiktionary.org/wiki/Infundibuliforme\">Infundibuliforme</a>)\n</li>\n<li id=\"cite_note-4\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=233593848#cite_ref-4\">↑</a> Harmaja, H.,2003, Notes sur Clitocybe sensu lato ( Agaricales ) in: Ann. bot. Fenn. 40 (3) :213-218\n</li>\n</ol>\n</div>\n<h2>Bibliographie</h2>\n<ul><li>Régis Courtecuisse et Bernard Duhem, <cite>Guide des champignons de France et d'Europe</cite>, Paris, <a title=\"Delachaux et Niestlé\" href=\"https://fr.wikipedia.org/wiki/Delachaux_et_Niestl%C3%A9\">Delachaux et Niestlé</a>, <time>second semestre 1994</time>, 480 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-603-00953-2\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-603-00953-2\">2-603-00953-2</a>)</small>, <abbr title=\"page\">p.</abbr> 172.</li></ul>"
   }
  },
  "taxon": {
@@ -147,61 +159,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:2006-08-10_Infundibulicybe_gibba.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/infundibulicybe-gibba-1074447.webp",
-   "author": "Strobilomyces",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_gibba_060820w.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/infundibulicybe-gibba-7707583.webp",
-   "author": "Szabi237",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_gibba.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/infundibulicybe-gibba-9162745.webp",
-   "author": "Martyn Pattison",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Fungi_growing_at_the_roadside_-_geograph.org.uk_-_73253.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/infundibulicybe-gibba-15711083.webp",
-   "author": "Holger Krisp",
-   "license": "CC BY 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe-gibba.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/infundibulicybe-gibba-15947417.webp",
-   "author": "Jason Hollinger",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Funnel_Cap.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/infundibulicybe-gibba-17707454.webp",
-   "author": "J.claude",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_maxima_Ch%C3%A9mery_11.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/infundibulicybe-gibba-thumb.webp"
   },
   {
    "file": "photos/infundibulicybe-gibba-18745255.webp",
@@ -213,20 +172,74 @@
    "modified": true
   },
   {
-   "file": "photos/infundibulicybe-gibba-18924844.webp",
-   "author": "Jan Kops",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_maximus_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v17.jpg",
+   "file": "photos/infundibulicybe-gibba-121390821.webp",
+   "author": "Paulo Martins",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_106745115.jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
   {
-   "file": "photos/infundibulicybe-gibba-25252903.webp",
-   "author": "Jerzy Opioła",
+   "file": "photos/infundibulicybe-gibba-124479657.webp",
+   "author": "gailhampshire",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_(51824404040).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-gibba-124479658.webp",
+   "author": "gailhampshire",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_(51824032024).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-gibba-124479664.webp",
+   "author": "gailhampshire",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_(51824026684).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-gibba-124718169.webp",
+   "author": "Pedro Hafermann",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_233744462.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-gibba-124718176.webp",
+   "author": "Tatiana Strus",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_148507061.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-gibba-171132544.webp",
+   "author": "Fornax",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Clitocybe_gibba_g4.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_31072025.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/infundibulicybe-gibba-175064032.webp",
+   "author": "Matej Frančeškin",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Infundibulicybe_gibba_545904275.jpg",
    "selectedBy": "commons:category",
    "modified": true
   }
@@ -238,6 +251,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:2006-08-10_Infundibulicybe_gibba.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/infundibulicybe-gibba-thumb.webp"
  }
 }

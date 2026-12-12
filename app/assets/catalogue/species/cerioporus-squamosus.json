@@ -158,84 +158,13 @@
  "photos": [
   {
    "file": "photos/cerioporus-squamosus.webp",
-   "author": "Dan Molter",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Polyporus_squamosus_Molter.jpg",
-   "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-341238.webp",
-   "author": "Doug Bowman from DeKalb IL, USA",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Baby_Polyporus_Squamosus.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-20584939.webp",
-   "author": "amadej trnkoczy (amadej) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2011-04-30_Polyporus_squamosus_(Huds.)_Fr_143887.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-20584969.webp",
-   "author": "Stephen (StephenGB) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2011-07-09_Polyporus_squamosus_(Huds.)_Fr_178363.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-20584985.webp",
-   "author": "Dan Molter (shroomydan) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2011-04-24_Polyporus_squamosus_(Huds.)_Fr_142840.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-20585005.webp",
-   "author": "Jason Hollinger (jason) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2011-06-23_Polyporus_squamosus_(Huds.)_Fr_238180.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-32548262.webp",
-   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2014-05-01_Polyporus_squamosus_(Huds.)_Fr_418219.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-40501984.webp",
-   "author": "Dendrofil",
-   "license": "CC0",
-   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.fr",
-   "source": "https://commons.wikimedia.org/wiki/File:2015-05-PKL6_houby.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cerioporus-squamosus-60328287.webp",
    "author": "JLhoffman (Mushroom Observer)",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:2017-05-02_Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_734506.jpg",
    "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/cerioporus-squamosus-thumb.webp"
   },
   {
    "file": "photos/cerioporus-squamosus-71119127.webp",
@@ -245,15 +174,88 @@
    "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_519724.jpg",
    "selectedBy": "commons:category",
    "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-71119151.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_519725.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-71119192.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_519726.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-71618166.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_868447.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-71618325.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_869467.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-71618343.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_869468.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-71618348.webp",
+   "author": "walt sturgeon (Mycowalt) (Mushroom Observer)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_869469.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-74722773.webp",
+   "author": "Dušan Vučić",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_1.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cerioporus-squamosus-97687874.webp",
+   "author": "Dr. Hans-Günter Wagner",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cerioporus_squamosus_(29543626074).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
   }
  ],
  "photo": {
   "file": "photos/cerioporus-squamosus.webp",
-  "author": "Dan Molter",
+  "author": "JLhoffman (Mushroom Observer)",
   "license": "CC BY-SA 3.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Polyporus_squamosus_Molter.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+  "source": "https://commons.wikimedia.org/wiki/File:2017-05-02_Cerioporus_squamosus_(Huds.)_Qu%C3%A9l_734506.jpg",
+  "selectedBy": "commons:category",
+  "modified": true,
+  "thumbnail": "photos/cerioporus-squamosus-thumb.webp"
  }
 }

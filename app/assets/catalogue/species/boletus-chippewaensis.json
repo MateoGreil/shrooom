@@ -64,7 +64,7 @@
    "habitat": "<h2>Habitat</h2>\n<p>Solitaire ou dispersé; il se rencontre sur sol sous les feuillus du genre <i><a title=\"Quercus\" href=\"https://fr.wikipedia.org/wiki/Quercus\">Quercus</a></i> et <i><a title=\"Fagus\" href=\"https://fr.wikipedia.org/wiki/Fagus\">Fagus</a></i> régionaux.\n</p>",
    "lookalikes": "<h2>Confusion possible</h2>\n<p>Jeune, la confusion est possible avec <i><a title=\"Boletus aurantioruber\" href=\"https://fr.wikipedia.org/wiki/Boletus_aurantioruber\">Boletus aurantioruber</a></i>, dont la cuticule est typiquement rouge-orangée et le pied nettement plus <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a>.\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>Excellent comestible\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=197383963#cite_ref-1\">↑</a> Persoonia 7(2): 366, 1973.\n</li>\n</ol>\n</div>"
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=197383963#cite_ref-1\">↑</a> Persoonia 7(2): 366, 1973.\n</li>\n</ol>\n</div>"
   }
  },
  "taxon": {
@@ -90,7 +90,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_371997.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/boletus-chippewaensis-thumb.webp"
   },
   {
    "file": "photos/boletus-chippewaensis-66433937.webp",
@@ -145,6 +146,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Boletus_chippewaensis_371997.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/boletus-chippewaensis-thumb.webp"
  }
 }

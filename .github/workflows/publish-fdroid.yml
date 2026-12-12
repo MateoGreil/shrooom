@@ -91,9 +91,14 @@ jobs:
           Name: Shrooom
           Summary: Mushroom-foraging companion - record finds, map spots, keep photos
           Description: |-
-            Shrooom is an offline-first mushroom-foraging companion.
-            Record your finds with photo, species and location, map your spots as points,
-            circles or areas, and browse your photo gallery. All data stays on the device.
+            Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
+            gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
+          EOF
+          mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
+          Attention : le passage au catalogue supprime les récoltes, photos et espèces saisies librement dans la version 1.0.0 ou antérieure. Les spots nommés sont conservés.
+
+          Catalogue hors ligne en français, recherche, favoris, fiches illustrées et sélection depuis le catalogue lors de la saisie. Une fiche ne permet pas de décider de la comestibilité d’une récolte.
           EOF
       - name: Extract app icon from the APK
         run: |

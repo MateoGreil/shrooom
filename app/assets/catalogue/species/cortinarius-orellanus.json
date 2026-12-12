@@ -20,7 +20,9 @@
  "edibility": {
   "value": "deadly",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
@@ -39,6 +41,12 @@
     "references": [
      "https://fr.wikipedia.org/w/index.php?oldid=239997511"
     ]
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous",
+    "statement": "Q1367003$0cd9525b-4397-e866-f7ff-0434cb508348",
+    "rank": "normal"
    }
   ]
  },
@@ -81,10 +89,10 @@
  "formattedText": {
   "fr": {
    "intro": "<p><i>Cortinarius orellanus</i></p>\n\n<p><i><b>Cortinarius orellanus</b></i>, le <b>cortinaire couleur de rocou</b> ou <b>cortinaire des montagnes</b> est une <a title=\"Espèce\" href=\"https://fr.wikipedia.org/wiki/Esp%C3%A8ce\">espèce</a> mortelle de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> du genre <i><a title=\"Cortinarius\" href=\"https://fr.wikipedia.org/wiki/Cortinarius\">Cortinarius</a></i> dans la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <a title=\"Cortinariaceae\" href=\"https://fr.wikipedia.org/wiki/Cortinariaceae\">cortinariacées</a>.\n</p>",
-   "description": "<h2>Description du sporophore</h2>\n<figure><figcaption><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a> espacées à <a title=\"Sporée\" href=\"https://fr.wikipedia.org/wiki/Spor%C3%A9e\">sporée</a> rouille et à odeur de radis</figcaption></figure>\n<p>Le chapeau fait 2 à 8 <abbr title=\"centimètre\">cm</abbr>, étalé, à marge souvent enroulée, de couleur brun fauve à orangé (assimilée à celle du <a title=\"Roucou\" href=\"https://fr.wikipedia.org/wiki/Roucou\">rocou</a>). L'<a title=\"Hyménium\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nium\">hyménium</a> présente des lames espacées, rougeâtres devenant de couleur rouille, telles les spores. La <a title=\"Cortine\" href=\"https://fr.wikipedia.org/wiki/Cortine\">cortine</a> est fugace, souvent absente. La chair est jaunâtre<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-Lamaison1998-1\">[1]</a></sup>.\n</p>",
-   "habitat": "<h2>Habitat</h2>\n<p>Il est assez rare mais il peut pousser partout, en plaine, en forêt, en montagne de juillet à décembre<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-Lamaison1998-1\">[1]</a></sup>.\n</p>",
-   "edibility": "<h2>Toxicité</h2>\n<p>Ce champignon est mortel. Il vient en deuxième position derrière l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">amanite phalloïde</a> dans les cas graves ou mortels d'intoxication. En <time>septembre 1987</time>, 26 élèves officiers de <a title=\"Camp militaire de Coëtquidan\" href=\"https://fr.wikipedia.org/wiki/Camp_militaire_de_Co%C3%ABtquidan\">Coëtquidan</a> sont intoxiqués collectivement par ce cortinaire lors d'une opération de survie dans la <a title=\"Forêt de Quénécan\" href=\"https://fr.wikipedia.org/wiki/For%C3%AAt_de_Qu%C3%A9n%C3%A9can\">forêt de Quénécan</a>. L'enquête mycotoxicologique montrera que la toxicité est variable selon les sujets : le militaire qui en avait consommé le plus ne ressentit aucun malaise<sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-2\">[2]</a></sup><sup>,</sup><sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-3\">[3]</a></sup>.\n</p>",
-   "references": "<h2>Références</h2>\n<div><div><ol>\n<li>↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-2\">c</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-3\">d</a></sup> Jean-Louis Lamaison &amp; Jean-Marie Polese, <cite>Grand guide encyclopédique des champignons</cite>, Paris, <a title=\"Éditions Artémis\" href=\"https://fr.wikipedia.org/wiki/%C3%89ditions_Art%C3%A9mis\">Artémis</a>, <time>1998</time>, 240 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-84416-005-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-84416-005-0\">2-84416-005-0</a>)</small>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-2\">↑</a> Jean-Marie Polese, <cite>Champignons de France</cite>, Paris, Editions Artemis, <time>2007</time>, 159 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-84416-303-5\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-84416-303-5\">978-2-84416-303-5</a>)</small>, <abbr title=\"page\">p.</abbr> 50\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-3\">↑</a> <a title=\"Guillaume Eyssartier\" href=\"https://fr.wikipedia.org/wiki/Guillaume_Eyssartier\">Guillaume Eyssartier</a>, <cite>Les 50 règles d'or du cueilleur de champignons</cite>, Paris/impr. en Espagne, Larousse, <time>2018</time>, 93 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-03-594647-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-03-594647-8\">978-2-03-594647-8</a>)</small>, <abbr title=\"page\">p.</abbr> 39\n</li>\n</ol></div>\n</div>"
+   "description": "<h2>Description du sporophore</h2>\n<figure><figcaption><a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">Lames</a> espacées à <a title=\"Sporée\" href=\"https://fr.wikipedia.org/wiki/Spor%C3%A9e\">sporée</a> rouille et à odeur de radis</figcaption></figure>\n<p>Le chapeau fait 2 à 8 <abbr title=\"centimètre\">cm</abbr>, étalé, à marge souvent enroulée, de couleur brun fauve à orangé (assimilée à celle du <a title=\"Roucou\" href=\"https://fr.wikipedia.org/wiki/Roucou\">rocou</a>). L'<a title=\"Hyménium\" href=\"https://fr.wikipedia.org/wiki/Hym%C3%A9nium\">hyménium</a> présente des lames espacées, rougeâtres devenant de couleur rouille, telles les spores. La <a title=\"Cortine\" href=\"https://fr.wikipedia.org/wiki/Cortine\">cortine</a> est fugace, souvent absente. La chair est jaunâtre<sup id=\"cite_ref-Lamaison1998_1-0\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-Lamaison1998-1\">[1]</a></sup>.\n</p>",
+   "habitat": "<h2>Habitat</h2>\n<p>Il est assez rare mais il peut pousser partout, en plaine, en forêt, en montagne de juillet à décembre<sup id=\"cite_ref-Lamaison1998_1-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-Lamaison1998-1\">[1]</a></sup>.\n</p>",
+   "edibility": "<h2>Toxicité</h2>\n<p>Ce champignon est mortel. Il vient en deuxième position derrière l'<a title=\"Amanite phalloïde\" href=\"https://fr.wikipedia.org/wiki/Amanite_phallo%C3%AFde\">amanite phalloïde</a> dans les cas graves ou mortels d'intoxication. En <time>septembre 1987</time>, 26 élèves officiers de <a title=\"Camp militaire de Coëtquidan\" href=\"https://fr.wikipedia.org/wiki/Camp_militaire_de_Co%C3%ABtquidan\">Coëtquidan</a> sont intoxiqués collectivement par ce cortinaire lors d'une opération de survie dans la <a title=\"Forêt de Quénécan\" href=\"https://fr.wikipedia.org/wiki/For%C3%AAt_de_Qu%C3%A9n%C3%A9can\">forêt de Quénécan</a>. L'enquête mycotoxicologique montrera que la toxicité est variable selon les sujets : le militaire qui en avait consommé le plus ne ressentit aucun malaise<sup id=\"cite_ref-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-2\">[2]</a></sup><sup>,</sup><sup id=\"cite_ref-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_note-3\">[3]</a></sup>.\n</p>",
+   "references": "<h2>Références</h2>\n<div><div><ol>\n<li id=\"cite_note-Lamaison1998-1\">↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-0\">a</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-1\">b</a> <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-2\">c</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-Lamaison1998_1-3\">d</a></sup> Jean-Louis Lamaison &amp; Jean-Marie Polese, <cite>Grand guide encyclopédique des champignons</cite>, Paris, <a title=\"Éditions Artémis\" href=\"https://fr.wikipedia.org/wiki/%C3%89ditions_Art%C3%A9mis\">Artémis</a>, <time>1998</time>, 240 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-84416-005-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-84416-005-0\">2-84416-005-0</a>)</small>\n</li>\n<li id=\"cite_note-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-2\">↑</a> Jean-Marie Polese, <cite>Champignons de France</cite>, Paris, Editions Artemis, <time>2007</time>, 159 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-84416-303-5\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-84416-303-5\">978-2-84416-303-5</a>)</small>, <abbr title=\"page\">p.</abbr> 50\n</li>\n<li id=\"cite_note-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=239997511#cite_ref-3\">↑</a> <a title=\"Guillaume Eyssartier\" href=\"https://fr.wikipedia.org/wiki/Guillaume_Eyssartier\">Guillaume Eyssartier</a>, <cite>Les 50 règles d'or du cueilleur de champignons</cite>, Paris/impr. en Espagne, Larousse, <time>2018</time>, 93 <abbr title=\"pages\">p.</abbr> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-03-594647-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-03-594647-8\">978-2-03-594647-8</a>)</small>, <abbr title=\"page\">p.</abbr> 39\n</li>\n</ol></div>\n</div>"
   }
  },
  "taxon": {
@@ -110,7 +118,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_orellanus.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/cortinarius-orellanus-thumb.webp"
   },
   {
    "file": "photos/cortinarius-orellanus-30973327.webp",
@@ -131,15 +140,6 @@
    "modified": true
   },
   {
-   "file": "photos/cortinarius-orellanus-10526480.webp",
-   "author": "Michaelll",
-   "license": "CC BY-SA 2.5",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-   "source": "https://commons.wikimedia.org/wiki/File:Corellanus.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
    "file": "photos/cortinarius-orellanus-30973326.webp",
    "author": "Andreas Kunze",
    "license": "CC BY-SA 3.0",
@@ -149,29 +149,11 @@
    "modified": true
   },
   {
-   "file": "photos/cortinarius-orellanus-31657349.webp",
-   "author": "Thomas Pruß",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:C._orellanus_jung.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
    "file": "photos/cortinarius-orellanus-31657644.webp",
    "author": "Thomas Pruß",
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_orellanus_(1).JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cortinarius-orellanus-31657660.webp",
-   "author": "Thomas Pruß",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_orellanus_(2).JPG",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -192,6 +174,15 @@
    "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_orellanus_(4).JPG",
    "selectedBy": "commons:category",
    "modified": true
+  },
+  {
+   "file": "photos/cortinarius-orellanus-50141848.webp",
+   "author": "Giacomo Bresadola",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Bresadola_Cortinarius_orellanus.png",
+   "selectedBy": "commons:category",
+   "modified": true
   }
  ],
  "photo": {
@@ -201,6 +192,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_orellanus.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/cortinarius-orellanus-thumb.webp"
  }
 }

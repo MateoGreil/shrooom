@@ -79,7 +79,7 @@
    "description": "<h2>Description du sporophore</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> de 10 à 20 cm est globuleux puis largement étalé, brun vineux.\n</p><p>Ses <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a><b> serrées, inégales, blanchâtres sont un peu violacées, cachées au début par une abondante </b><a title=\"Cortine\" href=\"https://fr.wikipedia.org/wiki/Cortine\">cortine</a><b> blanc violacé.</b>\n</p><p>Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">stipe</a> (pied) de 10 à 15–20 cm, est obèse au début (jusqu'à 7 cm de diamètre) reste robuste et bulbeux, blanchâtre et porte des fibrilles violettes.\n</p><p>La chair est épaisse et ferme, blanche, un peu ocrée dans le bulbe du pied. <b>Odeur</b> et <b>saveur</b> faibles.\n</p><p><b>Sporée</b> brun-roux.\n</p>",
    "habitat": "<h2>Habitat</h2>\n<p>Il pousse à l'automne en groupes, parfois en <a title=\"Rond de sorcière\" href=\"https://fr.wikipedia.org/wiki/Rond_de_sorci%C3%A8re\">cercle</a> dans des forêts de feuillus (<a title=\"Chêne\" href=\"https://fr.wikipedia.org/wiki/Ch%C3%AAne\">chênes</a>, <a title=\"Frêne\" href=\"https://fr.wikipedia.org/wiki/Fr%C3%AAne\">frênes</a>) sur sol calcaire et argilo-calcaire. Il est plutôt rare.\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>C'est un excellent comestible, sans doute le meilleur des cortinaires. À protéger toutefois du fait de sa rareté.\n</p>",
-   "lookalikes": "<h2>Espèces proches et risques de confusion</h2>\n<p>Le cortinaire remarquable peut se confondre avec d'autres gros cortinaires tels que <i><a title=\"Cortinarius varius (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Cortinarius_varius&amp;action=edit&amp;redlink=1\">Cortinarius varius</a></i>, <i><a title=\"Cortinarius purpurascens\" href=\"https://fr.wikipedia.org/wiki/Cortinarius_purpurascens\">C. purpurascens</a></i> ou <i><a title=\"Cortinarius alboviolaceus (page inexistante)\" href=\"https://fr.wikipedia.org/w/index.php?title=Cortinarius_alboviolaceus&amp;action=edit&amp;redlink=1\">C. alboviolaceus</a></i> (de nombreux cortinaires présentent des teintes violacées) mais il s'en distingue facilement par sa taille et, comme son nom scientifique l'indique, sa prestance.\n</p>",
+   "lookalikes": "<h2>Espèces proches et risques de confusion</h2>\n<p>Le cortinaire remarquable peut se confondre avec d'autres gros cortinaires tels que <i>Cortinarius varius</i>, <i><a title=\"Cortinarius purpurascens\" href=\"https://fr.wikipedia.org/wiki/Cortinarius_purpurascens\">C. purpurascens</a></i> ou <i>C. alboviolaceus</i> (de nombreux cortinaires présentent des teintes violacées) mais il s'en distingue facilement par sa taille et, comme son nom scientifique l'indique, sa prestance.\n</p>",
    "references": "<h2>Sources</h2>\n<ul><li>Roger Phillips, <i>Les Champignons</i>, éditions Solar,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-00640-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-00640-0\">2-263-00640-0</a>)</small></li>\n<li>André Marchand, <i>Champignons du Nord et du Midi</i>, tome II / IX, Hachette,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/84-399-5721-1\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/84-399-5721-1\">84-399-5721-1</a>)</small></li></ul>"
   }
  },
@@ -106,7 +106,8 @@
    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
    "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_praestans.JPG",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/cortinarius-praestans-thumb.webp"
   },
   {
    "file": "photos/cortinarius-praestans-1349271.webp",
@@ -123,24 +124,6 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_praestans1.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cortinarius-praestans-18579003.webp",
-   "author": "A. D. Cordier",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Agaricus_praestans_-_Cordier_-_Champ_France_-_plate_21.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/cortinarius-praestans-43085955.webp",
-   "author": "Dumée, Paul",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Nouvel_atlas_de_poche_des_champignons_comestibles_et_v%C3%A9n%C3%A9neux_(Pl._32)_(7831160864).jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -181,11 +164,29 @@
    "modified": true
   },
   {
-   "file": "photos/cortinarius-praestans-137326616.webp",
-   "author": "Svencapoeira",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Hiidv%C3%B6%C3%B6dik.jpg",
+   "file": "photos/cortinarius-praestans-137878987.webp",
+   "author": "Ирина Хохрякова",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_praestans_321058953.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-praestans-137878996.webp",
+   "author": "Ирина Хохрякова",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_praestans_321058993.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/cortinarius-praestans-137879006.webp",
+   "author": "Ирина Хохрякова",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_praestans_321059025.jpg",
    "selectedBy": "commons:category",
    "modified": true
   }
@@ -197,6 +198,7 @@
   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
   "source": "https://commons.wikimedia.org/wiki/File:Cortinarius_praestans.JPG",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/cortinarius-praestans-thumb.webp"
  }
 }

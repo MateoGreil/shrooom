@@ -47,6 +47,7 @@ WIKIDATA_EDIBILITY = {
     "Q1686195": (None, None),
 }
 ROLE_ORDER = ("description", "habitat", "edibility", "lookalikes")
+ARS_WITHOUT_FRENCH_ARTICLE = {"lepiota felina", "lepiota grangei", "lepiota pseudohelveola"}
 
 
 @dataclass
@@ -77,10 +78,14 @@ def read_names(path: Path) -> list[str]:
     return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
 
 
-def select_species(fetcher: Fetcher, include_names: list[str], exclude_names: set[str], stats: Counter) -> list[Candidate]:
+def select_species(
+    fetcher: Fetcher, include_names: list[str], exclude_names: set[str], stats: Counter,
+) -> tuple[list[Candidate], set[str]]:
     votes: dict[str, list[tuple[str, str]]] = {}
     for category, verdict in SCOPE_CATEGORIES.items():
         pages = wikimedia.category_pages(fetcher, category)
+        if not pages:
+            raise FetchError(f"Empty safety category: {category}")
         stats["categoryPages"] += len(pages)
         for qid in wikimedia.page_ids(fetcher, pages):
             votes.setdefault(qid, []).append((f"{FRENCH_WIKIPEDIA}:{category}", verdict))
@@ -94,11 +99,21 @@ def select_species(fetcher: Fetcher, include_names: list[str], exclude_names: se
     if len(mnhn_ids) != len(mnhn_names):
         raise FetchError(f"Incomplete French Wikipedia mapping for the MNHN lethal taxa: {len(mnhn_ids)}/{len(mnhn_names)}")
     ars_names = toxicity.ars_lethal_names(fetcher)
+    ars_ids: set[str] = set()
+    for name in sorted(ars_names):
+        matches = wikimedia.page_ids(fetcher, [name])
+        if not matches and name not in ARS_WITHOUT_FRENCH_ARTICLE:
+            raise FetchError(f"No distinct French article for ARS lethal taxon: {name}")
+        if not matches:
+            stats["arsWithoutFrenchArticle"] += 1
+        ars_ids.update(matches)
     stats["mnhnTaxa"] = len(mnhn_ids)
     stats["arsTaxa"] = len(ars_names)
+    lethal_in_scope = mnhn_ids | ars_ids
 
     candidates = []
-    for qid, entity in wikimedia.entities(fetcher, list(dict.fromkeys([*votes, *included]))).items():
+    scope_qids = list(dict.fromkeys([*votes, *included, *sorted(lethal_in_scope)]))
+    for qid, entity in wikimedia.entities(fetcher, scope_qids).items():
         scientific_name = wikimedia.scientific_name(entity)
         fr_title = wikimedia.sitelink(entity, "frwiki")
         if not wikimedia.is_species(entity):
@@ -111,13 +126,16 @@ def select_species(fetcher: Fetcher, include_names: list[str], exclude_names: se
             stats["excluded"] += 1
         else:
             candidates.append(Candidate(qid, entity, scientific_name, fr_title, votes.get(qid, []),
-                                        mnhn_lethal=qid in mnhn_ids, ars_lethal=scientific_name.casefold() in ars_names))
+                                        mnhn_lethal=qid in mnhn_ids, ars_lethal=qid in ars_ids))
 
+    if missing := lethal_in_scope - {candidate.qid for candidate in candidates}:
+        raise FetchError(f"Recognised lethal taxa filtered from the catalogue: {sorted(missing)}")
     stats["selected"] = len(candidates)
-    return sorted(candidates, key=lambda candidate: candidate.scientific_name.casefold())
+    ordered = sorted(candidates, key=lambda candidate: candidate.scientific_name.casefold())
+    return ordered, ars_names
 
 
-def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
+def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report, ars_names: set[str]) -> tuple[dict, list[str]]:
     warnings: list[str] = []
     taxon = _guarded(warnings, "gbifMatchFailed", None, lambda: gbif.match_species(fetcher, candidate.scientific_name))
     if taxon is None:
@@ -125,9 +143,15 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
 
     french_page = wikimedia.parse_page(fetcher, candidate.fr_title)
     if french_page is None:
-        warnings.append("frenchArticleUnavailable")
+        raise FetchError(f"Article français indisponible : {candidate.fr_title}")
 
-    edibility = rules.merge_edibility(edibility_votes(candidate, french_page, report))
+    vernacular = _guarded(warnings, "gbifNamesFailed", [], lambda: _vernacular(fetcher, taxon))
+    synonyms = _guarded(warnings, "gbifSynonymsFailed", [], lambda: gbif.synonyms(fetcher, taxon["taxonKey"]) if taxon else [])
+    accepted = _guarded(warnings, "gbifAcceptedNameFailed", None, lambda: _accepted_name(fetcher, taxon))
+    ars_lethal = candidate.ars_lethal or any(
+        name.casefold() in ars_names for name in [candidate.scientific_name, *synonyms]
+    )
+    edibility = rules.merge_edibility(edibility_votes(candidate, french_page, report, ars_lethal))
     if not edibility["votes"]:
         warnings.append("noEdibilitySource")
     if edibility["conflict"]:
@@ -136,9 +160,6 @@ def build_sheet(fetcher: Fetcher, candidate: Candidate, report: Report) -> dict:
     text = {"fr": extract_text(french_page)}
     if not text["fr"].get("description") and not text["fr"].get("habitat"):
         warnings.append("noFrenchDescription")
-    vernacular = _guarded(warnings, "gbifNamesFailed", [], lambda: _vernacular(fetcher, taxon))
-    synonyms = _guarded(warnings, "gbifSynonymsFailed", [], lambda: gbif.synonyms(fetcher, taxon["taxonKey"]) if taxon else [])
-    accepted = _guarded(warnings, "gbifAcceptedNameFailed", None, lambda: _accepted_name(fetcher, taxon))
     scientific_names = {candidate.scientific_name.casefold()}
     scientific_names |= {name.casefold() for name in synonyms}
     if accepted:
@@ -198,11 +219,13 @@ def _accepted_name(fetcher: Fetcher, taxon: dict | None) -> dict | None:
     return gbif.accepted_name(fetcher, taxon["acceptedUsageKey"])
 
 
-def edibility_votes(candidate: Candidate, french_page: dict | None, report: Report) -> list[Vote]:
+def edibility_votes(
+    candidate: Candidate, french_page: dict | None, report: Report, ars_lethal: bool,
+) -> list[Vote]:
     votes = [Vote(source, verdict, None, verdict, affirmative=False) for source, verdict in candidate.category_votes]
     if candidate.mnhn_lethal:
         votes.append(Vote("mnhn", DEADLY, None, DEADLY, references=(toxicity.MNHN_URL,)))
-    if candidate.ars_lethal:
+    if ars_lethal:
         votes.append(Vote("ars-normandie", DEADLY, None, DEADLY, references=(toxicity.ARS_URL,)))
 
     article = french_page and french_page["text"]
@@ -231,14 +254,24 @@ def wikidata_edibility(entity: dict, can_confirm_edible: bool, report: Report) -
         rank = statement.get("rank")
         if not isinstance(value, dict) or not value.get("id") or rank not in {"preferred", "normal"}:
             continue
-        references = wikimedia.reference_hashes(statement)
-        if not references:
-            report.sheets["ignoredP789WithoutIndependentReference"] += 1
-            continue
         qid = value["id"]
         verdict, flag = WIKIDATA_EDIBILITY.get(qid, (None, None))
         if qid not in WIKIDATA_EDIBILITY:
             report.unmapped[f"wikidata {qid}"] += 1
+            continue
+        references = wikimedia.reference_hashes(statement)
+        if not references:
+            if verdict in {POISONOUS, DEADLY}:
+                report.sheets["unverifiedP789Warnings"] += 1
+                votes.append(Vote("wikidata:P789", verdict, "caution", qid, False,
+                                  statement=statement.get("id"), rank=rank))
+            elif flag in rules.EDIBILITY_PRECAUTIONS:
+                report.sheets["unverifiedP789Warnings"] += 1
+                votes.append(Vote("wikidata:P789", None, flag, qid, False,
+                                  statement=statement.get("id"), rank=rank))
+            else:
+                report.sheets["ignoredP789WithoutIndependentReference"] += 1
+            continue
         qualified = bool(statement.get("qualifiers"))
         if qualified and verdict == EDIBLE and flag not in rules.EDIBILITY_PRECAUTIONS:
             flag = "caution"
@@ -420,10 +453,10 @@ def targets(fetcher: Fetcher, args: argparse.Namespace, report: Report) -> Itera
                 yield sheet, entities[qid], []
         return
     exclude = {name.casefold() for name in read_names(args.exclude)}
-    selected = select_species(fetcher, read_names(args.include), exclude, report.selection)
+    selected, ars_names = select_species(fetcher, read_names(args.include), exclude, report.selection)
     for candidate in filter_candidates(selected, args.only, args.limit):
         try:
-            sheet, candidates = build_sheet(fetcher, candidate, report)
+            sheet, candidates = build_sheet(fetcher, candidate, report, ars_names)
         except FetchError as error:
             report.errors.append(f"{candidate.scientific_name}: {error}")
         else:
@@ -470,6 +503,13 @@ def write_report(report: Report, args: argparse.Namespace, generated_on: str) ->
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+def load_excluded_titles(path: Path) -> frozenset[str]:
+    if not path.exists():
+        return frozenset()
+    lines = path.read_text(encoding="utf-8").splitlines()
+    return frozenset(line.strip().casefold() for line in lines if line.strip() and not line.startswith("#"))
+
+
 def collect_galleries(fetcher: Fetcher, args: argparse.Namespace, report: Report, staging: Path) -> list[dict]:
     selected: dict[str, tuple[dict, dict]] = {}
     candidates_by_id: dict[str, list[str]] = {}
@@ -481,13 +521,17 @@ def collect_galleries(fetcher: Fetcher, args: argparse.Namespace, report: Report
             selected[sheet_id] = (sheet, entity)
             candidates_by_id[sheet_id] = candidates
     resolve_shared_names([sheet for sheet, _ in selected.values()], candidates_by_id)
+    taxa = gallery.CatalogTaxa.build(
+        [sheet["scientificName"] for sheet, _ in selected.values()],
+        load_excluded_titles(REPO_ROOT / "catalogue" / "photo_exclude.txt"),
+    )
 
     def load(target: tuple[dict, dict]) -> tuple[dict, gallery.GalleryResult | FetchError]:
         sheet, entity = target
         try:
             return sheet, gallery.download_gallery(
                 fetcher, sheet["id"], sheet["scientificName"], entity,
-                staging, args.photo_size, args.photo_limit,
+                staging, args.photo_size, args.photo_limit, taxa,
             )
         except FetchError as error:
             return sheet, error
@@ -505,18 +549,49 @@ def collect_galleries(fetcher: Fetcher, args: argparse.Namespace, report: Report
     return sheets
 
 
+SEVERITY = {"edible": 0, "unknown": 1, "disputed": 2, "poisonous": 3, "deadly": 4}
+
+
+def check_safety_regression(previous: Path | None, sheets: list[dict], allowed: set[str]) -> list[str]:
+    if previous is None or not (previous / "catalogue.json").is_file():
+        return []
+    old = {
+        entry["id"]: entry["edibility"]
+        for entry in json.loads((previous / "catalogue.json").read_text(encoding="utf-8"))["species"]
+    }
+    new = {sheet["id"]: sheet["edibility"]["value"] for sheet in sheets}
+    regressions = []
+    for species, old_value in old.items():
+        if species in allowed:
+            continue
+        new_value = new.get(species)
+        if new_value is None:
+            regressions.append(f"{species}: disparu du catalogue (était {old_value})")
+        elif SEVERITY[new_value] < SEVERITY[old_value]:
+            regressions.append(f"{species}: {old_value} -> {new_value}")
+    return regressions
+
+
 def run(args: argparse.Namespace) -> dict:
     started = time.monotonic()
     fetcher = Fetcher(str(args.cache / "http"), USER_AGENT, args.ttl_days * 86400, refresh=args.refresh)
     report = Report()
     if not args.dry_run:
         args.out.parent.mkdir(parents=True, exist_ok=True)
+        unexpected = bundle.unexpected_files(args.out)
+        if unexpected:
+            raise SystemExit(f"Refusing to replace non-catalogue files in {args.out}: {sorted(unexpected)}")
     with TemporaryDirectory(prefix=".catalogue-", dir=None if args.dry_run else args.out.parent) as temp:
         staging = Path(temp) / "bundle"
         (staging / "photos").mkdir(parents=True)
         sheets = collect_galleries(fetcher, args, report, staging)
 
         generated_on = datetime.now(timezone.utc).date().isoformat()
+        previous = None if args.only or args.limit else DEFAULT_OUTPUT
+        regressions = check_safety_regression(previous, sheets, args.allow_safety_regression)
+        for regression in regressions:
+            report.errors.append(f"safety regression: {regression}")
+            print(f"  SAFETY REGRESSION {regression}", file=sys.stderr)
         write_report(report, args, generated_on)
         photo_bytes_total = sum(path.stat().st_size for path in (staging / "photos").iterdir())
         sheets_bytes_total = sum(len(json.dumps(sheet, ensure_ascii=False)) for sheet in sheets)
@@ -545,18 +620,22 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--refresh", action="store_true", help="ignore the HTTP cache")
     parser.add_argument("--dry-run", action="store_true", help="fetch and report without writing the bundle")
     parser.add_argument("--ttl-days", type=int, default=7)
-    parser.add_argument("--photo-size", type=positive_integer, default=640)
+    parser.add_argument("--photo-size", type=positive_integer, default=512)
     parser.add_argument("--photo-limit", type=positive_integer, default=gallery.MAX_PHOTOS_PER_SPECIES,
                         help="maximum photos per species, up to 10 (default 10)")
     parser.add_argument("--photo-jobs", type=positive_integer, default=1,
                         help="parallel gallery downloads, up to 4 (default 1)")
+    parser.add_argument("--allow-safety-regression", default="",
+                        help="comma-separated species ids allowed to regress or disappear")
     args = parser.parse_args(argv)
     if args.photo_limit > gallery.MAX_PHOTOS_PER_SPECIES:
         parser.error(f"--photo-limit cannot exceed {gallery.MAX_PHOTOS_PER_SPECIES}")
     if args.photo_jobs > MAX_PHOTO_JOBS:
         parser.error(f"--photo-jobs cannot exceed {MAX_PHOTO_JOBS}")
-    if (args.only or args.limit) and not (args.out or args.dry_run):
-        parser.error("sample selection requires --out or --dry-run")
+    args.allow_safety_regression = {name.strip().casefold() for name in args.allow_safety_regression.split(",") if name.strip()}
+    if (args.only or args.limit) and not args.dry_run:
+        if not args.out or args.out.resolve() == DEFAULT_OUTPUT.resolve():
+            parser.error("sample selection requires a separate --out or --dry-run")
     args.out = args.out or DEFAULT_OUTPUT
     return args
 

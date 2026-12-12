@@ -46,13 +46,27 @@
   "Venenarius junquilleus (Quél.) Murrill"
  ],
  "edibility": {
-  "value": "poisonous",
+  "value": "deadly",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous",
+    "statement": "Q1063083$C5DEBEA5-C870-4F48-94A3-CFD746ADE340",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly",
+    "statement": "Q1063083$1646eda5-4d75-44bf-78e6-2aa26e517936",
+    "rank": "normal"
    }
   ]
  },
@@ -124,7 +138,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Amanita_gemmata_von_hms.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/amanita-gemmata-thumb.webp"
   },
   {
    "file": "photos/amanita-gemmata-1215250.webp",
@@ -215,6 +230,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Amanita_gemmata_von_hms.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/amanita-gemmata-thumb.webp"
  }
 }

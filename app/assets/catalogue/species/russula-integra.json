@@ -135,7 +135,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Russula_integra_(2).jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/russula-integra-thumb.webp"
   },
   {
    "file": "photos/russula-integra-9387639.webp",
@@ -147,38 +148,11 @@
    "modified": true
   },
   {
-   "file": "photos/russula-integra-9387823.webp",
-   "author": "Karelj",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Russula_integra_2.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/russula-integra-12247568.webp",
-   "author": "Th. Kuhnigk",
-   "license": "CC BY-SA 3.0 de",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.fr",
-   "source": "https://commons.wikimedia.org/wiki/File:Russula-integra-2.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
    "file": "photos/russula-integra-12247591.webp",
    "author": "Th. Kuhnigk",
    "license": "CC BY-SA 3.0 de",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.fr",
    "source": "https://commons.wikimedia.org/wiki/File:Russula-integra-old.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/russula-integra-12247747.webp",
-   "author": "Th. Kuhnigk",
-   "license": "CC BY-SA 3.0 de",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.fr",
-   "source": "https://commons.wikimedia.org/wiki/File:Russula-intergra-L.JPG",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -217,6 +191,33 @@
    "source": "https://commons.wikimedia.org/wiki/File:Russula_integra_%E2%80%94_Flora_Batava_%E2%80%94_Volume_v19.jpg",
    "selectedBy": "commons:category",
    "modified": true
+  },
+  {
+   "file": "photos/russula-integra-20220734.webp",
+   "author": "Mordecai Cubitt Cooke",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_integra-2-Cooke.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-integra-20220768.webp",
+   "author": "Mordecai Cubitt Cooke",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_integra-Cooke.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/russula-integra-20220773.webp",
+   "author": "Mordecai Cubitt Cooke",
+   "license": "Domaine public",
+   "licenseUrl": null,
+   "source": "https://commons.wikimedia.org/wiki/File:Russula_integra_var._alba-Cooke.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
   }
  ],
  "photo": {
@@ -226,6 +227,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Russula_integra_(2).jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/russula-integra-thumb.webp"
  }
 }

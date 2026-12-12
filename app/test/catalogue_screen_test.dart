@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shrooom/data/catalog/catalog_favorites_repository.dart';
 import 'package:shrooom/data/catalog/catalog_model.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
@@ -93,13 +94,19 @@ SpeciesSheet _deadlySheet(List<PhotoCredit> photos) => SpeciesSheet(
 SpeciesSheet _formattedSheet({
   required Map<String, Object?> html,
   Map<String, String> text = const {},
+  Map<String, Object?> edibility = const {'value': 'deadly', 'conflict': false},
+  String? wikiUrl,
 }) => SpeciesSheet.fromJson({
   'id': 'amanita-phalloides',
   'scientificName': 'Amanita phalloides',
   'name': {'fr': 'Amanite phalloïde'},
-  'edibility': {'value': 'deadly', 'conflict': false},
+  'edibility': edibility,
   'text': {'fr': text},
   'formattedText': {'fr': html},
+  if (wikiUrl != null)
+    'sources': {
+      'frenchWikipedia': {'title': 'Amanite phalloïde', 'url': wikiUrl},
+    },
 });
 
 TextStyle? _renderedStyle(String substring) {
@@ -132,16 +139,22 @@ void main() {
     WidgetTester tester, {
     List<PhotoCredit> photos = _photos,
     SpeciesSheet? sheet,
+    Future<List<CatalogSpecies>> Function()? loadIndex,
+    Stream<Set<String>>? favorites,
   }) async {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
           databaseProvider.overrideWithValue(db),
           photoStoreDirProvider.overrideWithValue(tmpDir),
-          catalogIndexProvider.overrideWith((ref) async => _catalogue),
+          catalogIndexProvider.overrideWith(
+            (ref) async => loadIndex?.call() ?? _catalogue,
+          ),
           speciesSheetProvider('amanita-phalloides')
               .overrideWith((ref) async => sheet ?? _deadlySheet(photos)),
           currentMonthProvider.overrideWithValue(7),
+          if (favorites != null)
+            catalogFavoriteIdsProvider.overrideWith((ref) => favorites),
         ],
         child: DefaultAssetBundle(
           bundle: _PhotoFixtureBundle(),
@@ -185,6 +198,86 @@ void main() {
     },
   );
 
+  testWidgets('a failed catalogue load offers a retry that reloads the index', (
+    tester,
+  ) async {
+    var attempts = 0;
+    await openCatalogue(
+      tester,
+      loadIndex: () async {
+        attempts += 1;
+        if (attempts == 1) {
+          throw StateError('catalogue unavailable');
+        }
+        return _catalogue;
+      },
+    );
+
+    expect(attempts, 1);
+    expect(
+      find.text('Le guide des espèces n’a pas pu être chargé.'),
+      findsOneWidget,
+    );
+    expect(find.text('Réessayer'), findsOneWidget);
+    expect(find.text('Amanite phalloïde'), findsNothing);
+
+    await tester.tap(find.text('Réessayer'));
+    await tester.pumpAndSettle();
+
+    expect(attempts, 2);
+    expect(find.text('2 espèces'), findsOneWidget);
+    expect(find.text('Amanite phalloïde'), findsOneWidget);
+    expect(
+      find.text('Le guide des espèces n’a pas pu être chargé.'),
+      findsNothing,
+    );
+
+    await close(tester);
+  });
+
+  testWidgets(
+    'list tiles prefer the dedicated thumbnail and fall back to the cover',
+    (tester) async {
+      await openCatalogue(
+        tester,
+        loadIndex: () async => const [
+          CatalogSpecies(
+            id: 'amanita-phalloides',
+            scientificName: 'Amanita phalloides',
+            name: CatalogNames(fr: 'Amanite phalloïde'),
+            aliases: [],
+            edibility: CatalogEdibility.deadly,
+            ecology: [],
+            season: [],
+            photo: 'photos/test-cover.webp',
+            thumbnail: 'photos/test-cover-thumb.webp',
+          ),
+          CatalogSpecies(
+            id: 'boletus-edulis',
+            scientificName: 'Boletus edulis',
+            name: CatalogNames(fr: 'Cèpe de Bordeaux'),
+            aliases: [],
+            edibility: CatalogEdibility.edible,
+            ecology: [],
+            season: [],
+            photo: 'photos/test-detail.webp',
+          ),
+        ],
+      );
+
+      final assets = tester
+          .widgetList<Image>(find.byType(Image))
+          .map((image) => (image.image as AssetImage).assetName)
+          .toList();
+      expect(assets, [
+        '${AssetCatalogRepository.assetRoot}/photos/test-cover-thumb.webp',
+        '${AssetCatalogRepository.assetRoot}/photos/test-detail.webp',
+      ]);
+
+      await close(tester);
+    },
+  );
+
   testWidgets(
     'finds species by alias and supports season and toxicity filters',
     (tester) async {
@@ -222,6 +315,54 @@ void main() {
         ),
       );
       await tester.tap(inSeason);
+      await tester.pumpAndSettle();
+      expect(find.text('Amanite phalloïde'), findsOneWidget);
+      expect(find.text('Cèpe de Bordeaux'), findsNothing);
+
+      await close(tester);
+    },
+  );
+
+  testWidgets(
+    'the search and filters survive switching between Espèces and Récoltes',
+    (tester) async {
+      tester.view.physicalSize = const Size(1100, 900);
+      tester.view.devicePixelRatio = 1;
+      addTearDown(tester.view.reset);
+      await openCatalogue(tester);
+      final searchField = find.byWidgetPredicate(
+        (widget) =>
+            widget is TextField &&
+            widget.decoration?.hintText == 'Rechercher un nom…',
+      );
+
+      await tester.enterText(searchField, 'cepe');
+      await tester.pumpAndSettle();
+      await tester.tap(find.widgetWithText(FilterChip, 'Mortel'));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Aucune espèce ne correspond à la recherche.'),
+        findsOneWidget,
+      );
+
+      await tester.tap(find.text('Récoltes'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Espèces'));
+      await tester.pumpAndSettle();
+
+      expect(tester.widget<TextField>(searchField).controller!.text, 'cepe');
+      expect(
+        tester
+            .widget<FilterChip>(find.widgetWithText(FilterChip, 'Mortel'))
+            .selected,
+        isTrue,
+      );
+      expect(
+        find.text('Aucune espèce ne correspond à la recherche.'),
+        findsOneWidget,
+      );
+
+      await tester.enterText(searchField, '');
       await tester.pumpAndSettle();
       expect(find.text('Amanite phalloïde'), findsOneWidget);
       expect(find.text('Cèpe de Bordeaux'), findsNothing);
@@ -282,6 +423,35 @@ void main() {
     },
   );
 
+  testWidgets('a favorites stream error leaves the star buttons usable', (
+    tester,
+  ) async {
+    await openCatalogue(
+      tester,
+      favorites: Stream.error(StateError('favorites unavailable')),
+    );
+
+    final amanitaStar = find.byWidgetPredicate(
+      (widget) =>
+          widget is IconButton &&
+          widget.tooltip == 'Ajouter Amanite phalloïde aux favoris',
+    );
+    expect(tester.widget<IconButton>(amanitaStar).onPressed, isNotNull);
+
+    await tester.tap(amanitaStar);
+    await tester.pumpAndSettle();
+    expect(
+      find.text('Impossible de modifier les favoris. Réessayez.'),
+      findsNothing,
+    );
+    expect(
+      find.byTooltip('Retirer Amanite phalloïde des favoris'),
+      findsNothing,
+    );
+
+    await close(tester);
+  });
+
   testWidgets('a favorite added in a sheet updates the catalogue on return', (
     tester,
   ) async {
@@ -337,6 +507,46 @@ void main() {
     await close(tester);
   });
 
+  testWidgets(
+    'the picker offers an info button that opens the sheet without picking',
+    (tester) async {
+      await openCatalogue(tester);
+      await tester.tap(find.text('Accueil'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Enregistrer un champignon'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Continuer'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Choisir une espèce'));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.byTooltip('Voir la fiche de Amanite phalloïde'));
+      await tester.pumpAndSettle();
+      expect(find.text('MORTEL'), findsOneWidget);
+      expect(
+        find.widgetWithText(OutlinedButton, 'Amanite phalloïde'),
+        findsNothing,
+      );
+
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      expect(find.text('Rechercher un nom…'), findsOneWidget);
+      expect(
+        find.widgetWithText(OutlinedButton, 'Amanite phalloïde'),
+        findsNothing,
+      );
+
+      await tester.tap(find.text('Amanite phalloïde'));
+      await tester.pumpAndSettle();
+      expect(
+        find.widgetWithText(OutlinedButton, 'Amanite phalloïde'),
+        findsOneWidget,
+      );
+
+      await close(tester);
+    },
+  );
+
   testWidgets('a sheet prioritizes the danger and shows the French sources', (
     tester,
   ) async {
@@ -361,6 +571,72 @@ void main() {
       findsOneWidget,
     );
     expect(find.textContaining('Ne décidez pas de consommer'), findsOneWidget);
+
+    await close(tester);
+  });
+
+  testWidgets('a disputed sheet keeps its flags but hides the choice label', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(400, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await openCatalogue(
+      tester,
+      sheet: _formattedSheet(
+        edibility: const {
+          'value': 'disputed',
+          'conflict': false,
+          'flags': ['requiresCooking', 'choice'],
+        },
+        html: const {'description': '<p>Une espèce discutée.</p>'},
+      ),
+    );
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('DISCUTÉ'), findsOneWidget);
+    expect(
+      find.textContaining('Consommation crue déconseillée par les sources'),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('Comestible recherché selon les sources'),
+      findsNothing,
+    );
+
+    await close(tester);
+  });
+
+  testWidgets('an edible sheet shows the choice flag', (tester) async {
+    tester.view.physicalSize = const Size(400, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    await openCatalogue(
+      tester,
+      sheet: _formattedSheet(
+        edibility: const {
+          'value': 'edible',
+          'conflict': false,
+          'flags': ['choice', 'requiresCooking'],
+        },
+        html: const {'description': '<p>Une espèce comestible.</p>'},
+      ),
+    );
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('COMESTIBLE'), findsOneWidget);
+    expect(
+      find.textContaining('Comestible recherché selon les sources'),
+      findsOneWidget,
+    );
+    expect(
+      find.textContaining('Consommation crue déconseillée par les sources'),
+      findsOneWidget,
+    );
 
     await close(tester);
   });
@@ -454,6 +730,11 @@ void main() {
     expect(find.text('En forêt de feuillus.'), findsOneWidget);
     expect(find.text('Ne se consomme pas.'), findsOneWidget);
     expect(find.text('Références'), findsOneWidget);
+    expect(find.text('Atlas mycologique', findRichText: true), findsNothing);
+
+    await tester.tap(find.text('Références'));
+    await tester.pumpAndSettle();
+
     expect(find.text('Atlas mycologique', findRichText: true), findsOneWidget);
     expect(
       find.text('Inventaire des forêts', findRichText: true),
@@ -467,6 +748,56 @@ void main() {
       find.textContaining(RegExp(r'^4\.\s*$'), findRichText: true),
       findsOneWidget,
     );
+
+    await close(tester);
+  });
+
+  testWidgets('a citation marker expands the references section in place', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(400, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+
+    const revisionUrl = 'https://fr.wikipedia.org/w/index.php?oldid=1';
+    const launcher = MethodChannel('plugins.flutter.io/url_launcher');
+    final messenger = tester.binding.defaultBinaryMessenger;
+    final opened = <String>[];
+    messenger.setMockMethodCallHandler(launcher, (call) async {
+      opened.add(call.arguments['url'] as String);
+      return true;
+    });
+    addTearDown(() => messenger.setMockMethodCallHandler(launcher, null));
+
+    await openCatalogue(
+      tester,
+      sheet: _formattedSheet(
+        wikiUrl: revisionUrl,
+        html: const {
+          'description':
+              '<p>Une amanite mortelle<sup>'
+              '<a href="$revisionUrl#cite_note-1">[a]</a></sup>.</p>',
+          'references': '<ol><li id="cite_note-1">Kirk, Dictionary of the Fungi.</li></ol>',
+        },
+      ),
+    );
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Références'), findsOneWidget);
+    expect(
+      find.text('Kirk, Dictionary of the Fungi.', findRichText: true),
+      findsNothing,
+    );
+
+    await tester.tapOnText(find.textRange.ofSubstring('[a]'));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.text('Kirk, Dictionary of the Fungi.', findRichText: true),
+      findsOneWidget,
+    );
+    expect(opened, isEmpty);
 
     await close(tester);
   });
@@ -579,9 +910,8 @@ void main() {
             .hitTestable(),
       );
       expect(displayedImage.fit, BoxFit.contain);
-      final asset = (displayedImage.image as ResizeImage).imageProvider;
       expect(
-        asset,
+        displayedImage.image,
         isA<AssetImage>().having(
           (image) => image.assetName,
           'assetName',

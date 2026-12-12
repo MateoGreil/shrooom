@@ -14,9 +14,11 @@
   "Inocybe trinii var. rubescens Pat."
  ],
  "edibility": {
-  "value": "poisonous",
+  "value": "deadly",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:article",
@@ -24,6 +26,12 @@
     "references": [
      "https://fr.wikipedia.org/w/index.php?oldid=228602993"
     ]
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly",
+    "statement": "Q107805287$418A8CCD-2262-40C8-8D1A-37237F2F8524",
+    "rank": "normal"
    }
   ]
  },
@@ -85,102 +93,68 @@
  "photos": [
   {
    "file": "photos/inosperma-erubescens.webp",
-   "author": "Andreas Kunze",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
-   "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-14883671.webp",
-   "author": "Andreas Kunze",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2010-05-27_Inocybe_erubescens.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-48915628.webp",
-   "author": "Tatiana Bulyonkova from Novosibirsk, Russia",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Inocybe_erubescens_(19417855088).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-49580217.webp",
-   "author": "Jerzy Opioła",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Inocybe_erubescens_MS4_(2).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-49580218.webp",
-   "author": "Jerzy Opioła",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Inocybe_erubescens_MS4_(1).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-52521910.webp",
-   "author": "Giacomo Bresadola",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Bresadola_-_Inocybe_Patouillardi.png",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-57189967.webp",
-   "author": "Nadine (nadine modad) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2008-11-05_Inocybe_erubescens_A._Blytt_50957.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/inosperma-erubescens-99711974.webp",
    "author": "The Brook",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens.jpg",
    "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/inosperma-erubescens-thumb.webp"
   },
   {
-   "file": "photos/inosperma-erubescens-115149723.webp",
-   "author": "Svencapoeira",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Punakas_narmasnutt.jpg",
+   "file": "photos/inosperma-erubescens-201536106.webp",
+   "author": "Jose Castro",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens_702228227.jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
   {
-   "file": "photos/inosperma-erubescens-124255376.webp",
-   "author": "Svencapoeira",
+   "file": "photos/inosperma-erubescens-201536162.webp",
+   "author": "Chaym Turak",
    "license": "CC BY-SA 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Punakas_narmasnutt2.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens_616290887.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-201536180.webp",
+   "author": "Chaym Turak",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens_616290889.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-201536410.webp",
+   "author": "Chaym Turak",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens_619190153.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/inosperma-erubescens-201536417.webp",
+   "author": "Chaym Turak",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens_616290884.jpg",
    "selectedBy": "commons:category",
    "modified": true
   }
  ],
  "photo": {
   "file": "photos/inosperma-erubescens.webp",
-  "author": "Andreas Kunze",
-  "license": "CC BY-SA 3.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:2010-04-27_Inocybe_erubescens.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
+  "author": "The Brook",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Inosperma_erubescens.jpg",
+  "selectedBy": "commons:category",
+  "modified": true,
+  "thumbnail": "photos/inosperma-erubescens-thumb.webp"
  }
 }

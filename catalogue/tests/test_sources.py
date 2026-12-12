@@ -45,7 +45,9 @@ def entity_with_edibility(*statements):
 def verdict(entity, categories=(), article="<p>Une espèce de champignon.</p>", **details):
     candidate = Candidate("Q1", entity, "Amanita phalloides", "Amanite phalloïde", list(categories), **details)
     page = {"text": article, "revisionId": 123, "title": candidate.fr_title} if article else None
-    return sync_catalogue.rules.merge_edibility(sync_catalogue.edibility_votes(candidate, page, sync_catalogue.Report()))
+    return sync_catalogue.rules.merge_edibility(
+        sync_catalogue.edibility_votes(candidate, page, sync_catalogue.Report(), False)
+    )
 
 
 class EntityTest(unittest.TestCase):
@@ -87,21 +89,43 @@ class EntityTest(unittest.TestCase):
             self.assertEqual(request.hostname, "fr.wikipedia.org")
             query = parse_qs(request.query)
             if "list" in query:
-                return {"query": {"categorymembers": []}}
+                return {"query": {"categorymembers": [{"title": "Amanita phalloides", "ns": 0}]}}
             return {"query": {"pages": [{"pageprops": {"wikibase_item": "Q1"}}]}}
 
         fetcher.get_json.side_effect = fetch
         with (patch.object(toxicity, "mnhn_lethal_names", return_value=["Amanita phalloides"]),
               patch.object(toxicity, "ars_lethal_names", return_value={"amanita phalloides"})):
-            selected = sync_catalogue.select_species(fetcher, ["Amanita phalloides"], set(), sync_catalogue.Report().selection)
-            excluded = sync_catalogue.select_species(fetcher, ["Amanita phalloides"], {"amanita phalloides"}, sync_catalogue.Report().selection)
+            selected, _ = sync_catalogue.select_species(fetcher, ["Amanita phalloides"], set(), sync_catalogue.Report().selection)
+            with self.assertRaises(FetchError):
+                sync_catalogue.select_species(fetcher, [], {"amanita phalloides"}, sync_catalogue.Report().selection)
         self.assertEqual(len(selected), 1)
         self.assertTrue(selected[0].mnhn_lethal)
         self.assertTrue(selected[0].ars_lethal)
-        self.assertEqual(excluded, [])
 
 
 class EdibilitySourceTest(unittest.TestCase):
+    def test_unrefenced_warnings_override_referenced_edibility(self):
+        edible = statement("Q654236", id="Q1$edible", references=[REFERENCE])
+        for qid, expected in (("Q359511", "poisonous"), ("Q19888591", "deadly"), ("Q4317894", "unknown")):
+            with self.subTest(qid=qid):
+                entity = entity_with_edibility(edible, statement(qid, id="Q1$warning"))
+                result = verdict(entity, [EDIBLE_CATEGORY])
+                self.assertEqual(result["value"], expected)
+                self.assertIn("caution", result["flags"])
+
+    def test_precautions_in_article_sections_block_edible(self):
+        entity = entity_with_edibility(statement("Q654236", id="Q1$edible", references=[REFERENCE]))
+        cases = {
+            "Gastronomie": "Ne pas consommer ce champignon à l'état cru ou insuffisamment cuit.",
+            "Consommation": "La consommation crue de ce champignon peut provoquer des intolérances.",
+            "Usage culinaire": "Sa cueillette est plutôt déconseillée.",
+            "Cuisine": "Il est déconseillé d'en manger de grandes quantités.",
+        }
+        for title, prose in cases.items():
+            with self.subTest(title=title):
+                article = f"<p>Introduction.</p><h2>{title}</h2><p>{prose}</p>"
+                self.assertNotEqual(verdict(entity, [EDIBLE_CATEGORY], article=article)["value"], "edible")
+
     def test_edible_category_is_only_a_cross_check(self):
         self.assertEqual(verdict(ENTITY, [EDIBLE_CATEGORY])["value"], "unknown")
         self.assertEqual(verdict(ENTITY, [POISONOUS_CATEGORY])["value"], "poisonous")
@@ -174,10 +198,41 @@ class EdibilitySourceTest(unittest.TestCase):
 Par prudence toutes les petites lépiotes ne sont pas à consommer.
         • Amanita fulva
         """
-        self.assertEqual(toxicity.phalloid_table_names(text), {
+        table = toxicity.phalloid_table_names(text)
+        self.assertEqual(table.names, {
             "amanita phalloides", "lepiota josserandii", "lepiota subincarnata", "lepiota castanea", "galerina marginata",
         })
-        self.assertEqual(toxicity.phalloid_table_names("• Amanita phalloides"), set())
+        self.assertEqual(table.bullets, 4)
+        self.assertEqual(toxicity.phalloid_table_names("• Amanita phalloides").names, set())
+
+    def test_ars_parser_rejoins_split_epithets_and_rejects_incomplete_tables(self):
+        text = (
+            "CHAMPIGNONS MORTELS avec un syndrome phalloïdien :\n"
+            "• Lepiota brunneo incarnata\n"
+            "• Lepiota brunneo lilacea\n"
+            "• Lepiota pseudo helveola\n\n"
+            "Par prudence toutes les petites lépiotes"
+        )
+        table = toxicity.phalloid_table_names(text)
+        self.assertEqual(table.names, {"lepiota brunneoincarnata", "lepiota brunneolilacea", "lepiota pseudohelveola"})
+        self.assertEqual(table.bullets, 3)
+        incomplete = text.replace("• Lepiota pseudo helveola\n", "• Espèce au nom illisible\n")
+        fetcher = Mock()
+        fetcher.get.return_value = b"pdf-bytes"
+        import io as io_module
+        class _Page:
+            def extract_text(self): return incomplete
+        class _Reader:
+            pages = [_Page()]
+        import sys
+        fake_module = type(sys)("pypdf_stub")
+        fake_module.PdfReader = lambda raw: _Reader()
+        sys.modules["pypdf"] = fake_module
+        try:
+            with self.assertRaises(FetchError):
+                toxicity.ars_lethal_names(fetcher)
+        finally:
+            del sys.modules["pypdf"]
 
     def test_mnhn_parser_reads_only_the_named_lethal_section(self):
         fetcher = Mock()

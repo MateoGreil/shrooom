@@ -76,7 +76,7 @@
  "formattedText": {
   "fr": {
    "intro": "<p><i><b>Tuber uncinatum</b></i>, de ses <a title=\"Noms vernaculaires\" href=\"https://fr.wikipedia.org/wiki/Noms_vernaculaires\">noms vernaculaires</a> français <b>truffe de Bourgogne</b>, <b>truffe d'automne</b>, <b>truffe de Champagne</b>  est un champignon <a title=\"Ascomycète\" href=\"https://fr.wikipedia.org/wiki/Ascomyc%C3%A8te\">ascomycète</a> comestible (du genre <i><a title=\"Tuber\" href=\"https://fr.wikipedia.org/wiki/Tuber\">Tuber</a></i>). Dans son ouvrage sur la truffe paru en 1892, <a title=\"Gaspard Adolphe Chatin\" href=\"https://fr.wikipedia.org/wiki/Gaspard_Adolphe_Chatin\">Adolphe Chatin</a> la désigne comme <b>truffe de Bourgogne et de Champagne</b>.\n</p><p>Largement répandue dans toute l'Europe, elle se met en symbiose avec une grande variété d'arbres : <a title=\"Chêne\" href=\"https://fr.wikipedia.org/wiki/Ch%C3%AAne\">chênes</a>, <a title=\"Noisetier\" href=\"https://fr.wikipedia.org/wiki/Noisetier\">noisetiers</a>, <a title=\"Charme\" href=\"https://fr.wikipedia.org/wiki/Charme\">charmes</a>, <a title=\"Fagus sylvatica\" href=\"https://fr.wikipedia.org/wiki/Fagus_sylvatica\">hêtres</a> et <a title=\"Pin (plante)\" href=\"https://fr.wikipedia.org/wiki/Pin_(plante)\">pins</a>. Elle est peu exigeante du point de vue chaleur et qualité du sol.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-1\">↑</a> Chatin, « <cite style=\"font-style:normal\">Une nouvelle espèce de truffe</cite> », <i>Comptes Rendus de l'Académie des sciences</i>,‎ <time>1887</time>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-2\">↑</a> Vittadini, <cite>Monographia tuberaceum</cite>, <time>1831</time>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-3\">↑</a> Chevalier et Frochot, <cite>La truffe de Bourgogne : <i>Tuber uncinatum</i> Chatin</cite>, Edition Pétrarque, <time>2002</time>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-4\">↑</a> « <cite style=\"font-style:normal\">Identification of internal transcribed Spacer sequence motifs in truffles: a first step toward their DNA bar coding</cite> », <i>APPLIED AND ENVIRONMENTAL MICROBIOLOGY</i>,‎ <time>2007</time>\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-5\">↑</a> <a href=\"http://www.truffiere.org/accord_truffes_2006.pdf\">Norme truffes fraiches</a>\n</li>\n</ol></div>\n</div>"
+   "references": "<h2>Notes et références</h2>\n<div><div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-1\">↑</a> Chatin, « <cite style=\"font-style:normal\">Une nouvelle espèce de truffe</cite> », <i>Comptes Rendus de l'Académie des sciences</i>,‎ <time>1887</time>\n</li>\n<li id=\"cite_note-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-2\">↑</a> Vittadini, <cite>Monographia tuberaceum</cite>, <time>1831</time>\n</li>\n<li id=\"cite_note-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-3\">↑</a> Chevalier et Frochot, <cite>La truffe de Bourgogne : <i>Tuber uncinatum</i> Chatin</cite>, Edition Pétrarque, <time>2002</time>\n</li>\n<li id=\"cite_note-4\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-4\">↑</a> « <cite style=\"font-style:normal\">Identification of internal transcribed Spacer sequence motifs in truffles: a first step toward their DNA bar coding</cite> », <i>APPLIED AND ENVIRONMENTAL MICROBIOLOGY</i>,‎ <time>2007</time>\n</li>\n<li id=\"cite_note-5\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=238759465#cite_ref-5\">↑</a> <a href=\"http://www.truffiere.org/accord_truffes_2006.pdf\">Norme truffes fraiches</a>\n</li>\n</ol></div>\n</div>"
   }
  },
  "taxon": {
@@ -104,7 +104,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum.JPG",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/tuber-uncinatum-thumb.webp"
   },
   {
    "file": "photos/tuber-uncinatum-5213248.webp",
@@ -112,60 +113,6 @@
    "license": "CC BY-SA 3.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Tuber_uncinatum.JPG",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tuber-uncinatum-17420707.webp",
-   "author": "Véronique PAGNIER",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Uncinatum.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tuber-uncinatum-17420708.webp",
-   "author": "Véronique PAGNIER",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Uncinatum_2.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tuber-uncinatum-18464324.webp",
-   "author": "Unknown in Tacuina sanitatis XIVe",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Terra_tufide_tubera_Tacuinum_sanitatis.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tuber-uncinatum-18465423.webp",
-   "author": "Unknown XIVe in Tacuina sanitatis",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Terra_tufide_tubera_Tuber_melanosporum.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tuber-uncinatum-22650593.webp",
-   "author": "titou.net",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/tuber-uncinatum-22650625.webp",
-   "author": "titou.net",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Tuber_uncinatum.jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -179,11 +126,65 @@
    "modified": true
   },
   {
-   "file": "photos/tuber-uncinatum-41735050.webp",
-   "author": "Pierre LANNES",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Pes%C3%A9e_de_truffes_fra%C3%AEches_de_Bourgogne.jpg",
+   "file": "photos/tuber-uncinatum-46490850.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_1.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tuber-uncinatum-46490852.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_2.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tuber-uncinatum-46490857.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_3.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tuber-uncinatum-46490859.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_4.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tuber-uncinatum-46490860.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_5.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tuber-uncinatum-46490862.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_6.JPG",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/tuber-uncinatum-46490864.webp",
+   "author": "Arnaud 25",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum_7.JPG",
    "selectedBy": "commons:category",
    "modified": true
   }
@@ -195,6 +196,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Truffes_de_Bourgogne_-_Tuber_uncinatum.JPG",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/tuber-uncinatum-thumb.webp"
  }
 }

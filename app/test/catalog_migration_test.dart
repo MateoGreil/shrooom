@@ -1,262 +1,227 @@
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:drift/drift.dart'
-    show DatabaseSchemaEntity, driftRuntimeOptions;
+import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:shrooom/core/geometry/spot_geometry.dart';
 import 'package:shrooom/data/catalog/catalog_favorites_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/photo_store.dart';
 import 'package:shrooom/data/repositories/find_repository.dart';
 import 'package:shrooom/data/repositories/species_repository.dart';
-import 'package:shrooom/data/repositories/spot_repository.dart';
 
 import 'support/catalog_fixtures.dart';
 
-class _HistoricalDatabase extends AppDatabase {
-  _HistoricalDatabase(File file, this.schemaVersion)
-    : super.forTesting(NativeDatabase(file));
+const _harvestTables = [
+  'species_table',
+  'spots_table',
+  'spot_parts_table',
+  'spot_part_vertices_table',
+  'finds_table',
+  'find_photos_table',
+];
 
-  @override
-  final int schemaVersion;
+const _completePhotoName = 'v2-complete.jpg';
+const _photoBytes = [1, 2, 3];
 
-  @override
-  List<DatabaseSchemaEntity> get allSchemaEntities => [
-    speciesTable,
-    spotsTable,
-    spotPartsTable,
-    spotPartVerticesTable,
-    findsTable,
-    findPhotosTable,
-  ];
+Future<Directory> _testDirectory() async {
+  final directory = await Directory.systemTemp.createTemp('shrooom-migration');
+  addTearDown(() => directory.delete(recursive: true));
+  return directory;
 }
 
-Future<int> _schemaVersion(AppDatabase db) async {
-  final row = await db.customSelect('PRAGMA user_version').getSingle();
-  return row.read<int>('user_version');
+Future<({AppDatabase db, Map<String, List<Map<String, Object?>>> before})>
+_restoreFixture(File file, PhotoStore store, int version) async {
+  final sql = await File('test/fixtures/drift/v$version.sql').readAsString();
+  final before = <String, List<Map<String, Object?>>>{};
+  final db = AppDatabase.forTesting(
+    NativeDatabase(
+      file,
+      setup: (sqlite) {
+        final foreignKeys = sqlite
+            .select('PRAGMA foreign_keys')
+            .single['foreign_keys'];
+        sqlite.execute(sql);
+        sqlite.execute('PRAGMA foreign_keys = $foreignKeys');
+        expect(
+          sqlite.select('PRAGMA user_version').single['user_version'],
+          version,
+        );
+        expect(
+          sqlite.select(
+            "SELECT name FROM sqlite_master WHERE name = 'catalog_favorites_table'",
+          ),
+          isEmpty,
+        );
+        expect(sqlite.select('PRAGMA foreign_key_check'), isEmpty);
+        for (final table in _harvestTables) {
+          before[table] = sqlite
+              .select('SELECT * FROM $table ORDER BY id')
+              .map((row) => Map<String, Object?>.of(row))
+              .toList();
+          expect(before[table], isNotEmpty);
+        }
+      },
+    ),
+    photoStore: store,
+  );
+  return (db: db, before: before);
 }
 
-Future<bool> _hasFavoritesTable(AppDatabase db) async {
-  final row = await db
-      .customSelect(
-        "SELECT 1 FROM sqlite_master WHERE type = 'table' "
-        "AND name = 'catalog_favorites_table'",
-      )
-      .getSingleOrNull();
-  return row != null;
+Future<void> _expectCurrentSchema(AppDatabase db) async {
+  final version = await db.customSelect('PRAGMA user_version').getSingle();
+  expect(version.read<int>('user_version'), 3);
+  expect(await db.customSelect('PRAGMA foreign_key_check').get(), isEmpty);
 }
 
-Future<T> _withDatabase<T>(
-  AppDatabase db,
-  Future<T> Function(AppDatabase) run,
-) async {
-  try {
-    return await run(db);
-  } finally {
-    await db.close();
-  }
+Future<void> _writePermanentPhoto(Directory directory, String name) async {
+  final file = File('${directory.path}/photos/$name');
+  await file.parent.create(recursive: true);
+  await file.writeAsBytes(_photoBytes);
 }
 
 Future<String> _temporaryPhoto(PhotoStore store) async {
   final file = await store.saveTemporary(
-    Uint8List.fromList([1, 2, 3]),
+    Uint8List.fromList(_photoBytes),
     fileExtension: 'jpg',
   );
   return file.uri.pathSegments.last;
+}
+
+Future<void> _expectCompleteFind(
+  AppDatabase db,
+  PhotoStore store,
+  Map<String, List<Map<String, Object?>>> before,
+) async {
+  for (final table in _harvestTables) {
+    final rows = await db
+        .customSelect('SELECT * FROM $table ORDER BY id')
+        .get();
+    expect(rows.map((row) => row.data), before[table], reason: table);
+  }
+  expect(
+    await store.permanentFile(_completePhotoName)?.readAsBytes(),
+    _photoBytes,
+  );
 }
 
 void main() {
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
 
   test(
-    'v1 upgrade clears legacy finds and photos but preserves named spots',
+    'v1 cutover removes legacy finds and only their unnamed spots',
     () async {
-      final directory = await Directory.systemTemp.createTemp('shrooom-v1');
-      addTearDown(() => directory.delete(recursive: true));
+      final directory = await _testDirectory();
       final file = File('${directory.path}/shrooom.sqlite');
       final store = PhotoStore(directory);
-      const namedVertices = [
-        GeoPoint(48.4, 2.7),
-        GeoPoint(48.401, 2.7),
-        GeoPoint(48.4, 2.701),
-      ];
-      final foundAt = DateTime(2024, 10, 14, 9, 30);
+      const legacyPhotos = ['v1-named.jpg', 'v1-auto.jpg'];
+      for (final photo in legacyPhotos) {
+        await _writePermanentPhoto(directory, photo);
+      }
+      final (:db, :before) = await _restoreFixture(file, store, 1);
+      addTearDown(db.close);
 
-      final legacy = await _withDatabase(_HistoricalDatabase(file, 1), (
-        db,
-      ) async {
-        expect(await _schemaVersion(db), 1);
-        expect(await _hasFavoritesTable(db), isFalse);
-        const legacyId = 'legacy-random-id';
-        await db
-            .into(db.speciesTable)
-            .insert(
-              SpeciesTableCompanion.insert(
-                id: legacyId,
-                name: 'Champignon inconnu',
-                nameKey: 'champignon inconnu',
-              ),
-            );
-        final spotRepo = SpotRepository(db);
-        final named = await spotRepo.upsert(
-          SpotArea(namedVertices),
-          name: 'Sous le chêne',
+      await _expectCurrentSchema(db);
+      expect(await CatalogFavoritesRepository(db).watchIds().first, isEmpty);
+      for (final table in [
+        'species_table',
+        'finds_table',
+        'find_photos_table',
+      ]) {
+        expect(await db.customSelect('SELECT * FROM $table').get(), isEmpty);
+      }
+      for (final photo in legacyPhotos) {
+        expect(store.permanentFile(photo), isNull);
+      }
+      for (final table in [
+        'spots_table',
+        'spot_parts_table',
+        'spot_part_vertices_table',
+      ]) {
+        final rows = await db
+            .customSelect('SELECT * FROM $table ORDER BY id')
+            .get();
+        final preserved = before[table]!.where(
+          (row) => !(row['id'] as String).startsWith('auto-'),
         );
-        final unnamed = await spotRepo.upsert(
-          SpotArea(const [
-            GeoPoint(48.5, 2.7),
-            GeoPoint(48.501, 2.7),
-            GeoPoint(48.5, 2.701),
-          ]),
-        );
-        final findRepo = FindRepository(db, store, SpeciesRepository(db));
-        final photoName = await _temporaryPhoto(store);
-        await findRepo.save(
-          FindDraft(
-            speciesId: legacyId,
-            spotId: named.spot.id,
-            foundAt: foundAt,
-            photos: [DraftPhoto(fileName: photoName)],
-          ),
-        );
-        await findRepo.save(
-          FindDraft(
-            speciesId: legacyId,
-            spotId: unnamed.spot.id,
-            foundAt: foundAt,
-          ),
-        );
-        expect(store.permanentFile(photoName), isNotNull);
-        return (
-          spot: named.spot,
-          part: named.parts.single.entry,
-          photoName: photoName,
-        );
-      });
-
-      final saved = await _withDatabase(
-        AppDatabase.forTesting(NativeDatabase(file), photoStore: store),
-        (db) async {
-          expect(await _schemaVersion(db), 3);
-          expect(
-            await CatalogFavoritesRepository(db).watchIds().first,
-            isEmpty,
-          );
-          expect(await db.select(db.speciesTable).get(), isEmpty);
-          expect(await db.select(db.findsTable).get(), isEmpty);
-          expect(await db.select(db.findPhotosTable).get(), isEmpty);
-          expect(store.permanentFile(legacy.photoName), isNull);
-          expect(await db.select(db.spotsTable).get(), [legacy.spot]);
-          expect(await db.select(db.spotPartsTable).get(), [legacy.part]);
-          final vertices = await db.select(db.spotPartVerticesTable).get();
-          expect(
-            vertices.map((vertex) => vertex.partId),
-            everyElement(legacy.part.id),
-          );
-          expect(
-            vertices.map((vertex) => (vertex.latitude, vertex.longitude)),
-            unorderedEquals(
-              namedVertices.map((point) => (point.latitude, point.longitude)),
-            ),
-          );
-
-          final findRepo = FindRepository(db, store, SpeciesRepository(db));
-          final photoName = await _temporaryPhoto(store);
-          final find = await findRepo.saveWithSpot(fixtureGirolle, null, (
-            speciesId,
-            _,
-          ) {
-            return FindDraft(
-              speciesId: speciesId,
-              spotId: legacy.spot.id,
-              foundAt: foundAt,
-              photos: [DraftPhoto(fileName: photoName)],
-            );
-          });
-          return (findId: find.id, photoName: photoName);
-        },
-      );
-
-      await _withDatabase(
-        AppDatabase.forTesting(NativeDatabase(file), photoStore: store),
-        (db) async {
-          final findRepo = FindRepository(db, store, SpeciesRepository(db));
-          final rows = await findRepo.watchAll().first;
-          final find = rows.single;
-          expect(find.find.id, saved.findId);
-          expect(find.species.id, fixtureGirolle.id);
-          expect(find.find.spotId, legacy.spot.id);
-          expect(find.photos.single.fileName, saved.photoName);
-          expect(store.permanentFile(saved.photoName), isNotNull);
-        },
-      );
+        expect(rows.map((row) => row.data), preserved, reason: table);
+      }
     },
   );
 
-  test('v2 upgrade adds favorites without changing harvest data', () async {
-    final directory = await Directory.systemTemp.createTemp('shrooom-v2');
-    addTearDown(() => directory.delete(recursive: true));
+  test('v2 upgrade and v3 restart clear interrupted promotions but keep complete finds', () async {
+    final directory = await _testDirectory();
     final file = File('${directory.path}/shrooom.sqlite');
     final store = PhotoStore(directory);
-    final previous = await _withDatabase(_HistoricalDatabase(file, 2), (
-      db,
-    ) async {
-      expect(await _schemaVersion(db), 2);
-      expect(await _hasFavoritesTable(db), isFalse);
-      final spot = await SpotRepository(db).upsert(
-        SpotArea(const [
-          GeoPoint(48.4, 2.7),
-          GeoPoint(48.401, 2.7),
-          GeoPoint(48.4, 2.701),
-        ]),
-      );
-      final findRepo = FindRepository(db, store, SpeciesRepository(db));
-      final photoName = await _temporaryPhoto(store);
-      final find = await findRepo.saveWithSpot(
-        fixtureGirolle,
-        null,
-        (speciesId, _) => FindDraft(
-          speciesId: speciesId,
-          spotId: spot.spot.id,
-          foundAt: DateTime(2024, 10, 14, 9, 30),
-          quantity: 3,
-          photos: [DraftPhoto(fileName: photoName)],
-        ),
-      );
-      return (
-        spot: spot.spot,
-        part: spot.parts.single.entry,
-        vertices: await db.select(db.spotPartVerticesTable).get(),
-        species: await db.select(db.speciesTable).getSingle(),
-        find: find,
-        photo: await db.select(db.findPhotosTable).getSingle(),
-      );
-    });
+    await _writePermanentPhoto(directory, _completePhotoName);
+    final draftBeforePromotion = await _temporaryPhoto(store);
+    final interruptedPromotion = await _temporaryPhoto(store);
+    await store.promoteToPermanent(interruptedPromotion);
+    await store.purgeTemporary();
+    expect(store.temporaryFile(draftBeforePromotion), isNull);
+    expect(store.permanentFile(interruptedPromotion), isNotNull);
 
-    await _withDatabase(
-      AppDatabase.forTesting(NativeDatabase(file), photoStore: store),
-      (db) async {
-        expect(await _schemaVersion(db), 3);
-        final favorites = CatalogFavoritesRepository(db);
-        expect(await favorites.watchIds().first, isEmpty);
-        await favorites.toggle(fixtureCepe.id);
-        expect(await favorites.watchIds().first, {fixtureCepe.id});
-        expect(await db.select(db.spotsTable).get(), [previous.spot]);
-        expect(await db.select(db.spotPartsTable).get(), [previous.part]);
-        expect(
-          await db.select(db.spotPartVerticesTable).get(),
-          unorderedEquals(previous.vertices),
-        );
-        expect(await db.select(db.speciesTable).get(), [previous.species]);
-        expect(await db.select(db.findsTable).get(), [previous.find]);
-        expect(await db.select(db.findPhotosTable).get(), [previous.photo]);
-        expect(
-          await store.permanentFile(previous.photo.fileName)?.readAsBytes(),
-          [1, 2, 3],
-        );
-      },
+    final (:db, :before) = await _restoreFixture(file, store, 2);
+    try {
+      await _expectCurrentSchema(db);
+      final favorites = CatalogFavoritesRepository(db);
+      expect(await favorites.watchIds().first, isEmpty);
+      await favorites.toggle('boletus-betulicola');
+      await _expectCompleteFind(db, store, before);
+      expect(store.permanentFile(interruptedPromotion), isNull);
+    } finally {
+      await db.close();
+    }
+
+    final anotherInterruptedPromotion = await _temporaryPhoto(store);
+    await store.promoteToPermanent(anotherInterruptedPromotion);
+    final reopened = AppDatabase.forTesting(
+      NativeDatabase(file),
+      photoStore: store,
+    );
+    addTearDown(reopened.close);
+    await _expectCurrentSchema(reopened);
+    await _expectCompleteFind(reopened, store, before);
+    expect(await CatalogFavoritesRepository(reopened).watchIds().first, {
+      'boletus-betulicola',
+    });
+    expect(store.permanentFile(anotherInterruptedPromotion), isNull);
+  });
+
+  test('startup refresh can be the first access to a v2 database', () async {
+    final directory = await _testDirectory();
+    final file = File('${directory.path}/shrooom.sqlite');
+    final store = PhotoStore(directory);
+    await _writePermanentPhoto(directory, _completePhotoName);
+    final (:db, :before) = await _restoreFixture(file, store, 2);
+    addTearDown(db.close);
+    final species = SpeciesRepository(db);
+
+    await species.refreshCatalogNames(
+      () async => [
+        testCatalogSpecies(
+          'boletus-betulicola',
+          'Boletus betulicola',
+          'Cèpe des bouleaux',
+        ),
+      ],
+    );
+
+    await _expectCurrentSchema(db);
+    final find = (await FindRepository(
+      db,
+      store,
+      species,
+    ).watchAll().first).single;
+    expect(before['species_table']!.single['name'], 'Cèpe de Bordeaux');
+    expect(find.species.id, 'boletus-betulicola');
+    expect(find.species.name, 'Cèpe des bouleaux');
+    expect(find.species.nameKey, 'cèpe des bouleaux');
+    expect(find.find.speciesId, find.species.id);
+    expect(find.photos.single.fileName, _completePhotoName);
+    expect(
+      await store.permanentFile(_completePhotoName)?.readAsBytes(),
+      _photoBytes,
     );
   });
 }

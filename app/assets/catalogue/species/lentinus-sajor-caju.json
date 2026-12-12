@@ -124,90 +124,10 @@
  },
  "quality": {
   "warnings": [
-   "noFrenchDescription"
+   "noFrenchDescription",
+   "noPhoto"
   ]
  },
- "photos": [
-  {
-   "file": "photos/lentinus-sajor-caju.webp",
-   "author": "Steve Fitzgerald",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-02.jpg",
-   "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-57401522.webp",
-   "author": "John McCormack (Northerner) (Mushroom Observer)",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "source": "https://commons.wikimedia.org/wiki/File:2012-09-28_Lentinus_sajor-caju_(Fr.)_Fr_266517.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-115369938.webp",
-   "author": "Post of Seychelles - Zil Eloigne Sesel",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Stamp_of_Seychelles_-_Zil_Eloigne_Sesel_-_1985_-_Colnect_571881_-_Lentinus_sajor_caju.jpeg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-175163980.webp",
-   "author": "Steve Fitzgerald",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-03.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-175163981.webp",
-   "author": "Steve Fitzgerald",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-01.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-175191873.webp",
-   "author": "Steve Fitzgerald",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF20047-03.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-175191874.webp",
-   "author": "Steve Fitzgerald",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF20047-01.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lentinus-sajor-caju-175191875.webp",
-   "author": "Steve Fitzgerald",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF20047-02.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  }
- ],
- "photo": {
-  "file": "photos/lentinus-sajor-caju.webp",
-  "author": "Steve Fitzgerald",
-  "license": "CC BY-SA 4.0",
-  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Lentinus-sajor-caju-SF25256-02.jpg",
-  "selectedBy": "wikidata:P18",
-  "modified": true
- }
+ "photos": [],
+ "photo": null
 }

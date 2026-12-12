@@ -10,13 +10,21 @@
   "Venenarius ocreatus (Peck) Murrill"
  ],
  "edibility": {
-  "value": "poisonous",
+  "value": "deadly",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
     "value": "poisonous"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly",
+    "statement": "Q588770$B102B122-AA43-4C11-AF97-8D9D6F67D5E9",
+    "rank": "normal"
    }
   ]
  },
@@ -82,16 +90,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_79782.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/amanita-ocreata-3527214.webp",
-   "author": "Hey jude, don't let me down",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_map.png",
-   "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/amanita-ocreata-thumb.webp"
   },
   {
    "file": "photos/amanita-ocreata-68247065.webp",
@@ -137,15 +137,6 @@
    "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_601828.jpg",
    "selectedBy": "commons:category",
    "modified": true
-  },
-  {
-   "file": "photos/amanita-ocreata-93070158.webp",
-   "author": "Danny Cicchetti",
-   "license": "CC BY-SA 4.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Amanita_phalloides_group.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
   }
  ],
  "photo": {
@@ -155,6 +146,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Amanita_ocreata_79782.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/amanita-ocreata-thumb.webp"
  }
 }

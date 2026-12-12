@@ -31,10 +31,12 @@ class CatalogSpecies {
     required this.ecology,
     required this.season,
     this.photo,
+    this.thumbnail,
   });
 
   final String id;
   final String? photo;
+  final String? thumbnail;
   final String scientificName;
   final CatalogNames name;
   final List<String> aliases;
@@ -58,6 +60,7 @@ class CatalogSpecies {
       for (final month in json['season'] as List? ?? const []) month as int,
     ],
     photo: json['photo'] as String?,
+    thumbnail: json['thumbnail'] as String?,
   );
 
   String get displayName => name.displayName(scientificName);

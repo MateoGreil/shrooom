@@ -10,6 +10,8 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_OUTPUT = REPO_ROOT / "app" / "assets" / "catalogue"
 DEFAULT_CACHE = REPO_ROOT / "catalogue" / ".cache"
 SCHEMA_VERSION = 1
+PLATFORM_FILES = {".DS_Store"}
+BUNDLE_DIRS = {"species": ".json", "photos": ".webp"}
 LICENSE = {
     "name": "CC BY-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -40,6 +42,7 @@ def index_entry(sheet: dict) -> dict:
         "ecology": sheet["ecology"],
         "season": sheet["season"]["months"] if sheet["season"] else [],
         "photo": sheet["photo"]["file"] if sheet["photo"] else None,
+        "thumbnail": (sheet["photo"] or {}).get("thumbnail"),
         "sheet": f"species/{sheet['id']}.json",
     }
 
@@ -81,12 +84,33 @@ def write_bundle(staging: Path, sheets: list[dict], generated_on: str, *, source
     return index
 
 
+def unexpected_files(output_dir: Path) -> set[str]:
+    if output_dir.is_symlink() or output_dir.exists() and not output_dir.is_dir():
+        return {output_dir.name}
+    if not output_dir.exists():
+        return set()
+    unexpected = set()
+    for path in output_dir.iterdir():
+        if path.is_symlink():
+            unexpected.add(path.name)
+        elif path.name in {"catalogue.json", *PLATFORM_FILES} and path.is_file():
+            continue
+        elif (suffix := BUNDLE_DIRS.get(path.name)) and path.is_dir():
+            for entry in path.iterdir():
+                allowed = entry.name in PLATFORM_FILES or not entry.name.startswith(".") and entry.suffix == suffix
+                if entry.is_symlink() or not entry.is_file() or not allowed:
+                    unexpected.add(entry.relative_to(output_dir).as_posix())
+        else:
+            unexpected.add(path.name)
+    return unexpected
+
+
 def replace_bundle(staging: Path, output_dir: Path) -> None:
     previous = staging.parent / "previous"
+    unexpected = unexpected_files(output_dir)
+    if unexpected:
+        raise ValueError(f"Refusing to replace non-catalogue files in {output_dir}: {sorted(unexpected)}")
     if output_dir.exists():
-        unexpected = set(path.name for path in output_dir.iterdir()) - {"catalogue.json", "species", "photos"}
-        if unexpected:
-            raise ValueError(f"Refusing to replace non-catalogue files in {output_dir}")
         output_dir.rename(previous)
     try:
         staging.rename(output_dir)

@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "generatedOn": "2026-12-12",
- "contentHash": "7797f51a0d0e",
+ "contentHash": "ab0aa9b8c8f8",
  "license": {
   "name": "CC BY-SA 4.0",
   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -61,6 +61,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/afroboletus-luteolus.webp",
+   "thumbnail": "photos/afroboletus-luteolus-thumb.webp",
    "sheet": "species/afroboletus-luteolus.json"
   },
   {
@@ -112,7 +113,7 @@
     "Psalliota leucotricha F.H.Møller",
     "Psalliota nivescens subsp. parkensis F.H.Müller, 1952"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     6,
@@ -123,6 +124,7 @@
     11
    ],
    "photo": "photos/agaricus-arvensis.webp",
+   "thumbnail": "photos/agaricus-arvensis-thumb.webp",
    "sheet": "species/agaricus-arvensis.json"
   },
   {
@@ -158,6 +160,7 @@
     11
    ],
    "photo": "photos/agaricus-augustus.webp",
+   "thumbnail": "photos/agaricus-augustus-thumb.webp",
    "sheet": "species/agaricus-augustus.json"
   },
   {
@@ -214,6 +217,7 @@
     12
    ],
    "photo": "photos/agaricus-bisporus.webp",
+   "thumbnail": "photos/agaricus-bisporus-thumb.webp",
    "sheet": "species/agaricus-bisporus.json"
   },
   {
@@ -264,6 +268,7 @@
     11
    ],
    "photo": "photos/agaricus-bitorquis.webp",
+   "thumbnail": "photos/agaricus-bitorquis-thumb.webp",
    "sheet": "species/agaricus-bitorquis.json"
   },
   {
@@ -294,6 +299,7 @@
     11
    ],
    "photo": "photos/agaricus-subrufescens.webp",
+   "thumbnail": "photos/agaricus-subrufescens-thumb.webp",
    "sheet": "species/agaricus-subrufescens.json"
   },
   {
@@ -330,7 +336,7 @@
     "Psalliota silvicola Vittad.",
     "Psalliota sylvicola (Vittad.) Richon & Roze"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     7,
@@ -340,6 +346,7 @@
     11
    ],
    "photo": "photos/agaricus-sylvicola.webp",
+   "thumbnail": "photos/agaricus-sylvicola-thumb.webp",
    "sheet": "species/agaricus-sylvicola.json"
   },
   {
@@ -372,6 +379,7 @@
     10
    ],
    "photo": "photos/albatrellus-ovinus.webp",
+   "thumbnail": "photos/albatrellus-ovinus-thumb.webp",
    "sheet": "species/albatrellus-ovinus.json"
   },
   {
@@ -393,7 +401,7 @@
     "Peziza pseudoaurantia P.Crouan & H.Crouan, 1867",
     "Scodellina aurantia (Pers.) Gray"
    ],
-   "edibility": "edible",
+   "edibility": "poisonous",
    "ecology": [],
    "season": [
     9,
@@ -401,6 +409,7 @@
     11
    ],
    "photo": "photos/aleuria-aurantia.webp",
+   "thumbnail": "photos/aleuria-aurantia-thumb.webp",
    "sheet": "species/aleuria-aurantia.json"
   },
   {
@@ -423,6 +432,7 @@
     12
    ],
    "photo": "photos/amanita-arocheae.webp",
+   "thumbnail": "photos/amanita-arocheae-thumb.webp",
    "sheet": "species/amanita-arocheae.json"
   },
   {
@@ -445,6 +455,7 @@
     10
    ],
    "photo": "photos/amanita-bisporigera.webp",
+   "thumbnail": "photos/amanita-bisporigera-thumb.webp",
    "sheet": "species/amanita-bisporigera.json"
   },
   {
@@ -478,7 +489,7 @@
     "Volvoamanita caesarea (Scop.) Beck, 1922",
     "Volvoamanita caesarea (Scop.) E.Horak"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     4,
@@ -490,6 +501,7 @@
     11
    ],
    "photo": "photos/amanita-caesarea.webp",
+   "thumbnail": "photos/amanita-caesarea-thumb.webp",
    "sheet": "species/amanita-caesarea.json"
   },
   {
@@ -508,6 +520,7 @@
     12
    ],
    "photo": "photos/amanita-calyptroderma.webp",
+   "thumbnail": "photos/amanita-calyptroderma-thumb.webp",
    "sheet": "species/amanita-calyptroderma.json"
   },
   {
@@ -521,6 +534,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/amanita-chepangiana.webp",
+   "thumbnail": "photos/amanita-chepangiana-thumb.webp",
    "sheet": "species/amanita-chepangiana.json"
   },
   {
@@ -536,6 +550,7 @@
    "ecology": [],
    "season": [],
    "photo": null,
+   "thumbnail": null,
    "sheet": "species/amanita-decipiens.json"
   },
   {
@@ -548,7 +563,8 @@
    "edibility": "deadly",
    "ecology": [],
    "season": [],
-   "photo": "photos/amanita-exitialis.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/amanita-exitialis.json"
   },
   {
@@ -573,6 +589,7 @@
     10
    ],
    "photo": "photos/amanita-flavoconia.webp",
+   "thumbnail": "photos/amanita-flavoconia-thumb.webp",
    "sheet": "species/amanita-flavoconia.json"
   },
   {
@@ -602,6 +619,7 @@
     10
    ],
    "photo": "photos/amanita-fulva.webp",
+   "thumbnail": "photos/amanita-fulva-thumb.webp",
    "sheet": "species/amanita-fulva.json"
   },
   {
@@ -649,7 +667,7 @@
     "Venenarius gemmatus (Fr.) Murrill",
     "Venenarius junquilleus (Quél.) Murrill"
    ],
-   "edibility": "poisonous",
+   "edibility": "deadly",
    "ecology": [],
    "season": [
     5,
@@ -662,6 +680,7 @@
     12
    ],
    "photo": "photos/amanita-gemmata.webp",
+   "thumbnail": "photos/amanita-gemmata-thumb.webp",
    "sheet": "species/amanita-gemmata.json"
   },
   {
@@ -740,6 +759,7 @@
     11
    ],
    "photo": "photos/amanita-muscaria.webp",
+   "thumbnail": "photos/amanita-muscaria-thumb.webp",
    "sheet": "species/amanita-muscaria.json"
   },
   {
@@ -751,7 +771,7 @@
    "aliases": [
     "Venenarius ocreatus (Peck) Murrill"
    ],
-   "edibility": "poisonous",
+   "edibility": "deadly",
    "ecology": [],
    "season": [
     1,
@@ -760,6 +780,7 @@
     4
    ],
    "photo": "photos/amanita-ocreata.webp",
+   "thumbnail": "photos/amanita-ocreata-thumb.webp",
    "sheet": "species/amanita-ocreata.json"
   },
   {
@@ -802,6 +823,7 @@
     11
    ],
    "photo": "photos/amanita-pantherina.webp",
+   "thumbnail": "photos/amanita-pantherina-thumb.webp",
    "sheet": "species/amanita-pantherina.json"
   },
   {
@@ -851,6 +873,7 @@
     11
    ],
    "photo": "photos/amanita-phalloides.webp",
+   "thumbnail": "photos/amanita-phalloides-thumb.webp",
    "sheet": "species/amanita-phalloides.json"
   },
   {
@@ -869,6 +892,7 @@
     4
    ],
    "photo": "photos/amanita-ponderosa.webp",
+   "thumbnail": "photos/amanita-ponderosa-thumb.webp",
    "sheet": "species/amanita-ponderosa.json"
   },
   {
@@ -902,6 +926,7 @@
     9
    ],
    "photo": "photos/amanita-regalis.webp",
+   "thumbnail": "photos/amanita-regalis-thumb.webp",
    "sheet": "species/amanita-regalis.json"
   },
   {
@@ -964,6 +989,7 @@
     11
    ],
    "photo": "photos/amanita-rubescens.webp",
+   "thumbnail": "photos/amanita-rubescens-thumb.webp",
    "sheet": "species/amanita-rubescens.json"
   },
   {
@@ -979,7 +1005,8 @@
    "edibility": "deadly",
    "ecology": [],
    "season": [],
-   "photo": "photos/amanita-subjunquillea.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/amanita-subjunquillea.json"
   },
   {
@@ -1004,6 +1031,7 @@
     11
    ],
    "photo": "photos/amanita-submembranacea.webp",
+   "thumbnail": "photos/amanita-submembranacea-thumb.webp",
    "sheet": "species/amanita-submembranacea.json"
   },
   {
@@ -1126,6 +1154,7 @@
     10
    ],
    "photo": "photos/amanita-vaginata.webp",
+   "thumbnail": "photos/amanita-vaginata-thumb.webp",
    "sheet": "species/amanita-vaginata.json"
   },
   {
@@ -1167,6 +1196,7 @@
     12
    ],
    "photo": "photos/amanita-verna.webp",
+   "thumbnail": "photos/amanita-verna-thumb.webp",
    "sheet": "species/amanita-verna.json"
   },
   {
@@ -1195,6 +1225,7 @@
     10
    ],
    "photo": "photos/amanita-virosa.webp",
+   "thumbnail": "photos/amanita-virosa-thumb.webp",
    "sheet": "species/amanita-virosa.json"
   },
   {
@@ -1208,6 +1239,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/amanita-zambiana.webp",
+   "thumbnail": "photos/amanita-zambiana-thumb.webp",
    "sheet": "species/amanita-zambiana.json"
   },
   {
@@ -1268,6 +1300,7 @@
     11
    ],
    "photo": "photos/armillaria-mellea.webp",
+   "thumbnail": "photos/armillaria-mellea-thumb.webp",
    "sheet": "species/armillaria-mellea.json"
   },
   {
@@ -1326,7 +1359,7 @@
     "Tremella auricula-judae var. nidiformis Lév.",
     "Tremella caraganae (Pers.) H.Mart."
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     1,
@@ -1342,7 +1375,8 @@
     11,
     12
    ],
-   "photo": "photos/auricularia-auricula-judae.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/auricularia-auricula-judae.json"
   },
   {
@@ -1390,6 +1424,7 @@
     12
    ],
    "photo": "photos/auricularia-nigricans.webp",
+   "thumbnail": "photos/auricularia-nigricans-thumb.webp",
    "sheet": "species/auricularia-nigricans.json"
   },
   {
@@ -1415,6 +1450,7 @@
     10
    ],
    "photo": "photos/baorangia-bicolor.webp",
+   "thumbnail": "photos/baorangia-bicolor-thumb.webp",
    "sheet": "species/baorangia-bicolor.json"
   },
   {
@@ -1429,7 +1465,8 @@
    "edibility": "unknown",
    "ecology": [],
    "season": [],
-   "photo": "photos/boletochaete-bicolor.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletochaete-bicolor.json"
   },
   {
@@ -1474,6 +1511,7 @@
     11
    ],
    "photo": "photos/boletus-aereus.webp",
+   "thumbnail": "photos/boletus-aereus-thumb.webp",
    "sheet": "species/boletus-aereus.json"
   },
   {
@@ -1494,6 +1532,7 @@
     10
    ],
    "photo": "photos/boletus-atkinsonii.webp",
+   "thumbnail": "photos/boletus-atkinsonii-thumb.webp",
    "sheet": "species/boletus-atkinsonii.json"
   },
   {
@@ -1510,6 +1549,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/boletus-aurantioruber.webp",
+   "thumbnail": "photos/boletus-aurantioruber-thumb.webp",
    "sheet": "species/boletus-aurantioruber.json"
   },
   {
@@ -1533,7 +1573,8 @@
     11,
     12
    ],
-   "photo": "photos/boletus-barrowsii.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-barrowsii.json"
   },
   {
@@ -1621,7 +1662,8 @@
     10,
     11
    ],
-   "photo": "photos/boletus-betulicola.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-betulicola.json"
   },
   {
@@ -1643,6 +1685,7 @@
     10
    ],
    "photo": "photos/boletus-chippewaensis.webp",
+   "thumbnail": "photos/boletus-chippewaensis-thumb.webp",
    "sheet": "species/boletus-chippewaensis.json"
   },
   {
@@ -1730,7 +1773,8 @@
     10,
     11
    ],
-   "photo": "photos/boletus-clavipes.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-clavipes.json"
   },
   {
@@ -1820,6 +1864,7 @@
     11
    ],
    "photo": "photos/boletus-edulis.webp",
+   "thumbnail": "photos/boletus-edulis-thumb.webp",
    "sheet": "species/boletus-edulis.json"
   },
   {
@@ -1837,6 +1882,7 @@
     11
    ],
    "photo": "photos/boletus-fibrillosus.webp",
+   "thumbnail": "photos/boletus-fibrillosus-thumb.webp",
    "sheet": "species/boletus-fibrillosus.json"
   },
   {
@@ -1858,6 +1904,7 @@
     11
    ],
    "photo": "photos/boletus-gertrudiae.webp",
+   "thumbnail": "photos/boletus-gertrudiae-thumb.webp",
    "sheet": "species/boletus-gertrudiae.json"
   },
   {
@@ -1871,6 +1918,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/boletus-hiratsukae.webp",
+   "thumbnail": "photos/boletus-hiratsukae-thumb.webp",
    "sheet": "species/boletus-hiratsukae.json"
   },
   {
@@ -1887,6 +1935,7 @@
    "ecology": [],
    "season": [],
    "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-mamorensis.json"
   },
   {
@@ -1907,6 +1956,7 @@
     10
    ],
    "photo": "photos/boletus-nobilis.webp",
+   "thumbnail": "photos/boletus-nobilis-thumb.webp",
    "sheet": "species/boletus-nobilis.json"
   },
   {
@@ -1920,6 +1970,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/boletus-nobilissimus.webp",
+   "thumbnail": "photos/boletus-nobilissimus-thumb.webp",
    "sheet": "species/boletus-nobilissimus.json"
   },
   {
@@ -2008,6 +2059,7 @@
     11
    ],
    "photo": "photos/boletus-persoonii.webp",
+   "thumbnail": "photos/boletus-persoonii-thumb.webp",
    "sheet": "species/boletus-persoonii.json"
   },
   {
@@ -2021,6 +2073,7 @@
    "ecology": [],
    "season": [],
    "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-pusteriensis.json"
   },
   {
@@ -2041,6 +2094,7 @@
     11
    ],
    "photo": "photos/boletus-quercophilus.webp",
+   "thumbnail": "photos/boletus-quercophilus-thumb.webp",
    "sheet": "species/boletus-quercophilus.json"
   },
   {
@@ -2059,6 +2113,7 @@
     12
    ],
    "photo": "photos/boletus-regineus.webp",
+   "thumbnail": "photos/boletus-regineus-thumb.webp",
    "sheet": "species/boletus-regineus.json"
   },
   {
@@ -2100,6 +2155,7 @@
     10
    ],
    "photo": "photos/boletus-reticulatus.webp",
+   "thumbnail": "photos/boletus-reticulatus-thumb.webp",
    "sheet": "species/boletus-reticulatus.json"
   },
   {
@@ -2115,6 +2171,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/boletus-reticuloceps.webp",
+   "thumbnail": "photos/boletus-reticuloceps-thumb.webp",
    "sheet": "species/boletus-reticuloceps.json"
   },
   {
@@ -2132,7 +2189,8 @@
     6,
     7
    ],
-   "photo": "photos/boletus-rex-veris.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-rex-veris.json"
   },
   {
@@ -2151,7 +2209,8 @@
     9,
     10
    ],
-   "photo": "photos/boletus-subalpinus.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/boletus-subalpinus.json"
   },
   {
@@ -2176,6 +2235,7 @@
     10
    ],
    "photo": "photos/boletus-subcaerulescens.webp",
+   "thumbnail": "photos/boletus-subcaerulescens-thumb.webp",
    "sheet": "species/boletus-subcaerulescens.json"
   },
   {
@@ -2197,6 +2257,7 @@
     10
    ],
    "photo": "photos/boletus-variipes.webp",
+   "thumbnail": "photos/boletus-variipes-thumb.webp",
    "sheet": "species/boletus-variipes.json"
   },
   {
@@ -2219,6 +2280,7 @@
     10
    ],
    "photo": "photos/boletus-vermiculosus.webp",
+   "thumbnail": "photos/boletus-vermiculosus-thumb.webp",
    "sheet": "species/boletus-vermiculosus.json"
   },
   {
@@ -2237,6 +2299,7 @@
     9
    ],
    "photo": "photos/boletus-violaceofuscus.webp",
+   "thumbnail": "photos/boletus-violaceofuscus-thumb.webp",
    "sheet": "species/boletus-violaceofuscus.json"
   },
   {
@@ -2282,6 +2345,7 @@
     12
    ],
    "photo": "photos/bovista-plumbea.webp",
+   "thumbnail": "photos/bovista-plumbea-thumb.webp",
    "sheet": "species/bovista-plumbea.json"
   },
   {
@@ -2312,6 +2376,7 @@
     10
    ],
    "photo": "photos/butyriboletus-appendiculatus.webp",
+   "thumbnail": "photos/butyriboletus-appendiculatus-thumb.webp",
    "sheet": "species/butyriboletus-appendiculatus.json"
   },
   {
@@ -2365,6 +2430,7 @@
     6
    ],
    "photo": "photos/calocybe-gambosa.webp",
+   "thumbnail": "photos/calocybe-gambosa-thumb.webp",
    "sheet": "species/calocybe-gambosa.json"
   },
   {
@@ -2397,6 +2463,7 @@
     12
    ],
    "photo": "photos/calvatia-craniiformis.webp",
+   "thumbnail": "photos/calvatia-craniiformis-thumb.webp",
    "sheet": "species/calvatia-craniiformis.json"
   },
   {
@@ -2417,7 +2484,7 @@
     "Lasiosphaera gigantea (Batsch) F.Šmarda",
     "Lycoperdon giganteum Batsch"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     4,
@@ -2430,6 +2497,7 @@
     11
    ],
    "photo": "photos/calvatia-gigantea.webp",
+   "thumbnail": "photos/calvatia-gigantea-thumb.webp",
    "sheet": "species/calvatia-gigantea.json"
   },
   {
@@ -2522,6 +2590,7 @@
     11
    ],
    "photo": "photos/cantharellus-cibarius.webp",
+   "thumbnail": "photos/cantharellus-cibarius-thumb.webp",
    "sheet": "species/cantharellus-cibarius.json"
   },
   {
@@ -2562,6 +2631,7 @@
     11
    ],
    "photo": "photos/cantharellus-cinereus.webp",
+   "thumbnail": "photos/cantharellus-cinereus-thumb.webp",
    "sheet": "species/cantharellus-cinereus.json"
   },
   {
@@ -2575,6 +2645,7 @@
    "ecology": [],
    "season": [],
    "photo": null,
+   "thumbnail": null,
    "sheet": "species/cantharellus-garnierii.json"
   },
   {
@@ -2596,6 +2667,7 @@
     10
    ],
    "photo": "photos/cantharellus-ianthinoxanthus.webp",
+   "thumbnail": "photos/cantharellus-ianthinoxanthus-thumb.webp",
    "sheet": "species/cantharellus-ianthinoxanthus.json"
   },
   {
@@ -2685,6 +2757,7 @@
     11
    ],
    "photo": "photos/cerioporus-squamosus.webp",
+   "thumbnail": "photos/cerioporus-squamosus-thumb.webp",
    "sheet": "species/cerioporus-squamosus.json"
   },
   {
@@ -2721,6 +2794,7 @@
     11
    ],
    "photo": "photos/chlorophyllum-molybdites.webp",
+   "thumbnail": "photos/chlorophyllum-molybdites-thumb.webp",
    "sheet": "species/chlorophyllum-molybdites.json"
   },
   {
@@ -2757,6 +2831,7 @@
     11
    ],
    "photo": "photos/chlorophyllum-rhacodes.webp",
+   "thumbnail": "photos/chlorophyllum-rhacodes-thumb.webp",
    "sheet": "species/chlorophyllum-rhacodes.json"
   },
   {
@@ -2768,7 +2843,7 @@
    "aliases": [
     "Gomphidius helveticus Singer"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     7,
@@ -2777,6 +2852,7 @@
     10
    ],
    "photo": "photos/chroogomphus-helveticus.webp",
+   "thumbnail": "photos/chroogomphus-helveticus-thumb.webp",
    "sheet": "species/chroogomphus-helveticus.json"
   },
   {
@@ -2800,7 +2876,8 @@
     10,
     11
    ],
-   "photo": "photos/clitocybe-amoenolens.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/clitocybe-amoenolens.json"
   },
   {
@@ -2845,6 +2922,7 @@
     11
    ],
    "photo": "photos/clitocybe-odora.webp",
+   "thumbnail": "photos/clitocybe-odora-thumb.webp",
    "sheet": "species/clitocybe-odora.json"
   },
   {
@@ -2878,6 +2956,7 @@
     11
    ],
    "photo": "photos/clitocybe-rivulosa.webp",
+   "thumbnail": "photos/clitocybe-rivulosa-thumb.webp",
    "sheet": "species/clitocybe-rivulosa.json"
   },
   {
@@ -2926,6 +3005,7 @@
     11
    ],
    "photo": "photos/clitopilus-prunulus.webp",
+   "thumbnail": "photos/clitopilus-prunulus-thumb.webp",
    "sheet": "species/clitopilus-prunulus.json"
   },
   {
@@ -2978,6 +3058,7 @@
     11
    ],
    "photo": "photos/coprinus-comatus.webp",
+   "thumbnail": "photos/coprinus-comatus-thumb.webp",
    "sheet": "species/coprinus-comatus.json"
   },
   {
@@ -3006,6 +3087,7 @@
     10
    ],
    "photo": "photos/cortinarius-caperatus.webp",
+   "thumbnail": "photos/cortinarius-caperatus-thumb.webp",
    "sheet": "species/cortinarius-caperatus.json"
   },
   {
@@ -3034,6 +3116,7 @@
     10
    ],
    "photo": "photos/cortinarius-limonius.webp",
+   "thumbnail": "photos/cortinarius-limonius-thumb.webp",
    "sheet": "species/cortinarius-limonius.json"
   },
   {
@@ -3063,6 +3146,7 @@
     11
    ],
    "photo": "photos/cortinarius-orellanus.webp",
+   "thumbnail": "photos/cortinarius-orellanus-thumb.webp",
    "sheet": "species/cortinarius-orellanus.json"
   },
   {
@@ -3091,6 +3175,7 @@
     10
    ],
    "photo": "photos/cortinarius-praestans.webp",
+   "thumbnail": "photos/cortinarius-praestans-thumb.webp",
    "sheet": "species/cortinarius-praestans.json"
   },
   {
@@ -3119,6 +3204,7 @@
     10
    ],
    "photo": "photos/cortinarius-rubellus.webp",
+   "thumbnail": "photos/cortinarius-rubellus-thumb.webp",
    "sheet": "species/cortinarius-rubellus.json"
   },
   {
@@ -3171,6 +3257,7 @@
     11
    ],
    "photo": "photos/craterellus-cornucopioides.webp",
+   "thumbnail": "photos/craterellus-cornucopioides-thumb.webp",
    "sheet": "species/craterellus-cornucopioides.json"
   },
   {
@@ -3196,6 +3283,7 @@
     10
    ],
    "photo": "photos/craterellus-melanoxeros.webp",
+   "thumbnail": "photos/craterellus-melanoxeros-thumb.webp",
    "sheet": "species/craterellus-melanoxeros.json"
   },
   {
@@ -3264,6 +3352,7 @@
     11
    ],
    "photo": "photos/craterellus-tubaeformis.webp",
+   "thumbnail": "photos/craterellus-tubaeformis-thumb.webp",
    "sheet": "species/craterellus-tubaeformis.json"
   },
   {
@@ -3357,6 +3446,7 @@
     11
    ],
    "photo": "photos/cuphophyllus-pratensis.webp",
+   "thumbnail": "photos/cuphophyllus-pratensis-thumb.webp",
    "sheet": "species/cuphophyllus-pratensis.json"
   },
   {
@@ -3386,6 +3476,7 @@
     12
    ],
    "photo": "photos/cyclocybe-aegerita.webp",
+   "thumbnail": "photos/cyclocybe-aegerita-thumb.webp",
    "sheet": "species/cyclocybe-aegerita.json"
   },
   {
@@ -3423,6 +3514,7 @@
     5
    ],
    "photo": "photos/disciotis-venosa.webp",
+   "thumbnail": "photos/disciotis-venosa-thumb.webp",
    "sheet": "species/disciotis-venosa.json"
   },
   {
@@ -3448,6 +3540,7 @@
     6
    ],
    "photo": "photos/entoloma-aprile.webp",
+   "thumbnail": "photos/entoloma-aprile-thumb.webp",
    "sheet": "species/entoloma-aprile.json"
   },
   {
@@ -3489,6 +3582,7 @@
     6
    ],
    "photo": "photos/entoloma-clypeatum.webp",
+   "thumbnail": "photos/entoloma-clypeatum-thumb.webp",
    "sheet": "species/entoloma-clypeatum.json"
   },
   {
@@ -3529,6 +3623,7 @@
     11
    ],
    "photo": "photos/fistulina-hepatica.webp",
+   "thumbnail": "photos/fistulina-hepatica-thumb.webp",
    "sheet": "species/fistulina-hepatica.json"
   },
   {
@@ -3597,6 +3692,7 @@
     12
    ],
    "photo": "photos/flammulina-velutipes.webp",
+   "thumbnail": "photos/flammulina-velutipes-thumb.webp",
    "sheet": "species/flammulina-velutipes.json"
   },
   {
@@ -3652,6 +3748,7 @@
     12
    ],
    "photo": "photos/galerina-marginata.webp",
+   "thumbnail": "photos/galerina-marginata-thumb.webp",
    "sheet": "species/galerina-marginata.json"
   },
   {
@@ -3664,7 +3761,7 @@
     "Chamaeceras sulciceps (Berk.) Kuntze",
     "Marasmius sulciceps Berk."
    ],
-   "edibility": "poisonous",
+   "edibility": "deadly",
    "ecology": [],
    "season": [
     1,
@@ -3681,6 +3778,7 @@
     12
    ],
    "photo": "photos/galerina-sulciceps.webp",
+   "thumbnail": "photos/galerina-sulciceps-thumb.webp",
    "sheet": "species/galerina-sulciceps.json"
   },
   {
@@ -3773,6 +3871,7 @@
     12
    ],
    "photo": "photos/ganoderma-lucidum.webp",
+   "thumbnail": "photos/ganoderma-lucidum-thumb.webp",
    "sheet": "species/ganoderma-lucidum.json"
   },
   {
@@ -3809,6 +3908,7 @@
     10
    ],
    "photo": "photos/gomphidius-glutinosus.webp",
+   "thumbnail": "photos/gomphidius-glutinosus-thumb.webp",
    "sheet": "species/gomphidius-glutinosus.json"
   },
   {
@@ -3846,6 +3946,7 @@
     10
    ],
    "photo": "photos/gomphus-clavatus.webp",
+   "thumbnail": "photos/gomphus-clavatus-thumb.webp",
    "sheet": "species/gomphus-clavatus.json"
   },
   {
@@ -3901,6 +4002,7 @@
     11
    ],
    "photo": "photos/grifola-frondosa.webp",
+   "thumbnail": "photos/grifola-frondosa-thumb.webp",
    "sheet": "species/grifola-frondosa.json"
   },
   {
@@ -3938,6 +4040,7 @@
     6
    ],
    "photo": "photos/gyromitra-esculenta.webp",
+   "thumbnail": "photos/gyromitra-esculenta-thumb.webp",
    "sheet": "species/gyromitra-esculenta.json"
   },
   {
@@ -3971,6 +4074,7 @@
     11
    ],
    "photo": "photos/gyromitra-infula.webp",
+   "thumbnail": "photos/gyromitra-infula-thumb.webp",
    "sheet": "species/gyromitra-infula.json"
   },
   {
@@ -4006,6 +4110,7 @@
     10
    ],
    "photo": "photos/gyroporus-cyanescens.webp",
+   "thumbnail": "photos/gyroporus-cyanescens-thumb.webp",
    "sheet": "species/gyroporus-cyanescens.json"
   },
   {
@@ -4072,6 +4177,7 @@
     12
    ],
    "photo": "photos/hapalopilus-nidulans.webp",
+   "thumbnail": "photos/hapalopilus-nidulans-thumb.webp",
    "sheet": "species/hapalopilus-nidulans.json"
   },
   {
@@ -4141,6 +4247,7 @@
     12
    ],
    "photo": "photos/hericium-erinaceus.webp",
+   "thumbnail": "photos/hericium-erinaceus-thumb.webp",
    "sheet": "species/hericium-erinaceus.json"
   },
   {
@@ -4165,7 +4272,8 @@
     8,
     12
    ],
-   "photo": "photos/hericium-novae-zealandiae.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/hericium-novae-zealandiae.json"
   },
   {
@@ -4225,6 +4333,7 @@
     12
    ],
    "photo": "photos/hydnum-repandum.webp",
+   "thumbnail": "photos/hydnum-repandum-thumb.webp",
    "sheet": "species/hydnum-repandum.json"
   },
   {
@@ -4245,7 +4354,7 @@
     "Sarcodon repandum var. rufescens (Pers.) Quél.",
     "Tyrodon rufescens (Pers.) P.Karst."
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     8,
@@ -4254,6 +4363,7 @@
     11
    ],
    "photo": "photos/hydnum-rufescens.webp",
+   "thumbnail": "photos/hydnum-rufescens-thumb.webp",
    "sheet": "species/hydnum-rufescens.json"
   },
   {
@@ -4282,6 +4392,7 @@
     12
    ],
    "photo": "photos/hygrophorus-russula.webp",
+   "thumbnail": "photos/hygrophorus-russula-thumb.webp",
    "sheet": "species/hygrophorus-russula.json"
   },
   {
@@ -4325,7 +4436,7 @@
     "Xerocomus badius f. vaccinus (Fr.) Klofac",
     "Xerocomus badius var. limatulus (Frost) Snell"
    ],
-   "edibility": "edible",
+   "edibility": "poisonous",
    "ecology": [],
    "season": [
     8,
@@ -4334,6 +4445,7 @@
     11
    ],
    "photo": "photos/imleria-badia.webp",
+   "thumbnail": "photos/imleria-badia-thumb.webp",
    "sheet": "species/imleria-badia.json"
   },
   {
@@ -4370,6 +4482,7 @@
     12
    ],
    "photo": "photos/infundibulicybe-geotropa.webp",
+   "thumbnail": "photos/infundibulicybe-geotropa-thumb.webp",
    "sheet": "species/infundibulicybe-geotropa.json"
   },
   {
@@ -4418,7 +4531,7 @@
     "Lepista maxima (P.Gaertn., B.Mey. & Scherb.) Pat.",
     "Omphalia gibba (Pers.) Gray"
    ],
-   "edibility": "unknown",
+   "edibility": "poisonous",
    "ecology": [],
    "season": [
     6,
@@ -4429,6 +4542,7 @@
     11
    ],
    "photo": "photos/infundibulicybe-gibba.webp",
+   "thumbnail": "photos/infundibulicybe-gibba-thumb.webp",
    "sheet": "species/infundibulicybe-gibba.json"
   },
   {
@@ -4444,7 +4558,7 @@
     "Inocybe patouillardii Bres.",
     "Inocybe trinii var. rubescens Pat."
    ],
-   "edibility": "poisonous",
+   "edibility": "deadly",
    "ecology": [],
    "season": [
     5,
@@ -4454,6 +4568,7 @@
     10
    ],
    "photo": "photos/inosperma-erubescens.webp",
+   "thumbnail": "photos/inosperma-erubescens-thumb.webp",
    "sheet": "species/inosperma-erubescens.json"
   },
   {
@@ -4490,6 +4605,7 @@
     11
    ],
    "photo": "photos/kuehneromyces-mutabilis.webp",
+   "thumbnail": "photos/kuehneromyces-mutabilis-thumb.webp",
    "sheet": "species/kuehneromyces-mutabilis.json"
   },
   {
@@ -4523,6 +4639,7 @@
     11
    ],
    "photo": "photos/laccaria-amethystina.webp",
+   "thumbnail": "photos/laccaria-amethystina-thumb.webp",
    "sheet": "species/laccaria-amethystina.json"
   },
   {
@@ -4548,6 +4665,7 @@
     11
    ],
    "photo": "photos/laccaria-bicolor.webp",
+   "thumbnail": "photos/laccaria-bicolor-thumb.webp",
    "sheet": "species/laccaria-bicolor.json"
   },
   {
@@ -4673,6 +4791,7 @@
     11
    ],
    "photo": "photos/laccaria-laccata.webp",
+   "thumbnail": "photos/laccaria-laccata-thumb.webp",
    "sheet": "species/laccaria-laccata.json"
   },
   {
@@ -4718,6 +4837,7 @@
     12
    ],
    "photo": "photos/lactarius-deliciosus.webp",
+   "thumbnail": "photos/lactarius-deliciosus-thumb.webp",
    "sheet": "species/lactarius-deliciosus.json"
   },
   {
@@ -4748,6 +4868,7 @@
     10
    ],
    "photo": "photos/lactarius-lignyotus.webp",
+   "thumbnail": "photos/lactarius-lignyotus-thumb.webp",
    "sheet": "species/lactarius-lignyotus.json"
   },
   {
@@ -4781,6 +4902,7 @@
     12
    ],
    "photo": "photos/lactarius-sanguifluus.webp",
+   "thumbnail": "photos/lactarius-sanguifluus-thumb.webp",
    "sheet": "species/lactarius-sanguifluus.json"
   },
   {
@@ -4843,6 +4965,7 @@
     10
    ],
    "photo": "photos/lactarius-torminosus.webp",
+   "thumbnail": "photos/lactarius-torminosus-thumb.webp",
    "sheet": "species/lactarius-torminosus.json"
   },
   {
@@ -4875,7 +4998,7 @@
     "Lactifluus vellereus var. hometii Blanco-Dios",
     "Lactifluus vellereus (Fr.) Kuntze"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     8,
@@ -4884,6 +5007,7 @@
     11
    ],
    "photo": "photos/lactarius-vellereus.webp",
+   "thumbnail": "photos/lactarius-vellereus-thumb.webp",
    "sheet": "species/lactarius-vellereus.json"
   },
   {
@@ -4906,6 +5030,7 @@
     11
    ],
    "photo": "photos/lactarius-vinaceorufescens.webp",
+   "thumbnail": "photos/lactarius-vinaceorufescens-thumb.webp",
    "sheet": "species/lactarius-vinaceorufescens.json"
   },
   {
@@ -4943,7 +5068,7 @@
     "Lactarius volemus var. subrugosus Peck",
     "Lactifluus ichoratus (Batsch) Kuntze"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     7,
@@ -4952,6 +5077,7 @@
     10
    ],
    "photo": "photos/lactifluus-volemus.webp",
+   "thumbnail": "photos/lactifluus-volemus-thumb.webp",
    "sheet": "species/lactifluus-volemus.json"
   },
   {
@@ -5062,7 +5188,7 @@
     "Stereum speciosum Fr.",
     "Tyromyces sulphureus (Bull.) Donk"
    ],
-   "edibility": "edible",
+   "edibility": "poisonous",
    "ecology": [],
    "season": [
     4,
@@ -5075,6 +5201,7 @@
     11
    ],
    "photo": "photos/laetiporus-sulphureus.webp",
+   "thumbnail": "photos/laetiporus-sulphureus-thumb.webp",
    "sheet": "species/laetiporus-sulphureus.json"
   },
   {
@@ -5096,6 +5223,7 @@
     10
    ],
    "photo": "photos/lanmaoa-pallidorosea.webp",
+   "thumbnail": "photos/lanmaoa-pallidorosea-thumb.webp",
    "sheet": "species/lanmaoa-pallidorosea.json"
   },
   {
@@ -5133,6 +5261,7 @@
     12
    ],
    "photo": "photos/leccinellum-lepidum.webp",
+   "thumbnail": "photos/leccinellum-lepidum-thumb.webp",
    "sheet": "species/leccinellum-lepidum.json"
   },
   {
@@ -5183,6 +5312,7 @@
     10
    ],
    "photo": "photos/leccinellum-pseudoscabrum.webp",
+   "thumbnail": "photos/leccinellum-pseudoscabrum-thumb.webp",
    "sheet": "species/leccinellum-pseudoscabrum.json"
   },
   {
@@ -5226,6 +5356,7 @@
     11
    ],
    "photo": "photos/leccinum-duriusculum.webp",
+   "thumbnail": "photos/leccinum-duriusculum-thumb.webp",
    "sheet": "species/leccinum-duriusculum.json"
   },
   {
@@ -5331,7 +5462,7 @@
     "Trachypus scaber (Bull.) Romagn.",
     "Tubiporus scaber (Bull.) Ricken"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     7,
@@ -5340,6 +5471,7 @@
     10
    ],
    "photo": "photos/leccinum-scabrum.webp",
+   "thumbnail": "photos/leccinum-scabrum-thumb.webp",
    "sheet": "species/leccinum-scabrum.json"
   },
   {
@@ -5405,6 +5537,7 @@
     10
    ],
    "photo": "photos/leccinum-versipelle.webp",
+   "thumbnail": "photos/leccinum-versipelle-thumb.webp",
    "sheet": "species/leccinum-versipelle.json"
   },
   {
@@ -5437,7 +5570,7 @@
     "Mastoleucomyces edodes (Berk.) Kuntze",
     "Tricholoma shiitake (J.Schröt.) Lloyd"
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     1,
@@ -5451,6 +5584,7 @@
     11
    ],
    "photo": "photos/lentinula-edodes.webp",
+   "thumbnail": "photos/lentinula-edodes-thumb.webp",
    "sheet": "species/lentinula-edodes.json"
   },
   {
@@ -5505,7 +5639,8 @@
     11,
     12
    ],
-   "photo": "photos/lentinus-sajor-caju.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/lentinus-sajor-caju.json"
   },
   {
@@ -5555,6 +5690,7 @@
     11
    ],
    "photo": "photos/leotia-lubrica.webp",
+   "thumbnail": "photos/leotia-lubrica-thumb.webp",
    "sheet": "species/leotia-lubrica.json"
   },
   {
@@ -5579,6 +5715,7 @@
     11
    ],
    "photo": "photos/lepiota-brunneoincarnata.webp",
+   "thumbnail": "photos/lepiota-brunneoincarnata-thumb.webp",
    "sheet": "species/lepiota-brunneoincarnata.json"
   },
   {
@@ -5596,6 +5733,7 @@
     11
    ],
    "photo": "photos/lepiota-brunneolilacea.webp",
+   "thumbnail": "photos/lepiota-brunneolilacea-thumb.webp",
    "sheet": "species/lepiota-brunneolilacea.json"
   },
   {
@@ -5620,6 +5758,7 @@
     11
    ],
    "photo": "photos/lepiota-castanea.webp",
+   "thumbnail": "photos/lepiota-castanea-thumb.webp",
    "sheet": "species/lepiota-castanea.json"
   },
   {
@@ -5643,6 +5782,7 @@
     11
    ],
    "photo": "photos/lepiota-helveola.webp",
+   "thumbnail": "photos/lepiota-helveola-thumb.webp",
    "sheet": "species/lepiota-helveola.json"
   },
   {
@@ -5664,6 +5804,7 @@
     11
    ],
    "photo": "photos/lepiota-subincarnata.webp",
+   "thumbnail": "photos/lepiota-subincarnata-thumb.webp",
    "sheet": "species/lepiota-subincarnata.json"
   },
   {
@@ -5731,6 +5872,7 @@
     12
    ],
    "photo": "photos/lepista-flaccida.webp",
+   "thumbnail": "photos/lepista-flaccida-thumb.webp",
    "sheet": "species/lepista-flaccida.json"
   },
   {
@@ -5785,7 +5927,7 @@
     "Tricholoma personatum var. nudum (Bull.) Rick",
     "Tricholoma sordidum var. lilaceum (Quél.) Anon."
    ],
-   "edibility": "edible",
+   "edibility": "poisonous",
    "ecology": [],
    "season": [
     9,
@@ -5794,6 +5936,7 @@
     12
    ],
    "photo": "photos/lepista-nuda.webp",
+   "thumbnail": "photos/lepista-nuda-thumb.webp",
    "sheet": "species/lepista-nuda.json"
   },
   {
@@ -5842,6 +5985,7 @@
     12
    ],
    "photo": "photos/lepista-personata.webp",
+   "thumbnail": "photos/lepista-personata-thumb.webp",
    "sheet": "species/lepista-personata.json"
   },
   {
@@ -5892,6 +6036,7 @@
     11
    ],
    "photo": "photos/leucoagaricus-leucothites.webp",
+   "thumbnail": "photos/leucoagaricus-leucothites-thumb.webp",
    "sheet": "species/leucoagaricus-leucothites.json"
   },
   {
@@ -5965,6 +6110,7 @@
     11
    ],
    "photo": "photos/lycoperdon-excipuliforme.webp",
+   "thumbnail": "photos/lycoperdon-excipuliforme-thumb.webp",
    "sheet": "species/lycoperdon-excipuliforme.json"
   },
   {
@@ -6000,6 +6146,7 @@
     11
    ],
    "photo": "photos/lycoperdon-perlatum.webp",
+   "thumbnail": "photos/lycoperdon-perlatum-thumb.webp",
    "sheet": "species/lycoperdon-perlatum.json"
   },
   {
@@ -6047,6 +6194,7 @@
     12
    ],
    "photo": null,
+   "thumbnail": null,
    "sheet": "species/lycoperdon-pyriforme.json"
   },
   {
@@ -6152,6 +6300,7 @@
     11
    ],
    "photo": "photos/lyophyllum-decastes.webp",
+   "thumbnail": "photos/lyophyllum-decastes-thumb.webp",
    "sheet": "species/lyophyllum-decastes.json"
   },
   {
@@ -6211,6 +6360,7 @@
     11
    ],
    "photo": "photos/macrolepiota-procera.webp",
+   "thumbnail": "photos/macrolepiota-procera-thumb.webp",
    "sheet": "species/macrolepiota-procera.json"
   },
   {
@@ -6255,6 +6405,7 @@
     11
    ],
    "photo": "photos/marasmius-oreades.webp",
+   "thumbnail": "photos/marasmius-oreades-thumb.webp",
    "sheet": "species/marasmius-oreades.json"
   },
   {
@@ -6282,6 +6433,7 @@
     6
    ],
    "photo": "photos/morchella-elata.webp",
+   "thumbnail": "photos/morchella-elata-thumb.webp",
    "sheet": "species/morchella-elata.json"
   },
   {
@@ -6422,6 +6574,7 @@
     5
    ],
    "photo": "photos/morchella-esculenta.webp",
+   "thumbnail": "photos/morchella-esculenta-thumb.webp",
    "sheet": "species/morchella-esculenta.json"
   },
   {
@@ -6462,6 +6615,7 @@
     5
    ],
    "photo": "photos/morchella-semilibera.webp",
+   "thumbnail": "photos/morchella-semilibera-thumb.webp",
    "sheet": "species/morchella-semilibera.json"
   },
   {
@@ -6499,6 +6653,7 @@
     10
    ],
    "photo": "photos/neoboletus-luridiformis.webp",
+   "thumbnail": "photos/neoboletus-luridiformis-thumb.webp",
    "sheet": "species/neoboletus-luridiformis.json"
   },
   {
@@ -6523,6 +6678,7 @@
     11
    ],
    "photo": "photos/neoboletus-xanthopus.webp",
+   "thumbnail": "photos/neoboletus-xanthopus-thumb.webp",
    "sheet": "species/neoboletus-xanthopus.json"
   },
   {
@@ -6554,7 +6710,8 @@
     10,
     11
    ],
-   "photo": "photos/omphalotus-japonicus.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/omphalotus-japonicus.json"
   },
   {
@@ -6594,6 +6751,7 @@
     12
    ],
    "photo": "photos/omphalotus-olearius.webp",
+   "thumbnail": "photos/omphalotus-olearius-thumb.webp",
    "sheet": "species/omphalotus-olearius.json"
   },
   {
@@ -6665,6 +6823,7 @@
     11
    ],
    "photo": null,
+   "thumbnail": null,
    "sheet": "species/panaeolus-sphinctrinus.json"
   },
   {
@@ -6680,7 +6839,8 @@
    "edibility": "poisonous",
    "ecology": [],
    "season": [],
-   "photo": "photos/paralepistopsis-acromelalga.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/paralepistopsis-acromelalga.json"
   },
   {
@@ -6725,6 +6885,7 @@
     11
    ],
    "photo": "photos/paxillus-involutus.webp",
+   "thumbnail": "photos/paxillus-involutus-thumb.webp",
    "sheet": "species/paxillus-involutus.json"
   },
   {
@@ -6742,7 +6903,8 @@
     11,
     12
    ],
-   "photo": "photos/pholiota-microspora.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/pholiota-microspora.json"
   },
   {
@@ -6780,6 +6942,7 @@
     12
    ],
    "photo": "photos/pleurotus-cornucopiae.webp",
+   "thumbnail": "photos/pleurotus-cornucopiae-thumb.webp",
    "sheet": "species/pleurotus-cornucopiae.json"
   },
   {
@@ -6827,6 +6990,7 @@
     12
    ],
    "photo": "photos/pleurotus-eryngii.webp",
+   "thumbnail": "photos/pleurotus-eryngii-thumb.webp",
    "sheet": "species/pleurotus-eryngii.json"
   },
   {
@@ -6924,6 +7088,7 @@
     12
    ],
    "photo": "photos/pleurotus-ostreatus.webp",
+   "thumbnail": "photos/pleurotus-ostreatus-thumb.webp",
    "sheet": "species/pleurotus-ostreatus.json"
   },
   {
@@ -6959,6 +7124,7 @@
     11
    ],
    "photo": "photos/pleurotus-pulmonarius.webp",
+   "thumbnail": "photos/pleurotus-pulmonarius-thumb.webp",
    "sheet": "species/pleurotus-pulmonarius.json"
   },
   {
@@ -6989,7 +7155,8 @@
     10,
     11
    ],
-   "photo": "photos/podostroma-cornu-damae.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/podostroma-cornu-damae.json"
   },
   {
@@ -7014,6 +7181,7 @@
     10
    ],
    "photo": "photos/polyozellus-multiplex.webp",
+   "thumbnail": "photos/polyozellus-multiplex-thumb.webp",
    "sheet": "species/polyozellus-multiplex.json"
   },
   {
@@ -7056,6 +7224,7 @@
     10
    ],
    "photo": "photos/polyporus-umbellatus.webp",
+   "thumbnail": "photos/polyporus-umbellatus-thumb.webp",
    "sheet": "species/polyporus-umbellatus.json"
   },
   {
@@ -7086,7 +7255,8 @@
     11,
     12
    ],
-   "photo": "photos/psathyrella-tuberculata.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/psathyrella-tuberculata.json"
   },
   {
@@ -7133,6 +7303,7 @@
     10
    ],
    "photo": "photos/ramaria-botrytis.webp",
+   "thumbnail": "photos/ramaria-botrytis-thumb.webp",
    "sheet": "species/ramaria-botrytis.json"
   },
   {
@@ -7169,6 +7340,7 @@
     10
    ],
    "photo": "photos/ramaria-formosa.webp",
+   "thumbnail": "photos/ramaria-formosa-thumb.webp",
    "sheet": "species/ramaria-formosa.json"
   },
   {
@@ -7208,6 +7380,7 @@
     10
    ],
    "photo": "photos/rubroboletus-satanas.webp",
+   "thumbnail": "photos/rubroboletus-satanas-thumb.webp",
    "sheet": "species/rubroboletus-satanas.json"
   },
   {
@@ -7243,6 +7416,7 @@
     10
    ],
    "photo": "photos/russula-aurea.webp",
+   "thumbnail": "photos/russula-aurea-thumb.webp",
    "sheet": "species/russula-aurea.json"
   },
   {
@@ -7269,6 +7443,7 @@
     12
    ],
    "photo": "photos/russula-brevipes.webp",
+   "thumbnail": "photos/russula-brevipes-thumb.webp",
    "sheet": "species/russula-brevipes.json"
   },
   {
@@ -7288,6 +7463,7 @@
     10
    ],
    "photo": "photos/russula-crustosa.webp",
+   "thumbnail": "photos/russula-crustosa-thumb.webp",
    "sheet": "species/russula-crustosa.json"
   },
   {
@@ -7342,6 +7518,7 @@
     11
    ],
    "photo": "photos/russula-cyanoxantha.webp",
+   "thumbnail": "photos/russula-cyanoxantha-thumb.webp",
    "sheet": "species/russula-cyanoxantha.json"
   },
   {
@@ -7418,6 +7595,7 @@
     11
    ],
    "photo": "photos/russula-emetica.webp",
+   "thumbnail": "photos/russula-emetica-thumb.webp",
    "sheet": "species/russula-emetica.json"
   },
   {
@@ -7477,6 +7655,7 @@
     10
    ],
    "photo": "photos/russula-integra.webp",
+   "thumbnail": "photos/russula-integra-thumb.webp",
    "sheet": "species/russula-integra.json"
   },
   {
@@ -7490,6 +7669,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/russula-japonica.webp",
+   "thumbnail": "photos/russula-japonica-thumb.webp",
    "sheet": "species/russula-japonica.json"
   },
   {
@@ -7513,6 +7693,7 @@
     10
    ],
    "photo": "photos/russula-mustelina.webp",
+   "thumbnail": "photos/russula-mustelina-thumb.webp",
    "sheet": "species/russula-mustelina.json"
   },
   {
@@ -7559,6 +7740,7 @@
     11
    ],
    "photo": "photos/russula-nigricans.webp",
+   "thumbnail": "photos/russula-nigricans-thumb.webp",
    "sheet": "species/russula-nigricans.json"
   },
   {
@@ -7591,6 +7773,7 @@
     10
    ],
    "photo": "photos/russula-vesca.webp",
+   "thumbnail": "photos/russula-vesca-thumb.webp",
    "sheet": "species/russula-vesca.json"
   },
   {
@@ -7619,6 +7802,7 @@
     10
    ],
    "photo": "photos/russula-viridirubrolimbata.webp",
+   "thumbnail": "photos/russula-viridirubrolimbata-thumb.webp",
    "sheet": "species/russula-viridirubrolimbata.json"
   },
   {
@@ -7668,6 +7852,7 @@
     11
    ],
    "photo": "photos/russula-xerampelina.webp",
+   "thumbnail": "photos/russula-xerampelina-thumb.webp",
    "sheet": "species/russula-xerampelina.json"
   },
   {
@@ -7724,6 +7909,7 @@
     12
    ],
    "photo": "photos/sarcoscypha-coccinea.webp",
+   "thumbnail": "photos/sarcoscypha-coccinea-thumb.webp",
    "sheet": "species/sarcoscypha-coccinea.json"
   },
   {
@@ -7761,7 +7947,7 @@
     "Schizophyllum multifidum var. digitatum Ellis & T.Macbr.",
     "Schizophyllus communis Fr."
    ],
-   "edibility": "edible",
+   "edibility": "unknown",
    "ecology": [],
    "season": [
     1,
@@ -7778,6 +7964,7 @@
     12
    ],
    "photo": "photos/schizophyllum-commune.webp",
+   "thumbnail": "photos/schizophyllum-commune-thumb.webp",
    "sheet": "species/schizophyllum-commune.json"
   },
   {
@@ -7818,6 +8005,7 @@
     12
    ],
    "photo": "photos/scleroderma-citrinum.webp",
+   "thumbnail": "photos/scleroderma-citrinum-thumb.webp",
    "sheet": "species/scleroderma-citrinum.json"
   },
   {
@@ -7848,6 +8036,7 @@
     12
    ],
    "photo": "photos/sparassis-crispa.webp",
+   "thumbnail": "photos/sparassis-crispa-thumb.webp",
    "sheet": "species/sparassis-crispa.json"
   },
   {
@@ -7885,6 +8074,7 @@
     10
    ],
    "photo": "photos/strobilomyces-strobilaceus.webp",
+   "thumbnail": "photos/strobilomyces-strobilaceus-thumb.webp",
    "sheet": "species/strobilomyces-strobilaceus.json"
   },
   {
@@ -7922,6 +8112,7 @@
     11
    ],
    "photo": "photos/stropharia-rugosoannulata.webp",
+   "thumbnail": "photos/stropharia-rugosoannulata-thumb.webp",
    "sheet": "species/stropharia-rugosoannulata.json"
   },
   {
@@ -7954,6 +8145,7 @@
     10
    ],
    "photo": "photos/suillus-americanus.webp",
+   "thumbnail": "photos/suillus-americanus-thumb.webp",
    "sheet": "species/suillus-americanus.json"
   },
   {
@@ -7998,6 +8190,7 @@
     11
    ],
    "photo": "photos/suillus-luteus.webp",
+   "thumbnail": "photos/suillus-luteus-thumb.webp",
    "sheet": "species/suillus-luteus.json"
   },
   {
@@ -8030,6 +8223,7 @@
     10
    ],
    "photo": "photos/suillus-sibiricus.webp",
+   "thumbnail": "photos/suillus-sibiricus-thumb.webp",
    "sheet": "species/suillus-sibiricus.json"
   },
   {
@@ -8052,6 +8246,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/tirmania-nivea.webp",
+   "thumbnail": "photos/tirmania-nivea-thumb.webp",
    "sheet": "species/tirmania-nivea.json"
   },
   {
@@ -8118,6 +8313,7 @@
     12
    ],
    "photo": "photos/trametes-ochracea.webp",
+   "thumbnail": "photos/trametes-ochracea-thumb.webp",
    "sheet": "species/trametes-ochracea.json"
   },
   {
@@ -8147,6 +8343,7 @@
     12
    ],
    "photo": "photos/tremella-fuciformis.webp",
+   "thumbnail": "photos/tremella-fuciformis-thumb.webp",
    "sheet": "species/tremella-fuciformis.json"
   },
   {
@@ -8179,6 +8376,7 @@
     11
    ],
    "photo": "photos/tremiscus-helvelloides.webp",
+   "thumbnail": "photos/tremiscus-helvelloides-thumb.webp",
    "sheet": "species/tremiscus-helvelloides.json"
   },
   {
@@ -8214,6 +8412,7 @@
     11
    ],
    "photo": "photos/tricholoma-atrosquamosum.webp",
+   "thumbnail": "photos/tricholoma-atrosquamosum-thumb.webp",
    "sheet": "species/tricholoma-atrosquamosum.json"
   },
   {
@@ -8226,7 +8425,8 @@
    "edibility": "unknown",
    "ecology": [],
    "season": [],
-   "photo": "photos/tricholoma-bakamatsutake.webp",
+   "photo": null,
+   "thumbnail": null,
    "sheet": "species/tricholoma-bakamatsutake.json"
   },
   {
@@ -8256,6 +8456,7 @@
     11
    ],
    "photo": "photos/tricholoma-columbetta.webp",
+   "thumbnail": "photos/tricholoma-columbetta-thumb.webp",
    "sheet": "species/tricholoma-columbetta.json"
   },
   {
@@ -8309,6 +8510,7 @@
     11
    ],
    "photo": "photos/tricholoma-equestre.webp",
+   "thumbnail": "photos/tricholoma-equestre-thumb.webp",
    "sheet": "species/tricholoma-equestre.json"
   },
   {
@@ -8331,6 +8533,7 @@
     11
    ],
    "photo": "photos/tricholoma-josserandii.webp",
+   "thumbnail": "photos/tricholoma-josserandii-thumb.webp",
    "sheet": "species/tricholoma-josserandii.json"
   },
   {
@@ -8356,6 +8559,7 @@
     9
    ],
    "photo": "photos/tricholoma-matsutake.webp",
+   "thumbnail": "photos/tricholoma-matsutake-thumb.webp",
    "sheet": "species/tricholoma-matsutake.json"
   },
   {
@@ -8380,6 +8584,7 @@
     11
    ],
    "photo": "photos/tricholoma-niveipes.webp",
+   "thumbnail": "photos/tricholoma-niveipes-thumb.webp",
    "sheet": "species/tricholoma-niveipes.json"
   },
   {
@@ -8412,6 +8617,7 @@
     10
    ],
    "photo": "photos/tricholoma-pardinum.webp",
+   "thumbnail": "photos/tricholoma-pardinum-thumb.webp",
    "sheet": "species/tricholoma-pardinum.json"
   },
   {
@@ -8453,6 +8659,7 @@
     11
    ],
    "photo": "photos/tricholoma-portentosum.webp",
+   "thumbnail": "photos/tricholoma-portentosum-thumb.webp",
    "sheet": "species/tricholoma-portentosum.json"
   },
   {
@@ -8498,6 +8705,7 @@
     11
    ],
    "photo": "photos/tricholoma-sejunctum.webp",
+   "thumbnail": "photos/tricholoma-sejunctum-thumb.webp",
    "sheet": "species/tricholoma-sejunctum.json"
   },
   {
@@ -8568,6 +8776,7 @@
     12
    ],
    "photo": "photos/tricholoma-terreum.webp",
+   "thumbnail": "photos/tricholoma-terreum-thumb.webp",
    "sheet": "species/tricholoma-terreum.json"
   },
   {
@@ -8599,6 +8808,7 @@
     12
    ],
    "photo": "photos/tuber-aestivum.webp",
+   "thumbnail": "photos/tuber-aestivum-thumb.webp",
    "sheet": "species/tuber-aestivum.json"
   },
   {
@@ -8627,6 +8837,7 @@
     12
    ],
    "photo": "photos/tuber-brumale.webp",
+   "thumbnail": "photos/tuber-brumale-thumb.webp",
    "sheet": "species/tuber-brumale.json"
   },
   {
@@ -8648,6 +8859,7 @@
    "ecology": [],
    "season": [],
    "photo": "photos/tuber-magnatum.webp",
+   "thumbnail": "photos/tuber-magnatum-thumb.webp",
    "sheet": "species/tuber-magnatum.json"
   },
   {
@@ -8678,6 +8890,7 @@
     12
    ],
    "photo": "photos/tuber-melanosporum.webp",
+   "thumbnail": "photos/tuber-melanosporum-thumb.webp",
    "sheet": "species/tuber-melanosporum.json"
   },
   {
@@ -8706,6 +8919,7 @@
     12
    ],
    "photo": "photos/tuber-mesentericum.webp",
+   "thumbnail": "photos/tuber-mesentericum-thumb.webp",
    "sheet": "species/tuber-mesentericum.json"
   },
   {
@@ -8747,6 +8961,7 @@
     12
    ],
    "photo": "photos/tuber-uncinatum.webp",
+   "thumbnail": "photos/tuber-uncinatum-thumb.webp",
    "sheet": "species/tuber-uncinatum.json"
   },
   {
@@ -8791,6 +9006,7 @@
     10
    ],
    "photo": "photos/tylopilus-felleus.webp",
+   "thumbnail": "photos/tylopilus-felleus-thumb.webp",
    "sheet": "species/tylopilus-felleus.json"
   },
   {
@@ -8826,6 +9042,7 @@
     5
    ],
    "photo": "photos/verpa-bohemica.webp",
+   "thumbnail": "photos/verpa-bohemica-thumb.webp",
    "sheet": "species/verpa-bohemica.json"
   },
   {
@@ -8859,6 +9076,7 @@
     5
    ],
    "photo": "photos/verpa-conica.webp",
+   "thumbnail": "photos/verpa-conica-thumb.webp",
    "sheet": "species/verpa-conica.json"
   },
   {
@@ -8892,6 +9110,7 @@
     10
    ],
    "photo": "photos/volvariella-bombycina.webp",
+   "thumbnail": "photos/volvariella-bombycina-thumb.webp",
    "sheet": "species/volvariella-bombycina.json"
   },
   {
@@ -8939,6 +9158,7 @@
     12
    ],
    "photo": "photos/volvariella-volvacea.webp",
+   "thumbnail": "photos/volvariella-volvacea-thumb.webp",
    "sheet": "species/volvariella-volvacea.json"
   },
   {
@@ -8986,6 +9206,7 @@
     12
    ],
    "photo": "photos/volvopluteus-gloiocephalus.webp",
+   "thumbnail": "photos/volvopluteus-gloiocephalus-thumb.webp",
    "sheet": "species/volvopluteus-gloiocephalus.json"
   },
   {
@@ -9009,6 +9230,7 @@
     12
    ],
    "photo": "photos/xerocomellus-zelleri.webp",
+   "thumbnail": "photos/xerocomellus-zelleri-thumb.webp",
    "sheet": "species/xerocomellus-zelleri.json"
   }
  ]

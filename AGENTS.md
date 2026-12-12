@@ -3,7 +3,7 @@
 ## Stack
 
 - **App**: Flutter (Android + iOS) in `app/` — Drift (SQLite), Riverpod, flutter_map, `flutter gen-l10n`.
-- **Design source of truth**: `design/index.html` (OpenDesign board, 11 screens). Implementation contract: `docs/DESIGN-SPEC.md` (French).
+- **Design source of truth**: `design/index.html` (editable OpenDesign board). Implementation contract: `docs/DESIGN-SPEC.md` (French).
 
 ## Conventions
 
@@ -22,13 +22,13 @@
 ## Quality gates — run before every push
 
 ```bash
-cd app && flutter analyze --fatal-infos   # 0 issues required
-cd app && flutter test
+(cd app && flutter analyze --fatal-infos && flutter test)
+python3 -m unittest discover -s catalogue/tests
 ```
 
 ## Release protocol
 
-Full list: README § "Releasing a version". Order: bump `version:` in `app/pubspec.yaml` (name AND build number) → commit → tag `vX.Y.Z` → push tag → CI builds the APK → publish the draft Forgejo release → run the "Mirror release" workflow with the tag → check the GitHub Actions "Publish F-Droid repo" run.
+Full list: README § "Releasing a version". Order: bump `version:` in `app/pubspec.yaml` (name AND build number) → commit → tag `vX.Y.Z` → push tag → CI builds the APK → publish the draft Forgejo release → run the "Mirror release" workflow with the tag → check the GitHub Actions "Publish F-Droid repo" run. Catalogue release: review changed edibility statuses, credits and galleries before tagging.
 
 ## Deeper reference
 

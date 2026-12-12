@@ -65,7 +65,7 @@
    "description": "<h2>Description du sporophore</h2>\n<h3>Hyménophore</h3>\n<p>Hyménophore (chapeau) de 6-12 cm de diam., hémisphérique puis largement convexe à subétalé, sec, glabre, souvent plissé-alvéolé, brun rougeâtre à brun pourpré, pâlissant avec l'âge, parfois jusqu'à jaunâtre-rosé, à marge relevée avec l'âge, avec bande étroite de tissu stérile.\n</p>\n<h3>Hyménium</h3>\n<p>Hyménium blanc puis jaune olivacé à maturité, bleuissant lentement au froissement chez les spécimens à mi développement, parfois pas plus jeune. les pores sont circulaires et petits, 2-3 par mm. Couche de tubes déprimée près du pied, concolore à la face poroïde, jusqu'à 1,5 cm de longueur.\n</p>\n<h3>Stipe</h3>\n<p>Le stipe (pied) est de 8 à 15 x 2 à 3 cm, subégal à <a title=\"Clavé\" href=\"https://fr.wikipedia.org/wiki/Clav%C3%A9\">clavé</a> vers la base, parfois subbulbeux, parfois avec extension racinaire pointue, plein, sec, finement <a title=\"wikt:réticulé\" href=\"https://fr.wiktionary.org/wiki/r%C3%A9ticul%C3%A9\">réticulé</a> sur toute la longueur, brunâtre-jaunâtre, rosé ou pourpré par endroits, devenant bleu-vert à l'ammoniaque. Le voile partiel est absent.\n</p>\n<h3>Chair</h3>\n<p>La chair est blanche, vineux terne au-dessus des tubes, devenant vineuse près de la <a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">cuticule</a>, ailleurs immuable, à odeur indistincte, parfois citronnée, et saveur douce, de noisette.\n</p>",
    "habitat": "<h2>Habitat</h2>\n<p>Amérique du Nord, Côte est, solitaire, dispersé ou grégaire; sur sol surtout des plantations de <a title=\"Pin sylvestre\" href=\"https://fr.wikipedia.org/wiki/Pin_sylvestre\">pins sylvestres</a> et des <a title=\"Prucheraie\" href=\"https://fr.wikipedia.org/wiki/Prucheraie\">prucheraies</a> ; rare\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>excellent comestible, proche de <a title=\"Boletus edulis\" href=\"https://fr.wikipedia.org/wiki/Boletus_edulis\">boletus edulis</a> européen.\n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-1\">↑</a> North American Boletes, A Color Guide to the Fleshy Pored Mushrooms (Syracuse): 161, 2000.\n</li>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-2\">↑</a> Lamoureux Yves &amp; Després Jean, <i>Champignons du Québec</i>, Tome 1, Les bolets, Cercle des mycologues de Montréal inc., Montréal 1997. \n</li>\n</ol>\n</div>"
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-1\">↑</a> North American Boletes, A Color Guide to the Fleshy Pored Mushrooms (Syracuse): 161, 2000.\n</li>\n<li id=\"cite_note-2\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=210210166#cite_ref-2\">↑</a> Lamoureux Yves &amp; Després Jean, <i>Champignons du Québec</i>, Tome 1, Les bolets, Cercle des mycologues de Montréal inc., Montréal 1997. \n</li>\n</ol>\n</div>"
   }
  },
  "taxon": {
@@ -91,7 +91,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Boletus_subcaerulescens_35861.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/boletus-subcaerulescens-thumb.webp"
   }
  ],
  "photo": {
@@ -101,6 +102,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Boletus_subcaerulescens_35861.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/boletus-subcaerulescens-thumb.webp"
  }
 }

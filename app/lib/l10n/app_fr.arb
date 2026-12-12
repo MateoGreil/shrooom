@@ -198,6 +198,13 @@
       "species": {"type": "String"}
     }
   },
+  "catalogueViewSheet": "Voir la fiche de {species}",
+  "@catalogueViewSheet": {
+    "description": "Info button in the species picker: opens the sheet without selecting the species",
+    "placeholders": {
+      "species": {"type": "String"}
+    }
+  },
   "catalogueRemoveFavorite": "Retirer {species} des favoris",
   "@catalogueRemoveFavorite": {
     "placeholders": {
@@ -208,13 +215,15 @@
   "catalogueFavoritesEmpty": "Aucun favori pour le moment. Touchez l’étoile d’une espèce pour l’ajouter.",
   "catalogueEmpty": "Aucune espèce ne correspond à la recherche.",
   "catalogueLoadError": "Le guide des espèces n’a pas pu être chargé.",
+  "catalogueRetry": "Réessayer",
   "edibilityEdible": "Comestible",
   "edibilityPoisonous": "Toxique",
   "edibilityDeadly": "Mortel",
-  "edibilityDisputed": "Discutée",
-  "edibilityUnknown": "Non renseignée",
+  "edibilityDisputed": "Discuté",
+  "edibilityUnknown": "Non renseigné",
   "edibilityDisputedExplain": "Les sources ne s’accordent pas sur la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.",
   "edibilityDeadlyConflictExplain": "Les sources divergent, mais le risque mortel est signalé. Ne pas consommer.",
+  "edibilityToxicConflictExplain": "Les sources divergent, mais une toxicité est signalée. Ne pas consommer.",
   "edibilityUnknownExplain": "Les sources ne permettent pas de confirmer la comestibilité. Ne vous fiez pas à cette fiche pour décider de la consommer.",
   "edibilityFlagChoice": "Comestible recherché selon les sources",
   "edibilityFlagRequiresCooking": "Consommation crue déconseillée par les sources",
@@ -239,7 +248,7 @@
   "sheetSeasonRegionEurope": "Europe",
   "sheetSeasonRegionWorld": "monde entier",
   "sheetEcology": "Écologie",
-  "sheetEcologyMycorrhizal": "Mychorhizien",
+  "sheetEcologyMycorrhizal": "Mycorhizien",
   "sheetEcologySaprotrophic": "Saprotrophe",
   "sheetEcologyParasitic": "Parasite",
   "sheetDescription": "Description",

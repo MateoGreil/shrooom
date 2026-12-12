@@ -16,7 +16,9 @@
  "edibility": {
   "value": "deadly",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "ars-normandie",
@@ -31,6 +33,12 @@
     "references": [
      "https://fr.wikipedia.org/w/index.php?oldid=156321746"
     ]
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous",
+    "statement": "Q2640668$54206c21-4b87-5cd3-1ecd-c60498e858ca",
+    "rank": "normal"
    }
   ]
  },
@@ -96,16 +104,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_70848.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/lepiota-castanea-28045681.webp",
-   "author": "J.E.Lange",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Jakob_E._Lange-_Flora_agaricina_Danica._Vol._1-_TAB._12.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/lepiota-castanea-thumb.webp"
   },
   {
    "file": "photos/lepiota-castanea-63553330.webp",
@@ -122,15 +122,6 @@
    "license": "CC BY-SA 2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "source": "https://commons.wikimedia.org/wiki/File:Eichhof_06.08.2017_Chestnut_Dapperling_-_Lepiota_castanea_(37225736491).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/lepiota-castanea-63553345.webp",
-   "author": "Björn S",
-   "license": "CC BY-SA 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Eichhof_06.08.2017_Chestnut_Dapperling_-_Lepiota_castanea_(37225736091).jpg",
    "selectedBy": "commons:category",
    "modified": true
   },
@@ -178,6 +169,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Lepiota_castanea_70848.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/lepiota-castanea-thumb.webp"
  }
 }

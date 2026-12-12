@@ -10,7 +10,9 @@
  "edibility": {
   "value": "deadly",
   "conflict": false,
-  "flags": [],
+  "flags": [
+   "caution"
+  ],
   "votes": [
    {
     "source": "fr.wikipedia:Catégorie:Champignon toxique",
@@ -22,6 +24,12 @@
     "references": [
      "https://fr.wikipedia.org/w/index.php?oldid=232909687"
     ]
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "deadly",
+    "statement": "Q2841086$E7CA6F4E-12E1-4736-A296-242BE7779B02",
+    "rank": "normal"
    }
   ]
  },
@@ -92,7 +100,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Amanita_arocheae_353827.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/amanita-arocheae-thumb.webp"
   },
   {
    "file": "photos/amanita-arocheae-152026699.webp",
@@ -111,6 +120,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Amanita_arocheae_353827.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/amanita-arocheae-thumb.webp"
  }
 }

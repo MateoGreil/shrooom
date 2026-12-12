@@ -94,16 +94,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_61328.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
-  },
-  {
-   "file": "photos/suillus-americanus-4051740.webp",
-   "author": "Unknown author Unknown author",
-   "license": "Domaine public",
-   "licenseUrl": null,
-   "source": "https://commons.wikimedia.org/wiki/File:Suillusamericanus.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/suillus-americanus-thumb.webp"
   },
   {
    "file": "photos/suillus-americanus-7828512.webp",
@@ -133,33 +125,6 @@
    "modified": true
   },
   {
-   "file": "photos/suillus-americanus-15958922.webp",
-   "author": "Jason Hollinger",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Fat_Suillus.jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/suillus-americanus-24216241.webp",
-   "author": "Jason Hollinger",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Chicken_Fat_Suillus_(2042884585).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
-   "file": "photos/suillus-americanus-43094808.webp",
-   "author": "Burt, E. A.; Farlow, W. G.; Harvard University",
-   "license": "CC BY 2.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-   "source": "https://commons.wikimedia.org/wiki/File:Icones_Farlowianae_(Pl._73)_(8488397119).jpg",
-   "selectedBy": "commons:category",
-   "modified": true
-  },
-  {
    "file": "photos/suillus-americanus-44041233.webp",
    "author": "Ryan Hodnett",
    "license": "CC BY-SA 4.0",
@@ -176,6 +141,42 @@
    "source": "https://commons.wikimedia.org/wiki/File:Possibly_Suillus_americanus_-_Flickr_-_gailhampshire.jpg",
    "selectedBy": "commons:category",
    "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-49914003.webp",
+   "author": "gailhampshire from Cradley, Malvern, U.K",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Possibly_Suillus_americanus_-_Flickr_-_gailhampshire_(1).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-49914005.webp",
+   "author": "gailhampshire from Cradley, Malvern, U.K",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Possibly_Suillus_americanus_-_Flickr_-_gailhampshire_(2).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-49914010.webp",
+   "author": "gailhampshire from Cradley, Malvern, U.K",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_-_Flickr_-_gailhampshire.jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/suillus-americanus-49914012.webp",
+   "author": "gailhampshire from Cradley, Malvern, U.K",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_-_Flickr_-_gailhampshire_(1).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
   }
  ],
  "photo": {
@@ -185,6 +186,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Suillus_americanus_61328.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/suillus-americanus-thumb.webp"
  }
 }

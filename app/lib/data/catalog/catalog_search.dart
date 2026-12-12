@@ -38,6 +38,7 @@ String foldText(String text) {
   final buffer = StringBuffer();
   for (final rune in text.toLowerCase().runes) {
     final char = String.fromCharCode(rune);
+    if (char == "'" || char == '’') continue;
     buffer.write(_letterByAccent[char] ?? char);
   }
   return buffer.toString();

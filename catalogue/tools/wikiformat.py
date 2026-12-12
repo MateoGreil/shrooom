@@ -27,6 +27,12 @@ SKIP_CLASSES = {
     "rellink", "sistersitebox", "stub", "toc", "wikidata-linkback",
 }
 SKIP_PREFIXES = ("bandeau-", "infobox_", "navbox-", "taxobox")
+CSS_COMMENT = re.compile(r"/\*.*?\*/", re.DOTALL)
+HIDDEN_STYLE = re.compile(
+    r"(?:^|;)\s*(?:display\s*:\s*none|visibility\s*:\s*(?:hidden|collapse))\s*(?:!\s*important\s*)?(?:;|$)",
+    re.IGNORECASE,
+)
+CITATION_ID = re.compile(r"cite_(?:note|ref)-[\w.:&(),–-]{1,512}")
 SAFE_TAGS = HEADINGS | {
     "a", "abbr", "b", "bdi", "bdo", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "dd", "del",
     "div", "dl", "dt", "em", "figcaption", "figure", "hr", "i", "ins", "kbd", "li", "mark", "ol", "p", "pre", "q",
@@ -60,8 +66,10 @@ class Element:
     @property
     def excluded(self) -> bool:
         classes = self.classes
+        style = self.attrs.get("style") or ""
         return (self.tag in SKIP_TAGS or "hidden" in self.attrs or bool(classes & SKIP_CLASSES)
-                or any(name.startswith(SKIP_PREFIXES) for name in classes))
+                or any(name.startswith(SKIP_PREFIXES) for name in classes)
+                or bool(HIDDEN_STYLE.search(CSS_COMMENT.sub("", style))))
 
 
 class ArticleParser(HTMLParser):
@@ -161,6 +169,10 @@ class ArticleLinks:
             if (link.scheme not in {"http", "https"} or not link.hostname or link.username is not None
                     or link.port == 0 or any(char.isspace() or char == "%" for char in link.netloc)):
                 return None
+            revision = urlsplit(self.revision_url)
+            if (link.hostname == revision.hostname and link.path == revision.path
+                    and "1" in parse_qs(link.query).get("redlink", ())):
+                return None
             if link.fragment and self._targets_article(link):
                 return self._fragment(link.fragment)
             return link.geturl()
@@ -219,7 +231,9 @@ def _safe_attrs(node: Element, tag: str, links: ArticleLinks) -> dict[str, str]:
         retained["lang"] = lang
     if (direction := attrs.get("dir")) in {"auto", "ltr", "rtl"}:
         retained["dir"] = direction
-    if tag == "a":
+    if CITATION_ID.fullmatch(citation_id := attrs.get("id") or ""):
+        retained["id"] = citation_id
+    if tag == "a" and "new" not in node.classes:
         if href := links.href(attrs.get("href") or ""):
             retained["href"] = href
     if tag in {"td", "th"}:
@@ -249,11 +263,15 @@ def _render(node: Element | str, links: ArticleLinks) -> str:
         return ""
     tag = _tag_for(node)
     content = "".join(_render(child, links) for child in node.children)
-    if tag not in SAFE_TAGS or not content.strip() and tag not in KEEP_EMPTY:
+    if tag not in SAFE_TAGS:
         return content
     allowed = _safe_attrs(node, tag, links)
-    if tag == "a" and "href" not in allowed:
+    if not content.strip() and tag not in KEEP_EMPTY and "id" not in allowed:
         return content
+    if tag == "a" and "href" not in allowed:
+        if "id" not in allowed:
+            return content
+        tag = "span"
     if tag == "span" and not allowed:
         return content
     attrs = "".join(f' {name}="{escape(value, quote=True)}"' for name, value in allowed.items())

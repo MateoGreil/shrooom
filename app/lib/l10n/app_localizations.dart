@@ -735,6 +735,12 @@ abstract class AppLocalizations {
   /// **'Ajouter {species} aux favoris'**
   String catalogueAddFavorite(String species);
 
+  /// Info button in the species picker: opens the sheet without selecting the species
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir la fiche de {species}'**
+  String catalogueViewSheet(String species);
+
   /// No description provided for @catalogueRemoveFavorite.
   ///
   /// In fr, this message translates to:
@@ -765,6 +771,12 @@ abstract class AppLocalizations {
   /// **'Le guide des espèces n’a pas pu être chargé.'**
   String get catalogueLoadError;
 
+  /// No description provided for @catalogueRetry.
+  ///
+  /// In fr, this message translates to:
+  /// **'Réessayer'**
+  String get catalogueRetry;
+
   /// No description provided for @edibilityEdible.
   ///
   /// In fr, this message translates to:
@@ -786,13 +798,13 @@ abstract class AppLocalizations {
   /// No description provided for @edibilityDisputed.
   ///
   /// In fr, this message translates to:
-  /// **'Discutée'**
+  /// **'Discuté'**
   String get edibilityDisputed;
 
   /// No description provided for @edibilityUnknown.
   ///
   /// In fr, this message translates to:
-  /// **'Non renseignée'**
+  /// **'Non renseigné'**
   String get edibilityUnknown;
 
   /// No description provided for @edibilityDisputedExplain.
@@ -806,6 +818,12 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Les sources divergent, mais le risque mortel est signalé. Ne pas consommer.'**
   String get edibilityDeadlyConflictExplain;
+
+  /// No description provided for @edibilityToxicConflictExplain.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les sources divergent, mais une toxicité est signalée. Ne pas consommer.'**
+  String get edibilityToxicConflictExplain;
 
   /// No description provided for @edibilityUnknownExplain.
   ///
@@ -882,7 +900,7 @@ abstract class AppLocalizations {
   /// No description provided for @sheetEcologyMycorrhizal.
   ///
   /// In fr, this message translates to:
-  /// **'Mychorhizien'**
+  /// **'Mycorhizien'**
   String get sheetEcologyMycorrhizal;
 
   /// No description provided for @sheetEcologySaprotrophic.

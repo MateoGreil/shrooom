@@ -30,6 +30,13 @@ void main() {
       expect(foldText('Amanite phalloïde'), 'amanite phalloide');
       expect(foldText('Œuf'), 'oeuf');
     });
+
+    test('strips straight and typographic apostrophes alike', () {
+      expect(foldText("L'oronge"), 'loronge');
+      expect(foldText('L’oronge'), 'loronge');
+      expect(foldText('Cèpe d’été'), 'cepe dete');
+      expect(foldText("cèpe d'été"), 'cepe dete');
+    });
   });
 
   group('filterCatalog', () {
@@ -84,6 +91,37 @@ void main() {
       expect(
         filterCatalog(catalogue, const CatalogQuery(search: 'cepe amanite'), 1),
         isEmpty,
+      );
+    });
+
+    test('search matches names regardless of the apostrophe used', () {
+      final summerCepe = [
+        species('boletus-aestivus', frenchName: 'Cèpe d’été'),
+      ];
+
+      expect(
+        filterCatalog(
+          summerCepe,
+          const CatalogQuery(search: "cèpe d'été"),
+          1,
+        ).map((entry) => entry.id),
+        ['boletus-aestivus'],
+      );
+      expect(
+        filterCatalog(
+          summerCepe,
+          const CatalogQuery(search: 'cepe d’ete'),
+          1,
+        ).map((entry) => entry.id),
+        ['boletus-aestivus'],
+      );
+      expect(
+        filterCatalog(
+          summerCepe,
+          const CatalogQuery(search: 'cepe dete'),
+          1,
+        ).map((entry) => entry.id),
+        ['boletus-aestivus'],
       );
     });
 
@@ -168,6 +206,27 @@ void main() {
       expect(seasonRanges([10, 11, 12, 1, 2]), [(10, 2)]);
       expect(seasonRanges([12, 1, 6, 7]), [(12, 1), (6, 7)]);
       expect(seasonRanges([1, 2, 3, 11, 12]), [(11, 3)]);
+    });
+  });
+
+  group('CatalogSpecies', () {
+    test('reads the optional thumbnail path', () {
+      const entry = {
+        'id': 'amanita-phalloides',
+        'scientificName': 'Amanita phalloides',
+        'name': {'fr': 'Amanite phalloïde'},
+        'edibility': 'deadly',
+        'photo': 'photos/cover.webp',
+      };
+
+      expect(CatalogSpecies.fromJson(entry).thumbnail, isNull);
+      expect(
+        CatalogSpecies.fromJson({
+          ...entry,
+          'thumbnail': 'photos/cover-thumb.webp',
+        }).thumbnail,
+        'photos/cover-thumb.webp',
+      );
     });
   });
 

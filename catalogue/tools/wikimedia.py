@@ -32,19 +32,44 @@ def api_url(host: str, **params) -> str:
     return f"https://{host}/w/api.php?" + urllib.parse.urlencode(params)
 
 
+def _get(fetcher: Fetcher, url: str) -> dict:
+    data = fetcher.get_json(url)
+    if not isinstance(data, dict) or not data:
+        raise FetchError(f"Empty or invalid Wikimedia response: {url}")
+    if "error" in data:
+        raise FetchError(f"Wikimedia API error {data['error']!r}: {url}")
+    return data
+
+
 def get(fetcher: Fetcher, host: str, **params) -> dict:
-    return fetcher.get_json(api_url(host, **params))
+    return _get(fetcher, api_url(host, **params))
+
+
+def _query_records(data: dict, key: str) -> list[dict]:
+    query = data.get("query")
+    records = query.get(key) if isinstance(query, dict) else None
+    if not isinstance(records, list) or any(not isinstance(record, dict) for record in records):
+        raise FetchError(f"Wikimedia query did not return a valid {key} list")
+    return records
 
 
 def list_all(fetcher: Fetcher, host: str, list_name: str, **params) -> list[dict]:
     results = []
     continuation = {}
+    seen = set()
     while True:
         data = get(fetcher, host, **params, **continuation)
-        results.extend(data.get("query", {}).get(list_name, []))
+        results.extend(_query_records(data, list_name))
         if "continue" not in data:
             return results
         continuation = data["continue"]
+        if (not isinstance(continuation, dict) or not continuation or continuation.keys() & params.keys()
+                or any(not isinstance(value, (str, int)) for value in continuation.values())):
+            raise FetchError(f"Wikimedia {host}: invalid continuation for {list_name}")
+        token = tuple(sorted(continuation.items()))
+        if token in seen:
+            raise FetchError(f"Wikimedia {host}: repeated continuation for {list_name}")
+        seen.add(token)
 
 
 def category_pages(fetcher: Fetcher, category: str) -> list[str]:
@@ -58,8 +83,14 @@ def page_ids(fetcher: Fetcher, titles: list[str]) -> list[str]:
     for batch in chunks(titles, MAX_TITLES_PER_QUERY):
         data = get(fetcher, FRENCH_WIKIPEDIA_HOST, action="query", titles="|".join(batch), prop="pageprops",
                    ppprop="wikibase_item", redirects=1)
-        for page in data.get("query", {}).get("pages", []):
-            qid = page.get("pageprops", {}).get("wikibase_item")
+        pages = _query_records(data, "pages")
+        if not pages:
+            raise FetchError("French Wikipedia returned no pages for a title query")
+        for page in pages:
+            properties = page.get("pageprops", {})
+            if not isinstance(properties, dict):
+                raise FetchError("French Wikipedia returned invalid page properties")
+            qid = properties.get("wikibase_item")
             if qid and qid not in ids:
                 ids.append(qid)
     return ids
@@ -72,27 +103,24 @@ def _parse_title_url(title: str) -> str:
 
 def _parsed_page(data: dict | list | None) -> dict | None:
     parsed = data.get("parse") if isinstance(data, dict) and "error" not in data else None
-    if not isinstance(parsed, dict) or not isinstance(parsed.get("title"), str) or type(parsed.get("revid")) is not int:
+    if not isinstance(parsed, dict):
         return None
-    return {
-        "title": parsed["title"],
-        "revisionId": parsed["revid"],
-        "text": parsed.get("text"),
-    }
+    title, revision, text = parsed.get("title"), parsed.get("revid"), parsed.get("text")
+    if (not isinstance(title, str) or not title.strip() or type(revision) is not int or revision <= 0
+            or not isinstance(text, str) or not text.strip()):
+        return None
+    return {"title": title, "revisionId": revision, "text": text}
 
 
-def parse_page(fetcher: Fetcher, title: str) -> dict | None:
-    try:
-        return _parsed_page(fetcher.get_json(_parse_title_url(title)))
-    except NotFoundError:
-        return None
+def parse_page(fetcher: Fetcher, title: str) -> dict:
+    if page := _parsed_page(_get(fetcher, _parse_title_url(title))):
+        return page
+    raise FetchError(f"French Wikipedia did not return a valid article ({title})")
 
 
 def _page_at_revision(data: dict | list | None, revision_id: int) -> dict | None:
     page = _parsed_page(data)
-    if page is not None and page["revisionId"] == revision_id and isinstance(page["text"], str) and page["text"]:
-        return page
-    return None
+    return page if page is not None and page["revisionId"] == revision_id else None
 
 
 def parse_pinned_page(fetcher: Fetcher, title: str, revision_id: int) -> dict:
@@ -110,7 +138,12 @@ def entities(fetcher: Fetcher, qids: list[str]) -> dict[str, dict]:
     for batch in chunks(qids, MAX_TITLES_PER_QUERY):
         data = get(fetcher, WIKIDATA_HOST, action="wbgetentities", ids="|".join(batch),
                    props="labels|aliases|claims|sitelinks", languages="fr", sitefilter="frwiki")
-        for qid, entity in data.get("entities", {}).items():
+        records = data.get("entities")
+        if not isinstance(records, dict) or not records:
+            raise FetchError("Wikidata did not return entities for an ID query")
+        for qid, entity in records.items():
+            if not isinstance(entity, dict) or not entity:
+                raise FetchError(f"Wikidata returned an invalid entity ({qid})")
             if "missing" not in entity:
                 result[qid] = entity
     return result
@@ -186,10 +219,7 @@ def _has_independent_source(snaks: dict) -> bool:
 
 
 def _commons_query(fetcher: Fetcher, **params) -> dict:
-    result = get(fetcher, COMMONS_HOST, action="query", **params)
-    if error := result.get("error"):
-        raise FetchError(f"Wikimedia Commons: {error.get('code')}: {error.get('info')}")
-    return result
+    return get(fetcher, COMMONS_HOST, action="query", **params)
 
 
 def _image_query(fetcher: Fetcher, thumb_width: int, **params) -> dict:

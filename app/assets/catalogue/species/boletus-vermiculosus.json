@@ -72,7 +72,7 @@
    "description": "<h2>Description</h2>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a> a de 4-15 cm de diamètre, convexe puis largement convexe. \n</p><p><a title=\"Cuticule (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Cuticule_(mycologie)\">Cuticule</a> : sèche, finement veloutée, tomenteuse, puis glabre avec l'âge, brun foncé ou brun olivacé au début, pâlissant rapidement à jaune brunâtre, bleuissant au froissement.\n</p><p><a title=\"Hymenium\" href=\"https://fr.wikipedia.org/wiki/Hymenium\">Hymenium</a> : la face des tubes est brun-rouge foncé, bleuissant instantanément au froissement ; tubes jaunes, 0,6-2 cm de longueur. Les pores sont circulaires et petits, 2-3 par mm.\n</p><p><a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">Stipe</a> : le pied de 5-12 x 1,5-4 cm, est égal, légèrement élargi vers la base, plein, sec, glabre ou presque, jaune pâle, brunâtre vers la base avec l'âge, bleuissant au froissement.\n</p><p>Chair : chair jaune, bleuissant instantanément à la coupe.\n</p><p>Odeur et saveur : odeur et saveur indistinctes.\n</p><p>Sporée : brun olive.\n</p><p>Spores suboblongues à subfusiformes, lisses, brun pâle, 9-12,5 x 3-4 µm.\n</p>",
    "habitat": "<h2>Habitat</h2>\n<p>Dispersé ou grégaire ; sous chênes et hêtres ; très rare.\n</p>",
    "edibility": "<h2>Comestibilité</h2>\n<p>Non recommandé \n</p>",
-   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219926220#cite_ref-1\">↑</a> Ann. Rep. N.Y. St. Mus. 23: 130, 1873.\n</li>\n</ol>\n</div>"
+   "references": "<h2>Notes et références</h2>\n<div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=219926220#cite_ref-1\">↑</a> Ann. Rep. N.Y. St. Mus. 23: 130, 1873.\n</li>\n</ol>\n</div>"
   }
  },
  "taxon": {
@@ -98,7 +98,8 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "source": "https://commons.wikimedia.org/wiki/File:Boletus_vermiculosus_348301_crop.jpg",
    "selectedBy": "wikidata:P18",
-   "modified": true
+   "modified": true,
+   "thumbnail": "photos/boletus-vermiculosus-thumb.webp"
   },
   {
    "file": "photos/boletus-vermiculosus-29296550.webp",
@@ -117,6 +118,7 @@
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Boletus_vermiculosus_348301_crop.jpg",
   "selectedBy": "wikidata:P18",
-  "modified": true
+  "modified": true,
+  "thumbnail": "photos/boletus-vermiculosus-thumb.webp"
  }
 }
