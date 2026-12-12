@@ -19,10 +19,15 @@ final speciesFindsProvider = StreamProvider.autoDispose
     );
 
 class _SpeciesTile {
-  const _SpeciesTile({required this.createdAt, this.fileName});
+  const _SpeciesTile({
+    required this.createdAt,
+    this.fileName,
+    this.uncertain = false,
+  });
 
   final DateTime createdAt;
   final String? fileName;
+  final bool uncertain;
 }
 
 class _DayPhotos {
@@ -44,11 +49,20 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
     final current = days.last;
     current.total += entry.find.quantity ?? 1;
     if (entry.photos.isEmpty) {
-      current.tiles.add(_SpeciesTile(createdAt: entry.find.createdAt));
+      current.tiles.add(
+        _SpeciesTile(
+          createdAt: entry.find.createdAt,
+          uncertain: entry.find.uncertain,
+        ),
+      );
     } else {
       for (final photo in entry.photos) {
         current.tiles.add(
-          _SpeciesTile(createdAt: photo.createdAt, fileName: photo.fileName),
+          _SpeciesTile(
+            createdAt: photo.createdAt,
+            fileName: photo.fileName,
+            uncertain: entry.find.uncertain,
+          ),
         );
       }
     }
@@ -240,7 +254,44 @@ class _PhotoTile extends ConsumerWidget {
             onTap: onSeeOnMap,
           ),
         ),
+        if (tile.uncertain)
+          Positioned(
+            top: 8,
+            left: 8,
+            child: _UncertainBadge(label: l10n.findsUncertainChip),
+          ),
       ],
+    );
+  }
+}
+
+class _UncertainBadge extends StatelessWidget {
+  const _UncertainBadge({required this.label});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      label: label,
+      child: Container(
+        width: 30,
+        height: 30,
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          color: AppColors.terraTint,
+          border: Border.all(color: AppColors.terraInk, width: 1),
+        ),
+        alignment: Alignment.center,
+        child: Text(
+          '?',
+          style: const TextStyle(
+            fontSize: 16,
+            fontWeight: FontWeight.w800,
+            color: AppColors.terraInk,
+          ),
+        ),
+      ),
     );
   }
 }
