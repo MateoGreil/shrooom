@@ -8,15 +8,21 @@ import 'package:geolocator/geolocator.dart';
 import 'package:image_picker_platform_interface/image_picker_platform_interface.dart';
 
 import 'package:shrooom/core/theme/app_theme.dart';
+import 'package:shrooom/data/catalog/catalog_model.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
 import 'package:shrooom/data/geolocation.dart';
+import 'package:shrooom/data/photo_store.dart';
 import 'package:shrooom/data/providers.dart';
+import 'package:shrooom/data/repositories/find_repository.dart';
+import 'package:shrooom/data/repositories/species_repository.dart';
 import 'package:shrooom/features/catalogue/catalogue_screen.dart';
 import 'package:shrooom/features/record/record_controller.dart';
 import 'package:shrooom/features/record/record_flow_screen.dart';
+import 'package:shrooom/features/species/species_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/photo_tile.dart';
+import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
 
 import 'support/catalog_fixtures.dart';
 import 'support/fake_image_picker.dart';
@@ -126,6 +132,8 @@ void main() {
           photoStoreDirProvider.overrideWithValue(tempDir),
           geolocatorProvider.overrideWithValue(const FakeGeolocation()),
           catalogIndexProvider.overrideWith((ref) async => fixtureCatalog),
+          speciesSheetProvider(fixtureCepe.id)
+              .overrideWith((ref) async => _cepeSheet()),
         ],
         child: MaterialApp(
           theme: AppTheme.light(),
@@ -413,4 +421,76 @@ void main() {
 
     await closeTestApp(tester, db);
   });
+
+  testWidgets(
+    'the species page opened from the picker protects the record draft',
+    (tester) async {
+      final speciesRepo = SpeciesRepository(db);
+      final species = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      await FindRepository(db, PhotoStore(tempDir), speciesRepo).save(
+        FindDraft(
+          speciesId: species.id,
+          quantity: 1,
+          foundAt: DateTime.now(),
+          latitude: 48.85,
+          longitude: 2.35,
+        ),
+      );
+      await pumpFlow(tester, surface: const Size(800, 1400));
+      await goToSpeciesStep(tester);
+      await selectCepe(tester);
+
+      await tester.tap(
+        find.widgetWithText(OutlinedButton, fixtureCepe.displayName),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(
+        find.byTooltip(l10n.catalogueViewSheet(fixtureCepe.displayName)),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(l10n.sheetMyHarvests));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(SpeciesScreen), findsOneWidget);
+      expect(find.byType(ShroomTabBar), findsNothing);
+
+      await tester.tap(find.text(l10n.speciesSeeAllFinds));
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.recordDiscardTitle), findsOneWidget);
+      await tester.tap(find.text(l10n.actionCancel));
+      await tester.pumpAndSettle();
+      expect(find.byType(SpeciesScreen), findsOneWidget);
+
+      await tester.tap(find.text(l10n.speciesSeeAllFinds));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text(l10n.recordDiscardAction));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(SpeciesScreen), findsNothing);
+      expect(find.text(l10n.homeRecord), findsOneWidget);
+      final container = ProviderScope.containerOf(
+        tester.element(find.text(l10n.homeRecord)),
+      );
+      final draft = container.read(recordControllerProvider);
+      expect(draft.photos, isEmpty);
+      expect(draft.hasSpecies, isFalse);
+
+      await closeTestApp(tester, db);
+    },
+  );
 }
+
+SpeciesSheet _cepeSheet() => SpeciesSheet(
+  id: fixtureCepe.id,
+  scientificName: fixtureCepe.scientificName,
+  name: CatalogNames(fr: fixtureCepe.displayName),
+  edibility: const SpeciesEdibility(
+    value: CatalogEdibility.edible,
+    conflict: false,
+    flags: [],
+    votes: [],
+  ),
+  ecology: const [],
+  texts: const {'description': 'Le cèpe de Bordeaux.'},
+  warnings: const [],
+);

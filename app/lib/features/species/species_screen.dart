@@ -14,6 +14,8 @@ import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
 import '../map/map_filters.dart';
+import '../record/record_controller.dart';
+import '../record/record_draft_guard.dart';
 
 final speciesFindsProvider = StreamProvider.autoDispose
     .family<List<FindWithDetails>, String>(
@@ -27,13 +29,19 @@ class _SpeciesTile {
     required this.findId,
     this.fileName,
     this.uncertain = false,
+    this.located = false,
   });
 
   final DateTime createdAt;
   final String findId;
   final String? fileName;
   final bool uncertain;
+  final bool located;
 }
+
+bool _isLocated(FindWithDetails entry) =>
+    entry.find.spotId != null ||
+    (entry.find.latitude != null && entry.find.longitude != null);
 
 class _DayPhotos {
   _DayPhotos(this.day);
@@ -59,6 +67,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
           createdAt: entry.find.createdAt,
           findId: entry.find.id,
           uncertain: entry.find.uncertain,
+          located: _isLocated(entry),
         ),
       );
     } else {
@@ -69,6 +78,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
             findId: entry.find.id,
             fileName: photo.fileName,
             uncertain: entry.find.uncertain,
+            located: _isLocated(entry),
           ),
         );
       }
@@ -90,11 +100,11 @@ class SpeciesScreen extends ConsumerWidget {
   final String speciesId;
   final String speciesName;
 
-  static bool _isLocated(FindWithDetails entry) =>
-      entry.find.spotId != null ||
-      (entry.find.latitude != null && entry.find.longitude != null);
-
-  void _openMap(BuildContext context, WidgetRef ref) {
+  Future<void> _openMap(BuildContext context, WidgetRef ref) async {
+    if (hasDraftInput(ref) && !await confirmDiscardDraft(context, ref)) {
+      return;
+    }
+    if (!context.mounted) return;
     ref.read(mapFiltersProvider.notifier).selectSpecies(speciesId);
     ref.read(tabIndexProvider.notifier).select(2);
     Navigator.of(context).popUntil((route) => route.isFirst);
@@ -118,6 +128,11 @@ class SpeciesScreen extends ConsumerWidget {
         ref.watch(speciesFindsProvider(speciesId)).value ??
         const <FindWithDetails>[];
     final days = _groupedByDay(finds);
+    final draftActive = ref.watch(
+      recordControllerProvider.select(
+        (draft) => draft.photos.isNotEmpty || draft.hasSpecies,
+      ),
+    );
 
     return Scaffold(
       body: SafeArea(
@@ -183,10 +198,12 @@ class SpeciesScreen extends ConsumerWidget {
           ],
         ),
       ),
-      bottomNavigationBar: ShroomTabBar(
-        onTabTap: () =>
-            Navigator.of(context).popUntil((route) => route.isFirst),
-      ),
+      bottomNavigationBar: draftActive
+          ? null
+          : ShroomTabBar(
+              onTabTap: () =>
+                  Navigator.of(context).popUntil((route) => route.isFirst),
+            ),
     );
   }
 }
@@ -253,14 +270,15 @@ class _PhotoTile extends ConsumerWidget {
             ),
           ),
         ),
-        Positioned(
-          top: 8,
-          right: 8,
-          child: _MapPinButton(
-            label: l10n.semanticsSeeFindOnMap,
-            onTap: onSeeOnMap,
+        if (tile.located)
+          Positioned(
+            top: 8,
+            right: 8,
+            child: _MapPinButton(
+              label: l10n.semanticsSeeFindOnMap,
+              onTap: onSeeOnMap,
+            ),
           ),
-        ),
         if (tile.uncertain)
           Positioned(
             top: 8,

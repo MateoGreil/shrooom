@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/theme/app_colors.dart';
 import '../../l10n/app_localizations.dart';
 import 'record_controller.dart';
+import 'record_draft_guard.dart';
 import 'record_step_location.dart';
 import 'record_step_photo.dart';
 import 'record_step_species.dart';
@@ -24,39 +25,14 @@ class _RecordFlowScreenState extends ConsumerState<RecordFlowScreen> {
     setState(() => _step = step);
   }
 
-  bool get _hasDraftInput {
-    final draft = ref.read(recordControllerProvider);
-    return draft.photos.isNotEmpty || draft.hasSpecies;
-  }
-
   Future<void> _cancel() async {
     if (_closing) return;
-    final l10n = AppLocalizations.of(context);
-    if (_hasDraftInput) {
-      final confirmed = await showDialog<bool>(
-        context: context,
-        builder: (dialogContext) => AlertDialog(
-          title: Text(l10n.recordDiscardTitle),
-          content: Text(l10n.recordDiscardConfirm),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(dialogContext, false),
-              child: Text(l10n.actionCancel),
-            ),
-            TextButton(
-              style: TextButton.styleFrom(foregroundColor: AppColors.terraInk),
-              onPressed: () => Navigator.pop(dialogContext, true),
-              child: Text(l10n.recordDiscardAction),
-            ),
-          ],
-        ),
-      );
-      if (confirmed != true || !mounted) return;
+    if (hasDraftInput(ref) && !await confirmDiscardDraft(context, ref)) {
+      return;
     }
+    if (!mounted) return;
     _closing = true;
     final navigator = Navigator.of(context);
-    await ref.read(recordControllerProvider.notifier).discard();
-    if (!mounted) return;
     if (navigator.canPop()) {
       navigator.pop();
     } else {
