@@ -196,9 +196,9 @@ void main() {
     expect(find.bySemanticsLabel('Retirer le filtre'), findsNothing);
 
     expect(
-      find.text('Zone test'),
+      find.text('Zone test (Girolle)'),
       findsOneWidget,
-      reason: 'le nom du spot prime sur l\'espèce',
+      reason: 'un spot nommé affiche son nom suivi de l\'espèce dominante',
     );
     expect(
       find.byType(ShroomPin),
@@ -293,9 +293,10 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(
-        find.text('Zone mixte'),
+        find.text('Zone mixte (Cèpe de Bordeaux)'),
         findsOneWidget,
-        reason: 'le spot contient la girolle filtrée : il reste affiché, avec son nom',
+        reason:
+            'le spot contient la girolle filtrée : il reste affiché, avec son nom et son espèce dominante',
       );
 
       await _disposeApp(tester, env.db);
@@ -347,7 +348,7 @@ void main() {
       final labelMarkers = [
         for (final layer in layers)
           for (final marker in layer.markers)
-            if (marker.width == 240) marker,
+            if (marker.child is Center) marker,
       ];
       expect(labelMarkers, hasLength(1));
       final point = labelMarkers.single.point;
@@ -450,7 +451,7 @@ void main() {
 
       expect(find.byType(SpotScreen), findsNothing);
       expect(
-        find.text('Zone test'),
+        find.text('Zone test (Girolle)'),
         findsNothing,
         reason: 'le spot supprimé n\'est plus sur la carte',
       );
@@ -472,9 +473,14 @@ void main() {
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Zone test'));
+      await tester.tap(find.text('Zone test (Girolle)'));
       await tester.pumpAndSettle();
       expect(find.byType(SpotScreen), findsOneWidget);
+      expect(
+        find.text('Zone test (Girolle)'),
+        findsOneWidget,
+        reason: 'le titre de la page reprend le libellé de la carte',
+      );
 
       await tester.tap(find.widgetWithText(FindCard, 'Girolle'));
       await tester.pumpAndSettle();
@@ -500,7 +506,7 @@ void main() {
         reason: 'le spot orphelin disparaît et sa page se referme',
       );
       expect(
-        find.text('Zone test'),
+        find.text('Zone test (Girolle)'),
         findsNothing,
         reason: 'plus de libellé sur la carte',
       );
@@ -640,5 +646,32 @@ void main() {
 
     await _disposeApp(tester, env.db);
     semanticsHandle.dispose();
+  });
+
+  testWidgets('un spot nommé sans récolte affiche quand même son nom', (
+    tester,
+  ) async {
+    final db = openTestDatabase();
+    final spotRepo = SpotRepository(db);
+    final photosDir = Directory.systemTemp.createTempSync(
+      'shrooom-empty-spot',
+    );
+    addTearDown(() => photosDir.deleteSync(recursive: true));
+    await spotRepo.upsert(
+      const SpotPoint(GeoPoint(48.405, 2.701)),
+      name: 'Sous les chênes',
+    );
+    final env = (db: db, speciesId: '', photosDir: photosDir);
+
+    await tester.pumpWidget(_mapApp(env));
+    await tester.pumpAndSettle();
+
+    expect(
+      find.text('Sous les chênes'),
+      findsOneWidget,
+      reason: 'le nom donné au spot reste visible sans espèce dominante',
+    );
+
+    await _disposeApp(tester, env.db);
   });
 }

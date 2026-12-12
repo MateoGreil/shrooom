@@ -573,6 +573,12 @@ abstract class AppLocalizations {
   /// **'Spot'**
   String get spotPageTitle;
 
+  /// Map and spot list label: spot name followed by its main species
+  ///
+  /// In fr, this message translates to:
+  /// **'{spot} ({species})'**
+  String spotLabelWithSpecies(String spot, String species);
+
   /// Spot page
   ///
   /// In fr, this message translates to:

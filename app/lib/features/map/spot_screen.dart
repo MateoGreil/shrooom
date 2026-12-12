@@ -98,7 +98,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
             ),
             const SizedBox(height: 15),
             Text(
-              spot.spot.name ?? _labelForSpot(spot, harvests, species, l10n).$1,
+              _labelForSpot(spot, finds, species, l10n).$1,
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 15),
@@ -196,25 +196,15 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     List<SpeciesEntry> species,
     AppLocalizations l10n,
   ) {
-    final counts = <String, int>{};
-    for (final entry in finds) {
-      if (entry.find.spotId != spot.spot.id) continue;
-      counts[entry.find.speciesId] = (counts[entry.find.speciesId] ?? 0) + 1;
-    }
-    String? dominantId;
-    var best = 0;
-    counts.forEach((speciesId, count) {
-      if (count > best) {
-        dominantId = speciesId;
-        best = count;
-      }
-    });
-    for (final entry in species) {
-      if (entry.id == dominantId) {
-        return (entry.name, SpotPalette.colorFor(entry.id, species));
-      }
-    }
-    return (spot.spot.name ?? l10n.spotPageTitle, AppColors.muted);
+    final dominantId = SpotPalette.dominantSpeciesId(spot.spot.id, finds);
+    return (
+      spotLabel(
+        l10n,
+        spot,
+        SpotPalette.speciesById(species, dominantId),
+      ),
+      SpotPalette.colorFor(dominantId ?? '', species),
+    );
   }
 
   Future<void> _openEditSheet(

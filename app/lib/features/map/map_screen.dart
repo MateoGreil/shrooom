@@ -264,34 +264,18 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   }
 
   Map<String, String> _dominantSpeciesBySpot(List<FindWithDetails> finds) {
-    final countsBySpot = <String, Map<String, int>>{};
-    for (final item in finds) {
-      final spotId = item.find.spotId;
-      if (spotId == null) continue;
-      final counts = countsBySpot.putIfAbsent(spotId, () => <String, int>{});
-      counts[item.find.speciesId] = (counts[item.find.speciesId] ?? 0) + 1;
-    }
     final dominant = <String, String>{};
-    countsBySpot.forEach((spotId, counts) {
-      var bestId = '';
-      var bestCount = 0;
-      for (final entry in counts.entries) {
-        if (entry.value > bestCount) {
-          bestId = entry.key;
-          bestCount = entry.value;
-        }
-      }
-      dominant[spotId] = bestId;
-    });
+    for (final spotId in _spotIds(finds)) {
+      final speciesId = SpotPalette.dominantSpeciesId(spotId, finds);
+      if (speciesId != null) dominant[spotId] = speciesId;
+    }
     return dominant;
   }
 
-  SpeciesEntry? _speciesById(List<SpeciesEntry> species, String id) {
-    for (final entry in species) {
-      if (entry.id == id) return entry;
-    }
-    return null;
-  }
+  Set<String> _spotIds(List<FindWithDetails> finds) => {
+    for (final item in finds)
+      if (item.find.spotId != null) item.find.spotId!,
+  };
 
   List<SpotShape> _spotShapes({
     required List<SpotWithParts> spots,
@@ -299,6 +283,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     required Map<String, Set<String>> speciesBySpot,
     required List<SpeciesEntry> species,
     required String? filter,
+    required AppLocalizations l10n,
   }) {
     final shapes = <SpotShape>[];
     for (final spot in spots) {
@@ -307,13 +292,9 @@ class _MapScreenState extends ConsumerState<MapScreen> {
           !(speciesBySpot[spot.spot.id]?.contains(filter) ?? false)) {
         continue;
       }
-      final speciesEntry = speciesId == null
-          ? null
-          : _speciesById(species, speciesId);
-      final color = speciesId == null
-          ? AppColors.muted
-          : SpotPalette.colorFor(speciesId, species);
-      final label = spot.spot.name ?? speciesEntry?.name;
+      final speciesEntry = SpotPalette.speciesById(species, speciesId);
+      final color = SpotPalette.colorFor(speciesId ?? '', species);
+      final label = spotLabel(l10n, spot, speciesEntry);
       final labelAnchor = boundingBoxCenter(
         spot.parts.map((part) => part.geometry).toList(),
       );
@@ -430,9 +411,8 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     final effectiveFilter = ref.watch(mapFilterProvider);
     final dominantBySpot = _dominantSpeciesBySpot(finds);
     final speciesBySpot = _speciesBySpot(finds);
-    final filterSpecies = effectiveFilter == null
-        ? null
-        : _speciesById(species, effectiveFilter);
+    final filterSpecies = SpotPalette.speciesById(species, effectiveFilter);
+    final l10n = AppLocalizations.of(context);
 
     return Scaffold(
       bottomNavigationBar: const ShroomTabBar(),
@@ -448,6 +428,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
               speciesBySpot: speciesBySpot,
               species: species,
               filter: effectiveFilter,
+              l10n: l10n,
             ),
             markers: _isolatedFindMarkers(
               finds: finds,

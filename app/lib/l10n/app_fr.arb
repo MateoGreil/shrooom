@@ -96,6 +96,14 @@
   "@spotPageTitle": {
     "description": "Spot page"
   },
+  "spotLabelWithSpecies": "{spot} ({species})",
+  "@spotLabelWithSpecies": {
+    "description": "Map and spot list label: spot name followed by its main species",
+    "placeholders": {
+      "spot": {"type": "String"},
+      "species": {"type": "String"}
+    }
+  },
   "spotHarvests": "Récoltes",
   "@spotHarvests": {
     "description": "Spot page"

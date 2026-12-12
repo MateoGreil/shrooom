@@ -11,6 +11,33 @@ import '../../l10n/app_localizations.dart';
 
 const _tileUrl = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const _userAgentPackageName = 'fr.greil.shrooom';
+const _labelMaxWidth = 220.0;
+const _labelGap = 6.0;
+const _pinSize = 30.0;
+const _labelBorderWidth = 1.0;
+
+const _labelTextStyle = TextStyle(
+  fontSize: 13.5,
+  fontWeight: FontWeight.w800,
+);
+
+const _labelPadding = EdgeInsets.symmetric(horizontal: 10, vertical: 4);
+
+Size _labelSize(String text, TextStyle style) {
+  final painter = TextPainter(
+    text: TextSpan(text: text, style: style),
+    textDirection: TextDirection.ltr,
+    maxLines: 2,
+    ellipsis: '…',
+  );
+  painter.layout(maxWidth: _labelMaxWidth - _labelPadding.horizontal - 2 * _labelBorderWidth);
+  final size = painter.size;
+  painter.dispose();
+  return Size(
+    size.width + _labelPadding.horizontal + 2 * _labelBorderWidth,
+    size.height + _labelPadding.vertical + 2 * _labelBorderWidth,
+  );
+}
 
 class DraggableHandle {
   const DraggableHandle({required this.point, required this.onMoved});
@@ -184,17 +211,19 @@ class _ShroomMapState extends State<ShroomMap> {
     }
 
     final markers = <Marker>[];
+    final baseStyle = DefaultTextStyle.of(context).style;
     for (final shape in widget.spotShapes) {
       final isPoint = shape.geometry is SpotPoint;
       final isPin = isPoint && pointPins.contains(shape);
       if (isPin && shape.label != null) {
+        final labelSize = _labelSize(shape.label!, baseStyle.merge(_labelTextStyle));
         markers.add(
           Marker(
             point: shape.labelAnchor != null
                 ? toLatLng(shape.labelAnchor!)
                 : _labelAnchor(shape.geometry),
-            width: 240,
-            height: 70,
+            width: _labelMaxWidth,
+            height: labelSize.height + _labelGap + _pinSize,
             alignment: Alignment.topCenter,
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -204,10 +233,10 @@ class _ShroomMapState extends State<ShroomMap> {
                   onTap: shape.onTap,
                   child: _SpotLabel(shape.label!, shape.color),
                 ),
-                const SizedBox(height: 6),
+                const SizedBox(height: _labelGap),
                 GestureDetector(
                   onTap: shape.onTap,
-                  child: ShroomPin(color: shape.color, size: 30),
+                  child: ShroomPin(color: shape.color, size: _pinSize),
                 ),
               ],
             ),
@@ -217,23 +246,24 @@ class _ShroomMapState extends State<ShroomMap> {
         markers.add(
           Marker(
             point: _labelAnchor(shape.geometry),
-            width: 30,
-            height: 30,
+            width: _pinSize,
+            height: _pinSize,
             alignment: Alignment.topCenter,
             child: GestureDetector(
               onTap: shape.onTap,
-              child: ShroomPin(color: shape.color, size: 30),
+              child: ShroomPin(color: shape.color, size: _pinSize),
             ),
           ),
         );
       } else if (shape.label != null) {
+        final labelSize = _labelSize(shape.label!, baseStyle.merge(_labelTextStyle));
         markers.add(
           Marker(
             point: shape.labelAnchor != null
                 ? toLatLng(shape.labelAnchor!)
                 : _labelAnchor(shape.geometry),
-            width: 240,
-            height: 32,
+            width: _labelMaxWidth,
+            height: labelSize.height,
             alignment: Alignment.center,
             child: Center(
               child: GestureDetector(
@@ -313,7 +343,8 @@ class _SpotLabel extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+      constraints: const BoxConstraints(maxWidth: _labelMaxWidth),
+      padding: _labelPadding,
       decoration: BoxDecoration(
         color: AppColors.surface,
         borderRadius: BorderRadius.circular(999),
@@ -322,11 +353,10 @@ class _SpotLabel extends StatelessWidget {
       ),
       child: Text(
         text,
-        style: TextStyle(
-          fontSize: 13.5,
-          fontWeight: FontWeight.w800,
-          color: color,
-        ),
+        maxLines: 2,
+        overflow: TextOverflow.ellipsis,
+        textAlign: TextAlign.center,
+        style: _labelTextStyle.copyWith(color: color),
       ),
     );
   }

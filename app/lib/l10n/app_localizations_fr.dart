@@ -282,6 +282,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get spotPageTitle => 'Spot';
 
   @override
+  String spotLabelWithSpecies(String spot, String species) {
+    return '$spot ($species)';
+  }
+
+  @override
   String get spotHarvests => 'Récoltes';
 
   @override

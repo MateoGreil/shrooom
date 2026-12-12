@@ -174,57 +174,76 @@ void main() {
     },
   );
 
-  testWidgets(
-    'un spot réduit à un point montre un pin et son libellé au-dessus',
-    (tester) async {
-      await tester.pumpWidget(
-        MaterialApp(
-          locale: const Locale('fr'),
-          localizationsDelegates: AppLocalizations.localizationsDelegates,
-          supportedLocales: AppLocalizations.supportedLocales,
-          home: Scaffold(
-            body: ShroomMap(
-              center: _center,
-              zoom: 15,
-              spotShapes: const [
-                SpotShape(
-                  spotId: 'spot',
-                  label: 'Cèpe',
-                  labelAnchor: GeoPoint(48.4, 2.7),
-                  geometry: SpotPoint(GeoPoint(48.4, 2.7)),
-                ),
-              ],
+  for (final (label, lines) in [('Cèpe', 1), ('Sous les chênes (Agaricus subrufescens)', 2)]) {
+    testWidgets(
+      'un spot réduit à un point montre un pin et son libellé ($lines ligne(s)) au-dessus',
+      (tester) async {
+        await tester.pumpWidget(
+          MaterialApp(
+            locale: const Locale('fr'),
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
+            home: Scaffold(
+              body: ShroomMap(
+                center: _center,
+                zoom: 15,
+                spotShapes: [
+                  SpotShape(
+                    spotId: 'spot',
+                    label: label,
+                    labelAnchor: GeoPoint(48.4, 2.7),
+                    geometry: const SpotPoint(GeoPoint(48.4, 2.7)),
+                  ),
+                ],
+              ),
             ),
           ),
-        ),
-      );
-      await tester.pumpAndSettle();
+        );
+        await tester.pumpAndSettle();
 
-      final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
-      final pointMarkers = [
-        for (final layer in layers)
-          for (final marker in layer.markers)
-            if (marker.width == 240) marker,
-      ];
-      expect(pointMarkers, hasLength(1));
-      expect(pointMarkers.single.alignment, Alignment.topCenter);
-      expect(pointMarkers.single.height, 70);
-      expect(find.byType(ShroomPin), findsOneWidget);
+        final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
+        final pointMarkers = [
+          for (final layer in layers)
+            for (final marker in layer.markers)
+              if (marker.child is Column) marker,
+        ];
+        expect(pointMarkers, hasLength(1));
+        expect(pointMarkers.single.alignment, Alignment.topCenter);
+        final labelText = find.text(label);
+        final labelRect = tester.getRect(labelText);
+        expect(
+          tester.widget<Text>(labelText).maxLines,
+          2,
+          reason: 'un nom long passe sur deux lignes plutôt que de déborder',
+        );
+        expect(
+          pointMarkers.single.height,
+          closeTo(tester.getRect(find.ancestor(of: labelText, matching: find.byType(Column)).first).height, 0.5),
+          reason: 'le marqueur fait exactement la hauteur du libellé et du pin',
+        );
+        expect(
+          labelRect.width + 22,
+          lessThanOrEqualTo(220),
+          reason: 'le libellé reste dans la largeur maximale du marqueur',
+        );
+        expect(find.byType(ShroomPin), findsOneWidget);
 
-      final pinRect = tester.getRect(find.byType(ShroomPin));
-      final labelRect = tester.getRect(find.text('Cèpe'));
-      expect(
-        labelRect.bottom,
-        lessThanOrEqualTo(pinRect.top),
-        reason: 'le libellé ne recouvre pas le pin',
-      );
-      final realCamera = MapCamera.of(tester.element(find.byType(TileLayer)));
-      final anchorY = realCamera.latLngToScreenOffset(_center).dy;
-      expect(
-        pinRect.bottom,
-        closeTo(anchorY, 2),
-        reason: 'la pointe du pin tombe sur la coordonnée',
-      );
-    },
-  );
+        final pinRect = tester.getRect(find.byType(ShroomPin));
+        expect(
+          labelRect.bottom,
+          lessThanOrEqualTo(pinRect.top),
+          reason: 'le libellé ne recouvre pas le pin',
+        );
+        final realCamera = MapCamera.of(
+          tester.element(find.byType(TileLayer)),
+        );
+        final anchorY = realCamera.latLngToScreenOffset(_center).dy;
+        expect(
+          pinRect.bottom,
+          closeTo(anchorY, 2),
+          reason: 'la pointe du pin tombe sur la coordonnée',
+        );
+      },
+    );
+  }
 }
