@@ -22,10 +22,10 @@ class _TabSpec {
 }
 
 List<_TabSpec> _tabs(AppLocalizations l10n) => [
-      _TabSpec('house', l10n.tabHome),
-      _TabSpec('mushroom', l10n.tabMushrooms),
-      _TabSpec('map', l10n.tabMap),
-    ];
+  _TabSpec('house', l10n.tabHome),
+  _TabSpec('mushroom', l10n.tabMushrooms),
+  _TabSpec('map', l10n.tabMap),
+];
 
 /// Barre d'onglets basse de la planche : surface pleine largeur,
 /// filet supérieur, icône + libellé, sélection verte.
@@ -82,7 +82,7 @@ class _TabButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final color = selected ? AppColors.forest : AppColors.muted;
+    final color = selected ? AppColors.onForest : AppColors.muted;
     return Semantics(
       button: true,
       selected: selected,
@@ -92,20 +92,29 @@ class _TabButton extends StatelessWidget {
         borderRadius: BorderRadius.circular(12),
         child: Padding(
           padding: const EdgeInsets.only(top: 7, bottom: 4),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              ShroomIcon(spec.icon, size: 22, color: color),
-              const SizedBox(height: 3),
-              Text(
-                spec.label,
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w700,
-                  color: color,
+          child: Container(
+            decoration: selected
+                ? BoxDecoration(
+                    color: AppColors.forest,
+                    borderRadius: BorderRadius.circular(12),
+                  )
+                : null,
+            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 5),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                ShroomIcon(spec.icon, size: 22, color: color),
+                const SizedBox(height: 3),
+                Text(
+                  spec.label,
+                  style: TextStyle(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w700,
+                    color: color,
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
