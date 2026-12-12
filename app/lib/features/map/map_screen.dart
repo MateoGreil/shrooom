@@ -242,6 +242,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             geometry: spot.parts[i].geometry,
             color: color,
             label: i == 0 ? label : null,
+            spotId: spot.spot.id,
           ),
         );
       }
@@ -329,6 +330,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         : _speciesById(species, effectiveFilter);
 
     return Scaffold(
+      bottomNavigationBar: const ShroomTabBar(),
       body: Stack(
         children: [
           ShroomMap(
@@ -354,7 +356,6 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             onRemoveFilter: _removeFilter,
             onRecenter: _recenter,
           ),
-          const Positioned(left: 0, right: 0, bottom: 0, child: ShroomTabBar()),
         ],
       ),
     );

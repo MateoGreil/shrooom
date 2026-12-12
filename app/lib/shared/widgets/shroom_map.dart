@@ -24,11 +24,13 @@ class SpotShape {
     required this.geometry,
     this.color = AppColors.forest,
     this.label,
+    this.spotId,
   });
 
   final SpotGeometry geometry;
   final Color color;
   final String? label;
+  final String? spotId;
 }
 
 /// Carte de base de l'app : tuiles OSM chargées à la demande, marqueurs,
@@ -165,47 +167,9 @@ class _ShroomMapState extends State<ShroomMap> {
   }
 
   Widget _shapesLayer() {
-    final polygons = <Polygon>[];
-    final circles = <CircleMarker>[];
-    for (final shape in widget.spotShapes) {
-      final g = shape.geometry;
-      switch (g) {
-        case SpotArea(:final points):
-          polygons.add(
-            Polygon(
-              points: [for (final p in points) LatLng(p.latitude, p.longitude)],
-              color: shape.color.withValues(alpha: 0.14),
-              borderColor: shape.color,
-              borderStrokeWidth: 2,
-            ),
-          );
-        case SpotCircle(:final center, :final radiusMeters):
-          circles.add(
-            CircleMarker(
-              point: LatLng(center.latitude, center.longitude),
-              radius: radiusMeters,
-              useRadiusInMeter: true,
-              color: shape.color.withValues(alpha: 0.14),
-              borderStrokeWidth: 2,
-              borderColor: shape.color,
-            ),
-          );
-        case SpotPoint(:final center):
-          circles.add(
-            CircleMarker(
-              point: LatLng(center.latitude, center.longitude),
-              radius: 6,
-              color: shape.color,
-              borderStrokeWidth: 2,
-              borderColor: AppColors.surface,
-            ),
-          );
-      }
-    }
     return Stack(
       children: [
-        PolygonLayer(polygons: polygons),
-        CircleLayer(circles: circles),
+        _SpotShapesLayer(shapes: widget.spotShapes),
         if (widget.spotShapes.any((s) => s.label != null))
           MarkerLayer(
             markers: [
@@ -213,10 +177,10 @@ class _ShroomMapState extends State<ShroomMap> {
                 if (shape.label != null)
                   Marker(
                     point: _labelAnchor(shape.geometry),
-                    width: 120,
-                    height: 30,
+                    width: 240,
+                    height: 32,
                     alignment: Alignment.center,
-                    child: _SpotLabel(shape.label!, shape.color),
+                    child: Center(child: _SpotLabel(shape.label!, shape.color)),
                   ),
             ],
           ),
@@ -431,4 +395,158 @@ class _TileAttribution extends StatelessWidget {
       ),
     );
   }
+}
+
+class _SpotShapesLayer extends StatelessWidget {
+  const _SpotShapesLayer({required this.shapes});
+
+  final List<SpotShape> shapes;
+
+  @override
+  Widget build(BuildContext context) {
+    final camera = MapCamera.of(context);
+    return MobileLayerTransformer(
+      child: CustomPaint(
+        painter: SpotShapesPainter(shapes: shapes, camera: camera),
+        size: camera.size,
+      ),
+    );
+  }
+}
+
+class SpotShapesPainter extends CustomPainter {
+  const SpotShapesPainter({required this.shapes, required this.camera});
+
+  final List<SpotShape> shapes;
+  final MapCamera camera;
+
+  static const _fillAlpha = 0.14;
+  static const _borderWidth = 2.0;
+  static const _pointRadius = 6.0;
+  static const _distance = Distance();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final groups = <(Object, Color), List<SpotGeometry>>{};
+    for (var i = 0; i < shapes.length; i++) {
+      final shape = shapes[i];
+      groups
+          .putIfAbsent((shape.spotId ?? i, shape.color), () => [])
+          .add(shape.geometry);
+    }
+    for (final entry in groups.entries) {
+      _paintGroup(canvas, size, color: entry.key.$2, parts: entry.value);
+    }
+  }
+
+  void _paintGroup(
+    Canvas canvas,
+    Size size, {
+    required Color color,
+    required List<SpotGeometry> parts,
+  }) {
+    final zones = <Path>[];
+    final freePoints = <Offset>[];
+    for (final part in parts) {
+      switch (part) {
+        case SpotArea(:final points) when points.length >= 3:
+          zones.add(_areaPath(points));
+        case SpotCircle(:final center, :final radiusMeters):
+          zones.add(_zonePath(center, radiusMeters));
+        case SpotPoint(:final center):
+          freePoints.add(_offset(center));
+        case SpotArea():
+          break;
+      }
+    }
+    final zone = _union(zones);
+    if (zone != null) freePoints.removeWhere(zone.contains);
+    if (zone == null && freePoints.isEmpty) return;
+
+    final bounds = zone?.getBounds() ?? _boundsOf(freePoints);
+    final worldWidth = camera.getWorldWidthAtZoom();
+    final firstCopy = (-bounds.right / worldWidth).ceil();
+    final lastCopy = ((size.width - bounds.left) / worldWidth).floor();
+    if (firstCopy > lastCopy) return;
+
+    final fill = Paint()..color = color.withValues(alpha: _fillAlpha);
+    final border = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = _borderWidth
+      ..strokeJoin = StrokeJoin.round
+      ..color = color;
+    final pointBorder = Paint()
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = _borderWidth
+      ..color = AppColors.surface;
+    final pointFill = Paint()..color = color;
+    for (var copy = firstCopy; copy <= lastCopy; copy++) {
+      final shift = Offset(worldWidth * copy, 0);
+      if (zone != null) {
+        final path = copy == 0 ? zone : zone.shift(shift);
+        canvas.drawPath(path, fill);
+        canvas.drawPath(path, border);
+      }
+      for (final point in freePoints) {
+        final center = point + shift;
+        canvas.drawCircle(center, _pointRadius, pointFill);
+        canvas.drawCircle(center, _pointRadius, pointBorder);
+      }
+    }
+  }
+
+  Offset _offset(GeoPoint point) =>
+      camera.getOffsetFromOrigin(LatLng(point.latitude, point.longitude));
+
+  Path _areaPath(List<GeoPoint> vertices) {
+    final path = Path();
+    final first = _offset(vertices.first);
+    path.moveTo(first.dx, first.dy);
+    for (final vertex in vertices.skip(1)) {
+      final offset = _offset(vertex);
+      path.lineTo(offset.dx, offset.dy);
+    }
+    return path..close();
+  }
+
+  Path _zonePath(GeoPoint center, double radiusMeters) {
+    final origin = _offset(center);
+    final south = camera.getOffsetFromOrigin(
+      _distance.offset(
+        LatLng(center.latitude, center.longitude),
+        radiusMeters,
+        180,
+      ),
+    );
+    return Path()..addOval(
+      Rect.fromCircle(center: origin, radius: (origin - south).distance),
+    );
+  }
+
+  Path? _union(List<Path> paths) {
+    if (paths.isEmpty) return null;
+    var union = paths.first;
+    for (final path in paths.skip(1)) {
+      union = Path.combine(PathOperation.union, union, path);
+    }
+    return union;
+  }
+
+  Rect _boundsOf(List<Offset> points) {
+    var left = points.first.dx;
+    var top = points.first.dy;
+    var right = left;
+    var bottom = top;
+    for (final point in points) {
+      left = math.min(left, point.dx);
+      top = math.min(top, point.dy);
+      right = math.max(right, point.dx);
+      bottom = math.max(bottom, point.dy);
+    }
+    return Rect.fromLTRB(left, top, right, bottom).inflate(_pointRadius);
+  }
+
+  @override
+  bool shouldRepaint(SpotShapesPainter oldDelegate) =>
+      oldDelegate.camera != camera || !identical(oldDelegate.shapes, shapes);
 }

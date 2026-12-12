@@ -240,6 +240,11 @@ void main() {
       findsOneWidget,
       reason: 'la trouvaille sans spot devient un pin terra',
     );
+    expect(
+      find.text('© OpenStreetMap contributors'),
+      findsOneWidget,
+      reason: 'la politique des tuiles OSM impose une attribution visible',
+    );
 
     await _disposeApp(tester, env.db);
     semanticsHandle.dispose();

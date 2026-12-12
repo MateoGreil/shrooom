@@ -51,7 +51,7 @@ class MapOverlays extends StatelessWidget {
           ),
           Positioned(
             right: 16,
-            bottom: MediaQuery.paddingOf(context).bottom + 68,
+            bottom: 12,
             child: MapFab(
               icon: 'crosshair',
               semanticLabel: l10n.semanticsRecenter,
