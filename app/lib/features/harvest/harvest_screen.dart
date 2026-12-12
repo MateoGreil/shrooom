@@ -492,11 +492,17 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    return RecordStepLocation(
-      onCancel: () => Navigator.of(context).maybePop(),
-      onSaved: () => Navigator.of(context).maybePop(),
-      onConfirm: _confirm,
-      saveLabel: l10n.harvestSave,
+    return Scaffold(
+      backgroundColor: AppColors.bg,
+      body: SafeArea(
+        bottom: false,
+        child: RecordStepLocation(
+          onCancel: () => Navigator.of(context).maybePop(),
+          onSaved: () => Navigator.of(context).maybePop(),
+          onConfirm: _confirm,
+          saveLabel: l10n.harvestSave,
+        ),
+      ),
     );
   }
 }
