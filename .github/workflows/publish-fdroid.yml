@@ -100,6 +100,9 @@ jobs:
 
           Catalogue hors ligne en français, recherche, favoris, fiches illustrées et sélection depuis le catalogue lors de la saisie. Une fiche ne permet pas de décider de la comestibilité d’une récolte.
           EOF
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/8.txt <<'EOF'
+          Sur la carte, un spot nommé affiche désormais son nom suivi de l’espèce entre parenthèses, et un spot sans récolte garde son nom. Les libellés longs passent sur deux lignes au lieu de déborder.
+          EOF
       - name: Extract app icon from the APK
         run: |
           set -euo pipefail
