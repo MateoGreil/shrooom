@@ -32,7 +32,9 @@ List<_TabSpec> _tabs(AppLocalizations l10n) => [
 /// Se place en `bottomNavigationBar` (ancrée) ou dans une Stack
 /// en bas de l'écran (variante flottante de la carte).
 class ShroomTabBar extends ConsumerWidget {
-  const ShroomTabBar({super.key});
+  const ShroomTabBar({super.key, this.onTabTap});
+
+  final VoidCallback? onTabTap;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -54,7 +56,10 @@ class ShroomTabBar extends ConsumerWidget {
                 child: _TabButton(
                   spec: tabs[i],
                   selected: current == i,
-                  onTap: () => ref.read(tabIndexProvider.notifier).select(i),
+                  onTap: () {
+                    ref.read(tabIndexProvider.notifier).select(i);
+                    onTabTap?.call();
+                  },
                 ),
               ),
           ],

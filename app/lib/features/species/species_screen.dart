@@ -137,7 +137,9 @@ class SpeciesScreen extends ConsumerWidget {
           ],
         ),
       ),
-      bottomNavigationBar: const ShroomTabBar(),
+      bottomNavigationBar: ShroomTabBar(
+        onTabTap: () => Navigator.of(context).maybePop(),
+      ),
     );
   }
 }
