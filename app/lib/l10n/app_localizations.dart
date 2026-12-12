@@ -359,13 +359,13 @@ abstract class AppLocalizations {
   /// No description provided for @locationModeCircle.
   ///
   /// In en, this message translates to:
-  /// **'Round zone'**
+  /// **'Circle'**
   String get locationModeCircle;
 
   /// No description provided for @locationModePolygon.
   ///
   /// In en, this message translates to:
-  /// **'Point zone'**
+  /// **'Area'**
   String get locationModePolygon;
 
   /// No description provided for @recordSkipLocation.
@@ -702,6 +702,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This species has no harvest. Delete it?'**
   String get speciesDeleteConfirm;
+
+  /// Record flow navigation and feedback
+  ///
+  /// In en, this message translates to:
+  /// **'Back'**
+  String get actionBack;
+
+  /// Record flow navigation and feedback
+  ///
+  /// In en, this message translates to:
+  /// **'Discard this record?'**
+  String get recordDiscardTitle;
+
+  /// Record flow navigation and feedback
+  ///
+  /// In en, this message translates to:
+  /// **'Photos, species and location entered so far will be lost.'**
+  String get recordDiscardConfirm;
+
+  /// Record flow navigation and feedback
+  ///
+  /// In en, this message translates to:
+  /// **'Discard'**
+  String get recordDiscardAction;
+
+  /// Record flow navigation and feedback
+  ///
+  /// In en, this message translates to:
+  /// **'Harvest recorded'**
+  String get recordSaved;
+
+  /// No description provided for @editLocationSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Move the pin or adjust the zone, then save.'**
+  String get editLocationSubtitle;
+
+  /// Location editor
+  ///
+  /// In en, this message translates to:
+  /// **'Radius: {meters} m'**
+  String locationRadius(int meters);
 }
 
 class _AppLocalizationsDelegate

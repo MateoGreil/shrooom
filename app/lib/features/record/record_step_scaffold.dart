@@ -10,9 +10,11 @@ class RecordStepScaffold extends StatelessWidget {
   const RecordStepScaffold({
     super.key,
     required this.step,
+    this.showProgress = true,
     required this.title,
     required this.subtitle,
     required this.onCancel,
+    this.cancelLabel,
     required this.footer,
     required this.children,
     this.titleTrailing,
@@ -20,9 +22,11 @@ class RecordStepScaffold extends StatelessWidget {
   });
 
   final int step;
+  final bool showProgress;
   final String title;
   final String subtitle;
   final VoidCallback onCancel;
+  final String? cancelLabel;
   final FlowFooter footer;
   final List<Widget> children;
   final Widget? titleTrailing;
@@ -65,11 +69,11 @@ class RecordStepScaffold extends StatelessWidget {
                         fontWeight: FontWeight.w700,
                       ),
                     ),
-                    child: Text(l10n.actionCancel),
+                    child: Text(cancelLabel ?? l10n.actionCancel),
                   ),
                 ),
                 const SizedBox(height: 6),
-                StepProgress(current: step),
+                if (showProgress) StepProgress(current: step),
                 const SizedBox(height: 22),
                 Row(
                   crossAxisAlignment: CrossAxisAlignment.start,

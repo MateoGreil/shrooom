@@ -23,10 +23,12 @@ class RecordStepSpecies extends ConsumerStatefulWidget {
   const RecordStepSpecies({
     super.key,
     required this.onCancel,
+    this.cancelLabel,
     required this.onContinue,
   });
 
   final VoidCallback onCancel;
+  final String? cancelLabel;
   final VoidCallback onContinue;
 
   @override
@@ -96,10 +98,13 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
         );
   }
 
-  bool _matchesExactly(List<SpeciesEntry> suggestions, String query) {
+  static bool Function(SpeciesEntry) _sameName(String query) {
     final key = query.trim().toLowerCase();
-    return suggestions.any((s) => s.name.trim().toLowerCase() == key);
+    return (s) => s.name.trim().toLowerCase() == key;
   }
+
+  bool _matchesExactly(List<SpeciesEntry> suggestions, String query) =>
+      suggestions.any(_sameName(query));
 
   @override
   Widget build(BuildContext context) {
@@ -112,6 +117,21 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
     );
     final suggestions = suggestionsValue.value ?? _lastSuggestions;
     _lastSuggestions = suggestions;
+    ref.listen<AsyncValue<List<SpeciesEntry>>>(
+      speciesSuggestionsProvider(query.trim()),
+      (_, next) {
+        final exact = next.value?.where(_sameName(query)).firstOrNull;
+        if (exact != null &&
+            ref.read(recordControllerProvider).selectedSpeciesId != exact.id) {
+          WidgetsBinding.instance.addPostFrameCallback((_) {
+            if (!mounted) return;
+            ref
+                .read(recordControllerProvider.notifier)
+                .selectSpecies(id: exact.id, name: exact.name);
+          });
+        }
+      },
+    );
     final showCreate =
         query.trim().isNotEmpty && !_matchesExactly(suggestions, query);
 
@@ -120,6 +140,7 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
       title: l10n.recordStep2Title,
       subtitle: l10n.recordStep2Subtitle,
       onCancel: widget.onCancel,
+      cancelLabel: widget.cancelLabel,
       titleTrailing: draft.photos.isEmpty
           ? null
           : ClipRRect(
@@ -147,6 +168,10 @@ class _RecordStepSpeciesState extends ConsumerState<RecordStepSpecies> {
           autofocus: true,
           textInputAction: TextInputAction.done,
           onChanged: controller.setSpeciesQuery,
+          onSubmitted: (_) {
+            final draft = ref.read(recordControllerProvider);
+            if (draft.hasSpecies) widget.onContinue();
+          },
         ),
         const SizedBox(height: 12),
         for (final species in suggestions) ...[

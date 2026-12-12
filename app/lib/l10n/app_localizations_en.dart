@@ -163,10 +163,10 @@ class AppLocalizationsEn extends AppLocalizations {
   String get locationModePin => 'Pin';
 
   @override
-  String get locationModeCircle => 'Round zone';
+  String get locationModeCircle => 'Circle';
 
   @override
-  String get locationModePolygon => 'Point zone';
+  String get locationModePolygon => 'Area';
 
   @override
   String get recordSkipLocation => 'Skip this step';
@@ -357,4 +357,29 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get speciesDeleteConfirm => 'This species has no harvest. Delete it?';
+
+  @override
+  String get actionBack => 'Back';
+
+  @override
+  String get recordDiscardTitle => 'Discard this record?';
+
+  @override
+  String get recordDiscardConfirm =>
+      'Photos, species and location entered so far will be lost.';
+
+  @override
+  String get recordDiscardAction => 'Discard';
+
+  @override
+  String get recordSaved => 'Harvest recorded';
+
+  @override
+  String get editLocationSubtitle =>
+      'Move the pin or adjust the zone, then save.';
+
+  @override
+  String locationRadius(int meters) {
+    return 'Radius: $meters m';
+  }
 }

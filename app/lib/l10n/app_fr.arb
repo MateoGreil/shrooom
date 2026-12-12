@@ -42,9 +42,9 @@
   "recordStep3PinSubtitle": "Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.",
   "recordStep3CircleSubtitle": "Un cercle autour du point, de la taille que vous voulez — glissez la poignée pour ajuster le rayon.",
   "recordStep3PolygonSubtitle": "Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.",
-  "locationModePin": "Pin",
-  "locationModeCircle": "Zone ronde",
-  "locationModePolygon": "Zone à points",
+  "locationModePin": "Repère",
+  "locationModeCircle": "Cercle",
+  "locationModePolygon": "Zone",
   "recordSkipLocation": "Passer cette étape",
   "recordNoLocationNote": "Sans lieu, le champignon sera enregistré dans votre journal, mais n'apparaîtra pas sur la carte.",
   "recordSave": "Enregistrer le champignon",
@@ -171,5 +171,35 @@
   "speciesDeleteConfirm": "Cette espèce n'a aucune récolte. La supprimer ?",
   "@speciesDeleteConfirm": {
     "description": "Species page, when the species has no harvest"
+  },
+  "actionBack": "Retour",
+  "@actionBack": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordDiscardTitle": "Abandonner cet enregistrement ?",
+  "@recordDiscardTitle": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordDiscardConfirm": "Les photos, l'espèce et le lieu saisis jusqu'ici seront perdus.",
+  "@recordDiscardConfirm": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordDiscardAction": "Abandonner",
+  "@recordDiscardAction": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordSaved": "Récolte enregistrée",
+  "@recordSaved": {
+    "description": "Record flow navigation and feedback"
+  },
+  "editLocationSubtitle": "Déplacez le repère ou ajustez la zone, puis enregistrez.",
+  "locationRadius": "Rayon : {meters} m",
+  "@locationRadius": {
+    "description": "Location editor",
+    "placeholders": {
+      "meters": {
+        "type": "int"
+      }
+    }
   }
 }

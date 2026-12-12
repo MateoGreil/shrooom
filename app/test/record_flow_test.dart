@@ -228,6 +228,23 @@ void main() {
     expect(finds!.single.find.foundAt.day, 5);
   });
 
+  test(
+    'discarding the draft removes a species created from the query',
+    () async {
+      final repo = container.read(speciesRepositoryProvider);
+      await repo.getOrCreateByName('Girolle');
+      final controller = container.read(recordControllerProvider.notifier);
+      container.read(recordControllerProvider);
+      controller.setSpeciesQuery('cèpe de borde');
+      await controller.createSpeciesFromQuery();
+      await controller.discard();
+      final names = (await repo.watchAll().first).map((e) => e.name);
+      expect(names, [
+        'Girolle',
+      ], reason: 'l\'espèce créée puis annulée disparaît');
+    },
+  );
+
   test('editing the species query clears a previous selection', () {
     final controller = container.read(recordControllerProvider.notifier);
     controller.selectSpecies(id: 's1', name: 'girolle');

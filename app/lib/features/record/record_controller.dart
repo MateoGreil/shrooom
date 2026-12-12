@@ -15,10 +15,19 @@ import '../../data/repositories/find_repository.dart';
 enum LocationMode { pin, circle, polygon }
 
 class DraftPhotoState {
-  DraftPhotoState({required this.fileName, required this.thumbnail});
+  DraftPhotoState({
+    required this.fileName,
+    required this.thumbnail,
+    this.latitude,
+    this.longitude,
+    this.takenAt,
+  });
 
   final String fileName;
   final Uint8List thumbnail;
+  final double? latitude;
+  final double? longitude;
+  final DateTime? takenAt;
 }
 
 enum RecordStep { photo, species, location }
@@ -126,14 +135,26 @@ class RecordController extends Notifier<RecordDraft> {
   @override
   RecordDraft build() => RecordDraft();
 
-  Future<void> addPhoto(Uint8List bytes, {String fileExtension = 'jpg'}) async {
+  Future<void> addPhoto(
+    Uint8List bytes, {
+    String fileExtension = 'jpg',
+    double? latitude,
+    double? longitude,
+    DateTime? takenAt,
+  }) async {
     final store = ref.read(photoStoreProvider);
     final file = await store.saveTemporary(bytes, fileExtension: fileExtension);
     final fileName = file.uri.pathSegments.last;
     state = state.copyWith(
       photos: [
         ...state.photos,
-        DraftPhotoState(fileName: fileName, thumbnail: bytes),
+        DraftPhotoState(
+          fileName: fileName,
+          thumbnail: bytes,
+          latitude: latitude,
+          longitude: longitude,
+          takenAt: takenAt,
+        ),
       ],
     );
   }
@@ -188,6 +209,16 @@ class RecordController extends Notifier<RecordDraft> {
   void addPolygonPoint(LatLng point) =>
       state = state.copyWith(polygonPoints: [...state.polygonPoints, point]);
 
+  void replacePolygonPoint(int index, LatLng point) {
+    if (index < 0 || index >= state.polygonPoints.length) return;
+    state = state.copyWith(
+      polygonPoints: [
+        for (var i = 0; i < state.polygonPoints.length; i++)
+          i == index ? point : state.polygonPoints[i],
+      ],
+    );
+  }
+
   void undoLastPolygonPoint() {
     if (state.polygonPoints.isEmpty) return;
     state = state.copyWith(
@@ -221,17 +252,10 @@ class RecordController extends Notifier<RecordDraft> {
     final draft = state;
     if (!draft.hasSpecies) throw StateError('Cannot save without a species');
 
-    String? spotId;
     final geometry = draft.locationGeometry;
-    if (geometry != null) {
-      final spotRepo = ref.read(spotRepositoryProvider);
-      final spot = await spotRepo.upsert(geometry);
-      spotId = spot.spot.id;
-    }
-
     final findRepo = ref.read(findRepositoryProvider);
-    await findRepo.save(
-      FindDraft(
+    await findRepo.saveWithSpot(geometry, (spotId) {
+      return FindDraft(
         speciesId: draft.selectedSpeciesId!,
         spotId: spotId,
         latitude: geometryCenter(geometry)?.latitude,
@@ -241,10 +265,15 @@ class RecordController extends Notifier<RecordDraft> {
         foundAt: draft.foundAt ?? DateTime.now(),
         photos: [
           for (final p in draft.photos)
-            DraftPhoto(fileName: p.fileName, takenAt: DateTime.now()),
+            DraftPhoto(
+              fileName: p.fileName,
+              latitude: p.latitude,
+              longitude: p.longitude,
+              takenAt: p.takenAt,
+            ),
         ],
-      ),
-    );
+      );
+    });
     ref.invalidateSelf();
   }
 }

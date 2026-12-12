@@ -1,8 +1,10 @@
 import 'package:drift/drift.dart';
 
+import '../../core/geometry/spot_geometry.dart';
 import '../../core/utils/new_id.dart';
 import '../db/database.dart';
 import '../photo_store.dart';
+import 'spot_repository.dart';
 import 'species_repository.dart';
 
 class DraftPhoto {
@@ -153,52 +155,56 @@ class FindRepository {
     return finds.values.toList();
   }
 
-  Future<FindEntry> save(FindDraft draft) async {
+  Future<FindEntry> save(FindDraft draft) => _db.transaction(() async {
     final findId = newId();
-    final photosPromoted = <DraftPhoto>[];
-    for (final photo in draft.photos) {
-      final promoted = await _photoStore.promoteToPermanent(photo.fileName);
-      photosPromoted.add(
-        DraftPhoto(
-          fileName: promoted,
-          latitude: photo.latitude,
-          longitude: photo.longitude,
-          takenAt: photo.takenAt,
-        ),
-      );
-    }
-
-    await _db.batch((batch) {
-      batch.insert(
-        _db.findsTable,
-        FindsTableCompanion.insert(
-          id: findId,
-          speciesId: draft.speciesId,
-          spotId: Value(draft.spotId),
-          latitude: Value(draft.latitude),
-          longitude: Value(draft.longitude),
-          quantity: Value(draft.quantity),
-          uncertain: Value(draft.uncertain),
-          foundAt: draft.foundAt,
-        ),
-      );
-      for (final photo in photosPromoted) {
-        batch.insert(
-          _db.findPhotosTable,
-          FindPhotosTableCompanion.insert(
-            id: newId(),
-            findId: findId,
-            fileName: photo.fileName,
-            latitude: Value(photo.latitude),
-            longitude: Value(photo.longitude),
-            takenAt: Value(photo.takenAt),
+    await _db
+        .into(_db.findsTable)
+        .insert(
+          FindsTableCompanion.insert(
+            id: findId,
+            speciesId: draft.speciesId,
+            spotId: Value(draft.spotId),
+            latitude: Value(draft.latitude),
+            longitude: Value(draft.longitude),
+            quantity: Value(draft.quantity),
+            uncertain: Value(draft.uncertain),
+            foundAt: draft.foundAt,
           ),
         );
-      }
-    });
-    return (_db.select(
+    for (final photo in draft.photos) {
+      await _db
+          .into(_db.findPhotosTable)
+          .insert(
+            FindPhotosTableCompanion.insert(
+              id: newId(),
+              findId: findId,
+              fileName: photo.fileName,
+              latitude: Value(photo.latitude),
+              longitude: Value(photo.longitude),
+              takenAt: Value(photo.takenAt),
+            ),
+          );
+    }
+    final find = await (_db.select(
       _db.findsTable,
     )..where((t) => t.id.equals(findId))).getSingle();
+    for (final photo in draft.photos) {
+      await _photoStore.promoteToPermanent(photo.fileName);
+    }
+    return find;
+  });
+
+  Future<FindEntry> saveWithSpot(
+    SpotGeometry? geometry,
+    FindDraft Function(String? spotId) build,
+  ) {
+    return _db.transaction(() async {
+      String? spotId;
+      if (geometry != null) {
+        spotId = (await SpotRepository(_db).upsert(geometry)).spot.id;
+      }
+      return save(build(spotId));
+    });
   }
 
   Future<void> delete(String findId) async {
@@ -318,18 +324,18 @@ class FindRepository {
 
   /// Ajoute une photo à une trouvaille existante (bouton appareil photo de l'accueil).
   Future<void> addPhoto(String findId, DraftPhoto photo) async {
-    final promoted = await _photoStore.promoteToPermanent(photo.fileName);
     await _db
         .into(_db.findPhotosTable)
         .insert(
           FindPhotosTableCompanion.insert(
             id: newId(),
             findId: findId,
-            fileName: promoted,
+            fileName: photo.fileName,
             latitude: Value(photo.latitude),
             longitude: Value(photo.longitude),
             takenAt: Value(photo.takenAt),
           ),
         );
+    await _photoStore.promoteToPermanent(photo.fileName);
   }
 }

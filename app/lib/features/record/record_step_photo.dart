@@ -19,10 +19,12 @@ class RecordStepPhoto extends ConsumerStatefulWidget {
   const RecordStepPhoto({
     super.key,
     required this.onCancel,
+    this.cancelLabel,
     required this.onContinue,
   });
 
   final VoidCallback onCancel;
+  final String? cancelLabel;
   final VoidCallback onContinue;
 
   @override
@@ -44,8 +46,14 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
       if (file == null) return;
       final bytes = await file.readAsBytes();
       final controller = ref.read(recordControllerProvider.notifier);
-      await controller.addPhoto(bytes, fileExtension: _extensionOf(file.name));
       final exif = await readExifPhotoData(bytes);
+      await controller.addPhoto(
+        bytes,
+        fileExtension: _extensionOf(file.name),
+        latitude: exif.latitude,
+        longitude: exif.longitude,
+        takenAt: exif.takenAt,
+      );
       final lat = exif.latitude;
       final lng = exif.longitude;
       if (lat != null &&
@@ -112,6 +120,7 @@ class _RecordStepPhotoState extends ConsumerState<RecordStepPhoto> {
       title: l10n.recordStep1Title,
       subtitle: l10n.recordStep1Subtitle,
       onCancel: widget.onCancel,
+      cancelLabel: widget.cancelLabel,
       footer: FlowFooter(
         label: l10n.actionContinue,
         onPressed: widget.onContinue,

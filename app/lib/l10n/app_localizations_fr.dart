@@ -161,13 +161,13 @@ class AppLocalizationsFr extends AppLocalizations {
       'Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.';
 
   @override
-  String get locationModePin => 'Pin';
+  String get locationModePin => 'Repère';
 
   @override
-  String get locationModeCircle => 'Zone ronde';
+  String get locationModeCircle => 'Cercle';
 
   @override
-  String get locationModePolygon => 'Zone à points';
+  String get locationModePolygon => 'Zone';
 
   @override
   String get recordSkipLocation => 'Passer cette étape';
@@ -359,4 +359,29 @@ class AppLocalizationsFr extends AppLocalizations {
   @override
   String get speciesDeleteConfirm =>
       'Cette espèce n\'a aucune récolte. La supprimer ?';
+
+  @override
+  String get actionBack => 'Retour';
+
+  @override
+  String get recordDiscardTitle => 'Abandonner cet enregistrement ?';
+
+  @override
+  String get recordDiscardConfirm =>
+      'Les photos, l\'espèce et le lieu saisis jusqu\'ici seront perdus.';
+
+  @override
+  String get recordDiscardAction => 'Abandonner';
+
+  @override
+  String get recordSaved => 'Récolte enregistrée';
+
+  @override
+  String get editLocationSubtitle =>
+      'Déplacez le repère ou ajustez la zone, puis enregistrez.';
+
+  @override
+  String locationRadius(int meters) {
+    return 'Rayon : $meters m';
+  }
 }

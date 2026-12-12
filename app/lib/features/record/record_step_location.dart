@@ -8,6 +8,8 @@ import 'package:latlong2/latlong.dart';
 
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
+import '../../data/providers.dart';
+import '../../data/repositories/spot_repository.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/utils/geo_utils.dart';
 import '../../l10n/app_localizations.dart';
@@ -31,6 +33,7 @@ class RecordStepLocation extends ConsumerStatefulWidget {
   const RecordStepLocation({
     super.key,
     required this.onCancel,
+    this.cancelLabel,
     required this.onSaved,
     this.onConfirm,
     this.saveLabel,
@@ -38,6 +41,7 @@ class RecordStepLocation extends ConsumerStatefulWidget {
   });
 
   final VoidCallback onCancel;
+  final String? cancelLabel;
   final VoidCallback onSaved;
   final Future<void> Function(bool skipLocation)? onConfirm;
   final String? saveLabel;
@@ -125,12 +129,8 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   void _movePolygonPoint(int index, LatLng point) {
-    final points = [...ref.read(recordControllerProvider).polygonPoints];
-    if (index < 0 || index >= points.length) return;
-    points[index] = point;
     _ensureNotSkipped();
-    _controller.clearPolygon();
-    points.forEach(_controller.addPolygonPoint);
+    _controller.replacePolygonPoint(index, point);
   }
 
   bool _isNearAny(LatLng point, List<LatLng> others) {
@@ -212,9 +212,13 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
 
     return RecordStepScaffold(
       step: 2,
+      showProgress: widget.onConfirm == null,
       title: l10n.recordStep3Title,
-      subtitle: _subtitle(l10n, draft.locationMode),
+      subtitle: widget.onConfirm != null
+          ? l10n.editLocationSubtitle
+          : _subtitle(l10n, draft.locationMode),
       onCancel: widget.onCancel,
+      cancelLabel: widget.cancelLabel,
       physics: _scrollLocked ? const NeverScrollableScrollPhysics() : null,
       footer: FlowFooter(
         label: widget.saveLabel ?? l10n.recordSave,
@@ -326,7 +330,17 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       center: anchor ?? defaultRecordCenter,
       zoom: anchor != null ? _locatedZoom : _defaultZoom,
       userLocation: userLocation,
-      spotShapes: _spotShapes(draft),
+      spotShapes: [
+        ..._spotShapes(draft),
+        for (final spot
+            in ref.watch(spotsProvider).value ?? const <SpotWithParts>[])
+          for (final part in spot.parts)
+            SpotShape(
+              geometry: part.geometry,
+              color: AppColors.muted,
+              spotId: 'existing-${spot.spot.id}',
+            ),
+      ],
       markers: _markers(draft),
       handles: _handles(draft),
       extraLayers: _extraLayers(draft),
@@ -488,7 +502,9 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       subtitle = l10n.recordPolygonNeedsMore(3 - draft.polygonPoints.length);
     } else {
       title = _formatCoordinates(l10n, point);
-      subtitle = null;
+      subtitle = draft.locationMode == LocationMode.circle
+          ? l10n.locationRadius(draft.circleRadiusMeters.round())
+          : null;
     }
     return LocationCard(
       title: title,

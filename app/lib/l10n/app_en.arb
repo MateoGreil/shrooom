@@ -43,8 +43,8 @@
   "recordStep3CircleSubtitle": "A circle around the point, as big as you want — drag the handle to adjust the radius.",
   "recordStep3PolygonSubtitle": "Place points on the map — they are connected automatically to outline the zone.",
   "locationModePin": "Pin",
-  "locationModeCircle": "Round zone",
-  "locationModePolygon": "Point zone",
+  "locationModeCircle": "Circle",
+  "locationModePolygon": "Area",
   "recordSkipLocation": "Skip this step",
   "recordNoLocationNote": "Without a location, the mushroom is recorded in your journal but won't appear on the map.",
   "recordSave": "Save the mushroom",
@@ -171,5 +171,35 @@
   "speciesDeleteConfirm": "This species has no harvest. Delete it?",
   "@speciesDeleteConfirm": {
     "description": "Species page, when the species has no harvest"
+  },
+  "actionBack": "Back",
+  "@actionBack": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordDiscardTitle": "Discard this record?",
+  "@recordDiscardTitle": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordDiscardConfirm": "Photos, species and location entered so far will be lost.",
+  "@recordDiscardConfirm": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordDiscardAction": "Discard",
+  "@recordDiscardAction": {
+    "description": "Record flow navigation and feedback"
+  },
+  "recordSaved": "Harvest recorded",
+  "@recordSaved": {
+    "description": "Record flow navigation and feedback"
+  },
+  "editLocationSubtitle": "Move the pin or adjust the zone, then save.",
+  "locationRadius": "Radius: {meters} m",
+  "@locationRadius": {
+    "description": "Location editor",
+    "placeholders": {
+      "meters": {
+        "type": "int"
+      }
+    }
   }
 }
