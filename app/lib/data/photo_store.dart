@@ -1,9 +1,25 @@
 import 'dart:io';
+import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart' as p;
 
 import '../core/utils/new_id.dart';
+
+Future<Uint8List> previewBytes(
+  Uint8List source, {
+  int targetWidth = 320,
+}) async {
+  final codec = await ui.instantiateImageCodec(
+    source,
+    targetWidth: targetWidth,
+  );
+  final frame = await codec.getNextFrame();
+  final data = await frame.image.toByteData(format: ui.ImageByteFormat.png);
+  codec.dispose();
+  frame.image.dispose();
+  return data!.buffer.asUint8List();
+}
 
 class PhotoStore {
   PhotoStore(this._documentsDir);

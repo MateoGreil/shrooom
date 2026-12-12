@@ -63,7 +63,6 @@ _restoreFixture(File file, PhotoStore store, int version) async {
         }
       },
     ),
-    photoStore: store,
   );
   return (db: db, before: before);
 }
@@ -122,6 +121,11 @@ void main() {
       addTearDown(db.close);
 
       await _expectCurrentSchema(db);
+      await FindRepository(
+        db,
+        store,
+        SpeciesRepository(db),
+      ).purgeOrphanPhotos();
       expect(await CatalogFavoritesRepository(db).watchIds().first, isEmpty);
       for (final table in [
         'species_table',
@@ -168,6 +172,11 @@ void main() {
       expect(await favorites.watchIds().first, isEmpty);
       await favorites.toggle('boletus-betulicola');
       await _expectCompleteFind(db, store, before);
+      await FindRepository(
+        db,
+        store,
+        SpeciesRepository(db),
+      ).purgeOrphanPhotos();
       expect(store.permanentFile(interruptedPromotion), isNull);
     } finally {
       await db.close();
@@ -175,16 +184,18 @@ void main() {
 
     final anotherInterruptedPromotion = await _temporaryPhoto(store);
     await store.promoteToPermanent(anotherInterruptedPromotion);
-    final reopened = AppDatabase.forTesting(
-      NativeDatabase(file),
-      photoStore: store,
-    );
+    final reopened = AppDatabase.forTesting(NativeDatabase(file));
     addTearDown(reopened.close);
     await _expectCurrentSchema(reopened);
     await _expectCompleteFind(reopened, store, before);
     expect(await CatalogFavoritesRepository(reopened).watchIds().first, {
       'boletus-betulicola',
     });
+    await FindRepository(
+      reopened,
+      store,
+      SpeciesRepository(reopened),
+    ).purgeOrphanPhotos();
     expect(store.permanentFile(anotherInterruptedPromotion), isNull);
   });
 

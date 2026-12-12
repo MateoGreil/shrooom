@@ -63,6 +63,15 @@ class FindRepository {
   final PhotoStore _photoStore;
   final SpeciesRepository _speciesRepository;
 
+  Future<void> purgeOrphanPhotos() async {
+    final query = _db.selectOnly(_db.findPhotosTable)
+      ..addColumns([_db.findPhotosTable.fileName]);
+    final rows = await query.get();
+    await _photoStore.purgeUnreferenced({
+      for (final row in rows) row.read(_db.findPhotosTable.fileName)!,
+    });
+  }
+
   Stream<List<FindWithDetails>> watchAll() {
     final query = _db.select(_db.findsTable).join([
       innerJoin(

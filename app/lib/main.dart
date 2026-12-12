@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -16,13 +18,21 @@ Future<void> main() async {
   final container = ProviderContainer(
     overrides: [photoStoreDirProvider.overrideWithValue(documentsDir)],
   );
-  await container.read(photoStoreProvider).purgeTemporary();
-  await container
-      .read(speciesRepositoryProvider)
-      .refreshCatalogNames(container.read(catalogRepositoryProvider).loadIndex);
   runApp(
     UncontrolledProviderScope(container: container, child: const ShrooomApp()),
   );
+  unawaited(container.read(photoBootProvider.future));
+  unawaited(_syncCatalogNames(container));
+}
+
+Future<void> _syncCatalogNames(ProviderContainer container) async {
+  try {
+    await container
+        .read(speciesRepositoryProvider)
+        .refreshCatalogNames(() => container.read(catalogIndexProvider.future));
+  } catch (error) {
+    debugPrint('catalog names sync failed: $error');
+  }
 }
 
 class ShrooomApp extends StatelessWidget {

@@ -16,21 +16,21 @@ const _labelGap = 6.0;
 const _pinSize = 30.0;
 const _labelBorderWidth = 1.0;
 
-const _labelTextStyle = TextStyle(
-  fontSize: 13.5,
-  fontWeight: FontWeight.w800,
-);
+const _labelTextStyle = TextStyle(fontSize: 13.5, fontWeight: FontWeight.w800);
 
 const _labelPadding = EdgeInsets.symmetric(horizontal: 10, vertical: 4);
 
-Size _labelSize(String text, TextStyle style) {
+Size _labelSize(String text, TextStyle style, TextScaler textScaler) {
   final painter = TextPainter(
     text: TextSpan(text: text, style: style),
     textDirection: TextDirection.ltr,
     maxLines: 2,
     ellipsis: '…',
+    textScaler: textScaler,
   );
-  painter.layout(maxWidth: _labelMaxWidth - _labelPadding.horizontal - 2 * _labelBorderWidth);
+  painter.layout(
+    maxWidth: _labelMaxWidth - _labelPadding.horizontal - 2 * _labelBorderWidth,
+  );
   final size = painter.size;
   painter.dispose();
   return Size(
@@ -212,11 +212,16 @@ class _ShroomMapState extends State<ShroomMap> {
 
     final markers = <Marker>[];
     final baseStyle = DefaultTextStyle.of(context).style;
+    final textScaler = MediaQuery.textScalerOf(context);
     for (final shape in widget.spotShapes) {
       final isPoint = shape.geometry is SpotPoint;
       final isPin = isPoint && pointPins.contains(shape);
       if (isPin && shape.label != null) {
-        final labelSize = _labelSize(shape.label!, baseStyle.merge(_labelTextStyle));
+        final labelSize = _labelSize(
+          shape.label!,
+          baseStyle.merge(_labelTextStyle),
+          textScaler,
+        );
         markers.add(
           Marker(
             point: shape.labelAnchor != null
@@ -256,7 +261,11 @@ class _ShroomMapState extends State<ShroomMap> {
           ),
         );
       } else if (shape.label != null) {
-        final labelSize = _labelSize(shape.label!, baseStyle.merge(_labelTextStyle));
+        final labelSize = _labelSize(
+          shape.label!,
+          baseStyle.merge(_labelTextStyle),
+          textScaler,
+        );
         markers.add(
           Marker(
             point: shape.labelAnchor != null

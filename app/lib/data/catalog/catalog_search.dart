@@ -1,49 +1,22 @@
 import 'catalog_model.dart';
 import 'species_status_filter.dart';
 
-const _letterByAccent = {
-  'à': 'a',
-  'á': 'a',
-  'â': 'a',
-  'ã': 'a',
-  'ä': 'a',
-  'å': 'a',
-  'è': 'e',
-  'é': 'e',
-  'ê': 'e',
-  'ë': 'e',
-  'ì': 'i',
-  'í': 'i',
-  'î': 'i',
-  'ï': 'i',
-  'ò': 'o',
-  'ó': 'o',
-  'ô': 'o',
-  'õ': 'o',
-  'ö': 'o',
-  'ù': 'u',
-  'ú': 'u',
-  'û': 'u',
-  'ü': 'u',
-  'ý': 'y',
-  'ÿ': 'y',
-  'ç': 'c',
-  'ñ': 'n',
-  'š': 's',
-  'ž': 'z',
-  'œ': 'oe',
-  'æ': 'ae',
-};
+export 'catalog_model.dart' show foldText;
 
-String foldText(String text) {
-  final buffer = StringBuffer();
-  for (final rune in text.toLowerCase().runes) {
-    final char = String.fromCharCode(rune);
-    if (char == "'" || char == '’') continue;
-    buffer.write(_letterByAccent[char] ?? char);
-  }
-  return buffer.toString();
-}
+final _foldedNamesById = <String, String>{};
+final _searchHaystacksById = <String, String>{};
+
+String foldedDisplayName(CatalogSpecies species) =>
+    _foldedNamesById[species.id] ??= foldText(species.displayName);
+
+String searchHaystack(CatalogSpecies species) =>
+    _searchHaystacksById[species.id] ??= foldText(
+      [
+        species.scientificName,
+        ...species.aliases,
+        if (species.name.fr != null) species.name.fr!,
+      ].join(' '),
+    );
 
 class CatalogQuery {
   const CatalogQuery({
@@ -92,13 +65,6 @@ class CatalogQuery {
   );
 }
 
-String searchTerms(CatalogSpecies species) {
-  final parts = [species.scientificName, ...species.aliases];
-  final french = species.name.fr;
-  if (french != null) parts.add(french);
-  return foldText(parts.join(' '));
-}
-
 List<CatalogSpecies> filterCatalog(
   List<CatalogSpecies> species,
   CatalogQuery query,
@@ -120,14 +86,14 @@ List<CatalogSpecies> filterCatalog(
 
 bool _matchesTerms(CatalogSpecies entry, List<String> terms) {
   if (terms.isEmpty) return true;
-  final haystack = searchTerms(entry);
+  final haystack = searchHaystack(entry);
   return terms.every(haystack.contains);
 }
 
 List<CatalogSpecies> sortCatalog(List<CatalogSpecies> species) {
   final sorted = [...species];
   sorted.sort((a, b) {
-    final byName = foldText(a.displayName).compareTo(foldText(b.displayName));
+    final byName = foldedDisplayName(a).compareTo(foldedDisplayName(b));
     return byName != 0 ? byName : a.scientificName.compareTo(b.scientificName);
   });
   return sorted;

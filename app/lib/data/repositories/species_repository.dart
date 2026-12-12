@@ -1,4 +1,5 @@
 import 'package:drift/drift.dart';
+import 'package:flutter/foundation.dart';
 
 import '../catalog/catalog_model.dart';
 import '../db/database.dart';
@@ -20,7 +21,8 @@ class SpeciesRepository {
     final List<CatalogSpecies> index;
     try {
       index = await loadIndex();
-    } catch (_) {
+    } catch (error) {
+      debugPrint('catalogue index unavailable for the name sync: $error');
       return;
     }
     final byId = {for (final species in index) species.id: _entryFor(species)};

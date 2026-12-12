@@ -6,8 +6,6 @@ import 'package:meta/meta.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 
-import '../photo_store.dart';
-
 part 'database.g.dart';
 
 @DataClassName('SpeciesEntry')
@@ -109,12 +107,10 @@ class CatalogFavoritesTable extends Table {
   ],
 )
 class AppDatabase extends _$AppDatabase {
-  AppDatabase({this.photoStore}) : super(_openConnection());
+  AppDatabase() : super(_openConnection());
 
   @visibleForTesting
-  AppDatabase.forTesting(super.e, {this.photoStore});
-
-  final PhotoStore? photoStore;
+  AppDatabase.forTesting(super.e);
 
   @override
   int get schemaVersion => 3;
@@ -127,15 +123,6 @@ class AppDatabase extends _$AppDatabase {
     }),
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
-      final store = photoStore;
-      if (store != null) {
-        final query = selectOnly(findPhotosTable)
-          ..addColumns([findPhotosTable.fileName]);
-        final rows = await query.get();
-        await store.purgeUnreferenced({
-          for (final row in rows) row.read(findPhotosTable.fileName)!,
-        });
-      }
     },
   );
 
@@ -164,7 +151,7 @@ class AppDatabase extends _$AppDatabase {
   static LazyDatabase _openConnection() => LazyDatabase(() async {
     final dir = await getApplicationDocumentsDirectory();
     final file = File(p.join(dir.path, 'shrooom.sqlite'));
-    return NativeDatabase(file);
+    return NativeDatabase.createInBackground(file);
   });
 }
 

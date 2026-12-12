@@ -8,6 +8,7 @@ import '../../core/geometry/geometry_ops.dart';
 import '../../core/photos/photo_capture.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../data/catalog/catalog_model.dart';
+import '../../data/photo_store.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 
@@ -130,7 +131,7 @@ class RecordController extends Notifier<RecordDraft> {
       imported.add(
         DraftPhotoState(
           fileName: photo.file.uri.pathSegments.last,
-          thumbnail: bytes,
+          thumbnail: await previewBytes(bytes),
           latitude: photo.latitude,
           longitude: photo.longitude,
           takenAt: photo.takenAt,
@@ -138,10 +139,11 @@ class RecordController extends Notifier<RecordDraft> {
       );
     }
     if (imported.isEmpty) return;
-    state = draft.copyWith(
-      photos: [...draft.photos, ...imported],
-      pin: pin,
-      foundAt: foundAt,
+    final current = state;
+    state = current.copyWith(
+      photos: [...current.photos, ...imported],
+      pin: current.pin ?? pin,
+      foundAt: current.foundAt ?? foundAt,
     );
   }
 

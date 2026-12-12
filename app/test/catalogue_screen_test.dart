@@ -328,7 +328,11 @@ void main() {
 
       final assets = tester
           .widgetList<Image>(find.byType(Image))
-          .map((image) => (image.image as AssetImage).assetName)
+          .map((image) {
+            final provider = image.image;
+            return provider is ResizeImage ? provider.imageProvider : provider;
+          })
+          .map((provider) => (provider as AssetImage).assetName)
           .toList();
       expect(assets, [
         '${AssetCatalogRepository.assetRoot}/photos/test-cover-thumb.webp',

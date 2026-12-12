@@ -1,5 +1,49 @@
 enum CatalogEdibility { edible, poisonous, deadly, disputed, unknown }
 
+const _letterByAccent = {
+  'à': 'a',
+  'á': 'a',
+  'â': 'a',
+  'ã': 'a',
+  'ä': 'a',
+  'å': 'a',
+  'è': 'e',
+  'é': 'e',
+  'ê': 'e',
+  'ë': 'e',
+  'ì': 'i',
+  'í': 'i',
+  'î': 'i',
+  'ï': 'i',
+  'ò': 'o',
+  'ó': 'o',
+  'ô': 'o',
+  'õ': 'o',
+  'ö': 'o',
+  'ù': 'u',
+  'ú': 'u',
+  'û': 'u',
+  'ü': 'u',
+  'ý': 'y',
+  'ÿ': 'y',
+  'ç': 'c',
+  'ñ': 'n',
+  'š': 's',
+  'ž': 'z',
+  'œ': 'oe',
+  'æ': 'ae',
+};
+
+String foldText(String text) {
+  final buffer = StringBuffer();
+  for (final rune in text.toLowerCase().runes) {
+    final char = String.fromCharCode(rune);
+    if (char == "'" || char == '’') continue;
+    buffer.write(_letterByAccent[char] ?? char);
+  }
+  return buffer.toString();
+}
+
 enum CatalogEcology { mycorrhizal, saprotrophic, parasitic }
 
 class CatalogNames {

@@ -448,6 +448,7 @@ class _CatalogThumb extends StatelessWidget {
         width: 56,
         height: 56,
         fit: BoxFit.cover,
+        cacheWidth: (56 * MediaQuery.devicePixelRatioOf(context)).round(),
         errorBuilder: (_, _, _) => const _MissingThumb(),
       ),
     );

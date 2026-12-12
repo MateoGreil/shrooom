@@ -9,14 +9,14 @@ import 'repositories/species_repository.dart';
 import 'repositories/spot_repository.dart';
 
 final databaseProvider = Provider<AppDatabase>((ref) {
-  final db = AppDatabase(photoStore: ref.watch(photoStoreProvider));
+  final db = AppDatabase();
   ref.onDispose(db.close);
   return db;
 });
 
 final photoStoreDirProvider = Provider<Directory>(
   (ref) => throw UnimplementedError(
-    'photoStoreDirProvider doit être surchargé au boot',
+    'photoStoreDirProvider must be overridden at boot',
   ),
 );
 
@@ -51,3 +51,8 @@ final spotsProvider = StreamProvider<List<SpotWithParts>>(
 final findsProvider = StreamProvider<List<FindWithDetails>>(
   (ref) => ref.watch(findRepositoryProvider).watchAll(),
 );
+
+final photoBootProvider = FutureProvider<void>((ref) async {
+  await ref.watch(photoStoreProvider).purgeTemporary();
+  await ref.watch(findRepositoryProvider).purgeOrphanPhotos();
+});
