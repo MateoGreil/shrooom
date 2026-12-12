@@ -59,13 +59,13 @@ class AppLocalizationsEn extends AppLocalizations {
   String get semanticsRemovePhoto => 'Remove this photo';
 
   @override
-  String get semanticsAddPhotoToFind => 'Add a photo to this find';
+  String get semanticsAddPhotoToFind => 'Add a photo to this harvest';
 
   @override
   String get semanticsPlusOne => 'One more mushroom';
 
   @override
-  String get semanticsSeeFindOnMap => 'View this find on the map';
+  String get semanticsSeeFindOnMap => 'View this harvest on the map';
 
   @override
   String get homeGreeting => 'Hello';
@@ -77,22 +77,22 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeRecord => 'Record a mushroom';
 
   @override
-  String get homeEmptyToday => 'No finds today — go for a walk!';
+  String get homeEmptyToday => 'No harvest today — go for a walk!';
 
   @override
   String get findsTitle => 'My mushrooms';
 
   @override
-  String get findsBySpecies => 'By species';
+  String get findsBySpecies => 'Species';
 
   @override
-  String get findsByDate => 'By date';
+  String get findsByDate => 'Harvest';
 
   @override
   String get findsUncertainChip => 'Maybe?';
 
   @override
-  String get speciesSeeAllFinds => 'See all finds';
+  String get speciesSeeAllFinds => 'See all harvests';
 
   @override
   String get recordStepPhoto => 'Photo';

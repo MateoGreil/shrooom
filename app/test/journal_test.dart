@@ -115,7 +115,7 @@ void main() {
     expect(find.text('×3'), findsOneWidget,
         reason: 'les 2 trouvailles de cèpes totalisent 3 champignons');
 
-    await tester.tap(find.text('By date'));
+    await tester.tap(find.text('Harvest'));
     await tester.pumpAndSettle();
 
     expect(find.text('14 October'), findsOneWidget);

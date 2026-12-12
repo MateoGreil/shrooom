@@ -59,13 +59,13 @@ class AppLocalizationsFr extends AppLocalizations {
   String get semanticsRemovePhoto => 'Retirer cette photo';
 
   @override
-  String get semanticsAddPhotoToFind => 'Ajouter une photo à cette trouvaille';
+  String get semanticsAddPhotoToFind => 'Ajouter une photo à cette récolte';
 
   @override
   String get semanticsPlusOne => 'Un champignon de plus';
 
   @override
-  String get semanticsSeeFindOnMap => 'Voir cette trouvaille sur la carte';
+  String get semanticsSeeFindOnMap => 'Voir cette récolte sur la carte';
 
   @override
   String get homeGreeting => 'Bonjour';
@@ -78,22 +78,22 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get homeEmptyToday =>
-      'Aucune trouvaille aujourd\'hui — partez vous promener !';
+      'Aucune récolte aujourd’hui — partez vous promener !';
 
   @override
   String get findsTitle => 'Mes champignons';
 
   @override
-  String get findsBySpecies => 'Par espèces';
+  String get findsBySpecies => 'Espèces';
 
   @override
-  String get findsByDate => 'Par date';
+  String get findsByDate => 'Récoltes';
 
   @override
   String get findsUncertainChip => 'Peut-être ?';
 
   @override
-  String get speciesSeeAllFinds => 'Voir toutes les trouvailles';
+  String get speciesSeeAllFinds => 'Voir toutes les récoltes';
 
   @override
   String get recordStepPhoto => 'Photo';

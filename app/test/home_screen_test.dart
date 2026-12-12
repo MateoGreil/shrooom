@@ -59,7 +59,7 @@ void main() {
     expect(find.text('Shrooom'), findsOneWidget);
     expect(find.text('Hello'), findsOneWidget);
     expect(find.text('Record a mushroom'), findsOneWidget);
-    expect(find.text('No finds today — go for a walk!'), findsOneWidget);
+    expect(find.text('No harvest today — go for a walk!'), findsOneWidget);
     expect(find.text('Today'), findsNothing);
 
     await db.close();
@@ -84,7 +84,7 @@ void main() {
     expect(find.text('1 mushroom'), findsOneWidget);
     expect(find.text('Cèpe de Bordeaux'), findsOneWidget);
     expect(find.text('×1'), findsOneWidget);
-    expect(find.text('No finds today — go for a walk!'), findsNothing);
+    expect(find.text('No harvest today — go for a walk!'), findsNothing);
 
     await tester.tap(find.text('+1'));
     await tester.pumpAndSettle();
@@ -109,7 +109,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Girolle'), findsNothing);
-    expect(find.text('No finds today — go for a walk!'), findsOneWidget);
+    expect(find.text('No harvest today — go for a walk!'), findsOneWidget);
 
     await db.close();
   });

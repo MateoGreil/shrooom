@@ -32,7 +32,6 @@ class _SpeciesRow {
   final SpeciesEntry species;
   String? photoFileName;
   int total = 0;
-  bool uncertain = false;
 }
 
 class _DaySection {
@@ -51,9 +50,9 @@ List<_SpeciesRow> _groupedBySpecies(List<FindWithDetails> finds) {
       () => _SpeciesRow(entry.species),
     );
     row.total += entry.find.quantity ?? 1;
-    row.uncertain = row.uncertain || entry.find.uncertain;
-    row.photoFileName ??=
-        entry.photos.isEmpty ? null : entry.photos.first.fileName;
+    row.photoFileName ??= entry.photos.isEmpty
+        ? null
+        : entry.photos.first.fileName;
   }
   return rows.values.toList();
 }
@@ -77,10 +76,8 @@ void _openSpecies(BuildContext context, SpeciesEntry species) {
   Navigator.push(
     context,
     MaterialPageRoute(
-      builder: (_) => SpeciesScreen(
-        speciesId: species.id,
-        speciesName: species.name,
-      ),
+      builder: (_) =>
+          SpeciesScreen(speciesId: species.id, speciesName: species.name),
     ),
   );
 }
@@ -263,7 +260,6 @@ class _SpeciesListView extends StatelessWidget {
           speciesName: row.species.name,
           count: row.total,
           countChip: true,
-          uncertain: row.uncertain,
           onTap: () => _openSpecies(context, row.species),
         );
       },
@@ -285,8 +281,10 @@ class _DateListView extends StatelessWidget {
         for (var i = 0; i < sections.length; i++) ...[
           if (i > 0) const SizedBox(height: 14),
           FindSectionTitle(
-            label: DateFormat('d MMMM', l10n.localeName)
-                .format(sections[i].day),
+            label: DateFormat(
+              'd MMMM',
+              l10n.localeName,
+            ).format(sections[i].day),
             count: sections[i].total,
           ),
           const SizedBox(height: 9),

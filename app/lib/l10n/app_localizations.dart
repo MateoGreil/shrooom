@@ -167,7 +167,7 @@ abstract class AppLocalizations {
   /// No description provided for @semanticsAddPhotoToFind.
   ///
   /// In en, this message translates to:
-  /// **'Add a photo to this find'**
+  /// **'Add a photo to this harvest'**
   String get semanticsAddPhotoToFind;
 
   /// No description provided for @semanticsPlusOne.
@@ -179,7 +179,7 @@ abstract class AppLocalizations {
   /// No description provided for @semanticsSeeFindOnMap.
   ///
   /// In en, this message translates to:
-  /// **'View this find on the map'**
+  /// **'View this harvest on the map'**
   String get semanticsSeeFindOnMap;
 
   /// No description provided for @homeGreeting.
@@ -203,7 +203,7 @@ abstract class AppLocalizations {
   /// No description provided for @homeEmptyToday.
   ///
   /// In en, this message translates to:
-  /// **'No finds today — go for a walk!'**
+  /// **'No harvest today — go for a walk!'**
   String get homeEmptyToday;
 
   /// No description provided for @findsTitle.
@@ -215,13 +215,13 @@ abstract class AppLocalizations {
   /// No description provided for @findsBySpecies.
   ///
   /// In en, this message translates to:
-  /// **'By species'**
+  /// **'Species'**
   String get findsBySpecies;
 
   /// No description provided for @findsByDate.
   ///
   /// In en, this message translates to:
-  /// **'By date'**
+  /// **'Harvest'**
   String get findsByDate;
 
   /// No description provided for @findsUncertainChip.
@@ -233,7 +233,7 @@ abstract class AppLocalizations {
   /// No description provided for @speciesSeeAllFinds.
   ///
   /// In en, this message translates to:
-  /// **'See all finds'**
+  /// **'See all harvests'**
   String get speciesSeeAllFinds;
 
   /// No description provided for @recordStepPhoto.
