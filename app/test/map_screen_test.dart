@@ -187,39 +187,6 @@ void main() {
     );
   });
 
-  test('labels pluriels courts : +s, terminaisons eau/ou/s/x inchangées', () {
-    expect(
-      const SpeciesEntry(id: 'g', name: 'Girolle', nameKey: 'girolle').label,
-      'Girolles',
-    );
-    expect(
-      const SpeciesEntry(
-        id: 'c',
-        name: 'Cèpe de Bordeaux',
-        nameKey: 'cèpe de bordeaux',
-      ).label,
-      'Cèpe de Bordeaux',
-      reason: 'terminaison en « x » → inchangé',
-    );
-    expect(
-      const SpeciesEntry(
-        id: 'm',
-        name: 'Amanite tue-mouches',
-        nameKey: 'amanite tue-mouches',
-      ).label,
-      'Amanite tue-mouches',
-      reason: 'terminaison en « s » → inchangé',
-    );
-    expect(
-      const SpeciesEntry(id: 'p', name: 'Pied de mouton', nameKey: 'p').label,
-      'Pied de moutons',
-    );
-    expect(
-      const SpeciesEntry(id: 'j', name: 'Pleurote', nameKey: 'j').label,
-      'Pleurotes',
-    );
-  });
-
   testWidgets('carte globale : overlays, label de zone, pin isolé', (
     tester,
   ) async {
@@ -232,13 +199,12 @@ void main() {
     expect(find.text('Search a place, a species…'), findsOneWidget);
     expect(find.bySemanticsLabel('Filter spots'), findsOneWidget);
 
-    expect(find.bySemanticsLabel('Recenter on my position'), findsOneWidget);
     expect(find.bySemanticsLabel('Remove filter'), findsNothing);
 
     expect(
-      find.text('Girolles'),
+      find.text('Zone test'),
       findsOneWidget,
-      reason: 'le spot porte le label pluriel de son espèce dominante',
+      reason: 'le nom du spot prime sur l\'espèce',
     );
     expect(
       find.byType(ShroomPin),
@@ -329,9 +295,9 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(
-        find.text('Cèpes'),
+        find.text('Zone mixte'),
         findsOneWidget,
-        reason: 'le spot contient la girolle filtrée : il doit rester affiché (label = espèce dominante)',
+        reason: 'le spot contient la girolle filtrée : il reste affiché, avec son nom',
       );
 
       await _disposeApp(tester, env.db);
@@ -451,7 +417,7 @@ void main() {
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Girolles'));
+      await tester.tap(find.text('Girolle'));
       await tester.pumpAndSettle();
 
       expect(find.byType(SpotScreen), findsOneWidget);
@@ -463,7 +429,7 @@ void main() {
       );
       expect(find.text('Nearby spots'), findsOneWidget);
       expect(
-        find.widgetWithText(FindCard, 'Chanterelles'),
+        find.widgetWithText(FindCard, 'Chanterelle'),
         findsOneWidget,
         reason: 'le spot voisin apparaît avec son espèce dominante',
       );
@@ -478,7 +444,7 @@ void main() {
 
       expect(find.byType(SpotScreen), findsNothing);
       expect(
-        find.text('Girolles'),
+        find.text('Zone test'),
         findsNothing,
         reason: 'le spot supprimé n\'est plus sur la carte',
       );
@@ -487,7 +453,7 @@ void main() {
         findsNWidgets(2),
         reason: 'les récoltes détachées deviennent des pins isolés',
       );
-      expect(find.text('Chanterelles'), findsOneWidget);
+      expect(find.text('Chanterelle'), findsOneWidget);
 
       await _disposeApp(tester, env.db);
     },
@@ -500,7 +466,7 @@ void main() {
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('Girolles'));
+      await tester.tap(find.text('Zone test'));
       await tester.pumpAndSettle();
       expect(find.byType(SpotScreen), findsOneWidget);
 
@@ -526,7 +492,7 @@ void main() {
         reason: 'le spot orphelin disparaît et sa page se referme',
       );
       expect(
-        find.text('Girolles'),
+        find.text('Zone test'),
         findsNothing,
         reason: 'plus de libellé sur la carte',
       );
@@ -570,21 +536,25 @@ void main() {
       await tester.pumpWidget(_mapApp(env));
       await tester.pumpAndSettle();
 
-      final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
-      final pinMarkers = [
-        for (final layer in layers)
-          for (final marker in layer.markers)
-            if (marker.width == 30) marker,
-      ];
-      expect(pinMarkers, hasLength(1), reason: 'un pin pour le spot point');
-      expect(pinMarkers.single.point, const LatLng(48.405, 2.701));
-
-      final label = find.text('Pleurotes');
+      expect(find.byType(ShroomPin), findsOneWidget);
+      final label = find.text('Pleurote');
       expect(label, findsOneWidget);
+
+      final pinRect = tester.getRect(find.byType(ShroomPin));
+      final labelRect = tester.getRect(label);
       expect(
-        tester.getRect(label).center.dy,
-        lessThan(tester.getCenter(find.byType(ShroomPin)).dy),
+        labelRect.bottom,
+        lessThanOrEqualTo(pinRect.top),
         reason: 'le libellé est au-dessus du pin',
+      );
+      final camera2 = MapCamera.of(tester.element(find.byType(TileLayer)));
+      final anchorY = camera2
+          .latLngToScreenOffset(const LatLng(48.405, 2.701))
+          .dy;
+      expect(
+        pinRect.bottom,
+        closeTo(anchorY, 2),
+        reason: 'la pointe du pin marque la position exacte',
       );
 
       await _disposeApp(tester, env.db);
@@ -596,9 +566,8 @@ void main() {
     await tester.pumpWidget(_mapApp(env));
     await tester.pumpAndSettle();
 
-    final camera = MapCamera.of(tester.element(find.byType(TileLayer)));
-    final pinPx = camera.latLngToScreenOffset(const LatLng(48.408, 2.706));
-    await tester.tapAt(pinPx);
+    final pin = find.byType(ShroomPin).first;
+    await tester.tapAt(tester.getCenter(pin));
     await tester.pump(const Duration(milliseconds: 400));
     await tester.pumpAndSettle();
 

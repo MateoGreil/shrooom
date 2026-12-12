@@ -323,4 +323,22 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get harvestDateLabel => 'Date et heure';
+
+  @override
+  String get editRemoveLocation => 'Retirer le lieu';
+
+  @override
+  String get editRemoveLocationConfirm =>
+      'Retirer la position de cette récolte ? Elle restera dans le journal.';
+
+  @override
+  String get speciesMergeConfirmTitle => 'Fusionner les espèces ?';
+
+  @override
+  String speciesMergeConfirmBody(String name) {
+    return '« $name » existe déjà. Renommer fusionne cette espèce avec elle — toutes les récoltes sont déplacées et ce nom disparaît. C\'est irréversible.';
+  }
+
+  @override
+  String get speciesMergeConfirmAction => 'Fusionner';
 }

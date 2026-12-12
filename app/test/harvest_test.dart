@@ -72,7 +72,7 @@ void main() {
 
       await tester.tap(find.text('Edit'));
       await tester.pumpAndSettle();
-      await tester.tap(find.byIcon(Icons.add));
+      await tester.tap(find.text('+'));
       await tester.pump();
       await tester.tap(find.text('Save'));
       await tester.pumpAndSettle();

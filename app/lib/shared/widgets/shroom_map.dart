@@ -189,6 +189,69 @@ class _ShroomMapState extends State<ShroomMap> {
       if (!covered) pointPins.add(shape);
     }
 
+    final markers = <Marker>[];
+    for (final shape in widget.spotShapes) {
+      final isPoint = shape.geometry is SpotPoint;
+      final isPin = isPoint && pointPins.contains(shape);
+      if (isPin && shape.label != null) {
+        markers.add(
+          Marker(
+            point: shape.labelAnchor != null
+                ? toLatLng(shape.labelAnchor!)
+                : _labelAnchor(shape.geometry),
+            width: 240,
+            height: 70,
+            alignment: Alignment.topCenter,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              mainAxisAlignment: MainAxisAlignment.end,
+              children: [
+                GestureDetector(
+                  onTap: shape.onTap,
+                  child: _SpotLabel(shape.label!, shape.color),
+                ),
+                const SizedBox(height: 6),
+                GestureDetector(
+                  onTap: shape.onTap,
+                  child: ShroomPin(color: shape.color, size: 30),
+                ),
+              ],
+            ),
+          ),
+        );
+      } else if (isPin) {
+        markers.add(
+          Marker(
+            point: _labelAnchor(shape.geometry),
+            width: 30,
+            height: 30,
+            alignment: Alignment.topCenter,
+            child: GestureDetector(
+              onTap: shape.onTap,
+              child: ShroomPin(color: shape.color, size: 30),
+            ),
+          ),
+        );
+      } else if (shape.label != null) {
+        markers.add(
+          Marker(
+            point: shape.labelAnchor != null
+                ? toLatLng(shape.labelAnchor!)
+                : _labelAnchor(shape.geometry),
+            width: 240,
+            height: 32,
+            alignment: Alignment.center,
+            child: Center(
+              child: GestureDetector(
+                onTap: shape.onTap,
+                child: _SpotLabel(shape.label!, shape.color),
+              ),
+            ),
+          ),
+        );
+      }
+    }
+
     return Stack(
       children: [
         _SpotShapesLayer(
@@ -197,60 +260,7 @@ class _ShroomMapState extends State<ShroomMap> {
               if (shape.geometry is! SpotPoint) shape,
           ],
         ),
-        if (pointPins.isNotEmpty)
-          MarkerLayer(
-            markers: [
-              for (final pin in pointPins)
-                Marker(
-                  point: _labelAnchor(pin.geometry),
-                  width: 30,
-                  height: 36,
-                  alignment: Alignment.bottomCenter,
-                  child: GestureDetector(
-                    onTap: pin.onTap,
-                    child: ShroomPin(color: pin.color, size: 30),
-                  ),
-                ),
-            ],
-          ),
-        if (widget.spotShapes.any((s) => s.label != null))
-          MarkerLayer(
-            markers: [
-              for (final shape in widget.spotShapes)
-                if (shape.label != null)
-                  if (shape.spotId == null ||
-                      zonesBySpot.contains(shape.spotId))
-                    Marker(
-                      point: shape.labelAnchor != null
-                          ? toLatLng(shape.labelAnchor!)
-                          : _labelAnchor(shape.geometry),
-                      width: 240,
-                      height: 32,
-                      alignment: Alignment.center,
-                      child: Center(
-                        child: GestureDetector(
-                          onTap: shape.onTap,
-                          child: _SpotLabel(shape.label!, shape.color),
-                        ),
-                      ),
-                    )
-                  else
-                    Marker(
-                      point: shape.labelAnchor != null
-                          ? toLatLng(shape.labelAnchor!)
-                          : _labelAnchor(shape.geometry),
-                      width: 240,
-                      height: 36,
-                      alignment: Alignment.topCenter,
-                      child: Center(
-                        child: GestureDetector(
-                          onTap: shape.onTap,
-                          child: _SpotLabel(shape.label!, shape.color),
-                        ),
-                      ),
-                    ),
-            ],
-          ),
+        if (markers.isNotEmpty) MarkerLayer(markers: markers),
       ],
     );
   }

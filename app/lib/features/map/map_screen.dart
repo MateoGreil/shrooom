@@ -289,7 +289,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       final color = speciesId == null
           ? AppColors.muted
           : SpotPalette.colorFor(speciesId, species);
-      final label = speciesEntry?.label ?? spot.spot.name;
+      final label = spot.spot.name ?? speciesEntry?.name;
       final labelAnchor = boundingBoxCenter(
         spot.parts.map((part) => part.geometry).toList(),
       );
@@ -321,8 +321,9 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             (filter == null || item.find.speciesId == filter))
           Marker(
             point: LatLng(item.find.latitude!, item.find.longitude!),
-            width: 36,
-            height: 36,
+            width: 32,
+            height: 32,
+            alignment: Alignment.topCenter,
             child: GestureDetector(
               onTap: () => _openHarvest(item.find.id),
               child: const ShroomPin(color: AppColors.terra, size: 32),
@@ -371,6 +372,15 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   @override
   Widget build(BuildContext context) {
     ref.listen(spotsProvider, (_, _) => _maybeFitCamera());
+    ref.listen(speciesProvider, (_, next) {
+      final filter = ref.read(mapFilterProvider);
+      final species = next.value;
+      if (filter != null &&
+          species != null &&
+          !species.any((entry) => entry.id == filter)) {
+        ref.read(mapFilterProvider.notifier).set(null);
+      }
+    });
     ref.listen(findsProvider, (_, _) => _maybeFitCamera());
     ref.listen(currentLocationProvider, (_, _) => _maybeFitCamera());
     ref.listen(mapFilterProvider, (_, _) {

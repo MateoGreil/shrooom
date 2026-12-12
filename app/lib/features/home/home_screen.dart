@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
@@ -19,18 +21,51 @@ import '../record/record_controller.dart';
 import '../record/record_flow_screen.dart';
 import '../species/species_screen.dart';
 
-final todayFindsProvider = StreamProvider.autoDispose<List<FindWithDetails>>((
-  ref,
-) {
-  final now = DateTime.now();
-  return ref
-      .watch(findRepositoryProvider)
-      .watchAll()
-      .map(
-        (entries) => entries
-            .where((entry) => DateUtils.isSameDay(entry.find.foundAt, now))
-            .toList(),
-      );
+class CurrentDay extends Notifier<DateTime> {
+  Timer? _timer;
+  AppLifecycleListener? _listener;
+
+  DateTime _dayOf(DateTime moment) =>
+      DateTime(moment.year, moment.month, moment.day);
+
+  void _scheduleNextRefresh() {
+    _timer?.cancel();
+    final now = DateTime.now();
+    final nextMidnight = DateTime(now.year, now.month, now.day + 1);
+    _timer = Timer(nextMidnight.difference(now), () {
+      state = _dayOf(DateTime.now());
+      _scheduleNextRefresh();
+    });
+  }
+
+  void _refresh() {
+    final today = _dayOf(DateTime.now());
+    if (today != state) state = today;
+    _scheduleNextRefresh();
+  }
+
+  @override
+  DateTime build() {
+    ref.onDispose(() {
+      _timer?.cancel();
+      _listener?.dispose();
+    });
+    _scheduleNextRefresh();
+    _listener = AppLifecycleListener(onShow: _refresh);
+    return _dayOf(DateTime.now());
+  }
+}
+
+final currentDayProvider = NotifierProvider.autoDispose<CurrentDay, DateTime>(
+  CurrentDay.new,
+);
+
+final todayFindsProvider = Provider.autoDispose<List<FindWithDetails>>((ref) {
+  final day = ref.watch(currentDayProvider);
+  final finds = ref.watch(findsProvider).value ?? const <FindWithDetails>[];
+  return finds
+      .where((entry) => DateUtils.isSameDay(entry.find.foundAt, day))
+      .toList();
 });
 
 class HomeScreen extends ConsumerWidget {
@@ -39,6 +74,7 @@ class HomeScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
+    final day = ref.watch(currentDayProvider);
     final today = ref.watch(todayFindsProvider);
 
     return Scaffold(
@@ -61,15 +97,11 @@ class HomeScreen extends ConsumerWidget {
                     _BrandRow(title: l10n.appTitle),
                     const SizedBox(height: 16),
                     _GreetingHeader(
-                      eyebrow: _todayEyebrow(context),
+                      eyebrow: _todayEyebrow(context, day),
                       title: l10n.homeGreeting,
                     ),
                     const SizedBox(height: 16),
-                    today.when(
-                      data: (entries) => _TodaySection(entries: entries),
-                      loading: () => const SizedBox.shrink(),
-                      error: (_, _) => const SizedBox.shrink(),
-                    ),
+                    _TodaySection(entries: today),
                   ],
                 ),
               ),
@@ -109,12 +141,9 @@ class HomeScreen extends ConsumerWidget {
     );
   }
 
-  String _todayEyebrow(BuildContext context) {
+  String _todayEyebrow(BuildContext context, DateTime day) {
     final locale = Localizations.localeOf(context).toString();
-    return DateFormat(
-      'EEEE d MMMM',
-      locale,
-    ).format(DateTime.now()).toUpperCase();
+    return DateFormat('EEEE d MMMM', locale).format(day).toUpperCase();
   }
 }
 

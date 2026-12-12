@@ -199,23 +199,15 @@ void main() {
       await tester.pumpAndSettle();
 
       final layers = tester.widgetList<MarkerLayer>(find.byType(MarkerLayer));
-      final pinMarkers = [
-        for (final layer in layers)
-          for (final marker in layer.markers)
-            if (marker.width == 30) marker,
-      ];
-      expect(pinMarkers, hasLength(1));
-      expect(pinMarkers.single.alignment, Alignment.bottomCenter);
-      expect(find.byType(ShroomPin), findsOneWidget);
-
-      final labelMarkers = [
+      final pointMarkers = [
         for (final layer in layers)
           for (final marker in layer.markers)
             if (marker.width == 240) marker,
       ];
-      expect(labelMarkers, hasLength(1));
-      expect(labelMarkers.single.alignment, Alignment.topCenter);
-      expect(labelMarkers.single.height, 36);
+      expect(pointMarkers, hasLength(1));
+      expect(pointMarkers.single.alignment, Alignment.topCenter);
+      expect(pointMarkers.single.height, 70);
+      expect(find.byType(ShroomPin), findsOneWidget);
 
       final pinRect = tester.getRect(find.byType(ShroomPin));
       final labelRect = tester.getRect(find.text('cepe'));
@@ -223,6 +215,13 @@ void main() {
         labelRect.bottom,
         lessThanOrEqualTo(pinRect.top),
         reason: 'le libellé ne recouvre pas le pin',
+      );
+      final realCamera = MapCamera.of(tester.element(find.byType(TileLayer)));
+      final anchorY = realCamera.latLngToScreenOffset(_center).dy;
+      expect(
+        pinRect.bottom,
+        closeTo(anchorY, 2),
+        reason: 'la pointe du pin tombe sur la coordonnée',
       );
     },
   );

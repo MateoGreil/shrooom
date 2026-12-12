@@ -654,6 +654,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Date & time'**
   String get harvestDateLabel;
+
+  /// Location editor in edit mode
+  ///
+  /// In en, this message translates to:
+  /// **'Remove location'**
+  String get editRemoveLocation;
+
+  /// Location editor in edit mode
+  ///
+  /// In en, this message translates to:
+  /// **'Remove this harvest\'s location? The harvest stays in the journal.'**
+  String get editRemoveLocationConfirm;
+
+  /// Species rename merge confirmation
+  ///
+  /// In en, this message translates to:
+  /// **'Merge species?'**
+  String get speciesMergeConfirmTitle;
+
+  /// Species rename merge confirmation
+  ///
+  /// In en, this message translates to:
+  /// **'\"{name}\" already exists. Renaming merges this species into it — all harvests are moved and this name disappears. This cannot be undone.'**
+  String speciesMergeConfirmBody(String name);
+
+  /// Species rename merge confirmation
+  ///
+  /// In en, this message translates to:
+  /// **'Merge'**
+  String get speciesMergeConfirmAction;
 }
 
 class _AppLocalizationsDelegate

@@ -353,6 +353,7 @@ void main() {
     );
 
     await findRepo.delete(find.id);
+    final girolleAgain = await speciesRepo.getOrCreateByName('Girolle');
     final remaining = await spotRepo.watchAll().first;
     expect(
       remaining,
@@ -373,7 +374,7 @@ void main() {
 
     await findRepo.save(
       FindDraft(
-        speciesId: girolle.id,
+        speciesId: girolleAgain.id,
         spotId: null,
         latitude: null,
         longitude: null,
@@ -385,7 +386,7 @@ void main() {
     );
     final cleared = await findRepo.save(
       FindDraft(
-        speciesId: girolle.id,
+        speciesId: girolleAgain.id,
         spotId: null,
         latitude: 48.40,
         longitude: 2.70,

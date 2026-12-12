@@ -129,5 +129,30 @@
   "harvestDateLabel": "Date & time",
   "@harvestDateLabel": {
     "description": "Label of the date & time picker row (record flow step 2 and harvest edit sheet)"
+  },
+  "editRemoveLocation": "Remove location",
+  "@editRemoveLocation": {
+    "description": "Location editor in edit mode"
+  },
+  "editRemoveLocationConfirm": "Remove this harvest's location? The harvest stays in the journal.",
+  "@editRemoveLocationConfirm": {
+    "description": "Location editor in edit mode"
+  },
+  "speciesMergeConfirmTitle": "Merge species?",
+  "@speciesMergeConfirmTitle": {
+    "description": "Species rename merge confirmation"
+  },
+  "speciesMergeConfirmBody": "\"{name}\" already exists. Renaming merges this species into it — all harvests are moved and this name disappears. This cannot be undone.",
+  "@speciesMergeConfirmBody": {
+    "description": "Species rename merge confirmation",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "speciesMergeConfirmAction": "Merge",
+  "@speciesMergeConfirmAction": {
+    "description": "Species rename merge confirmation"
   }
 }

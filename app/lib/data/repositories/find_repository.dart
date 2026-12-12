@@ -74,6 +74,7 @@ class FindRepository {
     query.orderBy([
       OrderingTerm.desc(_db.findsTable.foundAt),
       OrderingTerm.asc(_db.findPhotosTable.createdAt),
+      OrderingTerm.asc(_db.findPhotosTable.rowId),
     ]);
     return query.watch().map(_groupRows);
   }
@@ -89,6 +90,11 @@ class FindRepository {
         _db.findPhotosTable.findId.equalsExp(_db.findsTable.id),
       ),
     ])..where(_db.findsTable.id.equals(findId));
+    query.orderBy([
+      OrderingTerm.desc(_db.findsTable.foundAt),
+      OrderingTerm.asc(_db.findPhotosTable.createdAt),
+      OrderingTerm.asc(_db.findPhotosTable.rowId),
+    ]);
     return query.watch().map(
       (rows) => _groupRows(rows).cast<FindWithDetails?>().firstOrNull,
     );
@@ -108,6 +114,7 @@ class FindRepository {
     query.orderBy([
       OrderingTerm.desc(_db.findsTable.foundAt),
       OrderingTerm.asc(_db.findPhotosTable.createdAt),
+      OrderingTerm.asc(_db.findPhotosTable.rowId),
     ]);
     return query.watch().map(_groupRows);
   }
@@ -126,6 +133,7 @@ class FindRepository {
     query.orderBy([
       OrderingTerm.desc(_db.findsTable.foundAt),
       OrderingTerm.asc(_db.findPhotosTable.createdAt),
+      OrderingTerm.asc(_db.findPhotosTable.rowId),
     ]);
     return query.watch().map(_groupRows);
   }
@@ -206,6 +214,7 @@ class FindRepository {
         _db.findsTable,
       )..where((t) => t.id.equals(findId))).go();
       await _deleteOrphanSpot(find.spotId);
+      await _deleteOrphanSpecies(find.speciesId);
       return rows;
     });
     for (final photo in photos) {

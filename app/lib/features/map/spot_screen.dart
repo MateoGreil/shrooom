@@ -25,20 +25,35 @@ final spotProvider = StreamProvider.autoDispose.family<SpotWithParts?, String>((
   return ref.watch(spotRepositoryProvider).watchById(spotId);
 });
 
-class SpotScreen extends ConsumerWidget {
+class SpotScreen extends ConsumerStatefulWidget {
   const SpotScreen({super.key, required this.spotId});
 
   final String spotId;
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<SpotScreen> createState() => _SpotScreenState();
+}
+
+class _SpotScreenState extends ConsumerState<SpotScreen> {
+  bool _hadSpot = false;
+
+  @override
+  Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    ref.listen<AsyncValue<SpotWithParts?>>(spotProvider(spotId), (_, next) {
+    ref.listen<AsyncValue<SpotWithParts?>>(spotProvider(widget.spotId), (
+      _,
+      next,
+    ) {
       if (next.hasValue && next.value == null) {
-        Navigator.of(context).maybePop();
+        _popIfCurrent();
       }
     });
-    final spot = ref.watch(spotProvider(spotId)).value;
+    final spot = ref.watch(spotProvider(widget.spotId)).value;
+    if (spot != null) {
+      _hadSpot = true;
+    } else if (_hadSpot) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _popIfCurrent());
+    }
     final finds = ref.watch(findsProvider).value ?? const <FindWithDetails>[];
     final allSpots = ref.watch(spotsProvider).value ?? const <SpotWithParts>[];
     final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
@@ -49,7 +64,7 @@ class SpotScreen extends ConsumerWidget {
 
     final harvests = [
       for (final entry in finds)
-        if (entry.find.spotId == spotId) entry,
+        if (entry.find.spotId == widget.spotId) entry,
     ]..sort((a, b) => b.find.foundAt.compareTo(a.find.foundAt));
     final total = harvests.fold<int>(
       0,
@@ -135,9 +150,18 @@ class SpotScreen extends ConsumerWidget {
         ),
       ),
       bottomNavigationBar: ShroomTabBar(
-        onTabTap: () => Navigator.of(context).maybePop(),
+        onTabTap: () =>
+            Navigator.of(context).popUntil((route) => route.isFirst),
       ),
     );
+  }
+
+  void _popIfCurrent() {
+    if (!mounted) return;
+    final route = ModalRoute.of(context);
+    if (route != null && route.isCurrent) {
+      Navigator.of(context).maybePop();
+    }
   }
 
   List<(SpotWithParts, double)> _nearbySpots(
@@ -188,7 +212,7 @@ class SpotScreen extends ConsumerWidget {
     });
     for (final entry in species) {
       if (entry.id == dominantId) {
-        return (entry.label, SpotPalette.colorFor(entry.id, species));
+        return (entry.name, SpotPalette.colorFor(entry.id, species));
       }
     }
     return (spot.spot.name ?? l10n.spotPageTitle, AppColors.muted);
@@ -285,34 +309,39 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
         20,
         20 + MediaQuery.viewInsetsOf(context).bottom,
       ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            l10n.spotEditTitle,
-            style: Theme.of(context).textTheme.titleLarge,
-          ),
-          const SizedBox(height: 14),
-          _SheetLabel(l10n.spotRenameLabel),
-          TextField(controller: _nameController, onSubmitted: (_) => _save()),
-          const SizedBox(height: 10),
-          Row(
-            children: [
-              Expanded(
-                child: PrimaryButton(label: l10n.harvestSave, onPressed: _save),
-              ),
-              const SizedBox(width: 10),
-              TextButton(
-                onPressed: _confirmDelete,
-                child: Text(
-                  l10n.spotDelete,
-                  style: const TextStyle(color: AppColors.terraInk),
+      child: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              l10n.spotEditTitle,
+              style: Theme.of(context).textTheme.titleLarge,
+            ),
+            const SizedBox(height: 14),
+            _SheetLabel(l10n.spotRenameLabel),
+            TextField(controller: _nameController, onSubmitted: (_) => _save()),
+            const SizedBox(height: 10),
+            Row(
+              children: [
+                Expanded(
+                  child: PrimaryButton(
+                    label: l10n.harvestSave,
+                    onPressed: _save,
+                  ),
                 ),
-              ),
-            ],
-          ),
-        ],
+                const SizedBox(width: 10),
+                TextButton(
+                  onPressed: _confirmDelete,
+                  child: Text(
+                    l10n.spotDelete,
+                    style: const TextStyle(color: AppColors.terraInk),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

@@ -120,9 +120,35 @@ class SpeciesScreen extends ConsumerWidget {
     );
     final trimmed = newName?.trim();
     if (trimmed == null || trimmed.isEmpty || trimmed == speciesName) return;
-    final effectiveId = await ref
-        .read(speciesRepositoryProvider)
-        .rename(speciesId, trimmed);
+    final repo = ref.read(speciesRepositoryProvider);
+    final existing = await repo.suggest(trimmed).first;
+    if (!context.mounted) return;
+    final clashes = existing.any(
+      (entry) =>
+          entry.name.toLowerCase() == trimmed.toLowerCase() &&
+          entry.id != speciesId,
+    );
+    if (clashes) {
+      final confirmed = await showDialog<bool>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: Text(l10n.speciesMergeConfirmTitle),
+          content: Text(l10n.speciesMergeConfirmBody(trimmed)),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              child: Text(l10n.actionCancel),
+            ),
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, true),
+              child: Text(l10n.speciesMergeConfirmAction),
+            ),
+          ],
+        ),
+      );
+      if (confirmed != true || !context.mounted) return;
+    }
+    final effectiveId = await repo.rename(speciesId, trimmed);
     if (!context.mounted) return;
     if (effectiveId != speciesId) {
       Navigator.of(context).maybePop();
@@ -213,7 +239,8 @@ class SpeciesScreen extends ConsumerWidget {
         ),
       ),
       bottomNavigationBar: ShroomTabBar(
-        onTabTap: () => Navigator.of(context).maybePop(),
+        onTabTap: () =>
+            Navigator.of(context).popUntil((route) => route.isFirst),
       ),
     );
   }

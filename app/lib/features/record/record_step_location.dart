@@ -154,6 +154,29 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     );
   }
 
+  Future<void> _removeLocation() async {
+    final l10n = AppLocalizations.of(context);
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) => AlertDialog(
+        title: Text(l10n.editRemoveLocation),
+        content: Text(l10n.editRemoveLocationConfirm),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, false),
+            child: Text(l10n.actionCancel),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(dialogContext, true),
+            child: Text(l10n.editRemoveLocation),
+          ),
+        ],
+      ),
+    );
+    if (confirmed != true || !mounted) return;
+    await _save(skipLocation: true);
+  }
+
   Future<void> _save({bool skipLocation = false}) async {
     if (_saving) return;
     final l10n = AppLocalizations.of(context);
@@ -249,7 +272,11 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
         const SizedBox(height: 6),
         Center(
           child: TextButton(
-            onPressed: _saving ? null : () => _save(skipLocation: true),
+            onPressed: _saving
+                ? null
+                : (widget.onConfirm != null
+                      ? _removeLocation
+                      : () => _save(skipLocation: true)),
             style: TextButton.styleFrom(
               foregroundColor: AppColors.terraInk,
               textStyle: const TextStyle(
@@ -258,7 +285,11 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
                 fontWeight: FontWeight.w800,
               ),
             ),
-            child: Text(l10n.recordSkipLocation),
+            child: Text(
+              widget.onConfirm != null
+                  ? l10n.editRemoveLocation
+                  : l10n.recordSkipLocation,
+            ),
           ),
         ),
         const SizedBox(height: 2),

@@ -209,10 +209,6 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('5'));
     await tester.pumpAndSettle();
-    final all15 = find.text('15');
-    debugPrint(
-      'ALL15 count=${all15.evaluate().length} rects=${[for (var i = 0; i < all15.evaluate().length; i++) tester.getRect(all15.at(i)).toString()]}',
-    );
 
     await tester.tap(find.text('OK'));
     await tester.pumpAndSettle();

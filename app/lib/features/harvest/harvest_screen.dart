@@ -16,6 +16,7 @@ import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/buttons.dart';
 import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/quantity_stepper.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../core/geometry/geometry_ops.dart';
 import '../record/record_controller.dart';
@@ -309,96 +310,91 @@ class _HarvestEditSheetState extends State<HarvestEditSheet> {
         20,
         20 + MediaQuery.viewInsetsOf(context).bottom,
       ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            l10n.harvestEditTitle,
-            style: Theme.of(context).textTheme.titleLarge,
-          ),
-          const SizedBox(height: 14),
-          _SheetLabel(l10n.harvestSpeciesLabel),
-          TextField(controller: _nameController, onSubmitted: (_) => _save()),
-          const SizedBox(height: 10),
-          _SheetLabel(l10n.harvestDateLabel),
-          InkWell(
-            onTap: _pickFoundAt,
-            borderRadius: BorderRadius.circular(10),
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-              decoration: BoxDecoration(
-                color: AppColors.surfaceAlt,
-                borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: AppColors.line),
-              ),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      DateFormat(
-                        'EEE d MMMM · HH:mm',
-                        l10n.localeName,
-                      ).format(_foundAt.value),
-                      style: const TextStyle(
-                        fontSize: 15,
-                        fontWeight: FontWeight.w700,
-                        color: AppColors.ink,
+      child: SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              l10n.harvestEditTitle,
+              style: Theme.of(context).textTheme.titleLarge,
+            ),
+            const SizedBox(height: 14),
+            _SheetLabel(l10n.harvestSpeciesLabel),
+            TextField(controller: _nameController, onSubmitted: (_) => _save()),
+            const SizedBox(height: 10),
+            _SheetLabel(l10n.harvestDateLabel),
+            InkWell(
+              onTap: _pickFoundAt,
+              borderRadius: BorderRadius.circular(10),
+              child: Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 10,
+                ),
+                decoration: BoxDecoration(
+                  color: AppColors.surfaceAlt,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(color: AppColors.line),
+                ),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        DateFormat(
+                          'EEE d MMMM · HH:mm',
+                          l10n.localeName,
+                        ).format(_foundAt.value),
+                        style: const TextStyle(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
+                          color: AppColors.ink,
+                        ),
                       ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
-          ),
-          const SizedBox(height: 14),
-          _SheetLabel(l10n.harvestQuantity),
-          Row(
-            children: [
-              IconButton(
-                onPressed: _quantity.value > 1 ? () => _quantity.value-- : null,
-                icon: const Icon(Icons.remove),
-              ),
-              ValueListenableBuilder<int>(
+            const SizedBox(height: 14),
+            _SheetLabel(l10n.harvestQuantity),
+            Align(
+              alignment: Alignment.centerLeft,
+              child: ValueListenableBuilder<int>(
                 valueListenable: _quantity,
-                builder: (context, value, _) => Text(
-                  l10n.harvestQuantityValue(value),
-                  style: const TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.w800,
-                    color: AppColors.ink,
+                builder: (context, value, _) => QuantityStepper(
+                  value: value,
+                  onChanged: (next) => _quantity.value = next,
+                ),
+              ),
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: Text(l10n.harvestUncertainLabel),
+              value: _uncertain.value,
+              onChanged: (value) => setState(() => _uncertain.value = value),
+            ),
+            const SizedBox(height: 10),
+            Row(
+              children: [
+                Expanded(
+                  child: PrimaryButton(
+                    label: l10n.harvestSave,
+                    onPressed: _save,
                   ),
                 ),
-              ),
-              IconButton(
-                onPressed: () => _quantity.value++,
-                icon: const Icon(Icons.add),
-              ),
-            ],
-          ),
-          SwitchListTile(
-            contentPadding: EdgeInsets.zero,
-            title: Text(l10n.harvestUncertainLabel),
-            value: _uncertain.value,
-            onChanged: (value) => setState(() => _uncertain.value = value),
-          ),
-          const SizedBox(height: 10),
-          Row(
-            children: [
-              Expanded(
-                child: PrimaryButton(label: l10n.harvestSave, onPressed: _save),
-              ),
-              const SizedBox(width: 10),
-              TextButton(
-                onPressed: _confirmDelete,
-                child: Text(
-                  l10n.harvestDelete,
-                  style: const TextStyle(color: AppColors.terraInk),
+                const SizedBox(width: 10),
+                TextButton(
+                  onPressed: _confirmDelete,
+                  child: Text(
+                    l10n.harvestDelete,
+                    style: const TextStyle(color: AppColors.terraInk),
+                  ),
                 ),
-              ),
-            ],
-          ),
-        ],
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

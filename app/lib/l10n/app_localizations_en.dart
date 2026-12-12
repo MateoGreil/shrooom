@@ -322,4 +322,22 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get harvestDateLabel => 'Date & time';
+
+  @override
+  String get editRemoveLocation => 'Remove location';
+
+  @override
+  String get editRemoveLocationConfirm =>
+      'Remove this harvest\'s location? The harvest stays in the journal.';
+
+  @override
+  String get speciesMergeConfirmTitle => 'Merge species?';
+
+  @override
+  String speciesMergeConfirmBody(String name) {
+    return '\"$name\" already exists. Renaming merges this species into it — all harvests are moved and this name disappears. This cannot be undone.';
+  }
+
+  @override
+  String get speciesMergeConfirmAction => 'Merge';
 }
