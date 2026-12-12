@@ -13,6 +13,7 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../species/species_screen.dart';
+import 'catalog_favorite_button.dart';
 import 'edibility_presentation.dart';
 
 class SpeciesSheetScreen extends ConsumerWidget {
@@ -106,8 +107,17 @@ class _SheetView extends StatelessWidget {
         30,
       ),
       children: [
-        const Row(children: [ShroomBackButton()]),
-        const SizedBox(height: 15),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            const ShroomBackButton(),
+            CatalogFavoriteButton(
+              speciesId: sheet.id,
+              speciesName: sheet.displayName,
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
         Text(
           sheet.displayName,
           style: Theme.of(context).textTheme.headlineSmall,

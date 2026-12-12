@@ -2398,6 +2398,175 @@ class FindPhotosTableCompanion extends UpdateCompanion<FindPhotoEntry> {
   }
 }
 
+class $CatalogFavoritesTableTable extends CatalogFavoritesTable
+    with TableInfo<$CatalogFavoritesTableTable, CatalogFavoriteEntry> {
+  @override
+  final GeneratedDatabase attachedDatabase;
+  final String? _alias;
+  $CatalogFavoritesTableTable(this.attachedDatabase, [this._alias]);
+  static const VerificationMeta _speciesIdMeta = const VerificationMeta(
+    'speciesId',
+  );
+  @override
+  late final GeneratedColumn<String> speciesId = GeneratedColumn<String>(
+    'species_id',
+    aliasedName,
+    false,
+    type: DriftSqlType.string,
+    requiredDuringInsert: true,
+  );
+  @override
+  List<GeneratedColumn> get $columns => [speciesId];
+  @override
+  String get aliasedName => _alias ?? actualTableName;
+  @override
+  String get actualTableName => $name;
+  static const String $name = 'catalog_favorites_table';
+  @override
+  VerificationContext validateIntegrity(
+    Insertable<CatalogFavoriteEntry> instance, {
+    bool isInserting = false,
+  }) {
+    final context = VerificationContext();
+    final data = instance.toColumns(true);
+    if (data.containsKey('species_id')) {
+      context.handle(
+        _speciesIdMeta,
+        speciesId.isAcceptableOrUnknown(data['species_id']!, _speciesIdMeta),
+      );
+    } else if (isInserting) {
+      context.missing(_speciesIdMeta);
+    }
+    return context;
+  }
+
+  @override
+  Set<GeneratedColumn> get $primaryKey => {speciesId};
+  @override
+  CatalogFavoriteEntry map(Map<String, dynamic> data, {String? tablePrefix}) {
+    final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
+    return CatalogFavoriteEntry(
+      speciesId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}species_id'],
+      )!,
+    );
+  }
+
+  @override
+  $CatalogFavoritesTableTable createAlias(String alias) {
+    return $CatalogFavoritesTableTable(attachedDatabase, alias);
+  }
+}
+
+class CatalogFavoriteEntry extends DataClass
+    implements Insertable<CatalogFavoriteEntry> {
+  final String speciesId;
+  const CatalogFavoriteEntry({required this.speciesId});
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    map['species_id'] = Variable<String>(speciesId);
+    return map;
+  }
+
+  CatalogFavoritesTableCompanion toCompanion(bool nullToAbsent) {
+    return CatalogFavoritesTableCompanion(speciesId: Value(speciesId));
+  }
+
+  factory CatalogFavoriteEntry.fromJson(
+    Map<String, dynamic> json, {
+    ValueSerializer? serializer,
+  }) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return CatalogFavoriteEntry(
+      speciesId: serializer.fromJson<String>(json['speciesId']),
+    );
+  }
+  @override
+  Map<String, dynamic> toJson({ValueSerializer? serializer}) {
+    serializer ??= driftRuntimeOptions.defaultSerializer;
+    return <String, dynamic>{'speciesId': serializer.toJson<String>(speciesId)};
+  }
+
+  CatalogFavoriteEntry copyWith({String? speciesId}) =>
+      CatalogFavoriteEntry(speciesId: speciesId ?? this.speciesId);
+  CatalogFavoriteEntry copyWithCompanion(CatalogFavoritesTableCompanion data) {
+    return CatalogFavoriteEntry(
+      speciesId: data.speciesId.present ? data.speciesId.value : this.speciesId,
+    );
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('CatalogFavoriteEntry(')
+          ..write('speciesId: $speciesId')
+          ..write(')'))
+        .toString();
+  }
+
+  @override
+  int get hashCode => speciesId.hashCode;
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      (other is CatalogFavoriteEntry && other.speciesId == this.speciesId);
+}
+
+class CatalogFavoritesTableCompanion
+    extends UpdateCompanion<CatalogFavoriteEntry> {
+  final Value<String> speciesId;
+  final Value<int> rowid;
+  const CatalogFavoritesTableCompanion({
+    this.speciesId = const Value.absent(),
+    this.rowid = const Value.absent(),
+  });
+  CatalogFavoritesTableCompanion.insert({
+    required String speciesId,
+    this.rowid = const Value.absent(),
+  }) : speciesId = Value(speciesId);
+  static Insertable<CatalogFavoriteEntry> custom({
+    Expression<String>? speciesId,
+    Expression<int>? rowid,
+  }) {
+    return RawValuesInsertable({
+      if (speciesId != null) 'species_id': speciesId,
+      if (rowid != null) 'rowid': rowid,
+    });
+  }
+
+  CatalogFavoritesTableCompanion copyWith({
+    Value<String>? speciesId,
+    Value<int>? rowid,
+  }) {
+    return CatalogFavoritesTableCompanion(
+      speciesId: speciesId ?? this.speciesId,
+      rowid: rowid ?? this.rowid,
+    );
+  }
+
+  @override
+  Map<String, Expression> toColumns(bool nullToAbsent) {
+    final map = <String, Expression>{};
+    if (speciesId.present) {
+      map['species_id'] = Variable<String>(speciesId.value);
+    }
+    if (rowid.present) {
+      map['rowid'] = Variable<int>(rowid.value);
+    }
+    return map;
+  }
+
+  @override
+  String toString() {
+    return (StringBuffer('CatalogFavoritesTableCompanion(')
+          ..write('speciesId: $speciesId, ')
+          ..write('rowid: $rowid')
+          ..write(')'))
+        .toString();
+  }
+}
+
 abstract class _$AppDatabase extends GeneratedDatabase {
   _$AppDatabase(QueryExecutor e) : super(e);
   $AppDatabaseManager get managers => $AppDatabaseManager(this);
@@ -2410,6 +2579,8 @@ abstract class _$AppDatabase extends GeneratedDatabase {
   late final $FindPhotosTableTable findPhotosTable = $FindPhotosTableTable(
     this,
   );
+  late final $CatalogFavoritesTableTable catalogFavoritesTable =
+      $CatalogFavoritesTableTable(this);
   @override
   Iterable<TableInfo<Table, Object?>> get allTables =>
       allSchemaEntities.whereType<TableInfo<Table, Object?>>();
@@ -2421,6 +2592,7 @@ abstract class _$AppDatabase extends GeneratedDatabase {
     spotPartVerticesTable,
     findsTable,
     findPhotosTable,
+    catalogFavoritesTable,
   ];
   @override
   StreamQueryUpdateRules get streamUpdateRules => const StreamQueryUpdateRules([
@@ -4811,6 +4983,161 @@ typedef $$FindPhotosTableTableProcessedTableManager =
       FindPhotoEntry,
       PrefetchHooks Function({bool findId})
     >;
+typedef $$CatalogFavoritesTableTableCreateCompanionBuilder =
+    CatalogFavoritesTableCompanion Function({
+      required String speciesId,
+      Value<int> rowid,
+    });
+typedef $$CatalogFavoritesTableTableUpdateCompanionBuilder =
+    CatalogFavoritesTableCompanion Function({
+      Value<String> speciesId,
+      Value<int> rowid,
+    });
+
+class $$CatalogFavoritesTableTableFilterComposer
+    extends Composer<_$AppDatabase, $CatalogFavoritesTableTable> {
+  $$CatalogFavoritesTableTableFilterComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnFilters<String> get speciesId => $composableBuilder(
+    column: $table.speciesId,
+    builder: (column) => ColumnFilters(column),
+  );
+}
+
+class $$CatalogFavoritesTableTableOrderingComposer
+    extends Composer<_$AppDatabase, $CatalogFavoritesTableTable> {
+  $$CatalogFavoritesTableTableOrderingComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  ColumnOrderings<String> get speciesId => $composableBuilder(
+    column: $table.speciesId,
+    builder: (column) => ColumnOrderings(column),
+  );
+}
+
+class $$CatalogFavoritesTableTableAnnotationComposer
+    extends Composer<_$AppDatabase, $CatalogFavoritesTableTable> {
+  $$CatalogFavoritesTableTableAnnotationComposer({
+    required super.$db,
+    required super.$table,
+    super.joinBuilder,
+    super.$addJoinBuilderToRootComposer,
+    super.$removeJoinBuilderFromRootComposer,
+  });
+  GeneratedColumn<String> get speciesId =>
+      $composableBuilder(column: $table.speciesId, builder: (column) => column);
+}
+
+class $$CatalogFavoritesTableTableTableManager
+    extends
+        RootTableManager<
+          _$AppDatabase,
+          $CatalogFavoritesTableTable,
+          CatalogFavoriteEntry,
+          $$CatalogFavoritesTableTableFilterComposer,
+          $$CatalogFavoritesTableTableOrderingComposer,
+          $$CatalogFavoritesTableTableAnnotationComposer,
+          $$CatalogFavoritesTableTableCreateCompanionBuilder,
+          $$CatalogFavoritesTableTableUpdateCompanionBuilder,
+          (
+            CatalogFavoriteEntry,
+            BaseReferences<
+              _$AppDatabase,
+              $CatalogFavoritesTableTable,
+              CatalogFavoriteEntry
+            >,
+          ),
+          CatalogFavoriteEntry,
+          PrefetchHooks Function()
+        > {
+  $$CatalogFavoritesTableTableTableManager(
+    _$AppDatabase db,
+    $CatalogFavoritesTableTable table,
+  ) : super(
+        TableManagerState(
+          db: db,
+          table: table,
+          createFilteringComposer: () =>
+              $$CatalogFavoritesTableTableFilterComposer(
+                $db: db,
+                $table: table,
+              ),
+          createOrderingComposer: () =>
+              $$CatalogFavoritesTableTableOrderingComposer(
+                $db: db,
+                $table: table,
+              ),
+          createComputedFieldComposer: () =>
+              $$CatalogFavoritesTableTableAnnotationComposer(
+                $db: db,
+                $table: table,
+              ),
+          updateCompanionCallback:
+              ({
+                Value<String> speciesId = const Value.absent(),
+                Value<int> rowid = const Value.absent(),
+              }) => CatalogFavoritesTableCompanion(
+                speciesId: speciesId,
+                rowid: rowid,
+              ),
+          createCompanionCallback:
+              ({
+                required String speciesId,
+                Value<int> rowid = const Value.absent(),
+              }) => CatalogFavoritesTableCompanion.insert(
+                speciesId: speciesId,
+                rowid: rowid,
+              ),
+          withReferenceMapper: (p0) => p0
+              .map(
+                (e) => (
+                  e.readTable<
+                    $CatalogFavoritesTableTable,
+                    CatalogFavoriteEntry
+                  >(table),
+                  BaseReferences<
+                    _$AppDatabase,
+                    $CatalogFavoritesTableTable,
+                    CatalogFavoriteEntry
+                  >(db, table, e),
+                ),
+              )
+              .toList(),
+          prefetchHooksCallback: null,
+        ),
+      );
+}
+
+typedef $$CatalogFavoritesTableTableProcessedTableManager =
+    ProcessedTableManager<
+      _$AppDatabase,
+      $CatalogFavoritesTableTable,
+      CatalogFavoriteEntry,
+      $$CatalogFavoritesTableTableFilterComposer,
+      $$CatalogFavoritesTableTableOrderingComposer,
+      $$CatalogFavoritesTableTableAnnotationComposer,
+      $$CatalogFavoritesTableTableCreateCompanionBuilder,
+      $$CatalogFavoritesTableTableUpdateCompanionBuilder,
+      (
+        CatalogFavoriteEntry,
+        BaseReferences<
+          _$AppDatabase,
+          $CatalogFavoritesTableTable,
+          CatalogFavoriteEntry
+        >,
+      ),
+      CatalogFavoriteEntry,
+      PrefetchHooks Function()
+    >;
 
 class $AppDatabaseManager {
   final _$AppDatabase _db;
@@ -4827,4 +5154,6 @@ class $AppDatabaseManager {
       $$FindsTableTableTableManager(_db, _db.findsTable);
   $$FindPhotosTableTableTableManager get findPhotosTable =>
       $$FindPhotosTableTableTableManager(_db, _db.findPhotosTable);
+  $$CatalogFavoritesTableTableTableManager get catalogFavoritesTable =>
+      $$CatalogFavoritesTableTableTableManager(_db, _db.catalogFavoritesTable);
 }

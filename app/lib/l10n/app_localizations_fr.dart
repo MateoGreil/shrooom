@@ -374,6 +374,27 @@ class AppLocalizationsFr extends AppLocalizations {
   String get catalogueFilterInSeason => 'De saison';
 
   @override
+  String get catalogueFilterFavorites => 'Favoris';
+
+  @override
+  String catalogueAddFavorite(String species) {
+    return 'Ajouter $species aux favoris';
+  }
+
+  @override
+  String catalogueRemoveFavorite(String species) {
+    return 'Retirer $species des favoris';
+  }
+
+  @override
+  String get catalogueFavoriteSaveError =>
+      'Impossible de modifier les favoris. Réessayez.';
+
+  @override
+  String get catalogueFavoritesEmpty =>
+      'Aucun favori pour le moment. Touchez l’étoile d’une espèce pour l’ajouter.';
+
+  @override
   String get catalogueEmpty => 'Aucune espèce ne correspond à la recherche.';
 
   @override

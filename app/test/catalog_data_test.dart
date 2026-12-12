@@ -87,6 +87,32 @@ void main() {
       );
     });
 
+    test('the favorites filter combines with all other criteria', () {
+      const favorites = {'amanita-phalloides', 'boletus-edulis'};
+      final query = const CatalogQuery()
+          .withFavoritesOnly(true)
+          .withSearch('oronge')
+          .withInSeason(true)
+          .withEdibility(CatalogEdibility.deadly);
+
+      expect(query.isActive, isTrue);
+      expect(
+        filterCatalog(
+          catalogue,
+          query,
+          7,
+          favoriteIds: favorites,
+        ).map((entry) => entry.id),
+        ['amanita-phalloides'],
+      );
+      expect(
+        filterCatalog(catalogue, query, 1, favoriteIds: favorites),
+        isEmpty,
+      );
+      expect(filterCatalog(catalogue, query, 7), isEmpty);
+      expect(query.withEdibility(null).favoritesOnly, isTrue);
+    });
+
     test('filters by edibility and by the current month', () {
       expect(
         filterCatalog(

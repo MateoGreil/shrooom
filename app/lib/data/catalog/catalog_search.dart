@@ -44,26 +44,47 @@ String foldText(String text) {
 }
 
 class CatalogQuery {
-  const CatalogQuery({this.search = '', this.edibility, this.inSeason = false});
+  const CatalogQuery({
+    this.search = '',
+    this.edibility,
+    this.inSeason = false,
+    this.favoritesOnly = false,
+  });
 
   final String search;
   final CatalogEdibility? edibility;
   final bool inSeason;
+  final bool favoritesOnly;
 
   bool get isActive =>
-      search.trim().isNotEmpty || edibility != null || inSeason;
+      search.trim().isNotEmpty ||
+      edibility != null ||
+      inSeason ||
+      favoritesOnly;
 
-  CatalogQuery withSearch(String value) =>
-      CatalogQuery(search: value, edibility: edibility, inSeason: inSeason);
+  CatalogQuery withSearch(String value) => _copyWith(search: value);
 
-  CatalogQuery withEdibility(CatalogEdibility? value) => CatalogQuery(
-    search: search,
-    edibility: value == edibility ? null : value,
-    inSeason: inSeason,
+  CatalogQuery withEdibility(CatalogEdibility? value) => _copyWith(
+    edibility: value,
+    clearEdibility: value == null || value == edibility,
   );
 
-  CatalogQuery withInSeason(bool value) =>
-      CatalogQuery(search: search, edibility: edibility, inSeason: value);
+  CatalogQuery withInSeason(bool value) => _copyWith(inSeason: value);
+
+  CatalogQuery withFavoritesOnly(bool value) => _copyWith(favoritesOnly: value);
+
+  CatalogQuery _copyWith({
+    String? search,
+    CatalogEdibility? edibility,
+    bool? inSeason,
+    bool? favoritesOnly,
+    bool clearEdibility = false,
+  }) => CatalogQuery(
+    search: search ?? this.search,
+    edibility: clearEdibility ? null : edibility ?? this.edibility,
+    inSeason: inSeason ?? this.inSeason,
+    favoritesOnly: favoritesOnly ?? this.favoritesOnly,
+  );
 }
 
 String searchTerms(CatalogSpecies species) {
@@ -76,15 +97,18 @@ String searchTerms(CatalogSpecies species) {
 List<CatalogSpecies> filterCatalog(
   List<CatalogSpecies> species,
   CatalogQuery query,
-  int currentMonth,
-) {
+  int currentMonth, {
+  Set<String> favoriteIds = const {},
+}) {
   final terms = foldText(query.search)
       .split(RegExp(r'\s+'))
       .where((term) => term.isNotEmpty)
       .toList();
   return [
     for (final entry in species)
-      if (_matches(entry, query, currentMonth, terms)) entry,
+      if ((!query.favoritesOnly || favoriteIds.contains(entry.id)) &&
+          _matches(entry, query, currentMonth, terms))
+        entry,
   ];
 }
 

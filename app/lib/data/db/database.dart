@@ -89,6 +89,14 @@ class FindPhotosTable extends Table {
   Set<Column> get primaryKey => {id};
 }
 
+@DataClassName('CatalogFavoriteEntry')
+class CatalogFavoritesTable extends Table {
+  TextColumn get speciesId => text()();
+
+  @override
+  Set<Column> get primaryKey => {speciesId};
+}
+
 @DriftDatabase(
   tables: [
     SpeciesTable,
@@ -97,6 +105,7 @@ class FindPhotosTable extends Table {
     SpotPartVerticesTable,
     FindsTable,
     FindPhotosTable,
+    CatalogFavoritesTable,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -108,13 +117,14 @@ class AppDatabase extends _$AppDatabase {
   final PhotoStore? photoStore;
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
-    onUpgrade: (migrator, from, to) async {
-      if (from < 2) await transaction(_purgeLegacySpecies);
-    },
+    onUpgrade: (migrator, from, to) => transaction(() async {
+      if (from < 2) await _purgeLegacySpecies();
+      if (from < 3) await migrator.createTable(catalogFavoritesTable);
+    }),
     beforeOpen: (details) async {
       await customStatement('PRAGMA foreign_keys = ON');
       final store = photoStore;

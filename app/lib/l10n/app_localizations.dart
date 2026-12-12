@@ -723,6 +723,36 @@ abstract class AppLocalizations {
   /// **'De saison'**
   String get catalogueFilterInSeason;
 
+  /// No description provided for @catalogueFilterFavorites.
+  ///
+  /// In fr, this message translates to:
+  /// **'Favoris'**
+  String get catalogueFilterFavorites;
+
+  /// No description provided for @catalogueAddFavorite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajouter {species} aux favoris'**
+  String catalogueAddFavorite(String species);
+
+  /// No description provided for @catalogueRemoveFavorite.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer {species} des favoris'**
+  String catalogueRemoveFavorite(String species);
+
+  /// No description provided for @catalogueFavoriteSaveError.
+  ///
+  /// In fr, this message translates to:
+  /// **'Impossible de modifier les favoris. Réessayez.'**
+  String get catalogueFavoriteSaveError;
+
+  /// No description provided for @catalogueFavoritesEmpty.
+  ///
+  /// In fr, this message translates to:
+  /// **'Aucun favori pour le moment. Touchez l’étoile d’une espèce pour l’ajouter.'**
+  String get catalogueFavoritesEmpty;
+
   /// No description provided for @catalogueEmpty.
   ///
   /// In fr, this message translates to:

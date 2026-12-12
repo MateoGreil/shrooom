@@ -212,7 +212,16 @@ void main() {
 
       await tester.tap(find.widgetWithText(FilterChip, 'Toutes'));
       await tester.pumpAndSettle();
-      await tester.tap(find.widgetWithText(FilterChip, 'De saison'));
+      final inSeason = find.widgetWithText(FilterChip, 'De saison');
+      await tester.scrollUntilVisible(
+        inSeason,
+        220,
+        scrollable: find.ancestor(
+          of: find.widgetWithText(FilterChip, 'Toutes'),
+          matching: find.byType(Scrollable),
+        ),
+      );
+      await tester.tap(inSeason);
       await tester.pumpAndSettle();
       expect(find.text('Amanite phalloïde'), findsOneWidget);
       expect(find.text('Cèpe de Bordeaux'), findsNothing);
@@ -220,6 +229,113 @@ void main() {
       await close(tester);
     },
   );
+
+  testWidgets(
+    'stars in the list combine with the favorites filter and search',
+    (tester) async {
+      await openCatalogue(tester);
+      final favorites = find.widgetWithText(FilterChip, 'Favoris');
+
+      await tester.tap(favorites);
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Aucun favori'), findsOneWidget);
+
+      await tester.tap(favorites);
+      await tester.pumpAndSettle();
+      await tester.tap(find.byTooltip('Ajouter Amanite phalloïde aux favoris'));
+      await tester.pumpAndSettle();
+      expect(find.text('Mes champignons'), findsOneWidget);
+      expect(
+        find.byTooltip('Retirer Amanite phalloïde des favoris'),
+        findsOneWidget,
+      );
+      expect(
+        find.byTooltip('Ajouter Cèpe de Bordeaux aux favoris'),
+        findsOneWidget,
+      );
+
+      await tester.tap(favorites);
+      await tester.pumpAndSettle();
+      expect(find.text('Amanite phalloïde'), findsOneWidget);
+      expect(find.text('Cèpe de Bordeaux'), findsNothing);
+
+      final search = find.byWidgetPredicate(
+        (widget) =>
+            widget is TextField &&
+            widget.decoration?.hintText == 'Rechercher un nom…',
+      );
+      await tester.enterText(search, 'cepe');
+      await tester.pumpAndSettle();
+      expect(find.text('Amanite phalloïde'), findsNothing);
+      expect(
+        find.text('Aucune espèce ne correspond à la recherche.'),
+        findsOneWidget,
+      );
+
+      await tester.enterText(search, '');
+      await tester.pumpAndSettle();
+      await tester.tap(find.byTooltip('Retirer Amanite phalloïde des favoris'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('Aucun favori'), findsOneWidget);
+
+      await close(tester);
+    },
+  );
+
+  testWidgets('a favorite added in a sheet updates the catalogue on return', (
+    tester,
+  ) async {
+    await openCatalogue(tester);
+
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Ajouter Amanite phalloïde aux favoris'));
+    await tester.pumpAndSettle();
+    expect(
+      find.byTooltip('Retirer Amanite phalloïde des favoris'),
+      findsOneWidget,
+    );
+
+    await tester.binding.handlePopRoute();
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(FilterChip, 'Favoris'));
+    await tester.pumpAndSettle();
+    expect(find.text('Amanite phalloïde'), findsOneWidget);
+    expect(find.text('Cèpe de Bordeaux'), findsNothing);
+    expect(
+      find.byTooltip('Retirer Amanite phalloïde des favoris'),
+      findsOneWidget,
+    );
+
+    await close(tester);
+  });
+
+  testWidgets('the harvest picker can filter to the same favorites', (
+    tester,
+  ) async {
+    await openCatalogue(tester);
+    await tester.tap(find.byTooltip('Ajouter Amanite phalloïde aux favoris'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Accueil'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Enregistrer un champignon'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Continuer'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Choisir une espèce'));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.widgetWithText(FilterChip, 'Favoris'));
+    await tester.pumpAndSettle();
+    expect(find.text('Amanite phalloïde'), findsOneWidget);
+    expect(find.text('Cèpe de Bordeaux'), findsNothing);
+    await tester.tap(find.text('Amanite phalloïde'));
+    await tester.pumpAndSettle();
+    expect(find.text('Continuer'), findsOneWidget);
+    expect(find.text('Amanite phalloïde'), findsOneWidget);
+
+    await close(tester);
+  });
 
   testWidgets('a sheet prioritizes the danger and shows the French sources', (
     tester,

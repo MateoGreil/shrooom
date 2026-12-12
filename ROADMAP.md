@@ -43,7 +43,7 @@ Le parcours d'enregistrement d'un champignon qu'on vient de trouver, dans cet or
 
 ### 💡 Journal — Mes champignons
 
-- **Espèces** : catalogue hors ligne, avec recherche et filtres. Chaque fiche affiche les informations disponibles (photos, description, habitat, saison, comestibilité) et leurs sources. Les extraits Wikipédia gardent leur mise en forme éditoriale et leurs liens ; les pages liées s’ouvrent dans le navigateur.
+- **Espèces** : catalogue hors ligne, avec recherche et filtres. Les espèces peuvent être mises en favoris et retrouvées avec le filtre **Favoris**, y compris lors de la saisie d’une récolte. Chaque fiche affiche les informations disponibles (photos, description, habitat, saison, comestibilité) et leurs sources. Les extraits Wikipédia gardent leur mise en forme éditoriale et leurs liens ; les pages liées s’ouvrent dans le navigateur.
 - **Récoltes** : trouvailles personnelles par date, avec compteurs et mention « Peut-être ? » sur les identifications incertaines.
 - Depuis une fiche, accès à ses récoltes de cette espèce et à la carte filtrée sur l'espèce.
 

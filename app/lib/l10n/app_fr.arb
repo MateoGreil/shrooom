@@ -191,6 +191,21 @@
   "catalogueSearchHint": "Rechercher un nom…",
   "catalogueFilterAll": "Toutes",
   "catalogueFilterInSeason": "De saison",
+  "catalogueFilterFavorites": "Favoris",
+  "catalogueAddFavorite": "Ajouter {species} aux favoris",
+  "@catalogueAddFavorite": {
+    "placeholders": {
+      "species": {"type": "String"}
+    }
+  },
+  "catalogueRemoveFavorite": "Retirer {species} des favoris",
+  "@catalogueRemoveFavorite": {
+    "placeholders": {
+      "species": {"type": "String"}
+    }
+  },
+  "catalogueFavoriteSaveError": "Impossible de modifier les favoris. Réessayez.",
+  "catalogueFavoritesEmpty": "Aucun favori pour le moment. Touchez l’étoile d’une espèce pour l’ajouter.",
   "catalogueEmpty": "Aucune espèce ne correspond à la recherche.",
   "catalogueLoadError": "Le guide des espèces n’a pas pu être chargé.",
   "edibilityEdible": "Comestible",

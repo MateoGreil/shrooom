@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/theme/app_colors.dart';
+import '../../data/catalog/catalog_favorites_repository.dart';
 import '../../data/catalog/catalog_model.dart';
 import '../../data/catalog/catalog_repository.dart';
 import '../../data/catalog/catalog_search.dart';
@@ -9,6 +10,7 @@ import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/search_field.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_back_button.dart';
+import 'catalog_favorite_button.dart';
 import 'edibility_presentation.dart';
 import 'species_sheet_screen.dart';
 
@@ -94,6 +96,8 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
   Widget build(BuildContext context) {
     final index = ref.watch(catalogIndexProvider);
     final month = ref.watch(currentMonthProvider);
+    final favorites = ref.watch(catalogFavoriteIdsProvider).value;
+    final favoriteIds = favorites ?? const <String>{};
     return Column(
       children: [
         _CatalogueHeader(
@@ -108,12 +112,21 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
               setState(() => _query = _query.withEdibility(value)),
           onInSeason: () =>
               setState(() => _query = _query.withInSeason(!_query.inSeason)),
+          onFavorites: favorites == null
+              ? null
+              : (value) =>
+                    setState(() => _query = _query.withFavoritesOnly(value)),
         ),
         Expanded(
           child: switch (index) {
             AsyncData(:final value) => _Results(
-              species: sortCatalog(filterCatalog(value, _query, month)),
+              species: sortCatalog(
+                filterCatalog(value, _query, month, favoriteIds: favoriteIds),
+              ),
               filtering: _query.isActive,
+              noFavorites:
+                  _query.favoritesOnly &&
+                  !value.any((species) => favoriteIds.contains(species.id)),
               onSelected: (species) {
                 FocusScope.of(context).unfocus();
                 final onSelected = widget.onSelected;
@@ -133,7 +146,7 @@ class _CatalogueBrowserState extends ConsumerState<CatalogueBrowser> {
   }
 }
 
-enum _MessageKey { loading, loadError, empty }
+enum _MessageKey { loading, loadError, empty, noFavorites }
 
 class _Message extends StatelessWidget {
   const _Message({required this.textKey});
@@ -150,6 +163,7 @@ class _Message extends StatelessWidget {
           _MessageKey.loading => l10n.catalogueLoading,
           _MessageKey.loadError => l10n.catalogueLoadError,
           _MessageKey.empty => l10n.catalogueEmpty,
+          _MessageKey.noFavorites => l10n.catalogueFavoritesEmpty,
         },
         textAlign: TextAlign.center,
         style: const TextStyle(
@@ -202,11 +216,13 @@ class _FilterRow extends StatelessWidget {
     required this.query,
     required this.onEdibility,
     required this.onInSeason,
+    required this.onFavorites,
   });
 
   final CatalogQuery query;
   final ValueChanged<CatalogEdibility?> onEdibility;
   final VoidCallback onInSeason;
+  final ValueChanged<bool>? onFavorites;
 
   @override
   Widget build(BuildContext context) {
@@ -225,6 +241,14 @@ class _FilterRow extends StatelessWidget {
         scrollDirection: Axis.horizontal,
         padding: const EdgeInsets.symmetric(horizontal: 16),
         children: [
+          FilterChip(
+            avatar: const Icon(Icons.star_outline_rounded, size: 18),
+            label: Text(l10n.catalogueFilterFavorites),
+            selected: query.favoritesOnly,
+            showCheckmark: false,
+            onSelected: onFavorites,
+          ),
+          const SizedBox(width: 8),
           for (final (edibility, label) in chips) ...[
             FilterChip(
               label: Text(label),
@@ -250,19 +274,23 @@ class _Results extends StatelessWidget {
   const _Results({
     required this.species,
     required this.filtering,
+    required this.noFavorites,
     required this.onSelected,
   });
 
   final List<CatalogSpecies> species;
   final bool filtering;
+  final bool noFavorites;
   final ValueChanged<CatalogSpecies> onSelected;
 
   @override
   Widget build(BuildContext context) {
     if (species.isEmpty) {
-      return const Align(
+      return Align(
         alignment: Alignment.topCenter,
-        child: _Message(textKey: _MessageKey.empty),
+        child: _Message(
+          textKey: noFavorites ? _MessageKey.noFavorites : _MessageKey.empty,
+        ),
       );
     }
     return ListView.separated(
@@ -275,7 +303,11 @@ class _Results extends StatelessWidget {
           index -= 1;
         }
         final entry = species[index];
-        return _SpeciesTile(species: entry, onTap: () => onSelected(entry));
+        return _SpeciesTile(
+          key: ValueKey(entry.id),
+          species: entry,
+          onTap: () => onSelected(entry),
+        );
       },
     );
   }
@@ -304,7 +336,7 @@ class _ResultCount extends StatelessWidget {
 }
 
 class _SpeciesTile extends StatelessWidget {
-  const _SpeciesTile({required this.species, required this.onTap});
+  const _SpeciesTile({super.key, required this.species, required this.onTap});
 
   final CatalogSpecies species;
   final VoidCallback onTap;
@@ -358,25 +390,32 @@ class _SpeciesTile extends StatelessWidget {
                           color: AppColors.muted,
                         ),
                       ),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 9,
+                        vertical: 4,
+                      ),
+                      decoration: BoxDecoration(
+                        color: pill.background,
+                        borderRadius: BorderRadius.circular(999),
+                      ),
+                      child: Text(
+                        edibilityLabel(l10n, species.edibility),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 12.5,
+                          fontWeight: FontWeight.w800,
+                          color: pill.foreground,
+                        ),
+                      ),
+                    ),
                   ],
                 ),
               ),
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 9, vertical: 4),
-                decoration: BoxDecoration(
-                  color: pill.background,
-                  borderRadius: BorderRadius.circular(999),
-                ),
-                child: Text(
-                  edibilityLabel(l10n, species.edibility),
-                  softWrap: false,
-                  maxLines: 1,
-                  style: TextStyle(
-                    fontSize: 12.5,
-                    fontWeight: FontWeight.w800,
-                    color: pill.foreground,
-                  ),
-                ),
+              CatalogFavoriteButton(
+                speciesId: species.id,
+                speciesName: shownName,
               ),
             ],
           ),
