@@ -28,7 +28,7 @@ python3 -m unittest discover -s catalogue/tests
 
 ## Release protocol
 
-Full list: README § "Releasing a version". Order: bump `version:` in `app/pubspec.yaml` (name AND build number) → commit → tag `vX.Y.Z` → push tag → CI builds the APK → publish the draft Forgejo release → run the "Mirror release" workflow with the tag → check the GitHub Actions "Publish F-Droid repo" run. Release notes (Forgejo and GitHub) and F-Droid changelogs are written in English — quote the app's French labels verbatim when relevant. Catalogue release: review changed edibility statuses, credits and galleries before tagging.
+The `/skill:release` skill drives this list end to end (publisher script: `tools/release/publish_release.py`). Full list: README § "Releasing a version". Order: bump `version:` in `app/pubspec.yaml` (name AND build number) → commit → tag `vX.Y.Z` → push tag → CI builds the APK → publish the draft Forgejo release → run the "Mirror release" workflow with the tag → check the GitHub Actions "Publish F-Droid repo" run. Release notes (Forgejo and GitHub) and F-Droid changelogs are written in English — quote the app's French labels verbatim when relevant. Catalogue release: review changed edibility statuses, credits and galleries before tagging.
 
 ## Deeper reference
 

@@ -90,6 +90,8 @@ The Forgejo push mirror (SSH deploy key, sync on commit + every 8h) copies branc
 
 ### Releasing a version
 
+Maintainers can drive this whole list with the `/skill:release` skill; `tools/release/publish_release.py` automates the build wait, APK verification, publish, mirror and F-Droid index check.
+
 Before tagging a catalogue update, run the quality gates and review changes to safety statuses, credits and gallery photos. Mention destructive migrations in both the release notes and the corresponding F-Droid changelog.
 
 1. Bump `version:` in `app/pubspec.yaml` — **both** the name and the build number, e.g. `1.0.0+1` → `1.0.1+2`. The build number is the Android `versionCode`: F-Droid only offers an update when it increases
