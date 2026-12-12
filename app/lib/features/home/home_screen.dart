@@ -171,6 +171,7 @@ class _TodaySection extends ConsumerWidget {
       0,
       (sum, entry) => sum + (entry.find.quantity ?? 1),
     );
+    final groups = _grouped(entries);
 
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -199,28 +200,50 @@ class _TodaySection extends ConsumerWidget {
           ],
         ),
         const SizedBox(height: 9),
-        for (var i = 0; i < entries.length; i++) ...[
+        for (var i = 0; i < groups.length; i++) ...[
           if (i > 0) const SizedBox(height: 10),
-          _TodayFindCard(entry: entries[i]),
+          _TodayFindCard(entries: groups[i]),
         ],
       ],
     );
   }
+
+  List<List<FindWithDetails>> _grouped(List<FindWithDetails> entries) {
+    final groups = <String, List<FindWithDetails>>{};
+    final order = <String>[];
+    for (final entry in entries) {
+      final key = '${entry.species.id}:${entry.find.uncertain}';
+      if (groups.containsKey(key)) {
+        groups[key]!.add(entry);
+      } else {
+        groups[key] = [entry];
+        order.add(key);
+      }
+    }
+    return [for (final key in order) groups[key]!];
+  }
 }
 
 class _TodayFindCard extends ConsumerWidget {
-  const _TodayFindCard({required this.entry});
+  const _TodayFindCard({required this.entries});
 
-  final FindWithDetails entry;
+  final List<FindWithDetails> entries;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    final latest = entries.first;
+    final count = entries.fold(
+      0,
+      (sum, entry) => sum + (entry.find.quantity ?? 1),
+    );
     return FindCard(
-      speciesName: entry.species.name,
-      photoFileName: entry.photos.isEmpty ? null : entry.photos.first.fileName,
-      count: entry.find.quantity ?? 1,
+      speciesName: latest.species.name,
+      photoFileName: latest.photos.isEmpty
+          ? null
+          : latest.photos.first.fileName,
+      count: count,
       countChip: true,
-      uncertain: entry.find.uncertain,
+      uncertain: latest.find.uncertain,
       trailing: Row(
         mainAxisSize: MainAxisSize.min,
         spacing: 6,
@@ -229,7 +252,7 @@ class _TodayFindCard extends ConsumerWidget {
           PlusOneButton(
             onPressed: () => ref
                 .read(findRepositoryProvider)
-                .incrementQuantity(entry.find.id),
+                .incrementQuantity(latest.find.id),
           ),
         ],
       ),
@@ -238,12 +261,11 @@ class _TodayFindCard extends ConsumerWidget {
   }
 
   void _openSpecies(BuildContext context) {
+    final species = entries.first.species;
     Navigator.of(context).push(
       MaterialPageRoute<void>(
-        builder: (_) => SpeciesScreen(
-          speciesId: entry.species.id,
-          speciesName: entry.species.name,
-        ),
+        builder: (_) =>
+            SpeciesScreen(speciesId: species.id, speciesName: species.name),
       ),
     );
   }
@@ -266,7 +288,7 @@ class _TodayFindCard extends ConsumerWidget {
       await ref
           .read(findRepositoryProvider)
           .addPhoto(
-            entry.find.id,
+            entries.first.find.id,
             DraftPhoto(
               fileName: p.basename(file.path),
               latitude: exif.latitude,
