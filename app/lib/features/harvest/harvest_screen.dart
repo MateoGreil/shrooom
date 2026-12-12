@@ -460,10 +460,10 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
     super.initState();
     final initial = widget.initial;
     if (initial != null) {
-      final draft = ref.read(recordControllerProvider);
-      if (draft.pin == null) {
+      Future<void>.microtask(() {
+        if (!mounted) return;
         ref.read(recordControllerProvider.notifier).setPin(initial);
-      }
+      });
     }
   }
 
