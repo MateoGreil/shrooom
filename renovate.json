@@ -1,0 +1,41 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "timezone": "Europe/Paris",
+  "semanticCommits": "disabled",
+  "commitMessageLowerCase": "never",
+  "commitMessagePrefix": "⬆ chore:",
+  "osvVulnerabilityAlerts": true,
+  "dependencyDashboard": {
+    "osvVulnerabilitySummary": "unresolved"
+  },
+  "vulnerabilityAlerts": {
+    "commitMessagePrefix": "🔒 chore:"
+  },
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Flutter SDK tag pinned in Forgejo workflows",
+      "managerFilePatterns": ["/^\\.forgejo/workflows/.*\\.ya?ml$/"],
+      "matchStrings": ["FLUTTER_VERSION: (?<currentValue>[0-9][\\w.+-]*)"],
+      "depNameTemplate": "flutter/flutter",
+      "datasourceTemplate": "github-tags",
+      "autoReplaceStringTemplate": "FLUTTER_VERSION: {{{newValue}}}"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "The Flutter Gradle plugin loader is resolved from the Flutter SDK included build, not from Maven.",
+      "matchPackageNames": ["dev.flutter.flutter-plugin-loader:dev.flutter.flutter-plugin-loader.gradle.plugin"],
+      "enabled": false
+    },
+    {
+      "matchUpdateTypes": ["pin", "pinDigest"],
+      "commitMessagePrefix": "📌 chore:"
+    },
+    {
+      "matchUpdateTypes": ["rollback"],
+      "commitMessagePrefix": "⬇ chore:"
+    }
+  ]
+}
