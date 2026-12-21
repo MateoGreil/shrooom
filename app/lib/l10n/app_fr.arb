@@ -104,7 +104,7 @@
   },
   "spotLabelWithSpecies": "{spot} ({species})",
   "@spotLabelWithSpecies": {
-    "description": "Map and spot list label: spot name followed by its main species",
+    "description": "Map and spot list label: spot name followed by its species",
     "placeholders": {
       "spot": {"type": "String"},
       "species": {"type": "String"}

@@ -423,7 +423,7 @@ void main() {
     expect(
       find.text('Zone test (Girolle)'),
       findsOneWidget,
-      reason: 'un spot nommé affiche son nom suivi de l\'espèce dominante',
+      reason: 'un spot nommé affiche son nom suivi de son espèce',
     );
     expect(
       find.byType(ShroomPin),
@@ -474,31 +474,35 @@ void main() {
   );
 
   testWidgets(
-    'filtre espèce : un spot contenant l\'espèce reste visible même si elle est minoritaire',
+    'filtre espèce : des spots chevauchants gardent chacun leur espèce',
     (tester) async {
       final db = openTestDatabase();
       final speciesRepo = SpeciesRepository(db);
       final spotRepo = SpotRepository(db);
-      final minorityPhotos = Directory.systemTemp.createTempSync(
-        'shrooom-map-minority',
+      final photosDir = Directory.systemTemp.createTempSync(
+        'shrooom-map-species-spots',
       );
-      addTearDown(() => minorityPhotos.deleteSync(recursive: true));
-      final findRepo = FindRepository(
-        db,
-        PhotoStore(minorityPhotos),
-        speciesRepo,
-      );
+      addTearDown(() => photosDir.deleteSync(recursive: true));
+      final findRepo = FindRepository(db, PhotoStore(photosDir), speciesRepo);
       final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
       final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
-      final spot = await spotRepo.upsert(
-        const SpotCircle(GeoPoint(48.405, 2.701), 300),
-        name: 'Zone mixte',
+      const geometry = SpotCircle(GeoPoint(48.405, 2.701), 300);
+      final cepeSpot = await spotRepo.upsert(
+        geometry,
+        speciesId: cepe.id,
+        name: 'Zone cèpes',
       );
+      final girolleSpot = await spotRepo.upsert(
+        geometry,
+        speciesId: girolle.id,
+        name: 'Zone girolles',
+      );
+      expect(girolleSpot.spot.id, isNot(cepeSpot.spot.id));
       for (var i = 0; i < 2; i++) {
         await findRepo.save(
           FindDraft(
             speciesId: cepe.id,
-            spotId: spot.spot.id,
+            spotId: cepeSpot.spot.id,
             latitude: 48.405,
             longitude: 2.701,
             foundAt: DateTime(2026, 10, 14),
@@ -508,24 +512,22 @@ void main() {
       await findRepo.save(
         FindDraft(
           speciesId: girolle.id,
-          spotId: spot.spot.id,
+          spotId: girolleSpot.spot.id,
           latitude: 48.405,
           longitude: 2.701,
           foundAt: DateTime(2026, 10, 13),
         ),
       );
-      final env = (db: db, speciesId: girolle.id, photosDir: minorityPhotos);
+      final env = (db: db, speciesId: girolle.id, photosDir: photosDir);
 
       await tester.pumpWidget(
         _mapApp(env, seededFilters: MapFilters(speciesId: env.speciesId)),
       );
       await tester.pumpAndSettle();
 
-      expect(
-        find.text('Zone mixte (Cèpe de Bordeaux)'),
-        findsOneWidget,
-        reason: 'le spot contient la girolle filtrée : il reste affiché, avec son nom et son espèce dominante',
-      );
+      expect(find.text('Zone girolles (Girolle)'), findsOneWidget);
+      expect(find.text('Zone cèpes (Cèpe de Bordeaux)'), findsNothing);
+      expect(await spotRepo.watchAll().first, hasLength(2));
 
       await _disposeApp(tester, env.db);
     },
@@ -664,7 +666,7 @@ void main() {
       expect(
         find.widgetWithText(FindCard, 'Chanterelle'),
         findsOneWidget,
-        reason: 'le spot voisin apparaît avec son espèce dominante',
+        reason: 'le spot voisin apparaît avec son espèce',
       );
       expect(find.textContaining(RegExp(r'^\d{3} m$')), findsOneWidget);
 
@@ -1236,7 +1238,7 @@ void main() {
     expect(
       find.text('Sous les chênes'),
       findsOneWidget,
-      reason: 'le nom donné au spot reste visible sans espèce dominante',
+      reason: 'le nom donné au spot reste visible sans espèce',
     );
 
     await _disposeApp(tester, env.db);

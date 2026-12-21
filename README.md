@@ -9,8 +9,9 @@ Built with Flutter, **fully offline** in its first milestone: all data (finds, s
 ## Find logging, spots & species catalogue
 
 - **Record a find** in three steps: photo (optional) → select a species from the catalogue → location (pin prefilled from the photo's EXIF GPS or the current location, draggable)
+- **One species per spot**: a spot belongs to one species and can hold several harvests of that species; spots of different species may overlap without merging
 - **Spots are geometric shapes**: a point, a circle, or a polygon area — and a spot can hold several parts (e.g. circle + area)
-- **Automatic merging**: saving a shape that overlaps an existing spot merges into it (as an extra part); overlapping several spots merges them together; otherwise a new spot is created. After every save, parts fully covered by another part are simplified away
+- **Automatic merging**: saving a shape that overlaps an existing spot of the same species merges into it (as an extra part); overlapping several same-species spots merges them together; otherwise a new spot is created. After every save, parts fully covered by another part are simplified away
 - **Map of your spots**, **finds list**, **photo gallery**
 - **Offline catalogue** under **Champignons → Espèces**, with searchable French and scientific names, favorites, season and edibility filters, and source credits. See [catalogue/README.md](catalogue/README.md) for the maintainer-side sync.
 

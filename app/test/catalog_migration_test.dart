@@ -1,7 +1,7 @@
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/drift.dart' show OrderingTerm, Value, driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shrooom/data/catalog/catalog_favorites_repository.dart';
@@ -31,7 +31,12 @@ Future<Directory> _testDirectory() async {
 }
 
 Future<({AppDatabase db, Map<String, List<Map<String, Object?>>> before})>
-_restoreFixture(File file, PhotoStore store, int version) async {
+_restoreFixture(
+  File file,
+  PhotoStore store,
+  int version, {
+  bool restoreForeignKeys = false,
+}) async {
   final sql = await File('test/fixtures/drift/v$version.sql').readAsString();
   final before = <String, List<Map<String, Object?>>>{};
   final db = AppDatabase.forTesting(
@@ -42,17 +47,26 @@ _restoreFixture(File file, PhotoStore store, int version) async {
             .select('PRAGMA foreign_keys')
             .single['foreign_keys'];
         sqlite.execute(sql);
-        sqlite.execute('PRAGMA foreign_keys = $foreignKeys');
+        final restoredForeignKeys = restoreForeignKeys ? 1 : foreignKeys;
+        sqlite.execute('PRAGMA foreign_keys = $restoredForeignKeys');
+        if (restoreForeignKeys) {
+          expect(
+            sqlite.select('PRAGMA foreign_keys').single['foreign_keys'],
+            1,
+          );
+        }
         expect(
           sqlite.select('PRAGMA user_version').single['user_version'],
           version,
         );
-        expect(
-          sqlite.select(
-            "SELECT name FROM sqlite_master WHERE name = 'catalog_favorites_table'",
-          ),
-          isEmpty,
+        final favoritesTable = sqlite.select(
+          "SELECT name FROM sqlite_master WHERE name = 'catalog_favorites_table'",
         );
+        if (version < 3) {
+          expect(favoritesTable, isEmpty);
+        } else {
+          expect(favoritesTable, isNotEmpty);
+        }
         expect(sqlite.select('PRAGMA foreign_key_check'), isEmpty);
         for (final table in _harvestTables) {
           before[table] = sqlite
@@ -69,7 +83,7 @@ _restoreFixture(File file, PhotoStore store, int version) async {
 
 Future<void> _expectCurrentSchema(AppDatabase db) async {
   final version = await db.customSelect('PRAGMA user_version').getSingle();
-  expect(version.read<int>('user_version'), 3);
+  expect(version.read<int>('user_version'), 4);
   expect(await db.customSelect('PRAGMA foreign_key_check').get(), isEmpty);
 }
 
@@ -96,7 +110,14 @@ Future<void> _expectCompleteFind(
     final rows = await db
         .customSelect('SELECT * FROM $table ORDER BY id')
         .get();
-    expect(rows.map((row) => row.data), before[table], reason: table);
+    final actual = rows.map((row) {
+      final data = Map<String, Object?>.of(row.data);
+      if (table == 'spots_table') {
+        expect(data.remove('species_id'), 'boletus-betulicola');
+      }
+      return data;
+    }).toList();
+    expect(actual, before[table], reason: table);
   }
   expect(
     await store.permanentFile(_completePhotoName)?.readAsBytes(),
@@ -117,7 +138,12 @@ void main() {
       for (final photo in legacyPhotos) {
         await _writePermanentPhoto(directory, photo);
       }
-      final (:db, :before) = await _restoreFixture(file, store, 1);
+      final (:db, :before) = await _restoreFixture(
+        file,
+        store,
+        1,
+        restoreForeignKeys: true,
+      );
       addTearDown(db.close);
 
       await _expectCurrentSchema(db);
@@ -148,12 +174,19 @@ void main() {
         final preserved = before[table]!.where(
           (row) => !(row['id'] as String).startsWith('auto-'),
         );
-        expect(rows.map((row) => row.data), preserved, reason: table);
+        final actual = rows.map((row) {
+          final data = Map<String, Object?>.of(row.data);
+          if (table == 'spots_table') {
+            expect(data.remove('species_id'), isNull);
+          }
+          return data;
+        }).toList();
+        expect(actual, preserved, reason: table);
       }
     },
   );
 
-  test('v2 upgrade and v3 restart clear interrupted promotions but keep complete finds', () async {
+  test('v2 upgrade and v4 restart clear interrupted promotions but keep complete finds', () async {
     final directory = await _testDirectory();
     final file = File('${directory.path}/shrooom.sqlite');
     final store = PhotoStore(directory);
@@ -198,6 +231,107 @@ void main() {
     ).purgeOrphanPhotos();
     expect(store.permanentFile(anotherInterruptedPromotion), isNull);
   });
+
+  test(
+    'v3 upgrade splits mixed spots and preserves geometry and empty spots',
+    () async {
+      final directory = await _testDirectory();
+      final file = File('${directory.path}/shrooom.sqlite');
+      final store = PhotoStore(directory);
+      final restored = await _restoreFixture(
+        file,
+        store,
+        3,
+        restoreForeignKeys: true,
+      );
+      final db = restored.db;
+
+      try {
+        await _expectCurrentSchema(db);
+        final spots = await db.select(db.spotsTable).get();
+        expect(spots, hasLength(3));
+        final original = spots.singleWhere((spot) => spot.id == 'mixed-spot');
+        final clone = spots.singleWhere(
+          (spot) => spot.speciesId == 'cantharellus-cibarius',
+        );
+        final empty = spots.singleWhere((spot) => spot.id == 'empty-spot');
+        expect(original.speciesId, 'boletus-edulis');
+        expect(clone.id, isNot(original.id));
+        expect(clone.name, original.name);
+        expect(clone.createdAt, original.createdAt);
+        expect(empty.speciesId, isNull);
+
+        final finds = await db.select(db.findsTable).get();
+        expect(finds, hasLength(3));
+        expect(
+          finds
+              .where((find) => find.speciesId == 'boletus-edulis')
+              .map((find) => find.spotId),
+          everyElement(original.id),
+        );
+        expect(
+          finds.singleWhere((find) => find.id == 'girolle-find').spotId,
+          clone.id,
+        );
+        expect(await db.select(db.findPhotosTable).get(), hasLength(1));
+
+        final parts = await db.select(db.spotPartsTable).get();
+        final mixedParts = parts.where((part) => part.kind == 'area').toList();
+        expect(mixedParts, hasLength(2));
+        expect(
+          mixedParts.map((part) => part.spotId),
+          unorderedEquals([original.id, clone.id]),
+        );
+        expect(
+          parts.singleWhere((part) => part.spotId == empty.id).kind,
+          'point',
+        );
+        for (final part in mixedParts) {
+          final vertices =
+              await (db.select(db.spotPartVerticesTable)
+                    ..where((vertex) => vertex.partId.equals(part.id))
+                    ..orderBy([
+                      (vertex) => OrderingTerm(expression: vertex.position),
+                    ]))
+                  .get();
+          expect(vertices, hasLength(3));
+          expect(
+            vertices.map((vertex) => (vertex.latitude, vertex.longitude)),
+            [(48.4, 2.7), (48.401, 2.7), (48.4, 2.701)],
+          );
+        }
+        expect(await CatalogFavoritesRepository(db).watchIds().first, {
+          'boletus-edulis',
+        });
+        await expectLater(
+          db
+              .into(db.findsTable)
+              .insert(
+                FindsTableCompanion.insert(
+                  id: 'invalid-find',
+                  speciesId: 'cantharellus-cibarius',
+                  spotId: Value(original.id),
+                  foundAt: DateTime(2026, 10, 14),
+                ),
+              ),
+          throwsA(
+            predicate(
+              (error) =>
+                  error.toString().contains('FOREIGN KEY constraint failed'),
+            ),
+          ),
+        );
+      } finally {
+        await db.close();
+      }
+
+      final reopened = AppDatabase.forTesting(NativeDatabase(file));
+      addTearDown(reopened.close);
+      await _expectCurrentSchema(reopened);
+      expect(await reopened.select(reopened.spotsTable).get(), hasLength(3));
+      expect(await reopened.select(reopened.findsTable).get(), hasLength(3));
+    },
+  );
 
   test('startup refresh can be the first access to a v2 database', () async {
     final directory = await _testDirectory();

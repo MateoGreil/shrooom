@@ -1,5 +1,6 @@
 import 'package:drift/drift.dart';
 
+import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/utils/new_id.dart';
 import '../catalog/catalog_model.dart';
@@ -166,6 +167,7 @@ class FindRepository {
   }
 
   Future<FindEntry> save(FindDraft draft) => _db.transaction(() async {
+    await _ensureSpotSpecies(draft.speciesId, draft.spotId);
     final findId = newId();
     await _db
         .into(_db.findsTable)
@@ -213,7 +215,9 @@ class FindRepository {
       await _speciesRepository.rememberCatalogSpecies(species);
       String? spotId;
       if (geometry != null) {
-        spotId = (await SpotRepository(_db).upsert(geometry)).spot.id;
+        spotId = (await SpotRepository(
+          _db,
+        ).upsert(geometry, speciesId: species.id)).spot.id;
       }
       return save(build(species.id, spotId));
     });
@@ -251,8 +255,37 @@ class FindRepository {
   }
 
   Future<void> attachToSpot(String findId, String? spotId) async {
-    await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId))).write(
-      FindsTableCompanion(spotId: Value(spotId)),
+    await _db.transaction(() async {
+      final find = await (_db.select(
+        _db.findsTable,
+      )..where((t) => t.id.equals(findId))).getSingle();
+      await _ensureSpotSpecies(find.speciesId, spotId);
+      await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
+          .write(FindsTableCompanion(spotId: Value(spotId)));
+      if (find.spotId != spotId) await _deleteOrphanSpot(find.spotId);
+    });
+  }
+
+  Future<void> _ensureSpotSpecies(String speciesId, String? spotId) async {
+    if (spotId == null) return;
+    final spot = await (_db.select(
+      _db.spotsTable,
+    )..where((t) => t.id.equals(spotId))).getSingleOrNull();
+    if (spot == null) {
+      throw ArgumentError.value(spotId, 'spotId', 'Unknown spot');
+    }
+    if (spot.speciesId == speciesId) return;
+    if (spot.speciesId != null) {
+      throw StateError('Spot and find species must match');
+    }
+    final attachedFinds = await (_db.select(
+      _db.findsTable,
+    )..where((t) => t.spotId.equals(spotId))).get();
+    if (attachedFinds.isNotEmpty) {
+      throw StateError('A spot with finds must have a species');
+    }
+    await (_db.update(_db.spotsTable)..where((t) => t.id.equals(spotId))).write(
+      SpotsTableCompanion(speciesId: Value(speciesId)),
     );
   }
 
@@ -277,21 +310,59 @@ class FindRepository {
     required double? longitude,
     String? spotId,
   }) async {
-    final previous = await (_db.select(
-      _db.findsTable,
-    )..where((t) => t.id.equals(findId))).getSingle();
     await _db.transaction(() async {
-      await (_db.update(
+      final previous = await (_db.select(
         _db.findsTable,
-      )..where((t) => t.id.equals(findId))).write(
-        FindsTableCompanion(
-          latitude: Value(latitude),
-          longitude: Value(longitude),
-          spotId: Value(spotId),
-        ),
+      )..where((t) => t.id.equals(findId))).getSingle();
+      await _ensureSpotSpecies(previous.speciesId, spotId);
+      await _writeLocation(
+        previous,
+        latitude: latitude,
+        longitude: longitude,
+        spotId: spotId,
       );
-      if (previous.spotId != spotId) await _deleteOrphanSpot(previous.spotId);
     });
+  }
+
+  Future<void> updateLocationWithGeometry(
+    String findId,
+    SpotGeometry? geometry,
+  ) async {
+    await _db.transaction(() async {
+      final previous = await (_db.select(
+        _db.findsTable,
+      )..where((t) => t.id.equals(findId))).getSingle();
+      final center = geometryCenter(geometry);
+      final spotId = geometry == null
+          ? null
+          : (await SpotRepository(
+              _db,
+            ).upsert(geometry, speciesId: previous.speciesId)).spot.id;
+      await _writeLocation(
+        previous,
+        latitude: center?.latitude,
+        longitude: center?.longitude,
+        spotId: spotId,
+      );
+    });
+  }
+
+  Future<void> _writeLocation(
+    FindEntry previous, {
+    required double? latitude,
+    required double? longitude,
+    required String? spotId,
+  }) async {
+    await (_db.update(
+      _db.findsTable,
+    )..where((t) => t.id.equals(previous.id))).write(
+      FindsTableCompanion(
+        latitude: Value(latitude),
+        longitude: Value(longitude),
+        spotId: Value(spotId),
+      ),
+    );
+    if (previous.spotId != spotId) await _deleteOrphanSpot(previous.spotId);
   }
 
   Future<void> clearLocation(String findId) =>
@@ -313,17 +384,69 @@ class FindRepository {
       )..where((t) => t.id.equals(findId))).getSingle();
       if (previous.speciesId == species.id) return;
       await _speciesRepository.rememberCatalogSpecies(species);
-      await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
-          .write(FindsTableCompanion(speciesId: Value(species.id)));
+      final spotId = previous.spotId;
+      if (spotId == null) {
+        await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
+            .write(FindsTableCompanion(speciesId: Value(species.id)));
+      } else {
+        final spotFinds = await (_db.select(
+          _db.findsTable,
+        )..where((t) => t.spotId.equals(spotId))).get();
+        if (spotFinds.length == 1) {
+          await (_db.update(_db.findsTable)..where((t) => t.id.equals(findId)))
+              .write(const FindsTableCompanion(spotId: Value(null)));
+          await (_db.update(_db.spotsTable)..where((t) => t.id.equals(spotId)))
+              .write(SpotsTableCompanion(speciesId: Value(species.id)));
+          await (_db.update(
+            _db.findsTable,
+          )..where((t) => t.id.equals(findId))).write(
+            FindsTableCompanion(
+              speciesId: Value(species.id),
+              spotId: Value(spotId),
+            ),
+          );
+        } else {
+          final location = await _detachedLocation(previous, spotId);
+          await (_db.update(
+            _db.findsTable,
+          )..where((t) => t.id.equals(findId))).write(
+            FindsTableCompanion(
+              speciesId: Value(species.id),
+              spotId: const Value(null),
+              latitude: Value(location.latitude),
+              longitude: Value(location.longitude),
+            ),
+          );
+        }
+      }
       await _deleteOrphanSpecies(previous.speciesId);
     });
+  }
+
+  Future<({double? latitude, double? longitude})> _detachedLocation(
+    FindEntry find,
+    String spotId,
+  ) async {
+    if (find.latitude != null && find.longitude != null) {
+      return (latitude: find.latitude, longitude: find.longitude);
+    }
+    final spot = await SpotRepository(_db).getById(spotId);
+    if (spot == null) {
+      return (latitude: find.latitude, longitude: find.longitude);
+    }
+    final center = boundingBoxCenter(
+      spot.parts.map((part) => part.geometry).toList(),
+    );
+    return (latitude: center.latitude, longitude: center.longitude);
   }
 
   Future<void> _deleteOrphanSpecies(String speciesId) async {
     await _db.customUpdate(
       'DELETE FROM species_table WHERE id = ? '
-      'AND NOT EXISTS (SELECT 1 FROM finds_table WHERE species_id = ?)',
+      'AND NOT EXISTS (SELECT 1 FROM finds_table WHERE species_id = ?) '
+      'AND NOT EXISTS (SELECT 1 FROM spots_table WHERE species_id = ?)',
       variables: [
+        Variable.withString(speciesId),
         Variable.withString(speciesId),
         Variable.withString(speciesId),
       ],

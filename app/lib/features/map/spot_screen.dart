@@ -100,12 +100,7 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
             ),
             const SizedBox(height: 15),
             Text(
-              spotAppearance(
-                l10n: l10n,
-                spot: spot,
-                finds: finds,
-                species: species,
-              ).label,
+              spotAppearance(l10n: l10n, spot: spot, species: species).label,
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 15),
@@ -146,7 +141,6 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
                   label: spotAppearance(
                     l10n: l10n,
                     spot: nearby[i].$1,
-                    finds: finds,
                     species: species,
                   ),
                   onTap: () => Navigator.of(context).push(
@@ -227,7 +221,11 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     if (geometry != null) {
       await ref
           .read(spotRepositoryProvider)
-          .replaceGeometry(spot.spot.id, geometry);
+          .replaceGeometry(
+            spot.spot.id,
+            geometry,
+            speciesId: spot.spot.speciesId,
+          );
     }
   }
 }

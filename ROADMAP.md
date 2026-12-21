@@ -36,9 +36,10 @@ The flow for recording a mushroom you have just found, in this order:
 ### ✅ Spot map
 
 - A map showing all the mushroom spots around you
-- **Filters**: the sheet offers the same filters as the species page — favorites, one edibility status at a time, « De saison » — next to the single-species filter; a spot stays visible when at least one of its species satisfies every active filter
+- **Filters**: the sheet offers the same filters as the species page — favorites, one edibility status at a time, « De saison » — next to the single-species filter; a spot stays visible when its species satisfies every active filter
+- **One species per spot**: a spot belongs to one species and can hold several harvests of that species; spots of different species may overlap without merging
 - **A spot is a geometric shape**: a point, a circle or an area — and it can combine several parts (e.g. circle + area)
-- **Automatic merging**: when a geometry is saved, if it overlaps an existing spot (partly or entirely) it is merged into it (as a new part of the same spot); if it overlaps several spots, they are merged into one; otherwise a new spot is created
+- **Automatic merging**: when a geometry is saved, if it overlaps an existing spot of the same species (partly or entirely) it is merged into it (as a new part of the same spot); if it overlaps several same-species spots, they are merged into one; otherwise a new spot is created
 - **Simplification on every save**: any part entirely covered by another is removed (e.g. a circle covered by an area disappears)
 - **Editing a spot**: from its page, a spot can be renamed, deleted, or reshaped — the editor of the record flow lets you redraw it as a pin, a circle or an area, and the new shape replaces the current one; a multi-part spot is replaced as a whole, after an explicit confirmation (a spot touched by the new shape is merged into it, as when saving a geometry)
 - Exact rendering of spots on the map: to be defined

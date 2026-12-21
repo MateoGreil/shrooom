@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:drift/drift.dart' show driftRuntimeOptions;
+import 'package:drift/drift.dart' show Value, driftRuntimeOptions;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -736,6 +736,397 @@ void main() {
     expect(rows.single.parts.single.geometry, isA<SpotPoint>());
     await db.close();
   });
+
+  test('spots : recréer un spot disparu conserve son espèce', () async {
+    final db = newDb();
+    addTearDown(db.close);
+    final speciesRepo = SpeciesRepository(db);
+    final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+    final spotRepo = SpotRepository(db);
+
+    await spotRepo.replaceGeometry(
+      'gone',
+      const SpotPoint(GeoPoint(48.4, 2.35)),
+      speciesId: cepe.id,
+    );
+
+    final rows = await spotRepo.watchAll().first;
+    expect(rows.single.spot.id, isNot('gone'));
+    expect(rows.single.spot.speciesId, cepe.id);
+  });
+
+  test(
+    'spots : une espèce par spot et fusion limitée à la même espèce',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final speciesRepo = SpeciesRepository(db);
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      final repo = SpotRepository(db);
+      const geometry = SpotCircle(GeoPoint(48.4, 2.7), 300);
+
+      final cepeSpot = await repo.upsert(
+        geometry,
+        speciesId: cepe.id,
+        name: 'Zone cèpes',
+      );
+      final girolleSpot = await repo.upsert(
+        geometry,
+        speciesId: girolle.id,
+        name: 'Zone girolles',
+      );
+
+      expect(girolleSpot.spot.id, isNot(cepeSpot.spot.id));
+      final merged = await repo.upsert(
+        const SpotCircle(GeoPoint(48.4005, 2.7005), 300),
+        speciesId: cepe.id,
+      );
+      expect(merged.spot.id, cepeSpot.spot.id);
+      final spots = await repo.watchAll().first;
+      expect(spots, hasLength(2));
+      expect(
+        spots.singleWhere((spot) => spot.spot.id == girolleSpot.spot.id).parts,
+        hasLength(1),
+      );
+      final containing = await repo.spotContainingPoint(
+        48.4,
+        2.7,
+        speciesId: girolle.id,
+      );
+      expect(containing?.spot.id, girolleSpot.spot.id);
+    },
+  );
+
+  test(
+    'récolte : un ancien spot vide est revendiqué sans fusion inter-espèces',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final dir = Directory.systemTemp.createTempSync('shrooom_claim_spot');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+      final spotRepo = SpotRepository(db);
+      const geometry = SpotCircle(GeoPoint(48.4, 2.7), 80);
+      final legacy = await spotRepo.upsert(geometry, name: 'Sous le chêne');
+
+      final cepeFind = await findRepo.saveWithSpot(
+        fixtureCepe,
+        geometry,
+        (speciesId, spotId) => FindDraft(
+          speciesId: speciesId,
+          spotId: spotId,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
+      );
+
+      expect(cepeFind.spotId, legacy.spot.id);
+      var spots = await spotRepo.watchAll().first;
+      expect(spots, hasLength(1));
+      expect(spots.single.spot.id, legacy.spot.id);
+      expect(spots.single.spot.speciesId, fixtureCepe.id);
+
+      final girolleFind = await findRepo.saveWithSpot(
+        fixtureGirolle,
+        geometry,
+        (speciesId, spotId) => FindDraft(
+          speciesId: speciesId,
+          spotId: spotId,
+          foundAt: DateTime(2026, 10, 14, 10),
+        ),
+      );
+
+      expect(girolleFind.spotId, isNot(legacy.spot.id));
+      spots = await spotRepo.watchAll().first;
+      expect(spots, hasLength(2));
+      expect(
+        spots.map((spot) => spot.spot.speciesId),
+        unorderedEquals([fixtureCepe.id, fixtureGirolle.id]),
+      );
+    },
+  );
+
+  test(
+    'récoltes : un spot accepte plusieurs récoltes de son espèce seulement',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final dir = Directory.systemTemp.createTempSync('shrooom_spot_species');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+      final spotRepo = SpotRepository(db);
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      final spot = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.4, 2.7), 80),
+      );
+      final otherSpot = await spotRepo.upsert(
+        const SpotPoint(GeoPoint(49.4, 3.7)),
+        speciesId: girolle.id,
+      );
+
+      final first = await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          spotId: spot.spot.id,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          spotId: spot.spot.id,
+          foundAt: DateTime(2026, 10, 14, 10),
+        ),
+      );
+
+      expect(await findRepo.watchBySpot(spot.spot.id).first, hasLength(2));
+      final storedSpot = await (db.select(
+        db.spotsTable,
+      )..where((row) => row.id.equals(spot.spot.id))).getSingle();
+      expect(storedSpot.speciesId, cepe.id);
+      await expectLater(
+        findRepo.save(
+          FindDraft(
+            speciesId: girolle.id,
+            spotId: spot.spot.id,
+            foundAt: DateTime(2026, 10, 14, 11),
+          ),
+        ),
+        throwsA(isA<StateError>()),
+      );
+      await expectLater(
+        findRepo.attachToSpot(first.id, otherSpot.spot.id),
+        throwsA(isA<StateError>()),
+      );
+      await expectLater(
+        findRepo.updateLocation(
+          first.id,
+          latitude: 49.4,
+          longitude: 3.7,
+          spotId: otherSpot.spot.id,
+        ),
+        throwsA(isA<StateError>()),
+      );
+      final unchanged = await (db.select(
+        db.findsTable,
+      )..where((row) => row.id.equals(first.id))).getSingle();
+      expect(unchanged.spotId, spot.spot.id);
+      expect(unchanged.speciesId, cepe.id);
+      expect(await db.customSelect('PRAGMA foreign_key_check').get(), isEmpty);
+    },
+  );
+
+  test(
+    'récolte : revendiquer un spot vide absorbe les récoltes de même espèce',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final dir = Directory.systemTemp.createTempSync(
+        'shrooom_claim_and_merge',
+      );
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final speciesRepo = SpeciesRepository(db);
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+      final spotRepo = SpotRepository(db);
+      final existing = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.4, 2.7), 80),
+        speciesId: cepe.id,
+      );
+      final existingFind = await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          spotId: existing.spot.id,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
+      );
+      final legacy = await spotRepo.upsert(
+        const SpotCircle(GeoPoint(48.4005, 2.7005), 80),
+        name: 'Ancien spot',
+      );
+
+      final saved = await findRepo.saveWithSpot(
+        fixtureCepe,
+        const SpotCircle(GeoPoint(48.4002, 2.7002), 80),
+        (speciesId, spotId) => FindDraft(
+          speciesId: speciesId,
+          spotId: spotId,
+          foundAt: DateTime(2026, 10, 14, 10),
+        ),
+      );
+
+      expect(saved.spotId, legacy.spot.id);
+      final spots = await spotRepo.watchAll().first;
+      expect(spots, hasLength(1));
+      expect(spots.single.spot.id, legacy.spot.id);
+      expect(spots.single.spot.speciesId, cepe.id);
+      final finds = await findRepo.watchAll().first;
+      expect(finds, hasLength(2));
+      expect(
+        finds.map((find) => find.find.spotId),
+        everyElement(legacy.spot.id),
+      );
+      expect(finds.any((find) => find.find.id == existingFind.id), isTrue);
+    },
+  );
+
+  test(
+    'base : la contrainte composée refuse une espèce différente du spot',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final speciesRepo = SpeciesRepository(db);
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      final spot = await SpotRepository(db)
+          .upsert(const SpotPoint(GeoPoint(48.4, 2.7)), speciesId: cepe.id);
+
+      await expectLater(
+        db
+            .into(db.findsTable)
+            .insert(
+              FindsTableCompanion.insert(
+                id: 'invalid-find',
+                speciesId: girolle.id,
+                spotId: Value(spot.spot.id),
+                foundAt: DateTime(2026, 10, 14),
+              ),
+            ),
+        throwsA(
+          predicate(
+            (error) =>
+                error.toString().contains('FOREIGN KEY constraint failed'),
+          ),
+        ),
+      );
+      expect(await db.customSelect('PRAGMA foreign_key_check').get(), isEmpty);
+    },
+  );
+
+  test(
+    'réassignation : le spot seul suit et une récolte partagée est détachée',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final dir = Directory.systemTemp.createTempSync('shrooom_reassign_spot');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+      final spotRepo = SpotRepository(db);
+      var cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final singleSpot = await spotRepo.upsert(
+        const SpotPoint(GeoPoint(48.4, 2.7)),
+        speciesId: cepe.id,
+      );
+      final singleFind = await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          spotId: singleSpot.spot.id,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
+      );
+
+      await findRepo.reassignSpecies(singleFind.id, fixtureGirolle);
+
+      final updatedSingle = await (db.select(
+        db.findsTable,
+      )..where((row) => row.id.equals(singleFind.id))).getSingle();
+      final updatedSpot = await (db.select(
+        db.spotsTable,
+      )..where((row) => row.id.equals(singleSpot.spot.id))).getSingle();
+      expect(updatedSingle.speciesId, fixtureGirolle.id);
+      expect(updatedSingle.spotId, singleSpot.spot.id);
+      expect(updatedSpot.speciesId, fixtureGirolle.id);
+
+      cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final sharedSpot = await spotRepo.upsert(
+        const SpotPoint(GeoPoint(49.4, 3.7)),
+        speciesId: cepe.id,
+      );
+      final edited = await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          spotId: sharedSpot.spot.id,
+          foundAt: DateTime(2026, 10, 14, 10),
+        ),
+      );
+      final other = await findRepo.save(
+        FindDraft(
+          speciesId: cepe.id,
+          spotId: sharedSpot.spot.id,
+          foundAt: DateTime(2026, 10, 14, 11),
+        ),
+      );
+
+      await findRepo.reassignSpecies(edited.id, fixtureChanterelle);
+
+      final finds = await db.select(db.findsTable).get();
+      final editedRow = finds.singleWhere((find) => find.id == edited.id);
+      final otherRow = finds.singleWhere((find) => find.id == other.id);
+      final sharedRow = await (db.select(
+        db.spotsTable,
+      )..where((row) => row.id.equals(sharedSpot.spot.id))).getSingle();
+      expect(editedRow.speciesId, fixtureChanterelle.id);
+      expect(editedRow.spotId, isNull);
+      expect(editedRow.latitude, 49.4);
+      expect(editedRow.longitude, 3.7);
+      expect(otherRow.speciesId, cepe.id);
+      expect(otherRow.spotId, sharedSpot.spot.id);
+      expect(sharedRow.speciesId, cepe.id);
+    },
+  );
+
+  test(
+    'lieu : une nouvelle géométrie ne fusionne pas avec une autre espèce',
+    () async {
+      final db = newDb();
+      addTearDown(db.close);
+      final dir = Directory.systemTemp.createTempSync(
+        'shrooom_location_species',
+      );
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final speciesRepo = SpeciesRepository(db);
+      final findRepo = FindRepository(db, PhotoStore(dir), speciesRepo);
+      final spotRepo = SpotRepository(db);
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      const geometry = SpotCircle(GeoPoint(48.4, 2.7), 80);
+      final girolleSpot = await spotRepo.upsert(
+        geometry,
+        speciesId: girolle.id,
+      );
+      await findRepo.save(
+        FindDraft(
+          speciesId: girolle.id,
+          spotId: girolleSpot.spot.id,
+          foundAt: DateTime(2026, 10, 14, 9),
+        ),
+      );
+      final cepeFind = await findRepo.save(
+        FindDraft(speciesId: cepe.id, foundAt: DateTime(2026, 10, 14, 10)),
+      );
+
+      await findRepo.updateLocationWithGeometry(cepeFind.id, geometry);
+
+      final spots = await spotRepo.watchAll().first;
+      expect(spots, hasLength(2));
+      expect(
+        spots.map((spot) => spot.spot.speciesId),
+        unorderedEquals([cepe.id, girolle.id]),
+      );
+      final updated = await (db.select(
+        db.findsTable,
+      )..where((row) => row.id.equals(cepeFind.id))).getSingle();
+      final cepeSpot = spots.singleWhere(
+        (spot) => spot.spot.speciesId == cepe.id,
+      );
+      expect(updated.spotId, cepeSpot.spot.id);
+      expect(updated.spotId, isNot(girolleSpot.spot.id));
+    },
+  );
 
   test('recouvrement : une zone concave ne couvre pas une zone qui traverse son échancrure', () {
     final u = [

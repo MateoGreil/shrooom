@@ -34,6 +34,11 @@ class SpotRepository {
     );
   }
 
+  Future<SpotWithParts?> getById(String spotId) async {
+    final spots = await _loadAll();
+    return spots.where((spot) => spot.spot.id == spotId).firstOrNull;
+  }
+
   Future<void> rename(String spotId, String? name) async {
     final trimmed = name?.trim();
     await (_db.update(_db.spotsTable)..where((t) => t.id.equals(spotId))).write(
@@ -123,10 +128,17 @@ class SpotRepository {
 
   Future<SpotWithParts?> spotContainingPoint(
     double latitude,
-    double longitude,
-  ) async {
+    double longitude, {
+    String? speciesId,
+  }) async {
     final p = GeoPoint(latitude, longitude);
-    for (final spot in await _loadAll()) {
+    final spots = await _loadAll();
+    final candidates = [
+      ...spots.where((spot) => spot.spot.speciesId == speciesId),
+      if (speciesId != null)
+        ...spots.where((spot) => spot.spot.speciesId == null),
+    ];
+    for (final spot in candidates) {
       if (spot.parts.any((part) => geometryContains(part.geometry, p))) {
         return spot;
       }
@@ -134,10 +146,18 @@ class SpotRepository {
     return null;
   }
 
-  Future<SpotWithParts> upsert(SpotGeometry geometry, {String? name}) {
+  Future<SpotWithParts> upsert(
+    SpotGeometry geometry, {
+    String? speciesId,
+    String? name,
+  }) {
     return _db.transaction(() async {
       final all = await _loadAll();
-      final overlapping = _overlappingSpots(all, geometry);
+      final overlapping = _overlappingSpots(
+        all,
+        geometry,
+        speciesId: speciesId,
+      );
 
       String targetId;
       if (overlapping.isEmpty) {
@@ -145,11 +165,20 @@ class SpotRepository {
         await _db
             .into(_db.spotsTable)
             .insert(
-              SpotsTableCompanion.insert(id: targetId, name: Value(name)),
+              SpotsTableCompanion.insert(
+                id: targetId,
+                speciesId: Value(speciesId),
+                name: Value(name),
+              ),
             );
       } else {
         final target = _pickMergeTarget(overlapping);
         targetId = target.spot.id;
+        if (target.spot.speciesId == null && speciesId != null) {
+          await (_db.update(_db.spotsTable)
+                ..where((t) => t.id.equals(targetId)))
+              .write(SpotsTableCompanion(speciesId: Value(speciesId)));
+        }
         await _absorbInto(
           target,
           overlapping.where((s) => s.spot.id != targetId),
@@ -164,15 +193,29 @@ class SpotRepository {
     });
   }
 
-  Future<void> replaceGeometry(String spotId, SpotGeometry geometry) {
+  Future<void> replaceGeometry(
+    String spotId,
+    SpotGeometry geometry, {
+    String? speciesId,
+  }) {
     return _db.transaction(() async {
       final all = await _loadAll();
       final current = all.where((s) => s.spot.id == spotId).firstOrNull;
       if (current == null) {
-        await upsert(geometry);
+        await upsert(geometry, speciesId: speciesId);
         return;
       }
-      final overlapping = _overlappingSpots(all, geometry, excludingId: spotId);
+      final effectiveSpeciesId = current.spot.speciesId ?? speciesId;
+      if (current.spot.speciesId == null && effectiveSpeciesId != null) {
+        await (_db.update(_db.spotsTable)..where((t) => t.id.equals(spotId)))
+            .write(SpotsTableCompanion(speciesId: Value(effectiveSpeciesId)));
+      }
+      final overlapping = _overlappingSpots(
+        all,
+        geometry,
+        speciesId: effectiveSpeciesId,
+        excludingId: spotId,
+      );
       await (_db.delete(
         _db.spotPartsTable,
       )..where((t) => t.spotId.equals(spotId))).go();
@@ -185,10 +228,17 @@ class SpotRepository {
   Iterable<SpotWithParts> _overlappingSpots(
     List<SpotWithParts> all,
     SpotGeometry geometry, {
+    required String? speciesId,
     String? excludingId,
   }) {
     return all.where((spot) {
       if (spot.spot.id == excludingId) return false;
+      if (speciesId == null && spot.spot.speciesId != null) return false;
+      if (speciesId != null &&
+          spot.spot.speciesId != null &&
+          spot.spot.speciesId != speciesId) {
+        return false;
+      }
       return spot.parts.any(
         (part) => geometriesOverlap(part.geometry, geometry),
       );

@@ -277,6 +277,20 @@ class $SpotsTableTable extends SpotsTable
     type: DriftSqlType.string,
     requiredDuringInsert: true,
   );
+  static const VerificationMeta _speciesIdMeta = const VerificationMeta(
+    'speciesId',
+  );
+  @override
+  late final GeneratedColumn<String> speciesId = GeneratedColumn<String>(
+    'species_id',
+    aliasedName,
+    true,
+    type: DriftSqlType.string,
+    requiredDuringInsert: false,
+    defaultConstraints: GeneratedColumn.constraintIsAlways(
+      'REFERENCES species_table (id)',
+    ),
+  );
   static const VerificationMeta _nameMeta = const VerificationMeta('name');
   @override
   late final GeneratedColumn<String> name = GeneratedColumn<String>(
@@ -299,7 +313,7 @@ class $SpotsTableTable extends SpotsTable
     defaultValue: currentDateAndTime,
   );
   @override
-  List<GeneratedColumn> get $columns => [id, name, createdAt];
+  List<GeneratedColumn> get $columns => [id, speciesId, name, createdAt];
   @override
   String get aliasedName => _alias ?? actualTableName;
   @override
@@ -316,6 +330,12 @@ class $SpotsTableTable extends SpotsTable
       context.handle(_idMeta, id.isAcceptableOrUnknown(data['id']!, _idMeta));
     } else if (isInserting) {
       context.missing(_idMeta);
+    }
+    if (data.containsKey('species_id')) {
+      context.handle(
+        _speciesIdMeta,
+        speciesId.isAcceptableOrUnknown(data['species_id']!, _speciesIdMeta),
+      );
     }
     if (data.containsKey('name')) {
       context.handle(
@@ -335,6 +355,10 @@ class $SpotsTableTable extends SpotsTable
   @override
   Set<GeneratedColumn> get $primaryKey => {id};
   @override
+  List<Set<GeneratedColumn>> get uniqueKeys => [
+    {id, speciesId},
+  ];
+  @override
   SpotEntry map(Map<String, dynamic> data, {String? tablePrefix}) {
     final effectivePrefix = tablePrefix != null ? '$tablePrefix.' : '';
     return SpotEntry(
@@ -342,6 +366,10 @@ class $SpotsTableTable extends SpotsTable
         DriftSqlType.string,
         data['${effectivePrefix}id'],
       )!,
+      speciesId: attachedDatabase.typeMapping.read(
+        DriftSqlType.string,
+        data['${effectivePrefix}species_id'],
+      ),
       name: attachedDatabase.typeMapping.read(
         DriftSqlType.string,
         data['${effectivePrefix}name'],
@@ -361,13 +389,22 @@ class $SpotsTableTable extends SpotsTable
 
 class SpotEntry extends DataClass implements Insertable<SpotEntry> {
   final String id;
+  final String? speciesId;
   final String? name;
   final DateTime createdAt;
-  const SpotEntry({required this.id, this.name, required this.createdAt});
+  const SpotEntry({
+    required this.id,
+    this.speciesId,
+    this.name,
+    required this.createdAt,
+  });
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
     final map = <String, Expression>{};
     map['id'] = Variable<String>(id);
+    if (!nullToAbsent || speciesId != null) {
+      map['species_id'] = Variable<String>(speciesId);
+    }
     if (!nullToAbsent || name != null) {
       map['name'] = Variable<String>(name);
     }
@@ -378,6 +415,9 @@ class SpotEntry extends DataClass implements Insertable<SpotEntry> {
   SpotsTableCompanion toCompanion(bool nullToAbsent) {
     return SpotsTableCompanion(
       id: Value(id),
+      speciesId: speciesId == null && nullToAbsent
+          ? const Value.absent()
+          : Value(speciesId),
       name: name == null && nullToAbsent ? const Value.absent() : Value(name),
       createdAt: Value(createdAt),
     );
@@ -390,6 +430,7 @@ class SpotEntry extends DataClass implements Insertable<SpotEntry> {
     serializer ??= driftRuntimeOptions.defaultSerializer;
     return SpotEntry(
       id: serializer.fromJson<String>(json['id']),
+      speciesId: serializer.fromJson<String?>(json['speciesId']),
       name: serializer.fromJson<String?>(json['name']),
       createdAt: serializer.fromJson<DateTime>(json['createdAt']),
     );
@@ -399,6 +440,7 @@ class SpotEntry extends DataClass implements Insertable<SpotEntry> {
     serializer ??= driftRuntimeOptions.defaultSerializer;
     return <String, dynamic>{
       'id': serializer.toJson<String>(id),
+      'speciesId': serializer.toJson<String?>(speciesId),
       'name': serializer.toJson<String?>(name),
       'createdAt': serializer.toJson<DateTime>(createdAt),
     };
@@ -406,16 +448,19 @@ class SpotEntry extends DataClass implements Insertable<SpotEntry> {
 
   SpotEntry copyWith({
     String? id,
+    Value<String?> speciesId = const Value.absent(),
     Value<String?> name = const Value.absent(),
     DateTime? createdAt,
   }) => SpotEntry(
     id: id ?? this.id,
+    speciesId: speciesId.present ? speciesId.value : this.speciesId,
     name: name.present ? name.value : this.name,
     createdAt: createdAt ?? this.createdAt,
   );
   SpotEntry copyWithCompanion(SpotsTableCompanion data) {
     return SpotEntry(
       id: data.id.present ? data.id.value : this.id,
+      speciesId: data.speciesId.present ? data.speciesId.value : this.speciesId,
       name: data.name.present ? data.name.value : this.name,
       createdAt: data.createdAt.present ? data.createdAt.value : this.createdAt,
     );
@@ -425,6 +470,7 @@ class SpotEntry extends DataClass implements Insertable<SpotEntry> {
   String toString() {
     return (StringBuffer('SpotEntry(')
           ..write('id: $id, ')
+          ..write('speciesId: $speciesId, ')
           ..write('name: $name, ')
           ..write('createdAt: $createdAt')
           ..write(')'))
@@ -432,41 +478,47 @@ class SpotEntry extends DataClass implements Insertable<SpotEntry> {
   }
 
   @override
-  int get hashCode => Object.hash(id, name, createdAt);
+  int get hashCode => Object.hash(id, speciesId, name, createdAt);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
       (other is SpotEntry &&
           other.id == this.id &&
+          other.speciesId == this.speciesId &&
           other.name == this.name &&
           other.createdAt == this.createdAt);
 }
 
 class SpotsTableCompanion extends UpdateCompanion<SpotEntry> {
   final Value<String> id;
+  final Value<String?> speciesId;
   final Value<String?> name;
   final Value<DateTime> createdAt;
   final Value<int> rowid;
   const SpotsTableCompanion({
     this.id = const Value.absent(),
+    this.speciesId = const Value.absent(),
     this.name = const Value.absent(),
     this.createdAt = const Value.absent(),
     this.rowid = const Value.absent(),
   });
   SpotsTableCompanion.insert({
     required String id,
+    this.speciesId = const Value.absent(),
     this.name = const Value.absent(),
     this.createdAt = const Value.absent(),
     this.rowid = const Value.absent(),
   }) : id = Value(id);
   static Insertable<SpotEntry> custom({
     Expression<String>? id,
+    Expression<String>? speciesId,
     Expression<String>? name,
     Expression<DateTime>? createdAt,
     Expression<int>? rowid,
   }) {
     return RawValuesInsertable({
       if (id != null) 'id': id,
+      if (speciesId != null) 'species_id': speciesId,
       if (name != null) 'name': name,
       if (createdAt != null) 'created_at': createdAt,
       if (rowid != null) 'rowid': rowid,
@@ -475,12 +527,14 @@ class SpotsTableCompanion extends UpdateCompanion<SpotEntry> {
 
   SpotsTableCompanion copyWith({
     Value<String>? id,
+    Value<String?>? speciesId,
     Value<String?>? name,
     Value<DateTime>? createdAt,
     Value<int>? rowid,
   }) {
     return SpotsTableCompanion(
       id: id ?? this.id,
+      speciesId: speciesId ?? this.speciesId,
       name: name ?? this.name,
       createdAt: createdAt ?? this.createdAt,
       rowid: rowid ?? this.rowid,
@@ -492,6 +546,9 @@ class SpotsTableCompanion extends UpdateCompanion<SpotEntry> {
     final map = <String, Expression>{};
     if (id.present) {
       map['id'] = Variable<String>(id.value);
+    }
+    if (speciesId.present) {
+      map['species_id'] = Variable<String>(speciesId.value);
     }
     if (name.present) {
       map['name'] = Variable<String>(name.value);
@@ -509,6 +566,7 @@ class SpotsTableCompanion extends UpdateCompanion<SpotEntry> {
   String toString() {
     return (StringBuffer('SpotsTableCompanion(')
           ..write('id: $id, ')
+          ..write('speciesId: $speciesId, ')
           ..write('name: $name, ')
           ..write('createdAt: $createdAt, ')
           ..write('rowid: $rowid')
@@ -1402,9 +1460,6 @@ class $FindsTableTable extends FindsTable
     true,
     type: DriftSqlType.string,
     requiredDuringInsert: false,
-    defaultConstraints: GeneratedColumn.constraintIsAlways(
-      'REFERENCES spots_table (id)',
-    ),
   );
   static const VerificationMeta _latitudeMeta = const VerificationMeta(
     'latitude',
@@ -2641,6 +2696,24 @@ final class $$SpeciesTableTableReferences
     extends BaseReferences<_$AppDatabase, $SpeciesTableTable, SpeciesEntry> {
   $$SpeciesTableTableReferences(super.$_db, super.$_table, super.$_typedResult);
 
+  static MultiTypedResultKey<$SpotsTableTable, List<SpotEntry>>
+  _spotsTableRefsTable(_$AppDatabase db) => MultiTypedResultKey.fromTable(
+    db.spotsTable,
+    aliasName: 'species_table__id__spots_table__species_id',
+  );
+
+  $$SpotsTableTableProcessedTableManager get spotsTableRefs {
+    final manager = $$SpotsTableTableTableManager(
+      $_db,
+      $_db.spotsTable,
+    ).filter((f) => f.speciesId.id.sqlEquals($_itemColumn<String>('id')!));
+
+    final cache = $_typedResult.readTableOrNull(_spotsTableRefsTable($_db));
+    return ProcessedTableManager(
+      manager.$state.copyWith(prefetchedData: cache),
+    );
+  }
+
   static MultiTypedResultKey<$FindsTableTable, List<FindEntry>>
   _findsTableRefsTable(_$AppDatabase db) => MultiTypedResultKey.fromTable(
     db.findsTable,
@@ -2683,6 +2756,31 @@ class $$SpeciesTableTableFilterComposer
     column: $table.nameKey,
     builder: (column) => ColumnFilters(column),
   );
+
+  Expression<bool> spotsTableRefs(
+    Expression<bool> Function($$SpotsTableTableFilterComposer f) f,
+  ) {
+    final $$SpotsTableTableFilterComposer composer = $composerBuilder(
+      composer: this,
+      getCurrentColumn: (t) => t.id,
+      referencedTable: $db.spotsTable,
+      getReferencedColumn: (t) => t.speciesId,
+      builder:
+          (
+            joinBuilder, {
+            $addJoinBuilderToRootComposer,
+            $removeJoinBuilderFromRootComposer,
+          }) => $$SpotsTableTableFilterComposer(
+            $db: $db,
+            $table: $db.spotsTable,
+            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
+            joinBuilder: joinBuilder,
+            $removeJoinBuilderFromRootComposer:
+                $removeJoinBuilderFromRootComposer,
+          ),
+    );
+    return f(composer);
+  }
 
   Expression<bool> findsTableRefs(
     Expression<bool> Function($$FindsTableTableFilterComposer f) f,
@@ -2753,6 +2851,31 @@ class $$SpeciesTableTableAnnotationComposer
   GeneratedColumn<String> get nameKey =>
       $composableBuilder(column: $table.nameKey, builder: (column) => column);
 
+  Expression<T> spotsTableRefs<T extends Object>(
+    Expression<T> Function($$SpotsTableTableAnnotationComposer a) f,
+  ) {
+    final $$SpotsTableTableAnnotationComposer composer = $composerBuilder(
+      composer: this,
+      getCurrentColumn: (t) => t.id,
+      referencedTable: $db.spotsTable,
+      getReferencedColumn: (t) => t.speciesId,
+      builder:
+          (
+            joinBuilder, {
+            $addJoinBuilderToRootComposer,
+            $removeJoinBuilderFromRootComposer,
+          }) => $$SpotsTableTableAnnotationComposer(
+            $db: $db,
+            $table: $db.spotsTable,
+            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
+            joinBuilder: joinBuilder,
+            $removeJoinBuilderFromRootComposer:
+                $removeJoinBuilderFromRootComposer,
+          ),
+    );
+    return f(composer);
+  }
+
   Expression<T> findsTableRefs<T extends Object>(
     Expression<T> Function($$FindsTableTableAnnotationComposer a) f,
   ) {
@@ -2792,7 +2915,7 @@ class $$SpeciesTableTableTableManager
           $$SpeciesTableTableUpdateCompanionBuilder,
           (SpeciesEntry, $$SpeciesTableTableReferences),
           SpeciesEntry,
-          PrefetchHooks Function({bool findsTableRefs})
+          PrefetchHooks Function({bool spotsTableRefs, bool findsTableRefs})
         > {
   $$SpeciesTableTableTableManager(_$AppDatabase db, $SpeciesTableTable table)
     : super(
@@ -2837,37 +2960,61 @@ class $$SpeciesTableTableTableManager
                 ),
               )
               .toList(),
-          prefetchHooksCallback: ({findsTableRefs = false}) {
-            return PrefetchHooks(
-              db: db,
-              explicitlyWatchedTables: [if (findsTableRefs) db.findsTable],
-              addJoins: null,
-              getPrefetchedDataCallback: (items) async {
-                return [
-                  if (findsTableRefs)
-                    await $_getPrefetchedDataByColumns<
-                      SpeciesEntry,
-                      $SpeciesTableTable,
-                      FindEntry,
-                      $FindsTableTable
-                    >(
-                      currentTable: table,
-                      referencedTable: $$SpeciesTableTableReferences
-                          ._findsTableRefsTable(db),
-                      managerFromTypedResult: (p0) =>
-                          $$SpeciesTableTableReferences(
-                            db,
-                            table,
-                            p0,
-                          ).findsTableRefs,
-                      currentColumn: 'id',
-                      referencedColumn: 'species_id',
-                      typedResults: items,
-                    ),
-                ];
+          prefetchHooksCallback:
+              ({spotsTableRefs = false, findsTableRefs = false}) {
+                return PrefetchHooks(
+                  db: db,
+                  explicitlyWatchedTables: [
+                    if (spotsTableRefs) db.spotsTable,
+                    if (findsTableRefs) db.findsTable,
+                  ],
+                  addJoins: null,
+                  getPrefetchedDataCallback: (items) async {
+                    return [
+                      if (spotsTableRefs)
+                        await $_getPrefetchedDataByColumns<
+                          SpeciesEntry,
+                          $SpeciesTableTable,
+                          SpotEntry,
+                          $SpotsTableTable
+                        >(
+                          currentTable: table,
+                          referencedTable: $$SpeciesTableTableReferences
+                              ._spotsTableRefsTable(db),
+                          managerFromTypedResult: (p0) =>
+                              $$SpeciesTableTableReferences(
+                                db,
+                                table,
+                                p0,
+                              ).spotsTableRefs,
+                          currentColumn: 'id',
+                          referencedColumn: 'species_id',
+                          typedResults: items,
+                        ),
+                      if (findsTableRefs)
+                        await $_getPrefetchedDataByColumns<
+                          SpeciesEntry,
+                          $SpeciesTableTable,
+                          FindEntry,
+                          $FindsTableTable
+                        >(
+                          currentTable: table,
+                          referencedTable: $$SpeciesTableTableReferences
+                              ._findsTableRefsTable(db),
+                          managerFromTypedResult: (p0) =>
+                              $$SpeciesTableTableReferences(
+                                db,
+                                table,
+                                p0,
+                              ).findsTableRefs,
+                          currentColumn: 'id',
+                          referencedColumn: 'species_id',
+                          typedResults: items,
+                        ),
+                    ];
+                  },
+                );
               },
-            );
-          },
         ),
       );
 }
@@ -2884,16 +3031,18 @@ typedef $$SpeciesTableTableProcessedTableManager =
       $$SpeciesTableTableUpdateCompanionBuilder,
       (SpeciesEntry, $$SpeciesTableTableReferences),
       SpeciesEntry,
-      PrefetchHooks Function({bool findsTableRefs})
+      PrefetchHooks Function({bool spotsTableRefs, bool findsTableRefs})
     >;
 typedef $$SpotsTableTableCreateCompanionBuilder = SpotsTableCompanion Function({
   required String id,
+  Value<String?> speciesId,
   Value<String?> name,
   Value<DateTime> createdAt,
   Value<int> rowid,
 });
 typedef $$SpotsTableTableUpdateCompanionBuilder = SpotsTableCompanion Function({
   Value<String> id,
+  Value<String?> speciesId,
   Value<String?> name,
   Value<DateTime> createdAt,
   Value<int> rowid,
@@ -2902,6 +3051,23 @@ typedef $$SpotsTableTableUpdateCompanionBuilder = SpotsTableCompanion Function({
 final class $$SpotsTableTableReferences
     extends BaseReferences<_$AppDatabase, $SpotsTableTable, SpotEntry> {
   $$SpotsTableTableReferences(super.$_db, super.$_table, super.$_typedResult);
+
+  static $SpeciesTableTable _speciesIdTable(_$AppDatabase db) =>
+      db.speciesTable.createAlias('spots_table__species_id__species_table__id');
+
+  $$SpeciesTableTableProcessedTableManager? get speciesId {
+    final $_column = $_itemColumn<String>('species_id');
+    if ($_column == null) return null;
+    final manager = $$SpeciesTableTableTableManager(
+      $_db,
+      $_db.speciesTable,
+    ).filter((f) => f.id.sqlEquals($_column));
+    final item = $_typedResult.readTableOrNull(_speciesIdTable($_db));
+    if (item == null) return manager;
+    return ProcessedTableManager(
+      manager.$state.copyWith(prefetchedData: [item]),
+    );
+  }
 
   static MultiTypedResultKey<$SpotPartsTableTable, List<SpotPartEntry>>
   _spotPartsTableRefsTable(_$AppDatabase db) => MultiTypedResultKey.fromTable(
@@ -2916,24 +3082,6 @@ final class $$SpotsTableTableReferences
     ).filter((f) => f.spotId.id.sqlEquals($_itemColumn<String>('id')!));
 
     final cache = $_typedResult.readTableOrNull(_spotPartsTableRefsTable($_db));
-    return ProcessedTableManager(
-      manager.$state.copyWith(prefetchedData: cache),
-    );
-  }
-
-  static MultiTypedResultKey<$FindsTableTable, List<FindEntry>>
-  _findsTableRefsTable(_$AppDatabase db) => MultiTypedResultKey.fromTable(
-    db.findsTable,
-    aliasName: 'spots_table__id__finds_table__spot_id',
-  );
-
-  $$FindsTableTableProcessedTableManager get findsTableRefs {
-    final manager = $$FindsTableTableTableManager(
-      $_db,
-      $_db.findsTable,
-    ).filter((f) => f.spotId.id.sqlEquals($_itemColumn<String>('id')!));
-
-    final cache = $_typedResult.readTableOrNull(_findsTableRefsTable($_db));
     return ProcessedTableManager(
       manager.$state.copyWith(prefetchedData: cache),
     );
@@ -2964,6 +3112,29 @@ class $$SpotsTableTableFilterComposer
     builder: (column) => ColumnFilters(column),
   );
 
+  $$SpeciesTableTableFilterComposer get speciesId {
+    final $$SpeciesTableTableFilterComposer composer = $composerBuilder(
+      composer: this,
+      getCurrentColumn: (t) => t.speciesId,
+      referencedTable: $db.speciesTable,
+      getReferencedColumn: (t) => t.id,
+      builder:
+          (
+            joinBuilder, {
+            $addJoinBuilderToRootComposer,
+            $removeJoinBuilderFromRootComposer,
+          }) => $$SpeciesTableTableFilterComposer(
+            $db: $db,
+            $table: $db.speciesTable,
+            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
+            joinBuilder: joinBuilder,
+            $removeJoinBuilderFromRootComposer:
+                $removeJoinBuilderFromRootComposer,
+          ),
+    );
+    return composer;
+  }
+
   Expression<bool> spotPartsTableRefs(
     Expression<bool> Function($$SpotPartsTableTableFilterComposer f) f,
   ) {
@@ -2980,31 +3151,6 @@ class $$SpotsTableTableFilterComposer
           }) => $$SpotPartsTableTableFilterComposer(
             $db: $db,
             $table: $db.spotPartsTable,
-            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
-            joinBuilder: joinBuilder,
-            $removeJoinBuilderFromRootComposer:
-                $removeJoinBuilderFromRootComposer,
-          ),
-    );
-    return f(composer);
-  }
-
-  Expression<bool> findsTableRefs(
-    Expression<bool> Function($$FindsTableTableFilterComposer f) f,
-  ) {
-    final $$FindsTableTableFilterComposer composer = $composerBuilder(
-      composer: this,
-      getCurrentColumn: (t) => t.id,
-      referencedTable: $db.findsTable,
-      getReferencedColumn: (t) => t.spotId,
-      builder:
-          (
-            joinBuilder, {
-            $addJoinBuilderToRootComposer,
-            $removeJoinBuilderFromRootComposer,
-          }) => $$FindsTableTableFilterComposer(
-            $db: $db,
-            $table: $db.findsTable,
             $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
             joinBuilder: joinBuilder,
             $removeJoinBuilderFromRootComposer:
@@ -3038,6 +3184,29 @@ class $$SpotsTableTableOrderingComposer
     column: $table.createdAt,
     builder: (column) => ColumnOrderings(column),
   );
+
+  $$SpeciesTableTableOrderingComposer get speciesId {
+    final $$SpeciesTableTableOrderingComposer composer = $composerBuilder(
+      composer: this,
+      getCurrentColumn: (t) => t.speciesId,
+      referencedTable: $db.speciesTable,
+      getReferencedColumn: (t) => t.id,
+      builder:
+          (
+            joinBuilder, {
+            $addJoinBuilderToRootComposer,
+            $removeJoinBuilderFromRootComposer,
+          }) => $$SpeciesTableTableOrderingComposer(
+            $db: $db,
+            $table: $db.speciesTable,
+            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
+            joinBuilder: joinBuilder,
+            $removeJoinBuilderFromRootComposer:
+                $removeJoinBuilderFromRootComposer,
+          ),
+    );
+    return composer;
+  }
 }
 
 class $$SpotsTableTableAnnotationComposer
@@ -3057,6 +3226,29 @@ class $$SpotsTableTableAnnotationComposer
 
   GeneratedColumn<DateTime> get createdAt =>
       $composableBuilder(column: $table.createdAt, builder: (column) => column);
+
+  $$SpeciesTableTableAnnotationComposer get speciesId {
+    final $$SpeciesTableTableAnnotationComposer composer = $composerBuilder(
+      composer: this,
+      getCurrentColumn: (t) => t.speciesId,
+      referencedTable: $db.speciesTable,
+      getReferencedColumn: (t) => t.id,
+      builder:
+          (
+            joinBuilder, {
+            $addJoinBuilderToRootComposer,
+            $removeJoinBuilderFromRootComposer,
+          }) => $$SpeciesTableTableAnnotationComposer(
+            $db: $db,
+            $table: $db.speciesTable,
+            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
+            joinBuilder: joinBuilder,
+            $removeJoinBuilderFromRootComposer:
+                $removeJoinBuilderFromRootComposer,
+          ),
+    );
+    return composer;
+  }
 
   Expression<T> spotPartsTableRefs<T extends Object>(
     Expression<T> Function($$SpotPartsTableTableAnnotationComposer a) f,
@@ -3082,31 +3274,6 @@ class $$SpotsTableTableAnnotationComposer
     );
     return f(composer);
   }
-
-  Expression<T> findsTableRefs<T extends Object>(
-    Expression<T> Function($$FindsTableTableAnnotationComposer a) f,
-  ) {
-    final $$FindsTableTableAnnotationComposer composer = $composerBuilder(
-      composer: this,
-      getCurrentColumn: (t) => t.id,
-      referencedTable: $db.findsTable,
-      getReferencedColumn: (t) => t.spotId,
-      builder:
-          (
-            joinBuilder, {
-            $addJoinBuilderToRootComposer,
-            $removeJoinBuilderFromRootComposer,
-          }) => $$FindsTableTableAnnotationComposer(
-            $db: $db,
-            $table: $db.findsTable,
-            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
-            joinBuilder: joinBuilder,
-            $removeJoinBuilderFromRootComposer:
-                $removeJoinBuilderFromRootComposer,
-          ),
-    );
-    return f(composer);
-  }
 }
 
 class $$SpotsTableTableTableManager
@@ -3122,7 +3289,7 @@ class $$SpotsTableTableTableManager
           $$SpotsTableTableUpdateCompanionBuilder,
           (SpotEntry, $$SpotsTableTableReferences),
           SpotEntry,
-          PrefetchHooks Function({bool spotPartsTableRefs, bool findsTableRefs})
+          PrefetchHooks Function({bool speciesId, bool spotPartsTableRefs})
         > {
   $$SpotsTableTableTableManager(_$AppDatabase db, $SpotsTableTable table)
     : super(
@@ -3138,11 +3305,13 @@ class $$SpotsTableTableTableManager
           updateCompanionCallback:
               ({
                 Value<String> id = const Value.absent(),
+                Value<String?> speciesId = const Value.absent(),
                 Value<String?> name = const Value.absent(),
                 Value<DateTime> createdAt = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => SpotsTableCompanion(
                 id: id,
+                speciesId: speciesId,
                 name: name,
                 createdAt: createdAt,
                 rowid: rowid,
@@ -3150,11 +3319,13 @@ class $$SpotsTableTableTableManager
           createCompanionCallback:
               ({
                 required String id,
+                Value<String?> speciesId = const Value.absent(),
                 Value<String?> name = const Value.absent(),
                 Value<DateTime> createdAt = const Value.absent(),
                 Value<int> rowid = const Value.absent(),
               }) => SpotsTableCompanion.insert(
                 id: id,
+                speciesId: speciesId,
                 name: name,
                 createdAt: createdAt,
                 rowid: rowid,
@@ -3168,14 +3339,42 @@ class $$SpotsTableTableTableManager
               )
               .toList(),
           prefetchHooksCallback:
-              ({spotPartsTableRefs = false, findsTableRefs = false}) {
+              ({speciesId = false, spotPartsTableRefs = false}) {
                 return PrefetchHooks(
                   db: db,
                   explicitlyWatchedTables: [
                     if (spotPartsTableRefs) db.spotPartsTable,
-                    if (findsTableRefs) db.findsTable,
                   ],
-                  addJoins: null,
+                  addJoins:
+                      <
+                        T extends TableManagerState<
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic,
+                          dynamic
+                        >
+                      >(state) {
+                        if (speciesId) {
+                          state = state.withJoin(
+                            currentTable: table,
+                            currentColumn: table.speciesId,
+                            referencedTable: $$SpotsTableTableReferences
+                                ._speciesIdTable(db),
+                            referencedColumn: $$SpotsTableTableReferences
+                                ._speciesIdTable(db)
+                                .id,
+                          ) as T;
+                        }
+
+                        return state;
+                      },
                   getPrefetchedDataCallback: (items) async {
                     return [
                       if (spotPartsTableRefs)
@@ -3194,26 +3393,6 @@ class $$SpotsTableTableTableManager
                                 table,
                                 p0,
                               ).spotPartsTableRefs,
-                          currentColumn: 'id',
-                          referencedColumn: 'spot_id',
-                          typedResults: items,
-                        ),
-                      if (findsTableRefs)
-                        await $_getPrefetchedDataByColumns<
-                          SpotEntry,
-                          $SpotsTableTable,
-                          FindEntry,
-                          $FindsTableTable
-                        >(
-                          currentTable: table,
-                          referencedTable: $$SpotsTableTableReferences
-                              ._findsTableRefsTable(db),
-                          managerFromTypedResult: (p0) =>
-                              $$SpotsTableTableReferences(
-                                db,
-                                table,
-                                p0,
-                              ).findsTableRefs,
                           currentColumn: 'id',
                           referencedColumn: 'spot_id',
                           typedResults: items,
@@ -3238,7 +3417,7 @@ typedef $$SpotsTableTableProcessedTableManager =
       $$SpotsTableTableUpdateCompanionBuilder,
       (SpotEntry, $$SpotsTableTableReferences),
       SpotEntry,
-      PrefetchHooks Function({bool spotPartsTableRefs, bool findsTableRefs})
+      PrefetchHooks Function({bool speciesId, bool spotPartsTableRefs})
     >;
 typedef $$SpotPartsTableTableCreateCompanionBuilder =
     SpotPartsTableCompanion Function({
@@ -4090,23 +4269,6 @@ final class $$FindsTableTableReferences
     );
   }
 
-  static $SpotsTableTable _spotIdTable(_$AppDatabase db) =>
-      db.spotsTable.createAlias('finds_table__spot_id__spots_table__id');
-
-  $$SpotsTableTableProcessedTableManager? get spotId {
-    final $_column = $_itemColumn<String>('spot_id');
-    if ($_column == null) return null;
-    final manager = $$SpotsTableTableTableManager(
-      $_db,
-      $_db.spotsTable,
-    ).filter((f) => f.id.sqlEquals($_column));
-    final item = $_typedResult.readTableOrNull(_spotIdTable($_db));
-    if (item == null) return manager;
-    return ProcessedTableManager(
-      manager.$state.copyWith(prefetchedData: [item]),
-    );
-  }
-
   static MultiTypedResultKey<$FindPhotosTableTable, List<FindPhotoEntry>>
   _findPhotosTableRefsTable(_$AppDatabase db) => MultiTypedResultKey.fromTable(
     db.findPhotosTable,
@@ -4139,6 +4301,11 @@ class $$FindsTableTableFilterComposer
   });
   ColumnFilters<String> get id => $composableBuilder(
     column: $table.id,
+    builder: (column) => ColumnFilters(column),
+  );
+
+  ColumnFilters<String> get spotId => $composableBuilder(
+    column: $table.spotId,
     builder: (column) => ColumnFilters(column),
   );
 
@@ -4195,29 +4362,6 @@ class $$FindsTableTableFilterComposer
     return composer;
   }
 
-  $$SpotsTableTableFilterComposer get spotId {
-    final $$SpotsTableTableFilterComposer composer = $composerBuilder(
-      composer: this,
-      getCurrentColumn: (t) => t.spotId,
-      referencedTable: $db.spotsTable,
-      getReferencedColumn: (t) => t.id,
-      builder:
-          (
-            joinBuilder, {
-            $addJoinBuilderToRootComposer,
-            $removeJoinBuilderFromRootComposer,
-          }) => $$SpotsTableTableFilterComposer(
-            $db: $db,
-            $table: $db.spotsTable,
-            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
-            joinBuilder: joinBuilder,
-            $removeJoinBuilderFromRootComposer:
-                $removeJoinBuilderFromRootComposer,
-          ),
-    );
-    return composer;
-  }
-
   Expression<bool> findPhotosTableRefs(
     Expression<bool> Function($$FindPhotosTableTableFilterComposer f) f,
   ) {
@@ -4255,6 +4399,11 @@ class $$FindsTableTableOrderingComposer
   });
   ColumnOrderings<String> get id => $composableBuilder(
     column: $table.id,
+    builder: (column) => ColumnOrderings(column),
+  );
+
+  ColumnOrderings<String> get spotId => $composableBuilder(
+    column: $table.spotId,
     builder: (column) => ColumnOrderings(column),
   );
 
@@ -4310,29 +4459,6 @@ class $$FindsTableTableOrderingComposer
     );
     return composer;
   }
-
-  $$SpotsTableTableOrderingComposer get spotId {
-    final $$SpotsTableTableOrderingComposer composer = $composerBuilder(
-      composer: this,
-      getCurrentColumn: (t) => t.spotId,
-      referencedTable: $db.spotsTable,
-      getReferencedColumn: (t) => t.id,
-      builder:
-          (
-            joinBuilder, {
-            $addJoinBuilderToRootComposer,
-            $removeJoinBuilderFromRootComposer,
-          }) => $$SpotsTableTableOrderingComposer(
-            $db: $db,
-            $table: $db.spotsTable,
-            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
-            joinBuilder: joinBuilder,
-            $removeJoinBuilderFromRootComposer:
-                $removeJoinBuilderFromRootComposer,
-          ),
-    );
-    return composer;
-  }
 }
 
 class $$FindsTableTableAnnotationComposer
@@ -4346,6 +4472,9 @@ class $$FindsTableTableAnnotationComposer
   });
   GeneratedColumn<String> get id =>
       $composableBuilder(column: $table.id, builder: (column) => column);
+
+  GeneratedColumn<String> get spotId =>
+      $composableBuilder(column: $table.spotId, builder: (column) => column);
 
   GeneratedColumn<double> get latitude =>
       $composableBuilder(column: $table.latitude, builder: (column) => column);
@@ -4379,29 +4508,6 @@ class $$FindsTableTableAnnotationComposer
           }) => $$SpeciesTableTableAnnotationComposer(
             $db: $db,
             $table: $db.speciesTable,
-            $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
-            joinBuilder: joinBuilder,
-            $removeJoinBuilderFromRootComposer:
-                $removeJoinBuilderFromRootComposer,
-          ),
-    );
-    return composer;
-  }
-
-  $$SpotsTableTableAnnotationComposer get spotId {
-    final $$SpotsTableTableAnnotationComposer composer = $composerBuilder(
-      composer: this,
-      getCurrentColumn: (t) => t.spotId,
-      referencedTable: $db.spotsTable,
-      getReferencedColumn: (t) => t.id,
-      builder:
-          (
-            joinBuilder, {
-            $addJoinBuilderToRootComposer,
-            $removeJoinBuilderFromRootComposer,
-          }) => $$SpotsTableTableAnnotationComposer(
-            $db: $db,
-            $table: $db.spotsTable,
             $addJoinBuilderToRootComposer: $addJoinBuilderToRootComposer,
             joinBuilder: joinBuilder,
             $removeJoinBuilderFromRootComposer:
@@ -4450,11 +4556,7 @@ class $$FindsTableTableTableManager
           $$FindsTableTableUpdateCompanionBuilder,
           (FindEntry, $$FindsTableTableReferences),
           FindEntry,
-          PrefetchHooks Function({
-            bool speciesId,
-            bool spotId,
-            bool findPhotosTableRefs,
-          })
+          PrefetchHooks Function({bool speciesId, bool findPhotosTableRefs})
         > {
   $$FindsTableTableTableManager(_$AppDatabase db, $FindsTableTable table)
     : super(
@@ -4524,11 +4626,7 @@ class $$FindsTableTableTableManager
               )
               .toList(),
           prefetchHooksCallback:
-              ({
-                speciesId = false,
-                spotId = false,
-                findPhotosTableRefs = false,
-              }) {
+              ({speciesId = false, findPhotosTableRefs = false}) {
                 return PrefetchHooks(
                   db: db,
                   explicitlyWatchedTables: [
@@ -4558,17 +4656,6 @@ class $$FindsTableTableTableManager
                                 ._speciesIdTable(db),
                             referencedColumn: $$FindsTableTableReferences
                                 ._speciesIdTable(db)
-                                .id,
-                          ) as T;
-                        }
-                        if (spotId) {
-                          state = state.withJoin(
-                            currentTable: table,
-                            currentColumn: table.spotId,
-                            referencedTable: $$FindsTableTableReferences
-                                ._spotIdTable(db),
-                            referencedColumn: $$FindsTableTableReferences
-                                ._spotIdTable(db)
                                 .id,
                           ) as T;
                         }
@@ -4617,11 +4704,7 @@ typedef $$FindsTableTableProcessedTableManager =
       $$FindsTableTableUpdateCompanionBuilder,
       (FindEntry, $$FindsTableTableReferences),
       FindEntry,
-      PrefetchHooks Function({
-        bool speciesId,
-        bool spotId,
-        bool findPhotosTableRefs,
-      })
+      PrefetchHooks Function({bool speciesId, bool findPhotosTableRefs})
     >;
 typedef $$FindPhotosTableTableCreateCompanionBuilder =
     FindPhotosTableCompanion Function({

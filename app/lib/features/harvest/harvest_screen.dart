@@ -21,7 +21,6 @@ import '../../shared/widgets/quantity_stepper.dart';
 import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
-import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../record/record_controller.dart';
 import '../map/spot_screen.dart';
@@ -567,19 +566,7 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
     final draft = ref.read(recordControllerProvider);
     final repo = ref.read(findRepositoryProvider);
     final geometry = skipLocation ? null : draft.locationGeometry;
-    final center = geometryCenter(geometry);
-    String? spotId;
-    if (geometry != null) {
-      spotId = (await ref.read(spotRepositoryProvider).upsert(geometry))
-          .spot
-          .id;
-    }
-    await repo.updateLocation(
-      widget.findId,
-      latitude: center?.latitude,
-      longitude: center?.longitude,
-      spotId: spotId,
-    );
+    await repo.updateLocationWithGeometry(widget.findId, geometry);
   }
 
   @override
