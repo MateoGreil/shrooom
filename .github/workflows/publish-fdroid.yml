@@ -93,11 +93,11 @@ jobs:
           Description: |-
             Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
             gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
-          CurrentVersion: 1.3.0
-          CurrentVersionCode: 10
+          CurrentVersion: 1.3.1
+          CurrentVersionCode: 11
           Builds:
-            - versionName: 1.3.0
-              versionCode: 10
+            - versionName: 1.3.1
+              versionCode: 11
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
@@ -113,6 +113,11 @@ jobs:
           EOF
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/10.txt <<'EOF'
           Spots can be renamed and reshaped from their page (« Modifier le spot »): the shape is saved with the name on « Enregistrer », with a confirmation before replacing a spot made of several parts. The map filters spots like the species page — « Favoris », edibility, « De saison », one species — with removable chips. « Mes champignons → Espèces » opens with « Favoris » checked when you have favorites, and the species picker keeps its own filters. Leaving a species page during a recording asks before discarding the draft. Faster start and map, and several wording fixes.
+          EOF
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/11.txt <<'EOF'
+          Each spot now belongs to one species, so overlapping spots of different species no longer merge. Map labels, colors and species filters use the spot's own species. On upgrade, mixed-species spots are split into one spot per species; names, geometry, harvests, photos, favorites and empty spots are preserved. Flutter, Gradle, Android/Kotlin plugins and CI dependencies are also updated.
+
+          Warning for version 1.0.0 or earlier: switching to the catalogue deletes the harvests, photos and freely typed species. Named spots are kept. The new spot-species migration itself does not delete harvests or photos.
           EOF
       - name: Extract app icon from the APK
         run: |
