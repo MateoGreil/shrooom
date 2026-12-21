@@ -20,7 +20,7 @@ jobs:
     name: validate workflow YAML
     runs-on: ubuntu-latest
     container:
-      image: ubuntu:24.04
+      image: ubuntu:26.04
     steps:
       - name: Install tools
         run: |
@@ -45,7 +45,7 @@ jobs:
     name: analyze + test
     runs-on: ubuntu-latest
     container:
-      image: ubuntu:24.04
+      image: ubuntu:26.04
     steps:
       - name: Install tools + Flutter SDK
         run: |
@@ -82,7 +82,7 @@ jobs:
     name: catalogue tests
     runs-on: ubuntu-latest
     container:
-      image: ubuntu:24.04
+      image: ubuntu:26.04
     steps:
       - name: Install tools
         run: |
