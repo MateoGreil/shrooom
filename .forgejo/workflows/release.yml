@@ -5,7 +5,7 @@ on:
     tags: ["v*"]
 
 env:
-  FLUTTER_VERSION: 3.50.1
+  FLUTTER_VERSION: 3.50.3
   APP_CERT_SHA256: 9b08a3302c1e19563b42675bb05c9d80cd28af23ad089ae927b8c35d691c5d21
   ANDROID_HOME: /opt/android-sdk
   PATH: /opt/flutter/bin:/opt/android-sdk/cmdline-tools/latest/bin:/opt/android-sdk/platform-tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
