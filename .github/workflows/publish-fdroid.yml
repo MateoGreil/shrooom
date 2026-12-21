@@ -213,7 +213,7 @@ jobs:
             echo "### APKs in the index"
             ls fdroid/repo/*.apk | xargs -n1 basename | sed 's/^/- /'
           } >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
       - id: deploy
