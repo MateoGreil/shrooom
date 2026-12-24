@@ -9,7 +9,7 @@ import '../../data/catalog/catalog_search.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/search_field.dart';
 import '../../shared/widgets/shroom_icon.dart';
-import '../../shared/widgets/shroom_back_button.dart';
+import '../../shared/widgets/detail_top_bar.dart';
 import 'catalog_favorite_button.dart';
 import 'catalog_image_placeholder.dart';
 import 'edibility_presentation.dart';
@@ -32,8 +32,8 @@ Future<CatalogSpecies?> pickCatalogSpecies(BuildContext context) {
             children: [
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 8, 16, 0),
-                child: ShroomBackButton(
-                  label: AppLocalizations.of(context).recordSelectSpecies,
+                child: DetailTopBar(
+                  title: AppLocalizations.of(context).recordSelectSpecies,
                 ),
               ),
               Expanded(

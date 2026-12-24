@@ -22,7 +22,7 @@
   "findsBySpecies": "Espèces",
   "findsByDate": "Récoltes",
   "findsUncertainChip": "Peut-être ?",
-  "speciesSeeAllFinds": "Voir toutes les récoltes",
+  "speciesSeeAllFinds": "Voir ces récoltes sur la carte",
   "recordStepPhoto": "Photo",
   "recordStepSpecies": "Espèce",
   "recordStepLocation": "Lieu",
@@ -80,7 +80,6 @@
   "harvestUncertainLabel": "Identification à vérifier",
   "harvestNoLocation": "Aucune localisation",
   "harvestAddPhoto": "Ajouter une photo",
-  "harvestEditPosition": "Modifier la position",
   "harvestQuantityValue": "×{quantity}",
   "@harvestQuantityValue": {
     "description": "Quantity shown in the harvest edit sheet",
@@ -134,7 +133,7 @@
   "@spotDeleteConfirm": {
     "description": "Spot page"
   },
-  "spotShapeLabel": "Forme du spot",
+  "spotShapeLabel": "Zone du spot",
   "@spotShapeLabel": {
     "description": "Spot page: shape row of the edit sheet, then title of the shape editor"
   },
@@ -199,7 +198,7 @@
   "@recordSaved": {
     "description": "Record flow navigation and feedback"
   },
-  "editLocationSubtitle": "Déplacez le repère ou ajustez la zone, puis enregistrez.",
+  "editLocationSubtitle": "Placez le repère là où vous avez trouvé ce champignon. La zone du spot se modifie depuis la page du spot.",
   "locationRadius": "Rayon : {meters} m",
   "@locationRadius": {
     "description": "Location editor",
@@ -372,5 +371,37 @@
   "backupImportConfirmAction": "Importer",
   "backupImportSuccess": "Import terminé.",
   "backupImportInvalid": "Ce fichier n’est pas une sauvegarde Shrooom valide.",
-  "backupImportError": "L’import a échoué. Réessayez."
+  "backupImportError": "L’import a échoué. Réessayez.",
+  "pageSpeciesSheet": "Fiche espèce",
+  "@pageSpeciesSheet": {
+    "description": "Detail page kind shown in the top bar of the catalogue reference sheet"
+  },
+  "pageSpeciesHarvests": "Mes récoltes",
+  "@pageSpeciesHarvests": {
+    "description": "Detail page kind shown in the top bar of the personal harvests of one species"
+  },
+  "pageHarvest": "Récolte",
+  "@pageHarvest": {
+    "description": "Detail page kind shown in the top bar of one harvest"
+  },
+  "linkSpeciesSheet": "Fiche de l’espèce",
+  "@linkSpeciesSheet": {
+    "description": "Link card to the catalogue reference sheet"
+  },
+  "linkSpot": "Spot",
+  "@linkSpot": {
+    "description": "Link card to the spot holding a harvest"
+  },
+  "harvestPosition": "Position de la récolte",
+  "@harvestPosition": {
+    "description": "Harvest page location row title and pin editor title"
+  },
+  "spotEditZone": "Modifier la zone",
+  "@spotEditZone": {
+    "description": "Spot page action opening the shape editor"
+  },
+  "spotSeeOnMap": "Voir sur la carte",
+  "@spotSeeOnMap": {
+    "description": "Spot page action opening the Map tab centered on the spot"
+  }
 }

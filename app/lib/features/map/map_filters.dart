@@ -43,6 +43,8 @@ class MapFiltersController extends Notifier<MapFilters> {
     inSeason: state.status.inSeason,
   );
 
+  void showSpecies(String? id) => state = MapFilters(speciesId: id);
+
   void selectEdibility(CatalogEdibility? value) =>
       state = _wrap(state.status.withEdibility(value));
 
@@ -69,8 +71,7 @@ Set<String>? allowedSpeciesIds({
   if (catalog == null) return speciesId == null ? null : {speciesId};
   final allowed = <String>{
     for (final species in catalog)
-      if (status.matches(species, month, favoriteIds: favoriteIds))
-        species.id,
+      if (status.matches(species, month, favoriteIds: favoriteIds)) species.id,
   };
   if (speciesId == null) return allowed;
   return allowed.contains(speciesId) ? {speciesId} : const <String>{};

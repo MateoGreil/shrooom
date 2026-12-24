@@ -93,7 +93,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String get findsUncertainChip => 'Peut-être ?';
 
   @override
-  String get speciesSeeAllFinds => 'Voir toutes les récoltes';
+  String get speciesSeeAllFinds => 'Voir ces récoltes sur la carte';
 
   @override
   String get recordStepPhoto => 'Photo';
@@ -269,9 +269,6 @@ class AppLocalizationsFr extends AppLocalizations {
   String get harvestAddPhoto => 'Ajouter une photo';
 
   @override
-  String get harvestEditPosition => 'Modifier la position';
-
-  @override
   String harvestQuantityValue(int quantity) {
     return '×$quantity';
   }
@@ -310,7 +307,7 @@ class AppLocalizationsFr extends AppLocalizations {
       'Voulez-vous vraiment supprimer ce spot ? Ses récoltes conserveront leur position et resteront dans le journal.';
 
   @override
-  String get spotShapeLabel => 'Forme du spot';
+  String get spotShapeLabel => 'Zone du spot';
 
   @override
   String get spotShapeSubtitle =>
@@ -369,7 +366,7 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get editLocationSubtitle =>
-      'Déplacez le repère ou ajustez la zone, puis enregistrez.';
+      'Placez le repère là où vous avez trouvé ce champignon. La zone du spot se modifie depuis la page du spot.';
 
   @override
   String locationRadius(int meters) {
@@ -673,4 +670,28 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get backupImportError => 'L’import a échoué. Réessayez.';
+
+  @override
+  String get pageSpeciesSheet => 'Fiche espèce';
+
+  @override
+  String get pageSpeciesHarvests => 'Mes récoltes';
+
+  @override
+  String get pageHarvest => 'Récolte';
+
+  @override
+  String get linkSpeciesSheet => 'Fiche de l’espèce';
+
+  @override
+  String get linkSpot => 'Spot';
+
+  @override
+  String get harvestPosition => 'Position de la récolte';
+
+  @override
+  String get spotEditZone => 'Modifier la zone';
+
+  @override
+  String get spotSeeOnMap => 'Voir sur la carte';
 }

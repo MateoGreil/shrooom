@@ -725,7 +725,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Introduction sans mise en forme.'), findsNothing);
-    expect(_renderedStyle('espèce')?.fontWeight, FontWeight.bold);
+    expect(_renderedStyle('espèce du')?.fontWeight, FontWeight.bold);
     expect(_renderedStyle('Phalloideae')?.fontStyle, FontStyle.italic);
     expect(
       _renderedStyle('Voir l’article')?.decoration,

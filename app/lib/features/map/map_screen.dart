@@ -23,6 +23,7 @@ import '../catalogue/edibility_presentation.dart';
 import '../catalogue/status_filter_chips.dart';
 import '../harvest/harvest_screen.dart';
 import 'map_filters.dart';
+import 'map_focus.dart';
 import 'map_overlays.dart';
 import 'spot_screen.dart';
 import 'spot_palette.dart';
@@ -70,6 +71,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
   bool _userMoved = false;
   bool _didFitCamera = false;
   int _fitRetries = 0;
+  int? _appliedFocusId;
 
   static const _maxFitRetries = 30;
 
@@ -117,6 +119,20 @@ class _MapScreenState extends ConsumerState<MapScreen> {
         _fitRetries++;
         WidgetsBinding.instance.addPostFrameCallback((_) => _maybeFitCamera());
       }
+      return;
+    }
+    final focus = ref.read(mapFocusProvider);
+    if (focus != null && focus.id != _appliedFocusId) {
+      _appliedFocusId = focus.id;
+      _didFitCamera = true;
+      _userMoved = true;
+      _mapController.fitCamera(
+        CameraFit.coordinates(
+          coordinates: [for (final point in focus.points) toLatLng(point)],
+          padding: const EdgeInsets.all(80),
+          maxZoom: 16,
+        ),
+      );
       return;
     }
     if (_userMoved) {
@@ -341,7 +357,13 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     ref.listen(mapFiltersProvider, (_, _) {
       _userMoved = false;
       _didFitCamera = false;
+      _fitRetries = 0;
       _maybeFitCamera();
+    });
+    ref.listen(mapFocusProvider, (_, _) {
+      _didFitCamera = false;
+      _fitRetries = 0;
+      WidgetsBinding.instance.addPostFrameCallback((_) => _maybeFitCamera());
     });
 
     final spots = ref.watch(spotsProvider).value ?? const <SpotWithParts>[];

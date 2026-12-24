@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shrooom/core/theme/app_theme.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
 import 'package:shrooom/data/db/database.dart';
+import 'package:shrooom/data/geolocation.dart';
 import 'package:shrooom/data/photo_store.dart';
 import 'package:shrooom/data/providers.dart';
 import 'package:shrooom/data/repositories/find_repository.dart';
@@ -16,6 +17,7 @@ import 'package:shrooom/features/catalogue/catalogue_screen.dart';
 import 'package:shrooom/features/harvest/harvest_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/find_card.dart';
+import 'package:shrooom/shared/widgets/link_card.dart';
 
 import 'support/catalog_fixtures.dart';
 import 'support/widget_test_support.dart';
@@ -66,6 +68,7 @@ void main() {
           databaseProvider.overrideWithValue(db),
           photoStoreDirProvider.overrideWithValue(tmpDir),
           catalogIndexProvider.overrideWith((ref) async => fixtureCatalog),
+          currentLocationProvider.overrideWith((ref) => Stream.value(null)),
         ],
         child: MaterialApp(
           locale: const Locale('fr'),
@@ -103,6 +106,12 @@ void main() {
     );
   }
 
+  void expectHarvestOf(String speciesName) {
+    expect(find.text('Récolte'), findsOneWidget);
+    expect(find.text(speciesName), findsNWidgets(2));
+    expect(find.widgetWithText(LinkCard, speciesName), findsOneWidget);
+  }
+
   Future<void> expectOnlyGirolleStored(WidgetTester tester) async {
     final species = await tester.runAsync(
       () => db.select(db.speciesTable).get(),
@@ -116,7 +125,7 @@ void main() {
       final harvest = await seedHarvest(tester);
       await pumpHarvest(tester, harvest.id);
 
-      expect(find.text(fixtureGirolle.displayName), findsOneWidget);
+      expectHarvestOf(fixtureGirolle.displayName);
       expect(find.text('lundi 14 octobre 2024 · 09:30'), findsOneWidget);
       expect(find.byType(UncertainChip), findsNothing);
 
@@ -139,7 +148,7 @@ void main() {
     final harvest = await seedHarvest(tester, quantity: 12, uncertain: true);
     await pumpHarvest(tester, harvest.id);
 
-    expect(find.text(fixtureGirolle.displayName), findsOneWidget);
+    expectHarvestOf(fixtureGirolle.displayName);
     expect(find.text('×12'), findsOneWidget);
     expect(find.text('PEUT-ÊTRE\u00a0?'), findsOneWidget);
     expect(tester.takeException(), isNull);
@@ -197,7 +206,7 @@ void main() {
     await tester.tap(save);
     await tester.pumpAndSettle();
 
-    expect(find.text(fixtureChanterelle.displayName), findsOneWidget);
+    expectHarvestOf(fixtureChanterelle.displayName);
     final rows = await tester.runAsync(() => findRepo.watchAll().first);
     expect(
       {for (final row in rows!) row.find.id: row.species.id},
@@ -220,7 +229,7 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.byType(HarvestEditSheet), findsNothing);
-      expect(find.text(fixtureGirolle.displayName), findsOneWidget);
+      expectHarvestOf(fixtureGirolle.displayName);
       final saved = await tester.runAsync(
         () => findRepo.watchById(harvest.id).first,
       );
@@ -230,4 +239,25 @@ void main() {
       await closeTestApp(tester, db);
     },
   );
+
+  testWidgets('the harvest position editor only places a pin', (tester) async {
+    final harvest = await seedHarvest(tester);
+    await pumpHarvest(tester, harvest.id);
+
+    expect(find.text('Aucune localisation'), findsOneWidget);
+    await tester.tap(find.text('Position de la récolte'));
+    await tester.pumpAndSettle();
+
+    expect(find.byType(EditLocationScreen), findsOneWidget);
+    expect(find.text('Position de la récolte'), findsOneWidget);
+    expect(find.text('Repère'), findsNothing);
+    expect(find.text('Cercle'), findsNothing);
+    expect(find.text('Zone'), findsNothing);
+
+    await tester.tap(find.text('Annuler'));
+    await tester.pumpAndSettle();
+    expect(find.byType(EditLocationScreen), findsNothing);
+
+    await closeTestApp(tester, db);
+  });
 }

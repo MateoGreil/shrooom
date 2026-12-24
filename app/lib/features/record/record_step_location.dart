@@ -44,6 +44,7 @@ class RecordStepLocation extends ConsumerStatefulWidget {
     this.initialGeometry,
     this.editedSpotId,
     this.canRemoveLocation = true,
+    this.pinOnly = false,
   });
 
   final VoidCallback onCancel;
@@ -57,6 +58,7 @@ class RecordStepLocation extends ConsumerStatefulWidget {
   final SpotGeometry? initialGeometry;
   final String? editedSpotId;
   final bool canRemoveLocation;
+  final bool pinOnly;
 
   @override
   ConsumerState<RecordStepLocation> createState() => _RecordStepLocationState();
@@ -76,6 +78,11 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   @override
   void initState() {
     super.initState();
+    if (widget.pinOnly) {
+      Future.microtask(() {
+        if (mounted) _controller.setLocationMode(LocationMode.pin);
+      });
+    }
     final initialGeometry = widget.initialGeometry;
     if (initialGeometry != null) {
       Future.microtask(() {
@@ -280,19 +287,24 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
         onPressed: _saving || !draftReady ? null : _save,
       ),
       children: [
-        SegmentedControl<LocationMode>(
-          segments: [
-            Segment(value: LocationMode.pin, label: l10n.locationModePin),
-            Segment(value: LocationMode.circle, label: l10n.locationModeCircle),
-            Segment(
-              value: LocationMode.polygon,
-              label: l10n.locationModePolygon,
-            ),
-          ],
-          selected: draft.locationMode,
-          onChanged: _changeMode,
-        ),
-        const SizedBox(height: 14),
+        if (!widget.pinOnly) ...[
+          SegmentedControl<LocationMode>(
+            segments: [
+              Segment(value: LocationMode.pin, label: l10n.locationModePin),
+              Segment(
+                value: LocationMode.circle,
+                label: l10n.locationModeCircle,
+              ),
+              Segment(
+                value: LocationMode.polygon,
+                label: l10n.locationModePolygon,
+              ),
+            ],
+            selected: draft.locationMode,
+            onChanged: _changeMode,
+          ),
+          const SizedBox(height: 14),
+        ],
         Listener(
           onPointerDown: (_) => _setScrollLocked(true),
           onPointerUp: (_) => _setScrollLocked(false),

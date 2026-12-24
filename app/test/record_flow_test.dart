@@ -22,6 +22,7 @@ import 'package:shrooom/features/record/record_flow_screen.dart';
 import 'package:shrooom/features/species/species_screen.dart';
 import 'package:shrooom/l10n/app_localizations.dart';
 import 'package:shrooom/shared/widgets/photo_tile.dart';
+import 'package:shrooom/shared/widgets/shroom_back_button.dart';
 import 'package:shrooom/shared/widgets/shroom_tab_bar.dart';
 
 import 'support/catalog_fixtures.dart';
@@ -377,8 +378,9 @@ void main() {
     expect(browser, findsOneWidget);
     expect(find.text(l10n.catalogueEmpty), findsOneWidget);
     expect(find.text(fixtureCepe.displayName), findsNothing);
+    expect(find.text('Choisir une espèce'), findsOneWidget);
 
-    await tester.tap(find.text('Choisir une espèce'));
+    await tester.tap(find.byType(ShroomBackButton));
     await tester.pumpAndSettle();
     expect(browser, findsNothing);
     expect(chooseSpecies, findsOneWidget);

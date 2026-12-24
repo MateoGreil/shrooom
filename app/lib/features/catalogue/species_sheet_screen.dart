@@ -10,7 +10,7 @@ import '../../data/catalog/catalog_model.dart';
 import '../../data/catalog/catalog_repository.dart';
 import '../../data/catalog/catalog_search.dart';
 import '../../l10n/app_localizations.dart';
-import '../../shared/widgets/shroom_back_button.dart';
+import '../../shared/widgets/detail_top_bar.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../species/species_screen.dart';
 import 'catalog_favorite_button.dart';
@@ -49,11 +49,15 @@ class _Failure extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const Padding(
-      padding: EdgeInsets.all(AppSpacing.screenHorizontal),
+    return Padding(
+      padding: const EdgeInsets.all(AppSpacing.screenHorizontal),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
-        children: [ShroomBackButton(), SizedBox(height: 15), _MessageText()],
+        children: [
+          DetailTopBar(title: AppLocalizations.of(context).pageSpeciesSheet),
+          const SizedBox(height: 15),
+          const _MessageText(),
+        ],
       ),
     );
   }
@@ -152,17 +156,14 @@ class _SheetViewState extends State<_SheetView> {
         30,
       ),
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            const ShroomBackButton(),
-            CatalogFavoriteButton(
-              speciesId: sheet.id,
-              speciesName: sheet.displayName,
-            ),
-          ],
+        DetailTopBar(
+          title: l10n.pageSpeciesSheet,
+          trailing: CatalogFavoriteButton(
+            speciesId: sheet.id,
+            speciesName: sheet.displayName,
+          ),
         ),
-        const SizedBox(height: 8),
+        const SizedBox(height: 6),
         Text(
           sheet.displayName,
           style: Theme.of(context).textTheme.headlineSmall,
@@ -190,6 +191,7 @@ class _SheetViewState extends State<_SheetView> {
                 builder: (_) => SpeciesScreen(
                   speciesId: sheet.id,
                   speciesName: sheet.displayName,
+                  showSheetLink: false,
                 ),
               ),
             ),

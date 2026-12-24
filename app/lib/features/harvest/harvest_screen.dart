@@ -16,13 +16,15 @@ import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/buttons.dart';
+import '../../shared/widgets/detail_top_bar.dart';
 import '../../shared/widgets/find_card.dart';
+import '../../shared/widgets/link_card.dart';
 import '../../shared/widgets/quantity_stepper.dart';
-import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../record/record_controller.dart';
+import '../map/spot_palette.dart';
 import '../map/spot_screen.dart';
 import '../catalogue/catalogue_screen.dart';
 import '../record/record_step_location.dart';
@@ -33,9 +35,10 @@ final harvestProvider = StreamProvider.autoDispose
     });
 
 class HarvestScreen extends ConsumerWidget {
-  const HarvestScreen({super.key, required this.findId});
+  const HarvestScreen({super.key, required this.findId, this.openedFromSpotId});
 
   final String findId;
+  final String? openedFromSpotId;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -47,6 +50,7 @@ class HarvestScreen extends ConsumerWidget {
     }
 
     final quantity = entry.find.count;
+    final spotId = entry.find.spotId;
 
     return Scaffold(
       body: SafeArea(
@@ -59,23 +63,17 @@ class HarvestScreen extends ConsumerWidget {
             30,
           ),
           children: [
-            Row(
-              children: [
-                const ShroomBackButton(),
-                const Spacer(),
-                TextButton(
-                  onPressed: () => _openEditSheet(context, ref, entry),
-                  child: Text(l10n.actionEdit),
-                ),
-              ],
+            DetailTopBar(
+              title: l10n.pageHarvest,
+              trailing: TextButton(
+                onPressed: () => _openEditSheet(context, ref, entry),
+                child: Text(l10n.actionEdit),
+              ),
             ),
             const SizedBox(height: 6),
-            InkWell(
-              onTap: () => openSpeciesSheet(context, entry.species.id),
-              child: Text(
-                entry.species.name,
-                style: Theme.of(context).textTheme.headlineMedium,
-              ),
+            Text(
+              entry.species.name,
+              style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 6),
             Wrap(
@@ -102,44 +100,29 @@ class HarvestScreen extends ConsumerWidget {
               onAddPhoto: () => _addPhoto(context, ref),
             ),
             const SizedBox(height: 18),
-            if (entry.find.spotId != null) ...[
-              FindCard(
-                leading: const ShroomIcon(
-                  'mushroom',
-                  size: 22,
-                  color: AppColors.forest,
-                ),
-                speciesName: l10n.spotPageTitle,
-                onTap: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => SpotScreen(spotId: entry.find.spotId!),
-                  ),
-                ),
-                trailing: const ShroomIcon(
-                  'chevron-right',
-                  size: 20,
-                  color: AppColors.muted,
-                ),
-              ),
-              const SizedBox(height: 10),
-            ],
-            _LocationRow(
+            _PositionCard(
               entry: entry,
-              onTap: () {
-                ref.invalidate(currentLocationProvider);
-                Navigator.of(context).push(
-                  MaterialPageRoute<void>(
-                    builder: (_) => EditLocationScreen(
-                      findId: entry.find.id,
-                      initial:
-                          entry.find.latitude == null ||
-                              entry.find.longitude == null
-                          ? null
-                          : LatLng(entry.find.latitude!, entry.find.longitude!),
-                    ),
-                  ),
-                );
-              },
+              onTap: () => _editPosition(context, ref, entry),
+            ),
+            if (spotId != null) ...[
+              const SizedBox(height: 10),
+              _SpotLink(
+                spotId: spotId,
+                onTap: () => spotId == openedFromSpotId
+                    ? Navigator.of(context).maybePop()
+                    : Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => SpotScreen(spotId: spotId),
+                        ),
+                      ),
+              ),
+            ],
+            const SizedBox(height: 10),
+            LinkCard(
+              leading: const CardIcon('mushroom'),
+              title: l10n.linkSpeciesSheet,
+              subtitle: entry.species.name,
+              onTap: () => openSpeciesSheet(context, entry.species.id),
             ),
           ],
         ),
@@ -147,6 +130,26 @@ class HarvestScreen extends ConsumerWidget {
       bottomNavigationBar: ShroomTabBar(
         onTabTap: () =>
             Navigator.of(context).popUntil((route) => route.isFirst),
+      ),
+    );
+  }
+
+  void _editPosition(
+    BuildContext context,
+    WidgetRef ref,
+    FindWithDetails entry,
+  ) {
+    ref.invalidate(currentLocationProvider);
+    final latitude = entry.find.latitude;
+    final longitude = entry.find.longitude;
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => EditLocationScreen(
+          findId: entry.find.id,
+          initial: latitude == null || longitude == null
+              ? null
+              : LatLng(latitude, longitude),
+        ),
       ),
     );
   }
@@ -489,8 +492,8 @@ class _PhotoGrid extends StatelessWidget {
   }
 }
 
-class _LocationRow extends StatelessWidget {
-  const _LocationRow({required this.entry, required this.onTap});
+class _PositionCard extends StatelessWidget {
+  const _PositionCard({required this.entry, required this.onTap});
 
   final FindWithDetails entry;
   final VoidCallback onTap;
@@ -500,53 +503,46 @@ class _LocationRow extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final latitude = entry.find.latitude;
     final longitude = entry.find.longitude;
-    final color = latitude == null || longitude == null
-        ? AppColors.muted
-        : AppColors.terraInk;
-    return Semantics(
-      button: true,
-      label: l10n.harvestEditPosition,
-      child: Material(
-        color: AppColors.surfaceAlt,
-        clipBehavior: Clip.antiAlias,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
-        child: InkWell(
-          onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-            child: Row(
-              spacing: 8,
-              children: [
-                ShroomIcon('pin', size: 18, color: color),
-                Expanded(
-                  child: latitude == null || longitude == null
-                      ? Text(
-                          l10n.harvestNoLocation,
-                          style: const TextStyle(
-                            fontSize: 14,
-                            fontWeight: FontWeight.w600,
-                            color: AppColors.muted,
-                          ),
-                        )
-                      : Text(
-                          formatCoordinates(l10n, latitude, longitude),
-                          style: const TextStyle(
-                            fontSize: 14,
-                            fontWeight: FontWeight.w700,
-                            color: AppColors.ink,
-                          ),
-                        ),
-                ),
-                const ShroomIcon(
-                  'chevron-right',
-                  size: 20,
-                  color: AppColors.muted,
-                ),
-              ],
-            ),
-          ),
-        ),
+    final located = latitude != null && longitude != null;
+    return LinkCard(
+      leading: CardIcon(
+        'pin',
+        background: located ? AppColors.terraTint : AppColors.surfaceAlt,
+        color: located ? AppColors.terraInk : AppColors.muted,
       ),
+      title: l10n.harvestPosition,
+      subtitle: located
+          ? formatCoordinates(l10n, latitude, longitude)
+          : l10n.harvestNoLocation,
+      onTap: onTap,
+    );
+  }
+}
+
+class _SpotLink extends ConsumerWidget {
+  const _SpotLink({required this.spotId, required this.onTap});
+
+  final String spotId;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final l10n = AppLocalizations.of(context);
+    final spot = ref.watch(spotProvider(spotId)).value;
+    final species = ref.watch(speciesProvider).value ?? const <SpeciesEntry>[];
+    final appearance = spot == null
+        ? null
+        : spotAppearance(l10n: l10n, spot: spot, species: species);
+    return LinkCard(
+      leading: CardIcon(
+        'zone',
+        background:
+            appearance?.color.withValues(alpha: 0.16) ?? AppColors.forestTint,
+        color: appearance?.color ?? AppColors.forest,
+      ),
+      title: l10n.linkSpot,
+      subtitle: appearance?.label,
+      onTap: onTap,
     );
   }
 }
@@ -581,6 +577,8 @@ class _EditLocationScreenState extends ConsumerState<EditLocationScreen> {
           onSaved: () => Navigator.of(context).maybePop(),
           onConfirm: _confirm,
           saveLabel: l10n.actionSave,
+          title: l10n.harvestPosition,
+          pinOnly: true,
           initialGeometry: widget.initial == null
               ? null
               : SpotPoint(

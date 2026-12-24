@@ -98,6 +98,7 @@ class FindCard extends ConsumerWidget {
     super.key,
     this.photoFileName,
     required this.speciesName,
+    this.subtitle,
     this.count,
     this.uncertain = false,
     this.onTap,
@@ -108,6 +109,7 @@ class FindCard extends ConsumerWidget {
 
   final String? photoFileName;
   final String speciesName;
+  final String? subtitle;
   final int? count;
   final bool uncertain;
   final VoidCallback? onTap;
@@ -151,6 +153,17 @@ class FindCard extends ConsumerWidget {
                         color: AppColors.ink,
                       ),
                     ),
+                    if (subtitle case final subtitle?)
+                      Text(
+                        subtitle,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 14,
+                          fontWeight: FontWeight.w600,
+                          color: AppColors.muted,
+                        ),
+                      ),
                     if (uncertain) const UncertainChip(),
                   ],
                 ),

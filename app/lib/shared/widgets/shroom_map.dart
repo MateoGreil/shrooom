@@ -85,6 +85,7 @@ class ShroomMap extends StatefulWidget {
     this.onOpenGroup,
     this.userLocation,
     this.interactive = true,
+    this.initialCameraFit,
   });
 
   final MapController? controller;
@@ -99,6 +100,7 @@ class ShroomMap extends StatefulWidget {
   final ValueChanged<List<SpotShape>>? onOpenGroup;
   final LatLng? userLocation;
   final bool interactive;
+  final CameraFit? initialCameraFit;
 
   @override
   State<ShroomMap> createState() => _ShroomMapState();
@@ -167,6 +169,7 @@ class _ShroomMapState extends State<ShroomMap> {
       options: MapOptions(
         initialCenter: widget.center,
         initialZoom: widget.zoom,
+        initialCameraFit: widget.initialCameraFit,
         minZoom: 3,
         maxZoom: _maxZoom,
         interactionOptions: InteractionOptions(flags: flags),

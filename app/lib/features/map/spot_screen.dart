@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_map/flutter_map.dart' show CameraFit;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../core/geometry/geometry_ops.dart';
@@ -13,13 +14,17 @@ import '../../data/repositories/spot_repository.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/buttons.dart';
+import '../../shared/widgets/detail_top_bar.dart';
 import '../../shared/widgets/find_card.dart';
-import '../../shared/widgets/shroom_back_button.dart';
+import '../../shared/widgets/link_card.dart';
 import '../../shared/widgets/shroom_icon.dart';
+import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../catalogue/catalogue_screen.dart';
 import '../harvest/harvest_screen.dart';
 import '../record/record_controller.dart';
 import '../record/record_step_location.dart';
+import 'map_focus.dart';
 import 'spot_palette.dart';
 
 final spotProvider = StreamProvider.autoDispose.family<SpotWithParts?, String>((
@@ -76,6 +81,8 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     );
 
     final nearby = _nearbySpots(spot, allSpots);
+    final appearance = spotAppearance(l10n: l10n, spot: spot, species: species);
+    final spotSpecies = speciesById(species, spot.spot.speciesId);
 
     return Scaffold(
       body: SafeArea(
@@ -88,22 +95,45 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
             30,
           ),
           children: [
-            Row(
-              children: [
-                const ShroomBackButton(),
-                const Spacer(),
-                TextButton(
-                  onPressed: () => _openEditSheet(context, ref, spot),
-                  child: Text(l10n.actionEdit),
-                ),
-              ],
+            DetailTopBar(
+              title: l10n.spotPageTitle,
+              trailing: TextButton(
+                onPressed: () => _openEditSheet(context, ref, spot),
+                child: Text(l10n.actionEdit),
+              ),
             ),
-            const SizedBox(height: 15),
+            const SizedBox(height: 6),
             Text(
-              spotAppearance(l10n: l10n, spot: spot, species: species).label,
+              appearance.label,
               style: Theme.of(context).textTheme.headlineMedium,
             ),
             const SizedBox(height: 15),
+            _SpotPreview(
+              spot: spot,
+              color: appearance.color,
+              onTap: () => showOnMap(
+                context,
+                ref,
+                speciesId: spot.spot.speciesId,
+                focus: spotOutline(spot),
+              ),
+            ),
+            const SizedBox(height: 10),
+            SecondaryButton(
+              label: l10n.spotEditZone,
+              icon: 'zone',
+              onPressed: () => _editZone(spot),
+            ),
+            if (spotSpecies != null) ...[
+              const SizedBox(height: 10),
+              LinkCard(
+                leading: const CardIcon('mushroom'),
+                title: l10n.linkSpeciesSheet,
+                subtitle: spotSpecies.name,
+                onTap: () => openSpeciesSheet(context, spotSpecies.id),
+              ),
+            ],
+            const SizedBox(height: 24),
             FindSectionTitle(label: l10n.spotHarvests, count: total),
             const SizedBox(height: 9),
             for (var i = 0; i < harvests.length; i++) ...[
@@ -112,13 +142,16 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
                 photoFileName: harvests[i].photos.isEmpty
                     ? null
                     : harvests[i].photos.first.fileName,
-                speciesName: harvests[i].species.name,
+                speciesName: harvestDay(context, harvests[i].find.foundAt),
                 count: harvests[i].find.count,
                 countChip: true,
                 uncertain: harvests[i].find.uncertain,
                 onTap: () => Navigator.of(context).push(
                   MaterialPageRoute<void>(
-                    builder: (_) => HarvestScreen(findId: harvests[i].find.id),
+                    builder: (_) => HarvestScreen(
+                      findId: harvests[i].find.id,
+                      openedFromSpotId: widget.spotId,
+                    ),
                   ),
                 ),
               ),
@@ -217,24 +250,156 @@ class _SpotScreenState extends ConsumerState<SpotScreen> {
     if (name != null && name != spot.spot.name) {
       await ref.read(spotRepositoryProvider).rename(spot.spot.id, name);
     }
-    final geometry = edit.geometry;
-    if (geometry != null) {
-      await ref
-          .read(spotRepositoryProvider)
-          .replaceGeometry(
-            spot.spot.id,
-            geometry,
-            speciesId: spot.spot.speciesId,
-          );
-    }
+  }
+
+  Future<bool> _confirmReplaceAllParts(SpotWithParts spot) async {
+    if (spot.parts.length <= 1) return true;
+    final l10n = AppLocalizations.of(context);
+    return await showDialog<bool>(
+          context: context,
+          builder: (dialogContext) => AlertDialog(
+            title: Text(l10n.spotShapeReplaceTitle),
+            content: Text(l10n.spotShapeReplaceConfirm),
+            actions: [
+              TextButton(
+                onPressed: () => Navigator.pop(dialogContext, false),
+                child: Text(l10n.actionCancel),
+              ),
+              TextButton(
+                style: TextButton.styleFrom(
+                  foregroundColor: AppColors.terraInk,
+                ),
+                onPressed: () => Navigator.pop(dialogContext, true),
+                child: Text(l10n.spotShapeReplaceAction),
+              ),
+            ],
+          ),
+        ) ==
+        true;
+  }
+
+  Future<void> _editZone(SpotWithParts spot) async {
+    if (!await _confirmReplaceAllParts(spot) || !mounted) return;
+    final geometry = await Navigator.of(context).push<SpotGeometry>(
+      MaterialPageRoute<SpotGeometry>(
+        builder: (_) => SpotShapeScreen(spot: spot),
+      ),
+    );
+    if (geometry == null || !mounted) return;
+    await ref
+        .read(spotRepositoryProvider)
+        .replaceGeometry(
+          spot.spot.id,
+          geometry,
+          speciesId: spot.spot.speciesId,
+        );
+  }
+}
+
+class _SpotPreview extends StatelessWidget {
+  const _SpotPreview({
+    required this.spot,
+    required this.color,
+    required this.onTap,
+  });
+
+  final SpotWithParts spot;
+  final Color color;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final outline = spotOutline(spot);
+    final center = boundingBoxCenter(
+      spot.parts.map((part) => part.geometry).toList(),
+    );
+    return Semantics(
+      button: true,
+      label: l10n.spotSeeOnMap,
+      excludeSemantics: true,
+      child: Container(
+        height: 190,
+        decoration: BoxDecoration(
+          color: AppColors.surfaceAlt,
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: AppColors.line),
+        ),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(15),
+          child: Stack(
+            children: [
+              Positioned.fill(
+                child: ShroomMap(
+                  key: ValueKey(spot.parts.map((part) => part.entry.id).join()),
+                  center: toLatLng(center),
+                  zoom: 15,
+                  interactive: false,
+                  initialCameraFit: CameraFit.coordinates(
+                    coordinates: [for (final point in outline) toLatLng(point)],
+                    padding: const EdgeInsets.all(36),
+                    maxZoom: 16,
+                  ),
+                  spotShapes: [
+                    for (final part in spot.parts)
+                      SpotShape(geometry: part.geometry, color: color),
+                  ],
+                ),
+              ),
+              Positioned.fill(
+                child: Material(
+                  color: AppColors.clear,
+                  child: InkWell(onTap: onTap),
+                ),
+              ),
+              Positioned(
+                right: 10,
+                bottom: 10,
+                child: IgnorePointer(
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 7,
+                    ),
+                    decoration: BoxDecoration(
+                      color: AppColors.surface,
+                      borderRadius: BorderRadius.circular(999),
+                      boxShadow: AppColors.liftShadow,
+                    ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      spacing: 6,
+                      children: [
+                        const ShroomIcon(
+                          'map',
+                          size: 16,
+                          color: AppColors.forestDeep,
+                        ),
+                        Text(
+                          l10n.spotSeeOnMap,
+                          style: const TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w800,
+                            color: AppColors.forestDeep,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
   }
 }
 
 class SpotEdit {
-  const SpotEdit({this.name, this.geometry, this.deleted = false});
+  const SpotEdit({this.name, this.deleted = false});
 
   final String? name;
-  final SpotGeometry? geometry;
   final bool deleted;
 }
 
@@ -251,7 +416,6 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
   late final _nameController = TextEditingController(
     text: widget.spot.spot.name ?? '',
   );
-  SpotGeometry? _pendingGeometry;
 
   @override
   void dispose() {
@@ -290,48 +454,7 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
       : _nameController.text;
 
   void _save() {
-    Navigator.pop(
-      context,
-      SpotEdit(name: _pendingName, geometry: _pendingGeometry),
-    );
-  }
-
-  Future<bool> _confirmReplaceAllParts() async {
-    if (widget.spot.parts.length <= 1) return true;
-    final l10n = AppLocalizations.of(context);
-    return await showDialog<bool>(
-          context: context,
-          builder: (dialogContext) => AlertDialog(
-            title: Text(l10n.spotShapeReplaceTitle),
-            content: Text(l10n.spotShapeReplaceConfirm),
-            actions: [
-              TextButton(
-                onPressed: () => Navigator.pop(dialogContext, false),
-                child: Text(l10n.actionCancel),
-              ),
-              TextButton(
-                style: TextButton.styleFrom(
-                  foregroundColor: AppColors.terraInk,
-                ),
-                onPressed: () => Navigator.pop(dialogContext, true),
-                child: Text(l10n.spotShapeReplaceAction),
-              ),
-            ],
-          ),
-        ) ==
-        true;
-  }
-
-  Future<void> _editShape() async {
-    if (!await _confirmReplaceAllParts()) return;
-    if (!mounted) return;
-    final geometry = await Navigator.of(context).push<SpotGeometry>(
-      MaterialPageRoute<SpotGeometry>(
-        builder: (_) => SpotShapeScreen(spot: widget.spot),
-      ),
-    );
-    if (geometry == null || !mounted) return;
-    setState(() => _pendingGeometry = geometry);
+    Navigator.pop(context, SpotEdit(name: _pendingName));
   }
 
   @override
@@ -356,15 +479,6 @@ class _SpotEditSheetState extends State<SpotEditSheet> {
             const SizedBox(height: 14),
             _SheetLabel(l10n.spotRenameLabel),
             TextField(controller: _nameController, onSubmitted: (_) => _save()),
-            const SizedBox(height: 10),
-            _SheetLabel(l10n.spotShapeLabel),
-            _ShapeField(
-              value: _shapeKindLabel(
-                l10n,
-                _pendingGeometry ?? widget.spot.parts.first.geometry,
-              ),
-              onTap: _editShape,
-            ),
             const SizedBox(height: 14),
             Row(
               children: [
@@ -429,59 +543,6 @@ class _SpotShapeScreenState extends ConsumerState<SpotShapeScreen> {
           initialGeometry: widget.spot.parts.first.geometry,
           editedSpotId: widget.spot.spot.id,
           canRemoveLocation: false,
-        ),
-      ),
-    );
-  }
-}
-
-String _shapeKindLabel(AppLocalizations l10n, SpotGeometry geometry) =>
-    switch (geometry) {
-      SpotPoint() => l10n.locationModePin,
-      SpotCircle() => l10n.locationModeCircle,
-      SpotArea() => l10n.locationModePolygon,
-    };
-
-class _ShapeField extends StatelessWidget {
-  const _ShapeField({required this.value, required this.onTap});
-
-  final String value;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      button: true,
-      label: AppLocalizations.of(context).spotShapeLabel,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(10),
-        child: Container(
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
-          decoration: BoxDecoration(
-            color: AppColors.surfaceAlt,
-            borderRadius: BorderRadius.circular(10),
-            border: Border.all(color: AppColors.line),
-          ),
-          child: Row(
-            children: [
-              Expanded(
-                child: Text(
-                  value,
-                  style: const TextStyle(
-                    fontSize: 15,
-                    fontWeight: FontWeight.w700,
-                    color: AppColors.ink,
-                  ),
-                ),
-              ),
-              const ShroomIcon(
-                'chevron-right',
-                size: 20,
-                color: AppColors.muted,
-              ),
-            ],
-          ),
         ),
       ),
     );

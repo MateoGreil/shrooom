@@ -229,7 +229,7 @@ abstract class AppLocalizations {
   /// No description provided for @speciesSeeAllFinds.
   ///
   /// In fr, this message translates to:
-  /// **'Voir toutes les récoltes'**
+  /// **'Voir ces récoltes sur la carte'**
   String get speciesSeeAllFinds;
 
   /// No description provided for @recordStepPhoto.
@@ -549,12 +549,6 @@ abstract class AppLocalizations {
   /// **'Ajouter une photo'**
   String get harvestAddPhoto;
 
-  /// No description provided for @harvestEditPosition.
-  ///
-  /// In fr, this message translates to:
-  /// **'Modifier la position'**
-  String get harvestEditPosition;
-
   /// Quantity shown in the harvest edit sheet
   ///
   /// In fr, this message translates to:
@@ -624,7 +618,7 @@ abstract class AppLocalizations {
   /// Spot page: shape row of the edit sheet, then title of the shape editor
   ///
   /// In fr, this message translates to:
-  /// **'Forme du spot'**
+  /// **'Zone du spot'**
   String get spotShapeLabel;
 
   /// Spot shape editor
@@ -714,7 +708,7 @@ abstract class AppLocalizations {
   /// No description provided for @editLocationSubtitle.
   ///
   /// In fr, this message translates to:
-  /// **'Déplacez le repère ou ajustez la zone, puis enregistrez.'**
+  /// **'Placez le repère là où vous avez trouvé ce champignon. La zone du spot se modifie depuis la page du spot.'**
   String get editLocationSubtitle;
 
   /// Location editor
@@ -1232,6 +1226,54 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'L’import a échoué. Réessayez.'**
   String get backupImportError;
+
+  /// Detail page kind shown in the top bar of the catalogue reference sheet
+  ///
+  /// In fr, this message translates to:
+  /// **'Fiche espèce'**
+  String get pageSpeciesSheet;
+
+  /// Detail page kind shown in the top bar of the personal harvests of one species
+  ///
+  /// In fr, this message translates to:
+  /// **'Mes récoltes'**
+  String get pageSpeciesHarvests;
+
+  /// Detail page kind shown in the top bar of one harvest
+  ///
+  /// In fr, this message translates to:
+  /// **'Récolte'**
+  String get pageHarvest;
+
+  /// Link card to the catalogue reference sheet
+  ///
+  /// In fr, this message translates to:
+  /// **'Fiche de l’espèce'**
+  String get linkSpeciesSheet;
+
+  /// Link card to the spot holding a harvest
+  ///
+  /// In fr, this message translates to:
+  /// **'Spot'**
+  String get linkSpot;
+
+  /// Harvest page location row title and pin editor title
+  ///
+  /// In fr, this message translates to:
+  /// **'Position de la récolte'**
+  String get harvestPosition;
+
+  /// Spot page action opening the shape editor
+  ///
+  /// In fr, this message translates to:
+  /// **'Modifier la zone'**
+  String get spotEditZone;
+
+  /// Spot page action opening the Map tab centered on the spot
+  ///
+  /// In fr, this message translates to:
+  /// **'Voir sur la carte'**
+  String get spotSeeOnMap;
 }
 
 class _AppLocalizationsDelegate

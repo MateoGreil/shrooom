@@ -7,15 +7,17 @@ import '../../data/db/database.dart';
 import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../../core/geometry/spot_geometry.dart';
 import '../../shared/widgets/app_date_format.dart';
+import '../../shared/widgets/detail_top_bar.dart';
+import '../../shared/widgets/link_card.dart';
 import '../../shared/widgets/find_card.dart';
-import '../../shared/widgets/shroom_back_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
 import '../harvest/harvest_screen.dart';
-import '../map/map_filters.dart';
+import '../catalogue/catalogue_screen.dart';
+import '../map/map_focus.dart';
 import '../record/record_controller.dart';
-import '../record/record_draft_guard.dart';
 
 final speciesFindsProvider = StreamProvider.autoDispose
     .family<List<FindWithDetails>, String>(
@@ -29,19 +31,22 @@ class _SpeciesTile {
     required this.findId,
     this.fileName,
     this.uncertain = false,
-    this.located = false,
+    this.position,
   });
 
   final DateTime createdAt;
   final String findId;
   final String? fileName;
   final bool uncertain;
-  final bool located;
+  final GeoPoint? position;
 }
 
-bool _isLocated(FindWithDetails entry) =>
-    entry.find.spotId != null ||
-    (entry.find.latitude != null && entry.find.longitude != null);
+GeoPoint? _positionOf(FindWithDetails entry) {
+  final latitude = entry.find.latitude;
+  final longitude = entry.find.longitude;
+  if (latitude == null || longitude == null) return null;
+  return GeoPoint(latitude, longitude);
+}
 
 class _DayPhotos {
   _DayPhotos(this.day);
@@ -67,7 +72,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
           createdAt: entry.find.createdAt,
           findId: entry.find.id,
           uncertain: entry.find.uncertain,
-          located: _isLocated(entry),
+          position: _positionOf(entry),
         ),
       );
     } else {
@@ -78,7 +83,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
             findId: entry.find.id,
             fileName: photo.fileName,
             uncertain: entry.find.uncertain,
-            located: _isLocated(entry),
+            position: _positionOf(entry),
           ),
         );
       }
@@ -95,20 +100,23 @@ class SpeciesScreen extends ConsumerWidget {
     super.key,
     required this.speciesId,
     required this.speciesName,
+    this.showSheetLink = true,
   });
 
   final String speciesId;
   final String speciesName;
+  final bool showSheetLink;
 
-  Future<void> _openMap(BuildContext context, WidgetRef ref) async {
-    if (hasDraftInput(ref) && !await confirmDiscardDraft(context, ref)) {
-      return;
-    }
-    if (!context.mounted) return;
-    ref.read(mapFiltersProvider.notifier).selectSpecies(speciesId);
-    ref.read(tabIndexProvider.notifier).select(2);
-    Navigator.of(context).popUntil((route) => route.isFirst);
-  }
+  Future<void> _openMap(
+    BuildContext context,
+    WidgetRef ref, [
+    GeoPoint? focus,
+  ]) => showOnMap(
+    context,
+    ref,
+    speciesId: speciesId,
+    focus: focus == null ? null : [focus],
+  );
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -145,20 +153,28 @@ class SpeciesScreen extends ConsumerWidget {
             30,
           ),
           children: [
-            const Row(children: [ShroomBackButton()]),
-            const SizedBox(height: 15),
+            DetailTopBar(title: l10n.pageSpeciesHarvests),
+            const SizedBox(height: 6),
             Text(currentName, style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 15),
-            if (finds.any(_isLocated))
-              FindCard(
-                leading: const _LocationIcon(),
-                speciesName: l10n.speciesSeeAllFinds,
-                onTap: () => _openMap(context, ref),
-                trailing: const ShroomIcon(
-                  'chevron-right',
-                  size: 20,
-                  color: AppColors.muted,
+            if (showSheetLink) ...[
+              LinkCard(
+                leading: const CardIcon('mushroom'),
+                title: l10n.linkSpeciesSheet,
+                subtitle: currentName,
+                onTap: () => openSpeciesSheet(context, speciesId),
+              ),
+              const SizedBox(height: 10),
+            ],
+            if (finds.any((entry) => _positionOf(entry) != null))
+              LinkCard(
+                leading: const CardIcon(
+                  'map',
+                  background: AppColors.terraTint,
+                  color: AppColors.terraInk,
                 ),
+                title: l10n.speciesSeeAllFinds,
+                onTap: () => _openMap(context, ref),
               ),
             if (days.isEmpty) ...[
               const SizedBox(height: 15),
@@ -191,7 +207,8 @@ class SpeciesScreen extends ConsumerWidget {
                 ),
                 itemBuilder: (context, index) => _PhotoTile(
                   tile: days[i].tiles[index],
-                  onSeeOnMap: () => _openMap(context, ref),
+                  onSeeOnMap: () =>
+                      _openMap(context, ref, days[i].tiles[index].position),
                 ),
               ),
             ],
@@ -204,25 +221,6 @@ class SpeciesScreen extends ConsumerWidget {
               onTabTap: () =>
                   Navigator.of(context).popUntil((route) => route.isFirst),
             ),
-    );
-  }
-}
-
-class _LocationIcon extends StatelessWidget {
-  const _LocationIcon();
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      width: 38,
-      height: 38,
-      decoration: const BoxDecoration(
-        color: AppColors.terraTint,
-        borderRadius: BorderRadius.all(Radius.circular(12)),
-      ),
-      child: const Center(
-        child: ShroomIcon('pin', size: 20, color: AppColors.terraInk),
-      ),
     );
   }
 }
@@ -270,7 +268,7 @@ class _PhotoTile extends ConsumerWidget {
             ),
           ),
         ),
-        if (tile.located)
+        if (tile.position != null)
           Positioned(
             top: 8,
             right: 8,

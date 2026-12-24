@@ -26,6 +26,16 @@ Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« C
 | 22–23 | Catalogue loading; load failure with « Réessayer » |
 | 24 | Species — « De saison » filter and end of the filter rail |
 
+## Detail pages
+
+Every pushed detail page opens with the same top bar: back chevron, the page kind centred, then the page action. The kinds are « Fiche espèce » (catalogue sheet, star), « Mes récoltes » (personal harvests of one species), « Récolte » (one harvest, « Modifier ») and « Spot » (« Modifier »). The big title below stays the species or spot name, so the top bar is what tells these pages apart. The species picker uses the same bar with « Choisir une espèce ».
+
+Links between pages are explicit cards with an icon, a kind and the target name, never a tappable title:
+
+- **Récolte** — « Position de la récolte » (coordinates or « Aucune localisation »), « Spot » when the harvest belongs to one, « Fiche de l’espèce ». The position editor only places a pin (« Repère »): the harvest joins the spot whose area contains the pin, or a new point spot. From a harvest opened on its spot page, the « Spot » card goes back instead of stacking the same spot again.
+- **Spot** — a static map preview of the spot; tapping it (« Voir sur la carte ») opens the Map tab filtered on the spot's species and centred on it. « Modifier la zone » opens the pin, circle or area editor (« Zone du spot ») and saves right away; the « Modifier » sheet only renames or deletes the spot. « Fiche de l’espèce », then the harvests listed by date, then « Spots proches ».
+- **Mes récoltes** — « Fiche de l’espèce » (hidden when the page was opened from that sheet), « Voir ces récoltes sur la carte », then the photos by day. The pin on a photo centres the map on that harvest.
+
 ## Backup and restore
 
 **Data** explains that export contains harvests, spots, favorites and photos. Export uses the system save dialog and produces a versioned ZIP. Import asks for confirmation, then uses the system open dialog. Exact duplicates are skipped, existing data is never overwritten, conflicting versions are preserved as deterministic copies, and missing photo files can be restored by reimporting. Progress and success or failure feedback stay on this screen.
@@ -35,12 +45,12 @@ Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« C
 - The catalogue works offline. Search accepts the French name, the scientific name and aliases; it never creates a species. A row shows the thumbnail or its stand-in, the displayed name, the scientific name when it differs, the edibility status and an independent star.
 - The rail scrolls horizontally: « Favoris », « Toutes », « Comestible », « Toxique », « Mortel », « Discuté », « Non renseigné », « De saison ». One status at a time; « Favoris » and « De saison » can be combined with that status and the search. The catalogue total stays visible, with a separate counter above the filtered results. Having no favorites is distinguished from a search with no match. Arriving on the « Mes champignons » page checks « Favoris » by default when the user has at least one favorite; the rest of the rail keeps its state, and the picker keeps its own filter state.
 - In the catalogue, tapping a row opens the sheet; tapping the star does not change screens. In the picker, the row selects the species and returns to the form; the information button opens the sheet without selecting. The picker is shared between recording and editing a harvest.
-- The journal shows only personal harvests, grouped by date. Each row opens the harvest detail. Tapping the name in that detail opens the reference sheet. Editing lets you select another species, adjust the date and time, the quantity and the uncertainty, then save.
-- « Mes récoltes de cette espèce » only appears on a sheet if harvests of that species exist. This personal page groups the photos (or stand-ins) by day; the counter shows the sum of the quantities, not the number of photos. The « Voir toutes les récoltes » link opens the filtered map when harvests have a location.
+- The journal shows only personal harvests, grouped by date. Each row opens the harvest detail, whose « Fiche de l’espèce » card opens the reference sheet. Editing lets you select another species, adjust the date and time, the quantity and the uncertainty, then save.
+- « Mes récoltes de cette espèce » only appears on a sheet if harvests of that species exist. This personal page groups the photos (or stand-ins) by day; the counter shows the sum of the quantities, not the number of photos. The « Voir ces récoltes sur la carte » link opens the filtered map when harvests have a location.
 
 ## Reference sheet
 
-The sheet scrolls without a tab bar: back and star, name and scientific name, status banner and available details, then a warning. The sheet, its status and its photos are not meant to decide whether to eat a mushroom.
+The sheet scrolls without a tab bar: the « Fiche espèce » top bar with back and star, name and scientific name, status banner and available details, then a warning. The sheet, its status and its photos are not meant to decide whether to eat a mushroom.
 
 - The carousel holds one to ten photos when available. Horizontal swipe or chevrons; the counter and the clickable credit of each image follow the displayed photo. If no photo is available, a stand-in is displayed.
 - A card shows twelve monthly boxes, a season summary and the GBIF observations when the season is known, as well as the ecology when it is filled in. A month being present reflects the observations, not a guarantee of presence in the field.
