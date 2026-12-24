@@ -93,11 +93,11 @@ jobs:
           Description: |-
             Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
             gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
-          CurrentVersion: 1.3.2
-          CurrentVersionCode: 12
+          CurrentVersion: 1.3.3
+          CurrentVersionCode: 13
           Builds:
-            - versionName: 1.3.2
-              versionCode: 12
+            - versionName: 1.3.3
+              versionCode: 13
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
@@ -121,6 +121,11 @@ jobs:
           EOF
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/12.txt <<'EOF'
           A readable map: spot names no longer pile up, and pins that would touch are grouped into a badge with their count. Tap a badge to zoom in, or to open the « À cet endroit » list when the spots are too close to tell apart. Tapping overlapping areas opens the same list. Very small areas are shown as pins when zoomed out.
+          EOF
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/13.txt <<'EOF'
+          Back up and restore all app data from Home → « Données ». « Exporter une sauvegarde » creates a file with harvests, spots, favorites and photos. « Importer une sauvegarde » merges it into another install without duplicates or overwriting existing data. Reimporting the same file is idempotent, and missing photos can be restored.
+
+          No destructive database migration is included in this release.
           EOF
       - name: Extract app icon from the APK
         run: |
