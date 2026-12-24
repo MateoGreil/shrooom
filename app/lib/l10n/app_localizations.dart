@@ -1101,6 +1101,18 @@ abstract class AppLocalizations {
   /// **'Aucun spot ne correspond aux filtres.'**
   String get mapNoMatch;
 
+  /// Map: title of the sheet listing spots and harvests too close to be told apart
+  ///
+  /// In fr, this message translates to:
+  /// **'À cet endroit'**
+  String get mapGroupTitle;
+
+  /// Map: accessibility label of the badge grouping nearby spots and harvests
+  ///
+  /// In fr, this message translates to:
+  /// **'Groupe de {count} repères'**
+  String semanticsMapGroup(int count);
+
   /// No description provided for @sheetLinkError.
   ///
   /// In fr, this message translates to:

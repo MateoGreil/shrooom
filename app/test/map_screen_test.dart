@@ -686,9 +686,12 @@ void main() {
         reason: 'le spot supprimé n\'est plus sur la carte',
       );
       expect(
-        find.byType(ShroomPin),
-        findsNWidgets(2),
-        reason: 'les récoltes détachées deviennent des pins isolés',
+        find.descendant(
+          of: find.byType(SpotGroupBadge),
+          matching: find.text('2'),
+        ),
+        findsOneWidget,
+        reason: 'les récoltes détachées au même endroit sont regroupées',
       );
       expect(find.text('Chanterelle'), findsOneWidget);
 
@@ -943,6 +946,90 @@ void main() {
         closeTo(anchorY, 2),
         reason: 'la pointe du pin marque la position exacte',
       );
+
+      await _disposeApp(tester, env.db);
+    },
+  );
+
+  testWidgets(
+    'des récoltes au même endroit : la pastille ouvre la liste, puis la récolte',
+    (tester) async {
+      final semanticsHandle = tester.ensureSemantics();
+      final db = openTestDatabase();
+      final speciesRepo = SpeciesRepository(db);
+      final photosDir = Directory.systemTemp.createTempSync('shrooom-group');
+      addTearDown(() => photosDir.deleteSync(recursive: true));
+      final findRepo = FindRepository(db, PhotoStore(photosDir), speciesRepo);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      for (final day in [12, 13]) {
+        await findRepo.save(
+          FindDraft(
+            speciesId: girolle.id,
+            latitude: 48.405,
+            longitude: 2.701,
+            foundAt: DateTime(2020, 10, day),
+          ),
+        );
+      }
+      final env = (db: db, speciesId: girolle.id, photosDir: photosDir);
+
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      expect(find.byType(ShroomPin), findsNothing);
+      expect(find.bySemanticsLabel('Groupe de 2 repères'), findsOneWidget);
+      await tester.tap(find.byType(SpotGroupBadge));
+      await tester.pumpAndSettle();
+      expect(find.text('À cet endroit'), findsOneWidget);
+      expect(find.text('Girolle (12 octobre 2020)'), findsOneWidget);
+
+      await tester.tap(find.text('Girolle (13 octobre 2020)'));
+      await tester.pumpAndSettle();
+      expect(find.byType(HarvestScreen), findsOneWidget);
+      expect(find.textContaining('13 octobre 2020'), findsOneWidget);
+
+      await _disposeApp(tester, env.db);
+      semanticsHandle.dispose();
+    },
+  );
+
+  testWidgets(
+    'tap là où deux zones se chevauchent : la liste donne accès aux deux',
+    (tester) async {
+      final db = openTestDatabase();
+      final speciesRepo = SpeciesRepository(db);
+      final spotRepo = SpotRepository(db);
+      final photosDir = Directory.systemTemp.createTempSync('shrooom-overlap');
+      addTearDown(() => photosDir.deleteSync(recursive: true));
+      final cepe = await speciesRepo.rememberCatalogSpecies(fixtureCepe);
+      final girolle = await speciesRepo.rememberCatalogSpecies(fixtureGirolle);
+      const geometry = SpotCircle(GeoPoint(48.405, 2.701), 300);
+      await spotRepo.upsert(geometry, speciesId: cepe.id, name: 'Cèpes');
+      await spotRepo.upsert(geometry, speciesId: girolle.id, name: 'Girolles');
+      final env = (db: db, speciesId: girolle.id, photosDir: photosDir);
+
+      await tester.pumpWidget(_mapApp(env));
+      await tester.pumpAndSettle();
+
+      final cepes = find.text('Cèpes (Cèpe de Bordeaux)');
+      final girolles = find.text('Girolles (Girolle)');
+      expect(
+        tester.getRect(cepes).overlaps(tester.getRect(girolles)),
+        isFalse,
+        reason: 'les deux noms restent lisibles',
+      );
+
+      final center = MapCamera.of(tester.element(find.byType(TileLayer)))
+          .latLngToScreenOffset(const LatLng(48.405, 2.701));
+      await tester.tapAt(center + const Offset(0, 120));
+      await tester.pump(const Duration(milliseconds: 400));
+      await tester.pumpAndSettle();
+      expect(find.text('À cet endroit'), findsOneWidget);
+
+      await tester.tap(girolles.last);
+      await tester.pumpAndSettle();
+      expect(find.byType(SpotScreen), findsOneWidget);
+      expect(girolles, findsOneWidget);
 
       await _disposeApp(tester, env.db);
     },

@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../../core/geometry/geometry_ops.dart';
+import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../data/catalog/catalog_favorites_repository.dart';
 
@@ -14,6 +15,7 @@ import '../../data/providers.dart';
 import '../../data/repositories/find_repository.dart';
 import '../../data/repositories/spot_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../../shared/widgets/app_date_format.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_map.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
@@ -171,13 +173,39 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     if (spots == null) return;
     final allowed = _allowedSpecies();
     final tapped = toGeoPoint(point);
-    for (final spot in spots) {
-      if (!_spotVisible(spot, allowed)) continue;
-      if (spot.parts.any((part) => geometryContains(part.geometry, tapped))) {
-        await _openSpot(spot.spot.id);
-        return;
-      }
+    final hits = {
+      for (final spot in spots)
+        if (_spotVisible(spot, allowed) &&
+            spot.parts.any((part) => geometryContains(part.geometry, tapped)))
+          spot.spot.id,
+    };
+    if (hits.isEmpty) return;
+    if (hits.length == 1) {
+      await _openSpot(hits.single);
+      return;
     }
+    final shapes = _spotShapes(
+      spots: [
+        for (final spot in spots)
+          if (hits.contains(spot.spot.id)) spot,
+      ],
+      species: ref.read(speciesProvider).value ?? const <SpeciesEntry>[],
+      allowed: allowed,
+      l10n: AppLocalizations.of(context),
+    );
+    await _openGroupSheet([
+      for (final id in hits) shapes.firstWhere((shape) => shape.spotId == id),
+    ]);
+  }
+
+  Future<void> _openGroupSheet(List<SpotShape> group) async {
+    final selected = await showModalBottomSheet<SpotShape>(
+      context: context,
+      isScrollControlled: true,
+      builder: (_) => _MapGroupSheet(group: group),
+    );
+    if (!mounted) return;
+    selected?.onTap?.call();
   }
 
   Future<void> _openSpot(String spotId) async {
@@ -239,6 +267,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             geometry: spot.parts[i].geometry,
             color: color,
             label: i == 0 ? label : null,
+            title: label,
             labelAnchor: labelAnchor,
             onTap: () => _openSpot(spot.spot.id),
             spotId: spot.spot.id,
@@ -249,22 +278,24 @@ class _MapScreenState extends ConsumerState<MapScreen> {
     return shapes;
   }
 
-  List<Marker> _isolatedFindMarkers({
+  List<SpotShape> _isolatedFindShapes({
     required List<FindWithDetails> finds,
     required Set<String>? allowed,
+    required AppLocalizations l10n,
   }) {
     return [
       for (final item in finds)
         if (_isolatedFindVisible(item, allowed))
-          Marker(
-            point: LatLng(item.find.latitude!, item.find.longitude!),
-            width: 32,
-            height: 32,
-            alignment: Alignment.topCenter,
-            child: GestureDetector(
-              onTap: () => _openHarvest(item.find.id),
-              child: const ShroomPin(color: AppColors.terra, size: 32),
+          SpotShape(
+            geometry: SpotPoint(
+              GeoPoint(item.find.latitude!, item.find.longitude!),
             ),
+            color: AppColors.terra,
+            title: l10n.spotLabelWithSpecies(
+              item.species.name,
+              harvestDay(context, item.find.foundAt),
+            ),
+            onTap: () => _openHarvest(item.find.id),
           ),
     ];
   }
@@ -378,7 +409,11 @@ class _MapScreenState extends ConsumerState<MapScreen> {
       allowed: allowed,
       l10n: l10n,
     );
-    final markers = _isolatedFindMarkers(finds: finds, allowed: allowed);
+    final findShapes = _isolatedFindShapes(
+      finds: finds,
+      allowed: allowed,
+      l10n: l10n,
+    );
 
     return Scaffold(
       bottomNavigationBar: const ShroomTabBar(),
@@ -388,10 +423,10 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             controller: _mapController,
             center: userLocation ?? _defaultCenter,
             zoom: _initialZoom,
-            spotShapes: spotShapes,
-            markers: markers,
+            spotShapes: [...spotShapes, ...findShapes],
             userLocation: userLocation,
             onTap: _openSpotAt,
+            onOpenGroup: _openGroupSheet,
           ),
           MapOverlays(
             species: species,
@@ -399,7 +434,7 @@ class _MapScreenState extends ConsumerState<MapScreen> {
             onOpenFilters: _openFilterSheet,
             onRecenter: _recenter,
             showNoMatch:
-                allowed != null && spotShapes.isEmpty && markers.isEmpty,
+                allowed != null && spotShapes.isEmpty && findShapes.isEmpty,
           ),
         ],
       ),
@@ -456,6 +491,39 @@ class _SpeciesSheetOption extends StatelessWidget {
               const ShroomIcon('check', size: 20, color: AppColors.forest),
           ],
         ),
+      ),
+    );
+  }
+}
+
+class _MapGroupSheet extends StatelessWidget {
+  const _MapGroupSheet({required this.group});
+
+  final List<SpotShape> group;
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      top: false,
+      child: ListView(
+        shrinkWrap: true,
+        padding: const EdgeInsets.only(top: 14, bottom: 8),
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 0, 20, 4),
+            child: Text(
+              AppLocalizations.of(context).mapGroupTitle,
+              style: Theme.of(context).textTheme.titleMedium!
+                  .copyWith(fontSize: 16.5),
+            ),
+          ),
+          for (final shape in group)
+            _SpeciesSheetOption(
+              label: shape.title ?? '',
+              color: shape.color,
+              onTap: () => Navigator.pop(context, shape),
+            ),
+        ],
       ),
     );
   }

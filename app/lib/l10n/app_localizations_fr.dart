@@ -603,6 +603,14 @@ class AppLocalizationsFr extends AppLocalizations {
   String get mapNoMatch => 'Aucun spot ne correspond aux filtres.';
 
   @override
+  String get mapGroupTitle => 'À cet endroit';
+
+  @override
+  String semanticsMapGroup(int count) {
+    return 'Groupe de $count repères';
+  }
+
+  @override
   String get sheetLinkError => 'Impossible d’ouvrir le lien.';
 
   @override

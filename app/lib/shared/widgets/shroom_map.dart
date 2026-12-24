@@ -8,6 +8,7 @@ import '../../core/geometry/geometry_ops.dart';
 import '../../core/geometry/spot_geometry.dart';
 import '../../core/theme/app_colors.dart';
 import '../../l10n/app_localizations.dart';
+import 'marker_layout.dart';
 
 const _tileUrl = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const _userAgentPackageName = 'fr.greil.shrooom';
@@ -15,6 +16,9 @@ const _labelMaxWidth = 220.0;
 const _labelGap = 6.0;
 const _pinSize = 30.0;
 const _labelBorderWidth = 1.0;
+const _badgeSize = 36.0;
+const _maxZoom = 19.0;
+const _groupFitPadding = EdgeInsets.all(80);
 
 const _labelTextStyle = TextStyle(fontSize: 13.5, fontWeight: FontWeight.w800);
 
@@ -51,6 +55,7 @@ class SpotShape {
     required this.geometry,
     this.color = AppColors.forest,
     this.label,
+    this.title,
     this.spotId,
     this.labelAnchor,
     this.onTap,
@@ -59,6 +64,7 @@ class SpotShape {
   final SpotGeometry geometry;
   final Color color;
   final String? label;
+  final String? title;
   final String? spotId;
   final GeoPoint? labelAnchor;
   final VoidCallback? onTap;
@@ -76,6 +82,7 @@ class ShroomMap extends StatefulWidget {
     this.extraLayers = const [],
     this.onTap,
     this.onLongPress,
+    this.onOpenGroup,
     this.userLocation,
     this.interactive = true,
   });
@@ -89,6 +96,7 @@ class ShroomMap extends StatefulWidget {
   final List<Widget> extraLayers;
   final void Function(LatLng)? onTap;
   final void Function(LatLng)? onLongPress;
+  final ValueChanged<List<SpotShape>>? onOpenGroup;
   final LatLng? userLocation;
   final bool interactive;
 
@@ -160,7 +168,7 @@ class _ShroomMapState extends State<ShroomMap> {
         initialCenter: widget.center,
         initialZoom: widget.zoom,
         minZoom: 3,
-        maxZoom: 19,
+        maxZoom: _maxZoom,
         interactionOptions: InteractionOptions(flags: flags),
         backgroundColor: AppColors.bg,
         onTap: (_, latLng) => widget.onTap?.call(latLng),
@@ -179,8 +187,8 @@ class _ShroomMapState extends State<ShroomMap> {
           userAgentPackageName: _userAgentPackageName,
         ),
         ...widget.extraLayers,
-        if (widget.spotShapes.isNotEmpty) _shapesLayer(),
         if (widget.userLocation != null) _userLocationLayer(),
+        if (widget.spotShapes.isNotEmpty) _shapesLayer(),
         MarkerLayer(markers: widget.markers),
         if (widget.handles.isNotEmpty) _handlesLayer(),
         Positioned(
@@ -193,98 +201,6 @@ class _ShroomMapState extends State<ShroomMap> {
   }
 
   Widget _shapesLayer() {
-    final zonesBySpot = <String?>{};
-    for (final shape in widget.spotShapes) {
-      if (shape.geometry is! SpotPoint) zonesBySpot.add(shape.spotId);
-    }
-    final pointPins = <SpotShape>[];
-    for (final shape in widget.spotShapes) {
-      if (shape.geometry is! SpotPoint) continue;
-      final point = (shape.geometry as SpotPoint).center;
-      final covered = widget.spotShapes.any(
-        (other) =>
-            other.spotId == shape.spotId &&
-            other.geometry is! SpotPoint &&
-            geometryContains(other.geometry, point),
-      );
-      if (!covered) pointPins.add(shape);
-    }
-
-    final markers = <Marker>[];
-    final baseStyle = DefaultTextStyle.of(context).style;
-    final textScaler = MediaQuery.textScalerOf(context);
-    for (final shape in widget.spotShapes) {
-      final isPoint = shape.geometry is SpotPoint;
-      final isPin = isPoint && pointPins.contains(shape);
-      if (isPin && shape.label != null) {
-        final labelSize = _labelSize(
-          shape.label!,
-          baseStyle.merge(_labelTextStyle),
-          textScaler,
-        );
-        markers.add(
-          Marker(
-            point: shape.labelAnchor != null
-                ? toLatLng(shape.labelAnchor!)
-                : _labelAnchor(shape.geometry),
-            width: _labelMaxWidth,
-            height: labelSize.height + _labelGap + _pinSize,
-            alignment: Alignment.topCenter,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              mainAxisAlignment: MainAxisAlignment.end,
-              children: [
-                GestureDetector(
-                  onTap: shape.onTap,
-                  child: _SpotLabel(shape.label!, shape.color),
-                ),
-                const SizedBox(height: _labelGap),
-                GestureDetector(
-                  onTap: shape.onTap,
-                  child: ShroomPin(color: shape.color, size: _pinSize),
-                ),
-              ],
-            ),
-          ),
-        );
-      } else if (isPin) {
-        markers.add(
-          Marker(
-            point: _labelAnchor(shape.geometry),
-            width: _pinSize,
-            height: _pinSize,
-            alignment: Alignment.topCenter,
-            child: GestureDetector(
-              onTap: shape.onTap,
-              child: ShroomPin(color: shape.color, size: _pinSize),
-            ),
-          ),
-        );
-      } else if (shape.label != null) {
-        final labelSize = _labelSize(
-          shape.label!,
-          baseStyle.merge(_labelTextStyle),
-          textScaler,
-        );
-        markers.add(
-          Marker(
-            point: shape.labelAnchor != null
-                ? toLatLng(shape.labelAnchor!)
-                : _labelAnchor(shape.geometry),
-            width: _labelMaxWidth,
-            height: labelSize.height,
-            alignment: Alignment.center,
-            child: Center(
-              child: GestureDetector(
-                onTap: shape.onTap,
-                child: _SpotLabel(shape.label!, shape.color),
-              ),
-            ),
-          ),
-        );
-      }
-    }
-
     return Stack(
       children: [
         _SpotShapesLayer(
@@ -293,25 +209,13 @@ class _ShroomMapState extends State<ShroomMap> {
               if (shape.geometry is! SpotPoint) shape,
           ],
         ),
-        if (markers.isNotEmpty) MarkerLayer(markers: markers),
+        _SpotMarkersLayer(
+          shapes: widget.spotShapes,
+          controller: _controller,
+          onOpenGroup: widget.onOpenGroup,
+        ),
       ],
     );
-  }
-
-  LatLng _labelAnchor(SpotGeometry geometry) {
-    switch (geometry) {
-      case SpotPoint(:final center):
-        return LatLng(center.latitude, center.longitude);
-      case SpotCircle(:final center):
-        return LatLng(center.latitude, center.longitude);
-      case SpotArea(:final points):
-        var lat = 0.0, lng = 0.0;
-        for (final p in points) {
-          lat += p.latitude;
-          lng += p.longitude;
-        }
-        return LatLng(lat / points.length, lng / points.length);
-    }
   }
 
   Widget _userLocationLayer() {
@@ -339,6 +243,364 @@ class _ShroomMapState extends State<ShroomMap> {
             child: const _HandleDot(),
           ),
       ],
+    );
+  }
+}
+
+class _MapSpot {
+  _MapSpot(this.shapes);
+
+  final List<SpotShape> shapes;
+
+  SpotShape get main => shapes.first;
+
+  late final List<LatLng> outline = [
+    for (final shape in shapes)
+      for (final point in geometryOutline(shape.geometry)) toLatLng(point),
+  ];
+
+  late final LatLng center = toLatLng(
+    main.labelAnchor ??
+        boundingBoxCenter([for (final shape in shapes) shape.geometry]),
+  );
+
+  late final List<SpotShape> uncoveredPoints = [
+    for (final shape in shapes)
+      if (shape.geometry case SpotPoint(:final center))
+        if (!shapes.any(
+          (other) =>
+              other.geometry is! SpotPoint &&
+              geometryContains(other.geometry, center),
+        ))
+          shape,
+  ];
+
+  static List<_MapSpot> group(List<SpotShape> shapes) {
+    final bySpot = <Object, List<SpotShape>>{};
+    for (final shape in shapes) {
+      bySpot.putIfAbsent(shape.spotId ?? shape, () => []).add(shape);
+    }
+    return [for (final parts in bySpot.values) _MapSpot(parts)];
+  }
+}
+
+class _SpotPin {
+  const _SpotPin({
+    required this.spot,
+    required this.shape,
+    required this.point,
+  });
+
+  final _MapSpot spot;
+  final SpotShape shape;
+  final LatLng point;
+}
+
+class _SpotMarkersLayer extends StatefulWidget {
+  const _SpotMarkersLayer({
+    required this.shapes,
+    required this.controller,
+    required this.onOpenGroup,
+  });
+
+  final List<SpotShape> shapes;
+  final MapController controller;
+  final ValueChanged<List<SpotShape>>? onOpenGroup;
+
+  @override
+  State<_SpotMarkersLayer> createState() => _SpotMarkersLayerState();
+}
+
+class _SpotMarkersLayerState extends State<_SpotMarkersLayer> {
+  final Map<String, Size> _labelSizes = {};
+  late List<_MapSpot> _spots = _MapSpot.group(widget.shapes);
+  List<Marker> _markers = const [];
+  double? _layoutZoom;
+  TextStyle? _labelStyle;
+  TextScaler _textScaler = TextScaler.noScaling;
+
+  bool get _groupingEnabled => widget.onOpenGroup != null;
+
+  @override
+  void didUpdateWidget(_SpotMarkersLayer oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    _spots = _MapSpot.group(widget.shapes);
+    _layoutZoom = null;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final camera = MapCamera.of(context);
+    final labelStyle = DefaultTextStyle.of(context).style
+        .merge(_labelTextStyle);
+    final textScaler = MediaQuery.textScalerOf(context);
+    if (labelStyle != _labelStyle || textScaler != _textScaler) {
+      _labelStyle = labelStyle;
+      _textScaler = textScaler;
+      _labelSizes.clear();
+      _layoutZoom = null;
+    }
+    if (camera.zoom != _layoutZoom) {
+      _layoutZoom = camera.zoom;
+      _markers = _layout(camera);
+    }
+    return MarkerLayer(markers: _markers);
+  }
+
+  Size _sizeOf(String label) => _labelSizes.putIfAbsent(
+    label,
+    () => _labelSize(label, _labelStyle!, _textScaler),
+  );
+
+  bool _shownAsPin(_MapSpot spot, MapCamera camera, double zoom) {
+    if (!_groupingEnabled) return false;
+    final first = camera.projectAtZoom(spot.outline.first, zoom);
+    var bounds = first & Size.zero;
+    for (final point in spot.outline.skip(1)) {
+      bounds = bounds.expandToInclude(
+        camera.projectAtZoom(point, zoom) & Size.zero,
+      );
+    }
+    return bounds.longestSide < _pinSize;
+  }
+
+  List<_SpotPin> _pinsOf(_MapSpot spot, MapCamera camera, double zoom) {
+    if (_shownAsPin(spot, camera, zoom)) {
+      return [_SpotPin(spot: spot, shape: spot.main, point: spot.center)];
+    }
+    return [
+      for (final shape in spot.uncoveredPoints)
+        _SpotPin(
+          spot: spot,
+          shape: shape,
+          point: toLatLng(
+            (shape.label == null ? null : shape.labelAnchor) ??
+                geometryCenter(shape.geometry)!,
+          ),
+        ),
+    ];
+  }
+
+  List<List<_SpotPin>> _groupPins(
+    List<_SpotPin> pins,
+    MapCamera camera,
+    double zoom,
+  ) => [
+    for (final cluster in clusterPoints([
+      for (final pin in pins) camera.projectAtZoom(pin.point, zoom),
+    ], _groupingEnabled ? _badgeSize : 0))
+      [for (final index in cluster.members) pins[index]],
+  ];
+
+  List<Marker> _layout(MapCamera camera) {
+    final zoom = camera.zoom;
+    final pins = <_SpotPin>[];
+    final zoneLabels = <SpotShape, LatLng>{};
+    for (final spot in _spots) {
+      final spotPins = _pinsOf(spot, camera, zoom);
+      pins.addAll(spotPins);
+      if (spot.main.label != null &&
+          !spotPins.any((pin) => identical(pin.shape, spot.main))) {
+        zoneLabels[spot.main] = spot.center;
+      }
+    }
+
+    final badges = <Marker>[];
+    final singlePins = <_SpotPin>[];
+    final obstacles = <Rect>[];
+    for (final group in _groupPins(pins, camera, zoom)) {
+      final spots = {for (final pin in group) pin.spot}.toList();
+      if (spots.length == 1) {
+        final pin = group.firstWhere(
+          (pin) => pin.shape.label != null,
+          orElse: () => group.first,
+        );
+        singlePins.add(pin);
+        obstacles.add(_rectAbove(camera.projectAtZoom(pin.point), _pinSize));
+        continue;
+      }
+      final center =
+          group
+              .map((pin) => camera.projectAtZoom(pin.point))
+              .reduce((a, b) => a + b) /
+          group.length.toDouble();
+      obstacles.add(_rectAbove(center, _badgeSize));
+      badges.add(
+        Marker(
+          point: camera.unprojectAtZoom(center),
+          width: _badgeSize,
+          height: _badgeSize,
+          alignment: Alignment.topCenter,
+          child: SpotGroupBadge(
+            count: spots.length,
+            onTap: () => _openGroup(spots),
+          ),
+        ),
+      );
+    }
+
+    final labelledPins = [
+      for (final pin in singlePins)
+        if (pin.shape.label != null) pin,
+    ];
+    final placedLabels = placeLabels(
+      obstacles: obstacles,
+      candidates: [
+        for (final pin in labelledPins)
+          [
+            _pinLabelRect(
+              camera.projectAtZoom(pin.point),
+              _sizeOf(pin.shape.label!),
+            ),
+          ],
+        for (final MapEntry(key: shape, value: center) in zoneLabels.entries)
+          _zoneLabelRects(camera.projectAtZoom(center), _sizeOf(shape.label!)),
+      ],
+    );
+    final namedPins = {
+      for (var i = 0; i < labelledPins.length; i++)
+        if (placedLabels[i] != null) labelledPins[i],
+    };
+    final zoneShapes = zoneLabels.keys.toList();
+
+    return [
+      for (var i = 0; i < zoneShapes.length; i++)
+        if (placedLabels[labelledPins.length + i] case final rect?)
+          _zoneLabelMarker(zoneShapes[i], rect, camera),
+      for (final pin in singlePins)
+        namedPins.contains(pin) ? _namedPinMarker(pin) : _pinMarker(pin),
+      ...badges,
+    ];
+  }
+
+  Rect _rectAbove(Offset anchor, double size) =>
+      Rect.fromLTWH(anchor.dx - size / 2, anchor.dy - size, size, size);
+
+  Rect _pinLabelRect(Offset anchor, Size size) => Rect.fromLTWH(
+    anchor.dx - size.width / 2,
+    anchor.dy - _pinSize - _labelGap - size.height,
+    size.width,
+    size.height,
+  );
+
+  List<Rect> _zoneLabelRects(Offset center, Size size) {
+    final step = Offset(0, size.height + _labelGap);
+    return [
+      for (final offset in [Offset.zero, -step, step])
+        Rect.fromCenter(
+          center: center + offset,
+          width: size.width,
+          height: size.height,
+        ),
+    ];
+  }
+
+  Marker _zoneLabelMarker(SpotShape shape, Rect rect, MapCamera camera) =>
+      Marker(
+        point: camera.unprojectAtZoom(rect.center),
+        width: _labelMaxWidth,
+        height: rect.height,
+        child: Center(
+          child: GestureDetector(
+            onTap: shape.onTap,
+            child: _SpotLabel(shape.label!, shape.color),
+          ),
+        ),
+      );
+
+  Marker _pinMarker(_SpotPin pin) => Marker(
+    point: pin.point,
+    width: _pinSize,
+    height: _pinSize,
+    alignment: Alignment.topCenter,
+    child: GestureDetector(
+      onTap: pin.shape.onTap,
+      child: ShroomPin(color: pin.shape.color, size: _pinSize),
+    ),
+  );
+
+  Marker _namedPinMarker(_SpotPin pin) => Marker(
+    point: pin.point,
+    width: _labelMaxWidth,
+    height: _sizeOf(pin.shape.label!).height + _labelGap + _pinSize,
+    alignment: Alignment.topCenter,
+    child: Column(
+      mainAxisSize: MainAxisSize.min,
+      mainAxisAlignment: MainAxisAlignment.end,
+      children: [
+        GestureDetector(
+          onTap: pin.shape.onTap,
+          child: _SpotLabel(pin.shape.label!, pin.shape.color),
+        ),
+        const SizedBox(height: _labelGap),
+        GestureDetector(
+          onTap: pin.shape.onTap,
+          child: ShroomPin(color: pin.shape.color, size: _pinSize),
+        ),
+      ],
+    ),
+  );
+
+  bool _separableByZooming(List<_MapSpot> spots, MapCamera camera) {
+    if (camera.zoom >= _maxZoom) return false;
+    final pins = [for (final spot in spots) ..._pinsOf(spot, camera, _maxZoom)];
+    final groups = _groupPins(pins, camera, _maxZoom);
+    return !groups.any(
+      (group) => {for (final pin in group) pin.spot}.length == spots.length,
+    );
+  }
+
+  void _openGroup(List<_MapSpot> spots) {
+    final camera = widget.controller.camera;
+    if (!_separableByZooming(spots, camera)) {
+      widget.onOpenGroup?.call([for (final spot in spots) spot.main]);
+      return;
+    }
+    final fitted = CameraFit.coordinates(
+      coordinates: [for (final spot in spots) ...spot.outline],
+      padding: _groupFitPadding,
+      maxZoom: _maxZoom,
+    ).fit(camera);
+    widget.controller.move(
+      fitted.center,
+      math.max(fitted.zoom, math.min(camera.zoom + 1, _maxZoom)),
+    );
+  }
+}
+
+class SpotGroupBadge extends StatelessWidget {
+  const SpotGroupBadge({super.key, required this.count, required this.onTap});
+
+  final int count;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: AppLocalizations.of(context).semanticsMapGroup(count),
+      excludeSemantics: true,
+      onTap: onTap,
+      child: GestureDetector(
+        onTap: onTap,
+        child: Container(
+          alignment: Alignment.center,
+          padding: const EdgeInsets.all(5),
+          decoration: BoxDecoration(
+            shape: BoxShape.circle,
+            color: AppColors.forest,
+            border: Border.all(color: AppColors.surface, width: 2.5),
+            boxShadow: AppColors.segmentShadow,
+          ),
+          child: FittedBox(
+            fit: BoxFit.scaleDown,
+            child: Text(
+              '$count',
+              style: _labelTextStyle.copyWith(color: AppColors.onForest),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

@@ -340,6 +340,19 @@
   "@mapNoMatch": {
     "description": "Map: shown when active filters hide every spot and harvest"
   },
+  "mapGroupTitle": "À cet endroit",
+  "@mapGroupTitle": {
+    "description": "Map: title of the sheet listing spots and harvests too close to be told apart"
+  },
+  "semanticsMapGroup": "Groupe de {count} repères",
+  "@semanticsMapGroup": {
+    "description": "Map: accessibility label of the badge grouping nearby spots and harvests",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sheetLinkError": "Impossible d’ouvrir le lien.",
   "sheetLoadError": "Cette fiche n’a pas pu être chargée."
 }
