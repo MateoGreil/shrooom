@@ -70,6 +70,20 @@ void main() {
     await closeTestApp(tester, db);
   });
 
+  testWidgets('settings opens the backup and restore screen', (tester) async {
+    await pumpHome(tester);
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.byTooltip('Ouvrir les données et les sauvegardes'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Données'), findsOneWidget);
+    expect(find.text('Exporter une sauvegarde'), findsOneWidget);
+    expect(find.text('Importer une sauvegarde'), findsOneWidget);
+
+    await closeTestApp(tester, db);
+  });
+
   testWidgets('today find shows card, count and +1 increments quantity', (
     tester,
   ) async {

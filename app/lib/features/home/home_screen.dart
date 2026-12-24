@@ -18,6 +18,7 @@ import '../../shared/widgets/find_card.dart';
 import '../../shared/widgets/plus_one_button.dart';
 import '../../shared/widgets/shroom_icon.dart';
 import '../../shared/widgets/shroom_tab_bar.dart';
+import '../backup/backup_screen.dart';
 import '../record/record_flow_screen.dart';
 import '../species/species_screen.dart';
 
@@ -94,7 +95,14 @@ class HomeScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _BrandRow(title: l10n.appTitle),
+                    _BrandRow(
+                      title: l10n.appTitle,
+                      onOpenData: () => Navigator.of(context).push(
+                        MaterialPageRoute<void>(
+                          builder: (_) => const BackupScreen(),
+                        ),
+                      ),
+                    ),
                     const SizedBox(height: 16),
                     _GreetingHeader(
                       eyebrow: _todayEyebrow(context, day),
@@ -148,9 +156,10 @@ class HomeScreen extends ConsumerWidget {
 }
 
 class _BrandRow extends StatelessWidget {
-  const _BrandRow({required this.title});
+  const _BrandRow({required this.title, required this.onOpenData});
 
   final String title;
+  final VoidCallback onOpenData;
 
   @override
   Widget build(BuildContext context) {
@@ -166,12 +175,22 @@ class _BrandRow extends StatelessWidget {
           ),
         ),
         const SizedBox(width: 9),
-        Text(
-          title,
-          style: const TextStyle(
-            fontFamily: AppTheme.displayFont,
-            fontSize: 18,
-            fontWeight: FontWeight.w700,
+        Expanded(
+          child: Text(
+            title,
+            style: const TextStyle(
+              fontFamily: AppTheme.displayFont,
+              fontSize: 18,
+              fontWeight: FontWeight.w700,
+              color: AppColors.forestDeep,
+            ),
+          ),
+        ),
+        IconButton(
+          onPressed: onOpenData,
+          tooltip: AppLocalizations.of(context).semanticsOpenData,
+          icon: const Icon(
+            Icons.settings_outlined,
             color: AppColors.forestDeep,
           ),
         ),

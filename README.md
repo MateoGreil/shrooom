@@ -14,6 +14,13 @@ Built with Flutter, **fully offline** in its first milestone: all data (finds, s
 - **Automatic merging**: saving a shape that overlaps an existing spot of the same species merges into it (as an extra part); overlapping several same-species spots merges them together; otherwise a new spot is created. After every save, parts fully covered by another part are simplified away
 - **Map of your spots**, **finds list**, **photo gallery**
 - **Offline catalogue** under **Champignons → Espèces**, with searchable French and scientific names, favorites, season and edibility filters, and source credits. See [catalogue/README.md](catalogue/README.md) for the maintainer-side sync.
+- **Backup and restore** from the Home settings action: export finds, spots, favorites and photo bytes to a versioned ZIP file, then import it on another install. The merge keeps existing data, skips identical rows and preserves conflicting versions as deterministic copies.
+
+## Backup and restore
+
+Open **Accueil → Données**. **Exporter une sauvegarde** uses the system save dialog; **Importer une sauvegarde** uses the system open dialog and asks for confirmation before merging.
+
+Format version 1 contains every Drift table and every referenced photo. Import is idempotent for the same file, unions favorites, restores missing photo files and checks foreign keys before committing. New photo files are written without overwriting existing files; if the database transaction fails, files written by that import are removed. The ZIP and its photo payloads are held in memory, so very large photo libraries can require significant memory.
 
 The first upgrade to the catalogue removes the old free-text species, their harvests and photos, and unnamed spots created from those harvests. Named spots are kept.
 

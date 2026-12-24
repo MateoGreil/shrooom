@@ -615,4 +615,62 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get sheetLoadError => 'Cette fiche n’a pas pu être chargée.';
+
+  @override
+  String get dataTitle => 'Données';
+
+  @override
+  String get semanticsOpenData => 'Ouvrir les données et les sauvegardes';
+
+  @override
+  String get backupExportTitle => 'Sauvegarder';
+
+  @override
+  String get backupExportDescription =>
+      'Crée un fichier avec vos récoltes, vos spots, vos favoris et vos photos. Vous pourrez l’importer sur un autre appareil.';
+
+  @override
+  String get backupExportAction => 'Exporter une sauvegarde';
+
+  @override
+  String get backupPickerExportTitle => 'Enregistrer la sauvegarde';
+
+  @override
+  String get backupExportSuccess => 'Sauvegarde enregistrée.';
+
+  @override
+  String get backupExportError => 'La sauvegarde a échoué. Réessayez.';
+
+  @override
+  String get backupImportTitle => 'Restaurer';
+
+  @override
+  String get backupImportDescription =>
+      'Ajoute le contenu d’une sauvegarde aux données de cet appareil. Les éléments identiques sont ignorés et vos données existantes ne sont pas écrasées.';
+
+  @override
+  String get backupImportAction => 'Importer une sauvegarde';
+
+  @override
+  String get backupPickerImportTitle => 'Choisir une sauvegarde';
+
+  @override
+  String get backupImportConfirmTitle => 'Importer cette sauvegarde ?';
+
+  @override
+  String get backupImportConfirmMessage =>
+      'Les nouvelles données seront ajoutées à celles de cet appareil. Les données existantes seront conservées.';
+
+  @override
+  String get backupImportConfirmAction => 'Importer';
+
+  @override
+  String get backupImportSuccess => 'Import terminé.';
+
+  @override
+  String get backupImportInvalid =>
+      'Ce fichier n’est pas une sauvegarde Shrooom valide.';
+
+  @override
+  String get backupImportError => 'L’import a échoué. Réessayez.';
 }

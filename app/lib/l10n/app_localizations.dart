@@ -1124,6 +1124,114 @@ abstract class AppLocalizations {
   /// In fr, this message translates to:
   /// **'Cette fiche n’a pas pu être chargée.'**
   String get sheetLoadError;
+
+  /// No description provided for @dataTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Données'**
+  String get dataTitle;
+
+  /// No description provided for @semanticsOpenData.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ouvrir les données et les sauvegardes'**
+  String get semanticsOpenData;
+
+  /// No description provided for @backupExportTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sauvegarder'**
+  String get backupExportTitle;
+
+  /// No description provided for @backupExportDescription.
+  ///
+  /// In fr, this message translates to:
+  /// **'Crée un fichier avec vos récoltes, vos spots, vos favoris et vos photos. Vous pourrez l’importer sur un autre appareil.'**
+  String get backupExportDescription;
+
+  /// No description provided for @backupExportAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Exporter une sauvegarde'**
+  String get backupExportAction;
+
+  /// No description provided for @backupPickerExportTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Enregistrer la sauvegarde'**
+  String get backupPickerExportTitle;
+
+  /// No description provided for @backupExportSuccess.
+  ///
+  /// In fr, this message translates to:
+  /// **'Sauvegarde enregistrée.'**
+  String get backupExportSuccess;
+
+  /// No description provided for @backupExportError.
+  ///
+  /// In fr, this message translates to:
+  /// **'La sauvegarde a échoué. Réessayez.'**
+  String get backupExportError;
+
+  /// No description provided for @backupImportTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Restaurer'**
+  String get backupImportTitle;
+
+  /// No description provided for @backupImportDescription.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ajoute le contenu d’une sauvegarde aux données de cet appareil. Les éléments identiques sont ignorés et vos données existantes ne sont pas écrasées.'**
+  String get backupImportDescription;
+
+  /// No description provided for @backupImportAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Importer une sauvegarde'**
+  String get backupImportAction;
+
+  /// No description provided for @backupPickerImportTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Choisir une sauvegarde'**
+  String get backupPickerImportTitle;
+
+  /// No description provided for @backupImportConfirmTitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Importer cette sauvegarde ?'**
+  String get backupImportConfirmTitle;
+
+  /// No description provided for @backupImportConfirmMessage.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les nouvelles données seront ajoutées à celles de cet appareil. Les données existantes seront conservées.'**
+  String get backupImportConfirmMessage;
+
+  /// No description provided for @backupImportConfirmAction.
+  ///
+  /// In fr, this message translates to:
+  /// **'Importer'**
+  String get backupImportConfirmAction;
+
+  /// No description provided for @backupImportSuccess.
+  ///
+  /// In fr, this message translates to:
+  /// **'Import terminé.'**
+  String get backupImportSuccess;
+
+  /// No description provided for @backupImportInvalid.
+  ///
+  /// In fr, this message translates to:
+  /// **'Ce fichier n’est pas une sauvegarde Shrooom valide.'**
+  String get backupImportInvalid;
+
+  /// No description provided for @backupImportError.
+  ///
+  /// In fr, this message translates to:
+  /// **'L’import a échoué. Réessayez.'**
+  String get backupImportError;
 }
 
 class _AppLocalizationsDelegate

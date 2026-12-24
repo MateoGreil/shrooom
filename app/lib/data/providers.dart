@@ -2,6 +2,8 @@ import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'backup/backup_file_picker.dart';
+import 'backup/backup_service.dart';
 import 'db/database.dart';
 import 'photo_store.dart';
 import 'repositories/find_repository.dart';
@@ -22,6 +24,18 @@ final photoStoreDirProvider = Provider<Directory>(
 
 final photoStoreProvider = Provider<PhotoStore>(
   (ref) => PhotoStore(ref.watch(photoStoreDirProvider)),
+);
+
+final backupServiceProvider = Provider<BackupService>(
+  (ref) => BackupService(
+    ref.watch(databaseProvider),
+    ref.watch(photoStoreProvider),
+    ref.watch(photoStoreDirProvider),
+  ),
+);
+
+final backupFilePickerProvider = Provider<BackupFilePicker>(
+  (ref) => NativeBackupFilePicker(),
 );
 
 final speciesRepositoryProvider = Provider<SpeciesRepository>(

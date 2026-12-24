@@ -73,9 +73,8 @@ The flow for recording a mushroom you have just found, in this order:
 
 ### Backup & synchronization (natural progression)
 
-1. **Local backup export** — export your data (finds, spots, photos) to a file outside the app
-2. **Auto-sync via Nextcloud** — automatic synchronization of the backup with a personal Nextcloud
-3. **Cloud backend** — a real online backend: the backup is no longer local
+1. **Auto-sync via Nextcloud** — automatic synchronization of the backup with a personal Nextcloud
+2. **Cloud backend** — a real online backend: the backup is no longer local
 
 ### Share spots
 

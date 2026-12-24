@@ -4,7 +4,7 @@ The [editable HTML board](../design/index.html) illustrates the Flutter app. For
 
 ## Navigation and screens
 
-Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« Carte »)**. In **Mushrooms**, the **Species (« Espèces »)** segment opens the bundled catalogue by default; **Harvests (« Récoltes »)** opens the personal journal. There is no "Guide" tab and no free species creation in the recording flow.
+Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« Carte »)**. In **Mushrooms**, the **Species (« Espèces »)** segment opens the bundled catalogue by default; **Harvests (« Récoltes »)** opens the personal journal. There is no "Guide" tab and no free species creation in the recording flow. The Home settings action pushes **Data (« Données »)**, a utility screen outside the tab navigation with backup export and import cards.
 
 | Screen | State depicted |
 |---|---|
@@ -25,6 +25,10 @@ Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« C
 | 20–21 | Search with no result; sheet without photo or season and with edibility unset |
 | 22–23 | Catalogue loading; load failure with « Réessayer » |
 | 24 | Species — « De saison » filter and end of the filter rail |
+
+## Backup and restore
+
+**Data** explains that export contains harvests, spots, favorites and photos. Export uses the system save dialog and produces a versioned ZIP. Import asks for confirmation, then uses the system open dialog. Exact duplicates are skipped, existing data is never overwritten, conflicting versions are preserved as deterministic copies, and missing photo files can be restored by reimporting. Progress and success or failure feedback stay on this screen.
 
 ## Catalogue and journal
 

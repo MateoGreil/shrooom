@@ -354,5 +354,23 @@
     }
   },
   "sheetLinkError": "Impossible d’ouvrir le lien.",
-  "sheetLoadError": "Cette fiche n’a pas pu être chargée."
+  "sheetLoadError": "Cette fiche n’a pas pu être chargée.",
+  "dataTitle": "Données",
+  "semanticsOpenData": "Ouvrir les données et les sauvegardes",
+  "backupExportTitle": "Sauvegarder",
+  "backupExportDescription": "Crée un fichier avec vos récoltes, vos spots, vos favoris et vos photos. Vous pourrez l’importer sur un autre appareil.",
+  "backupExportAction": "Exporter une sauvegarde",
+  "backupPickerExportTitle": "Enregistrer la sauvegarde",
+  "backupExportSuccess": "Sauvegarde enregistrée.",
+  "backupExportError": "La sauvegarde a échoué. Réessayez.",
+  "backupImportTitle": "Restaurer",
+  "backupImportDescription": "Ajoute le contenu d’une sauvegarde aux données de cet appareil. Les éléments identiques sont ignorés et vos données existantes ne sont pas écrasées.",
+  "backupImportAction": "Importer une sauvegarde",
+  "backupPickerImportTitle": "Choisir une sauvegarde",
+  "backupImportConfirmTitle": "Importer cette sauvegarde ?",
+  "backupImportConfirmMessage": "Les nouvelles données seront ajoutées à celles de cet appareil. Les données existantes seront conservées.",
+  "backupImportConfirmAction": "Importer",
+  "backupImportSuccess": "Import terminé.",
+  "backupImportInvalid": "Ce fichier n’est pas une sauvegarde Shrooom valide.",
+  "backupImportError": "L’import a échoué. Réessayez."
 }
