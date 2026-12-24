@@ -100,9 +100,8 @@ To be defined:
 - **Edibility statuses**: the merge rules demote informed edible sheets to « Non renseigné » — add a « Comestible avec précautions » status and re-audit the catalogue (needs a full regeneration and review)
 - **Catalogue editorial criteria**: inclusion list to review (exotic species, missing French names, missing classic toxic species, species without photos)
 - **Wikipedia pipelines**: derive the plain text from the formatted-tree parser instead of a second regex pipeline, so both always agree on what is hidden
-- **Spot data after a reshape**: harvests stay attached to a spot whose new shape no longer covers them, and a spot page pin cannot show it on the map
+- **Spot data after a reshape**: harvests stay attached to a spot whose new shape no longer covers them
 - **Photo intake everywhere**: multi-select with the six-photo cap only exists in the record flow — extend it to the harvest page and « Accueil »
-- **Per-harvest map focus**: the map pin of a harvest filters by species rather than focusing on that harvest
 - **Species dropped from the catalogue**: harvests and favorites of a retired species hit a dead-end sheet — keep a minimal sheet for stored species
 
 ---

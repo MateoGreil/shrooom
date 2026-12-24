@@ -11,7 +11,7 @@ Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« C
 | 01 | Home — harvests of the day, photo upload or `+1`, record button |
 | 02 | Species — offline catalogue, search, filters, statuses and stars |
 | 03 | Harvests — journal grouped by date, quantities and uncertain identifications |
-| 04 | « Mes récoltes de cette espèce » — photos and map link, from the sheet or the home screen |
+| 04 | « Mes récoltes » — photos, sheet and map links for one species, opened from the home screen |
 | 05 | Map filtered on a species |
 | 06 | Record 1/3 — optional photos |
 | 07 | Record 2/3 — no species selected, Continue button disabled |
@@ -20,11 +20,14 @@ Three tabs: **Home (« Accueil ») · Mushrooms (« Champignons ») · Map (« C
 | 12–13 | Species — favorites and alias search combined with the edibility filter; empty favorites |
 | 14–15 | Reference sheet — header, carousel and harvests; rest of the same scroll with season, rich text, open references and sources |
 | 16 | « Choisir une espèce » — same catalogue, with a distinct access to the sheet |
-| 17–18 | Harvest detail then editing, with species reassignment |
+| 17–18 | Harvest detail with its position, spot and sheet links, then editing with species reassignment |
 | 19 | Record 2/3 — species selected and Continue button enabled |
 | 20–21 | Search with no result; sheet without photo or season and with edibility unset |
 | 22–23 | Catalogue loading; load failure with « Réessayer » |
 | 24 | Species — « De saison » filter and end of the filter rail |
+| 25–26 | Spot — map preview, zone, harvests by date and nearby spots; then « Modifier le spot », name and deletion |
+| 27 | « Zone du spot » — pin, circle or area editor, opened from the spot |
+| 28 | « Position de la récolte » — pin-only editor, opened from the harvest |
 
 ## Detail pages
 
@@ -32,8 +35,8 @@ Every pushed detail page opens with the same top bar: back chevron, the page kin
 
 Links between pages are explicit cards with an icon, a kind and the target name, never a tappable title:
 
-- **Récolte** — « Position de la récolte » (coordinates or « Aucune localisation »), « Spot » when the harvest belongs to one, « Fiche de l’espèce ». The position editor only places a pin (« Repère »): the harvest joins the spot whose area contains the pin, or a new point spot. From a harvest opened on its spot page, the « Spot » card goes back instead of stacking the same spot again.
-- **Spot** — a static map preview of the spot; tapping it (« Voir sur la carte ») opens the Map tab filtered on the spot's species and centred on it. « Modifier la zone » opens the pin, circle or area editor (« Zone du spot ») and saves right away; the « Modifier » sheet only renames or deletes the spot. « Fiche de l’espèce », then the harvests listed by date, then « Spots proches ».
+- **Récolte** — « Position de la récolte » (coordinates or « Aucune localisation »), « Spot » when the harvest belongs to one, « Fiche de l’espèce ». The position editor only places a pin (« Repère »): the harvest joins the spot of its species whose area contains the pin, or a new point spot. From a harvest opened on its spot page, the « Spot » card goes back instead of stacking the same spot again.
+- **Spot** — a static map preview of the spot; tapping it (« Voir sur la carte ») opens the Map tab filtered on the spot's species and centred on it; the other map filters are cleared so that the spot is always visible. « Modifier la zone » opens the pin, circle or area editor (« Zone du spot ») and saves right away, after a confirmation when the spot has several parts, since the new shape replaces them all; the « Modifier » sheet only renames or deletes the spot. « Fiche de l’espèce », then the harvests listed by date, then « Spots proches ».
 - **Mes récoltes** — « Fiche de l’espèce » (hidden when the page was opened from that sheet), « Voir ces récoltes sur la carte », then the photos by day. The pin on a photo centres the map on that harvest.
 
 ## Backup and restore

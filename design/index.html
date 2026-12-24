@@ -346,7 +346,11 @@ body {
 .result-card > .od-cluster, .result-card > .badge { flex-basis: 100%; padding-left: 76px; }
 
 .fiche { padding: 8px 20px 30px; display: flex; flex-direction: column; gap: 15px; min-height: 100%; }
-.fiche-nav { display: flex; align-items: center; gap: 8px; padding: 2px 0; }
+.detail-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; min-height: 48px; margin-bottom: -9px; }
+.detail-bar > .back-btn { justify-self: start; }
+.detail-bar > .detail-kind + * { justify-self: end; }
+.detail-bar .link-btn { padding: 10px 12px; font-size: 15px; font-weight: 800; color: var(--forest); }
+.detail-kind { font-size: 16px; font-weight: 800; color: var(--muted); }
 .back-btn { display: flex; align-items: center; gap: 3px; border: 0; background: none; font: inherit; font-size: 15px; font-weight: 700; color: var(--forest); cursor: pointer; padding: 8px 4px 8px 0; }
 .back-btn .od-icon { --od-icon-size: 19px; }
 .icon-btn--sm { width: 40px; height: 40px; border-radius: 12px; }
@@ -416,6 +420,10 @@ body {
 .map-card svg, .map-full svg { display: block; width: 100%; height: 100%; }
 .loc-card { display: flex; align-items: center; gap: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); padding: 11px 14px; }
 .loc-ic { width: 38px; height: 38px; flex: none; border-radius: 12px; background: var(--terra-tint); color: var(--terra-ink); display: grid; place-items: center; }
+.loc-ic .od-icon { --od-icon-size: 20px; }
+.loc-ic--forest { background: var(--forest-tint); color: var(--forest); }
+.loc-ic--spot { background: rgb(44 81 52 / .16); color: var(--forest); }
+.link-arrow { --od-icon-size: 20px; color: var(--muted); }
 .loc-card strong { display: block; font-size: 16.5px; font-weight: 800; }
 .loc-coords { display: block; font-size: 14px; color: var(--muted); font-weight: 600; }
 
@@ -490,6 +498,7 @@ body {
 .catalogue-empty { margin: 40px 8px 0; text-align: center; font-size: 15px; color: var(--muted); }
 .catalogue-empty .btn { margin: 16px auto 0; }
 .picker-nav { padding: 8px 16px 0; }
+.picker-nav .detail-bar { margin-bottom: 0; }
 .icon-plain { display: grid; place-items: center; width: 44px; height: 44px; flex: none; border: 0; border-radius: 50%; background: none; color: var(--forest); cursor: pointer; }
 .icon-plain .od-icon { --od-icon-size: 24px; }
 .icon-plain:disabled { color: var(--line-strong); cursor: default; }
@@ -509,7 +518,6 @@ body {
 .map-card .polygon-undo { position: absolute; right: 10px; top: 10px; box-shadow: var(--shadow); }
 .polygon-undo .od-icon { width: 18px; height: 18px; }
 .species-sheet { gap: 14px; }
-.species-sheet .fiche-nav { justify-content: space-between; padding: 0; }
 .sheet-banner { display: grid; gap: 5px; padding: 16px; border-radius: var(--r-lg); background: var(--surface-2); }
 .sheet-banner strong { color: inherit; font-size: 22px; line-height: 1.22; letter-spacing: .6px; text-transform: uppercase; }
 .sheet-banner p { margin: 0; font-size: 14.5px; font-weight: 600; line-height: 1.4; }
@@ -543,12 +551,20 @@ body {
 .sheet-source { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; margin-top: 8px; color: var(--muted); text-decoration: none; }
 .sheet-source .od-icon { --od-icon-size: 16px; }
 .sheet-source:hover { text-decoration: underline; }
-.harvest-title { width: 100%; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; text-align: left; cursor: pointer; }
-.fiche-title:has(.harvest-title) { font-size: 30px; }
 .harvest-grid { --od-cols: 3; --od-gap: 4px; }
 .harvest-grid img, .harvest-photo-add { width: 100%; height: auto; aspect-ratio: 1; border-radius: 10px; object-fit: cover; }
 .harvest-photo-add { display: grid; place-items: center; border: 0; background: var(--surface-2); color: var(--muted); cursor: pointer; }
 .harvest-photo-add .od-icon { --od-icon-size: 24px; }
+.spot-preview { position: relative; display: block; width: 100%; height: 190px; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 16px; background: var(--surface-2); font: inherit; cursor: pointer; }
+.spot-preview > svg { display: block; width: 100%; height: 100%; }
+.spot-preview .map-attribution { right: auto; bottom: 8px; left: 8px; }
+.spot-preview-pill { position: absolute; right: 10px; bottom: 10px; display: flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow-lift); color: var(--forest-deep); font-size: 14px; font-weight: 800; line-height: 1.3; }
+.spot-preview-pill .od-icon { --od-icon-size: 16px; }
+.spot-section { margin-top: 9px; }
+.spot-section .find-list { padding: 0; }
+.spot-dot { flex: none; width: 14px; height: 14px; border-radius: 50%; background: #C08A2D; }
+.map-spot { position: absolute; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.text-field { width: 100%; min-width: 0; padding: 14px 18px; border: 1px solid var(--line-strong); border-radius: var(--r-md); background: var(--surface); color: var(--ink); font: inherit; font-size: 16px; font-weight: 500; }
 .harvest-edit-backdrop { position: absolute; z-index: 10; inset: 0; border: 0; background: rgb(37 46 32 / .42); cursor: pointer; }
 .harvest-edit { position: absolute; z-index: 11; inset: auto 0 0; display: flex; flex-direction: column; gap: 10px; padding: 20px 20px calc(20px + var(--phone-safe-bottom)); border-radius: 24px 24px 0 0; background: var(--surface); }
 .harvest-edit h3 { margin: 0 0 4px; font-family: var(--font-display); font-size: 22px; }
@@ -601,7 +617,7 @@ body {
     </svg>
     <div class="od-stack" style="--od-gap:2px">
       <h1>Shrooom</h1>
-      <p class="board-tagline">Interfaces · catalogue hors ligne, journal et carte · 24 écrans</p>
+      <p class="board-tagline">Interfaces · catalogue hors ligne, journal et carte · 28 écrans</p>
     </div>
   </div>
   <div class="board-legend">
@@ -934,7 +950,7 @@ body {
   </figure>
 
   <figure class="board-cell">
-    <figcaption><span class="cell-no">04</span><strong>Mes récoltes de cette espèce</strong><span class="cell-sub">Cèpe de Bordeaux</span></figcaption>
+    <figcaption><span class="cell-no">04</span><strong>Mes récoltes</strong><span class="cell-sub">Cèpe de Bordeaux · depuis l’accueil</span></figcaption>
     <div class="phone-frame">
       <span class="hardware-button volume" aria-hidden="true"></span>
       <span class="hardware-button power" aria-hidden="true"></span>
@@ -944,18 +960,12 @@ body {
           <div class="app od-screen">
             <div class="od-scroll">
               <div class="fiche">
-                <div class="fiche-nav">
-                  <button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button>
-                  <span class="od-fill"></span>
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Mes récoltes</span></div>
+                <h2 class="fiche-title">Cèpe de Bordeaux</h2>
+                <div class="od-stack" style="--od-gap:10px">
+                  <button type="button" class="find-card species-link" data-sheet="boletus-edulis"><span class="loc-ic loc-ic--forest"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Fiche de l’espèce</strong><span class="find-meta">Cèpe de Bordeaux</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                  <button type="button" class="find-card see-on-map"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Voir ces récoltes sur la carte</strong></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
                 </div>
-                <div class="od-stack" style="--od-gap:4px">
-                  <h2 class="fiche-title">Cèpe de Bordeaux</h2>
-                </div>
-                <button type="button" class="find-card">
-                  <span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
-                  <strong class="spec-name od-fill">Voir toutes les récoltes</strong>
-                  <svg class="od-icon" style="color: var(--line-strong)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
-                </button>
                 <div class="od-stack" style="--od-gap:14px">
                   <div>
                     <h3 class="gsec-title"><span>14 octobre</span><span class="gsec-date">2 champignons</span></h3>
@@ -990,8 +1000,8 @@ body {
             </div>
             <footer>
               <nav class="tabbar" aria-label="Navigation principale">
-                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"></path><path d="M9 21.5V14h6v7.5"></path></svg><span>Accueil</span></button>
-                <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg><span>Champignons</span></button>
+                <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"></path><path d="M9 21.5V14h6v7.5"></path></svg><span>Accueil</span></button>
+                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg><span>Champignons</span></button>
                 <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg><span>Carte</span></button>
               </nav>
             </footer>
@@ -1014,7 +1024,7 @@ body {
   </figure>
 
   <figure class="board-cell">
-    <figcaption><span class="cell-no">05</span><strong>Voir toutes les récoltes</strong><span class="cell-sub">L'écran Carte, filtré sur Cèpe de Bordeaux</span></figcaption>
+    <figcaption><span class="cell-no">05</span><strong>Voir ces récoltes sur la carte</strong><span class="cell-sub">L'écran Carte, filtré sur Cèpe de Bordeaux</span></figcaption>
     <div class="phone-frame">
       <span class="hardware-button volume" aria-hidden="true"></span>
       <span class="hardware-button power" aria-hidden="true"></span>
@@ -1082,6 +1092,7 @@ body {
                 <circle cx="172" cy="540" r="7" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></circle>
               </svg>
             </figure>
+            <button type="button" class="map-spot" style="left:54px; top:391px; width:236px; height:237px" aria-label="Cèpes (Cèpe de Bordeaux)"></button>
             <div class="map-top od-stack" style="--od-gap:8px">
   <div class="od-row" style="--od-gap:10px">
     <div class="searchbar searchbar--card od-row od-fill" style="--od-gap:9px">
@@ -1628,6 +1639,7 @@ body {
                 <circle cx="172" cy="540" r="7" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></circle>
               </svg>
             </figure>
+            <button type="button" class="map-spot" style="left:54px; top:391px; width:236px; height:237px" aria-label="Cèpes (Cèpe de Bordeaux)"></button>
             <div class="map-top od-row" style="--od-gap:10px">
               <div class="searchbar searchbar--card od-row od-fill" style="--od-gap:9px">
                 <svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.35-4.35"></path></svg>
@@ -1964,7 +1976,7 @@ body {
           <div class="app od-screen">
             <div class="od-scroll">
               <div class="fiche species-sheet">
-                <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Retirer Cèpe de Bordeaux des favoris" data-favorite="boletus-edulis" data-add="Ajouter Cèpe de Bordeaux aux favoris" data-remove="Retirer Cèpe de Bordeaux des favoris" aria-pressed="true"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Retirer Cèpe de Bordeaux des favoris" data-favorite="boletus-edulis" data-add="Ajouter Cèpe de Bordeaux aux favoris" data-remove="Retirer Cèpe de Bordeaux des favoris" aria-pressed="true"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
                 <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Cèpe de Bordeaux</h2><p class="fiche-latin"><i>Boletus edulis</i> Bull.</p></div>
                 <div class="sheet-banner sheet-banner--edible"><strong>Comestible</strong></div>
                 <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -2074,7 +2086,7 @@ body {
           <!-- APP CONTENT START -->
           <div class="app od-screen" data-browser="all">
             <header class="catalogue-header">
-              <div class="picker-nav"><button type="button" class="back-btn" aria-label="Choisir une espèce"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg><span>Choisir une espèce</span></button></div>
+              <div class="picker-nav"><div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Choisir une espèce</span></div></div>
               <div class="catalogue-search">
                 <p class="catalogue-count">222 espèces</p>
                 <div class="searchbar">
@@ -2197,7 +2209,7 @@ body {
   </figure>
 
   <figure class="board-cell">
-    <figcaption><span class="cell-no">17</span><strong>Récolte</strong><span class="cell-sub">Détail depuis le journal</span></figcaption>
+    <figcaption><span class="cell-no">17</span><strong>Récolte</strong><span class="cell-sub">Position, spot et fiche · depuis le journal</span></figcaption>
     <div class="phone-frame">
       <span class="hardware-button volume" aria-hidden="true"></span>
       <span class="hardware-button power" aria-hidden="true"></span>
@@ -2207,9 +2219,9 @@ body {
           <div class="app od-screen">
             <div class="od-scroll">
               <div class="fiche">
-                <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="od-fill"></span><button type="button" class="link-btn harvest-open-editor">Modifier</button></div>
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Récolte</span><button type="button" class="link-btn harvest-open-editor">Modifier</button></div>
                 <div class="od-stack" style="--od-gap:6px">
-                  <h2 class="fiche-title"><button type="button" class="harvest-title" data-sheet="boletus-edulis">Cèpe de Bordeaux</button></h2>
+                  <h2 class="fiche-title harvest-title">Cèpe de Bordeaux</h2>
                   <div class="od-row"><time class="find-meta" datetime="2026-10-14T09:41">mercredi 14 octobre · 09:41</time><span class="count-chip">×2</span></div>
                 </div>
                 <div class="od-grid harvest-grid">
@@ -2217,8 +2229,11 @@ body {
                   <img src="assets/stock/cepe-feuilles.jpg" alt="">
                   <button type="button" class="harvest-photo-add" aria-label="Ajouter une photo"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"></path><circle cx="12" cy="13" r="3.2"></circle></svg></button>
                 </div>
-                <button type="button" class="find-card"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><strong class="spec-name od-fill">Spot</strong><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
-                <button type="button" class="find-card" aria-label="Modifier la position"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><strong class="spec-name od-fill">48,405° N · 2,701° E</strong><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                <div class="od-stack" style="--od-gap:10px">
+                  <button type="button" class="find-card harvest-position"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Position de la récolte</strong><span class="find-meta">48,405° N · 2,701° E</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                  <button type="button" class="find-card harvest-spot"><span class="loc-ic loc-ic--spot"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 20 9v7l-8 5.5L4 16V9Z"></path><circle cx="12" cy="3.5" r="1.8"></circle><circle cx="20" cy="9" r="1.8"></circle><circle cx="20" cy="16" r="1.8"></circle><circle cx="12" cy="21.5" r="1.8"></circle><circle cx="4" cy="16" r="1.8"></circle><circle cx="4" cy="9" r="1.8"></circle></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Spot</strong><span class="find-meta">Cèpes (Cèpe de Bordeaux)</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                  <button type="button" class="find-card species-link" data-sheet="boletus-edulis"><span class="loc-ic loc-ic--forest"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Fiche de l’espèce</strong><span class="find-meta">Cèpe de Bordeaux</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                </div>
               </div>
             </div>
             <footer>
@@ -2258,9 +2273,9 @@ body {
           <div class="app od-screen">
             <div class="od-scroll" inert>
               <div class="fiche">
-                <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="od-fill"></span><button type="button" class="link-btn harvest-open-editor">Modifier</button></div>
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Récolte</span><button type="button" class="link-btn harvest-open-editor">Modifier</button></div>
                 <div class="od-stack" style="--od-gap:6px">
-                  <h2 class="fiche-title"><button type="button" class="harvest-title" data-sheet="boletus-edulis">Cèpe de Bordeaux</button></h2>
+                  <h2 class="fiche-title harvest-title">Cèpe de Bordeaux</h2>
                   <div class="od-row"><time class="find-meta" datetime="2026-10-14T09:41">mercredi 14 octobre · 09:41</time><span class="count-chip">×2</span></div>
                 </div>
                 <div class="od-grid harvest-grid">
@@ -2268,8 +2283,11 @@ body {
                   <img src="assets/stock/cepe-feuilles.jpg" alt="">
                   <button type="button" class="harvest-photo-add" aria-label="Ajouter une photo"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"></path><circle cx="12" cy="13" r="3.2"></circle></svg></button>
                 </div>
-                <button type="button" class="find-card"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><strong class="spec-name od-fill">Spot</strong><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
-                <button type="button" class="find-card" aria-label="Modifier la position"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><strong class="spec-name od-fill">48,405° N · 2,701° E</strong><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                <div class="od-stack" style="--od-gap:10px">
+                  <button type="button" class="find-card harvest-position"><span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Position de la récolte</strong><span class="find-meta">48,405° N · 2,701° E</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                  <button type="button" class="find-card harvest-spot"><span class="loc-ic loc-ic--spot"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 20 9v7l-8 5.5L4 16V9Z"></path><circle cx="12" cy="3.5" r="1.8"></circle><circle cx="20" cy="9" r="1.8"></circle><circle cx="20" cy="16" r="1.8"></circle><circle cx="12" cy="21.5" r="1.8"></circle><circle cx="4" cy="16" r="1.8"></circle><circle cx="4" cy="9" r="1.8"></circle></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Spot</strong><span class="find-meta">Cèpes (Cèpe de Bordeaux)</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                  <button type="button" class="find-card species-link" data-sheet="boletus-edulis"><span class="loc-ic loc-ic--forest"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Fiche de l’espèce</strong><span class="find-meta">Cèpe de Bordeaux</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                </div>
               </div>
             </div>
             <footer inert>
@@ -2529,7 +2547,7 @@ body {
           <div class="app od-screen">
             <div class="od-scroll">
               <div class="fiche species-sheet">
-                <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Ajouter Cèpe de la Mamora aux favoris" data-favorite="boletus-mamorensis" data-add="Ajouter Cèpe de la Mamora aux favoris" data-remove="Retirer Cèpe de la Mamora des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Ajouter Cèpe de la Mamora aux favoris" data-favorite="boletus-mamorensis" data-add="Ajouter Cèpe de la Mamora aux favoris" data-remove="Retirer Cèpe de la Mamora des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
                 <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Cèpe de la Mamora</h2><p class="fiche-latin"><i>Boletus mamorensis</i> Redeuilh</p></div>
                 <div class="sheet-banner sheet-banner--unknown"><strong>Non renseigné</strong></div>
                 <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -3010,6 +3028,339 @@ body {
     </div>
   </figure>
 
+  <figure class="board-cell">
+    <figcaption><span class="cell-no">25</span><strong>Spot</strong><span class="cell-sub">Aperçu, zone, récoltes et spots proches</span></figcaption>
+    <div class="phone-frame">
+      <span class="hardware-button volume" aria-hidden="true"></span>
+      <span class="hardware-button power" aria-hidden="true"></span>
+      <section class="phone-screen">
+        <div class="phone-content">
+          <!-- APP CONTENT START -->
+          <div class="app od-screen">
+            <div class="od-scroll">
+              <div class="fiche">
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Spot</span><button type="button" class="link-btn spot-open-editor">Modifier</button></div>
+                <h2 class="fiche-title spot-title">Cèpes (Cèpe de Bordeaux)</h2>
+                <div class="od-stack" style="--od-gap:10px">
+                  <button type="button" class="spot-preview" aria-label="Voir sur la carte">
+                    <svg viewBox="-86 384 516 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <defs>
+                      <pattern id="mtreesH" width="15" height="15" patternUnits="userSpaceOnUse">
+                        <circle cx="4" cy="4.5" r="2.2" fill="#B7C89C"></circle>
+                        <circle cx="11.5" cy="11" r="2.2" fill="#B7C89C"></circle>
+                      </pattern>
+                    </defs>
+                    <rect x="-100" y="370" width="560" height="310" fill="#EFE8D2"></rect>
+                    <g fill="none" stroke="#C7BC97" stroke-width="1.3" opacity=".9">
+                      <path d="M-24 600c46-20 104-10 132 26 26 34 14 72-22 90-38 20-94 6-114-28-16-28-18-66 4-88Z"></path>
+                      <path d="M-10 630c32-14 70-7 89 18 17 23 9 48-15 60-25 13-63 4-76-19-11-19-12-42 2-59Z"></path>
+                      <path d="M330 620c26 8 44 30 48 58"></path>
+                    </g>
+                    <path d="M330 320c56 24 74 88 46 138-24 42-86 46-112 8-24-36-8-96 20-124 14-14 30-22 46-22Z" fill="#C8D4B0"></path>
+                    <path d="M330 320c56 24 74 88 46 138-24 42-86 46-112 8-24-36-8-96 20-124 14-14 30-22 46-22Z" fill="url(#mtreesH)"></path>
+                    <path d="M352-12c-30 62-54 124-72 204-20 92-58 164-124 224-42 38-104 70-176 92-40 12-80 20-120 26" fill="none" stroke="#A6C4C9" stroke-width="9" stroke-linecap="round"></path>
+                    <path d="M352-12c-30 62-54 124-72 204-20 92-58 164-124 224-42 38-104 70-176 92-40 12-80 20-120 26" fill="none" stroke="#CFE2E4" stroke-width="3.5" stroke-linecap="round"></path>
+                    <path d="M-124 740c166-46 268-138 320-204 58-72 96-166 124-286" fill="none" stroke="#E0D6B8" stroke-width="10" stroke-linecap="round"></path>
+                    <path d="M-124 740c166-46 268-138 320-204 58-72 96-166 124-286" fill="none" stroke="#B49B6E" stroke-width="1.6" stroke-dasharray="1 13" stroke-linecap="round"></path>
+                    <path d="M118 856c34-118 66-196 116-258 56-68 84-128 92-212" fill="none" stroke="#A78C60" stroke-width="2.2" stroke-dasharray="5 8"></path>
+                    <path d="M270 470c44 24 84 66 198 152" fill="none" stroke="#A78C60" stroke-width="2.2" stroke-dasharray="5 8"></path>
+                    <g fill="#2C5134" fill-opacity=".14" stroke="#2C5134" stroke-width="3" stroke-opacity=".9" stroke-linejoin="round">
+                      <path data-shape="merged" d="M170 420C232 420 288 462 290 520C292 578 240 624 182 628C122 632 62 596 54 540C46 484 104 420 170 420Z"></path>
+                      <path data-shape="area" d="M78 435 245 461 264 582 101 618Z" hidden></path>
+                      <circle data-shape="circle" cx="172" cy="524" r="93" hidden></circle>
+                    </g>
+                    <g data-shape="pin" transform="translate(172 545) scale(1.3)" hidden><path d="M0 0c-5-7.2-14.2-16.8-14.2-25.2a14.2 14.2 0 1 1 28.4 0C14.2-16.8 5-7.2 0 0Z" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></path><circle cx="0" cy="-25" r="5.4" fill="#FDFAF1"></circle></g>
+                    </svg>
+                    <span class="map-attribution">© Contributeurs OpenStreetMap</span>
+                    <span class="spot-preview-pill"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg>Voir sur la carte</span>
+                  </button>
+                  <button type="button" class="btn btn--secondary spot-edit-zone"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 20 9v7l-8 5.5L4 16V9Z"></path><circle cx="12" cy="3.5" r="1.8"></circle><circle cx="20" cy="9" r="1.8"></circle><circle cx="20" cy="16" r="1.8"></circle><circle cx="12" cy="21.5" r="1.8"></circle><circle cx="4" cy="16" r="1.8"></circle><circle cx="4" cy="9" r="1.8"></circle></svg>Modifier la zone</button>
+                  <button type="button" class="find-card species-link" data-sheet="boletus-edulis"><span class="loc-ic loc-ic--forest"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Fiche de l’espèce</strong><span class="find-meta">Cèpe de Bordeaux</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                </div>
+                <section class="spot-section">
+                  <h3 class="gsec-title"><span>Récoltes</span><span class="gsec-date">3 champignons</span></h3>
+                  <ul class="find-list">
+                    <li><button type="button" class="find-card" data-harvest-day="14 octobre"><img class="thumb thumb--lg gthumb" src="assets/stock/cepe-foret.jpg" width="1200" height="801" alt="Champignon : cèpe de Bordeaux"><strong class="spec-name od-fill">14 octobre</strong><span class="count-chip">×2</span></button></li>
+                    <li><button type="button" class="find-card" data-harvest-day="5 octobre"><img class="thumb thumb--lg gthumb" src="assets/stock/cepe-bordeaux.jpg" width="1200" height="799" alt="Champignon : cèpe de Bordeaux"><strong class="spec-name od-fill">5 octobre</strong><span class="count-chip">×1</span></button></li>
+                  </ul>
+                </section>
+                <section class="spot-section">
+                  <h3 class="gsec-title"><span>Spots proches</span></h3>
+                  <button type="button" class="find-card"><span class="spot-dot" aria-hidden="true"></span><strong class="spec-name od-fill">Girolles (Girolle)</strong><span class="find-meta">675 m</span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                </section>
+              </div>
+            </div>
+            <footer>
+              <nav class="tabbar" aria-label="Navigation principale">
+                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"></path><path d="M9 21.5V14h6v7.5"></path></svg><span>Accueil</span></button>
+                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg><span>Champignons</span></button>
+                <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg><span>Carte</span></button>
+              </nav>
+            </footer>
+          </div>
+          <!-- APP CONTENT END -->
+        </div>
+        <div class="status-bar" aria-hidden="true">
+          <span class="status-time">9:41</span>
+          <span class="status-cutout-zone"></span>
+          <span class="status-icons">
+            <svg class="connectivity" viewBox="0 0 15 12"><path d="M1.5 10.5v-2m4 2v-4.5m4 4.5v-7m4 7v-9"></path></svg>
+            <svg class="wifi" viewBox="0 0 16 12"><path d="M1.5 4.7a9.2 9.2 0 0 1 13 0M4.2 7.3a5.4 5.4 0 0 1 7.6 0M6.9 10a1.55 1.55 0 0 1 2.2 0"></path></svg>
+            <svg class="battery" viewBox="0 0 20 11"><rect x=".75" y="1.25" width="16.5" height="8.5" rx="2"></rect><path d="M18.5 4v3M3.2 3.4h10.4v4.2H3.2z" fill="currentColor" stroke="none"></path></svg>
+          </span>
+        </div>
+        <div class="camera-dot" aria-hidden="true"></div>
+        <div class="gesture-indicator" aria-hidden="true"></div>
+      </section>
+    </div>
+  </figure>
+
+  <figure class="board-cell">
+    <figcaption><span class="cell-no">26</span><strong>Modifier le spot</strong><span class="cell-sub">Nom et suppression</span></figcaption>
+    <div class="phone-frame">
+      <span class="hardware-button volume" aria-hidden="true"></span>
+      <span class="hardware-button power" aria-hidden="true"></span>
+      <section class="phone-screen">
+        <div class="phone-content">
+          <!-- APP CONTENT START -->
+          <div class="app od-screen">
+            <div class="od-scroll" inert>
+              <div class="fiche">
+                <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Spot</span><button type="button" class="link-btn spot-open-editor">Modifier</button></div>
+                <h2 class="fiche-title spot-title">Cèpes (Cèpe de Bordeaux)</h2>
+                <div class="od-stack" style="--od-gap:10px">
+                  <button type="button" class="spot-preview" aria-label="Voir sur la carte">
+                    <svg viewBox="-86 384 516 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <defs>
+                      <pattern id="mtreesI" width="15" height="15" patternUnits="userSpaceOnUse">
+                        <circle cx="4" cy="4.5" r="2.2" fill="#B7C89C"></circle>
+                        <circle cx="11.5" cy="11" r="2.2" fill="#B7C89C"></circle>
+                      </pattern>
+                    </defs>
+                    <rect x="-100" y="370" width="560" height="310" fill="#EFE8D2"></rect>
+                    <g fill="none" stroke="#C7BC97" stroke-width="1.3" opacity=".9">
+                      <path d="M-24 600c46-20 104-10 132 26 26 34 14 72-22 90-38 20-94 6-114-28-16-28-18-66 4-88Z"></path>
+                      <path d="M-10 630c32-14 70-7 89 18 17 23 9 48-15 60-25 13-63 4-76-19-11-19-12-42 2-59Z"></path>
+                      <path d="M330 620c26 8 44 30 48 58"></path>
+                    </g>
+                    <path d="M330 320c56 24 74 88 46 138-24 42-86 46-112 8-24-36-8-96 20-124 14-14 30-22 46-22Z" fill="#C8D4B0"></path>
+                    <path d="M330 320c56 24 74 88 46 138-24 42-86 46-112 8-24-36-8-96 20-124 14-14 30-22 46-22Z" fill="url(#mtreesI)"></path>
+                    <path d="M352-12c-30 62-54 124-72 204-20 92-58 164-124 224-42 38-104 70-176 92-40 12-80 20-120 26" fill="none" stroke="#A6C4C9" stroke-width="9" stroke-linecap="round"></path>
+                    <path d="M352-12c-30 62-54 124-72 204-20 92-58 164-124 224-42 38-104 70-176 92-40 12-80 20-120 26" fill="none" stroke="#CFE2E4" stroke-width="3.5" stroke-linecap="round"></path>
+                    <path d="M-124 740c166-46 268-138 320-204 58-72 96-166 124-286" fill="none" stroke="#E0D6B8" stroke-width="10" stroke-linecap="round"></path>
+                    <path d="M-124 740c166-46 268-138 320-204 58-72 96-166 124-286" fill="none" stroke="#B49B6E" stroke-width="1.6" stroke-dasharray="1 13" stroke-linecap="round"></path>
+                    <path d="M118 856c34-118 66-196 116-258 56-68 84-128 92-212" fill="none" stroke="#A78C60" stroke-width="2.2" stroke-dasharray="5 8"></path>
+                    <path d="M270 470c44 24 84 66 198 152" fill="none" stroke="#A78C60" stroke-width="2.2" stroke-dasharray="5 8"></path>
+                    <g fill="#2C5134" fill-opacity=".14" stroke="#2C5134" stroke-width="3" stroke-opacity=".9" stroke-linejoin="round">
+                      <path data-shape="merged" d="M170 420C232 420 288 462 290 520C292 578 240 624 182 628C122 632 62 596 54 540C46 484 104 420 170 420Z"></path>
+                      <path data-shape="area" d="M78 435 245 461 264 582 101 618Z" hidden></path>
+                      <circle data-shape="circle" cx="172" cy="524" r="93" hidden></circle>
+                    </g>
+                    <g data-shape="pin" transform="translate(172 545) scale(1.3)" hidden><path d="M0 0c-5-7.2-14.2-16.8-14.2-25.2a14.2 14.2 0 1 1 28.4 0C14.2-16.8 5-7.2 0 0Z" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></path><circle cx="0" cy="-25" r="5.4" fill="#FDFAF1"></circle></g>
+                    </svg>
+                    <span class="map-attribution">© Contributeurs OpenStreetMap</span>
+                    <span class="spot-preview-pill"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg>Voir sur la carte</span>
+                  </button>
+                  <button type="button" class="btn btn--secondary spot-edit-zone"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 20 9v7l-8 5.5L4 16V9Z"></path><circle cx="12" cy="3.5" r="1.8"></circle><circle cx="20" cy="9" r="1.8"></circle><circle cx="20" cy="16" r="1.8"></circle><circle cx="12" cy="21.5" r="1.8"></circle><circle cx="4" cy="16" r="1.8"></circle><circle cx="4" cy="9" r="1.8"></circle></svg>Modifier la zone</button>
+                  <button type="button" class="find-card species-link" data-sheet="boletus-edulis"><span class="loc-ic loc-ic--forest"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg></span><span class="od-stack od-fill" style="--od-gap:4px"><strong class="spec-name">Fiche de l’espèce</strong><span class="find-meta">Cèpe de Bordeaux</span></span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                </div>
+                <section class="spot-section">
+                  <h3 class="gsec-title"><span>Récoltes</span><span class="gsec-date">3 champignons</span></h3>
+                  <ul class="find-list">
+                    <li><button type="button" class="find-card" data-harvest-day="14 octobre"><img class="thumb thumb--lg gthumb" src="assets/stock/cepe-foret.jpg" width="1200" height="801" alt="Champignon : cèpe de Bordeaux"><strong class="spec-name od-fill">14 octobre</strong><span class="count-chip">×2</span></button></li>
+                    <li><button type="button" class="find-card" data-harvest-day="5 octobre"><img class="thumb thumb--lg gthumb" src="assets/stock/cepe-bordeaux.jpg" width="1200" height="799" alt="Champignon : cèpe de Bordeaux"><strong class="spec-name od-fill">5 octobre</strong><span class="count-chip">×1</span></button></li>
+                  </ul>
+                </section>
+                <section class="spot-section">
+                  <h3 class="gsec-title"><span>Spots proches</span></h3>
+                  <button type="button" class="find-card"><span class="spot-dot" aria-hidden="true"></span><strong class="spec-name od-fill">Girolles (Girolle)</strong><span class="find-meta">675 m</span><svg class="od-icon link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></button>
+                </section>
+              </div>
+            </div>
+            <footer inert>
+              <nav class="tabbar" aria-label="Navigation principale">
+                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20Z"></path><path d="M9 21.5V14h6v7.5"></path></svg><span>Accueil</span></button>
+                <button type="button" class="tab"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5c0-3.9 3.4-7 7.5-7s7.5 3.1 7.5 7c0 .6-.4 1-1 1H5.5c-.6 0-1-.4-1-1Z"></path><path d="M10 11.5V18a2 2 0 0 0 4 0v-6.5"></path></svg><span>Champignons</span></button>
+                <button type="button" class="tab tab--on" aria-current="page"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg><span>Carte</span></button>
+              </nav>
+            </footer>
+            <button type="button" class="harvest-edit-backdrop" aria-label="Annuler"></button>
+            <section class="harvest-edit" aria-label="Modifier le spot">
+              <h3>Modifier le spot</h3>
+              <label class="od-stack" style="--od-gap:6px"><span class="field-label">Nom du spot</span><input class="text-field spot-name" type="text" value="Cèpes" autocomplete="off"></label>
+              <div class="od-row"><button type="button" class="btn btn--primary spot-save">Enregistrer</button><button type="button" class="link-btn">Supprimer le spot</button></div>
+            </section>
+          </div>
+          <!-- APP CONTENT END -->
+        </div>
+        <div class="status-bar" aria-hidden="true">
+          <span class="status-time">9:41</span>
+          <span class="status-cutout-zone"></span>
+          <span class="status-icons">
+            <svg class="connectivity" viewBox="0 0 15 12"><path d="M1.5 10.5v-2m4 2v-4.5m4 4.5v-7m4 7v-9"></path></svg>
+            <svg class="wifi" viewBox="0 0 16 12"><path d="M1.5 4.7a9.2 9.2 0 0 1 13 0M4.2 7.3a5.4 5.4 0 0 1 7.6 0M6.9 10a1.55 1.55 0 0 1 2.2 0"></path></svg>
+            <svg class="battery" viewBox="0 0 20 11"><rect x=".75" y="1.25" width="16.5" height="8.5" rx="2"></rect><path d="M18.5 4v3M3.2 3.4h10.4v4.2H3.2z" fill="currentColor" stroke="none"></path></svg>
+          </span>
+        </div>
+        <div class="camera-dot" aria-hidden="true"></div>
+        <div class="gesture-indicator" aria-hidden="true"></div>
+      </section>
+    </div>
+  </figure>
+
+  <figure class="board-cell">
+    <figcaption><span class="cell-no">27</span><strong>Zone du spot</strong><span class="cell-sub">Repère, cercle ou zone</span></figcaption>
+    <div class="phone-frame">
+      <span class="hardware-button volume" aria-hidden="true"></span>
+      <span class="hardware-button power" aria-hidden="true"></span>
+      <section class="phone-screen">
+        <div class="phone-content">
+          <!-- APP CONTENT START -->
+          <div class="app od-screen">
+            <div class="od-scroll">
+              <div class="flow-scroll">
+                <div class="flow-nav">
+                  <button type="button" class="link-btn">Annuler</button>
+                </div>
+                <h2 class="flow-title">Zone du spot</h2>
+                <p class="flow-sub">Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.</p>
+                <div class="segmented" style="margin-top: 0;">
+                  <button type="button" class="seg" data-shape-mode="pin" aria-pressed="false">Repère</button>
+                  <button type="button" class="seg" data-shape-mode="circle" aria-pressed="false">Cercle</button>
+                  <button type="button" class="seg seg--on" data-shape-mode="area" aria-pressed="true">Zone</button>
+                </div>
+                <figure class="map-card">
+                  <svg viewBox="0 0 390 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Carte topographique avec la forme du spot en cours de modification">
+                    <defs>
+                      <pattern id="mtreesJ" width="15" height="15" patternUnits="userSpaceOnUse">
+                        <circle cx="4" cy="4.5" r="2.2" fill="#B7C89C"></circle>
+                        <circle cx="11.5" cy="11" r="2.2" fill="#B7C89C"></circle>
+                      </pattern>
+                    </defs>
+                    <rect width="390" height="360" fill="#EFE8D2"></rect>
+                    <g fill="none" stroke="#C7BC97" stroke-width="1.2" opacity=".9">
+                      <path d="M150 14c70 4 120 58 116 120-4 62-56 106-118 102-64-4-110-58-106-118 4-60 52-102 108-104Z"></path>
+                      <path d="M150 44c50 3 88 42 85 88-3 45-41 78-87 75-47-3-80-42-77-87 3-43 38-76 79-76Z"></path>
+                      <path d="M151 76c30 2 53 25 51 53-2 27-25 47-53 45-28-2-48-25-46-52 2-26 23-46 48-46Z"></path>
+                    </g>
+                    <path d="M300-16c58 22 100 66 96 116-3 44-50 62-84 30-30-28-42-98-12-146Z" fill="#C8D4B0"></path>
+                    <path d="M300-16c58 22 100 66 96 116-3 44-50 62-84 30-30-28-42-98-12-146Z" fill="url(#mtreesJ)"></path>
+                    <path d="M-30 282c36-6 70 16 66 52-3 28-34 44-66 34Z" fill="#C8D4B0"></path>
+                    <path d="M-30 282c36-6 70 16 66 52-3 28-34 44-66 34Z" fill="url(#mtreesJ)"></path>
+                    <path d="M-20 318c46 4 88 22 122 54" fill="none" stroke="#A6C4C9" stroke-width="8" stroke-linecap="round"></path>
+                    <path d="M-20 318c46 4 88 22 122 54" fill="none" stroke="#CFE2E4" stroke-width="3" stroke-linecap="round"></path>
+                    <path d="M-16 254C70 214 160 148 262 84c44-28 94-62 144-92" fill="none" stroke="#E0D6B8" stroke-width="10" stroke-linecap="round"></path>
+                    <path d="M-16 254C70 214 160 148 262 84c44-28 94-62 144-92" fill="none" stroke="#B49B6E" stroke-width="1.6" stroke-dasharray="1 13" stroke-linecap="round"></path>
+                    <path d="M60 380c70-58 150-98 260-128" fill="none" stroke="#A78C60" stroke-width="2.2" stroke-dasharray="5 8"></path>
+                    <g data-shape="area"><path d="M142 152 L246 168 L258 244 L156 266 Z" fill="#2C5134" fill-opacity=".14" stroke="#2C5134" stroke-width="2" stroke-opacity=".85"></path><circle cx="142" cy="152" r="7.5" fill="#FDFAF1" stroke="#2C5134" stroke-width="2.4"></circle><circle cx="246" cy="168" r="7.5" fill="#FDFAF1" stroke="#2C5134" stroke-width="2.4"></circle><circle cx="258" cy="244" r="7.5" fill="#FDFAF1" stroke="#2C5134" stroke-width="2.4"></circle><circle cx="156" cy="266" r="7.5" fill="#FDFAF1" stroke="#2C5134" stroke-width="2.4"></circle></g>
+                    <g data-shape="circle" hidden><circle cx="195" cy="206" r="58" fill="#2C5134" fill-opacity=".14" stroke="#2C5134" stroke-width="2" stroke-opacity=".85"></circle><path d="M195 206h58" fill="none" stroke="#2C5134" stroke-width="1.5" stroke-dasharray="4 6" opacity=".75"></path><ellipse cx="195" cy="206" rx="26" ry="7.5" fill="rgba(37,46,32,.16)"></ellipse><path d="M195 206c-5-7.2-14.2-16.8-14.2-25.2a14.2 14.2 0 1 1 28.4 0c0 8.4-9.2 18-14.2 25.2Z" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></path><circle cx="195" cy="181" r="5.4" fill="#FDFAF1"></circle><circle cx="253" cy="206" r="8" fill="#FDFAF1" stroke="#2C5134" stroke-width="2.4"></circle></g>
+                    <g data-shape="pin" hidden><circle cx="195" cy="206" r="46" fill="none" stroke="#B4552E" stroke-width="2" stroke-dasharray="5 7" opacity=".8"></circle><ellipse cx="195" cy="206" rx="26" ry="7.5" fill="rgba(37,46,32,.16)"></ellipse><path d="M195 206c-5-7.2-14.2-16.8-14.2-25.2a14.2 14.2 0 1 1 28.4 0c0 8.4-9.2 18-14.2 25.2Z" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></path><circle cx="195" cy="181" r="5.4" fill="#FDFAF1"></circle></g>
+                  </svg>
+                  <span class="map-attribution">© Contributeurs OpenStreetMap</span>
+                  <button type="button" class="icon-btn icon-btn--sm polygon-undo" aria-label="Retirer le dernier point" data-shape="area"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+                </figure>
+                <div class="loc-card">
+                  <span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+                  <span class="od-stack od-fill" style="--od-gap:1px"><strong>48,405° N · 2,701° E</strong><span class="loc-coords" data-shape="circle" hidden>Rayon&nbsp;: 80 m</span></span>
+                  <button type="button" class="icon-btn icon-btn--sm" aria-label="Recentrer sur ma position"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></svg></button>
+                </div>
+              </div>
+            </div>
+            <footer class="flow-foot">
+              <button type="button" class="btn btn--primary btn--big"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Enregistrer</button>
+            </footer>
+          </div>
+          <!-- APP CONTENT END -->
+        </div>
+        <div class="status-bar" aria-hidden="true">
+          <span class="status-time">9:41</span>
+          <span class="status-cutout-zone"></span>
+          <span class="status-icons">
+            <svg class="connectivity" viewBox="0 0 15 12"><path d="M1.5 10.5v-2m4 2v-4.5m4 4.5v-7m4 7v-9"></path></svg>
+            <svg class="wifi" viewBox="0 0 16 12"><path d="M1.5 4.7a9.2 9.2 0 0 1 13 0M4.2 7.3a5.4 5.4 0 0 1 7.6 0M6.9 10a1.55 1.55 0 0 1 2.2 0"></path></svg>
+            <svg class="battery" viewBox="0 0 20 11"><rect x=".75" y="1.25" width="16.5" height="8.5" rx="2"></rect><path d="M18.5 4v3M3.2 3.4h10.4v4.2H3.2z" fill="currentColor" stroke="none"></path></svg>
+          </span>
+        </div>
+        <div class="camera-dot" aria-hidden="true"></div>
+        <div class="gesture-indicator" aria-hidden="true"></div>
+      </section>
+    </div>
+  </figure>
+
+  <figure class="board-cell">
+    <figcaption><span class="cell-no">28</span><strong>Position de la récolte</strong><span class="cell-sub">Repère uniquement</span></figcaption>
+    <div class="phone-frame">
+      <span class="hardware-button volume" aria-hidden="true"></span>
+      <span class="hardware-button power" aria-hidden="true"></span>
+      <section class="phone-screen">
+        <div class="phone-content">
+          <!-- APP CONTENT START -->
+          <div class="app od-screen">
+            <div class="od-scroll">
+              <div class="flow-scroll">
+                <div class="flow-nav">
+                  <button type="button" class="link-btn">Annuler</button>
+                </div>
+                <h2 class="flow-title">Position de la récolte</h2>
+                <p class="flow-sub">Placez le repère là où vous avez trouvé ce champignon. La zone du spot se modifie depuis la page du spot.</p>
+                <figure class="map-card">
+                  <svg viewBox="0 0 390 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Carte topographique avec le repère de la récolte dans la zone de son spot">
+                    <defs>
+                      <pattern id="mtreesK" width="15" height="15" patternUnits="userSpaceOnUse">
+                        <circle cx="4" cy="4.5" r="2.2" fill="#B7C89C"></circle>
+                        <circle cx="11.5" cy="11" r="2.2" fill="#B7C89C"></circle>
+                      </pattern>
+                    </defs>
+                    <rect width="390" height="360" fill="#EFE8D2"></rect>
+                    <g fill="none" stroke="#C7BC97" stroke-width="1.2" opacity=".9">
+                      <path d="M150 14c70 4 120 58 116 120-4 62-56 106-118 102-64-4-110-58-106-118 4-60 52-102 108-104Z"></path>
+                      <path d="M150 44c50 3 88 42 85 88-3 45-41 78-87 75-47-3-80-42-77-87 3-43 38-76 79-76Z"></path>
+                      <path d="M151 76c30 2 53 25 51 53-2 27-25 47-53 45-28-2-48-25-46-52 2-26 23-46 48-46Z"></path>
+                    </g>
+                    <path d="M300-16c58 22 100 66 96 116-3 44-50 62-84 30-30-28-42-98-12-146Z" fill="#C8D4B0"></path>
+                    <path d="M300-16c58 22 100 66 96 116-3 44-50 62-84 30-30-28-42-98-12-146Z" fill="url(#mtreesK)"></path>
+                    <path d="M-30 282c36-6 70 16 66 52-3 28-34 44-66 34Z" fill="#C8D4B0"></path>
+                    <path d="M-30 282c36-6 70 16 66 52-3 28-34 44-66 34Z" fill="url(#mtreesK)"></path>
+                    <path d="M-20 318c46 4 88 22 122 54" fill="none" stroke="#A6C4C9" stroke-width="8" stroke-linecap="round"></path>
+                    <path d="M-20 318c46 4 88 22 122 54" fill="none" stroke="#CFE2E4" stroke-width="3" stroke-linecap="round"></path>
+                    <path d="M-16 254C70 214 160 148 262 84c44-28 94-62 144-92" fill="none" stroke="#E0D6B8" stroke-width="10" stroke-linecap="round"></path>
+                    <path d="M-16 254C70 214 160 148 262 84c44-28 94-62 144-92" fill="none" stroke="#B49B6E" stroke-width="1.6" stroke-dasharray="1 13" stroke-linecap="round"></path>
+                    <path d="M60 380c70-58 150-98 260-128" fill="none" stroke="#A78C60" stroke-width="2.2" stroke-dasharray="5 8"></path>
+                    <path d="M196 98C254 98 306 140 308 198C310 256 262 304 204 308C144 312 86 276 80 220C74 164 132 98 196 98Z" fill="#5E6850" fill-opacity=".12" stroke="#5E6850" stroke-width="2" stroke-opacity=".7"></path>
+                    <circle cx="195" cy="206" r="46" fill="none" stroke="#B4552E" stroke-width="2" stroke-dasharray="5 7" opacity=".8"></circle><ellipse cx="195" cy="206" rx="26" ry="7.5" fill="rgba(37,46,32,.16)"></ellipse><path d="M195 206c-5-7.2-14.2-16.8-14.2-25.2a14.2 14.2 0 1 1 28.4 0c0 8.4-9.2 18-14.2 25.2Z" fill="#2C5134" stroke="#FDFAF1" stroke-width="2.6"></path><circle cx="195" cy="181" r="5.4" fill="#FDFAF1"></circle>
+                  </svg>
+                  <span class="map-attribution">© Contributeurs OpenStreetMap</span>
+                </figure>
+                <div class="loc-card">
+                  <span class="loc-ic"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+                  <span class="od-stack od-fill" style="--od-gap:1px"><strong>48,405° N · 2,701° E</strong></span>
+                  <button type="button" class="icon-btn icon-btn--sm" aria-label="Recentrer sur ma position"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 2v4M12 18v4M2 12h4M18 12h4"></path></svg></button>
+                </div>
+                <button type="button" class="skip-btn">Retirer le lieu</button>
+                <p class="flow-note"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3Z"></path><path d="M9 3v15M15 6v15"></path></svg>Sans lieu, le champignon sera enregistré dans votre journal, mais n’apparaîtra pas sur la carte.</p>
+              </div>
+            </div>
+            <footer class="flow-foot">
+              <button type="button" class="btn btn--primary btn--big"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg>Enregistrer</button>
+            </footer>
+          </div>
+          <!-- APP CONTENT END -->
+        </div>
+        <div class="status-bar" aria-hidden="true">
+          <span class="status-time">9:41</span>
+          <span class="status-cutout-zone"></span>
+          <span class="status-icons">
+            <svg class="connectivity" viewBox="0 0 15 12"><path d="M1.5 10.5v-2m4 2v-4.5m4 4.5v-7m4 7v-9"></path></svg>
+            <svg class="wifi" viewBox="0 0 16 12"><path d="M1.5 4.7a9.2 9.2 0 0 1 13 0M4.2 7.3a5.4 5.4 0 0 1 7.6 0M6.9 10a1.55 1.55 0 0 1 2.2 0"></path></svg>
+            <svg class="battery" viewBox="0 0 20 11"><rect x=".75" y="1.25" width="16.5" height="8.5" rx="2"></rect><path d="M18.5 4v3M3.2 3.4h10.4v4.2H3.2z" fill="currentColor" stroke="none"></path></svg>
+          </span>
+        </div>
+        <div class="camera-dot" aria-hidden="true"></div>
+        <div class="gesture-indicator" aria-hidden="true"></div>
+      </section>
+    </div>
+  </figure>
+
 </main>
 
 <template data-sheet-template="amanita-phalloides">
@@ -3017,7 +3368,7 @@ body {
     <div class="app od-screen">
       <div class="od-scroll">
         <div class="fiche species-sheet">
-          <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Ajouter Amanite phalloïde aux favoris" data-favorite="amanita-phalloides" data-add="Ajouter Amanite phalloïde aux favoris" data-remove="Retirer Amanite phalloïde des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+          <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Ajouter Amanite phalloïde aux favoris" data-favorite="amanita-phalloides" data-add="Ajouter Amanite phalloïde aux favoris" data-remove="Retirer Amanite phalloïde des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
           <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Amanite phalloïde</h2><p class="fiche-latin"><i>Amanita phalloides</i> (Vaill. ex Fr.) Link</p></div>
           <div class="sheet-banner sheet-banner--deadly"><strong>Mortel</strong></div>
           <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -3068,7 +3419,7 @@ body {
     <div class="app od-screen">
       <div class="od-scroll">
         <div class="fiche species-sheet">
-          <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Ajouter Amanite tue-mouches aux favoris" data-favorite="amanita-muscaria" data-add="Ajouter Amanite tue-mouches aux favoris" data-remove="Retirer Amanite tue-mouches des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+          <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Ajouter Amanite tue-mouches aux favoris" data-favorite="amanita-muscaria" data-add="Ajouter Amanite tue-mouches aux favoris" data-remove="Retirer Amanite tue-mouches des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
           <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Amanite tue-mouches</h2><p class="fiche-latin"><i>Amanita muscaria</i> (L.) Lam.</p></div>
           <div class="sheet-banner sheet-banner--poisonous"><strong>Toxique</strong></div>
           <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -3118,7 +3469,7 @@ body {
     <div class="app od-screen">
       <div class="od-scroll">
         <div class="fiche species-sheet">
-          <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Ajouter Bolet satan aux favoris" data-favorite="rubroboletus-satanas" data-add="Ajouter Bolet satan aux favoris" data-remove="Retirer Bolet satan des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+          <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Ajouter Bolet satan aux favoris" data-favorite="rubroboletus-satanas" data-add="Ajouter Bolet satan aux favoris" data-remove="Retirer Bolet satan des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
           <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Bolet satan</h2><p class="fiche-latin"><i>Rubroboletus satanas</i> (Lenz) Kuan Zhao &amp; Zhu L.Yang</p></div>
           <div class="sheet-banner sheet-banner--poisonous"><strong>Toxique</strong></div>
           <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -3167,7 +3518,7 @@ body {
     <div class="app od-screen">
       <div class="od-scroll">
         <div class="fiche species-sheet">
-          <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Ajouter Girolle aux favoris" data-favorite="cantharellus-cibarius" data-add="Ajouter Girolle aux favoris" data-remove="Retirer Girolle des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+          <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Ajouter Girolle aux favoris" data-favorite="cantharellus-cibarius" data-add="Ajouter Girolle aux favoris" data-remove="Retirer Girolle des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
           <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Girolle</h2><p class="fiche-latin"><i>Cantharellus cibarius</i> Fr.</p></div>
           <div class="sheet-banner sheet-banner--edible"><strong>Comestible</strong></div>
           <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -3216,7 +3567,7 @@ body {
     <div class="app od-screen">
       <div class="od-scroll">
         <div class="fiche species-sheet">
-          <div class="fiche-nav"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><button type="button" class="icon-plain" aria-label="Ajouter Trompette des morts aux favoris" data-favorite="craterellus-cornucopioides" data-add="Ajouter Trompette des morts aux favoris" data-remove="Retirer Trompette des morts des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
+          <div class="detail-bar"><button type="button" class="back-btn" aria-label="Retour"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg></button><span class="detail-kind">Fiche espèce</span><button type="button" class="icon-plain" aria-label="Ajouter Trompette des morts aux favoris" data-favorite="craterellus-cornucopioides" data-add="Ajouter Trompette des morts aux favoris" data-remove="Retirer Trompette des morts des favoris" aria-pressed="false"><svg class="od-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2.8 2.8 5.7 6.3.9-4.6 4.5 1.1 6.3-5.6-3-5.6 3 1.1-6.3-4.6-4.5 6.3-.9Z"></path></svg></button></div>
           <div class="od-stack" style="--od-gap:4px"><h2 class="fiche-title">Trompette des morts</h2><p class="fiche-latin"><i>Craterellus cornucopioides</i> (L.) Pers.</p></div>
           <div class="sheet-banner sheet-banner--unknown"><strong>Non renseigné</strong></div>
           <p class="sheet-safety">Ne décidez pas de consommer un champignon à partir de cette fiche ou de ses photos. En cas de doute, faites contrôler votre récolte par un spécialiste.</p>
@@ -3289,6 +3640,7 @@ body {
   const speciesNames = new Map(entries.map(entry => [entry.dataset.sheet, entry.querySelector('.spec-name').textContent]));
   const startingFavorites = ['boletus-edulis', 'cantharellus-cibarius'];
   const tabs = { Accueil: '01', Champignons: '02', Carte: '11' };
+  const tabOfScreen = { '01': 'Accueil', '02': 'Champignons', '03': 'Champignons', '05': 'Carte', '11': 'Carte' };
   const segments = { Espèces: '02', Récoltes: '03', Repère: '08', Cercle: '09', Zone: '10' };
   const draftSteps = ['06', '07', '08', '09', '10'];
   const stockPhotos = ['cepe-mousse2', 'girolles-mousse', 'lepiote'];
@@ -3303,6 +3655,8 @@ body {
   let pickerOrigin;
   let poolIndex;
   let mushroomTab;
+  let activeTab;
+  let spotName;
 
   function on(root, selector, handler) {
     root.querySelectorAll(selector).forEach(node => node.addEventListener('click', event => handler(node, event)));
@@ -3458,12 +3812,57 @@ body {
     holder.replaceChildren(node, ...chrome.map(item => item.cloneNode(true)));
     current = id;
     if (id === '02' || id === '03') mushroomTab = id;
+    activeTab = tabOfScreen[id] || activeTab;
+    refreshTabs(node);
     if (update) update();
     refreshFavorites(node, favorites);
   }
 
   function back() {
     show(stack.pop() || '01', 'replace');
+  }
+
+  function refreshTabs(root) {
+    root.querySelectorAll('.tab').forEach(tab => {
+      const active = tab.querySelector('span').textContent === activeTab;
+      tab.classList.toggle('tab--on', active);
+      if (active) tab.setAttribute('aria-current', 'page');
+      else tab.removeAttribute('aria-current');
+    });
+  }
+
+  function showShape(root, shape) {
+    root.querySelectorAll('[data-shape]').forEach(part => part.toggleAttribute('hidden', part.dataset.shape !== shape));
+  }
+
+  function spotLabel() {
+    const species = speciesNames.get('boletus-edulis');
+    return spotName ? `${spotName} (${species})` : species;
+  }
+
+  function openSpot() {
+    if (stack.at(-1) === '25') back();
+    else show('25');
+  }
+
+  function openSpotEditor() {
+    show('26');
+    live.get('26').node.querySelector('.spot-name').value = spotName;
+  }
+
+  function placeHarvest(located) {
+    const detail = live.get('17').node;
+    const position = detail.querySelector('.harvest-position');
+    position.querySelector('.find-meta').textContent = located ? '48,405° N · 2,701° E' : 'Aucune localisation';
+    detail.querySelector('.harvest-spot').hidden = !located || detail.querySelector('.species-link').dataset.sheet !== 'boletus-edulis';
+  }
+
+  function nameHarvest(species, name) {
+    const detail = live.get('17').node;
+    const link = detail.querySelector('.species-link');
+    detail.querySelector('.harvest-title').textContent = name;
+    link.dataset.sheet = species;
+    link.querySelector('.find-meta').textContent = name;
   }
 
   function resetDraft() {
@@ -3497,16 +3896,16 @@ body {
   function openHarvest(card) {
     show('17');
     const detail = live.get('17').node;
-    const title = detail.querySelector('.harvest-title');
-    const name = card?.querySelector('.spec-name').textContent || 'Cèpe de Bordeaux';
+    const day = card && (card.dataset.harvestDay || card.closest('.gsec').querySelector('.gsec-title span').textContent);
+    const name = card && !card.dataset.harvestDay ? card.querySelector('.spec-name').textContent : 'Cèpe de Bordeaux';
     const species = entries.find(entry => entry.querySelector('.spec-name').textContent === name)?.dataset.sheet || 'boletus-edulis';
-    title.dataset.sheet = species;
-    title.textContent = name;
+    nameHarvest(species, name);
+    placeHarvest(true);
     const photos = detail.querySelectorAll('.harvest-grid img');
     photos[0].src = card?.querySelector('img')?.src || 'assets/stock/cepe-foret.jpg';
-    photos[1].hidden = Boolean(card && card.closest('.gsec').querySelector('.gsec-title span').textContent !== '14 octobre');
+    photos[1].hidden = Boolean(day && day !== '14 octobre');
     const date = detail.querySelector('time');
-    date.textContent = card ? card.closest('.gsec').querySelector('.gsec-title span').textContent + ' · 09:41' : 'mercredi 14 octobre · 09:41';
+    date.textContent = day ? `${day} · 09:41` : 'mercredi 14 octobre · 09:41';
     const chip = detail.querySelector('.count-chip');
     chip.textContent = card?.querySelector('.count-chip')?.textContent || '×2';
     chip.hidden = chip.textContent === '×1';
@@ -3520,10 +3919,9 @@ body {
     show('18');
     const detail = live.get('17').node;
     const editor = live.get('18').node;
-    const title = detail.querySelector('.harvest-title');
     const editField = editor.querySelector('[data-picker]');
-    editField.querySelector('span').textContent = title.textContent;
-    editField.dataset.species = title.dataset.sheet;
+    editField.querySelector('span').textContent = detail.querySelector('.harvest-title').textContent;
+    editField.dataset.species = detail.querySelector('.species-link').dataset.sheet;
     editor.querySelector('.qty-val').textContent = detail.querySelector('.count-chip').textContent.slice(1);
     const editToggle = editor.querySelector('.switch');
     const uncertain = Boolean(detail.querySelector('.q-chip'));
@@ -3533,10 +3931,10 @@ body {
 
   function saveEditor(editor) {
     const detail = live.get('17').node;
-    const title = detail.querySelector('.harvest-title');
     const field = editor.querySelector('[data-picker]');
-    title.textContent = field.querySelector('span').textContent;
-    title.dataset.sheet = field.dataset.species;
+    const located = detail.querySelector('.harvest-position .find-meta').textContent !== 'Aucune localisation';
+    nameHarvest(field.dataset.species, field.querySelector('span').textContent);
+    placeHarvest(located);
     const chip = detail.querySelector('.count-chip');
     const quantity = Number(editor.querySelector('.qty-val').textContent);
     chip.textContent = `×${quantity}`;
@@ -3582,7 +3980,7 @@ body {
       const name = button.querySelector('span').textContent;
       changeTab(name === 'Champignons' ? mushroomTab : tabs[name]);
     });
-    on(root, '.segmented .seg', button => {
+    on(root, '.segmented .seg:not([data-shape-mode])', button => {
       const to = segments[button.textContent.trim()];
       if (to) show(to, 'replace');
     });
@@ -3603,6 +4001,7 @@ body {
       button.classList.toggle('switch--off', !selected);
     });
     on(root, '.sheet-harvests', () => show('04'));
+    on(root, '.map-spot', openSpot);
     if (id === '01') {
       on(root, '.home-action button', () => {
         resetDraft();
@@ -3619,8 +4018,9 @@ body {
     }
     if (id === '03') on(root, '.find-card', card => openHarvest(card));
     if (id === '04') {
-      on(root, '.find-card, .thumb-map-btn', () => changeTab('05'));
+      on(root, '.see-on-map, .thumb-map-btn', () => changeTab('05'));
       on(root, '.gthumb-open', () => openHarvest());
+      return () => { root.querySelector('.species-link').hidden = Boolean(stack.at(-1)?.startsWith('sheet:')); };
     }
     if (id === '05') on(root, '.filter-x', () => changeTab('11'));
     if (id === '06') {
@@ -3640,10 +4040,54 @@ body {
       });
       on(root, '.link-btn', back);
     }
-    if (id === '17') on(root, '.harvest-open-editor', openEditor);
+    if (id === '17') {
+      on(root, '.harvest-open-editor', openEditor);
+      on(root, '.harvest-position', () => show('28'));
+      on(root, '.harvest-spot', openSpot);
+      return () => { root.querySelector('.harvest-spot .find-meta').textContent = spotLabel(); };
+    }
     if (id === '18') {
       on(root, '.harvest-save', () => saveEditor(root));
       on(root, '.harvest-edit-backdrop', back);
+    }
+    if (id === '25') {
+      on(root, '.spot-open-editor', openSpotEditor);
+      on(root, '.spot-preview', () => changeTab('05'));
+      on(root, '.spot-edit-zone', () => show('27'));
+      on(root, '[data-harvest-day]', card => openHarvest(card));
+      return () => { root.querySelector('.spot-title').textContent = spotLabel(); };
+    }
+    if (id === '26') {
+      on(root, '.harvest-edit-backdrop', back);
+      on(root, '.spot-save', () => {
+        spotName = root.querySelector('.spot-name').value.trim();
+        back();
+      });
+      return () => { root.querySelector('.spot-title').textContent = spotLabel(); };
+    }
+    if (id === '27') {
+      on(root, '.link-btn', back);
+      on(root, '[data-shape-mode]', button => {
+        root.querySelectorAll('[data-shape-mode]').forEach(segment => {
+          segment.classList.toggle('seg--on', segment === button);
+          segment.setAttribute('aria-pressed', String(segment === button));
+        });
+        showShape(root, button.dataset.shapeMode);
+      });
+      on(root, '.flow-foot .btn--primary', () => {
+        const shape = root.querySelector('.seg--on').dataset.shapeMode;
+        for (const screen of ['25', '26']) {
+          if (live.has(screen)) showShape(live.get(screen).node, shape);
+        }
+        back();
+      });
+    }
+    if (id === '28') {
+      on(root, '.link-btn', back);
+      on(root, '.flow-foot .btn--primary, .skip-btn', button => {
+        placeHarvest(!button.classList.contains('skip-btn'));
+        back();
+      });
     }
     return update;
   }
@@ -3684,6 +4128,8 @@ body {
     pickerOrigin = null;
     poolIndex = 0;
     mushroomTab = '02';
+    activeTab = 'Accueil';
+    spotName = 'Cèpes';
     favorites = new Set(startingFavorites);
     filters = { search: '', edibility: 'all', favorites: false, season: false };
     overlay.hidden = false;
