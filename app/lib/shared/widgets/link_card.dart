@@ -37,14 +37,12 @@ class LinkCard extends StatelessWidget {
     required this.title,
     this.subtitle,
     required this.onTap,
-    this.detail,
   });
 
   final Widget leading;
   final String title;
   final String? subtitle;
   final VoidCallback onTap;
-  final String? detail;
 
   @override
   Widget build(BuildContext context) {
@@ -53,21 +51,10 @@ class LinkCard extends StatelessWidget {
       speciesName: title,
       subtitle: subtitle,
       onTap: onTap,
-      trailing: Row(
-        mainAxisSize: MainAxisSize.min,
-        spacing: 8,
-        children: [
-          if (detail case final detail?)
-            Text(
-              detail,
-              style: const TextStyle(
-                fontSize: 14,
-                fontWeight: FontWeight.w600,
-                color: AppColors.muted,
-              ),
-            ),
-          const ShroomIcon('chevron-right', size: 20, color: AppColors.muted),
-        ],
+      trailing: const ShroomIcon(
+        'chevron-right',
+        size: 20,
+        color: AppColors.muted,
       ),
     );
   }

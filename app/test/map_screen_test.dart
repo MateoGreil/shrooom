@@ -889,7 +889,7 @@ void main() {
   });
 
   testWidgets(
-    'page spot : « Voir sur la carte » revient à la carte filtrée sur l\'espèce',
+    'page spot : « Voir sur la carte » filtre sur l\'espèce et centre le spot',
     (tester) async {
       final env = await _seededEnv();
       await tester.pumpWidget(_mapApp(env));
@@ -905,6 +905,13 @@ void main() {
         tester.element(find.byType(MapScreen)),
       );
       expect(container.read(mapFiltersProvider).speciesId, env.speciesId);
+      final camera = MapCamera.of(tester.element(find.byType(TileLayer)));
+      expect(camera.center.latitude, closeTo(48.405, 0.0001));
+      expect(
+        camera.center.longitude,
+        closeTo(2.701, 0.0001),
+        reason: 'centré sur le spot, pas sur l\'ensemble des récoltes',
+      );
 
       await _disposeApp(tester, env.db);
     },

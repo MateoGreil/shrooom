@@ -31,6 +31,7 @@ class _SpeciesTile {
     required this.findId,
     this.fileName,
     this.uncertain = false,
+    this.located = false,
     this.position,
   });
 
@@ -38,8 +39,12 @@ class _SpeciesTile {
   final String findId;
   final String? fileName;
   final bool uncertain;
+  final bool located;
   final GeoPoint? position;
 }
+
+bool _isLocated(FindWithDetails entry) =>
+    entry.find.spotId != null || _positionOf(entry) != null;
 
 GeoPoint? _positionOf(FindWithDetails entry) {
   final latitude = entry.find.latitude;
@@ -72,6 +77,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
           createdAt: entry.find.createdAt,
           findId: entry.find.id,
           uncertain: entry.find.uncertain,
+          located: _isLocated(entry),
           position: _positionOf(entry),
         ),
       );
@@ -83,6 +89,7 @@ List<_DayPhotos> _groupedByDay(List<FindWithDetails> finds) {
             findId: entry.find.id,
             fileName: photo.fileName,
             uncertain: entry.find.uncertain,
+            located: _isLocated(entry),
             position: _positionOf(entry),
           ),
         );
@@ -166,7 +173,7 @@ class SpeciesScreen extends ConsumerWidget {
               ),
               const SizedBox(height: 10),
             ],
-            if (finds.any((entry) => _positionOf(entry) != null))
+            if (finds.any(_isLocated))
               LinkCard(
                 leading: const CardIcon(
                   'map',
@@ -242,33 +249,39 @@ class _PhotoTile extends ConsumerWidget {
     return Stack(
       children: [
         Positioned.fill(
-          child: Material(
-            clipBehavior: Clip.antiAlias,
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(10),
-            ),
-            child: InkWell(
-              onTap: () => _openHarvest(context),
-              child: photo == null
-                  ? Container(
-                      color: AppColors.surfaceAlt,
-                      alignment: Alignment.center,
-                      child: const ShroomIcon(
-                        'mushroom',
-                        size: 32,
-                        color: AppColors.muted,
+          child: Semantics(
+            container: true,
+            button: true,
+            label: l10n.pageHarvest,
+            child: Material(
+              clipBehavior: Clip.antiAlias,
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: InkWell(
+                onTap: () => _openHarvest(context),
+                child: photo == null
+                    ? Container(
+                        color: AppColors.surfaceAlt,
+                        alignment: Alignment.center,
+                        child: const ShroomIcon(
+                          'mushroom',
+                          size: 32,
+                          color: AppColors.muted,
+                        ),
+                      )
+                    : Image.file(
+                        photo,
+                        fit: BoxFit.cover,
+                        cacheWidth:
+                            (180 * MediaQuery.devicePixelRatioOf(context))
+                                .round(),
                       ),
-                    )
-                  : Image.file(
-                      photo,
-                      fit: BoxFit.cover,
-                      cacheWidth: (180 * MediaQuery.devicePixelRatioOf(context))
-                          .round(),
-                    ),
+              ),
             ),
           ),
         ),
-        if (tile.position != null)
+        if (tile.located)
           Positioned(
             top: 8,
             right: 8,
@@ -342,8 +355,10 @@ class _MapPinButton extends StatelessWidget {
         boxShadow: AppColors.liftShadow,
       ),
       child: Semantics(
+        container: true,
         button: true,
         label: label,
+        onTap: onTap,
         excludeSemantics: true,
         child: InkWell(
           onTap: onTap,

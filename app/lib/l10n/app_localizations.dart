@@ -615,7 +615,7 @@ abstract class AppLocalizations {
   /// **'Voulez-vous vraiment supprimer ce spot ? Ses récoltes conserveront leur position et resteront dans le journal.'**
   String get spotDeleteConfirm;
 
-  /// Spot page: shape row of the edit sheet, then title of the shape editor
+  /// Title of the spot shape editor
   ///
   /// In fr, this message translates to:
   /// **'Zone du spot'**

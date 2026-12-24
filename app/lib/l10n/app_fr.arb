@@ -135,7 +135,7 @@
   },
   "spotShapeLabel": "Zone du spot",
   "@spotShapeLabel": {
-    "description": "Spot page: shape row of the edit sheet, then title of the shape editor"
+    "description": "Title of the spot shape editor"
   },
   "spotShapeSubtitle": "Choisissez la forme du spot — repère, cercle ou zone — puis ajustez-la sur la carte. Elle remplace la forme actuelle.",
   "spotShapeReplaceTitle": "Remplacer la forme ?",

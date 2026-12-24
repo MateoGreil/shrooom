@@ -317,6 +317,7 @@ class _SpotPreview extends StatelessWidget {
     return Semantics(
       button: true,
       label: l10n.spotSeeOnMap,
+      onTap: onTap,
       excludeSemantics: true,
       child: Container(
         height: 190,

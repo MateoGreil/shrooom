@@ -16,16 +16,14 @@ class DetailTopBar extends StatelessWidget {
       child: NavigationToolbar(
         leading: const ShroomBackButton(),
         middle: Semantics(
+          container: true,
           header: true,
           child: Text(
             title,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: const TextStyle(
-              fontSize: 16,
-              fontWeight: FontWeight.w800,
-              color: AppColors.muted,
-            ),
+            style: Theme.of(context).textTheme.titleMedium!
+                .copyWith(color: AppColors.muted),
           ),
         ),
         trailing: trailing,
