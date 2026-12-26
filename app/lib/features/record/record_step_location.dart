@@ -75,6 +75,12 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   RecordController get _controller =>
       ref.read(recordControllerProvider.notifier);
 
+  bool _usesPhotoLocations(RecordDraft draft) =>
+      widget.onConfirm == null &&
+      !widget.pinOnly &&
+      widget.initialGeometry == null &&
+      draft.usesPhotoLocations;
+
   @override
   void initState() {
     super.initState();
@@ -98,8 +104,11 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       final here = next.value;
       if (here == null) return;
       Future.microtask(() {
-        if (mounted && ref.read(recordControllerProvider).pin == null) {
-          _controller.setPin(here);
+        if (mounted) {
+          final draft = ref.read(recordControllerProvider);
+          if (draft.pin == null && !_usesPhotoLocations(draft)) {
+            _controller.setPin(here);
+          }
         }
       });
     }, fireImmediately: true);
@@ -249,21 +258,32 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     }
   }
 
-  String _subtitle(AppLocalizations l10n, LocationMode mode) => switch (mode) {
-    LocationMode.pin => l10n.recordStep3PinSubtitle,
-    LocationMode.circle => l10n.recordStep3CircleSubtitle,
-    LocationMode.polygon => l10n.recordStep3PolygonSubtitle,
-  };
+  String _subtitle(AppLocalizations l10n, RecordDraft draft) {
+    if (_usesPhotoLocations(draft)) {
+      return switch (draft.locationMode) {
+        LocationMode.pin => l10n.recordPhotoPinSubtitle,
+        LocationMode.circle => l10n.recordPhotoCircleSubtitle,
+        LocationMode.polygon => l10n.recordPhotoPolygonSubtitle,
+      };
+    }
+    return switch (draft.locationMode) {
+      LocationMode.pin => l10n.recordStep3PinSubtitle,
+      LocationMode.circle => l10n.recordStep3CircleSubtitle,
+      LocationMode.polygon => l10n.recordStep3PolygonSubtitle,
+    };
+  }
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final draft = ref.watch(recordControllerProvider);
+    final photoLocations = _usesPhotoLocations(draft);
     final draftReady = draft.hasLocation || draft.locationSkipped;
     final locationAsync = ref.watch(currentLocationProvider);
     final userLocation = locationAsync.value;
     final waitingForLocation =
         locationAsync.isLoading &&
+        !photoLocations &&
         draft.pin == null &&
         widget.initialGeometry == null;
     final savingWithoutLocation =
@@ -277,7 +297,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
           widget.subtitle ??
           (widget.onConfirm != null
               ? l10n.editLocationSubtitle
-              : _subtitle(l10n, draft.locationMode)),
+              : _subtitle(l10n, draft)),
       onCancel: widget.onCancel,
       cancelLabel: widget.cancelLabel,
       physics: _scrollLocked ? const NeverScrollableScrollPhysics() : null,
@@ -324,7 +344,8 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
                 : Stack(
                     children: [
                       Positioned.fill(child: _buildMap(draft, userLocation)),
-                      if (draft.locationMode == LocationMode.polygon &&
+                      if (!photoLocations &&
+                          draft.locationMode == LocationMode.polygon &&
                           draft.polygonPoints.isNotEmpty)
                         Positioned(
                           top: 10,
@@ -393,15 +414,25 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   Widget _buildMap(RecordDraft draft, LatLng? userLocation) {
+    final photoLocations = _usesPhotoLocations(draft);
     final initialCenter = geometryCenter(widget.initialGeometry);
-    final anchor =
-        draft.pin ??
-        (initialCenter == null ? null : toLatLng(initialCenter)) ??
-        userLocation;
+    final draftCenter = draft.locationCenter;
+    final anchor = photoLocations
+        ? (draftCenter == null ? userLocation : toLatLng(draftCenter))
+        : draft.pin ??
+              (initialCenter == null ? null : toLatLng(initialCenter)) ??
+              userLocation;
     return ShroomMap(
       controller: _mapController,
       center: anchor ?? defaultRecordCenter,
       zoom: anchor != null ? _locatedZoom : _defaultZoom,
+      initialCameraFit: photoLocations && draft.locationPoints.isNotEmpty
+          ? CameraFit.coordinates(
+              coordinates: draft.locationPoints,
+              padding: const EdgeInsets.all(60),
+              maxZoom: _locatedZoom,
+            )
+          : null,
       userLocation: userLocation,
       spotShapes: [
         ..._spotShapes(draft),
@@ -418,9 +449,17 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       markers: _markers(draft),
       handles: _handles(draft),
       extraLayers: _extraLayers(draft),
-      onTap: (point) => switch (draft.locationMode) {
-        LocationMode.pin || LocationMode.circle => _movePin(point),
-        LocationMode.polygon => _addPolygonPoint(point, draft.polygonPoints),
+      onTap: (point) {
+        if (photoLocations) {
+          _addLocationPoint(point);
+          return;
+        }
+        switch (draft.locationMode) {
+          case LocationMode.pin || LocationMode.circle:
+            _movePin(point);
+          case LocationMode.polygon:
+            _addPolygonPoint(point, draft.polygonPoints);
+        }
       },
     );
   }
@@ -433,7 +472,18 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     );
   }
 
+  void _addLocationPoint(LatLng point) {
+    _ensureNotSkipped();
+    _controller.addLocationPoint(point);
+  }
+
   List<SpotShape> _spotShapes(RecordDraft draft) {
+    if (_usesPhotoLocations(draft)) {
+      return [
+        for (final geometry in draft.locationGeometries)
+          if (geometry is! SpotPoint) SpotShape(geometry: geometry),
+      ];
+    }
     final pin = draft.pin;
     return switch (draft.locationMode) {
       LocationMode.pin => const [],
@@ -455,6 +505,22 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   List<Marker> _markers(RecordDraft draft) {
+    if (_usesPhotoLocations(draft)) {
+      final l10n = AppLocalizations.of(context);
+      return [
+        for (var i = 0; i < draft.locationPoints.length; i++)
+          Marker(
+            key: ValueKey('record-location-point-$i'),
+            point: draft.locationPoints[i],
+            width: 46,
+            height: 46,
+            child: _RemovableLocationPoint(
+              label: l10n.semanticsRemoveLocationPoint,
+              onTap: () => _controller.removeLocationPoint(i),
+            ),
+          ),
+      ];
+    }
     final pin = draft.pin;
     if (pin == null || draft.locationMode == LocationMode.polygon) {
       return const [];
@@ -471,6 +537,7 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   List<DraggableHandle> _handles(RecordDraft draft) {
+    if (_usesPhotoLocations(draft)) return const [];
     final pin = draft.pin;
     switch (draft.locationMode) {
       case LocationMode.pin:
@@ -498,6 +565,25 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
   }
 
   List<Widget> _extraLayers(RecordDraft draft) {
+    if (_usesPhotoLocations(draft)) {
+      if (draft.locationSkipped ||
+          draft.locationMode != LocationMode.polygon ||
+          draft.locationGeometries.isNotEmpty ||
+          draft.locationPoints.length < 2) {
+        return const [];
+      }
+      return [
+        PolylineLayer(
+          polylines: [
+            Polyline(
+              points: draft.locationPoints,
+              color: AppColors.forest,
+              strokeWidth: 2,
+            ),
+          ],
+        ),
+      ];
+    }
     final pin = draft.pin;
     switch (draft.locationMode) {
       case LocationMode.pin:
@@ -559,6 +645,9 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     RecordDraft draft,
     LatLng? userLocation,
   ) {
+    if (_usesPhotoLocations(draft)) {
+      return _buildPhotoLocationCard(l10n, draft);
+    }
     final point = draft.locationMode == LocationMode.polygon
         ? _centroid(draft.polygonPoints)
         : draft.pin;
@@ -587,6 +676,35 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
     );
   }
 
+  Widget _buildPhotoLocationCard(AppLocalizations l10n, RecordDraft draft) {
+    final center = draft.locationCenter;
+    final geometry = draft.locationGeometry;
+    final points = draft.locationPoints;
+    final title = center == null
+        ? l10n.recordNoLocationYet
+        : formatCoordinates(l10n, center.latitude, center.longitude);
+    final String subtitle = switch (draft.locationMode) {
+      LocationMode.pin =>
+        points.isEmpty
+            ? l10n.recordLocationUnavailable
+            : l10n.recordPhotoPointCount(points.length),
+      LocationMode.circle =>
+        geometry is SpotCircle
+            ? l10n.locationRadius(geometry.radiusMeters.round())
+            : l10n.recordLocationUnavailable,
+      LocationMode.polygon =>
+        draft.locationGeometries.isEmpty
+            ? l10n.recordPhotoPolygonHint
+            : l10n.recordPhotoPointCount(points.length),
+    };
+    return LocationCard(
+      title: title,
+      subtitle: subtitle,
+      recenterLabel: l10n.semanticsRecenter,
+      onRecenter: _recenter,
+    );
+  }
+
   LatLng? _centroid(List<LatLng> points) {
     if (points.isEmpty) return null;
     var lat = 0.0;
@@ -596,6 +714,55 @@ class _RecordStepLocationState extends ConsumerState<RecordStepLocation> {
       lng += p.longitude;
     }
     return LatLng(lat / points.length, lng / points.length);
+  }
+}
+
+class _RemovableLocationPoint extends StatelessWidget {
+  const _RemovableLocationPoint({required this.label, required this.onTap});
+
+  final String label;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: label,
+      excludeSemantics: true,
+      onTap: onTap,
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: onTap,
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            const ShroomPin(size: 34),
+            Positioned(
+              top: 0,
+              right: 0,
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: AppColors.surface,
+                  shape: BoxShape.circle,
+                  border: Border.all(color: AppColors.forest, width: 1.5),
+                ),
+                child: const SizedBox(
+                  width: 17,
+                  height: 17,
+                  child: Center(
+                    child: ShroomIcon(
+                      'close',
+                      size: 11,
+                      color: AppColors.forest,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }
 

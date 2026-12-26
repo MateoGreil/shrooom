@@ -31,7 +31,7 @@ The flow for recording a mushroom you have just found, in this order:
 
 1. **Photos** *(optional, up to six)* — taken from the app or picked from the gallery, several at once
 2. **Identification** — the user picks a species from the catalogue and cannot create one. The identification can be marked as uncertain (« à vérifier »).
-3. **Location** — optional, with **3 modes**: *Pin* (pre-filled with the photo's location or the current position, draggable, accuracy circle), *Round area* (handle to adjust the radius), *Point area* (vertices joined automatically); the step can be skipped (a find without a location, absent from the map)
+3. **Location** — optional, with **3 modes**: *Pin* (pre-filled with the photo's location or the current position, draggable, accuracy circle), *Round area* (handle to adjust the radius), *Point area* (vertices joined automatically). With several photos and at least one EXIF position, all located photos become removable pin points, the round area is the minimum circle containing them, and the point area is their convex hull (interior points are ignored); the step can be skipped (a find without a location, absent from the map)
 
 ### ✅ Spot map
 

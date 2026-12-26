@@ -66,9 +66,14 @@ void main() {
     await controller.save();
 
     final find = (await db.select(db.findsTable).get()).single;
-    expect(find.latitude, closeTo(48.856575, 0.0001));
-    expect(find.longitude, closeTo(2.352219, 0.0001));
+    expect(find.latitude, closeTo(29.4282875, 0.0001));
+    expect(find.longitude, closeTo(11.1761095, 0.0001));
     expect(find.foundAt, DateTime(2026, 10, 14, 9, 41));
+    final spot = await (db.select(db.spotsTable)).getSingle();
+    final parts = await (db.select(
+      db.spotPartsTable,
+    )..where((table) => table.spotId.equals(spot.id))).get();
+    expect(parts, hasLength(2));
     final photos = await db.select(db.findPhotosTable).get();
     expect(photos.map((p) => p.latitude), [null, 48.856575, 10.0]);
     expect(photos.map((p) => p.takenAt), [

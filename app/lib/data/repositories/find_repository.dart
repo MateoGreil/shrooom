@@ -210,14 +210,20 @@ class FindRepository {
     CatalogSpecies species,
     SpotGeometry? geometry,
     FindDraft Function(String speciesId, String? spotId) build,
+  ) => saveWithSpotGeometries(species, [?geometry], build);
+
+  Future<FindEntry> saveWithSpotGeometries(
+    CatalogSpecies species,
+    List<SpotGeometry> geometries,
+    FindDraft Function(String speciesId, String? spotId) build,
   ) {
     return _db.transaction(() async {
       await _speciesRepository.rememberCatalogSpecies(species);
       String? spotId;
-      if (geometry != null) {
+      if (geometries.isNotEmpty) {
         spotId = (await SpotRepository(
           _db,
-        ).upsert(geometry, speciesId: species.id)).spot.id;
+        ).upsertAll(geometries, speciesId: species.id)).spot.id;
       }
       return save(build(species.id, spotId));
     });

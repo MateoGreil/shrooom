@@ -150,12 +150,21 @@ class SpotRepository {
     SpotGeometry geometry, {
     String? speciesId,
     String? name,
+  }) => upsertAll([geometry], speciesId: speciesId, name: name);
+
+  Future<SpotWithParts> upsertAll(
+    List<SpotGeometry> geometries, {
+    String? speciesId,
+    String? name,
   }) {
+    if (geometries.isEmpty) {
+      throw ArgumentError.value(geometries, 'geometries', 'Must not be empty');
+    }
     return _db.transaction(() async {
       final all = await _loadAll();
       final overlapping = _overlappingSpots(
         all,
-        geometry,
+        geometries,
         speciesId: speciesId,
       );
 
@@ -186,8 +195,16 @@ class SpotRepository {
         );
       }
 
-      await _insertPart(spotId: targetId, geometry: geometry);
-      await _simplify(targetId);
+      final insertedIds = <String>{};
+      for (final geometry in geometries) {
+        insertedIds.add(
+          await _insertPart(spotId: targetId, geometry: geometry),
+        );
+      }
+      await _simplify(
+        targetId,
+        preservedPartIds: geometries.length > 1 ? insertedIds : const {},
+      );
       final spots = await _loadAll();
       return spots.firstWhere((s) => s.spot.id == targetId);
     });
@@ -212,7 +229,7 @@ class SpotRepository {
       }
       final overlapping = _overlappingSpots(
         all,
-        geometry,
+        [geometry],
         speciesId: effectiveSpeciesId,
         excludingId: spotId,
       );
@@ -227,7 +244,7 @@ class SpotRepository {
 
   Iterable<SpotWithParts> _overlappingSpots(
     List<SpotWithParts> all,
-    SpotGeometry geometry, {
+    List<SpotGeometry> geometries, {
     required String? speciesId,
     String? excludingId,
   }) {
@@ -240,7 +257,9 @@ class SpotRepository {
         return false;
       }
       return spot.parts.any(
-        (part) => geometriesOverlap(part.geometry, geometry),
+        (part) => geometries.any(
+          (geometry) => geometriesOverlap(part.geometry, geometry),
+        ),
       );
     });
   }
@@ -279,7 +298,7 @@ class SpotRepository {
     }
   }
 
-  Future<void> _insertPart({
+  Future<String> _insertPart({
     required String spotId,
     required SpotGeometry geometry,
   }) async {
@@ -330,9 +349,13 @@ class SpotRepository {
       default:
         break;
     }
+    return partId;
   }
 
-  Future<void> _simplify(String spotId) async {
+  Future<void> _simplify(
+    String spotId, {
+    Set<String> preservedPartIds = const {},
+  }) async {
     final parts = await (_db.select(
       _db.spotPartsTable,
     )..where((t) => t.spotId.equals(spotId))).get();
@@ -352,13 +375,21 @@ class SpotRepository {
     }
 
     for (final candidate in parts) {
-      if (toDelete.contains(candidate.id)) continue;
-      final covered = parts.any(
-        (other) =>
-            other.id != candidate.id &&
-            !toDelete.contains(other.id) &&
-            geometryCovers(geometries[other.id]!, geometries[candidate.id]!),
-      );
+      if (toDelete.contains(candidate.id) ||
+          preservedPartIds.contains(candidate.id)) {
+        continue;
+      }
+      final covered = parts.any((other) {
+        if (other.id == candidate.id || toDelete.contains(other.id)) {
+          return false;
+        }
+        if (preservedPartIds.contains(other.id) &&
+            geometries[other.id] is SpotPoint &&
+            geometries[candidate.id] is SpotPoint) {
+          return false;
+        }
+        return geometryCovers(geometries[other.id]!, geometries[candidate.id]!);
+      });
       if (covered) toDelete.add(candidate.id);
     }
 

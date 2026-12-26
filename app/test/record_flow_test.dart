@@ -7,6 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:image_picker_platform_interface/image_picker_platform_interface.dart';
 
+import 'package:shrooom/core/geometry/spot_geometry.dart';
 import 'package:shrooom/core/theme/app_theme.dart';
 import 'package:shrooom/data/catalog/catalog_model.dart';
 import 'package:shrooom/data/catalog/catalog_repository.dart';
@@ -245,6 +246,50 @@ void main() {
     await selectCepe(tester);
     await goToLocationStep(tester);
     expect(find.text('48,857° N · 2,352° E'), findsOneWidget);
+
+    await closeTestApp(tester, db);
+  });
+
+  testWidgets('photo points can be removed and recalculate circle and area', (
+    tester,
+  ) async {
+    await pumpFlow(tester);
+    final container = ProviderScope.containerOf(
+      tester.element(find.byType(RecordFlowScreen)),
+    );
+    await tester.runAsync(() async {
+      final controller = container.read(recordControllerProvider.notifier);
+      await controller.addPhoto(gpsParis, latitude: 48.0, longitude: 2.0);
+      await controller.addPhoto(gpsParis, latitude: 48.0, longitude: 2.01);
+      await controller.addPhoto(gpsParis, latitude: 48.01, longitude: 2.01);
+      await controller.addPhoto(gpsParis, latitude: 48.01, longitude: 2.0);
+    });
+    await tester.pumpAndSettle();
+    await goToSpeciesStep(tester);
+    await selectCepe(tester);
+    await goToLocationStep(tester);
+
+    expect(currentDraft(tester).locationPoints, hasLength(4));
+    expect(
+      find.byKey(const ValueKey('record-location-point-0')),
+      findsOneWidget,
+    );
+    await tester.tap(find.byKey(const ValueKey('record-location-point-1')));
+    await tester.pumpAndSettle();
+    expect(currentDraft(tester).locationPoints, hasLength(3));
+    expect(currentDraft(tester).photos, hasLength(4));
+
+    await tester.tap(find.text('Cercle'));
+    await tester.pumpAndSettle();
+    expect(currentDraft(tester).locationGeometry, isA<SpotCircle>());
+
+    await tester.tap(find.text('Zone'));
+    await tester.pumpAndSettle();
+    expect(currentDraft(tester).locationGeometry, isA<SpotArea>());
+    expect(
+      (currentDraft(tester).locationGeometry! as SpotArea).points,
+      hasLength(3),
+    );
 
     await closeTestApp(tester, db);
   });

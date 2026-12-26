@@ -153,6 +153,36 @@ class AppLocalizationsFr extends AppLocalizations {
       'Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.';
 
   @override
+  String get recordPhotoPinSubtitle =>
+      'Les positions des photos sont affichées. Touchez un point pour le retirer, ou la carte pour en ajouter un.';
+
+  @override
+  String get recordPhotoCircleSubtitle =>
+      'Le plus petit cercle contenant toutes les positions des photos est calculé automatiquement.';
+
+  @override
+  String get recordPhotoPolygonSubtitle =>
+      'Les positions des photos sont reliées par leur enveloppe convexe ; les points intérieurs sont ignorés.';
+
+  @override
+  String recordPhotoPointCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count points utilisés',
+      one: '1 point utilisé',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get recordPhotoPolygonHint =>
+      'Il faut au moins 3 points non alignés pour former une zone.';
+
+  @override
+  String get semanticsRemoveLocationPoint => 'Retirer ce point du lieu';
+
+  @override
   String get locationModePin => 'Repère';
 
   @override

@@ -334,6 +334,42 @@ abstract class AppLocalizations {
   /// **'Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.'**
   String get recordStep3PolygonSubtitle;
 
+  /// No description provided for @recordPhotoPinSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les positions des photos sont affichées. Touchez un point pour le retirer, ou la carte pour en ajouter un.'**
+  String get recordPhotoPinSubtitle;
+
+  /// No description provided for @recordPhotoCircleSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Le plus petit cercle contenant toutes les positions des photos est calculé automatiquement.'**
+  String get recordPhotoCircleSubtitle;
+
+  /// No description provided for @recordPhotoPolygonSubtitle.
+  ///
+  /// In fr, this message translates to:
+  /// **'Les positions des photos sont reliées par leur enveloppe convexe ; les points intérieurs sont ignorés.'**
+  String get recordPhotoPolygonSubtitle;
+
+  /// No description provided for @recordPhotoPointCount.
+  ///
+  /// In fr, this message translates to:
+  /// **'{count, plural, =1 {1 point utilisé} other {{count} points utilisés}}'**
+  String recordPhotoPointCount(int count);
+
+  /// No description provided for @recordPhotoPolygonHint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Il faut au moins 3 points non alignés pour former une zone.'**
+  String get recordPhotoPolygonHint;
+
+  /// No description provided for @semanticsRemoveLocationPoint.
+  ///
+  /// In fr, this message translates to:
+  /// **'Retirer ce point du lieu'**
+  String get semanticsRemoveLocationPoint;
+
   /// No description provided for @locationModePin.
   ///
   /// In fr, this message translates to:

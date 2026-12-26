@@ -45,6 +45,17 @@
   "recordStep3PinSubtitle": "Optionnelle — le pin est pré-rempli : lieu de la photo, ou votre position actuelle. Déplacez-le pour ajuster, ou passez cette étape pour enregistrer sans lieu.",
   "recordStep3CircleSubtitle": "Un cercle autour du point, de la taille que vous voulez — glissez la poignée pour ajuster le rayon.",
   "recordStep3PolygonSubtitle": "Placez des points sur la carte — ils sont reliés automatiquement pour délimiter la zone.",
+  "recordPhotoPinSubtitle": "Les positions des photos sont affichées. Touchez un point pour le retirer, ou la carte pour en ajouter un.",
+  "recordPhotoCircleSubtitle": "Le plus petit cercle contenant toutes les positions des photos est calculé automatiquement.",
+  "recordPhotoPolygonSubtitle": "Les positions des photos sont reliées par leur enveloppe convexe ; les points intérieurs sont ignorés.",
+  "recordPhotoPointCount": "{count, plural, =1 {1 point utilisé} other {{count} points utilisés}}",
+  "@recordPhotoPointCount": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "recordPhotoPolygonHint": "Il faut au moins 3 points non alignés pour former une zone.",
+  "semanticsRemoveLocationPoint": "Retirer ce point du lieu",
   "locationModePin": "Repère",
   "locationModeCircle": "Cercle",
   "locationModePolygon": "Zone",
