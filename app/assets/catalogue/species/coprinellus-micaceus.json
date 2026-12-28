@@ -1,0 +1,225 @@
+{
+ "id": "coprinellus-micaceus",
+ "scientificName": "Coprinellus micaceus",
+ "scientificNameAuthorship": "(Bull.) Vilgalys, Hopple & Jacq.Johnson",
+ "family": "Psathyrellaceae",
+ "name": {
+  "fr": "Coprin micacé"
+ },
+ "aliases": [
+  "Agaricus congregatus var. turbinatus (Ray ex With.) Purton",
+  "Agaricus micaceus Bull.",
+  "Agaricus micaceus Bull. ex Fr.",
+  "Coprinopsis micaceus (Bull.) Fayod",
+  "Coprinus micaceus (Bull.) Fr.",
+  "Coprinus micaceus f. dermatovelatus E.Ludw.",
+  "Coprinus micaceus f. irregularis Vouk & Pevalek",
+  "Coprinus micaceus subsp. congregatus Fr.",
+  "Coprinus micaceus subsp. micaceus",
+  "Coprinus micaceus var. elegans Naveau",
+  "Coprinus micaceus var. granularis Peck",
+  "Coprinus micaceus var. laetior Fr.",
+  "Coprinus micaceus var. mammosus Babos",
+  "Coprinus micaceus var. nudus Thüm."
+ ],
+ "edibility": {
+  "value": "poisonous",
+  "conflict": false,
+  "flags": [
+   "caution"
+  ],
+  "votes": [
+   {
+    "source": "wikidata:P789",
+    "value": "Q1686195",
+    "references": [
+     "8353d635479e4c42f6da2bb517a491c4bfe12ce5"
+    ],
+    "statement": "Q933206$976B3795-6F84-47D7-B39F-B290520B3BA2",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "poisonous",
+    "statement": "Q933206$df63b32d-499a-5a99-e7dd-702df483bc3e",
+    "rank": "normal"
+   },
+   {
+    "source": "wikidata:P789",
+    "value": "Q1169875",
+    "statement": "Q933206$60a01ed9-4746-2ba1-c409-91cc6c0d5fc7",
+    "rank": "normal"
+   }
+  ]
+ },
+ "ecology": [],
+ "season": {
+  "months": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "region": "Europe",
+  "observations": {
+   "total": 46428,
+   "byMonth": [
+    1524,
+    911,
+    1697,
+    2433,
+    2661,
+    1727,
+    1395,
+    2336,
+    8066,
+    14341,
+    7111,
+    2226
+   ]
+  }
+ },
+ "text": {
+  "fr": {
+   "intro": "Coprinellus micaceus, le coprin micacé, est une espèce de champignons basidiomycètes de la famille des Psathyrellaceae, décrite à l'origine par le mycologue français Jean-Baptiste Bulliard. Sa distribution est cosmopolite. Plus grêle que le coprin chevelu ou le coprin noir d'encre, il tire son nom de l'aspect typique de sa cuticule, qu'on dirait couverte de rosée.",
+   "description": "Le chapeau, de 3 à 6 cm, d'abord ovoïde ou en forme de gland, devient campanulé à conique en s'ouvrant progressivement, à marge souvent lobée, sillonnée radialement, puis se fendant et se liquéfiant, d'une belle couleur ocre fauve ou ocre jaune, plus foncé (roux) au centre, grisonnant avec l'âge; entièrement recouvert dans la jeunesse par un voile farineux brunâtre pâle à blanchâtre, sur lequel brillent des grains ressemblant à du mica; se déchirant par la croissance, ce voile laisse apparaître la surface brillante, viscidule et colorée, ponctuée de débris farineux de plus en plus rares vers la marge, puis fugaces.\nLes lames sont serrées, inégales, assez étroites, presque libres, blanches, devenant brun bistre à madère, enfin noirâtres, se liquéfiant à partir de l'arête. Sporée brun-noirâtre.\nLe pied est long et ténu, de 5 à 10(12) cm sur 3-8 mm, rétréci de bas en haut et souvent courbé, creux, fragile, avec deux cortex rigides, blanchâtre, sans aucune trace d'anneau, mais souvent très finement floconneux sous la loupe dans la jeunesse\n* [référence?] parfois ceint d'un fin anneau noir.\nLa chair est mince, blanche; son odeur et sa saveur sont imperceptibles. Sur les jeunes sujets une goutte d’ammoniaque ou de potasse sur les lames et la chair (encore blanche) du haut du pied provoque une discrète réaction violacée.",
+   "habitat": "Il pousse du printemps au début de l'hiver, rarement isolé, souvent en touffes de plusieurs exemplaires non rattachés par la base, sur les souches et le bois en décomposition ou bien à même le sol à leur proximité.",
+   "edibility": "Comme la plupart des coprins, il s'agit d'un champignon comestible jeune, mais sans intérêt étant donné la minceur de sa chair. La cuisson rend inactives les enzymes responsable de la déliquescence, processus qui peut commencer une heure après la collecte. Les récoltes européennes semblent causer quelques phénomènes d’éréthisme, si accompagnées d'alcool, mais aux effets moins marqués que chez C. atramentarius.",
+   "lookalikes": "Il existe plusieurs espèces de coprins proches, dont on peut citer Coprinus ellisii, qui porte un reste de voile au pied, et Coprinus disseminatus, de taille plus petite et, contrairement à ce que suggère son nom, loin d'être disséminé, venant en plus grandes troupes (\"essaiminatus\" eut été plus approprié, selon Marcel Bon)."
+  }
+ },
+ "formattedText": {
+  "fr": {
+   "intro": "<p><i>Coprin micacé</i></p>\n\n<figure><figcaption>Coprinellus micaceus, en groupe serré.</figcaption></figure>\n<p><i><b>Coprinellus micaceus</b></i>, le <b>coprin micacé</b>, est une espèce de <a title=\"Champignon\" href=\"https://fr.wikipedia.org/wiki/Champignon\">champignons</a> <a title=\"Basidiomycète\" href=\"https://fr.wikipedia.org/wiki/Basidiomyc%C3%A8te\">basidiomycètes</a> de la <a title=\"Famille (biologie)\" href=\"https://fr.wikipedia.org/wiki/Famille_(biologie)\">famille</a> des <i><a title=\"Psathyrellaceae\" href=\"https://fr.wikipedia.org/wiki/Psathyrellaceae\">Psathyrellaceae</a></i>, décrite à l'origine par le mycologue français <a title=\"Pierre Bulliard\" href=\"https://fr.wikipedia.org/wiki/Pierre_Bulliard\">Jean-Baptiste Bulliard</a>. Sa distribution est cosmopolite. Plus grêle que le <a title=\"Coprin chevelu\" href=\"https://fr.wikipedia.org/wiki/Coprin_chevelu\">coprin chevelu</a> ou le <a title=\"Coprin noir d&#x27;encre\" href=\"https://fr.wikipedia.org/wiki/Coprin_noir_d%27encre\">coprin noir d'encre</a>, il tire son nom de l'aspect typique de sa cuticule, qu'on dirait couverte de <a title=\"Rosée\" href=\"https://fr.wikipedia.org/wiki/Ros%C3%A9e\">rosée</a>.\n</p>",
+   "description": "<h2>Description</h2>\n<figure><figcaption>Coprinellus micaceus à <a title=\"Londres\" href=\"https://fr.wikipedia.org/wiki/Londres\">Londres</a>. Septembre 2013.</figcaption></figure>\n<p>Le <a title=\"Chapeau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Chapeau_(champignon)\">chapeau</a>, de 3 à 6 cm, d'abord <a title=\"Ovoïde\" href=\"https://fr.wikipedia.org/wiki/Ovo%C3%AFde\">ovoïde</a> ou en forme de gland, devient campanulé à conique en s'ouvrant progressivement, à marge souvent lobée, sillonnée radialement, puis se fendant et se liquéfiant, d'une belle couleur ocre fauve ou ocre jaune, plus foncé (roux) au centre, grisonnant avec l'âge; entièrement recouvert dans la jeunesse par un voile farineux brunâtre pâle à blanchâtre, sur lequel brillent des grains ressemblant à du mica; se déchirant par la croissance, ce voile laisse apparaître la surface brillante, viscidule et colorée, ponctuée de débris farineux de plus en plus rares vers la marge, puis fugaces<sup id=\"cite_ref-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_note-1\">[1]</a></sup>.\n</p><p>Les <a title=\"Lame (champignon)\" href=\"https://fr.wikipedia.org/wiki/Lame_(champignon)\">lames</a> sont serrées, inégales, assez étroites, presque libres, blanches, devenant brun bistre à madère, enfin noirâtres, se liquéfiant à partir de l'arête. <a title=\"Spore\" href=\"https://fr.wikipedia.org/wiki/Spore\">Sporée</a> brun-noirâtre.\n</p>\n\n<p>Le <a title=\"Stipe (mycologie)\" href=\"https://fr.wikipedia.org/wiki/Stipe_(mycologie)\">pied</a> est long et ténu, de 5 à 10(12) cm sur 3-8 mm, rétréci de bas en haut et souvent courbé, creux, fragile, avec deux cortex rigides, blanchâtre, sans aucune trace d'anneau, mais souvent très finement floconneux sous la loupe dans la jeunesse<sup id=\"cite_ref-:0_2-0\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_note-:0-2\">[2]</a></sup>\n</p><p>* [référence?] parfois ceint d'un fin <a title=\"Anneau (champignon)\" href=\"https://fr.wikipedia.org/wiki/Anneau_(champignon)\">anneau</a> noir.\n</p><p>La chair est mince, blanche; son odeur et sa saveur sont imperceptibles. Sur les jeunes sujets une goutte d’<a title=\"Ammoniaque\" href=\"https://fr.wikipedia.org/wiki/Ammoniaque\">ammoniaque</a> ou de potasse sur les lames et la chair (encore blanche) du haut du pied provoque une discrète réaction violacée.\n</p>",
+   "habitat": "<h2>Écologie</h2>\n<p>Il pousse du printemps au début de l'hiver, rarement isolé, souvent en touffes de plusieurs exemplaires non rattachés par la base, sur les souches et le bois en décomposition ou bien à même le sol à leur proximité.\n</p>",
+   "edibility": "<h2>Comestibilité</h2>\n<figure><figcaption>ici en second plan sur un <a title=\"Bouleau\" href=\"https://fr.wikipedia.org/wiki/Bouleau\">bouleau</a> (<a title=\"Nord-Pas-de-Calais\" href=\"https://fr.wikipedia.org/wiki/Nord-Pas-de-Calais\">Nord-Pas-de-Calais</a>)</figcaption></figure>\n<p>Comme la plupart des coprins, il s'agit d'un <a title=\"Champignon comestible\" href=\"https://fr.wikipedia.org/wiki/Champignon_comestible\">champignon comestible</a> jeune, mais sans intérêt étant donné la minceur de sa chair. La cuisson rend inactives les enzymes responsable de la déliquescence, processus qui peut commencer une heure après la collecte<sup id=\"cite_ref-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_note-3\">[3]</a></sup>. Les récoltes européennes semblent causer quelques phénomènes d’éréthisme, si accompagnées d'alcool, mais aux effets moins marqués que chez C. atramentarius<sup id=\"cite_ref-:0_2-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_note-:0-2\">[2]</a></sup>.\n</p>",
+   "lookalikes": "<h2>Espèces proches et confusions possibles</h2>\n<p>Il existe plusieurs espèces de <a title=\"Coprin\" href=\"https://fr.wikipedia.org/wiki/Coprin\">coprins</a> proches, dont on peut citer <i><a title=\"en:Coprinellus ellisii\" href=\"https://en.wikipedia.org/wiki/Coprinellus_ellisii\">Coprinus ellisii</a></i>, qui porte un reste de voile au pied, et <i><a title=\"Coprinus disseminatus\" href=\"https://fr.wikipedia.org/wiki/Coprinus_disseminatus\">Coprinus disseminatus</a></i>, de taille plus petite et, contrairement à ce que suggère son nom, loin d'être disséminé, venant en plus grandes troupes (\"essaiminatus\" eut été plus approprié, selon <a title=\"Marcel Bon\" href=\"https://fr.wikipedia.org/wiki/Marcel_Bon\">Marcel Bon</a>).\n</p>",
+   "references": "<h2>Sources</h2>\n<ul><li><i>Les champignons</i>, Roger Phillips, Solar,1981,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-263-00640-0\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-263-00640-0\">2-263-00640-0</a>)</small></li>\n<li><i>Le guide des champignons</i>, Giovanni Pacioni, Nathan 1981,  <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/2-09-284221-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-09-284221-8\">2-09-284221-8</a>)</small></li></ul>\n<h2>Références</h2>\n<div><ol>\n<li id=\"cite_note-1\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_ref-1\">↑</a> Eyssartier, Guillaume (1971-....)., Buyck, Bart., Eyssartier, Guillaume (1971-....). et Roux, Pierre (1947-....; pharmacien)., <cite>Le guide des champignons : France et Europe</cite> <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/978-2-410-01042-8\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/978-2-410-01042-8\">978-2-410-01042-8</a> et <a title=\"Spécial:Ouvrages de référence/2-410-01042-3\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/2-410-01042-3\">2-410-01042-3</a>, <a title=\"Online Computer Library Center\" href=\"https://fr.wikipedia.org/wiki/Online_Computer_Library_Center\">OCLC</a> <a href=\"https://worldcat.org/fr/title/1004817572\">1004817572</a>, <a href=\"https://www.worldcat.org/oclc/1004817572\">lire en ligne</a>)</small>\n</li>\n<li id=\"cite_note-:0-2\">↑ <sup><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_ref-:0_2-0\">a</a> et <a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_ref-:0_2-1\">b</a></sup> Romagnesi, H. - Nouvel Atlas des Champignons. Bordas.\n</li>\n<li id=\"cite_note-3\"><a href=\"https://fr.wikipedia.org/w/index.php?oldid=235572393#cite_ref-3\">↑</a> Smith. AH, <i>A Field Guide to Western Mushrooms</i>, Ann Arbor, Michigan: University of Michigan Press, p. 229., 1975,   <small>(<a title=\"International Standard Book Number\" href=\"https://fr.wikipedia.org/wiki/International_Standard_Book_Number\">ISBN</a> <a title=\"Spécial:Ouvrages de référence/0-472-85599-9\" href=\"https://fr.wikipedia.org/wiki/Sp%C3%A9cial:Ouvrages_de_r%C3%A9f%C3%A9rence/0-472-85599-9\">0-472-85599-9</a>)</small> .\n</li>\n</ol>\n</div>"
+  }
+ },
+ "taxon": {
+  "wikidataId": "Q933206",
+  "gbifTaxonKey": 2534578,
+  "gbifStatus": "ACCEPTED",
+  "gbifAcceptedName": null
+ },
+ "sources": {
+  "frenchWikipedia": {
+   "title": "Coprinellus micaceus",
+   "url": "https://fr.wikipedia.org/w/index.php?oldid=235572393"
+  }
+ },
+ "quality": {
+  "warnings": []
+ },
+ "photos": [
+  {
+   "file": "photos/coprinellus-micaceus.webp",
+   "author": "© Achim Lammerts (Syntaxys) / Wikimedia Commons",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2026-03-04_Z5-1520_Achim-Lammerts_Coprinellus-micaceus.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true,
+   "thumbnail": "photos/coprinellus-micaceus-thumb.webp"
+  },
+  {
+   "file": "photos/coprinellus-micaceus-34233846.webp",
+   "author": "Holger Krisp",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_Glimmer-Tintling.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-149412994.webp",
+   "author": "Matej Frančeškin",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_362250548.jpg",
+   "selectedBy": "wikidata:P18",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-24912279.webp",
+   "author": "Hans-Martin Scheibner",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(Glimmertintling)-hms(1).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-38198666.webp",
+   "author": "Donald Hobern from Copenhagen, Denmark",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(8033806254).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-38198793.webp",
+   "author": "Donald Hobern from Copenhagen, Denmark",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(8033807338).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-38198794.webp",
+   "author": "Donald Hobern from Copenhagen, Denmark",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(8033807571).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-38198795.webp",
+   "author": "Donald Hobern from Copenhagen, Denmark",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(8033809618).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-38198796.webp",
+   "author": "Donald Hobern from Copenhagen, Denmark",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(8039081997).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  },
+  {
+   "file": "photos/coprinellus-micaceus-38198798.webp",
+   "author": "Donald Hobern from Copenhagen, Denmark",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Coprinellus_micaceus_(8039083083).jpg",
+   "selectedBy": "commons:category",
+   "modified": true
+  }
+ ],
+ "photo": {
+  "file": "photos/coprinellus-micaceus.webp",
+  "author": "© Achim Lammerts (Syntaxys) / Wikimedia Commons",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2026-03-04_Z5-1520_Achim-Lammerts_Coprinellus-micaceus.jpg",
+  "selectedBy": "wikidata:P18",
+  "modified": true,
+  "thumbnail": "photos/coprinellus-micaceus-thumb.webp"
+ }
+}

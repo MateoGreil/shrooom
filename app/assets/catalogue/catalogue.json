@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedOn": "2026-12-12",
- "contentHash": "ab0aa9b8c8f8",
+ "generatedOn": "2026-12-28",
+ "contentHash": "03f95a26e702",
  "license": {
   "name": "CC BY-SA 4.0",
   "url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -3007,6 +3007,46 @@
    "photo": "photos/clitopilus-prunulus.webp",
    "thumbnail": "photos/clitopilus-prunulus-thumb.webp",
    "sheet": "species/clitopilus-prunulus.json"
+  },
+  {
+   "id": "coprinellus-micaceus",
+   "scientificName": "Coprinellus micaceus",
+   "name": {
+    "fr": "Coprin micacé"
+   },
+   "aliases": [
+    "Agaricus congregatus var. turbinatus (Ray ex With.) Purton",
+    "Agaricus micaceus Bull.",
+    "Agaricus micaceus Bull. ex Fr.",
+    "Coprinopsis micaceus (Bull.) Fayod",
+    "Coprinus micaceus (Bull.) Fr.",
+    "Coprinus micaceus f. dermatovelatus E.Ludw.",
+    "Coprinus micaceus f. irregularis Vouk & Pevalek",
+    "Coprinus micaceus subsp. congregatus Fr.",
+    "Coprinus micaceus subsp. micaceus",
+    "Coprinus micaceus var. elegans Naveau",
+    "Coprinus micaceus var. granularis Peck",
+    "Coprinus micaceus var. laetior Fr.",
+    "Coprinus micaceus var. mammosus Babos",
+    "Coprinus micaceus var. nudus Thüm."
+   ],
+   "edibility": "poisonous",
+   "ecology": [],
+   "season": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "photo": "photos/coprinellus-micaceus.webp",
+   "thumbnail": "photos/coprinellus-micaceus-thumb.webp",
+   "sheet": "species/coprinellus-micaceus.json"
   },
   {
    "id": "coprinus-comatus",

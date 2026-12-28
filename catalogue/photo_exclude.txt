@@ -1,3 +1,5 @@
 # Commons file titles never included in a gallery, one substring per line
 # (normalized: lowercase, without extension). Prefix with # for comments.
 phallacidin
+coprinellus micaceus 362618665
+coprinellus micaceus 8033809755
