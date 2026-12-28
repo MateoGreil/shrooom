@@ -17,13 +17,17 @@ Future<ExifPhotoData> readExifPhotoData(List<int> bytes) async {
         tags,
         valueTag: 'GPS GPSLatitude',
         refTag: 'GPS GPSLatitudeRef',
+        positiveRefs: const ['N'],
         negativeRefs: const ['S'],
+        maxAbsoluteValue: 90,
       ),
       longitude: _gpsCoordinate(
         tags,
         valueTag: 'GPS GPSLongitude',
         refTag: 'GPS GPSLongitudeRef',
+        positiveRefs: const ['E'],
         negativeRefs: const ['W'],
+        maxAbsoluteValue: 180,
       ),
       takenAt: _date(
         tags['EXIF DateTimeOriginal']?.printable ??
@@ -39,20 +43,41 @@ double? _gpsCoordinate(
   Map<String, IfdTag> tags, {
   required String valueTag,
   required String refTag,
+  required List<String> positiveRefs,
   required List<String> negativeRefs,
+  required double maxAbsoluteValue,
 }) {
   final values = tags[valueTag]?.values;
-  if (values is! IfdRatios || values.ratios.isEmpty) return null;
-  if (values.ratios.any((r) => r.denominator == 0)) return null;
-  final parts = [for (final r in values.ratios) r.toDouble()];
+  final List<double> parts;
+  if (values is IfdRatios) {
+    if (values.ratios.isEmpty ||
+        values.ratios.any((ratio) => ratio.denominator == 0)) {
+      return null;
+    }
+    parts = [for (final ratio in values.ratios) ratio.toDouble()];
+  } else if (values is IfdInts) {
+    if (values.ints.isEmpty) return null;
+    parts = [for (final value in values.ints) value.toDouble()];
+  } else {
+    return null;
+  }
+  if (parts.any((part) => !part.isFinite || part < 0)) return null;
+  if (parts.length > 1 && parts[1] >= 60) return null;
+  if (parts.length > 2 && parts[2] >= 60) return null;
+
+  final ref = tags[refTag]?.printable.trim().toUpperCase();
+  if (ref == null || ref.isEmpty) return null;
+  final negative = negativeRefs.any((candidate) => ref.startsWith(candidate));
+  if (!negative &&
+      !positiveRefs.any((candidate) => ref.startsWith(candidate))) {
+    return null;
+  }
+
   var degrees = parts[0];
   if (parts.length > 1) degrees += parts[1] / 60;
   if (parts.length > 2) degrees += parts[2] / 3600;
-  final ref = tags[refTag]?.printable.trim().toUpperCase();
-  if (ref != null && negativeRefs.any((n) => ref.startsWith(n))) {
-    degrees = -degrees;
-  }
-  return degrees;
+  if (degrees > maxAbsoluteValue) return null;
+  return negative ? -degrees : degrees;
 }
 
 DateTime? _date(String? printable) {
