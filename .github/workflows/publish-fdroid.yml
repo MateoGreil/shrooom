@@ -93,11 +93,11 @@ jobs:
           Description: |-
             Shrooom est un compagnon de cueillette en français. Consultez le catalogue hors ligne,
             gardez vos espèces favorites et enregistrez vos récoltes et vos spots sur l’appareil.
-          CurrentVersion: 1.3.4
-          CurrentVersionCode: 14
+          CurrentVersion: 1.3.5
+          CurrentVersionCode: 15
           Builds:
-            - versionName: 1.3.4
-              versionCode: 14
+            - versionName: 1.3.5
+              versionCode: 15
           EOF
           mkdir -p metadata/fr.greil.shrooom/fr-FR/changelogs
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/7.txt <<'EOF'
@@ -129,6 +129,13 @@ jobs:
           EOF
           cat > metadata/fr.greil.shrooom/fr-FR/changelogs/14.txt <<'EOF'
           Every detail page now says what it is: « Fiche espèce », « Mes récoltes », « Récolte » or « Spot », with clear links between them. A spot page shows a map preview, and its area is edited there with « Modifier la zone »; the position of a harvest is now a simple pin. « Voir sur la carte » and the pins on your photos centre the map on that spot or harvest.
+
+          No destructive database migration is included in this release.
+          EOF
+          cat > metadata/fr.greil.shrooom/fr-FR/changelogs/15.txt <<'EOF'
+          When several photos carry GPS positions, they now define the recorded place: « Repère » keeps one pin per position in the same spot, « Cercle » computes the smallest circle containing them, and « Zone » uses their convex hull. Tap a point to remove it (« Retirer ce point du lieu »), or tap the map to add a manual point.
+
+          Android now asks the system photo picker for location metadata. EXIF GPS parsing supports integer coordinates and rejects missing, invalid or out-of-range coordinates; redacted metadata produces no location. The catalogue adds Coprinellus micaceus with an illustrated species sheet and a new photo gallery.
 
           No destructive database migration is included in this release.
           EOF
